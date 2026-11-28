@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **16**
-- Canonical files: **117**
-- Files with verified SHA-256: **117**
-- Canonical datasets with complete licence metadata: **16**
+- Canonical datasets: **17**
+- Canonical files: **121**
+- Files with verified SHA-256: **121**
+- Canonical datasets with complete licence metadata: **17**
 
 ## External sources
 
@@ -69,8 +69,8 @@ External source usage annotations:
 - Pinned contracts: **14 / 14**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **14**
-- Canonical datasets with zero active consumers: **2**
-- Canonical dataset adoption coverage: **88%**
+- Canonical datasets with zero active consumers: **3**
+- Canonical dataset adoption coverage: **82%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -84,10 +84,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **16**
-- Added since baseline: **14**
+- Current canonical datasets: **17**
+- Added since baseline: **15**
 - Added with active consumers: **12**
-- Added with exemptions: **2**
+- Added with exemptions: **3**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -96,6 +96,7 @@ Datasets added since baseline:
 - `census-acs-housing-costs-msa`
 - `eurostat-eu-convergence-education`
 - `eurostat-food-vat-incidence`
+- `eurostat-government-spending-gdp-2026-11-28`
 - `eurostat-material-use`
 - `eurostat-services-energy-time`
 - `eurostat-services-relative-prices`
@@ -109,6 +110,7 @@ Datasets added since baseline:
 
 Adoption exemptions:
 
+- `eurostat-government-spending-gdp-2026-11-28`: Reviewed source promotion precedes the final pinned Medium-Blog government spending analysis (PR #794). Remove when the implemented consumer registers the merged registry revision, source paths and all hashes.
 - `ine-portugal-new-lease-rents`: Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.
 - `shi-2026-ssb-adhd-study-estimates`: Registration precedes the planned Medium-Blog/sugar-rush-evidence-audit consumer; remove when implemented consumer pins the merged registry revision and hashes.
 

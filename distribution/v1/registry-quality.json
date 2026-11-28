@@ -1,12 +1,13 @@
 {
   "canonical": {
-    "complete_license_datasets": 16,
-    "dataset_count": 16,
-    "file_count": 117,
-    "verified_checksum_files": 117
+    "complete_license_datasets": 17,
+    "dataset_count": 17,
+    "file_count": 121,
+    "verified_checksum_files": 121
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
+      "eurostat-government-spending-gdp-2026-11-28",
       "ine-portugal-new-lease-rents",
       "shi-2026-ssb-adhd-study-estimates"
     ],
@@ -26,12 +27,13 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 16,
+    "current_dataset_count": 17,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "census-acs-housing-costs-msa",
       "eurostat-eu-convergence-education",
       "eurostat-food-vat-incidence",
+      "eurostat-government-spending-gdp-2026-11-28",
       "eurostat-material-use",
       "eurostat-services-energy-time",
       "eurostat-services-relative-prices",
@@ -45,6 +47,7 @@
     ],
     "datasets_removed_since_baseline": [],
     "exemptions": {
+      "eurostat-government-spending-gdp-2026-11-28": "Reviewed source promotion precedes the final pinned Medium-Blog government spending analysis (PR #794). Remove when the implemented consumer registers the merged registry revision, source paths and all hashes.",
       "ine-portugal-new-lease-rents": "Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.",
       "shi-2026-ssb-adhd-study-estimates": "Registration precedes the planned Medium-Blog/sugar-rush-evidence-audit consumer; remove when implemented consumer pins the merged registry revision and hashes."
     },
@@ -68,9 +71,9 @@
       "medium-blog"
     ],
     "active_relationship_count": 14,
-    "canonical_dataset_adoption_coverage": 0.875,
+    "canonical_dataset_adoption_coverage": 0.8235294117647058,
     "canonical_datasets_with_consumers": 14,
-    "canonical_datasets_without_consumers": 2,
+    "canonical_datasets_without_consumers": 3,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "census-acs-housing-costs-msa",
@@ -88,11 +91,13 @@
       "world-bank-wdi-gdp-resilience-2026-11-26"
     ],
     "datasets_without_consumers": [
+      "eurostat-government-spending-gdp-2026-11-28",
       "ine-portugal-new-lease-rents",
       "shi-2026-ssb-adhd-study-estimates"
     ],
     "deprecated_relationship_count": 0,
     "exempted_datasets_without_consumers": [
+      "eurostat-government-spending-gdp-2026-11-28",
       "ine-portugal-new-lease-rents",
       "shi-2026-ssb-adhd-study-estimates"
     ],

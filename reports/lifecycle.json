@@ -175,6 +175,21 @@
       "title": "Eurostat: household budgets, food shares and incomes by income fifth, for the incidence of VAT on food, EU 2010-2025"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eurostat-government-spending-gdp-2026-11-28",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-government-spending-gdp-2026-11-28",
+      "replacement_chain": [
+        "eurostat-government-spending-gdp-2026-11-28"
+      ],
+      "status": "active",
+      "title": "Eurostat: government expenditure, value added and GDP, EU27, 1995–2025"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -359,8 +374,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 14,
-    "active_count": 16,
-    "canonical_dataset_count": 16,
+    "active_count": 17,
+    "canonical_dataset_count": 17,
     "current_consumer_relationship_count": 14,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
