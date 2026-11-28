@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **16**
-- Active: **16**
+- Canonical datasets: **17**
+- Active: **17**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -25,6 +25,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `census-acs-housing-costs-msa` | active | -- | census-acs-housing-costs-msa | 1 | 0 |
 | `eurostat-eu-convergence-education` | active | -- | eurostat-eu-convergence-education | 1 | 0 |
 | `eurostat-food-vat-incidence` | active | -- | eurostat-food-vat-incidence | 1 | 0 |
+| `eurostat-government-spending-gdp-2026-11-28` | active | -- | eurostat-government-spending-gdp-2026-11-28 | 0 | 0 |
 | `eurostat-material-use` | active | -- | eurostat-material-use | 1 | 0 |
 | `eurostat-services-energy-time` | active | -- | eurostat-services-energy-time | 1 | 0 |
 | `eurostat-services-relative-prices` | active | -- | eurostat-services-relative-prices | 1 | 0 |
