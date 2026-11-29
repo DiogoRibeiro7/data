@@ -12,14 +12,14 @@ It makes no live network requests.
 
 ## External sources
 
-- External source records: **95**
-- Redistribution resolved / unresolved: **48 / 47**
-- Sources pinned to an immutable Git commit: **13**
+- External source records: **98**
+- Redistribution resolved / unresolved: **48 / 50**
+- Sources pinned to an immutable Git commit: **15**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **40**
-- Source usage references: **102**
+- Referenced consumer repositories: **41**
+- Source usage references: **106**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -50,6 +50,7 @@ External source usage annotations:
 - `medium-blog/post-cutoff-forecasting`
 - `medium-blog/ranking-extremes`
 - `medium-blog/rent-or-buy-us`
+- `medium-blog/social-contract-break-dates`
 - `medium-blog/suffrage-public-health`
 - `medium-blog/sugar-rush-evidence-audit`
 - `medium-blog/uk-innovation-ownership`
@@ -122,19 +123,19 @@ Adoption exemptions:
 
 ## Provenance and licensing debt
 
-- Total debt items: **50**
-- External actionable / terminal: **19 / 24**
+- Total debt items: **53**
+- External actionable / terminal: **19 / 27**
 - Legacy actionable / terminal: **0 / 2**
 - Oldest review date: **2026-10-05**
 - Oldest deterministic debt age (days): **54**
 
 Debt by blocker category:
 
-- `authoritative-source-identity`: **1**
+- `authoritative-source-identity`: **2**
 - `dataset-vs-repository-licence-scope`: **3**
-- `exact-snapshot-identity`: **3**
+- `exact-snapshot-identity`: **4**
 - `historical-export-route`: **1**
-- `redistribution-rights`: **37**
+- `redistribution-rights`: **38**
 
 ## Generated catalog freshness
 
