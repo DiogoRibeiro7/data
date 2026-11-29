@@ -1,0 +1,16 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: shi-2026-ssb-adhd-study-estimates
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 4f111147c1a208434f680a3823ac1633f47f4f59
+path: datasets/shi-2026-ssb-adhd-study-estimates/raw/effects.csv
+sha256: b16cc671cd7ce4aea12dbaa8b6357ba0d2f49862b3e6086d23bbd3a504dabf75
+consumer_commit: a5232c90133596f489721e8ee01880769c507482
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/a5232c90133596f489721e8ee01880769c507482/sugar-rush-evidence-audit/data_sources/shi-2026-ssb-adhd-study-estimates.json
+notes: The implemented sugar-rush evidence audit verifies all three canonical source
+  files against the pinned source contract (paths and SHA-256 values). The
+  observational reproduction and sensitivity workflow run 46248169875 passed.
+  The registered source is observational; the paired experiments are synthetic.
