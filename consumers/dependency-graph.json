@@ -62,6 +62,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "eurostat-government-spending-gdp-2026-11-28",
+          "path": "datasets/eurostat-government-spending-gdp-2026-11-28/raw/fiscal.json",
+          "registry_commit": "09351da319637ac0c5dc40793d707919949fbaf7",
+          "sha256": "79b09a14b89cf193b4d228e7d598a81389e041e3f8b3ff85a3efe56e3e16addb",
+          "status": "active"
+        },
+        {
           "dataset_id": "eurostat-material-use",
           "path": "datasets/eurostat-material-use/raw/env_ac_mfa.json",
           "registry_commit": "4b79d15530674d62c7fee0935509c88f0555e8f6",
@@ -159,6 +166,18 @@
           "path": "datasets/eurostat-food-vat-incidence/raw/hbs_str_t223.json",
           "registry_commit": "110589357b5ff12b0430d9e1953e6e205246ea59",
           "sha256": "1d11c464d4f090bc478d7f8cd20b83c56eb08eea5870bafd53f238f3e3f76356",
+          "status": "active"
+        }
+      ]
+    },
+    "eurostat-government-spending-gdp-2026-11-28": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/eurostat-government-spending-gdp-2026-11-28/raw/fiscal.json",
+          "registry_commit": "09351da319637ac0c5dc40793d707919949fbaf7",
+          "sha256": "79b09a14b89cf193b4d228e7d598a81389e041e3f8b3ff85a3efe56e3e16addb",
           "status": "active"
         }
       ]

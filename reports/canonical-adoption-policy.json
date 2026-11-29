@@ -14,10 +14,6 @@
     {
       "dataset_id": "shi-2026-ssb-adhd-study-estimates",
       "rationale": "Registration precedes the planned Medium-Blog/sugar-rush-evidence-audit consumer; remove when implemented consumer pins the merged registry revision and hashes."
-    },
-    {
-      "dataset_id": "eurostat-government-spending-gdp-2026-11-28",
-      "rationale": "Reviewed source promotion precedes the final pinned Medium-Blog government spending analysis (PR #794). Remove when the implemented consumer registers the merged registry revision, source paths and all hashes."
     }
   ]
 }

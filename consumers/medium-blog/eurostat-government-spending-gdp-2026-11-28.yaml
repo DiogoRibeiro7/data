@@ -1,0 +1,16 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: eurostat-government-spending-gdp-2026-11-28
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 09351da319637ac0c5dc40793d707919949fbaf7
+path: datasets/eurostat-government-spending-gdp-2026-11-28/raw/fiscal.json
+sha256: 79b09a14b89cf193b4d228e7d598a81389e041e3f8b3ff85a3efe56e3e16addb
+consumer_commit: e699c5341bc31eb6764057e800a851bcf5ed7fb0
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/e699c5341bc31eb6764057e800a851bcf5ed7fb0/data_sources/eurostat-government-spending-gdp-2026-11-28.json
+notes: The implemented consumer verifies all four exact-byte canonical files (paths,
+  sizes and SHA-256), including the acquisition manifest. Full-data reproducibility
+  workflow 46203609239 passed, producing 837 country-years, seven numerical/metadata
+  output files and four PNG figures.
