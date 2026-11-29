@@ -12,14 +12,14 @@ It makes no live network requests.
 
 ## External sources
 
-- External source records: **94**
-- Redistribution resolved / unresolved: **47 / 47**
-- Sources pinned to an immutable Git commit: **12**
+- External source records: **95**
+- Redistribution resolved / unresolved: **48 / 47**
+- Sources pinned to an immutable Git commit: **13**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **39**
-- Source usage references: **101**
+- Referenced consumer repositories: **40**
+- Source usage references: **102**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -41,6 +41,7 @@ External source usage annotations:
 - `medium-blog/model-swap-tails`
 - `medium-blog/oecd-health-austerity`
 - `medium-blog/oecd-health-spending-outcomes`
+- `medium-blog/pca-monitoring-pumps`
 - `medium-blog/portugal-debt-2035-probability`
 - `medium-blog/portugal-fiscal-reaction`
 - `medium-blog/portugal-fiscal-rules`

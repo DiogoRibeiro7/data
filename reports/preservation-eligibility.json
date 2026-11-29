@@ -662,6 +662,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "skab-skoltech-anomaly-benchmark-v0-9",
+      "metadata_path": "external/skab-skoltech-anomaly-benchmark-v0-9/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "sp-corelogic-case-shiller-datahub",
       "metadata_path": "external/sp-corelogic-case-shiller-datahub/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -777,8 +783,8 @@
     "canonical_byte_archive_eligible_count": 17,
     "canonical_dataset_count": 17,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 94,
-    "external_source_count": 94,
+    "external_metadata_only_count": 95,
+    "external_source_count": 95,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

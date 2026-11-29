@@ -113,15 +113,15 @@
     "uncovered_datasets_without_consumers": []
   },
   "external": {
-    "pinned_immutable_identity_sources": 12,
+    "pinned_immutable_identity_sources": 13,
     "redistribution": {
-      "resolved": 47,
+      "resolved": 48,
       "unresolved": 47
     },
-    "source_count": 94,
+    "source_count": 95,
     "source_usage": {
-      "consumer_count": 39,
-      "consumer_references": 101,
+      "consumer_count": 40,
+      "consumer_references": 102,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -143,6 +143,7 @@
         "medium-blog/model-swap-tails",
         "medium-blog/oecd-health-austerity",
         "medium-blog/oecd-health-spending-outcomes",
+        "medium-blog/pca-monitoring-pumps",
         "medium-blog/portugal-debt-2035-probability",
         "medium-blog/portugal-fiscal-reaction",
         "medium-blog/portugal-fiscal-rules",
