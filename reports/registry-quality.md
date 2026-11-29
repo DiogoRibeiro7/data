@@ -66,13 +66,13 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **3**
-- Active canonical relationships: **15**
+- Active canonical relationships: **16**
 - Deprecated relationships: **0**
-- Pinned contracts: **15 / 15**
+- Pinned contracts: **16 / 16**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **15**
-- Canonical datasets with zero active consumers: **2**
-- Canonical dataset adoption coverage: **88%**
+- Canonical datasets with >=1 active consumer: **16**
+- Canonical datasets with zero active consumers: **1**
+- Canonical dataset adoption coverage: **94%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -88,8 +88,8 @@ Active consumers:
 - Baseline canonical datasets: **2**
 - Current canonical datasets: **17**
 - Added since baseline: **15**
-- Added with active consumers: **13**
-- Added with exemptions: **2**
+- Added with active consumers: **14**
+- Added with exemptions: **1**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -112,7 +112,6 @@ Datasets added since baseline:
 
 Adoption exemptions:
 
-- `eurostat-government-spending-gdp-2026-11-28`: Reviewed source promotion precedes the final pinned Medium-Blog government spending analysis (PR #794). Remove when the implemented consumer registers the merged registry revision, source paths and all hashes.
 - `ine-portugal-new-lease-rents`: Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.
 
 ## Legacy quarantine
