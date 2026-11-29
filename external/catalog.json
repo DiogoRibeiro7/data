@@ -1390,6 +1390,27 @@
       }
     },
     {
+      "id": "sec-edgar-8k-form4-buyback-events",
+      "title": "SEC EDGAR 8-K filings (buyback authorizations) and Form 4 open-market insider sales, S&P 500 constituents, 2010-2026",
+      "publisher": "U.S. Securities and Exchange Commission (EDGAR)",
+      "source_url": "https://www.sec.gov/edgar/sec-api-documentation",
+      "license": {
+        "name": "SEC treats information on sec.gov as public and asks for citation of the SEC as the source; EDGAR fair-access policy of at most 10 requests per second and a descriptive User-Agent",
+        "url": "https://www.sec.gov/about/privacy-information"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/stock-buybacks-insider-sales"
+      ],
+      "path": "external/sec-edgar-8k-form4-buyback-events",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "reproducibility-pin"
+      }
+    },
+    {
       "id": "sef-rifa-foreign-residents-2017-2022",
       "title": "SEF RIFA original foreign-resident nationality and sex tables (2017–2022)",
       "publisher": "Serviço de Estrangeiros e Fronteiras (SEF); archived by AIMA/Observatório das Migrações",
