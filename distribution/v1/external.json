@@ -1425,6 +1425,22 @@
       "path": "external/shiller-sp-composite-monthly"
     },
     {
+      "id": "skab-skoltech-anomaly-benchmark-v0-9",
+      "title": "Skoltech Anomaly Benchmark (SKAB) v0.9: eight sensors of a pump-driven water-circulation testbed at 1 Hz, 35 runs with labelled anomalies",
+      "publisher": "Iurii D. Katser and Vyacheslav O. Kozitsin (Skoltech), distributed on GitHub and Kaggle",
+      "source_url": "https://github.com/waico/SKAB",
+      "license": {
+        "name": "GPL-3.0 (licence of the waico/SKAB repository, which contains the data)",
+        "url": "https://www.gnu.org/licenses/gpl-3.0.html"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/pca-monitoring-pumps"
+      ],
+      "path": "external/skab-skoltech-anomaly-benchmark-v0-9"
+    },
+    {
       "id": "sp-corelogic-case-shiller-datahub",
       "title": "S&P CoreLogic Case-Shiller home price indices, national and 20 metropolitan areas, monthly, Datahub mirror",
       "publisher": "S&P Dow Jones Indices and CoreLogic; mirrored by Datahub as datasets/house-prices-us",

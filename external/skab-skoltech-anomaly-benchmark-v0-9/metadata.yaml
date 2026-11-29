@@ -1,0 +1,38 @@
+schema_version: 1
+status: external-reference
+id: skab-skoltech-anomaly-benchmark-v0-9
+title: "Skoltech Anomaly Benchmark (SKAB) v0.9: eight sensors of a pump-driven water-circulation testbed at 1 Hz, 35 runs with labelled anomalies"
+publisher: "Iurii D. Katser and Vyacheslav O. Kozitsin (Skoltech), distributed on GitHub and Kaggle"
+source_url: "https://github.com/waico/SKAB"
+doi: "10.34740/KAGGLE/DSV/1693952"
+source_commit: "b2c0d46c2971dcbfe71e26087b6d231998bb91c2"
+source_path: "data/"
+license:
+  name: "GPL-3.0 (licence of the waico/SKAB repository, which contains the data)"
+  url: "https://www.gnu.org/licenses/gpl-3.0.html"
+redistribution: allowed
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: allowed
+  attribution_required: true
+  note: >-
+    35 semicolon-separated CSV files (4.3 MB): anomaly-free/anomaly-free.csv,
+    valve1/0-15, valve2/0-3 and other/1-14. Columns: datetime,
+    Accelerometer1RMS, Accelerometer2RMS, Current, Pressure, Temperature
+    (motor body), Thermocouple (fluid), Voltage, Volume Flow RateRMS, and in
+    the 34 runs with an anomaly the labels anomaly and changepoint. The runs
+    were recorded on 2020-02-08, 2020-03-01 and 2020-03-09 at three clearly
+    different flow levels (medians about 126, 77 and 32 L/min); the
+    documentation does not say how the operating point was set. Redistributed
+    copies carry the GPL-3.0 terms; nothing is mirrored here. Cite Katser and
+    Kozitsin (2020), doi:10.34740/KAGGLE/DSV/1693952. medium-blog/pca-monitoring-pumps
+    reads the files from raw.githubusercontent.com at the pinned commit and
+    checks each against a SHA-256 in its digests.txt.
+medium_blog:
+  folder: pca-monitoring-pumps
+  pin: "commit b2c0d46c2971dcbfe71e26087b6d231998bb91c2 of waico/SKAB, in pca-monitoring-pumps/fetch_data.py"
+  digests: "pca-monitoring-pumps/digests.txt (one SHA-256 per CSV file)"
+  sha256_anomaly_free: "7641a8742957100ef424dd97adfb3eeab27d4d180645fe2b3c49b7f7146ae9a6"
+consumers:
+  - medium-blog/pca-monitoring-pumps
