@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **15**
-- Canonical byte-archive eligible: **15**
+- Canonical datasets: **17**
+- Canonical byte-archive eligible: **17**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **91**
+- External sources (metadata-only): **97**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -21,6 +21,7 @@ the recorded upstream licence/terms.
 | `census-acs-housing-costs-msa` | eligible | allowed | U.S. Government work, public domain (17 U.S.C. 105) |
 | `eurostat-eu-convergence-education` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-food-vat-incidence` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
+| `eurostat-government-spending-gdp-2026-11-28` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-material-use` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-services-energy-time` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-services-relative-prices` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
@@ -28,6 +29,7 @@ the recorded upstream licence/terms.
 | `oecd-share-prices-bond-yields-cpi` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
 | `online-retail-ii` | eligible | allowed | CC BY 4.0 |
 | `ons-gross-median-weekly-pay` | eligible | allowed | Open Government Licence v3.0 |
+| `shi-2026-ssb-adhd-study-estimates` | eligible | allowed | CC BY 4.0 (article and attributed table transcription) |
 | `ucdp-ged-25-1` | eligible | allowed | CC BY 4.0 |
 | `unhcr-refugee-population-2024` | eligible | allowed | CC BY 4.0 |
 | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, including attribution and provider exceptions) |

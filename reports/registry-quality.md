@@ -5,21 +5,21 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **15**
-- Canonical files: **114**
-- Files with verified SHA-256: **114**
-- Canonical datasets with complete licence metadata: **15**
+- Canonical datasets: **17**
+- Canonical files: **121**
+- Files with verified SHA-256: **121**
+- Canonical datasets with complete licence metadata: **17**
 
 ## External sources
 
-- External source records: **91**
-- Redistribution resolved / unresolved: **47 / 44**
+- External source records: **97**
+- Redistribution resolved / unresolved: **47 / 50**
 - Sources pinned to an immutable Git commit: **14**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **39**
-- Source usage references: **99**
+- Referenced consumer repositories: **40**
+- Source usage references: **105**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -51,6 +51,7 @@ External source usage annotations:
 - `medium-blog/rent-or-buy-us`
 - `medium-blog/social-contract-break-dates`
 - `medium-blog/suffrage-public-health`
+- `medium-blog/sugar-rush-evidence-audit`
 - `medium-blog/uk-innovation-ownership`
 - `medium-statistical-dynamics`
 - `perishable-inventory-decision-lab`
@@ -69,8 +70,8 @@ External source usage annotations:
 - Pinned contracts: **14 / 14**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **14**
-- Canonical datasets with zero active consumers: **1**
-- Canonical dataset adoption coverage: **93%**
+- Canonical datasets with zero active consumers: **3**
+- Canonical dataset adoption coverage: **82%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -84,10 +85,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **15**
-- Added since baseline: **13**
+- Current canonical datasets: **17**
+- Added since baseline: **15**
 - Added with active consumers: **12**
-- Added with exemptions: **1**
+- Added with exemptions: **3**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -96,19 +97,23 @@ Datasets added since baseline:
 - `census-acs-housing-costs-msa`
 - `eurostat-eu-convergence-education`
 - `eurostat-food-vat-incidence`
+- `eurostat-government-spending-gdp-2026-11-28`
 - `eurostat-material-use`
 - `eurostat-services-energy-time`
 - `eurostat-services-relative-prices`
 - `ine-portugal-new-lease-rents`
 - `oecd-share-prices-bond-yields-cpi`
 - `ons-gross-median-weekly-pay`
+- `shi-2026-ssb-adhd-study-estimates`
 - `unhcr-refugee-population-2024`
 - `world-bank-cwon-2024-gdp-resilience-2026-11-26`
 - `world-bank-wdi-gdp-resilience-2026-11-26`
 
 Adoption exemptions:
 
+- `eurostat-government-spending-gdp-2026-11-28`: Reviewed source promotion precedes the final pinned Medium-Blog government spending analysis (PR #794). Remove when the implemented consumer registers the merged registry revision, source paths and all hashes.
 - `ine-portugal-new-lease-rents`: Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.
+- `shi-2026-ssb-adhd-study-estimates`: Registration precedes the planned Medium-Blog/sugar-rush-evidence-audit consumer; remove when implemented consumer pins the merged registry revision and hashes.
 
 ## Legacy quarantine
 
@@ -117,8 +122,8 @@ Adoption exemptions:
 
 ## Provenance and licensing debt
 
-- Total debt items: **47**
-- External actionable / terminal: **13 / 27**
+- Total debt items: **53**
+- External actionable / terminal: **19 / 27**
 - Legacy actionable / terminal: **0 / 2**
 - Oldest review date: **2026-10-05**
 - Oldest deterministic debt age (days): **54**
@@ -129,7 +134,7 @@ Debt by blocker category:
 - `dataset-vs-repository-licence-scope`: **3**
 - `exact-snapshot-identity`: **4**
 - `historical-export-route`: **1**
-- `redistribution-rights`: **32**
+- `redistribution-rights`: **38**
 
 ## Generated catalog freshness
 

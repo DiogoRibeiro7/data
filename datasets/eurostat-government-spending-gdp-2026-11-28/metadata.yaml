@@ -1,0 +1,58 @@
+schema_version: 1
+id: eurostat-government-spending-gdp-2026-11-28
+title: 'Eurostat: government expenditure, value added and GDP, EU27, 1995–2025'
+description: 11 fiscal series for S13 in percent of GDP, nominal GDP in EUR millions
+  and annual real GDP growth. Fixed EU27 membership, 1995–2025; 10,849 non-null of
+  10,881 cells. 32 missing cells; 58 provisional flags and 29 time-series break flags.
+domain:
+- economics
+- national-accounts
+- public-finance
+- economic-growth
+source:
+  publisher: Eurostat
+  url: https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table?lang=en
+  retrieved_at: '2026-11-28'
+  snapshot: gov_10a_main updated 2026-10-21; nama_10_gdp updated 2026-11-27; manifest
+    SHA-256 464eabbea0850dfa7d0114901286181fb64f94631cc6bb526b74725915979842
+license:
+  name: Eurostat statistical data reuse policy (attribution required)
+  url: https://ec.europa.eu/eurostat/help/copyright-notice
+  redistribution: allowed
+citation:
+  text: Eurostat, gov_10a_main (10.2908/GOV_10A_MAIN) and nama_10_gdp (10.2908/NAMA_10_GDP),
+    customised EU27 extracts, accessed 2026-11-28.
+  url: https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table?lang=en
+files:
+- path: raw/fiscal.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 79b09a14b89cf193b4d228e7d598a81389e041e3f8b3ff85a3efe56e3e16addb
+  notes: 'Exact Eurostat JSON-stat response; 110701 bytes; retrieved 2026-11-28T13:19:23.458479+00:00;
+    updated 2026-10-21T11:00:00+0200; URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?lang=EN&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&sinceTimePeriod=1995&untilTimePeriod=2025&freq=A&sector=S13&unit=PC_GDP&na_item=TE&na_item=B1G&na_item=P3&na_item=D62PAY&na_item=D632PAY&na_item=D1PAY&na_item=P2&na_item=P51G&na_item=D41PAY&na_item=TR&na_item=B9'
+- path: raw/growth.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 86872573b552ba3cdb4ea4b61b3032fdd31bc3ac78a7b6ded8edbeccb8b3c463
+  notes: 'Exact Eurostat JSON-stat response; 12642 bytes; retrieved 2026-11-28T13:19:24.348350+00:00;
+    updated 2026-11-27T23:00:00+0100; URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?lang=EN&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&sinceTimePeriod=1995&untilTimePeriod=2025&freq=A&unit=CLV_PCH_PRE&na_item=B1GQ'
+- path: raw/nominal_gdp.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 2b6fe8c0aa069974f13cf582c34755d4227397638123b4cc7fe8d597b3be9a16
+  notes: 'Exact Eurostat JSON-stat response; 16643 bytes; retrieved 2026-11-28T13:19:25.290608+00:00;
+    updated 2026-11-27T23:00:00+0100; URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?lang=EN&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&sinceTimePeriod=1995&untilTimePeriod=2025&freq=A&unit=CP_MEUR&na_item=B1GQ'
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 464eabbea0850dfa7d0114901286181fb64f94631cc6bb526b74725915979842
+  notes: Original acquisition manifest, not an observation response.
+lineage: []
