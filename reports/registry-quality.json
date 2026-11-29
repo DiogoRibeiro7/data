@@ -113,15 +113,15 @@
     "uncovered_datasets_without_consumers": []
   },
   "external": {
-    "pinned_immutable_identity_sources": 12,
+    "pinned_immutable_identity_sources": 14,
     "redistribution": {
       "resolved": 47,
-      "unresolved": 47
+      "unresolved": 50
     },
-    "source_count": 94,
+    "source_count": 97,
     "source_usage": {
-      "consumer_count": 39,
-      "consumer_references": 101,
+      "consumer_count": 40,
+      "consumer_references": 105,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -151,6 +151,7 @@
         "medium-blog/post-cutoff-forecasting",
         "medium-blog/ranking-extremes",
         "medium-blog/rent-or-buy-us",
+        "medium-blog/social-contract-break-dates",
         "medium-blog/suffrage-public-health",
         "medium-blog/sugar-rush-evidence-audit",
         "medium-blog/uk-innovation-ownership",
@@ -175,15 +176,15 @@
   },
   "provenance_debt": {
     "by_blocker_category": {
-      "authoritative-source-identity": 1,
+      "authoritative-source-identity": 2,
       "dataset-vs-repository-licence-scope": 3,
-      "exact-snapshot-identity": 3,
+      "exact-snapshot-identity": 4,
       "historical-export-route": 1,
-      "redistribution-rights": 37
+      "redistribution-rights": 38
     },
     "external": {
       "actionable": 19,
-      "terminal": 24
+      "terminal": 27
     },
     "legacy": {
       "actionable": 0,
@@ -191,7 +192,7 @@
     },
     "oldest_age_days": 54,
     "oldest_review_date": "2026-10-05",
-    "total_count": 50
+    "total_count": 53
   },
   "schema_version": 1,
   "snapshots": {
