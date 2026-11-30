@@ -157,6 +157,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "a5232c90133596f489721e8ee01880769c507482",
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "shi-2026-ssb-adhd-study-estimates",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/a5232c90133596f489721e8ee01880769c507482/sugar-rush-evidence-audit/data_sources/shi-2026-ssb-adhd-study-estimates.json",
+      "path": "datasets/shi-2026-ssb-adhd-study-estimates/raw/effects.csv",
+      "registry_commit": "4f111147c1a208434f680a3823ac1633f47f4f59",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "b16cc671cd7ce4aea12dbaa8b6357ba0d2f49862b3e6086d23bbd3a504dabf75",
+      "status": "active"
+    },
+    {
       "consumer_commit": "98d0b6059e423654be9d43f731c54095ca2d4f0f",
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",

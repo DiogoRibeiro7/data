@@ -104,6 +104,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "shi-2026-ssb-adhd-study-estimates",
+          "path": "datasets/shi-2026-ssb-adhd-study-estimates/raw/effects.csv",
+          "registry_commit": "4f111147c1a208434f680a3823ac1633f47f4f59",
+          "sha256": "b16cc671cd7ce4aea12dbaa8b6357ba0d2f49862b3e6086d23bbd3a504dabf75",
+          "status": "active"
+        },
+        {
           "dataset_id": "world-bank-cwon-2024-gdp-resilience-2026-11-26",
           "path": "datasets/world-bank-cwon-2024-gdp-resilience-2026-11-26/raw/NW.TOW.PC.page-1.json",
           "registry_commit": "ce3cc0995411c124534408e2086772275ee2c7c8",
@@ -250,6 +257,18 @@
           "path": "datasets/ons-gross-median-weekly-pay/raw/gross-median-weekly-pay.csv",
           "registry_commit": "886278edfd3948494378e4d4b1aead42f66b92d6",
           "sha256": "285a76982afdfd38e9366535b43bf3e68c878ada7b819d722d2ec188c38eff17",
+          "status": "active"
+        }
+      ]
+    },
+    "shi-2026-ssb-adhd-study-estimates": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/shi-2026-ssb-adhd-study-estimates/raw/effects.csv",
+          "registry_commit": "4f111147c1a208434f680a3823ac1633f47f4f59",
+          "sha256": "b16cc671cd7ce4aea12dbaa8b6357ba0d2f49862b3e6086d23bbd3a504dabf75",
           "status": "active"
         }
       ]
