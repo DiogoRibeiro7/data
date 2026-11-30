@@ -12,14 +12,14 @@ It makes no live network requests.
 
 ## External sources
 
-- External source records: **98**
-- Redistribution resolved / unresolved: **48 / 50**
+- External source records: **99**
+- Redistribution resolved / unresolved: **48 / 51**
 - Sources pinned to an immutable Git commit: **15**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **41**
-- Source usage references: **106**
+- Referenced consumer repositories: **42**
+- Source usage references: **108**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -34,6 +34,7 @@ External source usage annotations:
 - `medium-blog/curvature-prior`
 - `medium-blog/estado-novo-legacy`
 - `medium-blog/europe-industrial-regions`
+- `medium-blog/europe-pay-ratchet`
 - `medium-blog/growth-finite-world`
 - `medium-blog/letter-loops`
 - `medium-blog/lisbon-metro-ridership`
@@ -122,17 +123,17 @@ Adoption exemptions:
 
 ## Provenance and licensing debt
 
-- Total debt items: **53**
-- External actionable / terminal: **19 / 27**
+- Total debt items: **54**
+- External actionable / terminal: **19 / 28**
 - Legacy actionable / terminal: **0 / 2**
 - Oldest review date: **2026-10-05**
-- Oldest deterministic debt age (days): **54**
+- Oldest deterministic debt age (days): **56**
 
 Debt by blocker category:
 
 - `authoritative-source-identity`: **2**
 - `dataset-vs-repository-licence-scope`: **3**
-- `exact-snapshot-identity`: **4**
+- `exact-snapshot-identity`: **5**
 - `historical-export-route`: **1**
 - `redistribution-rights`: **38**
 
