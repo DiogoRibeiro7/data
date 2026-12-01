@@ -94,6 +94,31 @@
       "path": "datasets/eurostat-eu-convergence-education"
     },
     {
+      "id": "eurostat-europe-quality-of-life-2026-12-01",
+      "title": "Eurostat: income, prices, health, safety, climate, air, well-being, migration and tourism, EU 27, Norway, Switzerland and Iceland, 2005-2025",
+      "description": "Thirteen Eurostat API responses, kept byte for byte, that place each of 30 European countries on income and consumption per head, price levels, life expectancy and healthy life years, homicide and reported crime, heating and cooling degree days, premature deaths from fine particles, life satisfaction and trust, net migration, foreign tourist nights and the renewable share of energy. Used to compare Portugal with the rest of Europe beyond GDP per head. Snapshotted because Eurostat's API serves only the current vintage of each dataset.\n",
+      "domain": [
+        "economics",
+        "well-being",
+        "prices",
+        "health",
+        "climate",
+        "migration",
+        "eu"
+      ],
+      "snapshot": "Eurostat dissemination API, JSON-stat 2.0, thirteen queries retrieved 2026-12-01T13:56:48Z to 13:57:01Z; each file records its upstream update timestamp",
+      "source": {
+        "publisher": "Eurostat (European Commission)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-europe-quality-of-life-2026-12-01"
+    },
+    {
       "id": "eurostat-food-vat-incidence",
       "title": "Eurostat: household budgets, food shares and incomes by income fifth, for the incidence of VAT on food, EU 2010-2025",
       "description": "Seven Eurostat API responses, kept byte for byte, that show how the share of the household budget spent on food, drink and restaurants varies across income fifths in each member state, how much each fifth spends, what share of disposable income goes on food, where given incomes fall in each national income distribution, and how food prices moved since the last survey. Together they let a reader compute who gains, in euros and as a share of the budget, from a change in VAT on food. Snapshotted because Eurostat's API serves only the current vintage of each dataset.\n",
