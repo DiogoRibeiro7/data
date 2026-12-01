@@ -70,6 +70,27 @@
       "path": "datasets/ec-ameco-autumn-2026-2026-11-27"
     },
     {
+      "id": "ec-cohesion-absorption-2026-12-01",
+      "title": "European Commission cohesion open data: payments, selection and spending of the 2007-2013, 2014-2020 and 2021-2027 programmes",
+      "description": "Six exact CSV responses from the Commission's Cohesion Open Data Platform (Socrata), ordered so a repeated download is comparable. Annual EU payments by member state (2007-2013), programme allocations and closure payments (2007-2013), programme payments by year (2014-2020 and 2021-2027), and two grouped queries of planned, selected and spent amounts by member state and fund (2014-2020 by year, 2021-2027 by reporting cycle, intervention field rows only so amounts are not counted twice). Every member state, cross-border programmes included under their own codes. No transformation.",
+      "domain": [
+        "public-finance",
+        "economics",
+        "eu-funds"
+      ],
+      "snapshot": "views kk86-ceun, aqhg-azqx, gayr-92qh, pbbz-hmfu, 99js-gm52, 3git-md5z as served on 2026-12-01; manifest SHA-256 4f533a7cb2f01491f72071619b09f9dec7600990de3d40192912981fe5419728",
+      "source": {
+        "publisher": "European Commission, Directorate-General for Regional and Urban Policy (Cohesion Open Data Platform)",
+        "url": "https://cohesiondata.ec.europa.eu/"
+      },
+      "license": {
+        "name": "Commission reuse policy (Commission Decision 2011/833/EU)",
+        "url": "https://commission.europa.eu/legal-notice_en",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/ec-cohesion-absorption-2026-12-01"
+    },
+    {
       "id": "ecb-distributional-wealth-accounts-2026-12-01",
       "title": "ECB Distributional Wealth Accounts: household net wealth, assets and liabilities by wealth group, euro area and countries, 2009-Q1 to 2026-Q2",
       "description": "Household net wealth and its components (deposits, debt securities, equity and investment fund shares, pension and life insurance entitlements, housing, business wealth, loans for house purchase, other loans, total assets and liabilities) by wealth group (bottom 50%, deciles 6 to 10), shares of net wealth of the bottom 50%, top 10% and top 5%, and the Gini coefficient, for the euro area at fixed composition (EA20 code I9, EA21 code I10) and 21 reporting countries, quarterly from 2009-Q1. One exact SDMX-CSV response (observations only), 118,920 rows; no transformation.",
@@ -340,6 +361,26 @@
         "redistribution": "allowed"
       },
       "path": "datasets/eurostat-material-use"
+    },
+    {
+      "id": "eurostat-rrf-government-flows-2026-12-01",
+      "title": "Eurostat: Recovery and Resilience Facility in government accounts - funds received and expenditure financed (gov_rrf_fa, gov_rrf_use)",
+      "description": "Two exact JSON-stat responses from Eurostat on the Recovery and Resilience Facility as recorded in government finance statistics, every member state and the EU, 2020-2025. gov_rrf_fa gives funds received and the resulting financial positions, gov_rrf_use the government expenditure the funds financed, both split into grants and loans and expressed in million euro, % of GDP and % of each country's allocation. No transformation.",
+      "domain": [
+        "public-finance",
+        "eu-funds"
+      ],
+      "snapshot": "gov_rrf_fa and gov_rrf_use updated 2026-11-10; manifest SHA-256 73e2caa48672c85d255347af30c10f2e40107e00846275a7d13df707ec5936b6",
+      "source": {
+        "publisher": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_rrf_use/default/table?lang=en"
+      },
+      "license": {
+        "name": "Eurostat statistical data reuse policy (attribution required)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-rrf-government-flows-2026-12-01"
     },
     {
       "id": "eurostat-services-energy-time",
@@ -701,6 +742,27 @@
         "redistribution": "allowed"
       },
       "path": "datasets/world-bank-wdi-gdp-resilience-2026-11-26"
+    },
+    {
+      "id": "world-bank-wgi-2026-12-01",
+      "title": "World Bank Worldwide Governance Indicators: government effectiveness (estimate and standard error), regulatory quality, rule of law, control of corruption",
+      "description": "Five exact World Bank API responses from the Worldwide Governance Indicators (source 3), every country, territory and aggregate, 1996-2025 (biennial to 2002, annual after). Estimates are on a standard normal scale (about -2.5 to 2.5); the standard error of government effectiveness is kept to show measurement precision. No transformation.",
+      "domain": [
+        "governance",
+        "public-administration",
+        "economics"
+      ],
+      "snapshot": "WGI source last updated 2026-09-25; manifest SHA-256 1b302811f797eee644be2b46543254dfc38593690066549b1928ad6b3998668b",
+      "source": {
+        "publisher": "World Bank",
+        "url": "https://www.worldbank.org/en/publication/worldwide-governance-indicators"
+      },
+      "license": {
+        "name": "CC BY 4.0 (World Bank dataset terms, attribution required)",
+        "url": "https://datacatalog.worldbank.org/search/dataset/0038026/worldwide-governance-indicators",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/world-bank-wgi-2026-12-01"
     }
   ]
 }

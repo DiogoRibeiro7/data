@@ -1,0 +1,57 @@
+{
+  "files": [
+    {
+      "bytes": 1483413,
+      "path": "wgi_ge_est.json",
+      "retrieved_utc": "2026-12-01T23:25:14.668758+00:00",
+      "rows": 5832,
+      "series": "GOV_WGI_GE.EST",
+      "sha256": "d319ef9e019480f86909fcb6befa40ffb77046e2c69f43905c08421a360b58ef",
+      "source_last_updated": "2026-09-25",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_GE.EST?source=3&format=json&per_page=20000"
+    },
+    {
+      "bytes": 1468996,
+      "path": "wgi_ge_se.json",
+      "retrieved_utc": "2026-12-01T23:25:15.849274+00:00",
+      "rows": 5832,
+      "series": "GOV_WGI_GE.SE",
+      "sha256": "293cfc5750af669b9ecaa768d9fba30037436596113b13a949f54935073c6f59",
+      "source_last_updated": "2026-09-25",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_GE.SE?source=3&format=json&per_page=20000"
+    },
+    {
+      "bytes": 1448434,
+      "path": "wgi_rq_est.json",
+      "retrieved_utc": "2026-12-01T23:25:16.060753+00:00",
+      "rows": 5832,
+      "series": "GOV_WGI_RQ.EST",
+      "sha256": "929e2b1b6ce727aa950815f4c6dbcd6a59690407c9f8634b1ce780148e28c263",
+      "source_last_updated": "2026-09-25",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_RQ.EST?source=3&format=json&per_page=20000"
+    },
+    {
+      "bytes": 1408417,
+      "path": "wgi_rl_est.json",
+      "retrieved_utc": "2026-12-01T23:25:16.269079+00:00",
+      "rows": 5832,
+      "series": "GOV_WGI_RL.EST",
+      "sha256": "fc1541725fb019f4baf97c1993c6f66c3b109424d60be9df50af422bd49bef5b",
+      "source_last_updated": "2026-09-25",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_RL.EST?source=3&format=json&per_page=20000"
+    },
+    {
+      "bytes": 1466324,
+      "path": "wgi_cc_est.json",
+      "retrieved_utc": "2026-12-01T23:25:16.505608+00:00",
+      "rows": 5832,
+      "series": "GOV_WGI_CC.EST",
+      "sha256": "785d459f0175ef395b6722c55bd332bf0e3db8638d49c8ec190b4244778d2e85",
+      "source_last_updated": "2026-09-25",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_CC.EST?source=3&format=json&per_page=20000"
+    }
+  ],
+  "reuse_policy": "https://datacatalog.worldbank.org/search/dataset/0038026/worldwide-governance-indicators",
+  "source": "World Bank, Worldwide Governance Indicators",
+  "status": "candidate-not-canonical"
+}
