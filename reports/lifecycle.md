@@ -8,8 +8,8 @@ and the committed consumer catalog. Do not edit it by hand.
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **24**
-- Current consumer relationships: **24**
+- Active consumer relationships: **28**
+- Current consumer relationships: **28**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -31,8 +31,8 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-government-ppp-off-balance-2026-12-01` | active | -- | eurostat-government-ppp-off-balance-2026-12-01 | 1 | 0 |
 | `eurostat-government-spending-gdp-2026-11-28` | active | -- | eurostat-government-spending-gdp-2026-11-28 | 1 | 0 |
 | `eurostat-material-use` | active | -- | eurostat-material-use | 1 | 0 |
-| `eurostat-services-energy-time` | active | -- | eurostat-services-energy-time | 1 | 0 |
-| `eurostat-services-relative-prices` | active | -- | eurostat-services-relative-prices | 1 | 0 |
+| `eurostat-services-energy-time` | active | -- | eurostat-services-energy-time | 2 | 0 |
+| `eurostat-services-relative-prices` | active | -- | eurostat-services-relative-prices | 2 | 0 |
 | `ine-portugal-municipal-population-2023` | active | -- | ine-portugal-municipal-population-2023 | 1 | 0 |
 | `ine-portugal-new-lease-rents` | active | -- | ine-portugal-new-lease-rents | 0 | 0 |
 | `oecd-share-prices-bond-yields-cpi` | active | -- | oecd-share-prices-bond-yields-cpi | 1 | 0 |
@@ -44,8 +44,8 @@ and the committed consumer catalog. Do not edit it by hand.
 | `structural-break-ar1-benchmark-2026` | active | -- | structural-break-ar1-benchmark-2026 | 1 | 0 |
 | `ucdp-ged-25-1` | active | -- | ucdp-ged-25-1 | 1 | 0 |
 | `unhcr-refugee-population-2024` | active | -- | unhcr-refugee-population-2024 | 1 | 0 |
-| `world-bank-cwon-2024-gdp-resilience-2026-11-26` | active | -- | world-bank-cwon-2024-gdp-resilience-2026-11-26 | 1 | 0 |
-| `world-bank-wdi-gdp-resilience-2026-11-26` | active | -- | world-bank-wdi-gdp-resilience-2026-11-26 | 1 | 0 |
+| `world-bank-cwon-2024-gdp-resilience-2026-11-26` | active | -- | world-bank-cwon-2024-gdp-resilience-2026-11-26 | 2 | 0 |
+| `world-bank-wdi-gdp-resilience-2026-11-26` | active | -- | world-bank-wdi-gdp-resilience-2026-11-26 | 2 | 0 |
 
 ## Replacement chains
 
@@ -56,6 +56,10 @@ and the committed consumer catalog. Do not edit it by hand.
 | Consumer | Dataset | State | Preferred dataset | Rationale |
 | --- | --- | --- | --- | --- |
 | `city-wage-cost-global` | `ons-gross-median-weekly-pay` | current | `ons-gross-median-weekly-pay` | -- |
+| `data-platform-lab` | `eurostat-services-energy-time` | current | `eurostat-services-energy-time` | -- |
+| `data-platform-lab` | `eurostat-services-relative-prices` | current | `eurostat-services-relative-prices` | -- |
+| `data-platform-lab` | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | current | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | -- |
+| `data-platform-lab` | `world-bank-wdi-gdp-resilience-2026-11-26` | current | `world-bank-wdi-gdp-resilience-2026-11-26` | -- |
 | `displacement-risk-lab-dynamodb` | `ucdp-ged-25-1` | current | `ucdp-ged-25-1` | -- |
 | `displacement-risk-lab-dynamodb` | `unhcr-refugee-population-2024` | current | `unhcr-refugee-population-2024` | -- |
 | `medium-blog` | `bls-cpi-rent-us-metros` | current | `bls-cpi-rent-us-metros` | -- |

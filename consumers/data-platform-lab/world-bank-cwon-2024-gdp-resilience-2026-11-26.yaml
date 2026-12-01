@@ -1,0 +1,20 @@
+schema_version: 1
+status: active
+consumer_id: data-platform-lab
+consumer_repository: DiogoRibeiro7/data-platform-lab
+dataset_id: world-bank-cwon-2024-gdp-resilience-2026-11-26
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: ce3cc0995411c124534408e2086772275ee2c7c8
+path: datasets/world-bank-cwon-2024-gdp-resilience-2026-11-26/raw/NW.TOW.PC.page-1.json
+sha256: f27d55c56eb7a9e01b5a7d0292248d1fc4935a93848a8da5375b925e9886b7aa
+consumer_commit: c534f10b55d88ea42ce1f318d35c21f3de6d2950
+evidence_url: https://github.com/DiogoRibeiro7/data-platform-lab/blob/c534f10b55d88ea42ce1f318d35c21f3de6d2950/configs/gdp-resilience-sources.json
+notes: The immutable platform inventory pins all 16 canonical objects; Bronze ingestion
+  and verified replay consume every object. Silver materializes cwon_observations;
+  the Gold publisher and research reader consume the curated results. End-to-end workflow
+  https://github.com/DiogoRibeiro7/data-platform-lab/actions/runs/46665681135 passed
+  using disposable local storage and PostgreSQL, including Python and R research clients.
+  The single canonical path in this record is representative; the linked complete
+  inventory is authoritative. Hosted R2 and Neon execution is not attested by this
+  record.

@@ -9,6 +9,38 @@
       "status": "current"
     },
     {
+      "consumer_id": "data-platform-lab",
+      "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+      "dataset_id": "eurostat-services-energy-time",
+      "preferred_dataset_id": "eurostat-services-energy-time",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "data-platform-lab",
+      "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+      "dataset_id": "eurostat-services-relative-prices",
+      "preferred_dataset_id": "eurostat-services-relative-prices",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "data-platform-lab",
+      "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+      "dataset_id": "world-bank-cwon-2024-gdp-resilience-2026-11-26",
+      "preferred_dataset_id": "world-bank-cwon-2024-gdp-resilience-2026-11-26",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "data-platform-lab",
+      "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+      "dataset_id": "world-bank-wdi-gdp-resilience-2026-11-26",
+      "preferred_dataset_id": "world-bank-wdi-gdp-resilience-2026-11-26",
+      "rationale": null,
+      "status": "current"
+    },
+    {
       "consumer_id": "displacement-risk-lab-dynamodb",
       "consumer_repository": "DiogoRibeiro7/displacement-risk-lab-dynamodb",
       "dataset_id": "ucdp-ged-25-1",
@@ -345,7 +377,7 @@
       "title": "Eurostat: EU material use, material footprint, circularity and waste treatment, with GDP, construction and population, 2000-2025"
     },
     {
-      "active_consumer_count": 1,
+      "active_consumer_count": 2,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -360,7 +392,7 @@
       "title": "Eurostat: value added, hours worked, final energy, time use, consumption and prices for EU services, 1995-2025"
     },
     {
-      "active_consumer_count": 1,
+      "active_consumer_count": 2,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -540,7 +572,7 @@
       "title": "UNHCR Refugee Population Statistics — Global Trends 2024"
     },
     {
-      "active_consumer_count": 1,
+      "active_consumer_count": 2,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -555,7 +587,7 @@
       "title": "World Bank CWON 2024: real wealth per capita and components, 33 requested countries, 1995–2020"
     },
     {
-      "active_consumer_count": 1,
+      "active_consumer_count": 2,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -573,10 +605,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 24,
+    "active_consumer_relationship_count": 28,
     "active_count": 25,
     "canonical_dataset_count": 25,
-    "current_consumer_relationship_count": 24,
+    "current_consumer_relationship_count": 28,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,

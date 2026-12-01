@@ -66,10 +66,10 @@ External source usage annotations:
 
 ## Canonical consumer adoption
 
-- Active consumer repositories: **3**
-- Active canonical relationships: **24**
+- Active consumer repositories: **4**
+- Active canonical relationships: **28**
 - Deprecated relationships: **0**
-- Pinned contracts: **24 / 24**
+- Pinned contracts: **28 / 28**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **24**
 - Canonical datasets with zero active consumers: **1**
@@ -80,6 +80,7 @@ External source usage annotations:
 Active consumers:
 
 - `city-wage-cost-global`
+- `data-platform-lab`
 - `displacement-risk-lab-dynamodb`
 - `medium-blog`
 

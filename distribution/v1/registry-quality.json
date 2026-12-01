@@ -76,15 +76,17 @@
     "active_consumer_repositories": [
       "DiogoRibeiro7/Medium-Blog",
       "DiogoRibeiro7/city-wage-cost-global",
+      "DiogoRibeiro7/data-platform-lab",
       "DiogoRibeiro7/displacement-risk-lab-dynamodb"
     ],
-    "active_consumer_repository_count": 3,
+    "active_consumer_repository_count": 4,
     "active_consumers": [
       "city-wage-cost-global",
+      "data-platform-lab",
       "displacement-risk-lab-dynamodb",
       "medium-blog"
     ],
-    "active_relationship_count": 24,
+    "active_relationship_count": 28,
     "canonical_dataset_adoption_coverage": 0.96,
     "canonical_datasets_with_consumers": 24,
     "canonical_datasets_without_consumers": 1,
@@ -128,7 +130,7 @@
     "migration_planned_count": 0,
     "migration_required_count": 0,
     "migration_retained_count": 0,
-    "pinned_contract_count": 24,
+    "pinned_contract_count": 28,
     "pinned_contract_coverage": 1.0,
     "uncovered_datasets_without_consumers": []
   },
