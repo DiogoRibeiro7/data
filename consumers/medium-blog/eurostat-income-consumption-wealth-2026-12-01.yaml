@@ -1,0 +1,14 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: eurostat-income-consumption-wealth-2026-12-01
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 9ab77217ba0778ba82bbb1f2b50f490535a1b645
+path: datasets/eurostat-income-consumption-wealth-2026-12-01/raw/icw_sr_10.json
+sha256: d10c86e514cc2b90ef3012cbc443fdf6a3538b2db7c0890bdef8a4112b4bee26
+consumer_commit: 2da20af5ffe63792ff08b91f713f221f74f7860f
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/2da20af5ffe63792ff08b91f713f221f74f7860f/data_sources/eurostat-income-consumption-wealth-2026-12-01.json
+notes: Consumer folder wealth-debt-demand verifies every file of the dataset by path, size and SHA-256
+  (fetch.py) and rebuilds its tables on each run; reference output wealth-debt-demand/output.txt.

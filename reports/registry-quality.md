@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **27**
-- Canonical files: **170**
-- Files with verified SHA-256: **170**
-- Canonical datasets with complete licence metadata: **27**
+- Canonical datasets: **30**
+- Canonical files: **179**
+- Files with verified SHA-256: **179**
+- Canonical datasets with complete licence metadata: **30**
 
 ## External sources
 
@@ -65,13 +65,13 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **3**
-- Active canonical relationships: **26**
+- Active canonical relationships: **29**
 - Deprecated relationships: **0**
-- Pinned contracts: **26 / 26**
+- Pinned contracts: **29 / 29**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **26**
+- Canonical datasets with >=1 active consumer: **29**
 - Canonical datasets with zero active consumers: **1**
-- Canonical dataset adoption coverage: **96%**
+- Canonical dataset adoption coverage: **97%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -85,9 +85,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **27**
-- Added since baseline: **25**
-- Added with active consumers: **24**
+- Current canonical datasets: **30**
+- Added since baseline: **28**
+- Added with active consumers: **27**
 - Added with exemptions: **1**
 - Uncovered canonical datasets: **0**
 
@@ -96,6 +96,7 @@ Datasets added since baseline:
 - `bls-cpi-rent-us-metros`
 - `census-acs-housing-costs-msa`
 - `ec-ameco-autumn-2026-2026-11-27`
+- `ecb-distributional-wealth-accounts-2026-12-01`
 - `european-football-club-control-2026-27`
 - `eurostat-eu-convergence-education`
 - `eurostat-europe-quality-of-life-2026-12-01`
@@ -104,11 +105,13 @@ Datasets added since baseline:
 - `eurostat-government-ppp-off-balance-2026-12-01`
 - `eurostat-government-spending-gdp-2026-11-28`
 - `eurostat-government-subsector-accounts-2026-12-01`
+- `eurostat-income-consumption-wealth-2026-12-01`
 - `eurostat-material-use`
 - `eurostat-services-energy-time`
 - `eurostat-services-relative-prices`
 - `ine-portugal-municipal-population-2023`
 - `ine-portugal-new-lease-rents`
+- `oecd-household-distribution-sector-debt-2026-12-01`
 - `oecd-share-prices-bond-yields-cpi`
 - `ons-gross-median-weekly-pay`
 - `portal-base-contracts-extract-2026-11-29`
