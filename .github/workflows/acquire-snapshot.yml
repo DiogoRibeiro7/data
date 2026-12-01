@@ -66,9 +66,7 @@ jobs:
             if python scripts/acquire_contract_snapshot.py "$request" | tee -a "$GITHUB_STEP_SUMMARY"; then
               done_any=true
             else
-              rm -rf "datasets/$id"
-              grep -vxF "datasets/$id/raw/** -text" .gitattributes > .gitattributes.tmp || true
-              mv .gitattributes.tmp .gitattributes
+              python scripts/acquire_contract_snapshot.py "$request" --undo
               failed="$failed $request"
               echo "::error::$request failed"
             fi

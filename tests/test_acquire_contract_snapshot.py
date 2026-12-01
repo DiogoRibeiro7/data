@@ -8,12 +8,18 @@ from pathlib import Path
 
 import yaml
 
-from scripts.acquire_contract_snapshot import acquire, stored_name
+from scripts.acquire_contract_snapshot import acquire, stored_name, undo
 
 FILES = {"https://host/a.zip": b"zip-bytes", "https://host/b.csv": b"x,y\n1,2\n"}
+OTHER = {"dataset_id": "other-dataset", "rationale": "Kept."}
 
 
 def setup(root: Path, redistribution: str = "allowed") -> dict:
+    (root / "reports").mkdir()
+    (root / "reports" / "canonical-adoption-policy.json").write_text(
+        json.dumps({"baseline": {"snapshot": "s", "dataset_ids": ["x"]}, "exemptions": [OTHER]}, indent=2) + "\n"
+    )
+    (root / ".gitattributes").write_text("*.csv text eol=lf\n")
     record = root / "external" / "demo-source"
     record.mkdir(parents=True)
     record.joinpath("metadata.yaml").write_text(
@@ -65,6 +71,20 @@ class TestAcquireSnapshot(unittest.TestCase):
             self.assertEqual([f["path"] for f in meta["files"]], ["raw/sale/a.zip", "raw/b.csv"])
             self.assertEqual(meta["license"]["redistribution"], "allowed")
             self.assertIn("datasets/demo-source-2026-12-02/raw/** -text", (root / ".gitattributes").read_text())
+            exemptions = json.loads((root / "reports" / "canonical-adoption-policy.json").read_text())["exemptions"]
+            self.assertEqual([x["dataset_id"] for x in exemptions], ["other-dataset", "demo-source-2026-12-02"])
+            self.assertIn("medium-blog/demo", exemptions[1]["rationale"])
+
+    def test_undo_removes_folder_attribute_and_exemption_only(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            s = setup(root)
+            acquire(s["request"], root=root, fetch=fetcher(s["contract"], FILES), today="2026-12-02")
+            undo("demo-source-2026-12-02", root=root)
+            self.assertFalse((root / "datasets" / "demo-source-2026-12-02").exists())
+            self.assertEqual((root / ".gitattributes").read_text(), "*.csv text eol=lf\n")
+            policy = json.loads((root / "reports" / "canonical-adoption-policy.json").read_text())
+            self.assertEqual(policy["exemptions"], [OTHER])
 
     def test_revised_file_stops_without_writing(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

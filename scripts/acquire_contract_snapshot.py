@@ -17,9 +17,12 @@ lists every file with its URL and SHA-256:
 Every file is downloaded and checked against the contract. If any file differs and
 ``allow_revised`` is false, nothing is written and the script stops, listing what changed. Otherwise
 the files go to ``datasets/<dataset_id>/raw/`` with a schema-valid ``metadata.yaml`` and a README,
-and ``.gitattributes`` gets a ``-text`` line so the bytes stay exact.
+``.gitattributes`` gets a ``-text`` line so the bytes stay exact, and
+``reports/canonical-adoption-policy.json`` gets a temporary adoption exemption until the consumer
+that switches to the snapshot is recorded in ``consumers/``.
 
     python scripts/acquire_contract_snapshot.py acquisitions/<dataset_id>.json
+    python scripts/acquire_contract_snapshot.py acquisitions/<dataset_id>.json --undo
 """
 
 from __future__ import annotations
@@ -28,6 +31,7 @@ import argparse
 import datetime as dt
 import hashlib
 import json
+import shutil
 import sys
 import time
 import urllib.request
@@ -162,14 +166,57 @@ def acquire(request: dict, root: Path = ROOT, fetch: Callable[[str], bytes] = do
     text = attributes.read_text(encoding="utf-8") if attributes.exists() else ""
     if line not in text.splitlines():
         attributes.write_text(text.rstrip("\n") + "\n" + line + "\n", encoding="utf-8")
+    users = ", ".join(record.get("consumers", [])) or "its consumer"
+    _set_exemption(
+        root,
+        dataset_id,
+        f"Acquired on {today} from the files listed in {request['contract_url']}. {users} switches to these "
+        "files in a following commit. Remove this exemption when consumers/ records that consumer commit, "
+        "the merged registry commit and the SHA-256 of the files it reads.",
+    )
     return {"dataset_id": dataset_id, "files": len(files), "revised": revised}
+
+
+def _set_exemption(root: Path, dataset_id: str, rationale: str | None) -> None:
+    """Add (or, with rationale None, remove) the temporary canonical-adoption exemption.
+
+    A new canonical dataset needs an active consumer, but the consumer can only point at the snapshot
+    once it is committed, so the acquisition records the gap in the adoption policy, as the other
+    promotion scripts do.
+    """
+    path = root / "reports" / "canonical-adoption-policy.json"
+    if not path.exists():
+        return
+    policy = json.loads(path.read_text(encoding="utf-8"))
+    kept = [item for item in policy["exemptions"] if item["dataset_id"] != dataset_id]
+    if rationale is not None:
+        kept.append({"dataset_id": dataset_id, "rationale": rationale})
+    policy["exemptions"] = kept
+    path.write_text(json.dumps(policy, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def undo(dataset_id: str, root: Path = ROOT) -> None:
+    """Remove everything a failed acquisition may have written for one dataset."""
+    target = root / "datasets" / dataset_id
+    if target.exists():
+        shutil.rmtree(target)
+    attributes = root / ".gitattributes"
+    if attributes.exists():
+        line = f"datasets/{dataset_id}/raw/** -text"
+        kept = [x for x in attributes.read_text(encoding="utf-8").splitlines() if x != line]
+        attributes.write_text("\n".join(kept) + "\n", encoding="utf-8")
+    _set_exemption(root, dataset_id, None)
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("request", type=Path)
+    parser.add_argument("--undo", action="store_true", help="remove what a failed run wrote for this request")
     args = parser.parse_args()
     request = json.loads(args.request.read_text(encoding="utf-8"))
+    if args.undo:
+        undo(request["dataset_id"])
+        return
     result = acquire(request)
     print(json.dumps(result, indent=1))
     sys.exit(0)
