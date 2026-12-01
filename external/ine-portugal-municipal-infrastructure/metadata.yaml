@@ -13,7 +13,7 @@ usage:
   storage: consumer-downloads-and-verifies
   redistribution: allowed
   attribution_required: true
-  note: 'Medium-Blog/portugal-infrastructure-saturation downloads 46 INE API responses (indicators 0008273, 0009550, 0009552,
+  note: 'Since 2026-12-01 the consumers read the exact responses stored as the canonical dataset ine-portugal-municipal-infrastructure-2026-12-01; this record keeps the history of the live-API pins. Medium-Blog/portugal-infrastructure-saturation downloads 46 INE API responses (indicators 0008273, 0009550, 0009552,
     0009555, 0011613, 0011631, 0011655, 0011794, 0011795, 0012255, 0012340, 0012450, 0012488, 0012507, 0012534, 0012538, 0012614,
     0012615, 0012616, 0012741, 0012885, 0012892, 0012893, 0012918, 0014622, 0014624, 0014630, 0014698) for the 308 municipalities
     and rebuilds a municipal panel at each run. INE stamps every response with its extraction time (DataExtracao), so the
@@ -22,10 +22,6 @@ usage:
     --accept-revision. Retrieved 23 November 2026. No bytes are stored in Medium-Blog or in this registry. Medium-Blog/centres-users-residents
     re-downloads 18 of these responses and checks them against the same content hashes. Medium-Blog/lisbon-metro-ridership re-downloads
     two of them (pop_est_2024 and pop_est_2025) against the same content hashes.'
-consumers:
-- medium-blog/portugal-infrastructure-saturation
-- medium-blog/centres-users-residents
-- medium-blog/lisbon-metro-ridership
 medium_blog:
   folder: portugal-infrastructure-saturation
   fetch: portugal-infrastructure-saturation/fetch.py

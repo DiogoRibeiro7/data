@@ -1,5 +1,7 @@
 # INE Portugal municipal population, housing, schools, transport and hospital indicators
 
+**Since 1 December 2026 the consumers read the stored snapshot [`datasets/ine-portugal-municipal-infrastructure-2026-12-01`](../../datasets/ine-portugal-municipal-infrastructure-2026-12-01/), not the live API.** This record keeps the history of the live-API pins.
+
 Statistics Portugal (INE) publishes, through its [public API](https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_api_v2&xlang=pt), municipal series on resident population, the 2021 census (dwellings, households, crowding, commuting), local housing prices and rents, declared income, births and deaths, school enrolment rates and hospitals. This record pins the 46 responses that one consumer uses to compare population growth with the capacity of housing, schools, transport and hospitals in the 308 municipalities.
 
 ## Consumer contract

@@ -1,0 +1,29 @@
+schema_version: 1
+id: eurostat-regional-employment-pt-2026-12-01
+title: Eurostat employed persons aged 15-74 by NUTS 2 region, Portugal, Grande Lisboa and Península de
+  Setúbal (snapshot 2026-12-01)
+description: Exact API responses behind the external reference eurostat-regional-employment-pt, as downloaded
+  on 2026-12-01 by the Medium-Blog folder(s) that use them, stored so that consumers read immutable bytes
+  instead of the live API. 1 JSON files.
+domain:
+- economics
+- labour-market
+- regional-statistics
+source:
+  publisher: Eurostat (European Commission)
+  url: https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfe2emp/default/table
+  retrieved_at: '2026-12-01'
+  snapshot: 1 API responses retrieved 2026-12-01; queries and provider timestamps per file below
+license:
+  name: Eurostat free re-use policy (Commission Decision 2011/833/EU)
+  url: https://ec.europa.eu/eurostat/help/copyright-notice
+  redistribution: allowed
+files:
+- path: raw/employment_nuts2.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: e276499211acb7d0f790d4fd5084bbf3f0ed03f568dffbd3672c835eed1d4fd8
+  notes: 'Exact API response, 3746 bytes; Eurostat updated 2026-10-30T23:00:00+0100. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfst_r_lfe2emp?format=JSON&lang=EN&geo=PT&geo=PT1A&geo=PT1B&sex=T&age=Y15-74&sinceTimePeriod=2019'
+lineage: []

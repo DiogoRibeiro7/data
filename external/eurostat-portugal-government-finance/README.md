@@ -1,5 +1,7 @@
 # Eurostat Portugal general government finance, GDP and bond yields
 
+**Since 1 December 2026 the consumers read the stored snapshot [`datasets/eurostat-portugal-government-finance-2026-12-01`](../../datasets/eurostat-portugal-government-finance-2026-12-01/), not the live API.** This record keeps the history of the live-API pins.
+
 Eurostat publishes, through its [statistics API](https://ec.europa.eu/eurostat/data/database), the excessive deficit procedure (EDP) series for Portuguese general government (debt, net lending, interest payable), national-accounts GDP, and the long-term interest rate used for the Maastricht convergence criterion.
 
 ## Consumer contract

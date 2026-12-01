@@ -1,5 +1,7 @@
 # INE Portugal municipal in-commuting, employees by place of work, tourist beds and dwellings completed
 
+**Since 1 December 2026 the consumers read the stored snapshot [`datasets/ine-portugal-centre-users-homes-2026-12-01`](../../datasets/ine-portugal-centre-users-homes-2026-12-01/), not the live API.** This record keeps the history of the live-API pins.
+
 Statistics Portugal (INE) publishes, through its [public API](https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_api_v2&xlang=pt), municipal series that count the people who use a municipality without living in it, and the dwellings added to it. This record pins the nine responses that one consumer uses to compare the users and the residents of Lisbon, Porto and the rest of their metro areas.
 
 ## Consumer contract

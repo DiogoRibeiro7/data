@@ -13,12 +13,10 @@ usage:
   storage: consumer-downloads-and-verifies
   redistribution: allowed
   attribution_required: true
-  note: 'Medium-Blog/lisbon-metro-ridership downloads one response of the Eurostat dissemination API: lfst_r_lfe2emp (employed persons, 15-74,
+  note: 'Since 2026-12-01 the consumers read the exact responses stored as the canonical dataset eurostat-regional-employment-pt-2026-12-01; this record keeps the history of the live-API pins. Medium-Blog/lisbon-metro-ridership downloads one response of the Eurostat dissemination API: lfst_r_lfe2emp (employed persons, 15-74,
     both sexes, thousands) for PT, PT1A Grande Lisboa and PT1B Península de Setúbal from 2019, regions of the 2024 NUTS. Eurostat serves identical
     bytes for identical data, so the pin is the SHA-256 of the response. A mismatch means Eurostat updated the data; the consumer then stops unless
     run with --accept-revision. Retrieved 26 November 2026. No bytes are stored in Medium-Blog or in this registry.'
-consumers:
-- medium-blog/lisbon-metro-ridership
 medium_blog:
   folder: lisbon-metro-ridership
   fetch: lisbon-metro-ridership/fetch.py

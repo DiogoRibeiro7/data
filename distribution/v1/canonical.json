@@ -363,6 +363,47 @@
       "path": "datasets/eurostat-material-use"
     },
     {
+      "id": "eurostat-portugal-government-finance-2026-12-01",
+      "title": "Eurostat Portugal general government debt, deficit, interest, GDP and bond yields (snapshot 2026-12-01)",
+      "description": "Exact API responses behind the external reference eurostat-portugal-government-finance, as downloaded on 2026-12-01 by the Medium-Blog folder(s) that use them, stored so that consumers read immutable bytes instead of the live API. 4 JSON files.",
+      "domain": [
+        "economics",
+        "public-finance"
+      ],
+      "snapshot": "4 API responses retrieved 2026-12-01; queries and provider timestamps per file below",
+      "source": {
+        "publisher": "Eurostat (European Commission)",
+        "url": "https://ec.europa.eu/eurostat/data/database"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-portugal-government-finance-2026-12-01"
+    },
+    {
+      "id": "eurostat-regional-employment-pt-2026-12-01",
+      "title": "Eurostat employed persons aged 15-74 by NUTS 2 region, Portugal, Grande Lisboa and Península de Setúbal (snapshot 2026-12-01)",
+      "description": "Exact API responses behind the external reference eurostat-regional-employment-pt, as downloaded on 2026-12-01 by the Medium-Blog folder(s) that use them, stored so that consumers read immutable bytes instead of the live API. 1 JSON files.",
+      "domain": [
+        "economics",
+        "labour-market",
+        "regional-statistics"
+      ],
+      "snapshot": "1 API responses retrieved 2026-12-01; queries and provider timestamps per file below",
+      "source": {
+        "publisher": "Eurostat (European Commission)",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfe2emp/default/table"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-regional-employment-pt-2026-12-01"
+    },
+    {
       "id": "eurostat-rrf-government-flows-2026-12-01",
       "title": "Eurostat: Recovery and Resilience Facility in government accounts - funds received and expenditure financed (gov_rrf_fa, gov_rrf_use)",
       "description": "Two exact JSON-stat responses from Eurostat on the Recovery and Resilience Facility as recorded in government finance statistics, every member state and the EU, 2020-2025. gov_rrf_fa gives funds received and the resulting financial positions, gov_rrf_use the government expenditure the funds financed, both split into grants and loans and expressed in million euro, % of GDP and % of each country's allocation. No transformation.",
@@ -430,6 +471,90 @@
         "redistribution": "allowed"
       },
       "path": "datasets/eurostat-services-relative-prices"
+    },
+    {
+      "id": "eurostat-urban-audit-cities-fuas-2026-12-01",
+      "title": "Eurostat city statistics (Urban Audit) for cities and functional urban areas, with national-accounts employment (snapshot 2026-12-01)",
+      "description": "Exact API responses behind the external reference eurostat-urban-audit-cities-fuas, as downloaded on 2026-12-01 by the Medium-Blog folder(s) that use them, stored so that consumers read immutable bytes instead of the live API. 7 JSON files.",
+      "domain": [
+        "urban-statistics",
+        "demography",
+        "labour-market"
+      ],
+      "snapshot": "7 API responses retrieved 2026-12-01; queries and provider timestamps per file below",
+      "source": {
+        "publisher": "Eurostat (European Commission)",
+        "url": "https://ec.europa.eu/eurostat/web/cities/database"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-urban-audit-cities-fuas-2026-12-01"
+    },
+    {
+      "id": "ine-portugal-centre-users-homes-2026-12-01",
+      "title": "INE Portugal municipal in-commuting, employees by place of work, tourist beds and dwellings completed (snapshot 2026-12-01)",
+      "description": "Exact API responses behind the external reference ine-portugal-centre-users-homes, as downloaded on 2026-12-01 by the Medium-Blog folder(s) that use them, stored so that consumers read immutable bytes instead of the live API. 9 JSON files.",
+      "domain": [
+        "housing",
+        "commuting",
+        "official-statistics"
+      ],
+      "snapshot": "9 API responses retrieved 2026-12-01; queries and provider timestamps per file below",
+      "source": {
+        "publisher": "Instituto Nacional de Estatística, I.P. (Statistics Portugal)",
+        "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_api_v2&xlang=pt"
+      },
+      "license": {
+        "name": "CC BY 4.0 (INE statistical information)",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/ine-portugal-centre-users-homes-2026-12-01"
+    },
+    {
+      "id": "ine-portugal-metro-ridership-2026-12-01",
+      "title": "INE Portugal metro survey (passengers, passenger-km, place-km), Lisbon airport passengers, regional bus and river-line passengers (snapshot 2026-12-01)",
+      "description": "Exact API responses behind the external reference ine-portugal-metro-ridership, as downloaded on 2026-12-01 by the Medium-Blog folder(s) that use them, stored so that consumers read immutable bytes instead of the live API. 7 JSON files.",
+      "domain": [
+        "transport",
+        "official-statistics"
+      ],
+      "snapshot": "7 API responses retrieved 2026-12-01; queries and provider timestamps per file below",
+      "source": {
+        "publisher": "Instituto Nacional de Estatística, I.P. (Statistics Portugal)",
+        "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_api_v2&xlang=pt"
+      },
+      "license": {
+        "name": "CC BY 4.0 (INE statistical information)",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/ine-portugal-metro-ridership-2026-12-01"
+    },
+    {
+      "id": "ine-portugal-municipal-infrastructure-2026-12-01",
+      "title": "INE Portugal municipal population, housing, schools, transport and hospital indicators (snapshot 2026-12-01)",
+      "description": "Exact API responses behind the external reference ine-portugal-municipal-infrastructure, as downloaded on 2026-12-01 by the Medium-Blog folder(s) that use them, stored so that consumers read immutable bytes instead of the live API. 46 JSON files.",
+      "domain": [
+        "housing",
+        "demography",
+        "infrastructure",
+        "official-statistics"
+      ],
+      "snapshot": "46 API responses retrieved 2026-12-01; queries and provider timestamps per file below",
+      "source": {
+        "publisher": "Instituto Nacional de Estatística, I.P. (Statistics Portugal)",
+        "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_api_v2&xlang=pt"
+      },
+      "license": {
+        "name": "CC BY 4.0 (INE statistical information)",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/ine-portugal-municipal-infrastructure-2026-12-01"
     },
     {
       "id": "ine-portugal-municipal-population-2023",

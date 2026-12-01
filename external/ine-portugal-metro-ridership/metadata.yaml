@@ -13,15 +13,13 @@ usage:
   storage: consumer-downloads-and-verifies
   redistribution: allowed
   attribution_required: true
-  note: 'Medium-Blog/lisbon-metro-ridership downloads seven INE API responses: the monthly metro survey for the three Portuguese systems (0000898
+  note: 'Since 2026-12-01 the consumers read the exact responses stored as the canonical dataset ine-portugal-metro-ridership-2026-12-01; this record keeps the history of the live-API pins. Medium-Blog/lisbon-metro-ridership downloads seven INE API responses: the monthly metro survey for the three Portuguese systems (0000898
     passengers, 0000899 passenger-km, 0000900 place-km offered), January 2004 to August 2026; passengers embarked (0000861) and disembarked (0000862)
     at Lisbon airport, January 2015 to August 2026; regular bus passengers by NUTS II region of origin (0013815), 2023-2025; river-line passengers
     (0000896), 2019 and 2023-2025. Each query names its periods. INE''s last-update date (DataUltimoAtualizacao) moves every month for the monthly
     series even when the requested months do not, so the pin is the SHA-256 of IndicadorCod and Dados only, serialised as sorted-key compact JSON.
     A mismatch means INE revised one of the requested months; the consumer then stops unless run with --accept-revision. Retrieved 26 November
     2026. No bytes are stored in Medium-Blog or in this registry.'
-consumers:
-- medium-blog/lisbon-metro-ridership
 medium_blog:
   folder: lisbon-metro-ridership
   fetch: lisbon-metro-ridership/fetch.py

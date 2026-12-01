@@ -187,6 +187,22 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "eurostat-portugal-government-finance-2026-12-01",
+      "preferred_dataset_id": "eurostat-portugal-government-finance-2026-12-01",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "eurostat-regional-employment-pt-2026-12-01",
+      "preferred_dataset_id": "eurostat-regional-employment-pt-2026-12-01",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "eurostat-rrf-government-flows-2026-12-01",
       "preferred_dataset_id": "eurostat-rrf-government-flows-2026-12-01",
       "rationale": null,
@@ -205,6 +221,38 @@
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "eurostat-services-relative-prices",
       "preferred_dataset_id": "eurostat-services-relative-prices",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "eurostat-urban-audit-cities-fuas-2026-12-01",
+      "preferred_dataset_id": "eurostat-urban-audit-cities-fuas-2026-12-01",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "ine-portugal-centre-users-homes-2026-12-01",
+      "preferred_dataset_id": "ine-portugal-centre-users-homes-2026-12-01",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "ine-portugal-metro-ridership-2026-12-01",
+      "preferred_dataset_id": "ine-portugal-metro-ridership-2026-12-01",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "ine-portugal-municipal-infrastructure-2026-12-01",
+      "preferred_dataset_id": "ine-portugal-municipal-infrastructure-2026-12-01",
       "rationale": null,
       "status": "current"
     },
@@ -543,6 +591,36 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "eurostat-portugal-government-finance-2026-12-01",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-portugal-government-finance-2026-12-01",
+      "replacement_chain": [
+        "eurostat-portugal-government-finance-2026-12-01"
+      ],
+      "status": "active",
+      "title": "Eurostat Portugal general government debt, deficit, interest, GDP and bond yields (snapshot 2026-12-01)"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eurostat-regional-employment-pt-2026-12-01",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-regional-employment-pt-2026-12-01",
+      "replacement_chain": [
+        "eurostat-regional-employment-pt-2026-12-01"
+      ],
+      "status": "active",
+      "title": "Eurostat employed persons aged 15-74 by NUTS 2 region, Portugal, Grande Lisboa and Península de Setúbal (snapshot 2026-12-01)"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "eurostat-rrf-government-flows-2026-12-01",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -582,6 +660,66 @@
       ],
       "status": "active",
       "title": "Eurostat: industry prices, wages, hours and margins, consumer prices of services and goods, and price levels, EU 1995-2025"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eurostat-urban-audit-cities-fuas-2026-12-01",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-urban-audit-cities-fuas-2026-12-01",
+      "replacement_chain": [
+        "eurostat-urban-audit-cities-fuas-2026-12-01"
+      ],
+      "status": "active",
+      "title": "Eurostat city statistics (Urban Audit) for cities and functional urban areas, with national-accounts employment (snapshot 2026-12-01)"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "ine-portugal-centre-users-homes-2026-12-01",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "ine-portugal-centre-users-homes-2026-12-01",
+      "replacement_chain": [
+        "ine-portugal-centre-users-homes-2026-12-01"
+      ],
+      "status": "active",
+      "title": "INE Portugal municipal in-commuting, employees by place of work, tourist beds and dwellings completed (snapshot 2026-12-01)"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "ine-portugal-metro-ridership-2026-12-01",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "ine-portugal-metro-ridership-2026-12-01",
+      "replacement_chain": [
+        "ine-portugal-metro-ridership-2026-12-01"
+      ],
+      "status": "active",
+      "title": "INE Portugal metro survey (passengers, passenger-km, place-km), Lisbon airport passengers, regional bus and river-line passengers (snapshot 2026-12-01)"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "ine-portugal-municipal-infrastructure-2026-12-01",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "ine-portugal-municipal-infrastructure-2026-12-01",
+      "replacement_chain": [
+        "ine-portugal-municipal-infrastructure-2026-12-01"
+      ],
+      "status": "active",
+      "title": "INE Portugal municipal population, housing, schools, transport and hospital indicators (snapshot 2026-12-01)"
     },
     {
       "active_consumer_count": 1,
@@ -812,10 +950,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 37,
-    "active_count": 34,
-    "canonical_dataset_count": 34,
-    "current_consumer_relationship_count": 37,
+    "active_consumer_relationship_count": 43,
+    "active_count": 40,
+    "canonical_dataset_count": 40,
+    "current_consumer_relationship_count": 43,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,

@@ -179,6 +179,20 @@
           "status": "active"
         },
         {
+          "dataset_id": "eurostat-portugal-government-finance-2026-12-01",
+          "path": "datasets/eurostat-portugal-government-finance-2026-12-01/raw/edp_pc.json",
+          "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
+          "sha256": "93474c7b042499ed3da17814845ec67739bbdef9ba9bddaa414412fadaf12502",
+          "status": "active"
+        },
+        {
+          "dataset_id": "eurostat-regional-employment-pt-2026-12-01",
+          "path": "datasets/eurostat-regional-employment-pt-2026-12-01/raw/employment_nuts2.json",
+          "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
+          "sha256": "e276499211acb7d0f790d4fd5084bbf3f0ed03f568dffbd3672c835eed1d4fd8",
+          "status": "active"
+        },
+        {
           "dataset_id": "eurostat-rrf-government-flows-2026-12-01",
           "path": "datasets/eurostat-rrf-government-flows-2026-12-01/raw/gov_rrf_use.json",
           "registry_commit": "b41876fb412c475307715e1fffdfb95fbc55441a",
@@ -197,6 +211,34 @@
           "path": "datasets/eurostat-services-relative-prices/raw/nama_10_a64.json",
           "registry_commit": "61f630990532bd6bcf6793621d6646d50be23d5c",
           "sha256": "11ee27e6a719fc8a255c7b48ddae42c3301e0632578191e5e7545c0b2602a8c4",
+          "status": "active"
+        },
+        {
+          "dataset_id": "eurostat-urban-audit-cities-fuas-2026-12-01",
+          "path": "datasets/eurostat-urban-audit-cities-fuas-2026-12-01/raw/eu_pop_city.json",
+          "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
+          "sha256": "53d488ccb020160d67fa972c49860fcfa810e6bc0253dde31ad303e7dfdcd089",
+          "status": "active"
+        },
+        {
+          "dataset_id": "ine-portugal-centre-users-homes-2026-12-01",
+          "path": "datasets/ine-portugal-centre-users-homes-2026-12-01/raw/commute_in_share.json",
+          "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
+          "sha256": "66d5eea44439c1fc0518c9bd6bc43bee00bef8a848c8b5421e4050c09bd8dd3f",
+          "status": "active"
+        },
+        {
+          "dataset_id": "ine-portugal-metro-ridership-2026-12-01",
+          "path": "datasets/ine-portugal-metro-ridership-2026-12-01/raw/metro_passengers.json",
+          "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
+          "sha256": "2588e19fb7a0c78cd85e6682ae1b80c7462f005c3e689238bc353bd8b4b6aa3c",
+          "status": "active"
+        },
+        {
+          "dataset_id": "ine-portugal-municipal-infrastructure-2026-12-01",
+          "path": "datasets/ine-portugal-municipal-infrastructure-2026-12-01/raw/pop_est_2011.json",
+          "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
+          "sha256": "eea1b0f5b2e6654d02e882495faf1d38d633c3e8168fd8fe4c2af59c9565307d",
           "status": "active"
         },
         {
@@ -473,6 +515,30 @@
         }
       ]
     },
+    "eurostat-portugal-government-finance-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/eurostat-portugal-government-finance-2026-12-01/raw/edp_pc.json",
+          "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
+          "sha256": "93474c7b042499ed3da17814845ec67739bbdef9ba9bddaa414412fadaf12502",
+          "status": "active"
+        }
+      ]
+    },
+    "eurostat-regional-employment-pt-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/eurostat-regional-employment-pt-2026-12-01/raw/employment_nuts2.json",
+          "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
+          "sha256": "e276499211acb7d0f790d4fd5084bbf3f0ed03f568dffbd3672c835eed1d4fd8",
+          "status": "active"
+        }
+      ]
+    },
     "eurostat-rrf-government-flows-2026-12-01": {
       "consumers": [
         {
@@ -521,6 +587,54 @@
           "path": "datasets/eurostat-services-relative-prices/raw/nama_10_a64.json",
           "registry_commit": "61f630990532bd6bcf6793621d6646d50be23d5c",
           "sha256": "11ee27e6a719fc8a255c7b48ddae42c3301e0632578191e5e7545c0b2602a8c4",
+          "status": "active"
+        }
+      ]
+    },
+    "eurostat-urban-audit-cities-fuas-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/eurostat-urban-audit-cities-fuas-2026-12-01/raw/eu_pop_city.json",
+          "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
+          "sha256": "53d488ccb020160d67fa972c49860fcfa810e6bc0253dde31ad303e7dfdcd089",
+          "status": "active"
+        }
+      ]
+    },
+    "ine-portugal-centre-users-homes-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/ine-portugal-centre-users-homes-2026-12-01/raw/commute_in_share.json",
+          "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
+          "sha256": "66d5eea44439c1fc0518c9bd6bc43bee00bef8a848c8b5421e4050c09bd8dd3f",
+          "status": "active"
+        }
+      ]
+    },
+    "ine-portugal-metro-ridership-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/ine-portugal-metro-ridership-2026-12-01/raw/metro_passengers.json",
+          "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
+          "sha256": "2588e19fb7a0c78cd85e6682ae1b80c7462f005c3e689238bc353bd8b4b6aa3c",
+          "status": "active"
+        }
+      ]
+    },
+    "ine-portugal-municipal-infrastructure-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/ine-portugal-municipal-infrastructure-2026-12-01/raw/pop_est_2011.json",
+          "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
+          "sha256": "eea1b0f5b2e6654d02e882495faf1d38d633c3e8168fd8fe4c2af59c9565307d",
           "status": "active"
         }
       ]
