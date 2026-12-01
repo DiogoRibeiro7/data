@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 26,
-    "dataset_count": 26,
-    "file_count": 165,
-    "verified_checksum_files": 165
+    "complete_license_datasets": 27,
+    "dataset_count": 27,
+    "file_count": 170,
+    "verified_checksum_files": 170
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -20,6 +20,7 @@
       "eurostat-government-capital-subsectors-2026-12-01",
       "eurostat-government-ppp-off-balance-2026-12-01",
       "eurostat-government-spending-gdp-2026-11-28",
+      "eurostat-government-subsector-accounts-2026-12-01",
       "eurostat-material-use",
       "eurostat-services-energy-time",
       "eurostat-services-relative-prices",
@@ -36,7 +37,7 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 26,
+    "current_dataset_count": 27,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "census-acs-housing-costs-msa",
@@ -48,6 +49,7 @@
       "eurostat-government-capital-subsectors-2026-12-01",
       "eurostat-government-ppp-off-balance-2026-12-01",
       "eurostat-government-spending-gdp-2026-11-28",
+      "eurostat-government-subsector-accounts-2026-12-01",
       "eurostat-material-use",
       "eurostat-services-energy-time",
       "eurostat-services-relative-prices",
@@ -86,9 +88,9 @@
       "displacement-risk-lab-dynamodb",
       "medium-blog"
     ],
-    "active_relationship_count": 25,
-    "canonical_dataset_adoption_coverage": 0.9615384615384616,
-    "canonical_datasets_with_consumers": 25,
+    "active_relationship_count": 26,
+    "canonical_dataset_adoption_coverage": 0.9629629629629629,
+    "canonical_datasets_with_consumers": 26,
     "canonical_datasets_without_consumers": 1,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
@@ -101,6 +103,7 @@
       "eurostat-government-capital-subsectors-2026-12-01",
       "eurostat-government-ppp-off-balance-2026-12-01",
       "eurostat-government-spending-gdp-2026-11-28",
+      "eurostat-government-subsector-accounts-2026-12-01",
       "eurostat-material-use",
       "eurostat-services-energy-time",
       "eurostat-services-relative-prices",
@@ -131,7 +134,7 @@
     "migration_planned_count": 0,
     "migration_required_count": 0,
     "migration_retained_count": 0,
-    "pinned_contract_count": 25,
+    "pinned_contract_count": 26,
     "pinned_contract_coverage": 1.0,
     "uncovered_datasets_without_consumers": []
   },
