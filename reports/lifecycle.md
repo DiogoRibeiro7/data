@@ -8,8 +8,8 @@ and the committed consumer catalog. Do not edit it by hand.
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **16**
-- Current consumer relationships: **16**
+- Active consumer relationships: **17**
+- Current consumer relationships: **17**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -34,7 +34,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `online-retail-ii` | active | -- | online-retail-ii | 1 | 0 |
 | `ons-gross-median-weekly-pay` | active | -- | ons-gross-median-weekly-pay | 1 | 0 |
 | `shi-2026-ssb-adhd-study-estimates` | active | -- | shi-2026-ssb-adhd-study-estimates | 1 | 0 |
-| `structural-break-ar1-benchmark-2026` | active | -- | structural-break-ar1-benchmark-2026 | 0 | 0 |
+| `structural-break-ar1-benchmark-2026` | active | -- | structural-break-ar1-benchmark-2026 | 1 | 0 |
 | `ucdp-ged-25-1` | active | -- | ucdp-ged-25-1 | 1 | 0 |
 | `unhcr-refugee-population-2024` | active | -- | unhcr-refugee-population-2024 | 1 | 0 |
 | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | active | -- | world-bank-cwon-2024-gdp-resilience-2026-11-26 | 1 | 0 |
@@ -62,6 +62,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `oecd-share-prices-bond-yields-cpi` | current | `oecd-share-prices-bond-yields-cpi` | -- |
 | `medium-blog` | `online-retail-ii` | current | `online-retail-ii` | -- |
 | `medium-blog` | `shi-2026-ssb-adhd-study-estimates` | current | `shi-2026-ssb-adhd-study-estimates` | -- |
+| `medium-blog` | `structural-break-ar1-benchmark-2026` | current | `structural-break-ar1-benchmark-2026` | -- |
 | `medium-blog` | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | current | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | -- |
 | `medium-blog` | `world-bank-wdi-gdp-resilience-2026-11-26` | current | `world-bank-wdi-gdp-resilience-2026-11-26` | -- |
 

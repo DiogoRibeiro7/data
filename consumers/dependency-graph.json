@@ -111,6 +111,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "structural-break-ar1-benchmark-2026",
+          "path": "datasets/structural-break-ar1-benchmark-2026/raw/structural_break_benchmark_series.csv",
+          "registry_commit": "a5b54f5846ddb2e5995530ce36744d0d7930e084",
+          "sha256": "2710d053a7a5ccfb84f50e62a8964ad3587b2ddbad66fe9512a990200bfc02a2",
+          "status": "active"
+        },
+        {
           "dataset_id": "world-bank-cwon-2024-gdp-resilience-2026-11-26",
           "path": "datasets/world-bank-cwon-2024-gdp-resilience-2026-11-26/raw/NW.TOW.PC.page-1.json",
           "registry_commit": "ce3cc0995411c124534408e2086772275ee2c7c8",
@@ -269,6 +276,18 @@
           "path": "datasets/shi-2026-ssb-adhd-study-estimates/raw/effects.csv",
           "registry_commit": "4f111147c1a208434f680a3823ac1633f47f4f59",
           "sha256": "b16cc671cd7ce4aea12dbaa8b6357ba0d2f49862b3e6086d23bbd3a504dabf75",
+          "status": "active"
+        }
+      ]
+    },
+    "structural-break-ar1-benchmark-2026": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/structural-break-ar1-benchmark-2026/raw/structural_break_benchmark_series.csv",
+          "registry_commit": "a5b54f5846ddb2e5995530ce36744d0d7930e084",
+          "sha256": "2710d053a7a5ccfb84f50e62a8964ad3587b2ddbad66fe9512a990200bfc02a2",
           "status": "active"
         }
       ]
