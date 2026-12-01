@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **17**
-- Canonical files: **121**
-- Files with verified SHA-256: **121**
-- Canonical datasets with complete licence metadata: **17**
+- Canonical datasets: **18**
+- Canonical files: **122**
+- Files with verified SHA-256: **122**
+- Canonical datasets with complete licence metadata: **18**
 
 ## External sources
 
@@ -67,11 +67,11 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **3**
-- Active canonical relationships: **16**
+- Active canonical relationships: **17**
 - Deprecated relationships: **0**
-- Pinned contracts: **16 / 16**
+- Pinned contracts: **17 / 17**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **16**
+- Canonical datasets with >=1 active consumer: **17**
 - Canonical datasets with zero active consumers: **1**
 - Canonical dataset adoption coverage: **94%**
 - Lifecycle migration coverage: **100%** (0 / 0)
@@ -87,9 +87,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **17**
-- Added since baseline: **15**
-- Added with active consumers: **14**
+- Current canonical datasets: **18**
+- Added since baseline: **16**
+- Added with active consumers: **15**
 - Added with exemptions: **1**
 - Uncovered canonical datasets: **0**
 
@@ -97,6 +97,7 @@ Datasets added since baseline:
 
 - `bls-cpi-rent-us-metros`
 - `census-acs-housing-costs-msa`
+- `european-football-club-control-2026-27`
 - `eurostat-eu-convergence-education`
 - `eurostat-food-vat-incidence`
 - `eurostat-government-spending-gdp-2026-11-28`
