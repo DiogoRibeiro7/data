@@ -50,8 +50,8 @@
         {
           "dataset_id": "european-football-club-control-2026-27",
           "path": "datasets/european-football-club-control-2026-27/raw/clubs.csv",
-          "registry_commit": "53d6a73b28fdc204c3d5554461a2bc24277db561",
-          "sha256": "fa83ef46fc23cdf56d307a47a54919774d0f9bebd697904a26ba53448db74c5b",
+          "registry_commit": "34be2dd6c3b4417707b4738b4d4195bc4955ca79",
+          "sha256": "16bb039d4d02f3f4c6902d50427f8661600020cb5d5cdd91cfb07869ba0f50d8",
           "status": "active"
         },
         {
@@ -166,8 +166,8 @@
           "consumer_id": "medium-blog",
           "consumer_repository": "DiogoRibeiro7/Medium-Blog",
           "path": "datasets/european-football-club-control-2026-27/raw/clubs.csv",
-          "registry_commit": "53d6a73b28fdc204c3d5554461a2bc24277db561",
-          "sha256": "fa83ef46fc23cdf56d307a47a54919774d0f9bebd697904a26ba53448db74c5b",
+          "registry_commit": "34be2dd6c3b4417707b4738b4d4195bc4955ca79",
+          "sha256": "16bb039d4d02f3f4c6902d50427f8661600020cb5d5cdd91cfb07869ba0f50d8",
           "status": "active"
         }
       ]
