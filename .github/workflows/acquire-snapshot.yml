@@ -50,8 +50,9 @@ jobs:
         id: acquire
         shell: bash
         run: |
-          set -euo pipefail
+          set -uo pipefail
           done_any=false
+          failed=""
           shopt -s nullglob
           for request in acquisitions/*.json; do
             id=$(python -c "import json,sys; print(json.load(open(sys.argv[1]))['dataset_id'])" "$request")
@@ -60,11 +61,20 @@ jobs:
               continue
             fi
             echo "::group::$request"
-            python scripts/acquire_contract_snapshot.py "$request" | tee -a "$GITHUB_STEP_SUMMARY"
+            # Each request stands alone: a failed download leaves no partial folder and does not
+            # stop the others; the job fails at the end if any request failed.
+            if python scripts/acquire_contract_snapshot.py "$request" | tee -a "$GITHUB_STEP_SUMMARY"; then
+              done_any=true
+            else
+              rm -rf "datasets/$id"
+              git checkout -- .gitattributes
+              failed="$failed $request"
+              echo "::error::$request failed"
+            fi
             echo "::endgroup::"
-            done_any=true
           done
           echo "changed=$done_any" >> "$GITHUB_OUTPUT"
+          echo "failed=$failed" >> "$GITHUB_OUTPUT"
 
       - name: Regenerate catalogs and reports
         if: steps.acquire.outputs.changed == 'true'
@@ -89,3 +99,9 @@ jobs:
           git add -A datasets distribution reports external consumers .gitattributes
           git commit -m "Store acquired snapshot(s) from consumer contracts"
           git push origin "HEAD:${GITHUB_REF_NAME}"
+
+      - name: Fail if any request failed
+        if: steps.acquire.outputs.failed != ''
+        run: |
+          echo "Failed requests:${{ steps.acquire.outputs.failed }} (the others were committed; push again to retry)"
+          exit 1

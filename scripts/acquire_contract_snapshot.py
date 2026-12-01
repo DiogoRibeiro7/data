@@ -41,7 +41,8 @@ USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64) DiogoRibeiro7-data-registry/1.0 (d
 ALLOWED = {"allowed", "public-domain", "public-domain-federal-work", "permitted-with-attribution"}
 
 
-def download(url: str, attempts: int = 4) -> bytes:
+def download(url: str, attempts: int = 6) -> bytes:
+    """GET with retries; gateways such as Mendeley's answer 502 now and then."""
     last: Exception | None = None
     for attempt in range(attempts):
         try:
@@ -50,7 +51,7 @@ def download(url: str, attempts: int = 4) -> bytes:
                 return response.read()
         except Exception as exc:  # network errors are retried, then reported
             last = exc
-            time.sleep(2 * (attempt + 1))
+            time.sleep(min(60, 5 * 2**attempt))
     raise RuntimeError(f"{url}: {last}")
 
 
