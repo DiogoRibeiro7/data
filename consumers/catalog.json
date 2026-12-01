@@ -61,6 +61,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "4fa70da0603885fe3f49a47f56bd81df7f131f89",
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "ec-ameco-autumn-2026-2026-11-27",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/4fa70da0603885fe3f49a47f56bd81df7f131f89/data_sources/ec-ameco-autumn-2026.json",
+      "path": "datasets/ec-ameco-autumn-2026-2026-11-27/raw/ameco0.zip",
+      "registry_commit": "572cdcfcfb36cef234c471f33108b89cd1983853",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "c7dabc8029bdc69fa56ca67963a83895bbcda0969849eb22b4ef6ec499341dbd",
+      "status": "active"
+    },
+    {
       "consumer_commit": "3d0609500812cd23b142c7fece8a3ff5f4bf36af",
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",

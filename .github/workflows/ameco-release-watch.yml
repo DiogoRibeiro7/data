@@ -1,0 +1,66 @@
+name: AMECO release watch
+
+# Consumers read the stored AMECO snapshots in datasets/ec-ameco-*, never the live URL, so a new
+# Commission release cannot break them. This workflow only notices one and opens an issue, so that
+# moving each consumer to it is a reviewed decision.
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Weekly: the Commission publishes twice a year but re-issued the autumn 2026 file three times
+    # in two weeks.
+    - cron: "23 6 * * 1"
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements-dev.txt
+
+      - name: Test the watcher offline
+        run: python -m unittest tests.test_check_ameco_release -v
+
+      - name: Compare the live file with the newest stored snapshot
+        id: check
+        run: |
+          python scripts/check_ameco_release.py \
+            --report ameco-watch/report.md \
+            --github-output "$GITHUB_OUTPUT"
+
+      - name: Add report to workflow summary
+        run: cat ameco-watch/report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Open an issue for a new release (once per live file)
+        if: steps.check.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LIVE_SHA: ${{ steps.check.outputs.live_sha256 }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          short="${LIVE_SHA:0:12}"
+          open=$(gh issue list --state all --search "AMECO $short in:title" --json number --jq 'length')
+          if [ "$open" != "0" ]; then
+            echo "An issue for live file $short already exists."
+          else
+            gh issue create \
+              --title "AMECO: new file on the live URL ($short)" \
+              --body-file ameco-watch/report.md
+          fi

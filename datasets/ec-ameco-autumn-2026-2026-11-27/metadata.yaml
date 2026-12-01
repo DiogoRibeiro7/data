@@ -1,0 +1,42 @@
+schema_version: 1
+id: ec-ameco-autumn-2026-2026-11-27
+title: 'European Commission AMECO database, autumn 2026 release as re-issued on 27 November 2026 (bulk file ameco0.zip)'
+description: >-
+  Exact bytes of AMECO's bulk download ameco0.zip, autumn 2026 economic forecast, in the
+  re-issue whose member AMECO16.TXT is dated 27 November 2026 (the other 17 members are dated
+  24 November 2026). Eighteen semicolon-separated text files with every AMECO series for the EU
+  members, candidate and partner countries and aggregates, 1960 to the forecast horizon 2028.
+  Stored so that consumers no longer depend on the live download URL, which the Commission
+  replaces at every forecast and re-issue.
+domain:
+- economics
+- macroeconomics
+- national-accounts
+- public-finance
+source:
+  publisher: European Commission, Directorate-General for Economic and Financial Affairs
+  url: https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip
+  retrieved_at: '2026-12-01'
+  snapshot: Autumn 2026 economic forecast, re-issued; member AMECO16.TXT dated 2026-11-27,
+    the other 17 members dated 2026-11-24; 7,358,991 bytes, SHA-256
+    c7dabc8029bdc69fa56ca67963a83895bbcda0969849eb22b4ef6ec499341dbd (the same bytes as
+    downloads on 2026-11-30)
+license:
+  name: Commission reuse policy (Commission Decision 2011/833/EU)
+  url: https://commission.europa.eu/legal-notice_en
+  redistribution: allowed
+citation:
+  text: European Commission, Directorate-General for Economic and Financial Affairs, AMECO
+    database, autumn 2026 release (re-issued 27 November 2026).
+  url: https://economy-finance.ec.europa.eu/economic-research-and-databases/economic-databases/ameco-database_en
+files:
+- path: raw/ameco0.zip
+  role: raw
+  format: zip
+  compression: zip
+  sha256: c7dabc8029bdc69fa56ca67963a83895bbcda0969849eb22b4ef6ec499341dbd
+  notes: Exact official archive, 7,358,991 bytes, 18 members AMECO1.TXT to AMECO18.TXT
+    (latin-1, semicolon-separated, one row per series and country, years as columns). Only
+    AMECO16.TXT (general government revenue, 7,356,605 bytes) is dated 2026-11-27. Identical
+    to the file recorded in external/ec-ameco-autumn-2026 as reissue_2026_11_27.
+lineage: []

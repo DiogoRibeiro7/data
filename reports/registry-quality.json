@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 25,
-    "dataset_count": 25,
-    "file_count": 164,
-    "verified_checksum_files": 164
+    "complete_license_datasets": 26,
+    "dataset_count": 26,
+    "file_count": 165,
+    "verified_checksum_files": 165
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -12,6 +12,7 @@
     "added_datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "census-acs-housing-costs-msa",
+      "ec-ameco-autumn-2026-2026-11-27",
       "european-football-club-control-2026-27",
       "eurostat-eu-convergence-education",
       "eurostat-europe-quality-of-life-2026-12-01",
@@ -35,10 +36,11 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 25,
+    "current_dataset_count": 26,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "census-acs-housing-costs-msa",
+      "ec-ameco-autumn-2026-2026-11-27",
       "european-football-club-control-2026-27",
       "eurostat-eu-convergence-education",
       "eurostat-europe-quality-of-life-2026-12-01",
@@ -84,13 +86,14 @@
       "displacement-risk-lab-dynamodb",
       "medium-blog"
     ],
-    "active_relationship_count": 24,
-    "canonical_dataset_adoption_coverage": 0.96,
-    "canonical_datasets_with_consumers": 24,
+    "active_relationship_count": 25,
+    "canonical_dataset_adoption_coverage": 0.9615384615384616,
+    "canonical_datasets_with_consumers": 25,
     "canonical_datasets_without_consumers": 1,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "census-acs-housing-costs-msa",
+      "ec-ameco-autumn-2026-2026-11-27",
       "european-football-club-control-2026-27",
       "eurostat-eu-convergence-education",
       "eurostat-europe-quality-of-life-2026-12-01",
@@ -128,7 +131,7 @@
     "migration_planned_count": 0,
     "migration_required_count": 0,
     "migration_retained_count": 0,
-    "pinned_contract_count": 24,
+    "pinned_contract_count": 25,
     "pinned_contract_coverage": 1.0,
     "uncovered_datasets_without_consumers": []
   },
@@ -140,8 +143,8 @@
     },
     "source_count": 99,
     "source_usage": {
-      "consumer_count": 42,
-      "consumer_references": 108,
+      "consumer_count": 40,
+      "consumer_references": 103,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -166,8 +169,6 @@
         "medium-blog/oecd-health-spending-outcomes",
         "medium-blog/pca-monitoring-pumps",
         "medium-blog/portugal-debt-2035-probability",
-        "medium-blog/portugal-fiscal-reaction",
-        "medium-blog/portugal-fiscal-rules",
         "medium-blog/portugal-infrastructure-saturation",
         "medium-blog/portugal-realtime-output-gap",
         "medium-blog/post-cutoff-forecasting",
