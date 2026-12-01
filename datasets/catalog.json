@@ -259,6 +259,28 @@
       "path": "datasets/eurostat-services-relative-prices"
     },
     {
+      "id": "house-techno-origins-and-earnings-2026-12-01",
+      "title": "House and techno: the cities, the machines and who earns now (Detroit, Chicago, Roland, Forbes, DJ Mag)",
+      "description": "Six small tables compiled by hand from public sources for an essay on the origins of house and techno. Census population of Detroit and Chicago 1950-2020; production years, list prices and units of the Roland TR-808, TB-303 and TR-909 and three TB-303 price points; Forbes' top ten highest-paid DJs 2012-2019; the DJ Mag Top 100 number one 1997-2026 with country; and the reference list of founding-generation DJs and producers. Every row carries the URL of the source used.",
+      "domain": [
+        "music",
+        "culture",
+        "urban-history",
+        "creative-industries"
+      ],
+      "snapshot": "Author compilation from sources retrieved on 1 December 2026",
+      "source": {
+        "publisher": "Diogo Ribeiro (compilation of public sources listed per row)",
+        "url": "https://github.com/DiogoRibeiro7/data/tree/main/datasets/house-techno-origins-and-earnings-2026-12-01"
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/house-techno-origins-and-earnings-2026-12-01"
+    },
+    {
       "id": "ine-portugal-new-lease-rents",
       "title": "INE Portugal: median new-lease rents, 2025",
       "description": "Official indicator 0014698: median monthly rent per square metre of gross private area for new family-dwelling leases in 2025, methodology 2026 and NUTS 2024 geography. Preserves the October 2026 observation response and separately collected November 2026 metadata and methodology; no transformation.\n",
