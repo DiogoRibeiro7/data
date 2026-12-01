@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 21,
-    "dataset_count": 21,
-    "file_count": 140,
-    "verified_checksum_files": 140
+    "complete_license_datasets": 22,
+    "dataset_count": 22,
+    "file_count": 143,
+    "verified_checksum_files": 143
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -24,6 +24,7 @@
       "oecd-share-prices-bond-yields-cpi",
       "ons-gross-median-weekly-pay",
       "shi-2026-ssb-adhd-study-estimates",
+      "sports-franchise-relocation-1950-2025",
       "structural-break-ar1-benchmark-2026",
       "unhcr-refugee-population-2024",
       "world-bank-cwon-2024-gdp-resilience-2026-11-26",
@@ -31,7 +32,7 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 21,
+    "current_dataset_count": 22,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "census-acs-housing-costs-msa",
@@ -48,6 +49,7 @@
       "oecd-share-prices-bond-yields-cpi",
       "ons-gross-median-weekly-pay",
       "shi-2026-ssb-adhd-study-estimates",
+      "sports-franchise-relocation-1950-2025",
       "structural-break-ar1-benchmark-2026",
       "unhcr-refugee-population-2024",
       "world-bank-cwon-2024-gdp-resilience-2026-11-26",
@@ -76,9 +78,9 @@
       "displacement-risk-lab-dynamodb",
       "medium-blog"
     ],
-    "active_relationship_count": 20,
-    "canonical_dataset_adoption_coverage": 0.9523809523809523,
-    "canonical_datasets_with_consumers": 20,
+    "active_relationship_count": 21,
+    "canonical_dataset_adoption_coverage": 0.9545454545454546,
+    "canonical_datasets_with_consumers": 21,
     "canonical_datasets_without_consumers": 1,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
@@ -96,6 +98,7 @@
       "online-retail-ii",
       "ons-gross-median-weekly-pay",
       "shi-2026-ssb-adhd-study-estimates",
+      "sports-franchise-relocation-1950-2025",
       "structural-break-ar1-benchmark-2026",
       "ucdp-ged-25-1",
       "unhcr-refugee-population-2024",
@@ -116,7 +119,7 @@
     "migration_planned_count": 0,
     "migration_required_count": 0,
     "migration_retained_count": 0,
-    "pinned_contract_count": 20,
+    "pinned_contract_count": 21,
     "pinned_contract_coverage": 1.0,
     "uncovered_datasets_without_consumers": []
   },
