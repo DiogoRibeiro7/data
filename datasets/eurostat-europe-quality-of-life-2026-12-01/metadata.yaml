@@ -1,0 +1,206 @@
+schema_version: 1
+
+id: eurostat-europe-quality-of-life-2026-12-01
+title: "Eurostat: income, prices, health, safety, climate, air, well-being, migration and tourism, EU 27, Norway, Switzerland and Iceland, 2005-2025"
+description: >
+  Thirteen Eurostat API responses, kept byte for byte, that place each of 30 European countries on income
+  and consumption per head, price levels, life expectancy and healthy life years, homicide and reported
+  crime, heating and cooling degree days, premature deaths from fine particles, life satisfaction and
+  trust, net migration, foreign tourist nights and the renewable share of energy. Used to compare Portugal
+  with the rest of Europe beyond GDP per head. Snapshotted because Eurostat's API serves only the current
+  vintage of each dataset.
+
+domain:
+  - economics
+  - well-being
+  - prices
+  - health
+  - climate
+  - migration
+  - eu
+
+source:
+  publisher: "Eurostat (European Commission)"
+  url: "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
+  retrieved_at: 2026-12-01
+  snapshot: "Eurostat dissemination API, JSON-stat 2.0, thirteen queries retrieved 2026-12-01T13:56:48Z to 13:57:01Z; each file records its upstream update timestamp"
+
+license:
+  name: "Eurostat free re-use policy (Commission Decision 2011/833/EU)"
+  url: "https://ec.europa.eu/eurostat/help/copyright-notice"
+  redistribution: allowed
+
+citation:
+  text: "Eurostat, datasets prc_ppp_ind, ilc_di03, demo_mlexpec, hlth_hlye, crim_off_cat, ilc_mddw03, nrg_chdd_a, sdg_11_52, ilc_pw01, ilc_pw03, demo_gind, tour_occ_ninat and nrg_ind_ren, retrieved 1 December 2026."
+  url: "https://ec.europa.eu/eurostat/data/database"
+
+files:
+  - path: raw/prc_ppp_ind.json
+    role: raw
+    format: json
+    encoding: utf-8
+    compression: null
+    sha256: "2c8d5bfd51a78f4e88f44e9b681ceaf7de88afb78c72cc141c3d25dda5f3e771"
+    notes: >-
+      Price level indices (EU27 2020 = 100) and per-capita volume indices in PPS (EU27 2020 = 100) for
+      GDP, actual individual consumption (A01), restaurants and hotels (A0111) and housing, water,
+      electricity, gas and other fuels (A0104), 2015 onward. EU27 (2020), the 27 member states, Norway,
+      Switzerland and Iceland where published. Eurostat JSON-stat 2.0 response, 31,904 bytes, 2,480
+      observations, upstream dataset updated 2025-07-10T11:00:00+0200.
+      Query:
+      https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_ppp_ind?format=JSON&lang=EN&na_item=PLI_EU27_2020&na_item=VI_PPS_EU27_2020_HAB&ppp_cat=GDP&ppp_cat=A01&ppp_cat=A0111&ppp_cat=A0104&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=NO&geo=CH&geo=IS&sinceTimePeriod=2015
+  - path: raw/ilc_di03.json
+    role: raw
+    format: json
+    encoding: utf-8
+    compression: null
+    sha256: "89cf919f60b45f18ca412bd333e317c1998c7b79169517d6db76a83b37b11533"
+    notes: >-
+      Median equivalised net income (MED_EI) in purchasing power standards, total population, 2015 onward
+      (EU-SILC). EU27 (2020), the 27 member states, Norway, Switzerland and Iceland where published.
+      Eurostat JSON-stat 2.0 response, 8,489 bytes, 335 observations, upstream dataset updated
+      2026-10-20T11:00:00+0200.
+      Query:
+      https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_di03?format=JSON&lang=EN&statinfo=MED_EI&unit=PPS&age=TOTAL&sex=T&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=NO&geo=CH&geo=IS&sinceTimePeriod=2015
+  - path: raw/demo_mlexpec.json
+    role: raw
+    format: json
+    encoding: utf-8
+    compression: null
+    sha256: "29d23fb30d434e9a6f9b8f8c5f377cd30045aeb5078bbc07cb3d18291854c398"
+    notes: >-
+      Life expectancy at birth (age under 1), both sexes, years, 2015 onward. EU27 (2020), the 27 member
+      states, Norway, Switzerland and Iceland where published. Eurostat JSON-stat 2.0 response, 7,423
+      bytes, 310 observations, upstream dataset updated 2026-11-26T11:00:00+0100.
+      Query:
+      https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_mlexpec?format=JSON&lang=EN&sex=T&age=Y_LT1&unit=YR&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=NO&geo=CH&geo=IS&sinceTimePeriod=2015
+  - path: raw/hlth_hlye.json
+    role: raw
+    format: json
+    encoding: utf-8
+    compression: null
+    sha256: "b7f7e21dcb90e28cc2395998f5810cf5aa3c801a92feac7647a7b9f84d847621"
+    notes: >-
+      Healthy life years and life expectancy at birth, and healthy life years at 65, both sexes, years,
+      2015 onward. EU27 (2020), the 27 member states, Norway, Switzerland and Iceland where published.
+      Eurostat JSON-stat 2.0 response, 14,598 bytes, 910 observations, upstream dataset updated
+      2026-07-17T23:00:00+0200.
+      Query:
+      https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_hlye?format=JSON&lang=EN&hlth_hle=HLY_Y0&hlth_hle=LE_Y0&hlth_hle=HLY_Y65&unit=YR&sex=T&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=NO&geo=CH&geo=IS&sinceTimePeriod=2015
+  - path: raw/crim_off_cat.json
+    role: raw
+    format: json
+    encoding: utf-8
+    compression: null
+    sha256: "db5a6917d987912bbf85d79fe054750c11b309d61a5c4a97dbbe225e22a20624"
+    notes: >-
+      Police-recorded intentional homicide (ICCS0101) per hundred thousand inhabitants, 2015 onward. EU27
+      (2020), the 27 member states, Norway, Switzerland and Iceland where published. Eurostat JSON-stat
+      2.0 response, 6,685 bytes, 300 observations, upstream dataset updated 2026-11-25T23:00:00+0100.
+      Query:
+      https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/crim_off_cat?format=JSON&lang=EN&iccs=ICCS0101&unit=P_HTHAB&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=NO&geo=CH&geo=IS&sinceTimePeriod=2015
+  - path: raw/ilc_mddw03.json
+    role: raw
+    format: json
+    encoding: utf-8
+    compression: null
+    sha256: "7af5848d9605f5a96fe761be894d39a161b89b580e2da54b7087a937e263848f"
+    notes: >-
+      Share of the population reporting crime, violence or vandalism in their area, all households, 2015
+      onward (EU-SILC). EU27 (2020), the 27 member states, Norway, Switzerland and Iceland where
+      published. Eurostat JSON-stat 2.0 response, 6,546 bytes, 215 observations, upstream dataset updated
+      2026-08-13T11:00:00+0200.
+      Query:
+      https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mddw03?format=JSON&lang=EN&hhcomp=TOTAL&rskpovth=TOTAL&unit=PC&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=NO&geo=CH&geo=IS&sinceTimePeriod=2015
+  - path: raw/nrg_chdd_a.json
+    role: raw
+    format: json
+    encoding: utf-8
+    compression: null
+    sha256: "da1b7d3f040568660250e7584dc2858de3d250e7ec53d76515aefade3d27c6c0"
+    notes: >-
+      Heating degree days (HDD) and cooling degree days (CDD), annual, 2005 onward. EU27 (2020), the 27
+      member states, Norway, Switzerland and Iceland where published. Eurostat JSON-stat 2.0 response,
+      21,134 bytes, 1,260 observations, upstream dataset updated 2026-05-08T11:00:00+0200.
+      Query:
+      https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_chdd_a?format=JSON&lang=EN&indic_nrg=HDD&indic_nrg=CDD&unit=NR&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=NO&geo=CH&geo=IS&sinceTimePeriod=2005
+  - path: raw/sdg_11_52.json
+    role: raw
+    format: json
+    encoding: utf-8
+    compression: null
+    sha256: "35008ffd8329d69cb07baf516640c6882f2bc12d7c74cda7f5b0033613a182f5"
+    notes: >-
+      Premature deaths due to exposure to fine particulate matter (PM2.5), rate per hundred thousand
+      inhabitants, 2015 onward. EU27 (2020), the 27 member states, Norway, Switzerland and Iceland where
+      published. Eurostat JSON-stat 2.0 response, 8,383 bytes, 279 observations, upstream dataset updated
+      2025-12-09T11:00:00+0100.
+      Query:
+      https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sdg_11_52?format=JSON&lang=EN&unit=RT&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=NO&geo=CH&geo=IS&sinceTimePeriod=2015
+  - path: raw/ilc_pw01.json
+    role: raw
+    format: json
+    encoding: utf-8
+    compression: null
+    sha256: "d19f9304b4d88c99c679d39d9bad687f85c839c5ea1a97bed68bfaaec98123f4"
+    notes: >-
+      Average overall life satisfaction (0-10), people aged 16 and over, both sexes, all education levels,
+      every year published (2013, 2018, 2021 onward). EU27 (2020), the 27 member states, Norway,
+      Switzerland and Iceland where published. Eurostat JSON-stat 2.0 response, 7,148 bytes, 208
+      observations, upstream dataset updated 2026-10-20T23:00:00+0200.
+      Query:
+      https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_pw01?format=JSON&lang=EN&statinfo=AVG&unit=RTG&isced11=TOTAL&sex=T&age=Y_GE16&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=NO&geo=CH&geo=IS
+  - path: raw/ilc_pw03.json
+    role: raw
+    format: json
+    encoding: utf-8
+    compression: null
+    sha256: "8c16f34e3ba2fa29da8c3515c955470ff97e86e54181e9efe1ea64f071e1f8f7"
+    notes: >-
+      Average trust in others (0-10), people aged 16 and over, both sexes, all education levels, every
+      year published. EU27 (2020), the 27 member states, Norway, Switzerland and Iceland where published.
+      Eurostat JSON-stat 2.0 response, 7,334 bytes, 206 observations, upstream dataset updated
+      2026-10-20T23:00:00+0200.
+      Query:
+      https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_pw03?format=JSON&lang=EN&statinfo=AVG&unit=RTG&isced11=TOTAL&domain=OTH&sex=T&age=Y_GE16&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=NO&geo=CH&geo=IS
+  - path: raw/demo_gind.json
+    role: raw
+    format: json
+    encoding: utf-8
+    compression: null
+    sha256: "6b05bf1a061da0cea7100fdf27f952ed5504bc7a03a1b3a4c87a33ac33a633d9"
+    notes: >-
+      Crude rate of net migration plus statistical adjustment (per thousand) and population on 1 January,
+      2015 onward. EU27 (2020), the 27 member states, Norway, Switzerland and Iceland where published.
+      Eurostat JSON-stat 2.0 response, 13,306 bytes, 713 observations, upstream dataset updated
+      2026-11-26T11:00:00+0100.
+      Query:
+      https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_gind?format=JSON&lang=EN&indic_de=CNMIGRATRT&indic_de=JAN&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=NO&geo=CH&geo=IS&sinceTimePeriod=2015
+  - path: raw/tour_occ_ninat.json
+    role: raw
+    format: json
+    encoding: utf-8
+    compression: null
+    sha256: "0aaac6f3cdadf05705b04af05e6d25aea2ae08a6fbacee2af175c892a8bf94c3"
+    notes: >-
+      Nights spent by residents and non-residents at hotels, holiday and short-stay accommodation and
+      camping sites (I551-I553), 2015 onward. EU27 (2020), the 27 member states, Norway, Switzerland and
+      Iceland where published. Eurostat JSON-stat 2.0 response, 13,792 bytes, 662 observations, upstream
+      dataset updated 2026-10-12T23:00:00+0200.
+      Query:
+      https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tour_occ_ninat?format=JSON&lang=EN&c_resid=FOR&c_resid=DOM&unit=NR&nace_r2=I551-I553&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=NO&geo=CH&geo=IS&sinceTimePeriod=2015
+  - path: raw/nrg_ind_ren.json
+    role: raw
+    format: json
+    encoding: utf-8
+    compression: null
+    sha256: "98f5a10f1255de9cda77a916b8a6e6d9810588bce19ccb4de1c3e9959f26a7c7"
+    notes: >-
+      Share of renewable energy in gross final energy consumption (REN) and in electricity (REN_ELC),
+      percent, 2015 onward. EU27 (2020), the 27 member states, Norway, Switzerland and Iceland where
+      published. Eurostat JSON-stat 2.0 response, 13,255 bytes, 658 observations, upstream dataset updated
+      2026-09-15T23:00:00+0200.
+      Query:
+      https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_ind_ren?format=JSON&lang=EN&nrg_bal=REN&nrg_bal=REN_ELC&unit=PC&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=NO&geo=CH&geo=IS&sinceTimePeriod=2015
+
+lineage: []

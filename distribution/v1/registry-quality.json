@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 19,
-    "dataset_count": 19,
-    "file_count": 124,
-    "verified_checksum_files": 124
+    "complete_license_datasets": 20,
+    "dataset_count": 20,
+    "file_count": 137,
+    "verified_checksum_files": 137
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -14,6 +14,7 @@
       "census-acs-housing-costs-msa",
       "european-football-club-control-2026-27",
       "eurostat-eu-convergence-education",
+      "eurostat-europe-quality-of-life-2026-12-01",
       "eurostat-food-vat-incidence",
       "eurostat-government-spending-gdp-2026-11-28",
       "eurostat-material-use",
@@ -29,12 +30,13 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 19,
+    "current_dataset_count": 20,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "census-acs-housing-costs-msa",
       "european-football-club-control-2026-27",
       "eurostat-eu-convergence-education",
+      "eurostat-europe-quality-of-life-2026-12-01",
       "eurostat-food-vat-incidence",
       "eurostat-government-spending-gdp-2026-11-28",
       "eurostat-material-use",
@@ -72,15 +74,16 @@
       "displacement-risk-lab-dynamodb",
       "medium-blog"
     ],
-    "active_relationship_count": 18,
-    "canonical_dataset_adoption_coverage": 0.9473684210526315,
-    "canonical_datasets_with_consumers": 18,
+    "active_relationship_count": 19,
+    "canonical_dataset_adoption_coverage": 0.95,
+    "canonical_datasets_with_consumers": 19,
     "canonical_datasets_without_consumers": 1,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "census-acs-housing-costs-msa",
       "european-football-club-control-2026-27",
       "eurostat-eu-convergence-education",
+      "eurostat-europe-quality-of-life-2026-12-01",
       "eurostat-food-vat-incidence",
       "eurostat-government-spending-gdp-2026-11-28",
       "eurostat-material-use",
@@ -110,7 +113,7 @@
     "migration_planned_count": 0,
     "migration_required_count": 0,
     "migration_retained_count": 0,
-    "pinned_contract_count": 18,
+    "pinned_contract_count": 19,
     "pinned_contract_coverage": 1.0,
     "uncovered_datasets_without_consumers": []
   },

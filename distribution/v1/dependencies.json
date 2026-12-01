@@ -62,6 +62,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "eurostat-europe-quality-of-life-2026-12-01",
+          "path": "datasets/eurostat-europe-quality-of-life-2026-12-01/raw/prc_ppp_ind.json",
+          "registry_commit": "86e052ae2508f6a3616581356bdf08b00be2ef5e",
+          "sha256": "2c8d5bfd51a78f4e88f44e9b681ceaf7de88afb78c72cc141c3d25dda5f3e771",
+          "status": "active"
+        },
+        {
           "dataset_id": "eurostat-food-vat-incidence",
           "path": "datasets/eurostat-food-vat-incidence/raw/hbs_str_t223.json",
           "registry_commit": "110589357b5ff12b0430d9e1953e6e205246ea59",
@@ -187,6 +194,18 @@
           "path": "datasets/eurostat-eu-convergence-education/raw/nama_10_pc.json",
           "registry_commit": "c5efef4299c409cfd9881317f4166e24ffa40084",
           "sha256": "15b5e3f72789bbd76fa4c17f890aae40d80cd11c0a2f6acce7265d52a7b1e4ff",
+          "status": "active"
+        }
+      ]
+    },
+    "eurostat-europe-quality-of-life-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/eurostat-europe-quality-of-life-2026-12-01/raw/prc_ppp_ind.json",
+          "registry_commit": "86e052ae2508f6a3616581356bdf08b00be2ef5e",
+          "sha256": "2c8d5bfd51a78f4e88f44e9b681ceaf7de88afb78c72cc141c3d25dda5f3e771",
           "status": "active"
         }
       ]
