@@ -14,8 +14,8 @@ source:
   publisher: Diogo Ribeiro (compilation of public sources listed per row)
   url: https://github.com/DiogoRibeiro7/data/tree/main/datasets/european-football-club-control-2026-27
   retrieved_at: '2026-12-01'
-  snapshot: Author compilation, state of control as of 1 December 2026; 77 rows checked against 2025-2026
-    sources retrieved on 1 December 2026, 37 rows resting on long-standing public record
+  snapshot: Author compilation; 78 rows verified against 2025-2026 sources retrieved on 1 December 2026;
+    36 rows resting on long-standing public record, not re-verified as of 1 December 2026
 license:
   name: CC BY 4.0
   url: https://creativecommons.org/licenses/by/4.0/
@@ -28,7 +28,7 @@ files:
   role: raw
   format: csv
   encoding: utf-8
-  sha256: f9142d4c984ef62900df988f3f29166110e77d91b96fc8540bfc6b8125acdfa0
+  sha256: fa83ef46fc23cdf56d307a47a54919774d0f9bebd697904a26ba53448db74c5b
   row_count: 114
   column_count: 16
   notes: Author compilation of facts (who controls each club and since when), not a copy of any one
