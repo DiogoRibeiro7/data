@@ -310,6 +310,21 @@
       "title": "Who controls Europe's first-division football clubs, 2026/27: big five leagues and Liga Portugal"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eurostat-debt-adjustment-incidence-2026-12-01",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-debt-adjustment-incidence-2026-12-01",
+      "replacement_chain": [
+        "eurostat-debt-adjustment-incidence-2026-12-01"
+      ],
+      "status": "active",
+      "title": "Eurostat: who bore the adjustment after 2008 - income by decile, anchored poverty, deprivation, unemployment by age, education and duration, emigration, HICP"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -689,8 +704,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 29,
-    "active_count": 30,
-    "canonical_dataset_count": 30,
+    "active_count": 31,
+    "canonical_dataset_count": 31,
     "current_consumer_relationship_count": 29,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

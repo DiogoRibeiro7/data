@@ -78,6 +78,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "eurostat-debt-adjustment-incidence-2026-12-01",
+      "license_name": "Eurostat statistical data reuse policy (attribution required)",
+      "metadata_path": "datasets/eurostat-debt-adjustment-incidence-2026-12-01/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Eurostat: who bore the adjustment after 2008 - income by decile, anchored poverty, deprivation, unemployment by age, education and duration, emigration, HICP"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "eurostat-eu-convergence-education",
       "license_name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
       "metadata_path": "datasets/eurostat-eu-convergence-education/metadata.yaml",
@@ -921,8 +930,8 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 30,
-    "canonical_dataset_count": 30,
+    "canonical_byte_archive_eligible_count": 31,
+    "canonical_dataset_count": 31,
     "canonical_metadata_only_count": 0,
     "external_metadata_only_count": 99,
     "external_source_count": 99,
