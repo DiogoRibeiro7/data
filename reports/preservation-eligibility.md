@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **24**
-- Canonical byte-archive eligible: **24**
+- Canonical datasets: **25**
+- Canonical byte-archive eligible: **25**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **99**
 - Legacy packages (metadata-only): **2**
@@ -36,6 +36,7 @@ the recorded upstream licence/terms.
 | `ons-gross-median-weekly-pay` | eligible | allowed | Open Government Licence v3.0 |
 | `portal-base-contracts-extract-2026-11-29` | eligible | allowed | Public domain (dados.gov.pt licence "Outra (Domínio Público)", other-pd) |
 | `shi-2026-ssb-adhd-study-estimates` | eligible | allowed | CC BY 4.0 (article and attributed table transcription) |
+| `sports-franchise-relocation-1950-2025` | eligible | allowed | CC BY 4.0 |
 | `structural-break-ar1-benchmark-2026` | eligible | allowed | CC BY 4.0 |
 | `ucdp-ged-25-1` | eligible | allowed | CC BY 4.0 |
 | `unhcr-refugee-population-2024` | eligible | allowed | CC BY 4.0 |

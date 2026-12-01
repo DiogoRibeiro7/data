@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **24**
-- Canonical files: **161**
-- Files with verified SHA-256: **161**
-- Canonical datasets with complete licence metadata: **24**
+- Canonical datasets: **25**
+- Canonical files: **164**
+- Files with verified SHA-256: **164**
+- Canonical datasets with complete licence metadata: **25**
 
 ## External sources
 
@@ -67,11 +67,11 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **3**
-- Active canonical relationships: **23**
+- Active canonical relationships: **24**
 - Deprecated relationships: **0**
-- Pinned contracts: **23 / 23**
+- Pinned contracts: **24 / 24**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **23**
+- Canonical datasets with >=1 active consumer: **24**
 - Canonical datasets with zero active consumers: **1**
 - Canonical dataset adoption coverage: **96%**
 - Lifecycle migration coverage: **100%** (0 / 0)
@@ -87,9 +87,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **24**
-- Added since baseline: **22**
-- Added with active consumers: **21**
+- Current canonical datasets: **25**
+- Added since baseline: **23**
+- Added with active consumers: **22**
 - Added with exemptions: **1**
 - Uncovered canonical datasets: **0**
 
@@ -113,6 +113,7 @@ Datasets added since baseline:
 - `ons-gross-median-weekly-pay`
 - `portal-base-contracts-extract-2026-11-29`
 - `shi-2026-ssb-adhd-study-estimates`
+- `sports-franchise-relocation-1950-2025`
 - `structural-break-ar1-benchmark-2026`
 - `unhcr-refugee-population-2024`
 - `world-bank-cwon-2024-gdp-resilience-2026-11-26`
