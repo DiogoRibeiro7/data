@@ -1,0 +1,51 @@
+schema_version: 1
+status: external-reference
+id: oecd-trade-union-density-eu12
+title: "OECD SDMX response: trade union density (DF_TUD), twelve EU countries, 1960-2025, retrieved 2026-11-30"
+publisher: "Organisation for Economic Co-operation and Development (OECD); union density from the OECD/AIAS ICTWSS database"
+source_url: "https://sdmx.oecd.org/public/rest/data"
+license:
+  name: "OECD terms and conditions (open access, attribution)"
+  url: "https://www.oecd.org/en/about/terms-conditions.html"
+redistribution: unresolved
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: unresolved
+  attribution_required: true
+  note: >-
+    One SDMX-CSV response with trade union density in per cent of employees (OECD.ELS.SAE
+    DSD_TUD_CBC@DF_TUD 1.0, MEASURE TUD, UNIT PT_SAL) for Austria, Belgium, Germany, Denmark, Spain,
+    Finland, France, Greece, Italy, the Netherlands, Portugal and Sweden, 1960-2025. Two complete
+    downloads on 2026-11-30 were byte-identical. Rows are not sorted by year within a country. The
+    dataflow is mutable, so the hash identifies this retrieval only: after an OECD revision the
+    consumer stops unless run with --accept-revision. Coverage kept as published: Spain starts in
+    1978, France runs 1971-2019 with gaps after 1995, Greece has one observation every three years
+    from 1977 to 2016 plus 2020, Portugal has 20 scattered years from 1973 to 2020, and the other
+    countries end in 2023 or 2024. The consumer fills interior gaps of up to three years by linear
+    interpolation and leaves longer gaps missing. No bytes are mirrored here.
+consumers:
+  - medium-blog/europe-pay-ratchet
+resolution:
+  review_status: terminal
+  last_reviewed: 2026-11-30
+  blocker_category: exact-snapshot-identity
+  blocker_summary: >-
+    The OECD API serves only the current vintage, so the recorded hash identifies a retrieval that
+    can be repeated only while the OECD serves the same data; no snapshot is stored.
+  evidence:
+    - "https://sdmx.oecd.org/public/rest/dataflow/OECD.ELS.SAE/DSD_TUD_CBC@DF_TUD/1.0"
+    - "https://www.oecd.org/en/about/terms-conditions.html"
+  next_action: >-
+    If the series must stay replayable after an OECD revision, propose a canonical snapshot (see the
+    data-platform-lab proposal europe-pay-productivity-panel).
+  terminal: true
+medium_blog:
+  folder: europe-pay-ratchet
+  contract: data_sources/oecd-trade-union-density-eu12.json
+  retrieved: "2026-11-30"
+  files:
+    - path: "external/tud_europe12.csv"
+      url: "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_TUD_CBC@DF_TUD,1.0/AUT+BEL+DEU+DNK+ESP+FIN+FRA+GRC+ITA+NLD+PRT+SWE.TUD.PT_SAL?startPeriod=1960&endPeriod=2025&format=csvfile"
+      bytes: 45765
+      sha256: "ccb844ba32755b29b829c547e0349a7edfec892c92631cacf13acabab639ba00"

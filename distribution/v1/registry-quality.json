@@ -112,12 +112,12 @@
     "pinned_immutable_identity_sources": 15,
     "redistribution": {
       "resolved": 48,
-      "unresolved": 50
+      "unresolved": 51
     },
-    "source_count": 98,
+    "source_count": 99,
     "source_usage": {
-      "consumer_count": 41,
-      "consumer_references": 106,
+      "consumer_count": 42,
+      "consumer_references": 108,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -132,6 +132,7 @@
         "medium-blog/curvature-prior",
         "medium-blog/estado-novo-legacy",
         "medium-blog/europe-industrial-regions",
+        "medium-blog/europe-pay-ratchet",
         "medium-blog/growth-finite-world",
         "medium-blog/letter-loops",
         "medium-blog/lisbon-metro-ridership",
@@ -175,21 +176,21 @@
     "by_blocker_category": {
       "authoritative-source-identity": 2,
       "dataset-vs-repository-licence-scope": 3,
-      "exact-snapshot-identity": 4,
+      "exact-snapshot-identity": 5,
       "historical-export-route": 1,
       "redistribution-rights": 38
     },
     "external": {
       "actionable": 19,
-      "terminal": 27
+      "terminal": 28
     },
     "legacy": {
       "actionable": 0,
       "terminal": 2
     },
-    "oldest_age_days": 54,
+    "oldest_age_days": 56,
     "oldest_review_date": "2026-10-05",
-    "total_count": 53
+    "total_count": 54
   },
   "schema_version": 1,
   "snapshots": {

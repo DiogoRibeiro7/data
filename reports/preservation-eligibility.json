@@ -566,6 +566,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "oecd-trade-union-density-eu12",
+      "metadata_path": "external/oecd-trade-union-density-eu12/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "oecd-union-density-life-expectancy",
       "metadata_path": "external/oecd-union-density-life-expectancy/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -801,8 +807,8 @@
     "canonical_byte_archive_eligible_count": 17,
     "canonical_dataset_count": 17,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 98,
-    "external_source_count": 98,
+    "external_metadata_only_count": 99,
+    "external_source_count": 99,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

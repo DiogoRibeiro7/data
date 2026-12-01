@@ -291,6 +291,7 @@
       "redistribution": "allowed",
       "storage": "authoritative-upstream",
       "consumers": [
+        "medium-blog/europe-pay-ratchet",
         "medium-blog/portugal-fiscal-reaction",
         "medium-blog/portugal-fiscal-rules",
         "medium-blog/portugal-realtime-output-gap",
@@ -1100,6 +1101,27 @@
         "medium-blog/uk-innovation-ownership"
       ],
       "path": "external/oecd-sdbs-high-growth-enterprises"
+    },
+    {
+      "id": "oecd-trade-union-density-eu12",
+      "title": "OECD SDMX response: trade union density (DF_TUD), twelve EU countries, 1960-2025, retrieved 2026-11-30",
+      "publisher": "Organisation for Economic Co-operation and Development (OECD); union density from the OECD/AIAS ICTWSS database",
+      "source_url": "https://sdmx.oecd.org/public/rest/data",
+      "license": {
+        "name": "OECD terms and conditions (open access, attribution)",
+        "url": "https://www.oecd.org/en/about/terms-conditions.html"
+      },
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/europe-pay-ratchet"
+      ],
+      "path": "external/oecd-trade-union-density-eu12",
+      "resolution": {
+        "review_status": "terminal",
+        "terminal": true,
+        "blocker_category": "exact-snapshot-identity"
+      }
     },
     {
       "id": "oecd-union-density-life-expectancy",

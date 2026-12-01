@@ -27,6 +27,7 @@ consumers:
   - medium-blog/portugal-fiscal-rules
   - medium-blog/portugal-realtime-output-gap
   - medium-blog/social-contract-break-dates
+  - medium-blog/europe-pay-ratchet
 medium_blog:
   folder: portugal-fiscal-reaction
   fetch: "portugal-fiscal-reaction/fetch_data.py"
@@ -55,3 +56,24 @@ medium_blog:
         bytes: 7351615
         sha256: "e1d7611367873bac89d2328bd559bf05c116c40fb233683eca69b88ec1ecd526"
         release: "Autumn 2026 economic forecast, re-issued (members dated 2026-11-24)"
+  reissue_2026_11_27:
+    note: >-
+      The Commission re-issued ameco0.zip again on 27 November 2026: only member AMECO16.TXT
+      (general government revenue) carries the new date; the changed rows are for Switzerland,
+      Türkiye, Bulgaria, Cyprus, Ireland, Latvia, Lithuania, Malta, Romania and the EU and euro-area
+      aggregates. The other 17 members are byte-identical to the 24 November re-issue.
+      The download of 30 November 2026 has a new size and hash. Medium-Blog/europe-pay-ratchet pins
+      this re-issue and reads real compensation per employee deflated by private consumption
+      RWCDC, real GDP per person employed RVGDE, the adjusted wage share ALCD0, the unemployment
+      rate ZUTN and the GDP and private consumption deflators PVGD and PCPH (1960-2025) for twelve
+      EU countries and West Germany (D_W, to 1991). Two downloads on 30 November 2026 were identical.
+      social-contract-break-dates keeps the 24 November pin; the series it reads are unchanged.
+    folder: europe-pay-ratchet
+    contract: data_sources/ec-ameco-autumn-2026-2026-11-27.json
+    retrieved: "2026-11-30"
+    files:
+      - path: "external/ameco0.zip"
+        url: "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip"
+        bytes: 7358991
+        sha256: "c7dabc8029bdc69fa56ca67963a83895bbcda0969849eb22b4ef6ec499341dbd"
+        release: "Autumn 2026 economic forecast, re-issued (member AMECO16.TXT dated 2026-11-27)"
