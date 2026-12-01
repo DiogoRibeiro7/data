@@ -1,15 +1,15 @@
 # LLM political reference points: secondary-data source proposal
 
 **Review date:** 2026-12-01  
-**Status:** source-discovery proposal; not a canonical dataset or a completed acquisition.  
-**Planned consumer:** `DiogoRibeiro7/Medium-Blog`, project `llm-spending-centre`.  
+**Status:** reviewed external references for the completed secondary analysis. The initial candidate inventory below is retained for audit history; the final input decisions supersede its acquisition plan.  
+**Verified consumer:** `DiogoRibeiro7/Medium-Blog`, project `llm-spending-centre`.  
 **Research brief:** [The centre of a language model](https://github.com/DiogoRibeiro7/research-articles-medium/blob/main/briefs/2026-12-01-eu-fiscal-session/08-llm-centre.md).
 
 ## Scope
 
 Evaluate the thesis that language models reproduce dominant contemporary political discourse and may present a geographically and historically contingent centre as neutral. Use already published studies, replication data and independent political or fiscal reference data. Do not query language models, download weights, or generate synthetic answers. Publicly available files can be downloaded directly; this does not require access to any inference API.
 
-This is an external-source/canonical-candidate proposal under [CONTRIBUTING.md](https://github.com/DiogoRibeiro7/data/blob/main/CONTRIBUTING.md). No third-party data bytes are included, no checksum is represented as independently verified, and no active consumer or canonical coverage is claimed. Each source needs separate acquisition, identity and rights review before it is promoted or added to the generated catalog.
+This is an external-source/canonical-candidate proposal under [CONTRIBUTING.md](https://github.com/DiogoRibeiro7/data/blob/main/CONTRIBUTING.md). No third-party data bytes are included and no canonical consumer coverage is claimed. The completed acquisition audit is documented below. External references distinguish verified inputs from optional or lineage-only sources.
 
 ## Source inventory
 
@@ -66,3 +66,21 @@ The last study is directly relevant to the motivating fiscal example, but its ta
 - Acquire the small Rozado aggregate CSV and European replication materials first. Check each published checksum where provided and calculate SHA-256 from the actual bytes. Inspect schemas and report missingness before selecting statistical tests.
 - Register accepted external sources using the repository schema, with actionable resolution records where needed; regenerate all catalogs, reports and static distribution using repository generators. Only create canonical consumer contracts after the input bytes and exact downstream contract are actually available.
 - Run the full repository validation and unit tests before merge of the eventual registry data/metadata changes. This proposal alone deliberately does not alter generated catalogs, static distribution, consumer coverage or provenance debt.
+
+
+## Final acquisition and registry decisions (2026-12-01)
+
+The [verified companion](https://github.com/DiogoRibeiro7/Medium-Blog/blob/aacc507e33a525e338f3fd046b52f33db29c5888/llm-spending-centre/README.md) at commit `aacc507e33a525e338f3fd046b52f33db29c5888` reproduced the numerical report and all five figures in [workflow 46742608577](https://github.com/DiogoRibeiro7/Medium-Blog/actions/runs/46742608577). No LLM inference was run. The three actual inputs comprise ten files:
+
+- `external/rozado-llm-political-preferences-2024-v2/`: corrected v2 Zenodo summary, 957 records; supersedes the proposed v1 CSV.
+- `external/ches-europe-trend-1999-2024/`: seven-wave official CHES trend CSV, 1,441 party-wave observations; used instead of the unavailable authenticated manifesto release for the historical comparison.
+- `external/ryan-held-yang-globalopinionqa-2024/`: eight immutable author-published replication CSVs. They contain the similarity scores analysed on 244 common questions, with a separate 100-question Portugal extension.
+
+All ten identities, source URLs, sizes and independently observed SHA-256 digests are recorded in the corresponding external metadata. The companion downloads from the authoritative sources and checks the recorded identities. No source bytes are mirrored and no canonical consumer records are created for these external references. The explicit source-specific rights issues remain actionable. The registry does not grant rights for commercial reuse or third-party redistribution.
+
+Two further records preserve context without asserting acquisition:
+
+- `external/globalopinionqa-2023/`: underlying survey distributions, not a direct download by this companion. The source card declares CC BY-NC-SA 4.0.
+- `external/manifesto-project-2026a/`: optional local-only input, not acquired. The terms forbid redistribution without written authorization.
+
+The European Rozado archive, OpinionQA, other literature datasets, and Eurostat fiscal reference proposals in the original inventory were not directly analysed in this article. No separate file identity or active consumer claim is made for them. The fiscal-frequency and neutrality-presentation hypotheses remain untested, and the analysis does not put CHES and model questionnaire scores onto a common ideological scale.

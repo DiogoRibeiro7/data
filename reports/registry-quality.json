@@ -153,15 +153,15 @@
     "uncovered_datasets_without_consumers": []
   },
   "external": {
-    "pinned_immutable_identity_sources": 15,
+    "pinned_immutable_identity_sources": 16,
     "redistribution": {
-      "resolved": 48,
-      "unresolved": 51
+      "resolved": 50,
+      "unresolved": 54
     },
-    "source_count": 99,
+    "source_count": 104,
     "source_usage": {
-      "consumer_count": 40,
-      "consumer_references": 103,
+      "consumer_count": 41,
+      "consumer_references": 106,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -180,6 +180,7 @@
         "medium-blog/growth-finite-world",
         "medium-blog/letter-loops",
         "medium-blog/lisbon-metro-ridership",
+        "medium-blog/llm-spending-centre",
         "medium-blog/long-horizon-stock-risk",
         "medium-blog/model-swap-tails",
         "medium-blog/oecd-health-austerity",
@@ -217,22 +218,22 @@
   "provenance_debt": {
     "by_blocker_category": {
       "authoritative-source-identity": 2,
-      "dataset-vs-repository-licence-scope": 3,
+      "dataset-vs-repository-licence-scope": 4,
       "exact-snapshot-identity": 5,
       "historical-export-route": 1,
-      "redistribution-rights": 38
+      "redistribution-rights": 40
     },
     "external": {
-      "actionable": 19,
+      "actionable": 22,
       "terminal": 28
     },
     "legacy": {
       "actionable": 0,
       "terminal": 2
     },
-    "oldest_age_days": 56,
+    "oldest_age_days": 57,
     "oldest_review_date": "2026-10-05",
-    "total_count": 54
+    "total_count": 57
   },
   "schema_version": 1,
   "snapshots": {

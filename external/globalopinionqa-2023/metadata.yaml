@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "status": "external-reference",
+  "id": "globalopinionqa-2023",
+  "title": "GlobalOpinionQA national survey answer distributions (upstream reference)",
+  "publisher": "Anthropic / Durmus et al.",
+  "source_url": "https://huggingface.co/datasets/Anthropic/llm_global_opinions",
+  "doi": "10.48550/arXiv.2306.16388",
+  "redistribution": "noncommercial-terms",
+  "storage": "authoritative-upstream",
+  "license": {
+    "name": "CC BY-NC-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "usage": {
+    "storage": "authoritative-upstream",
+    "redistribution": "noncommercial-terms",
+    "attribution_required": true,
+    "note": "Lineage and literature reference for the Ryan et al. replication scores. The current companion does not directly download this dataset, so no file digest or active direct consumer is asserted. Do not assume permission for monetised publication or commercial reuse."
+  },
+  "consumers": []
+}
