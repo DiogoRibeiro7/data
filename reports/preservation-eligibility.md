@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **26**
-- Canonical byte-archive eligible: **26**
+- Canonical datasets: **31**
+- Canonical byte-archive eligible: **31**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **99**
 - Legacy packages (metadata-only): **2**
@@ -20,18 +20,23 @@ the recorded upstream licence/terms.
 | `bls-cpi-rent-us-metros` | eligible | allowed | U.S. Government work, public domain (17 U.S.C. 105) |
 | `census-acs-housing-costs-msa` | eligible | allowed | U.S. Government work, public domain (17 U.S.C. 105) |
 | `ec-ameco-autumn-2026-2026-11-27` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU) |
+| `ecb-distributional-wealth-accounts-2026-12-01` | eligible | allowed | ECB statistics reuse policy (attribution required) |
 | `european-football-club-control-2026-27` | eligible | allowed | CC BY 4.0 |
+| `eurostat-debt-adjustment-incidence-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-eu-convergence-education` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-europe-quality-of-life-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-food-vat-incidence` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-government-capital-subsectors-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-government-ppp-off-balance-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-government-spending-gdp-2026-11-28` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
+| `eurostat-government-subsector-accounts-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
+| `eurostat-income-consumption-wealth-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-material-use` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-services-energy-time` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-services-relative-prices` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `ine-portugal-municipal-population-2023` | eligible | allowed | CC BY 4.0 (INE statistical information) |
 | `ine-portugal-new-lease-rents` | eligible | allowed | CC BY 4.0 (INE statistical information) |
+| `oecd-household-distribution-sector-debt-2026-12-01` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
 | `oecd-share-prices-bond-yields-cpi` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
 | `online-retail-ii` | eligible | allowed | CC BY 4.0 |
 | `ons-gross-median-weekly-pay` | eligible | allowed | Open Government Licence v3.0 |

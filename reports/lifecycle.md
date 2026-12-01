@@ -3,13 +3,13 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **26**
-- Active: **26**
+- Canonical datasets: **31**
+- Active: **31**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **29**
-- Current consumer relationships: **29**
+- Active consumer relationships: **34**
+- Current consumer relationships: **34**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -24,18 +24,23 @@ and the committed consumer catalog. Do not edit it by hand.
 | `bls-cpi-rent-us-metros` | active | -- | bls-cpi-rent-us-metros | 1 | 0 |
 | `census-acs-housing-costs-msa` | active | -- | census-acs-housing-costs-msa | 1 | 0 |
 | `ec-ameco-autumn-2026-2026-11-27` | active | -- | ec-ameco-autumn-2026-2026-11-27 | 1 | 0 |
+| `ecb-distributional-wealth-accounts-2026-12-01` | active | -- | ecb-distributional-wealth-accounts-2026-12-01 | 1 | 0 |
 | `european-football-club-control-2026-27` | active | -- | european-football-club-control-2026-27 | 1 | 0 |
+| `eurostat-debt-adjustment-incidence-2026-12-01` | active | -- | eurostat-debt-adjustment-incidence-2026-12-01 | 1 | 0 |
 | `eurostat-eu-convergence-education` | active | -- | eurostat-eu-convergence-education | 1 | 0 |
 | `eurostat-europe-quality-of-life-2026-12-01` | active | -- | eurostat-europe-quality-of-life-2026-12-01 | 1 | 0 |
 | `eurostat-food-vat-incidence` | active | -- | eurostat-food-vat-incidence | 1 | 0 |
 | `eurostat-government-capital-subsectors-2026-12-01` | active | -- | eurostat-government-capital-subsectors-2026-12-01 | 1 | 0 |
 | `eurostat-government-ppp-off-balance-2026-12-01` | active | -- | eurostat-government-ppp-off-balance-2026-12-01 | 1 | 0 |
 | `eurostat-government-spending-gdp-2026-11-28` | active | -- | eurostat-government-spending-gdp-2026-11-28 | 1 | 0 |
+| `eurostat-government-subsector-accounts-2026-12-01` | active | -- | eurostat-government-subsector-accounts-2026-12-01 | 1 | 0 |
+| `eurostat-income-consumption-wealth-2026-12-01` | active | -- | eurostat-income-consumption-wealth-2026-12-01 | 1 | 0 |
 | `eurostat-material-use` | active | -- | eurostat-material-use | 1 | 0 |
 | `eurostat-services-energy-time` | active | -- | eurostat-services-energy-time | 2 | 0 |
 | `eurostat-services-relative-prices` | active | -- | eurostat-services-relative-prices | 2 | 0 |
 | `ine-portugal-municipal-population-2023` | active | -- | ine-portugal-municipal-population-2023 | 1 | 0 |
 | `ine-portugal-new-lease-rents` | active | -- | ine-portugal-new-lease-rents | 0 | 0 |
+| `oecd-household-distribution-sector-debt-2026-12-01` | active | -- | oecd-household-distribution-sector-debt-2026-12-01 | 1 | 0 |
 | `oecd-share-prices-bond-yields-cpi` | active | -- | oecd-share-prices-bond-yields-cpi | 1 | 0 |
 | `online-retail-ii` | active | -- | online-retail-ii | 1 | 0 |
 | `ons-gross-median-weekly-pay` | active | -- | ons-gross-median-weekly-pay | 1 | 0 |
@@ -66,17 +71,22 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `bls-cpi-rent-us-metros` | current | `bls-cpi-rent-us-metros` | -- |
 | `medium-blog` | `census-acs-housing-costs-msa` | current | `census-acs-housing-costs-msa` | -- |
 | `medium-blog` | `ec-ameco-autumn-2026-2026-11-27` | current | `ec-ameco-autumn-2026-2026-11-27` | -- |
+| `medium-blog` | `ecb-distributional-wealth-accounts-2026-12-01` | current | `ecb-distributional-wealth-accounts-2026-12-01` | -- |
 | `medium-blog` | `european-football-club-control-2026-27` | current | `european-football-club-control-2026-27` | -- |
+| `medium-blog` | `eurostat-debt-adjustment-incidence-2026-12-01` | current | `eurostat-debt-adjustment-incidence-2026-12-01` | -- |
 | `medium-blog` | `eurostat-eu-convergence-education` | current | `eurostat-eu-convergence-education` | -- |
 | `medium-blog` | `eurostat-europe-quality-of-life-2026-12-01` | current | `eurostat-europe-quality-of-life-2026-12-01` | -- |
 | `medium-blog` | `eurostat-food-vat-incidence` | current | `eurostat-food-vat-incidence` | -- |
 | `medium-blog` | `eurostat-government-capital-subsectors-2026-12-01` | current | `eurostat-government-capital-subsectors-2026-12-01` | -- |
 | `medium-blog` | `eurostat-government-ppp-off-balance-2026-12-01` | current | `eurostat-government-ppp-off-balance-2026-12-01` | -- |
 | `medium-blog` | `eurostat-government-spending-gdp-2026-11-28` | current | `eurostat-government-spending-gdp-2026-11-28` | -- |
+| `medium-blog` | `eurostat-government-subsector-accounts-2026-12-01` | current | `eurostat-government-subsector-accounts-2026-12-01` | -- |
+| `medium-blog` | `eurostat-income-consumption-wealth-2026-12-01` | current | `eurostat-income-consumption-wealth-2026-12-01` | -- |
 | `medium-blog` | `eurostat-material-use` | current | `eurostat-material-use` | -- |
 | `medium-blog` | `eurostat-services-energy-time` | current | `eurostat-services-energy-time` | -- |
 | `medium-blog` | `eurostat-services-relative-prices` | current | `eurostat-services-relative-prices` | -- |
 | `medium-blog` | `ine-portugal-municipal-population-2023` | current | `ine-portugal-municipal-population-2023` | -- |
+| `medium-blog` | `oecd-household-distribution-sector-debt-2026-12-01` | current | `oecd-household-distribution-sector-debt-2026-12-01` | -- |
 | `medium-blog` | `oecd-share-prices-bond-yields-cpi` | current | `oecd-share-prices-bond-yields-cpi` | -- |
 | `medium-blog` | `online-retail-ii` | current | `online-retail-ii` | -- |
 | `medium-blog` | `portal-base-contracts-extract-2026-11-29` | current | `portal-base-contracts-extract-2026-11-29` | -- |

@@ -15,4 +15,6 @@ notes: Five folders read this snapshot through two contracts, data_sources/ec-am
   data_sources/ec-ameco-autumn-2026-2026-11-27.json (social-contract-break-dates,
   europe-pay-ratchet), each verifying bytes and SHA-256 after download. Before 2026-12-01 they
   downloaded the Commission's live URL; the bytes were the same, and all five reference outputs
-  were reproduced on this file.
+  were reproduced on this file. A sixth folder, wealth-debt-demand, reads this canonical copy through
+  data_sources/ec-ameco-autumn-2026-2026-11-27-canonical.json (Medium-Blog commit 2da20af), and a
+  seventh, debt-limit-who-pays, through the same contract (Medium-Blog commit 47bb5fc).

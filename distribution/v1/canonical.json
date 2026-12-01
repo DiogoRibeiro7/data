@@ -70,6 +70,28 @@
       "path": "datasets/ec-ameco-autumn-2026-2026-11-27"
     },
     {
+      "id": "ecb-distributional-wealth-accounts-2026-12-01",
+      "title": "ECB Distributional Wealth Accounts: household net wealth, assets and liabilities by wealth group, euro area and countries, 2009-Q1 to 2026-Q2",
+      "description": "Household net wealth and its components (deposits, debt securities, equity and investment fund shares, pension and life insurance entitlements, housing, business wealth, loans for house purchase, other loans, total assets and liabilities) by wealth group (bottom 50%, deciles 6 to 10), shares of net wealth of the bottom 50%, top 10% and top 5%, and the Gini coefficient, for the euro area at fixed composition (EA20 code I9, EA21 code I10) and 21 reporting countries, quarterly from 2009-Q1. One exact SDMX-CSV response (observations only), 118,920 rows; no transformation.",
+      "domain": [
+        "economics",
+        "household-finance",
+        "wealth-distribution",
+        "national-accounts"
+      ],
+      "snapshot": "DWA as served on 2026-12-01, last period 2026-Q2; manifest SHA-256 5eac72c57f134317afce224fde4164a6e4b9ae8db515da7d33b07bdf2fcfb995",
+      "source": {
+        "publisher": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/DWA"
+      },
+      "license": {
+        "name": "ECB statistics reuse policy (attribution required)",
+        "url": "https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/ecb-distributional-wealth-accounts-2026-12-01"
+    },
+    {
       "id": "european-football-club-control-2026-27",
       "title": "Who controls Europe's first-division football clubs, 2026/27: big five leagues and Liga Portugal",
       "description": "One row per club for the 114 first-division clubs of 2026/27 in England, Spain, Italy, Germany, France and Portugal. Controlling party, kind of controller, nationality, year control was taken, the route by which it was taken, multi-club links and the source of each row. Hand-compiled from public filings, federation transparency reports, club statements and press reports.",
@@ -90,6 +112,28 @@
         "redistribution": "allowed"
       },
       "path": "datasets/european-football-club-control-2026-27"
+    },
+    {
+      "id": "eurostat-debt-adjustment-incidence-2026-12-01",
+      "title": "Eurostat: who bore the adjustment after 2008 - income by decile, anchored poverty, deprivation, unemployment by age, education and duration, emigration, HICP",
+      "description": "Nine exact JSON-stat responses from Eurostat - EU-SILC income by quantile, mean and median income, Gini coefficient, poverty rate anchored at 2008 and severe material deprivation (ilc_di01, ilc_di03, ilc_di12, ilc_li22b, ilc_mddd11), EU-LFS unemployment rates by age and educational attainment and unemployed persons by duration (lfsa_urgaed, lfsa_ugad), emigration by citizenship (migr_emi1ctz) and the all-items HICP annual index (prc_hicp_aind), every reporting country and the EU and euro area aggregates, from 1996-2003 to the latest year. Only dimensions were narrowed in the queries, never countries. No transformation.",
+      "domain": [
+        "economics",
+        "labour-market",
+        "income-distribution",
+        "public-finance"
+      ],
+      "snapshot": "ilc_di01 updated 2026-10-23, ilc_di03 updated 2026-10-20, ilc_di12 updated 2026-11-12, ilc_li22b updated 2026-10-05, ilc_mddd11 updated 2025-10-28, lfsa_urgaed updated 2026-10-30, lfsa_ugad updated 2026-10-30, migr_emi1ctz updated 2026-11-28, prc_hicp_aind updated 2026-02-06; manifest SHA-256 ddca97cf59553472bc64cf6461625ccbdf9b4adc3a09206bb2e705707c912362",
+      "source": {
+        "publisher": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di01/default/table?lang=en"
+      },
+      "license": {
+        "name": "Eurostat statistical data reuse policy (attribution required)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-debt-adjustment-incidence-2026-12-01"
     },
     {
       "id": "eurostat-eu-convergence-education",
@@ -230,6 +274,50 @@
       "path": "datasets/eurostat-government-spending-gdp-2026-11-28"
     },
     {
+      "id": "eurostat-government-subsector-accounts-2026-12-01",
+      "title": "Eurostat: government accounts by subsector (central, state, local, social security funds), EU27, 1995–2025",
+      "description": "Revenue, expenditure, net lending and the flows between subsectors (social contributions, social benefits, current transfers within general government, property income) for general government (S13), central government (S1311), state government (S1312), local government (S1313) and social security funds (S1314), EU27, annual 1995–2025 in million euro and percent of GDP, quarterly net lending 1999–2026, with GDP and the economy's compensation of employees. Four exact JSON-stat responses, 102115 non-null cells; no transformation.",
+      "domain": [
+        "economics",
+        "public-finance",
+        "national-accounts",
+        "social-security"
+      ],
+      "snapshot": "gov_10a_main and gov_10q_ggnfa updated 2026-10-21T11:00:00+0200, nama_10_gdp updated 2026-11-30T23:00:00+0100; manifest SHA-256 c6de186195b9d5cf957949f835d7554e717cff4e9b92606579c5217fe05d1a95",
+      "source": {
+        "publisher": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table?lang=en"
+      },
+      "license": {
+        "name": "Eurostat statistical data reuse policy (attribution required)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-government-subsector-accounts-2026-12-01"
+    },
+    {
+      "id": "eurostat-income-consumption-wealth-2026-12-01",
+      "title": "Eurostat: joint distribution of income, consumption and wealth (propensity to consume and resource shares by quantile), 2010, 2015, 2020",
+      "description": "Two exact JSON-stat responses from Eurostat's experimental statistics on the joint distribution of household income, consumption and wealth (statistical matching of the Household Budget Survey, EU-SILC and the Household Finance and Consumption Survey) - the aggregate propensity to consume by income quintile (icw_sr_10) and the shares of households, disposable income, consumption and net wealth by income, consumption and wealth quantiles (icw_res_01), every country and the EU and euro area aggregates, reference years 2010, 2015 and 2020. No transformation.",
+      "domain": [
+        "economics",
+        "household-finance",
+        "consumption",
+        "wealth-distribution"
+      ],
+      "snapshot": "icw_sr_10 updated 2026-02-04, icw_res_01 updated 2026-06-17; manifest SHA-256 7a7785a1ed5cc7194d76391d64b1458a382f4ddd47d2a895ad1d511dc7c16510",
+      "source": {
+        "publisher": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/icw_sr_10/default/table?lang=en"
+      },
+      "license": {
+        "name": "Eurostat statistical data reuse policy (attribution required)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-income-consumption-wealth-2026-12-01"
+    },
+    {
       "id": "eurostat-material-use",
       "title": "Eurostat: EU material use, material footprint, circularity and waste treatment, with GDP, construction and population, 2000-2025",
       "description": "Ten Eurostat API responses, kept byte for byte, that measure how much material the EU and its member states use and where it goes: domestic material consumption by material group, the material footprint in raw material equivalents (also by final use), the circular material use rate, the material-flow data behind Eurostat's Sankey diagram, waste treatment by type, and GDP, construction output and population for the same countries. Snapshotted because Eurostat's API serves only the current vintage of each dataset.\n",
@@ -344,6 +432,29 @@
         "redistribution": "allowed"
       },
       "path": "datasets/ine-portugal-new-lease-rents"
+    },
+    {
+      "id": "oecd-household-distribution-sector-debt-2026-12-01",
+      "title": "OECD: debt and net lending by sector, distributional household accounts by income quintile, and wealth distribution, euro area members and the United States",
+      "description": "Three OECD SDMX-CSV responses, kept byte for byte. The financial dashboard gives debt of households, non-financial corporations and general government and net financial transactions by sector for the 17 OECD members that use the euro and the United States, annual to 2025. The distributional household accounts (Expert Group on Disparities in National Accounts) split household disposable income, saving, wages and property income by income quintile. The Wealth Distribution Database gives survey-based wealth shares (top 10%, top 5%, top 1%, bottom 40%) and debt indicators. Snapshotted because the OECD API serves only the current vintage.",
+      "domain": [
+        "economics",
+        "national-accounts",
+        "household-finance",
+        "debt",
+        "oecd"
+      ],
+      "snapshot": "OECD SDMX REST API, SDMX-CSV with labels, three queries retrieved 2026-12-01T19:21Z; manifest SHA-256 5c516debc2799c0233878aa8519ca06897bd60f26b8a823280851f54e3f5a0ba",
+      "source": {
+        "publisher": "Organisation for Economic Co-operation and Development (OECD)",
+        "url": "https://sdmx.oecd.org/public/rest/data"
+      },
+      "license": {
+        "name": "Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024)",
+        "url": "https://www.oecd.org/en/about/terms-conditions.html",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/oecd-household-distribution-sector-debt-2026-12-01"
     },
     {
       "id": "oecd-share-prices-bond-yields-cpi",

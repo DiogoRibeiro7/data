@@ -83,8 +83,24 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "ecb-distributional-wealth-accounts-2026-12-01",
+      "preferred_dataset_id": "ecb-distributional-wealth-accounts-2026-12-01",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "european-football-club-control-2026-27",
       "preferred_dataset_id": "european-football-club-control-2026-27",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "eurostat-debt-adjustment-incidence-2026-12-01",
+      "preferred_dataset_id": "eurostat-debt-adjustment-incidence-2026-12-01",
       "rationale": null,
       "status": "current"
     },
@@ -139,6 +155,22 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "eurostat-government-subsector-accounts-2026-12-01",
+      "preferred_dataset_id": "eurostat-government-subsector-accounts-2026-12-01",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "eurostat-income-consumption-wealth-2026-12-01",
+      "preferred_dataset_id": "eurostat-income-consumption-wealth-2026-12-01",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "eurostat-material-use",
       "preferred_dataset_id": "eurostat-material-use",
       "rationale": null,
@@ -165,6 +197,14 @@
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "ine-portugal-municipal-population-2023",
       "preferred_dataset_id": "ine-portugal-municipal-population-2023",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "oecd-household-distribution-sector-debt-2026-12-01",
+      "preferred_dataset_id": "oecd-household-distribution-sector-debt-2026-12-01",
       "rationale": null,
       "status": "current"
     },
@@ -284,6 +324,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "ecb-distributional-wealth-accounts-2026-12-01",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "ecb-distributional-wealth-accounts-2026-12-01",
+      "replacement_chain": [
+        "ecb-distributional-wealth-accounts-2026-12-01"
+      ],
+      "status": "active",
+      "title": "ECB Distributional Wealth Accounts: household net wealth, assets and liabilities by wealth group, euro area and countries, 2009-Q1 to 2026-Q2"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "european-football-club-control-2026-27",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -293,6 +348,21 @@
       ],
       "status": "active",
       "title": "Who controls Europe's first-division football clubs, 2026/27: big five leagues and Liga Portugal"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eurostat-debt-adjustment-incidence-2026-12-01",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-debt-adjustment-incidence-2026-12-01",
+      "replacement_chain": [
+        "eurostat-debt-adjustment-incidence-2026-12-01"
+      ],
+      "status": "active",
+      "title": "Eurostat: who bore the adjustment after 2008 - income by decile, anchored poverty, deprivation, unemployment by age, education and duration, emigration, HICP"
     },
     {
       "active_consumer_count": 1,
@@ -389,6 +459,36 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "eurostat-government-subsector-accounts-2026-12-01",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-government-subsector-accounts-2026-12-01",
+      "replacement_chain": [
+        "eurostat-government-subsector-accounts-2026-12-01"
+      ],
+      "status": "active",
+      "title": "Eurostat: government accounts by subsector (central, state, local, social security funds), EU27, 1995–2025"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eurostat-income-consumption-wealth-2026-12-01",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-income-consumption-wealth-2026-12-01",
+      "replacement_chain": [
+        "eurostat-income-consumption-wealth-2026-12-01"
+      ],
+      "status": "active",
+      "title": "Eurostat: joint distribution of income, consumption and wealth (propensity to consume and resource shares by quantile), 2010, 2015, 2020"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "eurostat-material-use",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -458,6 +558,21 @@
       ],
       "status": "active",
       "title": "INE Portugal: median new-lease rents, 2025"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "oecd-household-distribution-sector-debt-2026-12-01",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "oecd-household-distribution-sector-debt-2026-12-01",
+      "replacement_chain": [
+        "oecd-household-distribution-sector-debt-2026-12-01"
+      ],
+      "status": "active",
+      "title": "OECD: debt and net lending by sector, distributional household accounts by income quintile, and wealth distribution, euro area members and the United States"
     },
     {
       "active_consumer_count": 1,
@@ -628,10 +743,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 29,
-    "active_count": 26,
-    "canonical_dataset_count": 26,
-    "current_consumer_relationship_count": 29,
+    "active_consumer_relationship_count": 34,
+    "active_count": 31,
+    "canonical_dataset_count": 31,
+    "current_consumer_relationship_count": 34,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,
