@@ -83,6 +83,14 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "ec-cohesion-absorption-2026-12-01",
+      "preferred_dataset_id": "ec-cohesion-absorption-2026-12-01",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "ecb-distributional-wealth-accounts-2026-12-01",
       "preferred_dataset_id": "ecb-distributional-wealth-accounts-2026-12-01",
       "rationale": null,
@@ -173,6 +181,14 @@
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "eurostat-material-use",
       "preferred_dataset_id": "eurostat-material-use",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "eurostat-rrf-government-flows-2026-12-01",
+      "preferred_dataset_id": "eurostat-rrf-government-flows-2026-12-01",
       "rationale": null,
       "status": "current"
     },
@@ -271,6 +287,14 @@
       "preferred_dataset_id": "world-bank-wdi-gdp-resilience-2026-11-26",
       "rationale": null,
       "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "world-bank-wgi-2026-12-01",
+      "preferred_dataset_id": "world-bank-wgi-2026-12-01",
+      "rationale": null,
+      "status": "current"
     }
   ],
   "datasets": [
@@ -320,7 +344,7 @@
       "title": "European Commission AMECO database, autumn 2026 release as re-issued on 27 November 2026 (bulk file ameco0.zip)"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -515,7 +539,7 @@
       "title": "Eurostat: EU material use, material footprint, circularity and waste treatment, with GDP, construction and population, 2000-2025"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -770,7 +794,7 @@
       "title": "World Bank WDI: GDP, population and sectoral value added, 33 countries, 1995–2025"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -788,10 +812,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 34,
+    "active_consumer_relationship_count": 37,
     "active_count": 34,
     "canonical_dataset_count": 34,
-    "current_consumer_relationship_count": 34,
+    "current_consumer_relationship_count": 37,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,

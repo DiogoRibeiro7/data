@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **31**
-- Canonical files: **189**
-- Files with verified SHA-256: **189**
-- Canonical datasets with complete licence metadata: **31**
+- Canonical datasets: **34**
+- Canonical files: **205**
+- Files with verified SHA-256: **205**
+- Canonical datasets with complete licence metadata: **34**
 
 ## External sources
 
@@ -66,11 +66,11 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **4**
-- Active canonical relationships: **34**
+- Active canonical relationships: **37**
 - Deprecated relationships: **0**
-- Pinned contracts: **34 / 34**
+- Pinned contracts: **37 / 37**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **30**
+- Canonical datasets with >=1 active consumer: **33**
 - Canonical datasets with zero active consumers: **1**
 - Canonical dataset adoption coverage: **97%**
 - Lifecycle migration coverage: **100%** (0 / 0)
@@ -87,9 +87,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **31**
-- Added since baseline: **29**
-- Added with active consumers: **28**
+- Current canonical datasets: **34**
+- Added since baseline: **32**
+- Added with active consumers: **31**
 - Added with exemptions: **1**
 - Uncovered canonical datasets: **0**
 
@@ -98,6 +98,7 @@ Datasets added since baseline:
 - `bls-cpi-rent-us-metros`
 - `census-acs-housing-costs-msa`
 - `ec-ameco-autumn-2026-2026-11-27`
+- `ec-cohesion-absorption-2026-12-01`
 - `ecb-distributional-wealth-accounts-2026-12-01`
 - `european-football-club-control-2026-27`
 - `eurostat-debt-adjustment-incidence-2026-12-01`
@@ -110,6 +111,7 @@ Datasets added since baseline:
 - `eurostat-government-subsector-accounts-2026-12-01`
 - `eurostat-income-consumption-wealth-2026-12-01`
 - `eurostat-material-use`
+- `eurostat-rrf-government-flows-2026-12-01`
 - `eurostat-services-energy-time`
 - `eurostat-services-relative-prices`
 - `ine-portugal-municipal-population-2023`
@@ -124,6 +126,7 @@ Datasets added since baseline:
 - `unhcr-refugee-population-2024`
 - `world-bank-cwon-2024-gdp-resilience-2026-11-26`
 - `world-bank-wdi-gdp-resilience-2026-11-26`
+- `world-bank-wgi-2026-12-01`
 
 Adoption exemptions:
 
