@@ -83,6 +83,14 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "eurostat-government-ppp-off-balance-2026-12-01",
+      "preferred_dataset_id": "eurostat-government-ppp-off-balance-2026-12-01",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "eurostat-government-spending-gdp-2026-11-28",
       "preferred_dataset_id": "eurostat-government-spending-gdp-2026-11-28",
       "rationale": null,
@@ -115,6 +123,14 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "ine-portugal-municipal-population-2023",
+      "preferred_dataset_id": "ine-portugal-municipal-population-2023",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "oecd-share-prices-bond-yields-cpi",
       "preferred_dataset_id": "oecd-share-prices-bond-yields-cpi",
       "rationale": null,
@@ -125,6 +141,14 @@
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "online-retail-ii",
       "preferred_dataset_id": "online-retail-ii",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "portal-base-contracts-extract-2026-11-29",
+      "preferred_dataset_id": "portal-base-contracts-extract-2026-11-29",
       "rationale": null,
       "status": "current"
     },
@@ -268,7 +292,7 @@
       "title": "Eurostat: general government depreciation, capital transfers and subsector balances, EU27, 1995–2025"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -343,7 +367,7 @@
       "title": "Eurostat: industry prices, wages, hours and margins, consumer prices of services and goods, and price levels, EU 1995-2025"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -418,7 +442,7 @@
       "title": "ONS Explore Local Statistics: Gross median weekly pay"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -526,10 +550,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 20,
+    "active_consumer_relationship_count": 23,
     "active_count": 24,
     "canonical_dataset_count": 24,
-    "current_consumer_relationship_count": 20,
+    "current_consumer_relationship_count": 23,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,

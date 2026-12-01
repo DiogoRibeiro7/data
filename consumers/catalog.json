@@ -121,6 +121,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "4a6ce548ef9606c7894b44e7d00934328a09430e",
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "eurostat-government-ppp-off-balance-2026-12-01",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/4a6ce548ef9606c7894b44e7d00934328a09430e/data_sources/eurostat-government-ppp-off-balance-2026-12-01.json",
+      "path": "datasets/eurostat-government-ppp-off-balance-2026-12-01/raw/gov_cl_ppp.json",
+      "registry_commit": "76691b864e8eb3caebeace2a93b3de60638c2408",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "3eeef728a8eb6f4f3df5a9a8f1ad8a8c9916f050a0ac90803cf11a1d199ba22d",
+      "status": "active"
+    },
+    {
       "consumer_commit": "e699c5341bc31eb6764057e800a851bcf5ed7fb0",
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
@@ -169,6 +181,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "4a6ce548ef9606c7894b44e7d00934328a09430e",
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "ine-portugal-municipal-population-2023",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/4a6ce548ef9606c7894b44e7d00934328a09430e/data_sources/ine-portugal-municipal-population-2023.json",
+      "path": "datasets/ine-portugal-municipal-population-2023/raw/population_2023.json",
+      "registry_commit": "76691b864e8eb3caebeace2a93b3de60638c2408",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "fd066a308c7f4e355365e1274a582d8a95121238bd2cd1b5353d2b8cba819f34",
+      "status": "active"
+    },
+    {
       "consumer_commit": "29ce33635bbc2e5050fb70ee9b2930c00e6f448b",
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
@@ -190,6 +214,18 @@
       "registry_commit": "e90eed21a474c0a54ab9bf658c01dbd778bf58f1",
       "registry_repository": "DiogoRibeiro7/data",
       "sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "4a6ce548ef9606c7894b44e7d00934328a09430e",
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "portal-base-contracts-extract-2026-11-29",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/4a6ce548ef9606c7894b44e7d00934328a09430e/data_sources/portal-base-contracts-extract-2026-11-29.json",
+      "path": "datasets/portal-base-contracts-extract-2026-11-29/derived/manifest.json",
+      "registry_commit": "76691b864e8eb3caebeace2a93b3de60638c2408",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "0c6fedafa8cd4616ca73fd70ed69a0957c2808f2f59aa54a306c188eec022898",
       "status": "active"
     },
     {
