@@ -15,9 +15,9 @@ under CC BY 4.0, so a stored snapshot already settles redistribution.
 
 | File | Bytes | SHA-256 |
 | --- | ---: | --- |
-| `raw/relocations.csv` | 2,750 | `3c3d67bd11a9987d5778ed60b7f08f78bb8ce5c2375da93c791ae507345c7efc` |
-| `raw/league_sizes.csv` | 1,236 | `30ffc233cd2c245412fe4c69624bf6141e9de93d81358b1bb76625b2badb024d` |
-| `raw/guardrails.csv` | 462 | `e4261028856e345281ea6fed71f5d6ace548685dc7d609a86ac06993a5767645` |
+| `raw/relocations.csv` | 2,693 | `dc041a280e9a3cb3b9b99e4b1809beb31bd791ec14bd7616ea9fec9c256a6277` |
+| `raw/league_sizes.csv` | 1,174 | `14c5b8901ffb889633ec11ef7aa810d542c80391aefe0e87c2ab7cb98b9de1b9` |
+| `raw/guardrails.csv` | 450 | `505cae84e1eb946b82014f8d1e3d2eb4aa02a695affd77ee8be5478d267d984d` |
 
 ## What counts as a relocation
 
