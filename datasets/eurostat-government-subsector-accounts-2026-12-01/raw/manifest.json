@@ -1,0 +1,55 @@
+{
+  "files": [
+    {
+      "bytes": 1413412,
+      "dataset": "gov_10a_main",
+      "doi": "10.2908/GOV_10A_MAIN",
+      "items_missing": [],
+      "non_null_observations": 74644,
+      "path": "annual_mio_eur.json",
+      "retrieved_utc": "2026-12-01T18:41:00.885904+00:00",
+      "sha256": "f3d80839f71143976a7e7d444aa6f2921f29948e7c2b801e23f2954c21eb3ba8",
+      "source_updated": "2026-10-21T11:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?lang=EN&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&sinceTimePeriod=1995&untilTimePeriod=2025&freq=A&unit=MIO_EUR&sector=S13&sector=S1311&sector=S1312&sector=S1313&sector=S1314&na_item=B9&na_item=TR&na_item=TE&na_item=D61REC&na_item=D611REC&na_item=D613REC&na_item=D62PAY&na_item=D62PAY_GF1002&na_item=D632PAY&na_item=D73REC&na_item=D73PAY&na_item=D7REC&na_item=D7PAY&na_item=D7PAY_S1314&na_item=D9PAY_S1314&na_item=D4PAY_S1314&na_item=D4REC&na_item=D41REC&na_item=D41PAY&na_item=D9REC&na_item=D9PAY&na_item=D2REC&na_item=D5REC&na_item=D1PAY&na_item=P2"
+    },
+    {
+      "bytes": 298874,
+      "dataset": "gov_10a_main",
+      "doi": "10.2908/GOV_10A_MAIN",
+      "items_missing": [],
+      "non_null_observations": 19227,
+      "path": "annual_pc_gdp.json",
+      "retrieved_utc": "2026-12-01T18:41:01.872864+00:00",
+      "sha256": "c1eacd74a8599891cd9adc43ed1db9c14475999db316413f4bd56ef3f245eb48",
+      "source_updated": "2026-10-21T11:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?lang=EN&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&sinceTimePeriod=1995&untilTimePeriod=2025&freq=A&unit=PC_GDP&sector=S13&sector=S1311&sector=S1312&sector=S1313&sector=S1314&na_item=B9&na_item=TR&na_item=TE&na_item=D61REC&na_item=D62PAY&na_item=D73REC"
+    },
+    {
+      "bytes": 113280,
+      "dataset": "gov_10q_ggnfa",
+      "doi": "10.2908/GOV_10Q_GGNFA",
+      "items_missing": [],
+      "non_null_observations": 6570,
+      "path": "quarterly_b9_mio_eur.json",
+      "retrieved_utc": "2026-12-01T18:41:02.587776+00:00",
+      "sha256": "1c9e930db554ab56b7dd3c4798214af679d7f2a24757c0fead1effd4fa06a632",
+      "source_updated": "2026-10-21T11:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10q_ggnfa?lang=EN&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&sinceTimePeriod=1999-Q1&untilTimePeriod=2026-Q4&freq=Q&unit=MIO_EUR&s_adj=NSA&sector=S13&sector=S1311&sector=S1312&sector=S1313&sector=S1314&na_item=B9"
+    },
+    {
+      "bytes": 29720,
+      "dataset": "nama_10_gdp",
+      "doi": "10.2908/NAMA_10_GDP",
+      "items_missing": [],
+      "non_null_observations": 1674,
+      "path": "economy_d1_gdp.json",
+      "retrieved_utc": "2026-12-01T18:41:03.456966+00:00",
+      "sha256": "4b6d2e4001311e0574a8dd4250cd2db5e2ce617094eb8ec2c1c453ef762a90fb",
+      "source_updated": "2026-11-30T23:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?lang=EN&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&sinceTimePeriod=1995&untilTimePeriod=2025&freq=A&unit=CP_MEUR&na_item=B1GQ&na_item=D1"
+    }
+  ],
+  "reuse_policy": "https://ec.europa.eu/eurostat/help/copyright-notice",
+  "source": "Eurostat",
+  "status": "candidate-not-canonical"
+}

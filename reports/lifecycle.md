@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **26**
-- Active: **26**
+- Canonical datasets: **27**
+- Active: **27**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -31,6 +31,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-government-capital-subsectors-2026-12-01` | active | -- | eurostat-government-capital-subsectors-2026-12-01 | 1 | 0 |
 | `eurostat-government-ppp-off-balance-2026-12-01` | active | -- | eurostat-government-ppp-off-balance-2026-12-01 | 1 | 0 |
 | `eurostat-government-spending-gdp-2026-11-28` | active | -- | eurostat-government-spending-gdp-2026-11-28 | 1 | 0 |
+| `eurostat-government-subsector-accounts-2026-12-01` | active | -- | eurostat-government-subsector-accounts-2026-12-01 | 0 | 0 |
 | `eurostat-material-use` | active | -- | eurostat-material-use | 1 | 0 |
 | `eurostat-services-energy-time` | active | -- | eurostat-services-energy-time | 1 | 0 |
 | `eurostat-services-relative-prices` | active | -- | eurostat-services-relative-prices | 1 | 0 |

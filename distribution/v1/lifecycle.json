@@ -353,6 +353,21 @@
       "title": "Eurostat: government expenditure, value added and GDP, EU27, 1995–2025"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eurostat-government-subsector-accounts-2026-12-01",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-government-subsector-accounts-2026-12-01",
+      "replacement_chain": [
+        "eurostat-government-subsector-accounts-2026-12-01"
+      ],
+      "status": "active",
+      "title": "Eurostat: government accounts by subsector (central, state, local, social security funds), EU27, 1995–2025"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -597,8 +612,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 25,
-    "active_count": 26,
-    "canonical_dataset_count": 26,
+    "active_count": 27,
+    "canonical_dataset_count": 27,
     "current_consumer_relationship_count": 25,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
