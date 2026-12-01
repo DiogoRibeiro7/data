@@ -60,6 +60,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "ecb-distributional-wealth-accounts-2026-12-01",
+      "license_name": "ECB statistics reuse policy (attribution required)",
+      "metadata_path": "datasets/ecb-distributional-wealth-accounts-2026-12-01/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "ECB Distributional Wealth Accounts: household net wealth, assets and liabilities by wealth group, euro area and countries, 2009-Q1 to 2026-Q2"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "european-football-club-control-2026-27",
       "license_name": "CC BY 4.0",
       "metadata_path": "datasets/european-football-club-control-2026-27/metadata.yaml",
@@ -132,6 +141,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "eurostat-income-consumption-wealth-2026-12-01",
+      "license_name": "Eurostat statistical data reuse policy (attribution required)",
+      "metadata_path": "datasets/eurostat-income-consumption-wealth-2026-12-01/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Eurostat: joint distribution of income, consumption and wealth (propensity to consume and resource shares by quantile), 2010, 2015, 2020"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "eurostat-material-use",
       "license_name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
       "metadata_path": "datasets/eurostat-material-use/metadata.yaml",
@@ -174,6 +192,15 @@
       "reason": "canonical metadata explicitly permits redistribution",
       "redistribution": "allowed",
       "title": "INE Portugal: median new-lease rents, 2025"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "oecd-household-distribution-sector-debt-2026-12-01",
+      "license_name": "Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024)",
+      "metadata_path": "datasets/oecd-household-distribution-sector-debt-2026-12-01/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "OECD: debt and net lending by sector, distributional household accounts by income quintile, and wealth distribution, euro area members and the United States"
     },
     {
       "byte_archive_eligibility": "eligible",
@@ -894,8 +921,8 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 27,
-    "canonical_dataset_count": 27,
+    "canonical_byte_archive_eligible_count": 30,
+    "canonical_dataset_count": 30,
     "canonical_metadata_only_count": 0,
     "external_metadata_only_count": 99,
     "external_source_count": 99,

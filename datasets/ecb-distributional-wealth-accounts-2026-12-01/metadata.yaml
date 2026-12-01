@@ -1,0 +1,43 @@
+schema_version: 1
+id: ecb-distributional-wealth-accounts-2026-12-01
+title: 'ECB Distributional Wealth Accounts: household net wealth, assets and liabilities by wealth group, euro area and countries, 2009-Q1 to 2026-Q2'
+description: Household net wealth and its components (deposits, debt securities, equity and investment fund shares,
+  pension and life insurance entitlements, housing, business wealth, loans for house purchase, other loans, total
+  assets and liabilities) by wealth group (bottom 50%, deciles 6 to 10), shares of net wealth of the bottom 50%, top
+  10% and top 5%, and the Gini coefficient, for the euro area at fixed composition (EA20 code I9, EA21 code I10) and 21
+  reporting countries, quarterly from 2009-Q1. One exact SDMX-CSV response (observations only), 118,920 rows; no
+  transformation.
+domain:
+- economics
+- household-finance
+- wealth-distribution
+- national-accounts
+source:
+  publisher: European Central Bank
+  url: https://data.ecb.europa.eu/data/datasets/DWA
+  retrieved_at: '2026-12-01'
+  snapshot: DWA as served on 2026-12-01, last period 2026-Q2; manifest SHA-256 5eac72c57f134317afce224fde4164a6e4b9ae8db515da7d33b07bdf2fcfb995
+license:
+  name: ECB statistics reuse policy (attribution required)
+  url: https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html
+  redistribution: allowed
+citation:
+  text: European Central Bank, Distributional Wealth Accounts (DWA), experimental statistics, retrieved 2026-12-01.
+  url: https://data.ecb.europa.eu/data/datasets/DWA
+files:
+- path: raw/dwa.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: 514b7d1394b763764fa5d77f0ff4efd9a4edd6c9e4e98f1378e9df1c3759e8a6
+  notes: 'Exact response, ECB DWA SDMX-CSV (observations only), households (S14), net wealth and its main assets and liabilities by wealth group, euro area and reporting countries, quarterly 2009-Q1 to 2026-Q2; 9566373 bytes; 118920 rows; retrieved 2026-12-01T19:30:52.256271+00:00;
+    URL: https://data-api.ecb.europa.eu/service/data/DWA/Q..S14.A+L+N+_Z.LE+_Z.F2M+F3+F5+F52+F62+F_NNA+NUB+NUN+F4B+F4X+NWA.B50+D6+D7+D8+D9+D10+T10+T5+_Z.EUR+PT+GI.S.N?format=csvdata&detail=dataonly'
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 5eac72c57f134317afce224fde4164a6e4b9ae8db515da7d33b07bdf2fcfb995
+  notes: Original acquisition manifest, not an observation response.
+lineage: []
