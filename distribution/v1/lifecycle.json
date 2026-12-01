@@ -268,6 +268,21 @@
       "title": "Eurostat: general government depreciation, capital transfers and subsector balances, EU27, 1995–2025"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eurostat-government-ppp-off-balance-2026-12-01",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-government-ppp-off-balance-2026-12-01",
+      "replacement_chain": [
+        "eurostat-government-ppp-off-balance-2026-12-01"
+      ],
+      "status": "active",
+      "title": "Eurostat: liabilities of PPPs recorded off the government balance sheet, EU27, 2010–2024"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -332,6 +347,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "ine-portugal-municipal-population-2023",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "ine-portugal-municipal-population-2023",
+      "replacement_chain": [
+        "ine-portugal-municipal-population-2023"
+      ],
+      "status": "active",
+      "title": "INE Portugal: resident population by municipality, 2023 estimates"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "ine-portugal-new-lease-rents",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -386,6 +416,21 @@
       ],
       "status": "active",
       "title": "ONS Explore Local Statistics: Gross median weekly pay"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "portal-base-contracts-extract-2026-11-29",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "portal-base-contracts-extract-2026-11-29",
+      "replacement_chain": [
+        "portal-base-contracts-extract-2026-11-29"
+      ],
+      "status": "active",
+      "title": "Portal BASE (IMPIC): Portuguese public contracts 2012–2026, pseudonymised extract of the 29 November 2026 files"
     },
     {
       "active_consumer_count": 1,
@@ -482,8 +527,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 20,
-    "active_count": 21,
-    "canonical_dataset_count": 21,
+    "active_count": 24,
+    "canonical_dataset_count": 24,
     "current_consumer_relationship_count": 20,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

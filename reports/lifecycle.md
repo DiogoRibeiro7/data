@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **21**
-- Active: **21**
+- Canonical datasets: **24**
+- Active: **24**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -28,14 +28,17 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-europe-quality-of-life-2026-12-01` | active | -- | eurostat-europe-quality-of-life-2026-12-01 | 1 | 0 |
 | `eurostat-food-vat-incidence` | active | -- | eurostat-food-vat-incidence | 1 | 0 |
 | `eurostat-government-capital-subsectors-2026-12-01` | active | -- | eurostat-government-capital-subsectors-2026-12-01 | 1 | 0 |
+| `eurostat-government-ppp-off-balance-2026-12-01` | active | -- | eurostat-government-ppp-off-balance-2026-12-01 | 0 | 0 |
 | `eurostat-government-spending-gdp-2026-11-28` | active | -- | eurostat-government-spending-gdp-2026-11-28 | 1 | 0 |
 | `eurostat-material-use` | active | -- | eurostat-material-use | 1 | 0 |
 | `eurostat-services-energy-time` | active | -- | eurostat-services-energy-time | 1 | 0 |
 | `eurostat-services-relative-prices` | active | -- | eurostat-services-relative-prices | 1 | 0 |
+| `ine-portugal-municipal-population-2023` | active | -- | ine-portugal-municipal-population-2023 | 0 | 0 |
 | `ine-portugal-new-lease-rents` | active | -- | ine-portugal-new-lease-rents | 0 | 0 |
 | `oecd-share-prices-bond-yields-cpi` | active | -- | oecd-share-prices-bond-yields-cpi | 1 | 0 |
 | `online-retail-ii` | active | -- | online-retail-ii | 1 | 0 |
 | `ons-gross-median-weekly-pay` | active | -- | ons-gross-median-weekly-pay | 1 | 0 |
+| `portal-base-contracts-extract-2026-11-29` | active | -- | portal-base-contracts-extract-2026-11-29 | 0 | 0 |
 | `shi-2026-ssb-adhd-study-estimates` | active | -- | shi-2026-ssb-adhd-study-estimates | 1 | 0 |
 | `structural-break-ar1-benchmark-2026` | active | -- | structural-break-ar1-benchmark-2026 | 1 | 0 |
 | `ucdp-ged-25-1` | active | -- | ucdp-ged-25-1 | 1 | 0 |
