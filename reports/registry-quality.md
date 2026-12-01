@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **18**
-- Canonical files: **123**
-- Files with verified SHA-256: **123**
-- Canonical datasets with complete licence metadata: **18**
+- Canonical datasets: **19**
+- Canonical files: **124**
+- Files with verified SHA-256: **124**
+- Canonical datasets with complete licence metadata: **19**
 
 ## External sources
 
@@ -67,13 +67,13 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **3**
-- Active canonical relationships: **17**
+- Active canonical relationships: **18**
 - Deprecated relationships: **0**
-- Pinned contracts: **17 / 17**
+- Pinned contracts: **18 / 18**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **17**
+- Canonical datasets with >=1 active consumer: **18**
 - Canonical datasets with zero active consumers: **1**
-- Canonical dataset adoption coverage: **94%**
+- Canonical dataset adoption coverage: **95%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -87,9 +87,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **18**
-- Added since baseline: **16**
-- Added with active consumers: **15**
+- Current canonical datasets: **19**
+- Added since baseline: **17**
+- Added with active consumers: **16**
 - Added with exemptions: **1**
 - Uncovered canonical datasets: **0**
 
@@ -97,6 +97,7 @@ Datasets added since baseline:
 
 - `bls-cpi-rent-us-metros`
 - `census-acs-housing-costs-msa`
+- `european-football-club-control-2026-27`
 - `eurostat-eu-convergence-education`
 - `eurostat-food-vat-incidence`
 - `eurostat-government-spending-gdp-2026-11-28`
