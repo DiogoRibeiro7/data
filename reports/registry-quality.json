@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 30,
-    "dataset_count": 30,
-    "file_count": 179,
-    "verified_checksum_files": 179
+    "complete_license_datasets": 31,
+    "dataset_count": 31,
+    "file_count": 189,
+    "verified_checksum_files": 189
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -15,6 +15,7 @@
       "ec-ameco-autumn-2026-2026-11-27",
       "ecb-distributional-wealth-accounts-2026-12-01",
       "european-football-club-control-2026-27",
+      "eurostat-debt-adjustment-incidence-2026-12-01",
       "eurostat-eu-convergence-education",
       "eurostat-europe-quality-of-life-2026-12-01",
       "eurostat-food-vat-incidence",
@@ -40,13 +41,14 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 30,
+    "current_dataset_count": 31,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "census-acs-housing-costs-msa",
       "ec-ameco-autumn-2026-2026-11-27",
       "ecb-distributional-wealth-accounts-2026-12-01",
       "european-football-club-control-2026-27",
+      "eurostat-debt-adjustment-incidence-2026-12-01",
       "eurostat-eu-convergence-education",
       "eurostat-europe-quality-of-life-2026-12-01",
       "eurostat-food-vat-incidence",
@@ -94,9 +96,9 @@
       "displacement-risk-lab-dynamodb",
       "medium-blog"
     ],
-    "active_relationship_count": 29,
-    "canonical_dataset_adoption_coverage": 0.9666666666666667,
-    "canonical_datasets_with_consumers": 29,
+    "active_relationship_count": 30,
+    "canonical_dataset_adoption_coverage": 0.967741935483871,
+    "canonical_datasets_with_consumers": 30,
     "canonical_datasets_without_consumers": 1,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
@@ -104,6 +106,7 @@
       "ec-ameco-autumn-2026-2026-11-27",
       "ecb-distributional-wealth-accounts-2026-12-01",
       "european-football-club-control-2026-27",
+      "eurostat-debt-adjustment-incidence-2026-12-01",
       "eurostat-eu-convergence-education",
       "eurostat-europe-quality-of-life-2026-12-01",
       "eurostat-food-vat-incidence",
@@ -143,7 +146,7 @@
     "migration_planned_count": 0,
     "migration_required_count": 0,
     "migration_retained_count": 0,
-    "pinned_contract_count": 29,
+    "pinned_contract_count": 30,
     "pinned_contract_coverage": 1.0,
     "uncovered_datasets_without_consumers": []
   },

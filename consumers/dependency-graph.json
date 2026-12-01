@@ -69,6 +69,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "eurostat-debt-adjustment-incidence-2026-12-01",
+          "path": "datasets/eurostat-debt-adjustment-incidence-2026-12-01/raw/ilc_di01.json",
+          "registry_commit": "4a19b859e6626be0557fe7013897c4f983b3a101",
+          "sha256": "667734ac7b4484ed8a97b70c2054fa0e7b2c0222a2e2a7abadd403872562c1c1",
+          "status": "active"
+        },
+        {
           "dataset_id": "eurostat-eu-convergence-education",
           "path": "datasets/eurostat-eu-convergence-education/raw/nama_10_pc.json",
           "registry_commit": "c5efef4299c409cfd9881317f4166e24ffa40084",
@@ -276,6 +283,18 @@
           "path": "datasets/european-football-club-control-2026-27/raw/clubs.csv",
           "registry_commit": "34be2dd6c3b4417707b4738b4d4195bc4955ca79",
           "sha256": "16bb039d4d02f3f4c6902d50427f8661600020cb5d5cdd91cfb07869ba0f50d8",
+          "status": "active"
+        }
+      ]
+    },
+    "eurostat-debt-adjustment-incidence-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/eurostat-debt-adjustment-incidence-2026-12-01/raw/ilc_di01.json",
+          "registry_commit": "4a19b859e6626be0557fe7013897c4f983b3a101",
+          "sha256": "667734ac7b4484ed8a97b70c2054fa0e7b2c0222a2e2a7abadd403872562c1c1",
           "status": "active"
         }
       ]

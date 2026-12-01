@@ -1,0 +1,14 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: eurostat-debt-adjustment-incidence-2026-12-01
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 4a19b859e6626be0557fe7013897c4f983b3a101
+path: datasets/eurostat-debt-adjustment-incidence-2026-12-01/raw/ilc_di01.json
+sha256: 667734ac7b4484ed8a97b70c2054fa0e7b2c0222a2e2a7abadd403872562c1c1
+consumer_commit: 47bb5fcd3c4324a4cc038ea9cd78ae210059d902
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/47bb5fcd3c4324a4cc038ea9cd78ae210059d902/data_sources/eurostat-debt-adjustment-incidence-2026-12-01.json
+notes: Consumer folder debt-limit-who-pays verifies every file of the dataset by path, size and SHA-256
+  (fetch.py) and rebuilds its tables on each run; reference output debt-limit-who-pays/output.txt.
