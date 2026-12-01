@@ -57,7 +57,7 @@
         "corporate-ownership",
         "europe"
       ],
-      "snapshot": "Author compilation, state of control as of 1 December 2026; 77 rows checked against 2025-2026 sources retrieved on 1 December 2026, 37 rows resting on long-standing public record",
+      "snapshot": "Author compilation; 78 rows verified against 2025-2026 sources retrieved on 1 December 2026; 36 rows resting on long-standing public record, not re-verified as of 1 December 2026",
       "source": {
         "publisher": "Diogo Ribeiro (compilation of public sources listed per row)",
         "url": "https://github.com/DiogoRibeiro7/data/tree/main/datasets/european-football-club-control-2026-27"
