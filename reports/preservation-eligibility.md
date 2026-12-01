@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **37**
-- Canonical byte-archive eligible: **37**
+- Canonical datasets: **39**
+- Canonical byte-archive eligible: **39**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **104**
 - Legacy packages (metadata-only): **2**
@@ -18,6 +18,7 @@ the recorded upstream licence/terms.
 | Dataset | Eligibility | Redistribution | Licence |
 | --- | --- | --- | --- |
 | `bls-cpi-rent-us-metros` | eligible | allowed | U.S. Government work, public domain (17 U.S.C. 105) |
+| `boem-gulf-of-mexico-lease-sale-bids-2026-12-02` | eligible | allowed | U.S. federal government work (generally public domain) |
 | `census-acs-housing-costs-msa` | eligible | allowed | U.S. Government work, public domain (17 U.S.C. 105) |
 | `ec-ameco-autumn-2026-2026-11-27` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU) |
 | `ecb-distributional-wealth-accounts-2026-12-01` | eligible | allowed | ECB statistics reuse policy (attribution required) |
@@ -37,6 +38,7 @@ the recorded upstream licence/terms.
 | `eurostat-services-energy-time` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-services-relative-prices` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-urban-audit-cities-fuas-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
+| `imhof-wallimann-bid-rigging-tenders-2026-12-02` | eligible | allowed | CC BY 4.0 |
 | `ine-portugal-centre-users-homes-2026-12-01` | eligible | allowed | CC BY 4.0 (INE statistical information) |
 | `ine-portugal-metro-ridership-2026-12-01` | eligible | allowed | CC BY 4.0 (INE statistical information) |
 | `ine-portugal-municipal-infrastructure-2026-12-01` | eligible | allowed | CC BY 4.0 (INE statistical information) |

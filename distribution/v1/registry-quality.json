@@ -1,12 +1,14 @@
 {
   "canonical": {
-    "complete_license_datasets": 37,
-    "dataset_count": 37,
-    "file_count": 263,
-    "verified_checksum_files": 263
+    "complete_license_datasets": 39,
+    "dataset_count": 39,
+    "file_count": 289,
+    "verified_checksum_files": 289
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
+      "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
+      "imhof-wallimann-bid-rigging-tenders-2026-12-02",
       "ine-portugal-new-lease-rents"
     ],
     "added_datasets_with_consumers": [
@@ -47,9 +49,10 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 37,
+    "current_dataset_count": 39,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
+      "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
       "census-acs-housing-costs-msa",
       "ec-ameco-autumn-2026-2026-11-27",
       "ecb-distributional-wealth-accounts-2026-12-01",
@@ -69,6 +72,7 @@
       "eurostat-services-energy-time",
       "eurostat-services-relative-prices",
       "eurostat-urban-audit-cities-fuas-2026-12-01",
+      "imhof-wallimann-bid-rigging-tenders-2026-12-02",
       "ine-portugal-centre-users-homes-2026-12-01",
       "ine-portugal-metro-ridership-2026-12-01",
       "ine-portugal-municipal-infrastructure-2026-12-01",
@@ -87,6 +91,8 @@
     ],
     "datasets_removed_since_baseline": [],
     "exemptions": {
+      "boem-gulf-of-mexico-lease-sale-bids-2026-12-02": "Acquired on 2026-12-01 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/4985bab8b346df1c1a3e3859b52ae89d031bf3e1/data_sources/boem-gulf-of-mexico-lease-sale-bids.json. medium-blog/auction-entry-boem switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
+      "imhof-wallimann-bid-rigging-tenders-2026-12-02": "Acquired on 2026-12-01 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/4985bab8b346df1c1a3e3859b52ae89d031bf3e1/data_sources/imhof-wallimann-bid-rigging-tenders.json. medium-blog/bid-rigging-screens switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "ine-portugal-new-lease-rents": "Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes."
     },
     "uncovered_datasets": []
@@ -111,9 +117,9 @@
       "medium-blog"
     ],
     "active_relationship_count": 40,
-    "canonical_dataset_adoption_coverage": 0.972972972972973,
+    "canonical_dataset_adoption_coverage": 0.9230769230769231,
     "canonical_datasets_with_consumers": 36,
-    "canonical_datasets_without_consumers": 1,
+    "canonical_datasets_without_consumers": 3,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "census-acs-housing-costs-msa",
@@ -153,10 +159,14 @@
       "world-bank-wdi-gdp-resilience-2026-11-26"
     ],
     "datasets_without_consumers": [
+      "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
+      "imhof-wallimann-bid-rigging-tenders-2026-12-02",
       "ine-portugal-new-lease-rents"
     ],
     "deprecated_relationship_count": 0,
     "exempted_datasets_without_consumers": [
+      "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
+      "imhof-wallimann-bid-rigging-tenders-2026-12-02",
       "ine-portugal-new-lease-rents"
     ],
     "migration_applicable_relationship_count": 0,

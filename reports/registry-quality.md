@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **37**
-- Canonical files: **263**
-- Files with verified SHA-256: **263**
-- Canonical datasets with complete licence metadata: **37**
+- Canonical datasets: **39**
+- Canonical files: **289**
+- Files with verified SHA-256: **289**
+- Canonical datasets with complete licence metadata: **39**
 
 ## External sources
 
@@ -67,8 +67,8 @@ External source usage annotations:
 - Pinned contracts: **40 / 40**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **36**
-- Canonical datasets with zero active consumers: **1**
-- Canonical dataset adoption coverage: **97%**
+- Canonical datasets with zero active consumers: **3**
+- Canonical dataset adoption coverage: **92%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -83,15 +83,16 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **37**
-- Added since baseline: **35**
+- Current canonical datasets: **39**
+- Added since baseline: **37**
 - Added with active consumers: **34**
-- Added with exemptions: **1**
+- Added with exemptions: **3**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
 
 - `bls-cpi-rent-us-metros`
+- `boem-gulf-of-mexico-lease-sale-bids-2026-12-02`
 - `census-acs-housing-costs-msa`
 - `ec-ameco-autumn-2026-2026-11-27`
 - `ecb-distributional-wealth-accounts-2026-12-01`
@@ -111,6 +112,7 @@ Datasets added since baseline:
 - `eurostat-services-energy-time`
 - `eurostat-services-relative-prices`
 - `eurostat-urban-audit-cities-fuas-2026-12-01`
+- `imhof-wallimann-bid-rigging-tenders-2026-12-02`
 - `ine-portugal-centre-users-homes-2026-12-01`
 - `ine-portugal-metro-ridership-2026-12-01`
 - `ine-portugal-municipal-infrastructure-2026-12-01`
@@ -129,6 +131,8 @@ Datasets added since baseline:
 
 Adoption exemptions:
 
+- `boem-gulf-of-mexico-lease-sale-bids-2026-12-02`: Acquired on 2026-12-01 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/4985bab8b346df1c1a3e3859b52ae89d031bf3e1/data_sources/boem-gulf-of-mexico-lease-sale-bids.json. medium-blog/auction-entry-boem switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `imhof-wallimann-bid-rigging-tenders-2026-12-02`: Acquired on 2026-12-01 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/4985bab8b346df1c1a3e3859b52ae89d031bf3e1/data_sources/imhof-wallimann-bid-rigging-tenders.json. medium-blog/bid-rigging-screens switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `ine-portugal-new-lease-rents`: Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.
 
 ## Legacy quarantine

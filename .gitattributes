@@ -47,3 +47,5 @@ datasets/eurostat-urban-audit-cities-fuas-2026-12-01/raw/** -text
 datasets/ine-portugal-metro-ridership-2026-12-01/raw/** -text
 datasets/ine-portugal-centre-users-homes-2026-12-01/raw/** -text
 datasets/ine-portugal-municipal-infrastructure-2026-12-01/raw/** -text
+datasets/boem-gulf-of-mexico-lease-sale-bids-2026-12-02/raw/** -text
+datasets/imhof-wallimann-bid-rigging-tenders-2026-12-02/raw/** -text
