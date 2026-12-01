@@ -1,0 +1,55 @@
+schema_version: 1
+id: structural-break-ar1-benchmark-2026
+title: 'Structural-break benchmark: simulated AR(1) series with a known break (13 scenarios, 100 replications each)'
+description: >-
+  Synthetic benchmark with ground truth for testing forecasting methods and break detectors. 1,300 series
+  of 301 observations from an AR(1) process around a level (persistence 0.6, unit innovation variance before any
+  break), one row per series, in 13 scenarios: no break; a level shift of 0.5, 1 or 2 innovation standard deviations
+  at index 120, 220 or 270; the innovation standard deviation doubling at 220 or 270; persistence rising from 0.6 to
+  0.9 at 220. A second file gives the ground truth and the seed of every scenario. The rows are the first 100
+  replications of each scenario of the simulation study in Medium-Blog/research-in-data-science, rounded to 8
+  decimals.
+domain:
+- time-series
+- forecasting
+- structural-breaks
+- simulation
+- benchmark
+source:
+  publisher: Diogo Ribeiro (simulation; generate_data.py in DiogoRibeiro7/Medium-Blog)
+  url: https://github.com/DiogoRibeiro7/Medium-Blog/tree/182f1458ef9ed2acddb5591ee1dd4c3af6d40f6e/research-in-data-science
+  retrieved_at: '2026-12-01'
+  snapshot: >-
+    Generated on 1 December 2026 by research-in-data-science/generate_data.py at Medium-Blog commit
+    182f1458ef9ed2acddb5591ee1dd4c3af6d40f6e with Python 3.13 and numpy 2.5.3 (PCG64, SeedSequence entropy 20261201,
+    spawn key (0, scenario index)); `python generate_data.py --check` in the companion regenerates the files and
+    compares their SHA-256 with this record
+license:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistribution: allowed
+citation:
+  text: 'Ribeiro, D. (2026). Structural-break benchmark: simulated AR(1) series with a known break (13 scenarios,
+    100 replications each). DiogoRibeiro7/data, dataset structural-break-ar1-benchmark-2026. CC BY 4.0.'
+files:
+- path: raw/structural_break_benchmark_series.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 2710d053a7a5ccfb84f50e62a8964ad3587b2ddbad66fe9512a990200bfc02a2
+  row_count: 1300
+  column_count: 303
+  notes: >-
+    Wide layout, one row per series. Columns scenario, replication (0-99), y_000 ... y_300. Values rounded to 8
+    decimals; the unrounded draws differ by at most 5e-9.
+- path: raw/structural_break_benchmark_scenarios.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 43e9fbbc0a52ad2eb75c649b507fbcb4b3c81eacf848a7e165955cb8ccf0108e
+  row_count: 13
+  column_count: 14
+  notes: >-
+    Ground truth per scenario (break kind, first index of the new regime, size of the change) and the seed that
+    regenerates it.
+lineage: []

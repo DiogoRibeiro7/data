@@ -193,6 +193,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "4ce321297c1b0aa7002f43429f093f0db069328a",
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "structural-break-ar1-benchmark-2026",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/4ce321297c1b0aa7002f43429f093f0db069328a/data_sources/structural-break-ar1-benchmark-2026.json",
+      "path": "datasets/structural-break-ar1-benchmark-2026/raw/structural_break_benchmark_series.csv",
+      "registry_commit": "a5b54f5846ddb2e5995530ce36744d0d7930e084",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "2710d053a7a5ccfb84f50e62a8964ad3587b2ddbad66fe9512a990200bfc02a2",
+      "status": "active"
+    },
+    {
       "consumer_commit": "98d0b6059e423654be9d43f731c54095ca2d4f0f",
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",

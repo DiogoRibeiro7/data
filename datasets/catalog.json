@@ -349,6 +349,29 @@
       "path": "datasets/shi-2026-ssb-adhd-study-estimates"
     },
     {
+      "id": "structural-break-ar1-benchmark-2026",
+      "title": "Structural-break benchmark: simulated AR(1) series with a known break (13 scenarios, 100 replications each)",
+      "description": "Synthetic benchmark with ground truth for testing forecasting methods and break detectors. 1,300 series of 301 observations from an AR(1) process around a level (persistence 0.6, unit innovation variance before any break), one row per series, in 13 scenarios: no break; a level shift of 0.5, 1 or 2 innovation standard deviations at index 120, 220 or 270; the innovation standard deviation doubling at 220 or 270; persistence rising from 0.6 to 0.9 at 220. A second file gives the ground truth and the seed of every scenario. The rows are the first 100 replications of each scenario of the simulation study in Medium-Blog/research-in-data-science, rounded to 8 decimals.",
+      "domain": [
+        "time-series",
+        "forecasting",
+        "structural-breaks",
+        "simulation",
+        "benchmark"
+      ],
+      "snapshot": "Generated on 1 December 2026 by research-in-data-science/generate_data.py at Medium-Blog commit 182f1458ef9ed2acddb5591ee1dd4c3af6d40f6e with Python 3.13 and numpy 2.5.3 (PCG64, SeedSequence entropy 20261201, spawn key (0, scenario index)); `python generate_data.py --check` in the companion regenerates the files and compares their SHA-256 with this record",
+      "source": {
+        "publisher": "Diogo Ribeiro (simulation; generate_data.py in DiogoRibeiro7/Medium-Blog)",
+        "url": "https://github.com/DiogoRibeiro7/Medium-Blog/tree/182f1458ef9ed2acddb5591ee1dd4c3af6d40f6e/research-in-data-science"
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/structural-break-ar1-benchmark-2026"
+    },
+    {
       "id": "ucdp-ged-25-1",
       "title": "UCDP Georeferenced Event Dataset (GED) 25.1",
       "description": "Version 25.1 of the Uppsala Conflict Data Program Georeferenced Event Dataset, containing geocoded events of organized violence from 1989 through 2024.\n",

@@ -1,0 +1,14 @@
+scenario,label,break_kind,break_index,level_shift,sigma_after,phi_before,phi_after,innovations,n_obs,burn_in,replications,seed_entropy,seed_spawn_key
+none,No break,none,,,,0.6,,normal,301,200,100,20261201,0;0
+mean0.5_120,"Level shift 0.5, old",mean,120,0.5,,0.6,,normal,301,200,100,20261201,0;1
+mean0.5_220,"Level shift 0.5, recent",mean,220,0.5,,0.6,,normal,301,200,100,20261201,0;2
+mean0.5_270,"Level shift 0.5, in window",mean,270,0.5,,0.6,,normal,301,200,100,20261201,0;3
+mean1_120,"Level shift 1, old",mean,120,1,,0.6,,normal,301,200,100,20261201,0;4
+mean1_220,"Level shift 1, recent",mean,220,1,,0.6,,normal,301,200,100,20261201,0;5
+mean1_270,"Level shift 1, in window",mean,270,1,,0.6,,normal,301,200,100,20261201,0;6
+mean2_120,"Level shift 2, old",mean,120,2,,0.6,,normal,301,200,100,20261201,0;7
+mean2_220,"Level shift 2, recent",mean,220,2,,0.6,,normal,301,200,100,20261201,0;8
+mean2_270,"Level shift 2, in window",mean,270,2,,0.6,,normal,301,200,100,20261201,0;9
+var_220,"Variance x4, recent",variance,220,,2,0.6,,normal,301,200,100,20261201,0;10
+var_270,"Variance x4, in window",variance,270,,2,0.6,,normal,301,200,100,20261201,0;11
+phi_220,"Persistence 0.6 to 0.9, recent",persistence,220,,,0.6,0.9,normal,301,200,100,20261201,0;12

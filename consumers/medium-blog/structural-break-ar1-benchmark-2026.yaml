@@ -1,0 +1,16 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: structural-break-ar1-benchmark-2026
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: a5b54f5846ddb2e5995530ce36744d0d7930e084
+path: datasets/structural-break-ar1-benchmark-2026/raw/structural_break_benchmark_series.csv
+sha256: 2710d053a7a5ccfb84f50e62a8964ad3587b2ddbad66fe9512a990200bfc02a2
+consumer_commit: 4ce321297c1b0aa7002f43429f093f0db069328a
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/4ce321297c1b0aa7002f43429f093f0db069328a/data_sources/structural-break-ar1-benchmark-2026.json
+notes: The research-in-data-science companion regenerates both benchmark files from its simulation code and checks
+  their sizes and SHA-256 against the canonical record at the pinned registry commit (generate_data.py --check); its
+  workflow also reruns the study and compares the output with the committed output.txt. Consumer commit on branch
+  research-in-data-science of Medium-Blog (not yet merged).
