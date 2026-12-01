@@ -178,6 +178,24 @@
       }
     },
     {
+      "id": "ches-europe-trend-1999-2024",
+      "title": "Chapel Hill Expert Survey Europe trend file, 1999–2024 (CSV V2)",
+      "publisher": "CHES-Europe survey team",
+      "source_url": "https://www.chesdata.eu/ches-europe/",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/llm-spending-centre"
+      ],
+      "path": "external/ches-europe-trend-1999-2024",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
       "id": "criteo-uplift-prediction-benchmark",
       "title": "Criteo Uplift Prediction Dataset, original and v2.1 research distributions",
       "publisher": "Criteo AI Lab / Criteo Research",
@@ -548,6 +566,20 @@
       "path": "external/freddie-mac-pmms-fred"
     },
     {
+      "id": "globalopinionqa-2023",
+      "title": "GlobalOpinionQA national survey answer distributions (upstream reference)",
+      "publisher": "Anthropic / Durmus et al.",
+      "source_url": "https://huggingface.co/datasets/Anthropic/llm_global_opinions",
+      "license": {
+        "name": "CC BY-NC-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      },
+      "redistribution": "noncommercial-terms",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/globalopinionqa-2023"
+    },
+    {
       "id": "gpp-sima-orange-wholesale-quotations",
       "title": "Portuguese SIMA orange quotations from wholesale markets (2025–2026)",
       "publisher": "Gabinete de Planeamento, Políticas e Administração Geral (GPP), Portugal",
@@ -892,6 +924,20 @@
         "terminal": true,
         "blocker_category": "dataset-vs-repository-licence-scope"
       }
+    },
+    {
+      "id": "manifesto-project-2026a",
+      "title": "Manifesto Project main dataset, version 2026a (optional historical extension)",
+      "publisher": "Manifesto Project (WZB / IfDem)",
+      "source_url": "https://doi.org/10.25522/manifesto.mpds.2026a",
+      "license": {
+        "name": "Manifesto Project Terms of Use; written authorization required for redistribution",
+        "url": "https://manifestoproject.wzb.eu/information/documents/terms_of_use"
+      },
+      "redistribution": "restricted",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/manifesto-project-2026a"
     },
     {
       "id": "medium-crawlfeeds-corpus",
@@ -1403,6 +1449,45 @@
         "review_status": "actionable",
         "terminal": false,
         "blocker_category": "redistribution-rights"
+      }
+    },
+    {
+      "id": "rozado-llm-political-preferences-2024-v2",
+      "title": "Rozado political preferences of LLMs, corrected aggregate scores (2026 v2)",
+      "publisher": "David Rozado",
+      "source_url": "https://zenodo.org/records/22822259",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/llm-spending-centre"
+      ],
+      "path": "external/rozado-llm-political-preferences-2024-v2",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
+      "id": "ryan-held-yang-globalopinionqa-2024",
+      "title": "Ryan, Held and Yang: published GlobalOpinionQA model-country similarities (eight checkpoints)",
+      "publisher": "Michael J. Ryan, William Held and Diyi Yang (SALT-NLP)",
+      "source_url": "https://github.com/SALT-NLP/unintended-impacts-of-alignment/tree/98b5bcafaca1c202c955d332c5c6bf4338302f77/outputs/globalopinionsqa",
+      "license": {
+        "name": "MIT repository software licence; scope for underlying survey-derived CSVs unresolved",
+        "url": "https://github.com/SALT-NLP/unintended-impacts-of-alignment/blob/98b5bcafaca1c202c955d332c5c6bf4338302f77/LICENSE"
+      },
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/llm-spending-centre"
+      ],
+      "path": "external/ryan-held-yang-globalopinionqa-2024",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "dataset-vs-repository-licence-scope"
       }
     },
     {

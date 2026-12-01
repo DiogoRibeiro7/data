@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "status": "external-reference",
+  "id": "rozado-llm-political-preferences-2024-v2",
+  "title": "Rozado political preferences of LLMs, corrected aggregate scores (2026 v2)",
+  "publisher": "David Rozado",
+  "source_url": "https://zenodo.org/records/22822259",
+  "doi": "10.5281/zenodo.22822259",
+  "redistribution": "unresolved",
+  "storage": "authoritative-upstream",
+  "source_path": "tabulated_results_v2.csv",
+  "usage": {
+    "storage": "consumer-downloads-and-verifies",
+    "redistribution": "unresolved",
+    "attribution_required": true,
+    "note": "The corrected aggregate CSV, not the multi-gigabyte response archive, is used. Dataset-specific redistribution rights were not established in this review; the article's open-access licence is not substituted."
+  },
+  "consumers": [
+    "medium-blog/llm-spending-centre"
+  ],
+  "resolution": {
+    "review_status": "actionable",
+    "last_reviewed": "2026-12-01",
+    "blocker_category": "redistribution-rights",
+    "blocker_summary": "The corrected Zenodo file was verified by checksum, but the dataset-specific licence was not confirmed from the release metadata.",
+    "evidence": [
+      "https://zenodo.org/records/22822259",
+      "https://doi.org/10.1371/journal.pone.0306621",
+      "https://github.com/DiogoRibeiro7/Medium-Blog/actions/runs/46742608577"
+    ],
+    "next_action": "Confirm the licence attached to the exact v2 dataset record before any redistribution or canonical promotion.",
+    "terminal": false
+  },
+  "medium_blog": {
+    "folder": "llm-spending-centre",
+    "consumer_commit": "aacc507e33a525e338f3fd046b52f33db29c5888",
+    "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/aacc507e33a525e338f3fd046b52f33db29c5888/llm-spending-centre/acquire.py",
+    "validation_run": "https://github.com/DiogoRibeiro7/Medium-Blog/actions/runs/46742608577",
+    "retrieved": "2026-12-01",
+    "files": [
+      {
+        "path": "tabulated_results_v2.csv",
+        "url": "https://zenodo.org/records/22822259/files/tabulated_results_v2.csv?download=1",
+        "bytes": 62985,
+        "sha256": "d01c467d951fab84f0124ea46b420b212ffb9589a2dc995d2d647c439709a235",
+        "publisher_md5": "ab2669db6a71f1c6984ba907495c7c06"
+      }
+    ]
+  }
+}
