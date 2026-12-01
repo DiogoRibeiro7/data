@@ -48,6 +48,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "european-football-club-control-2026-27",
+          "path": "datasets/european-football-club-control-2026-27/raw/clubs.csv",
+          "registry_commit": "34be2dd6c3b4417707b4738b4d4195bc4955ca79",
+          "sha256": "16bb039d4d02f3f4c6902d50427f8661600020cb5d5cdd91cfb07869ba0f50d8",
+          "status": "active"
+        },
+        {
           "dataset_id": "eurostat-eu-convergence-education",
           "path": "datasets/eurostat-eu-convergence-education/raw/nama_10_pc.json",
           "registry_commit": "c5efef4299c409cfd9881317f4166e24ffa40084",
@@ -149,6 +156,18 @@
           "path": "datasets/census-acs-housing-costs-msa/raw/acsdt1y2023-b25077.dat",
           "registry_commit": "547c25d42b5607c6c29fc60918b8fb74b42d5b2e",
           "sha256": "c39987ce683bc4ac8d5831ac9fb67cbcdfaa9bbb81193bc3af4582ad97353723",
+          "status": "active"
+        }
+      ]
+    },
+    "european-football-club-control-2026-27": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/european-football-club-control-2026-27/raw/clubs.csv",
+          "registry_commit": "34be2dd6c3b4417707b4738b4d4195bc4955ca79",
+          "sha256": "16bb039d4d02f3f4c6902d50427f8661600020cb5d5cdd91cfb07869ba0f50d8",
           "status": "active"
         }
       ]

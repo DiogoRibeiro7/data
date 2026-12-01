@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 17,
-    "dataset_count": 17,
-    "file_count": 121,
-    "verified_checksum_files": 121
+    "complete_license_datasets": 18,
+    "dataset_count": 18,
+    "file_count": 122,
+    "verified_checksum_files": 122
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -12,6 +12,7 @@
     "added_datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "census-acs-housing-costs-msa",
+      "european-football-club-control-2026-27",
       "eurostat-eu-convergence-education",
       "eurostat-food-vat-incidence",
       "eurostat-government-spending-gdp-2026-11-28",
@@ -27,10 +28,11 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 17,
+    "current_dataset_count": 18,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "census-acs-housing-costs-msa",
+      "european-football-club-control-2026-27",
       "eurostat-eu-convergence-education",
       "eurostat-food-vat-incidence",
       "eurostat-government-spending-gdp-2026-11-28",
@@ -68,13 +70,14 @@
       "displacement-risk-lab-dynamodb",
       "medium-blog"
     ],
-    "active_relationship_count": 16,
-    "canonical_dataset_adoption_coverage": 0.9411764705882353,
-    "canonical_datasets_with_consumers": 16,
+    "active_relationship_count": 17,
+    "canonical_dataset_adoption_coverage": 0.9444444444444444,
+    "canonical_datasets_with_consumers": 17,
     "canonical_datasets_without_consumers": 1,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "census-acs-housing-costs-msa",
+      "european-football-club-control-2026-27",
       "eurostat-eu-convergence-education",
       "eurostat-food-vat-incidence",
       "eurostat-government-spending-gdp-2026-11-28",
@@ -104,7 +107,7 @@
     "migration_planned_count": 0,
     "migration_required_count": 0,
     "migration_retained_count": 0,
-    "pinned_contract_count": 16,
+    "pinned_contract_count": 17,
     "pinned_contract_coverage": 1.0,
     "uncovered_datasets_without_consumers": []
   },
