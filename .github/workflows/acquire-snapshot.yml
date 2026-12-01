@@ -1,0 +1,91 @@
+name: Acquire snapshot from a consumer contract
+
+# Downloads the exact files a consumer contract lists, on a GitHub runner (some hosts are not
+# reachable from every environment), checks them against the contract and commits them as a
+# canonical dataset on the same branch. Push a branch named acquire/<anything> with one request file
+# per dataset in acquisitions/ (format in scripts/acquire_contract_snapshot.py), or run it by hand.
+# A request whose dataset folder already exists is skipped, so reruns are harmless. Nothing is
+# merged: the branch is reviewed like any other change.
+
+on:
+  push:
+    branches:
+      - "acquire/**"
+    paths:
+      - "acquisitions/**"
+      - ".github/workflows/acquire-snapshot.yml"
+      - "scripts/acquire_contract_snapshot.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: acquire-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Check out the branch
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements-dev.txt
+
+      - name: Test the acquisition script offline
+        run: python -m unittest tests.test_acquire_contract_snapshot -v
+
+      - name: Acquire every pending request
+        id: acquire
+        shell: bash
+        run: |
+          set -euo pipefail
+          done_any=false
+          shopt -s nullglob
+          for request in acquisitions/*.json; do
+            id=$(python -c "import json,sys; print(json.load(open(sys.argv[1]))['dataset_id'])" "$request")
+            if [ -d "datasets/$id" ]; then
+              echo "datasets/$id exists, skipping $request"
+              continue
+            fi
+            echo "::group::$request"
+            python scripts/acquire_contract_snapshot.py "$request" | tee -a "$GITHUB_STEP_SUMMARY"
+            echo "::endgroup::"
+            done_any=true
+          done
+          echo "changed=$done_any" >> "$GITHUB_OUTPUT"
+
+      - name: Regenerate catalogs and reports
+        if: steps.acquire.outputs.changed == 'true'
+        run: |
+          for pass in 1 2; do
+            python scripts/validate_repository.py --write-catalog
+            for script in generate_external_catalog generate_consumer_catalog generate_provenance_debt \
+                          generate_preservation_eligibility registry_quality generate_lifecycle_report \
+                          generate_registry_changelog generate_static_distribution; do
+              python "scripts/$script.py" --write
+            done
+          done
+          python scripts/validate_repository.py
+
+      - name: Commit the snapshot to this branch
+        if: steps.acquire.outputs.changed == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "Diogo Ribeiro"
+          git config user.email "diogo_dj@hotmail.com"
+          git add -A datasets distribution reports external consumers .gitattributes
+          git commit -m "Store acquired snapshot(s) from consumer contracts"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

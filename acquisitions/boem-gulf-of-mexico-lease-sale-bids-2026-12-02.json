@@ -1,0 +1,7 @@
+{
+  "dataset_id": "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
+  "external_record": "boem-gulf-of-mexico-lease-sale-bids",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/4985bab8b346df1c1a3e3859b52ae89d031bf3e1/data_sources/boem-gulf-of-mexico-lease-sale-bids.json",
+  "domain": ["economics", "auctions", "energy"],
+  "allow_revised": false
+}
