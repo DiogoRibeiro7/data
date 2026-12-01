@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **20**
-- Canonical files: **137**
-- Files with verified SHA-256: **137**
-- Canonical datasets with complete licence metadata: **20**
+- Canonical datasets: **21**
+- Canonical files: **140**
+- Files with verified SHA-256: **140**
+- Canonical datasets with complete licence metadata: **21**
 
 ## External sources
 
@@ -67,11 +67,11 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **3**
-- Active canonical relationships: **19**
+- Active canonical relationships: **20**
 - Deprecated relationships: **0**
-- Pinned contracts: **19 / 19**
+- Pinned contracts: **20 / 20**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **19**
+- Canonical datasets with >=1 active consumer: **20**
 - Canonical datasets with zero active consumers: **1**
 - Canonical dataset adoption coverage: **95%**
 - Lifecycle migration coverage: **100%** (0 / 0)
@@ -87,9 +87,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **20**
-- Added since baseline: **18**
-- Added with active consumers: **17**
+- Current canonical datasets: **21**
+- Added since baseline: **19**
+- Added with active consumers: **18**
 - Added with exemptions: **1**
 - Uncovered canonical datasets: **0**
 
@@ -101,6 +101,7 @@ Datasets added since baseline:
 - `eurostat-eu-convergence-education`
 - `eurostat-europe-quality-of-life-2026-12-01`
 - `eurostat-food-vat-incidence`
+- `eurostat-government-capital-subsectors-2026-12-01`
 - `eurostat-government-spending-gdp-2026-11-28`
 - `eurostat-material-use`
 - `eurostat-services-energy-time`

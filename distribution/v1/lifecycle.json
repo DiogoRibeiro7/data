@@ -75,6 +75,14 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "eurostat-government-capital-subsectors-2026-12-01",
+      "preferred_dataset_id": "eurostat-government-capital-subsectors-2026-12-01",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "eurostat-government-spending-gdp-2026-11-28",
       "preferred_dataset_id": "eurostat-government-spending-gdp-2026-11-28",
       "rationale": null,
@@ -227,7 +235,7 @@
         "eurostat-europe-quality-of-life-2026-12-01"
       ],
       "status": "active",
-      "title": "Eurostat: income, prices, health, safety, climate, air, well-being, migration and tourism, EU 27, Norway, Switzerland and Iceland, 2005-2025"
+      "title": "Eurostat: income, prices, health, safety, climate, air, well-being, migration and tourism, EU 27, Norway, Switzerland and Iceland, 2005-2025 (population to 1 January 2026)"
     },
     {
       "active_consumer_count": 1,
@@ -243,6 +251,21 @@
       ],
       "status": "active",
       "title": "Eurostat: household budgets, food shares and incomes by income fifth, for the incidence of VAT on food, EU 2010-2025"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eurostat-government-capital-subsectors-2026-12-01",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-government-capital-subsectors-2026-12-01",
+      "replacement_chain": [
+        "eurostat-government-capital-subsectors-2026-12-01"
+      ],
+      "status": "active",
+      "title": "Eurostat: general government depreciation, capital transfers and subsector balances, EU27, 1995–2025"
     },
     {
       "active_consumer_count": 1,
@@ -458,10 +481,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 19,
-    "active_count": 20,
-    "canonical_dataset_count": 20,
-    "current_consumer_relationship_count": 19,
+    "active_consumer_relationship_count": 20,
+    "active_count": 21,
+    "canonical_dataset_count": 21,
+    "current_consumer_relationship_count": 20,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,
