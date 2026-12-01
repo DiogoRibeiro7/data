@@ -104,6 +104,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "eurostat-government-subsector-accounts-2026-12-01",
+          "path": "datasets/eurostat-government-subsector-accounts-2026-12-01/raw/annual_mio_eur.json",
+          "registry_commit": "f45d692fcd3fbc89c2c05c69300a2a3d2e857eac",
+          "sha256": "f3d80839f71143976a7e7d444aa6f2921f29948e7c2b801e23f2954c21eb3ba8",
+          "status": "active"
+        },
+        {
           "dataset_id": "eurostat-material-use",
           "path": "datasets/eurostat-material-use/raw/env_ac_mfa.json",
           "registry_commit": "4b79d15530674d62c7fee0935509c88f0555e8f6",
@@ -308,6 +315,18 @@
           "path": "datasets/eurostat-government-spending-gdp-2026-11-28/raw/fiscal.json",
           "registry_commit": "09351da319637ac0c5dc40793d707919949fbaf7",
           "sha256": "79b09a14b89cf193b4d228e7d598a81389e041e3f8b3ff85a3efe56e3e16addb",
+          "status": "active"
+        }
+      ]
+    },
+    "eurostat-government-subsector-accounts-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/eurostat-government-subsector-accounts-2026-12-01/raw/annual_mio_eur.json",
+          "registry_commit": "f45d692fcd3fbc89c2c05c69300a2a3d2e857eac",
+          "sha256": "f3d80839f71143976a7e7d444aa6f2921f29948e7c2b801e23f2954c21eb3ba8",
           "status": "active"
         }
       ]
