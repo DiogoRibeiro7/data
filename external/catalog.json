@@ -290,13 +290,7 @@
       },
       "redistribution": "allowed",
       "storage": "authoritative-upstream",
-      "consumers": [
-        "medium-blog/europe-pay-ratchet",
-        "medium-blog/portugal-fiscal-reaction",
-        "medium-blog/portugal-fiscal-rules",
-        "medium-blog/portugal-realtime-output-gap",
-        "medium-blog/social-contract-break-dates"
-      ],
+      "consumers": [],
       "path": "external/ec-ameco-autumn-2026"
     },
     {

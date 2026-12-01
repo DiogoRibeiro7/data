@@ -21,12 +21,6 @@ usage:
     each consumer verified before that; the issues of 16 and 24 November are no longer served.
     The workflow ameco-release-watch.yml compares the live URL with the stored snapshot every
     week and opens an issue when they differ. No bytes are stored in Medium-Blog.
-consumers:
-  - medium-blog/portugal-fiscal-reaction
-  - medium-blog/portugal-fiscal-rules
-  - medium-blog/portugal-realtime-output-gap
-  - medium-blog/social-contract-break-dates
-  - medium-blog/europe-pay-ratchet
 medium_blog:
   folder: portugal-fiscal-reaction
   fetch: "portugal-fiscal-reaction/fetch_data.py"
