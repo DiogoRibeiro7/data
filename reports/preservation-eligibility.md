@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **20**
-- Canonical byte-archive eligible: **20**
+- Canonical datasets: **21**
+- Canonical byte-archive eligible: **21**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **99**
 - Legacy packages (metadata-only): **2**
@@ -23,6 +23,7 @@ the recorded upstream licence/terms.
 | `eurostat-eu-convergence-education` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-europe-quality-of-life-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-food-vat-incidence` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
+| `eurostat-government-capital-subsectors-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-government-spending-gdp-2026-11-28` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-material-use` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-services-energy-time` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |

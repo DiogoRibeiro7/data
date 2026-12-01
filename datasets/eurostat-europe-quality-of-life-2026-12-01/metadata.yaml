@@ -1,7 +1,7 @@
 schema_version: 1
 
 id: eurostat-europe-quality-of-life-2026-12-01
-title: "Eurostat: income, prices, health, safety, climate, air, well-being, migration and tourism, EU 27, Norway, Switzerland and Iceland, 2005-2025"
+title: "Eurostat: income, prices, health, safety, climate, air, well-being, migration and tourism, EU 27, Norway, Switzerland and Iceland, 2005-2025 (population to 1 January 2026)"
 description: >
   Thirteen Eurostat API responses, kept byte for byte, that place each of 30 European countries on income
   and consumption per head, price levels, life expectancy and healthy life years, homicide and reported

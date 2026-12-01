@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 20,
-    "dataset_count": 20,
-    "file_count": 137,
-    "verified_checksum_files": 137
+    "complete_license_datasets": 21,
+    "dataset_count": 21,
+    "file_count": 140,
+    "verified_checksum_files": 140
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -16,6 +16,7 @@
       "eurostat-eu-convergence-education",
       "eurostat-europe-quality-of-life-2026-12-01",
       "eurostat-food-vat-incidence",
+      "eurostat-government-capital-subsectors-2026-12-01",
       "eurostat-government-spending-gdp-2026-11-28",
       "eurostat-material-use",
       "eurostat-services-energy-time",
@@ -30,7 +31,7 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 20,
+    "current_dataset_count": 21,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "census-acs-housing-costs-msa",
@@ -38,6 +39,7 @@
       "eurostat-eu-convergence-education",
       "eurostat-europe-quality-of-life-2026-12-01",
       "eurostat-food-vat-incidence",
+      "eurostat-government-capital-subsectors-2026-12-01",
       "eurostat-government-spending-gdp-2026-11-28",
       "eurostat-material-use",
       "eurostat-services-energy-time",
@@ -74,9 +76,9 @@
       "displacement-risk-lab-dynamodb",
       "medium-blog"
     ],
-    "active_relationship_count": 19,
-    "canonical_dataset_adoption_coverage": 0.95,
-    "canonical_datasets_with_consumers": 19,
+    "active_relationship_count": 20,
+    "canonical_dataset_adoption_coverage": 0.9523809523809523,
+    "canonical_datasets_with_consumers": 20,
     "canonical_datasets_without_consumers": 1,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
@@ -85,6 +87,7 @@
       "eurostat-eu-convergence-education",
       "eurostat-europe-quality-of-life-2026-12-01",
       "eurostat-food-vat-incidence",
+      "eurostat-government-capital-subsectors-2026-12-01",
       "eurostat-government-spending-gdp-2026-11-28",
       "eurostat-material-use",
       "eurostat-services-energy-time",
@@ -113,7 +116,7 @@
     "migration_planned_count": 0,
     "migration_required_count": 0,
     "migration_retained_count": 0,
-    "pinned_contract_count": 19,
+    "pinned_contract_count": 20,
     "pinned_contract_coverage": 1.0,
     "uncovered_datasets_without_consumers": []
   },

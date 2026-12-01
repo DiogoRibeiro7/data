@@ -1,4 +1,4 @@
-# Eurostat: Portugal and 29 other European countries beyond GDP per head, 2005-2025
+# Eurostat: Portugal and 29 other European countries beyond GDP per head, 2005-2025 (population to 1 January 2026)
 
 Canonical snapshot of thirteen Eurostat API responses that place each country of
 the EU 27, Norway, Switzerland and Iceland on income, prices, health, safety,
@@ -57,8 +57,13 @@ What each file holds:
 
 ## Notes for users
 
-- Iceland has no degree-day series in `nrg_chdd_a` and no 2025 life-satisfaction
-  value, so composite scores built on those measures cover 29 countries.
+- Iceland has no degree-day series in `nrg_chdd_a`; its life-satisfaction and
+  trust values (`ilc_pw01`, `ilc_pw03`) exist only for 2013 and 2018, and its
+  EU-SILC income (`ilc_di03`) ends in 2020. Composite scores that use any of
+  these measures cover 29 countries, and nothing for Iceland should be read as
+  covering 2019-2025 on them.
+- `demo_gind` includes population on 1 January 2026; its net-migration rate ends
+  in 2025. Every other file ends in 2023, 2024 or 2025.
 - Switzerland's EU-SILC values (`ilc_di03`, `ilc_pw01`, `ilc_pw03`) end in 2024.
 - Homicide counts are small in several countries; average several years rather
   than reading a single year.

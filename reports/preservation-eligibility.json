@@ -74,7 +74,7 @@
       "metadata_path": "datasets/eurostat-europe-quality-of-life-2026-12-01/metadata.yaml",
       "reason": "canonical metadata explicitly permits redistribution",
       "redistribution": "allowed",
-      "title": "Eurostat: income, prices, health, safety, climate, air, well-being, migration and tourism, EU 27, Norway, Switzerland and Iceland, 2005-2025"
+      "title": "Eurostat: income, prices, health, safety, climate, air, well-being, migration and tourism, EU 27, Norway, Switzerland and Iceland, 2005-2025 (population to 1 January 2026)"
     },
     {
       "byte_archive_eligibility": "eligible",
@@ -84,6 +84,15 @@
       "reason": "canonical metadata explicitly permits redistribution",
       "redistribution": "allowed",
       "title": "Eurostat: household budgets, food shares and incomes by income fifth, for the incidence of VAT on food, EU 2010-2025"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "eurostat-government-capital-subsectors-2026-12-01",
+      "license_name": "Eurostat statistical data reuse policy (attribution required)",
+      "metadata_path": "datasets/eurostat-government-capital-subsectors-2026-12-01/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Eurostat: general government depreciation, capital transfers and subsector balances, EU27, 1995–2025"
     },
     {
       "byte_archive_eligibility": "eligible",
@@ -831,8 +840,8 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 20,
-    "canonical_dataset_count": 20,
+    "canonical_byte_archive_eligible_count": 21,
+    "canonical_dataset_count": 21,
     "canonical_metadata_only_count": 0,
     "external_metadata_only_count": 99,
     "external_source_count": 99,
