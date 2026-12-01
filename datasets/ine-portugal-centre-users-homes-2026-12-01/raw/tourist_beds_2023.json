@@ -1,0 +1,2456 @@
+[ {
+  "IndicadorCod" : "0013366",
+  "IndicadorDsg" : "Capacidade de alojamento (N.º) nos estabelecimentos de alojamento turístico por Localização geográfica (NUTS - 2024) e Tipo (alojamento turístico); Anual - INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0013366&lingua=PT",
+  "DataExtracao" : "2026-12-01T18:45:09.584Z",
+  "DataUltimoAtualizacao" : "2026-07-09",
+  "UltimoPref" : "2025",
+  "Dados" : {
+    "2023" : [ {
+      "geocod" : "1D11112",
+      "geodsg" : "Sobral de Monte Agraço",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "28",
+      "valor" : "28"
+    }, {
+      "geocod" : "1A01116",
+      "geodsg" : "Odivelas",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "34",
+      "valor" : "34"
+    }, {
+      "geocod" : "1931013",
+      "geodsg" : "Pedrógão Grande",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "35",
+      "valor" : "35"
+    }, {
+      "geocod" : "1D21417",
+      "geodsg" : "Sardoal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "36",
+      "valor" : "36"
+    }, {
+      "geocod" : "1D31404",
+      "geodsg" : "Alpiarça",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "40",
+      "valor" : "40"
+    }, {
+      "geocod" : "1D31415",
+      "geodsg" : "Salvaterra de Magos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "45",
+      "valor" : "45"
+    }, {
+      "geocod" : "1C40707",
+      "geodsg" : "Mora",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "51",
+      "valor" : "51"
+    }, {
+      "geocod" : "1941817",
+      "geodsg" : "Sátão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "62",
+      "valor" : "62"
+    }, {
+      "geocod" : "1C40713",
+      "geodsg" : "Viana do Alentejo",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "64",
+      "valor" : "64"
+    }, {
+      "geocod" : "1C40703",
+      "geodsg" : "Borba",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "65",
+      "valor" : "65"
+    }, {
+      "geocod" : "1C31215",
+      "geodsg" : "Sousel",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "76",
+      "valor" : "76"
+    }, {
+      "geocod" : "1D11102",
+      "geodsg" : "Arruda dos Vinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "77",
+      "valor" : "77"
+    }, {
+      "geocod" : "1931008",
+      "geodsg" : "Figueiró dos Vinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "80",
+      "valor" : "80"
+    }, {
+      "geocod" : "1941814",
+      "geodsg" : "Santa Comba Dão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "80",
+      "valor" : "80"
+    }, {
+      "geocod" : "1C31204",
+      "geodsg" : "Campo Maior",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "84",
+      "valor" : "84"
+    }, {
+      "geocod" : "1C31211",
+      "geodsg" : "Monforte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "84",
+      "valor" : "84"
+    }, {
+      "geocod" : "11E0411",
+      "geodsg" : "Vimioso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "88",
+      "valor" : "88"
+    }, {
+      "geocod" : "1C31202",
+      "geodsg" : "Arronches",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "93",
+      "valor" : "93"
+    }, {
+      "geocod" : "1C40709",
+      "geodsg" : "Portel",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "93",
+      "valor" : "93"
+    }, {
+      "geocod" : "1C31208",
+      "geodsg" : "Fronteira",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "94",
+      "valor" : "94"
+    }, {
+      "geocod" : "11B1712",
+      "geodsg" : "Valpaços",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "96",
+      "valor" : "96"
+    }, {
+      "geocod" : "1C20207",
+      "geodsg" : "Cuba",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "96",
+      "valor" : "96"
+    }, {
+      "geocod" : "1920610",
+      "geodsg" : "Montemor-o-Velho",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "100",
+      "valor" : "100"
+    }, {
+      "geocod" : "1950508",
+      "geodsg" : "Proença-a-Nova",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "101",
+      "valor" : "101"
+    }, {
+      "geocod" : "11E0401",
+      "geodsg" : "Alfândega da Fé",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "102",
+      "valor" : "102"
+    }, {
+      "geocod" : "1D21413",
+      "geodsg" : "Mação",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "104",
+      "valor" : "104"
+    }, {
+      "geocod" : "1D31407",
+      "geodsg" : "Chamusca",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "104",
+      "valor" : "104"
+    }, {
+      "geocod" : "11D1815",
+      "geodsg" : "São João da Pesqueira",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "105",
+      "valor" : "105"
+    }, {
+      "geocod" : "1931002",
+      "geodsg" : "Alvaiázere",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "107",
+      "valor" : "107"
+    }, {
+      "geocod" : "1941810",
+      "geodsg" : "Oliveira de Frades",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "108",
+      "valor" : "108"
+    }, {
+      "geocod" : "1920617",
+      "geodsg" : "Vila Nova de Poiares",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "110",
+      "valor" : "110"
+    }, {
+      "geocod" : "1950506",
+      "geodsg" : "Oleiros",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "114",
+      "valor" : "114"
+    }, {
+      "geocod" : "1C20203",
+      "geodsg" : "Alvito",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "115",
+      "valor" : "115"
+    }, {
+      "geocod" : "1D31406",
+      "geodsg" : "Cartaxo",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "115",
+      "valor" : "115"
+    }, {
+      "geocod" : "1C31209",
+      "geodsg" : "Gavião",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "119",
+      "valor" : "119"
+    }, {
+      "geocod" : "1C40712",
+      "geodsg" : "Vendas Novas",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "122",
+      "valor" : "122"
+    }, {
+      "geocod" : "1500802",
+      "geodsg" : "Alcoutim",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "126",
+      "valor" : "126"
+    }, {
+      "geocod" : "1D21420",
+      "geodsg" : "Vila Nova da Barquinha",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "126",
+      "valor" : "126"
+    }, {
+      "geocod" : "1920612",
+      "geodsg" : "Pampilhosa da Serra",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "128",
+      "valor" : "128"
+    }, {
+      "geocod" : "1931007",
+      "geodsg" : "Castanheira de Pêra",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "128",
+      "valor" : "128"
+    }, {
+      "geocod" : "11E0412",
+      "geodsg" : "Vinhais",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "130",
+      "valor" : "130"
+    }, {
+      "geocod" : "11D1807",
+      "geodsg" : "Moimenta da Beira",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "138",
+      "valor" : "138"
+    }, {
+      "geocod" : "1960910",
+      "geodsg" : "Pinhel",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "138",
+      "valor" : "138"
+    }, {
+      "geocod" : "1C20212",
+      "geodsg" : "Ourique",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "138",
+      "valor" : "138"
+    }, {
+      "geocod" : "1920604",
+      "geodsg" : "Condeixa-a-Nova",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "139",
+      "valor" : "139"
+    }, {
+      "geocod" : "11A1318",
+      "geodsg" : "Trofa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "141",
+      "valor" : "141"
+    }, {
+      "geocod" : "11B1702",
+      "geodsg" : "Boticas",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "141",
+      "valor" : "141"
+    }, {
+      "geocod" : "1910114",
+      "geodsg" : "Oliveira do Bairro",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "144",
+      "valor" : "144"
+    }, {
+      "geocod" : "11D0403",
+      "geodsg" : "Carrazeda de Ansiães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "145",
+      "valor" : "145"
+    }, {
+      "geocod" : "1C40710",
+      "geodsg" : "Redondo",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "148",
+      "valor" : "148"
+    }, {
+      "geocod" : "11D1711",
+      "geodsg" : "Santa Marta de Penaguião",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "151",
+      "valor" : "151"
+    }, {
+      "geocod" : "1500812",
+      "geodsg" : "São Brás de Alportel",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "153",
+      "valor" : "153"
+    }, {
+      "geocod" : "1931003",
+      "geodsg" : "Ansião",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "158",
+      "valor" : "158"
+    }, {
+      "geocod" : "1940901",
+      "geodsg" : "Aguiar da Beira",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "168",
+      "valor" : "168"
+    }, {
+      "geocod" : "1D21402",
+      "geodsg" : "Alcanena",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "169",
+      "valor" : "169"
+    }, {
+      "geocod" : "1C20214",
+      "geodsg" : "Vidigueira",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "172",
+      "valor" : "172"
+    }, {
+      "geocod" : "1C31206",
+      "geodsg" : "Crato",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "173",
+      "valor" : "173"
+    }, {
+      "geocod" : "1D31412",
+      "geodsg" : "Golegã",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "173",
+      "valor" : "173"
+    }, {
+      "geocod" : "11D0409",
+      "geodsg" : "Torre de Moncorvo",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "174",
+      "valor" : "174"
+    }, {
+      "geocod" : "1950510",
+      "geodsg" : "Vila de Rei",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "174",
+      "valor" : "174"
+    }, {
+      "geocod" : "11D1818",
+      "geodsg" : "Sernancelhe",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "178",
+      "valor" : "178"
+    }, {
+      "geocod" : "1B01504",
+      "geodsg" : "Barreiro",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "179",
+      "valor" : "179"
+    }, {
+      "geocod" : "2004202",
+      "geodsg" : "Nordeste",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "181",
+      "valor" : "181"
+    }, {
+      "geocod" : "1D31409",
+      "geodsg" : "Coruche",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "185",
+      "valor" : "185"
+    }, {
+      "geocod" : "1910112",
+      "geodsg" : "Murtosa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "186",
+      "valor" : "186"
+    }, {
+      "geocod" : "1920613",
+      "geodsg" : "Penacova",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "187",
+      "valor" : "187"
+    }, {
+      "geocod" : "1931016",
+      "geodsg" : "Porto de Mós",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "190",
+      "valor" : "190"
+    }, {
+      "geocod" : "1C20206",
+      "geodsg" : "Castro Verde",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "191",
+      "valor" : "191"
+    }, {
+      "geocod" : "11D0914",
+      "geodsg" : "Vila Nova de Foz Côa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "193",
+      "valor" : "193"
+    }, {
+      "geocod" : "1910108",
+      "geodsg" : "Estarreja",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "193",
+      "valor" : "193"
+    }, {
+      "geocod" : "1D11101",
+      "geodsg" : "Alenquer",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "193",
+      "valor" : "193"
+    }, {
+      "geocod" : "1D31414",
+      "geodsg" : "Rio Maior",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "195",
+      "valor" : "195"
+    }, {
+      "geocod" : "1D31103",
+      "geodsg" : "Azambuja",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "199",
+      "valor" : "199"
+    }, {
+      "geocod" : "11C1309",
+      "geodsg" : "Paços de Ferreira",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "202",
+      "valor" : "202"
+    }, {
+      "geocod" : "1941824",
+      "geodsg" : "Vouzela",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "202",
+      "valor" : "202"
+    }, {
+      "geocod" : "11D1820",
+      "geodsg" : "Tarouca",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "203",
+      "valor" : "203"
+    }, {
+      "geocod" : "1190314",
+      "geodsg" : "Vizela",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "204",
+      "valor" : "204"
+    }, {
+      "geocod" : "11E0408",
+      "geodsg" : "Mogadouro",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "207",
+      "valor" : "207"
+    }, {
+      "geocod" : "1950511",
+      "geodsg" : "Vila Velha de Ródão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "208",
+      "valor" : "208"
+    }, {
+      "geocod" : "11B1713",
+      "geodsg" : "Vila Pouca de Aguiar",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "209",
+      "valor" : "209"
+    }, {
+      "geocod" : "1941811",
+      "geodsg" : "Penalva do Castelo",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "209",
+      "valor" : "209"
+    }, {
+      "geocod" : "1920606",
+      "geodsg" : "Góis",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "210",
+      "valor" : "210"
+    }, {
+      "geocod" : "1920609",
+      "geodsg" : "Miranda do Corvo",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "210",
+      "valor" : "210"
+    }, {
+      "geocod" : "1C40708",
+      "geodsg" : "Mourão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "213",
+      "valor" : "213"
+    }, {
+      "geocod" : "1D11005",
+      "geodsg" : "Bombarral",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "214",
+      "valor" : "214"
+    }, {
+      "geocod" : "11C1305",
+      "geodsg" : "Lousada",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "219",
+      "valor" : "219"
+    }, {
+      "geocod" : "1C31203",
+      "geodsg" : "Avis",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "220",
+      "valor" : "220"
+    }, {
+      "geocod" : "1D31405",
+      "geodsg" : "Benavente",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "221",
+      "valor" : "221"
+    }, {
+      "geocod" : "1910118",
+      "geodsg" : "Vagos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "223",
+      "valor" : "223"
+    }, {
+      "geocod" : "11D0404",
+      "geodsg" : "Freixo de Espada à Cinta",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "229",
+      "valor" : "229"
+    }, {
+      "geocod" : "1910117",
+      "geodsg" : "Sever do Vouga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "231",
+      "valor" : "231"
+    }, {
+      "geocod" : "1D31403",
+      "geodsg" : "Almeirim",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "233",
+      "valor" : "233"
+    }, {
+      "geocod" : "1C40701",
+      "geodsg" : "Alandroal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "239",
+      "valor" : "239"
+    }, {
+      "geocod" : "1960904",
+      "geodsg" : "Figueira de Castelo Rodrigo",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "241",
+      "valor" : "241"
+    }, {
+      "geocod" : "1C31212",
+      "geodsg" : "Nisa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "243",
+      "valor" : "243"
+    }, {
+      "geocod" : "1960909",
+      "geodsg" : "Mêda",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "247",
+      "valor" : "247"
+    }, {
+      "geocod" : "2004401",
+      "geodsg" : "Santa Cruz da Graciosa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "247",
+      "valor" : "247"
+    }, {
+      "geocod" : "2004801",
+      "geodsg" : "Lajes das Flores",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "247",
+      "valor" : "247"
+    }, {
+      "geocod" : "1950507",
+      "geodsg" : "Penamacor",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "251",
+      "valor" : "251"
+    }, {
+      "geocod" : "11A0119",
+      "geodsg" : "Vale de Cambra",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "254",
+      "valor" : "254"
+    }, {
+      "geocod" : "1960902",
+      "geodsg" : "Almeida",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "254",
+      "valor" : "254"
+    }, {
+      "geocod" : "11D1704",
+      "geodsg" : "Mesão Frio",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "258",
+      "valor" : "258"
+    }, {
+      "geocod" : "1D11104",
+      "geodsg" : "Cadaval",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "261",
+      "valor" : "261"
+    }, {
+      "geocod" : "1960913",
+      "geodsg" : "Trancoso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "262",
+      "valor" : "262"
+    }, {
+      "geocod" : "1C20202",
+      "geodsg" : "Almodôvar",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "262",
+      "valor" : "262"
+    }, {
+      "geocod" : "11E0410",
+      "geodsg" : "Vila Flor",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "270",
+      "valor" : "270"
+    }, {
+      "geocod" : "1C20210",
+      "geodsg" : "Moura",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "270",
+      "valor" : "270"
+    }, {
+      "geocod" : "2004802",
+      "geodsg" : "Santa Cruz das Flores",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "270",
+      "valor" : "270"
+    }, {
+      "geocod" : "1960911",
+      "geodsg" : "Sabugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "275",
+      "valor" : "275"
+    }, {
+      "geocod" : "1C40702",
+      "geodsg" : "Arraiolos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "283",
+      "valor" : "283"
+    }, {
+      "geocod" : "1960501",
+      "geodsg" : "Belmonte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "285",
+      "valor" : "285"
+    }, {
+      "geocod" : "11C1804",
+      "geodsg" : "Cinfães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "289",
+      "valor" : "289"
+    }, {
+      "geocod" : "1190304",
+      "geodsg" : "Cabeceiras de Basto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "290",
+      "valor" : "290"
+    }, {
+      "geocod" : "1111605",
+      "geodsg" : "Paredes de Coura",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "291",
+      "valor" : "291"
+    }, {
+      "geocod" : "11D1710",
+      "geodsg" : "Sabrosa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "292",
+      "valor" : "292"
+    }, {
+      "geocod" : "11A0113",
+      "geodsg" : "Oliveira de Azeméis",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "293",
+      "valor" : "293"
+    }, {
+      "geocod" : "2004601",
+      "geodsg" : "Lajes do Pico",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "294",
+      "valor" : "294"
+    }, {
+      "geocod" : "11C1303",
+      "geodsg" : "Felgueiras",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "296",
+      "valor" : "296"
+    }, {
+      "geocod" : "1C40714",
+      "geodsg" : "Vila Viçosa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "307",
+      "valor" : "307"
+    }, {
+      "geocod" : "1920614",
+      "geodsg" : "Penela",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "308",
+      "valor" : "308"
+    }, {
+      "geocod" : "1920602",
+      "geodsg" : "Cantanhede",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "311",
+      "valor" : "311"
+    }, {
+      "geocod" : "1C20213",
+      "geodsg" : "Serpa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "312",
+      "valor" : "312"
+    }, {
+      "geocod" : "11C1813",
+      "geodsg" : "Resende",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "313",
+      "valor" : "313"
+    }, {
+      "geocod" : "1920601",
+      "geodsg" : "Arganil",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "313",
+      "valor" : "313"
+    }, {
+      "geocod" : "11D1801",
+      "geodsg" : "Armamar",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "314",
+      "valor" : "314"
+    }, {
+      "geocod" : "11D1819",
+      "geodsg" : "Tabuaço",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "317",
+      "valor" : "317"
+    }, {
+      "geocod" : "1C31201",
+      "geodsg" : "Alter do Chão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "317",
+      "valor" : "317"
+    }, {
+      "geocod" : "1B01510",
+      "geodsg" : "Seixal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "320",
+      "valor" : "320"
+    }, {
+      "geocod" : "1C20208",
+      "geodsg" : "Ferreira do Alentejo",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "325",
+      "valor" : "325"
+    }, {
+      "geocod" : "11C1307",
+      "geodsg" : "Marco de Canaveses",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "328",
+      "valor" : "328"
+    }, {
+      "geocod" : "1910102",
+      "geodsg" : "Albergaria-a-Velha",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "335",
+      "valor" : "335"
+    }, {
+      "geocod" : "1120313",
+      "geodsg" : "Vila Verde",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "337",
+      "valor" : "337"
+    }, {
+      "geocod" : "1190309",
+      "geodsg" : "Póvoa de Lanhoso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "341",
+      "valor" : "341"
+    }, {
+      "geocod" : "11B1709",
+      "geodsg" : "Ribeira de Pena",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "343",
+      "valor" : "343"
+    }, {
+      "geocod" : "11C0106",
+      "geodsg" : "Castelo de Paiva",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "349",
+      "valor" : "349"
+    }, {
+      "geocod" : "11C0305",
+      "geodsg" : "Celorico de Basto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "350",
+      "valor" : "350"
+    }, {
+      "geocod" : "1D21419",
+      "geodsg" : "Torres Novas",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "352",
+      "valor" : "352"
+    }, {
+      "geocod" : "11A0116",
+      "geodsg" : "São João da Madeira",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "353",
+      "valor" : "353"
+    }, {
+      "geocod" : "1920615",
+      "geodsg" : "Soure",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "355",
+      "valor" : "355"
+    }, {
+      "geocod" : "1191705",
+      "geodsg" : "Mondim de Basto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "359",
+      "valor" : "359"
+    }, {
+      "geocod" : "2004603",
+      "geodsg" : "São Roque do Pico",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "366",
+      "valor" : "366"
+    }, {
+      "geocod" : "1960903",
+      "geodsg" : "Celorico da Beira",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "371",
+      "valor" : "371"
+    }, {
+      "geocod" : "11E0405",
+      "geodsg" : "Macedo de Cavaleiros",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "375",
+      "valor" : "375"
+    }, {
+      "geocod" : "1920607",
+      "geodsg" : "Lousã",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "376",
+      "valor" : "376"
+    }, {
+      "geocod" : "1D21411",
+      "geodsg" : "Ferreira do Zêzere",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "380",
+      "valor" : "380"
+    }, {
+      "geocod" : "2004101",
+      "geodsg" : "Vila do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "392",
+      "valor" : "392"
+    }, {
+      "geocod" : "3003105",
+      "geodsg" : "Ponta do Sol",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "398",
+      "valor" : "398"
+    }, {
+      "geocod" : "1941803",
+      "geodsg" : "Castro Daire",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "403",
+      "valor" : "403"
+    }, {
+      "geocod" : "1A01114",
+      "geodsg" : "Vila Franca de Xira",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "404",
+      "valor" : "404"
+    }, {
+      "geocod" : "1920616",
+      "geodsg" : "Tábua",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "417",
+      "valor" : "417"
+    }, {
+      "geocod" : "11A0104",
+      "geodsg" : "Arouca",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "423",
+      "valor" : "423"
+    }, {
+      "geocod" : "1960906",
+      "geodsg" : "Gouveia",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "423",
+      "valor" : "423"
+    }, {
+      "geocod" : "1C31213",
+      "geodsg" : "Ponte de Sor",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "426",
+      "valor" : "426"
+    }, {
+      "geocod" : "1D21401",
+      "geodsg" : "Abrantes",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "428",
+      "valor" : "428"
+    }, {
+      "geocod" : "3003106",
+      "geodsg" : "Porto Moniz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "433",
+      "valor" : "433"
+    }, {
+      "geocod" : "1C31210",
+      "geodsg" : "Marvão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "437",
+      "valor" : "437"
+    }, {
+      "geocod" : "1931015",
+      "geodsg" : "Pombal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "452",
+      "valor" : "452"
+    }, {
+      "geocod" : "1960905",
+      "geodsg" : "Fornos de Algodres",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "453",
+      "valor" : "453"
+    }, {
+      "geocod" : "1920611",
+      "geodsg" : "Oliveira do Hospital",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "464",
+      "valor" : "464"
+    }, {
+      "geocod" : "1941806",
+      "geodsg" : "Mangualde",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "473",
+      "valor" : "473"
+    }, {
+      "geocod" : "11B1706",
+      "geodsg" : "Montalegre",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "475",
+      "valor" : "475"
+    }, {
+      "geocod" : "1C31214",
+      "geodsg" : "Portalegre",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "475",
+      "valor" : "475"
+    }, {
+      "geocod" : "1111604",
+      "geodsg" : "Monção",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "483",
+      "valor" : "483"
+    }, {
+      "geocod" : "11A1314",
+      "geodsg" : "Santo Tirso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "497",
+      "valor" : "497"
+    }, {
+      "geocod" : "1190307",
+      "geodsg" : "Fafe",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "499",
+      "valor" : "499"
+    }, {
+      "geocod" : "1931004",
+      "geodsg" : "Batalha",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "499",
+      "valor" : "499"
+    }, {
+      "geocod" : "1111603",
+      "geodsg" : "Melgaço",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "501",
+      "valor" : "501"
+    }, {
+      "geocod" : "1C20209",
+      "geodsg" : "Mértola",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "504",
+      "valor" : "504"
+    }, {
+      "geocod" : "1190312",
+      "geodsg" : "Vila Nova de Famalicão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "520",
+      "valor" : "520"
+    }, {
+      "geocod" : "1C31205",
+      "geodsg" : "Castelo de Vide",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "525",
+      "valor" : "525"
+    }, {
+      "geocod" : "1B01502",
+      "geodsg" : "Alcochete",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "529",
+      "valor" : "529"
+    }, {
+      "geocod" : "11A1316",
+      "geodsg" : "Vila do Conde",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "530",
+      "valor" : "530"
+    }, {
+      "geocod" : "1111606",
+      "geodsg" : "Ponte da Barca",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "534",
+      "valor" : "534"
+    }, {
+      "geocod" : "2004206",
+      "geodsg" : "Vila Franca do Campo",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "540",
+      "valor" : "540"
+    }, {
+      "geocod" : "11A1304",
+      "geodsg" : "Gondomar",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "546",
+      "valor" : "546"
+    }, {
+      "geocod" : "11A1315",
+      "geodsg" : "Valongo",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "546",
+      "valor" : "546"
+    }, {
+      "geocod" : "11D1701",
+      "geodsg" : "Alijó",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "556",
+      "valor" : "556"
+    }, {
+      "geocod" : "1111608",
+      "geodsg" : "Valença",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "557",
+      "valor" : "557"
+    }, {
+      "geocod" : "1C40706",
+      "geodsg" : "Montemor-o-Novo",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "566",
+      "valor" : "566"
+    }, {
+      "geocod" : "3003107",
+      "geodsg" : "Ribeira Brava",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "578",
+      "valor" : "578"
+    }, {
+      "geocod" : "1941821",
+      "geodsg" : "Tondela",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "579",
+      "valor" : "579"
+    }, {
+      "geocod" : "11C1301",
+      "geodsg" : "Amarante",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "582",
+      "valor" : "582"
+    }, {
+      "geocod" : "1950509",
+      "geodsg" : "Sertã",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "586",
+      "valor" : "586"
+    }, {
+      "geocod" : "2004201",
+      "geodsg" : "Lagoa (R.A.A.)",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "597",
+      "valor" : "597"
+    }, {
+      "geocod" : "11E0407",
+      "geodsg" : "Mirandela",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "607",
+      "valor" : "607"
+    }, {
+      "geocod" : "1C40704",
+      "geodsg" : "Estremoz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "607",
+      "valor" : "607"
+    }, {
+      "geocod" : "2004204",
+      "geodsg" : "Povoação",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "609",
+      "valor" : "609"
+    }, {
+      "geocod" : "11D1708",
+      "geodsg" : "Peso da Régua",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "614",
+      "valor" : "614"
+    }, {
+      "geocod" : "1910101",
+      "geodsg" : "Águeda",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "616",
+      "valor" : "616"
+    }, {
+      "geocod" : "1941809",
+      "geodsg" : "Nelas",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "620",
+      "valor" : "620"
+    }, {
+      "geocod" : "11C1302",
+      "geodsg" : "Baião",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "621",
+      "valor" : "621"
+    }, {
+      "geocod" : "2004502",
+      "geodsg" : "Velas",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "634",
+      "valor" : "634"
+    }, {
+      "geocod" : "11A1310",
+      "geodsg" : "Paredes",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "640",
+      "valor" : "640"
+    }, {
+      "geocod" : "11E0406",
+      "geodsg" : "Miranda do Douro",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "657",
+      "valor" : "657"
+    }, {
+      "geocod" : "1910110",
+      "geodsg" : "Ílhavo",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "657",
+      "valor" : "657"
+    }, {
+      "geocod" : "1950505",
+      "geodsg" : "Idanha-a-Nova",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "657",
+      "valor" : "657"
+    }, {
+      "geocod" : "1960908",
+      "geodsg" : "Manteigas",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "671",
+      "valor" : "671"
+    }, {
+      "geocod" : "1120302",
+      "geodsg" : "Barcelos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "676",
+      "valor" : "676"
+    }, {
+      "geocod" : "1111610",
+      "geodsg" : "Vila Nova de Cerveira",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "686",
+      "valor" : "686"
+    }, {
+      "geocod" : "1910115",
+      "geodsg" : "Ovar",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "699",
+      "valor" : "699"
+    }, {
+      "geocod" : "1A01115",
+      "geodsg" : "Amadora",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "704",
+      "valor" : "704"
+    }, {
+      "geocod" : "1B01508",
+      "geodsg" : "Palmela",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "706",
+      "valor" : "706"
+    }, {
+      "geocod" : "1921808",
+      "geodsg" : "Mortágua",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "708",
+      "valor" : "708"
+    }, {
+      "geocod" : "1920608",
+      "geodsg" : "Mira",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "717",
+      "valor" : "717"
+    }, {
+      "geocod" : "1D31416",
+      "geodsg" : "Santarém",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "729",
+      "valor" : "729"
+    }, {
+      "geocod" : "11C1311",
+      "geodsg" : "Penafiel",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "740",
+      "valor" : "740"
+    }, {
+      "geocod" : "1960907",
+      "geodsg" : "Guarda",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "745",
+      "valor" : "745"
+    }, {
+      "geocod" : "1190311",
+      "geodsg" : "Vieira do Minho",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "753",
+      "valor" : "753"
+    }, {
+      "geocod" : "1C40711",
+      "geodsg" : "Reguengos de Monsaraz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "753",
+      "valor" : "753"
+    }, {
+      "geocod" : "3003109",
+      "geodsg" : "Santana",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "766",
+      "valor" : "766"
+    }, {
+      "geocod" : "1950502",
+      "geodsg" : "Castelo Branco",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "774",
+      "valor" : "774"
+    }, {
+      "geocod" : "1500809",
+      "geodsg" : "Monchique",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "795",
+      "valor" : "795"
+    }, {
+      "geocod" : "3003104",
+      "geodsg" : "Machico",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "796",
+      "valor" : "796"
+    }, {
+      "geocod" : "11D1714",
+      "geodsg" : "Vila Real",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "800",
+      "valor" : "800"
+    }, {
+      "geocod" : "11A0109",
+      "geodsg" : "Santa Maria da Feira",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "804",
+      "valor" : "804"
+    }, {
+      "geocod" : "1B01507",
+      "geodsg" : "Montijo",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "814",
+      "valor" : "814"
+    }, {
+      "geocod" : "2004602",
+      "geodsg" : "Madalena",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "817",
+      "valor" : "817"
+    }, {
+      "geocod" : "2004205",
+      "geodsg" : "Ribeira Grande",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "819",
+      "valor" : "819"
+    }, {
+      "geocod" : "2004302",
+      "geodsg" : "Vila da Praia da Vitória",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "824",
+      "valor" : "824"
+    }, {
+      "geocod" : "1960504",
+      "geodsg" : "Fundão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "829",
+      "valor" : "829"
+    }, {
+      "geocod" : "1120301",
+      "geodsg" : "Amares",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "830",
+      "valor" : "830"
+    }, {
+      "geocod" : "1910103",
+      "geodsg" : "Anadia",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "857",
+      "valor" : "857"
+    }, {
+      "geocod" : "1920111",
+      "geodsg" : "Mealhada",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "964",
+      "valor" : "964"
+    }, {
+      "geocod" : "11A0107",
+      "geodsg" : "Espinho",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "979",
+      "valor" : "979"
+    }, {
+      "geocod" : "1111601",
+      "geodsg" : "Arcos de Valdevez",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "992",
+      "valor" : "992"
+    }, {
+      "geocod" : "3003110",
+      "geodsg" : "São Vicente",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 037",
+      "valor" : "1037"
+    }, {
+      "geocod" : "1D11108",
+      "geodsg" : "Lourinhã",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 057",
+      "valor" : "1057"
+    }, {
+      "geocod" : "1120306",
+      "geodsg" : "Esposende",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 062",
+      "valor" : "1062"
+    }, {
+      "geocod" : "3003102",
+      "geodsg" : "Câmara de Lobos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 077",
+      "valor" : "1077"
+    }, {
+      "geocod" : "1D11001",
+      "geodsg" : "Alcobaça",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 102",
+      "valor" : "1102"
+    }, {
+      "geocod" : "1C20205",
+      "geodsg" : "Beja",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 103",
+      "valor" : "1103"
+    }, {
+      "geocod" : "1931010",
+      "geodsg" : "Marinha Grande",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 127",
+      "valor" : "1127"
+    }, {
+      "geocod" : "1D21418",
+      "geodsg" : "Tomar",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 171",
+      "valor" : "1171"
+    }, {
+      "geocod" : "1111602",
+      "geodsg" : "Caminha",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 190",
+      "valor" : "1190"
+    }, {
+      "geocod" : "11D1805",
+      "geodsg" : "Lamego",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 196",
+      "valor" : "1196"
+    }, {
+      "geocod" : "1C31207",
+      "geodsg" : "Elvas",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 234",
+      "valor" : "1234"
+    }, {
+      "geocod" : "1A01107",
+      "geodsg" : "Loures",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 266",
+      "valor" : "1266"
+    }, {
+      "geocod" : "1C11501",
+      "geodsg" : "Alcácer do Sal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 329",
+      "valor" : "1329"
+    }, {
+      "geocod" : "1C11513",
+      "geodsg" : "Sines",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 348",
+      "valor" : "1348"
+    }, {
+      "geocod" : "1500803",
+      "geodsg" : "Aljezur",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 361",
+      "valor" : "1361"
+    }, {
+      "geocod" : "1111607",
+      "geodsg" : "Ponte de Lima",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 401",
+      "valor" : "1401"
+    }, {
+      "geocod" : "1C11509",
+      "geodsg" : "Santiago do Cacém",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 438",
+      "valor" : "1438"
+    }, {
+      "geocod" : "1B01511",
+      "geodsg" : "Sesimbra",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 498",
+      "valor" : "1498"
+    }, {
+      "geocod" : "1960912",
+      "geodsg" : "Seia",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 526",
+      "valor" : "1526"
+    }, {
+      "geocod" : "2004701",
+      "geodsg" : "Horta",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 610",
+      "valor" : "1610"
+    }, {
+      "geocod" : "11B1703",
+      "geodsg" : "Chaves",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 618",
+      "valor" : "1618"
+    }, {
+      "geocod" : "1500810",
+      "geodsg" : "Olhão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 625",
+      "valor" : "1625"
+    }, {
+      "geocod" : "1D11006",
+      "geodsg" : "Caldas da Rainha",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 670",
+      "valor" : "1670"
+    }, {
+      "geocod" : "11A1306",
+      "geodsg" : "Maia",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 685",
+      "valor" : "1685"
+    }, {
+      "geocod" : "11E0402",
+      "geodsg" : "Bragança",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 703",
+      "valor" : "1703"
+    }, {
+      "geocod" : "1500804",
+      "geodsg" : "Castro Marim",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 731",
+      "valor" : "1731"
+    }, {
+      "geocod" : "1D11011",
+      "geodsg" : "Nazaré",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 742",
+      "valor" : "1742"
+    }, {
+      "geocod" : "11A1313",
+      "geodsg" : "Póvoa de Varzim",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 767",
+      "valor" : "1767"
+    }, {
+      "geocod" : "1941816",
+      "geodsg" : "São Pedro do Sul",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 798",
+      "valor" : "1798"
+    }, {
+      "geocod" : "1941823",
+      "geodsg" : "Viseu",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 828",
+      "valor" : "1828"
+    }, {
+      "geocod" : "1D11113",
+      "geodsg" : "Torres Vedras",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "1 995",
+      "valor" : "1995"
+    }, {
+      "geocod" : "3003101",
+      "geodsg" : "Calheta (R.A.M.)",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 016",
+      "valor" : "2016"
+    }, {
+      "geocod" : "1931009",
+      "geodsg" : "Leiria",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 083",
+      "valor" : "2083"
+    }, {
+      "geocod" : "1120310",
+      "geodsg" : "Terras de Bouro",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 087",
+      "valor" : "2087"
+    }, {
+      "geocod" : "1111609",
+      "geodsg" : "Viana do Castelo",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 108",
+      "valor" : "2108"
+    }, {
+      "geocod" : "1D11012",
+      "geodsg" : "Óbidos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 143",
+      "valor" : "2143"
+    }, {
+      "geocod" : "1D3",
+      "geodsg" : "Lezíria do Tejo",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 239",
+      "valor" : "2239"
+    }, {
+      "geocod" : "2004301",
+      "geodsg" : "Angra do Heroísmo",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 259",
+      "valor" : "2259"
+    }, {
+      "geocod" : "1910105",
+      "geodsg" : "Aveiro",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 265",
+      "valor" : "2265"
+    }, {
+      "geocod" : "1960503",
+      "geodsg" : "Covilhã",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 268",
+      "valor" : "2268"
+    }, {
+      "geocod" : "1B01512",
+      "geodsg" : "Setúbal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 463",
+      "valor" : "2463"
+    }, {
+      "geocod" : "1D11014",
+      "geodsg" : "Peniche",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 471",
+      "valor" : "2471"
+    }, {
+      "geocod" : "1A01109",
+      "geodsg" : "Mafra",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 536",
+      "valor" : "2536"
+    }, {
+      "geocod" : "1A01110",
+      "geodsg" : "Oeiras",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 616",
+      "valor" : "2616"
+    }, {
+      "geocod" : "1B01503",
+      "geodsg" : "Almada",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 653",
+      "valor" : "2653"
+    }, {
+      "geocod" : "1190308",
+      "geodsg" : "Guimarães",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 730",
+      "valor" : "2730"
+    }, {
+      "geocod" : "195",
+      "geodsg" : "Beira Baixa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 865",
+      "valor" : "2865"
+    }, {
+      "geocod" : "11B",
+      "geodsg" : "Alto Tâmega e Barroso",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "2 882",
+      "valor" : "2882"
+    }, {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 103",
+      "valor" : "3103"
+    }, {
+      "geocod" : "1C10211",
+      "geodsg" : "Odemira",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 139",
+      "valor" : "3139"
+    }, {
+      "geocod" : "11A1308",
+      "geodsg" : "Matosinhos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 162",
+      "valor" : "3162"
+    }, {
+      "geocod" : "1500813",
+      "geodsg" : "Silves",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 204",
+      "valor" : "3204"
+    }, {
+      "geocod" : "1500815",
+      "geodsg" : "Vila do Bispo",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 453",
+      "valor" : "3453"
+    }, {
+      "geocod" : "1500805",
+      "geodsg" : "Faro",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 482",
+      "valor" : "3482"
+    }, {
+      "geocod" : "1C2",
+      "geodsg" : "Baixo Alentejo",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 628",
+      "valor" : "3628"
+    }, {
+      "geocod" : "3003201",
+      "geodsg" : "Porto Santo",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 713",
+      "valor" : "3713"
+    }, {
+      "geocod" : "1A01111",
+      "geodsg" : "Sintra",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 783",
+      "valor" : "3783"
+    }, {
+      "geocod" : "1C11505",
+      "geodsg" : "Grândola",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 949",
+      "valor" : "3949"
+    }, {
+      "geocod" : "1C40705",
+      "geodsg" : "Évora",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 974",
+      "valor" : "3974"
+    }, {
+      "geocod" : "1120303",
+      "geodsg" : "Braga",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 014",
+      "valor" : "4014"
+    }, {
+      "geocod" : "1920603",
+      "geodsg" : "Coimbra",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 102",
+      "valor" : "4102"
+    }, {
+      "geocod" : "11E",
+      "geodsg" : "Terras de Trás-os-Montes",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 139",
+      "valor" : "4139"
+    }, {
+      "geocod" : "11C",
+      "geodsg" : "Tâmega e Sousa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 289",
+      "valor" : "4289"
+    }, {
+      "geocod" : "1C3",
+      "geodsg" : "Alto Alentejo",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 600",
+      "valor" : "4600"
+    }, {
+      "geocod" : "3003108",
+      "geodsg" : "Santa Cruz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 660",
+      "valor" : "4660"
+    }, {
+      "geocod" : "193",
+      "geodsg" : "Região de Leiria",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 859",
+      "valor" : "4859"
+    }, {
+      "geocod" : "1500814",
+      "geodsg" : "Tavira",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 935",
+      "valor" : "4935"
+    }, {
+      "geocod" : "11A1317",
+      "geodsg" : "Vila Nova de Gaia",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 255",
+      "valor" : "5255"
+    }, {
+      "geocod" : "119",
+      "geodsg" : "Ave",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 696",
+      "valor" : "5696"
+    }, {
+      "geocod" : "11D",
+      "geodsg" : "Douro",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 966",
+      "valor" : "5966"
+    }, {
+      "geocod" : "1500816",
+      "geodsg" : "Vila Real de Santo António",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "6 296",
+      "valor" : "6296"
+    }, {
+      "geocod" : "191",
+      "geodsg" : "Região de Aveiro",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "6 406",
+      "valor" : "6406"
+    }, {
+      "geocod" : "194",
+      "geodsg" : "Viseu Dão Lafões",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "6 665",
+      "valor" : "6665"
+    }, {
+      "geocod" : "2004203",
+      "geodsg" : "Ponta Delgada",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "7 443",
+      "valor" : "7443"
+    }, {
+      "geocod" : "1C4",
+      "geodsg" : "Alentejo Central",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "7 485",
+      "valor" : "7485"
+    }, {
+      "geocod" : "111",
+      "geodsg" : "Alto Minho",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "8 743",
+      "valor" : "8743"
+    }, {
+      "geocod" : "1A01105",
+      "geodsg" : "Cascais",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "8 841",
+      "valor" : "8841"
+    }, {
+      "geocod" : "196",
+      "geodsg" : "Beiras e Serra da Estrela",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "8 988",
+      "valor" : "8988"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "Cávado",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "9 006",
+      "valor" : "9006"
+    }, {
+      "geocod" : "1B",
+      "geodsg" : "Península de Setúbal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "9 162",
+      "valor" : "9162"
+    }, {
+      "geocod" : "1B0",
+      "geodsg" : "Península de Setúbal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "9 162",
+      "valor" : "9162"
+    }, {
+      "geocod" : "1D21421",
+      "geodsg" : "Ourém",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "9 725",
+      "valor" : "9725"
+    }, {
+      "geocod" : "1500807",
+      "geodsg" : "Lagos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "10 368",
+      "valor" : "10368"
+    }, {
+      "geocod" : "1C1",
+      "geodsg" : "Alentejo Litoral",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "11 203",
+      "valor" : "11203"
+    }, {
+      "geocod" : "1500806",
+      "geodsg" : "Lagoa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "11 882",
+      "valor" : "11882"
+    }, {
+      "geocod" : "1D2",
+      "geodsg" : "Médio Tejo",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "12 686",
+      "valor" : "12686"
+    }, {
+      "geocod" : "1D1",
+      "geodsg" : "Oeste",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "12 953",
+      "valor" : "12953"
+    }, {
+      "geocod" : "192",
+      "geodsg" : "Região de Coimbra",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "13 222",
+      "valor" : "13222"
+    }, {
+      "geocod" : "1500811",
+      "geodsg" : "Portimão",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "17 500",
+      "valor" : "17500"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Região Autónoma dos Açores",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "18 262",
+      "valor" : "18262"
+    }, {
+      "geocod" : "20",
+      "geodsg" : "Região Autónoma dos Açores",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "18 262",
+      "valor" : "18262"
+    }, {
+      "geocod" : "200",
+      "geodsg" : "Região Autónoma dos Açores",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "18 262",
+      "valor" : "18262"
+    }, {
+      "geocod" : "1500808",
+      "geodsg" : "Loulé",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "18 637",
+      "valor" : "18637"
+    }, {
+      "geocod" : "3003103",
+      "geodsg" : "Funchal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "25 640",
+      "valor" : "25640"
+    }, {
+      "geocod" : "1C",
+      "geodsg" : "Alentejo",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "26 916",
+      "valor" : "26916"
+    }, {
+      "geocod" : "1D",
+      "geodsg" : "Oeste e Vale do Tejo",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "27 878",
+      "valor" : "27878"
+    }, {
+      "geocod" : "11A1312",
+      "geodsg" : "Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "28 656",
+      "valor" : "28656"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Região Autónoma da Madeira",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "41 114",
+      "valor" : "41114"
+    }, {
+      "geocod" : "30",
+      "geodsg" : "Região Autónoma da Madeira",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "41 114",
+      "valor" : "41114"
+    }, {
+      "geocod" : "300",
+      "geodsg" : "Região Autónoma da Madeira",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "41 114",
+      "valor" : "41114"
+    }, {
+      "geocod" : "19",
+      "geodsg" : "Centro",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "43 005",
+      "valor" : "43005"
+    }, {
+      "geocod" : "11A",
+      "geodsg" : "Área Metropolitana do Porto",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "46 531",
+      "valor" : "46531"
+    }, {
+      "geocod" : "1500801",
+      "geodsg" : "Albufeira",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "48 075",
+      "valor" : "48075"
+    }, {
+      "geocod" : "1A01106",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "71 156",
+      "valor" : "71156"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Norte",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "87 252",
+      "valor" : "87252"
+    }, {
+      "geocod" : "1A",
+      "geodsg" : "Grande Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "91 340",
+      "valor" : "91340"
+    }, {
+      "geocod" : "1A0",
+      "geodsg" : "Grande Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "91 340",
+      "valor" : "91340"
+    }, {
+      "geocod" : "15",
+      "geodsg" : "Algarve",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "133 623",
+      "valor" : "133623"
+    }, {
+      "geocod" : "150",
+      "geodsg" : "Algarve",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "133 623",
+      "valor" : "133623"
+    }, {
+      "geocod" : "1",
+      "geodsg" : "Continente",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "419 176",
+      "valor" : "419176"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "478 552",
+      "valor" : "478552"
+    }, {
+      "geocod" : "1B01506",
+      "geodsg" : "Moita",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "11D1707",
+      "geodsg" : "Murça",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "…",
+      "sinal_conv_desc" : "Dado confidencial",
+      "ind_string" : "…"
+    }, {
+      "geocod" : "11D1812",
+      "geodsg" : "Penedono",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "…",
+      "sinal_conv_desc" : "Dado confidencial",
+      "ind_string" : "…"
+    }, {
+      "geocod" : "1941802",
+      "geodsg" : "Carregal do Sal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "…",
+      "sinal_conv_desc" : "Dado confidencial",
+      "ind_string" : "…"
+    }, {
+      "geocod" : "1941822",
+      "geodsg" : "Vila Nova de Paiva",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "…",
+      "sinal_conv_desc" : "Dado confidencial",
+      "ind_string" : "…"
+    }, {
+      "geocod" : "1C20201",
+      "geodsg" : "Aljustrel",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "…",
+      "sinal_conv_desc" : "Dado confidencial",
+      "ind_string" : "…"
+    }, {
+      "geocod" : "1C20204",
+      "geodsg" : "Barrancos",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "…",
+      "sinal_conv_desc" : "Dado confidencial",
+      "ind_string" : "…"
+    }, {
+      "geocod" : "1D21408",
+      "geodsg" : "Constância",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "…",
+      "sinal_conv_desc" : "Dado confidencial",
+      "ind_string" : "…"
+    }, {
+      "geocod" : "1D21410",
+      "geodsg" : "Entroncamento",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "…",
+      "sinal_conv_desc" : "Dado confidencial",
+      "ind_string" : "…"
+    }, {
+      "geocod" : "2004501",
+      "geodsg" : "Calheta (R.A.A.)",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "…",
+      "sinal_conv_desc" : "Dado confidencial",
+      "ind_string" : "…"
+    }, {
+      "geocod" : "2004901",
+      "geodsg" : "Corvo",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "sinal_conv" : "…",
+      "sinal_conv_desc" : "Dado confidencial",
+      "ind_string" : "…"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

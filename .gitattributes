@@ -39,3 +39,9 @@ datasets/oecd-share-prices-bond-yields-cpi/raw/** -text
 *.pdf -text
 
 # Do not opt data into Git LFS globally. Large-file storage is decided per dataset.
+datasets/eurostat-portugal-government-finance-2026-12-01/raw/** -text
+datasets/eurostat-regional-employment-pt-2026-12-01/raw/** -text
+datasets/eurostat-urban-audit-cities-fuas-2026-12-01/raw/** -text
+datasets/ine-portugal-metro-ridership-2026-12-01/raw/** -text
+datasets/ine-portugal-centre-users-homes-2026-12-01/raw/** -text
+datasets/ine-portugal-municipal-infrastructure-2026-12-01/raw/** -text

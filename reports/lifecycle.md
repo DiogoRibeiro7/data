@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **26**
-- Active: **26**
+- Canonical datasets: **32**
+- Active: **32**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -32,8 +32,14 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-government-ppp-off-balance-2026-12-01` | active | -- | eurostat-government-ppp-off-balance-2026-12-01 | 1 | 0 |
 | `eurostat-government-spending-gdp-2026-11-28` | active | -- | eurostat-government-spending-gdp-2026-11-28 | 1 | 0 |
 | `eurostat-material-use` | active | -- | eurostat-material-use | 1 | 0 |
+| `eurostat-portugal-government-finance-2026-12-01` | active | -- | eurostat-portugal-government-finance-2026-12-01 | 0 | 0 |
+| `eurostat-regional-employment-pt-2026-12-01` | active | -- | eurostat-regional-employment-pt-2026-12-01 | 0 | 0 |
 | `eurostat-services-energy-time` | active | -- | eurostat-services-energy-time | 1 | 0 |
 | `eurostat-services-relative-prices` | active | -- | eurostat-services-relative-prices | 1 | 0 |
+| `eurostat-urban-audit-cities-fuas-2026-12-01` | active | -- | eurostat-urban-audit-cities-fuas-2026-12-01 | 0 | 0 |
+| `ine-portugal-centre-users-homes-2026-12-01` | active | -- | ine-portugal-centre-users-homes-2026-12-01 | 0 | 0 |
+| `ine-portugal-metro-ridership-2026-12-01` | active | -- | ine-portugal-metro-ridership-2026-12-01 | 0 | 0 |
+| `ine-portugal-municipal-infrastructure-2026-12-01` | active | -- | ine-portugal-municipal-infrastructure-2026-12-01 | 0 | 0 |
 | `ine-portugal-municipal-population-2023` | active | -- | ine-portugal-municipal-population-2023 | 1 | 0 |
 | `ine-portugal-new-lease-rents` | active | -- | ine-portugal-new-lease-rents | 0 | 0 |
 | `oecd-share-prices-bond-yields-cpi` | active | -- | oecd-share-prices-bond-yields-cpi | 1 | 0 |

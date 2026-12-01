@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **26**
-- Canonical byte-archive eligible: **26**
+- Canonical datasets: **32**
+- Canonical byte-archive eligible: **32**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **99**
 - Legacy packages (metadata-only): **2**
@@ -28,8 +28,14 @@ the recorded upstream licence/terms.
 | `eurostat-government-ppp-off-balance-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-government-spending-gdp-2026-11-28` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-material-use` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
+| `eurostat-portugal-government-finance-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
+| `eurostat-regional-employment-pt-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-services-energy-time` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-services-relative-prices` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
+| `eurostat-urban-audit-cities-fuas-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
+| `ine-portugal-centre-users-homes-2026-12-01` | eligible | allowed | CC BY 4.0 (INE statistical information) |
+| `ine-portugal-metro-ridership-2026-12-01` | eligible | allowed | CC BY 4.0 (INE statistical information) |
+| `ine-portugal-municipal-infrastructure-2026-12-01` | eligible | allowed | CC BY 4.0 (INE statistical information) |
 | `ine-portugal-municipal-population-2023` | eligible | allowed | CC BY 4.0 (INE statistical information) |
 | `ine-portugal-new-lease-rents` | eligible | allowed | CC BY 4.0 (INE statistical information) |
 | `oecd-share-prices-bond-yields-cpi` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |

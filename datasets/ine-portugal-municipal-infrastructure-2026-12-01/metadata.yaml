@@ -1,0 +1,391 @@
+schema_version: 1
+id: ine-portugal-municipal-infrastructure-2026-12-01
+title: INE Portugal municipal population, housing, schools, transport and hospital indicators (snapshot
+  2026-12-01)
+description: Exact API responses behind the external reference ine-portugal-municipal-infrastructure,
+  as downloaded on 2026-12-01 by the Medium-Blog folder(s) that use them, stored so that consumers read
+  immutable bytes instead of the live API. 46 JSON files.
+domain:
+- housing
+- demography
+- infrastructure
+- official-statistics
+source:
+  publisher: Instituto Nacional de Estatística, I.P. (Statistics Portugal)
+  url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_api_v2&xlang=pt
+  retrieved_at: '2026-12-01'
+  snapshot: 46 API responses retrieved 2026-12-01; queries and provider timestamps per file below
+license:
+  name: CC BY 4.0 (INE statistical information)
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistribution: allowed
+files:
+- path: raw/pop_est_2011.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: eea1b0f5b2e6654d02e882495faf1d38d633c3e8168fd8fe4c2af59c9565307d
+  notes: 'Exact API response, 74990 bytes; INE last update 2026-07-17; extraction 2026-12-01T18:45:27.332Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008273&Dim1=S7A2011&Dim3=T&Dim4=T&lang=PT'
+- path: raw/pop_est_2021_n13.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: e17f4a83c7ee3bed7667b1d31e8bcad2423e69a45ab9d4f96a7c6524fe4beb51
+  notes: 'Exact API response, 74980 bytes; INE last update 2026-07-17; extraction 2026-12-01T18:45:29.824Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008273&Dim1=S7A2021&Dim3=T&Dim4=T&lang=PT'
+- path: raw/pop_est_2021.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: c6f7abd71379c9d76d2a6153acd20081a90721405059dd6001db1cba0b55fec0
+  notes: 'Exact API response, 75659 bytes; INE last update 2026-06-22; extraction 2026-12-01T18:45:32.378Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012918&Dim1=S7A2021&Dim3=T&Dim4=T&lang=PT'
+- path: raw/pop_est_2022.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: aa506c4fec01ec7bd1a7396f26704b1eeaf9c271d493434bb35b97cdf4507f13
+  notes: 'Exact API response, 75665 bytes; INE last update 2026-06-22; extraction 2026-12-01T18:45:34.847Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012918&Dim1=S7A2022&Dim3=T&Dim4=T&lang=PT'
+- path: raw/pop_est_2023.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 7b7832a896bc51efca2f596adb7f5ff8b489fe28b227cfd5ff72e0cd6ac8bd2a
+  notes: 'Exact API response, 75665 bytes; INE last update 2026-06-22; extraction 2026-12-01T18:45:37.403Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012918&Dim1=S7A2023&Dim3=T&Dim4=T&lang=PT'
+- path: raw/pop_est_2024.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 86f47e43da91c99efc15f96df0f255141f2f7caefa43dda1deb3afd56b6bbedb
+  notes: 'Exact API response, 75667 bytes; INE last update 2026-06-22; extraction 2026-12-01T18:45:39.950Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012918&Dim1=S7A2024&Dim3=T&Dim4=T&lang=PT'
+- path: raw/pop_est_2025.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 4a66cbafa65ac4fd2025adcd676b3d887ec5c901707bed0960f263676df0e3ab
+  notes: 'Exact API response, 75667 bytes; INE last update 2026-06-22; extraction 2026-12-01T18:45:42.427Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012918&Dim1=S7A2025&Dim3=T&Dim4=T&lang=PT'
+- path: raw/births_2022.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 13e5db9caab711cb0e6018dd13543b91db66c13133a30a7f7dc8282bdf6c4413
+  notes: 'Exact API response, 644639 bytes; INE last update 2026-04-30; extraction 2026-12-01T18:45:44.927Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012450&Dim1=S7A2022&Dim3=T&lang=PT'
+- path: raw/births_2023.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: c3ea507f28aad3fec3fb994bbcd49bfb061aee7b12aaa672fbfa493529cfb11b
+  notes: 'Exact API response, 644634 bytes; INE last update 2026-04-30; extraction 2026-12-01T18:45:47.905Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012450&Dim1=S7A2023&Dim3=T&lang=PT'
+- path: raw/births_2024.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: a4ea047f7998bc57403d25107f0202412e6c204861d6e5642108f5b0591a0b67
+  notes: 'Exact API response, 644590 bytes; INE last update 2026-04-30; extraction 2026-12-01T18:45:50.891Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012450&Dim1=S7A2024&Dim3=T&lang=PT'
+- path: raw/births_2025.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 7f9ea1e834b7e3c920129c3840d9d8691f4934ed4ce607bf08a09763dbcc4ced
+  notes: 'Exact API response, 644781 bytes; INE last update 2026-04-30; extraction 2026-12-01T18:45:54.142Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012450&Dim1=S7A2025&Dim3=T&lang=PT'
+- path: raw/deaths_2022.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: e99e45fad150cfa7b1872a61dbd51050594e549ce70330c24e441de5f20c8dc1
+  notes: 'Exact API response, 76119 bytes; INE last update 2026-04-30; extraction 2026-12-01T18:45:57.096Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012538&Dim1=S7A2022&Dim3=T&Dim4=T&lang=PT'
+- path: raw/deaths_2023.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 87799d92a293b3e9b188e5e738d2ce6d4dfc935775063891ac9d8934458af1fc
+  notes: 'Exact API response, 76090 bytes; INE last update 2026-04-30; extraction 2026-12-01T18:45:59.756Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012538&Dim1=S7A2023&Dim3=T&Dim4=T&lang=PT'
+- path: raw/deaths_2024.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: f81f0919e18bef2ebfc2d094f44c266fe4d90c3b7db046bdecf34ffae95bc19b
+  notes: 'Exact API response, 76086 bytes; INE last update 2026-04-30; extraction 2026-12-01T18:46:02.381Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012538&Dim1=S7A2024&Dim3=T&Dim4=T&lang=PT'
+- path: raw/deaths_2025.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 6b366a8142117c71168f64af46df66410f31f63432e2ede8a3090999a564eff1
+  notes: 'Exact API response, 76100 bytes; INE last update 2026-04-30; extraction 2026-12-01T18:46:05.110Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012538&Dim1=S7A2025&Dim3=T&Dim4=T&lang=PT'
+- path: raw/census21_pop_age.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 75e76656d8bcbdd13372a712978786979fdad07eb1a221dbb5bb3a136bf44d38
+  notes: 'Exact API response, 4053608 bytes; INE last update 2026-02-05; extraction 2026-12-01T18:46:07.966Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014630&Dim1=S7A2021&Dim3=T&lang=PT'
+- path: raw/census21_migration.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: c5d15d4b3e1809dad4ccc3f7b3a54a31cab80c1499612c10197497b660600abb
+  notes: 'Exact API response, 6671341 bytes; INE last update 2022-11-23; extraction 2026-12-01T18:46:11.630Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011631&Dim1=S7A2021&Dim3=T&lang=PT'
+- path: raw/census21_density.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 395dcdedf6122162bdeed9cfa4fa46dcf68212c95f61abbf82a59a5591f13743
+  notes: 'Exact API response, 608632 bytes; INE last update 2025-04-08; extraction 2026-12-01T18:46:18.156Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011613&Dim1=S7A2021&Dim3=T&lang=PT'
+- path: raw/census21_dwellings_occupancy.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 684f4869955c6dc9644e64b91ad871f47da3a36d9288f9c3a011d19dd9304b5f
+  notes: 'Exact API response, 4269192 bytes; INE last update 2026-02-05; extraction 2026-12-01T18:46:21.147Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014624&Dim1=S7A2021&Dim4=T&lang=PT'
+- path: raw/census21_households_tenure.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: fbe511453deaaad1c73230a406eff22df0ba7e75fda2dee164f668667cdec4c6
+  notes: 'Exact API response, 2713277 bytes; INE last update 2026-02-05; extraction 2026-12-01T18:48:15.749Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014622&Dim1=S7A2021&lang=PT'
+- path: raw/census21_crowding.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: a944a00b09dcc72a73d89a4c0295e1c3ad962b36ead4e06a0b36da972b9de7cb
+  notes: 'Exact API response, 5917515 bytes; INE last update 2024-03-19; extraction 2026-12-01T18:48:19.640Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012507&Dim1=S7A2021&lang=PT'
+- path: raw/census_dwellings_change.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 20d5f3db46202a5b2af9ed43eb5e40a33aedfddbc9ad4f5acd82f422190da702
+  notes: 'Exact API response, 447087 bytes; INE last update 2024-03-19; extraction 2026-12-01T18:48:24.535Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012534&Dim1=S7A2021&lang=PT'
+- path: raw/census_households_change.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: fdaf1201be32d27d3dc805321453218646fc4327e51ba357969532348dc17cf6
+  notes: 'Exact API response, 450884 bytes; INE last update 2024-03-19; extraction 2026-12-01T18:48:27.475Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012488&Dim1=S7A2021&lang=PT'
+- path: raw/sale_price_2019.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: a02892a3a76f6ea350bfdf0e3d9c45d70ccf275f86a05491529883165572ef0c
+  notes: 'Exact API response, 184408 bytes; INE last update 2026-04-24; extraction 2026-12-01T18:46:39.212Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012255&Dim1=S7A2019&Dim3=H1&lang=PT'
+- path: raw/sale_price_2021.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 4db0b2df333365eb5a9b491177724a25fb2b095613e92311eb000e472f25f51a
+  notes: 'Exact API response, 182832 bytes; INE last update 2026-04-24; extraction 2026-12-01T18:46:41.847Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012255&Dim1=S7A2021&Dim3=H1&lang=PT'
+- path: raw/sale_price_2024.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: b3231d9ed085897246543200581079eff0de8435d83fd07ca73d03059df67e97
+  notes: 'Exact API response, 182637 bytes; INE last update 2026-04-24; extraction 2026-12-01T18:46:44.516Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012255&Dim1=S7A2024&Dim3=H1&lang=PT'
+- path: raw/sale_price_2025.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: df303e1579c633919cbbfd324baa6bbb4a15a538361ace45c8c3643e07ec4f18
+  notes: 'Exact API response, 181911 bytes; INE last update 2026-04-24; extraction 2026-12-01T18:46:47.447Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012255&Dim1=S7A2025&Dim3=H1&lang=PT'
+- path: raw/new_rent_2021.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 2b27f9b81ed0c11e45a6a980ee0f5eb701244ce09ee08a69efeb12c466853c83
+  notes: 'Exact API response, 92915 bytes; INE last update 2026-09-29; extraction 2026-12-01T18:46:50.075Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014698&Dim1=S7A2021&lang=PT'
+- path: raw/new_rent_2025.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 542865f60356c8e57cd712efe810739dfa8bbb3088f02c2db5f097009197b0be
+  notes: 'Exact API response, 91363 bytes; INE last update 2026-09-29; extraction 2026-12-01T18:46:52.873Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014698&Dim1=S7A2025&lang=PT'
+- path: raw/income_2019.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: a4be08180d52a31d3acdf94ff1e6e625bbe0bfac697c003d37c3250604e8cba7
+  notes: 'Exact API response, 594093 bytes; INE last update 2026-07-24; extraction 2026-12-01T18:46:55.700Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012741&Dim1=S7A2019&lang=PT'
+- path: raw/income_2021.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: d5277b797e0cffaa2d60017777ee1a3a625305acc9a0c6c44f1d0c27a0296d16
+  notes: 'Exact API response, 593679 bytes; INE last update 2026-07-24; extraction 2026-12-01T18:46:59.097Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012741&Dim1=S7A2021&lang=PT'
+- path: raw/income_2024.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 1f222974dcc75cdb6ecb5d0d1887da644fbcdcb3d6782268ba7db7f9c6ad980e
+  notes: 'Exact API response, 590965 bytes; INE last update 2026-07-24; extraction 2026-12-01T18:47:01.996Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012741&Dim1=S7A2024&lang=PT'
+- path: raw/commute_time_collective.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 46935e5457ca3fd95d70b3ba01764124317da1228079929771c0d1bf8e18f746
+  notes: 'Exact API response, 451538 bytes; INE last update 2023-03-30; extraction 2026-12-01T18:47:05.006Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011794&Dim1=S7A2021&lang=PT'
+- path: raw/commute_time_individual.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: b21b5d20b0e7d932ea4b60f346b4788781fa0cad55c15a6093b44e591b2b59a3
+  notes: 'Exact API response, 451553 bytes; INE last update 2023-03-30; extraction 2026-12-01T18:47:07.971Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011795&Dim1=S7A2021&lang=PT'
+- path: raw/commute_out_share.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: d1839cd5782a6b8df6e12f38a9b6d3af887084ae7ae1579edd2b6f5d87671125
+  notes: 'Exact API response, 41748 bytes; INE last update 2022-11-23; extraction 2026-12-01T18:47:11.083Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011655&Dim1=S7A2021&lang=PT'
+- path: raw/commute_pairs_lisboa.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 64ff528520415ba12089ab143e2a344de901c3587366435c0dd282219454a2bf
+  notes: 'Exact API response, 58684 bytes; INE last update 2024-03-19; extraction 2026-12-01T18:47:13.544Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012340&Dim1=S7A2021&Dim2=1106&lang=PT'
+- path: raw/commute_pairs_porto.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 09f56473f1154507bd6ee2ae0cc836f43be9d11a60e57aa48de9f84325d0f2a9
+  notes: 'Exact API response, 57995 bytes; INE last update 2024-03-19; extraction 2026-12-01T18:47:16.073Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012340&Dim1=S7A2021&Dim2=1312&lang=PT'
+- path: raw/school_pre_2012.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 7979aab69ded3f2f249e3f85b5f4996b0facbf36a8c7d89cbc14c60fe0cd5ead
+  notes: 'Exact API response, 57805 bytes; INE last update 2026-07-14; extraction 2026-12-01T18:47:18.595Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009550&Dim1=7A2012_3&Dim3=T&lang=PT'
+- path: raw/school_basic_2012.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: ff3fcf816927648c58418c11d4aa6b00fb0e48ede07466665c4ab3b4251ee47a
+  notes: 'Exact API response, 58118 bytes; INE last update 2026-07-14; extraction 2026-12-01T18:47:21.165Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009552&Dim1=7A2012_3&Dim3=T&lang=PT'
+- path: raw/school_sec_2012.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 9ede773d734b2f1583c67e1e5407cee383554530a3bde90be175c4c138522b9f
+  notes: 'Exact API response, 58444 bytes; INE last update 2026-07-14; extraction 2026-12-01T18:47:23.686Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0009555&Dim1=7A2012_3&Dim3=T&lang=PT'
+- path: raw/school_pre_2025.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 24a32e025a4352c8f686d95b54bfd36416793cd4dbc312bf1956fd06957238dc
+  notes: 'Exact API response, 58395 bytes; INE last update 2026-07-14; extraction 2026-12-01T18:47:26.287Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012616&Dim1=7A2025_3&Dim3=T&lang=PT'
+- path: raw/school_basic_2025.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 504ba5206e56a71ade9ab51f9681d6860e758adb92b73c50fe5e8fb76adeb477
+  notes: 'Exact API response, 58518 bytes; INE last update 2026-07-14; extraction 2026-12-01T18:47:28.822Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012614&Dim1=7A2025_3&Dim3=T&lang=PT'
+- path: raw/school_sec_2025.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: d8c27ed05e8e1c2004464ade7efe6e5aee7d42ad669e1c5a6688930d25bc3169
+  notes: 'Exact API response, 59658 bytes; INE last update 2026-07-14; extraction 2026-12-01T18:47:31.338Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012615&Dim1=7A2025_3&Dim3=T&lang=PT'
+- path: raw/hospitals_2024.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: a2d41a78d25104a2be914dcbb2281e3477fe912e39441b725acd58cd995b3998
+  notes: 'Exact API response, 82706 bytes; INE last update 2026-04-02; extraction 2026-12-01T18:47:33.839Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012885&Dim1=S7A2024&Dim3=T&lang=PT'
+- path: raw/hospital_beds_sns_2024.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: a624a61de1cc9703886f601d9342d29dc6cd5b7225402dd4c6251800bcb93086
+  notes: 'Exact API response, 83109 bytes; INE last update 2026-04-02; extraction 2026-12-01T18:47:36.369Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012893&Dim1=S7A2024&Dim3=T&lang=PT'
+- path: raw/hospital_bed_occupancy_2024.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: c684dd3c6e61797cd0e4f1e4ce3716ce2cb1a69d8bf0f7bc8f30aa6824d8b907
+  notes: 'Exact API response, 62654 bytes; INE last update 2026-04-02; extraction 2026-12-01T18:47:38.917Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012892&Dim1=S7A2024&lang=PT'
+lineage: []
