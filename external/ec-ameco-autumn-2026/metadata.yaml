@@ -46,7 +46,10 @@ medium_blog:
       28 November 2026 has a new size and hash. Medium-Blog/social-contract-break-dates pins this
       re-issue and reads the adjusted wage share ALCD0 and the unemployment rate ZUTN (1960-2025) for
       the United States, the United Kingdom, West Germany (D_W, to 1990), Germany and ten other
-      European countries. The three Portugal consumers keep the 16 November pin above.
+      European countries. The three Portugal consumers keep the 16 November pin above. Superseded
+      on 2026-12-01: the Commission no longer serves this re-issue, and social-contract-break-dates
+      moved to the 27 November pin below (its output is unchanged); the contract
+      ec-ameco-autumn-2026-2026-11-24.json was removed from Medium-Blog.
     folder: social-contract-break-dates
     contract: data_sources/ec-ameco-autumn-2026-2026-11-24.json
     retrieved: "2026-11-28"
@@ -67,7 +70,8 @@ medium_blog:
       RWCDC, real GDP per person employed RVGDE, the adjusted wage share ALCD0, the unemployment
       rate ZUTN and the GDP and private consumption deflators PVGD and PCPH (1960-2025) for twelve
       EU countries and West Germany (D_W, to 1991). Two downloads on 30 November 2026 were identical.
-      social-contract-break-dates keeps the 24 November pin; the series it reads are unchanged.
+      Since 2026-12-01 social-contract-break-dates uses this pin too (same contract); its
+      reference output did not change.
     folder: europe-pay-ratchet
     contract: data_sources/ec-ameco-autumn-2026-2026-11-27.json
     retrieved: "2026-11-30"
