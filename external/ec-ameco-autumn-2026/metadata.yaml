@@ -14,15 +14,13 @@ usage:
   redistribution: allowed
   attribution_required: true
   note: >-
-    Medium-Blog/portugal-fiscal-reaction downloads the AMECO bulk file, verifies the
-    SHA-256 recorded here and rebuilds an EU-27 annual panel (gross debt, primary
-    balance, interest, output gap, cyclically adjusted primary balance, GDP, deflator,
-    long-term interest rate) for 1994-2025 at each run; the Commission's forecast years
-    2026-2028 are dropped. AMECO is replaced at every Commission forecast, so the hash
-    identifies one issue of the autumn 2026 release (since 2026-12-01 the re-issue of
-    27 November 2026; before, the first issue with members dated 16 November 2026); after a
-    new release the consumer stops unless run with --accept-revision. No bytes are stored in
-    Medium-Blog or in this registry.
+    Live-URL history of the autumn 2026 release. Since 2026-12-01 the five Medium-Blog
+    consumers no longer download the live URL: they read the exact bytes of the 27 November
+    re-issue, stored as the canonical dataset ec-ameco-autumn-2026-2026-11-27 (see
+    consumers/medium-blog/ec-ameco-autumn-2026-2026-11-27.yaml). The pins below record what
+    each consumer verified before that; the issues of 16 and 24 November are no longer served.
+    The workflow ameco-release-watch.yml compares the live URL with the stored snapshot every
+    week and opens an issue when they differ. No bytes are stored in Medium-Blog.
 consumers:
   - medium-blog/portugal-fiscal-reaction
   - medium-blog/portugal-fiscal-rules

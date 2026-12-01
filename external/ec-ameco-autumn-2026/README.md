@@ -1,5 +1,7 @@
 # European Commission AMECO database, autumn 2026 release
 
+**Since 1 December 2026 consumers read the stored snapshot [`datasets/ec-ameco-autumn-2026-2026-11-27`](../../datasets/ec-ameco-autumn-2026-2026-11-27/), not the live URL.** This record keeps the history of the live-URL pins. The workflow `ameco-release-watch.yml` compares the live file with the snapshot every week and opens an issue when they differ.
+
 [AMECO](https://economy-finance.ec.europa.eu/economic-research-and-databases/economic-databases/ameco-database_en) is the annual macro-economic database of the Commission's Directorate-General for Economic and Financial Affairs. It is updated with every full Commission forecast, spring and autumn, and carries the forecast years alongside the outturns.
 
 ## Consumer contract
