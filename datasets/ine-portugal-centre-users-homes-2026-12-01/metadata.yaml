@@ -1,0 +1,94 @@
+schema_version: 1
+id: ine-portugal-centre-users-homes-2026-12-01
+title: INE Portugal municipal in-commuting, employees by place of work, tourist beds and dwellings completed
+  (snapshot 2026-12-01)
+description: Exact API responses behind the external reference ine-portugal-centre-users-homes, as downloaded
+  on 2026-12-01 by the Medium-Blog folder(s) that use them, stored so that consumers read immutable bytes
+  instead of the live API. 9 JSON files.
+domain:
+- housing
+- commuting
+- official-statistics
+source:
+  publisher: Instituto Nacional de Estatística, I.P. (Statistics Portugal)
+  url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_api_v2&xlang=pt
+  retrieved_at: '2026-12-01'
+  snapshot: 9 API responses retrieved 2026-12-01; queries and provider timestamps per file below
+license:
+  name: CC BY 4.0 (INE statistical information)
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistribution: allowed
+files:
+- path: raw/commute_in_share.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 66d5eea44439c1fc0518c9bd6bc43bee00bef8a848c8b5421e4050c09bd8dd3f
+  notes: 'Exact API response, 41538 bytes; INE last update 2022-11-23; extraction 2026-12-01T18:45:00.896Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0011654&Dim1=S7A2021&lang=PT'
+- path: raw/employees_2021.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: b884fb277fca5a3af5ba631dd79c59c8ce034fe16c9d9aad9c9461e8b25ae9ee
+  notes: 'Exact API response, 444304 bytes; INE last update 2026-03-27; extraction 2026-12-01T18:45:03.636Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012650&Dim1=S7A2021&lang=PT'
+- path: raw/employees_2024.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: b61e64e43dca05e39ffd8bae5f51dc80182c7fb7f6771d6d23c934deb709f633
+  notes: 'Exact API response, 442825 bytes; INE last update 2026-03-27; extraction 2026-12-01T18:45:06.709Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012650&Dim1=S7A2024&lang=PT'
+- path: raw/tourist_beds_2023.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 2480a7aded6fefa9f28fef7b31e6fd9c44c5f49ba83d50a97623fc0734fd6b42
+  notes: 'Exact API response, 59436 bytes; INE last update 2026-07-09; extraction 2026-12-01T18:45:09.584Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013366&Dim1=S7A2023&Dim3=T&lang=PT'
+- path: raw/tourist_beds_2025.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 13273524c16603c8392b5526461d449ee15a231d8863a82e5fac57d76df42449
+  notes: 'Exact API response, 59335 bytes; INE last update 2026-07-09; extraction 2026-12-01T18:45:12.109Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013366&Dim1=S7A2025&Dim3=T&lang=PT'
+- path: raw/completions_2022.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 1fb9252704e15180fc5a04f1234019d197d6e80a3b397eb24d53368a54760fbf
+  notes: 'Exact API response, 840738 bytes; INE last update 2026-07-17; extraction 2026-12-01T18:45:14.657Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013249&Dim1=S7A2022&Dim3=T&lang=PT'
+- path: raw/completions_2023.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: fef0784568355aa6c78005f3df9f00bc7c81d796499c35dd645752a31f5de6d9
+  notes: 'Exact API response, 840729 bytes; INE last update 2026-07-17; extraction 2026-12-01T18:45:17.902Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013249&Dim1=S7A2023&Dim3=T&lang=PT'
+- path: raw/completions_2024.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 286c51b19c015e160dfbb292927868c30120a5a73ed90093cb4748d09caedc26
+  notes: 'Exact API response, 840771 bytes; INE last update 2026-07-17; extraction 2026-12-01T18:45:20.883Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013249&Dim1=S7A2024&Dim3=T&lang=PT'
+- path: raw/completions_2025.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 0a4bbd23f2630e3f6265607c9d62f39584023056b453bed6dd05d3420985a0a5
+  notes: 'Exact API response, 840765 bytes; INE last update 2026-07-17; extraction 2026-12-01T18:45:23.983Z.
+    URL: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0013249&Dim1=S7A2025&Dim3=T&lang=PT'
+lineage: []

@@ -1,5 +1,7 @@
 # Eurostat city statistics (Urban Audit) for cities and functional urban areas, with national-accounts employment
 
+**Since 1 December 2026 the consumers read the stored snapshot [`datasets/eurostat-urban-audit-cities-fuas-2026-12-01`](../../datasets/eurostat-urban-audit-cities-fuas-2026-12-01/), not the live API.** This record keeps the history of the live-API pins.
+
 Eurostat's city statistics give the same variables for two units of each European urban area: the **city** (a local administrative unit or, for the largest, a "greater city") and its **functional urban area** (FUA: the city plus the commuting zone in which at least 15% of employed residents work in the city). The rest of the FUA, outside the city, is its ring. This record pins the six responses that one consumer uses to compare growth of residents, jobs and dwellings between centres and rings, and a seventh, employment in Eurostat's national accounts, used to check the city jobs series country by country.
 
 ## Consumer contract

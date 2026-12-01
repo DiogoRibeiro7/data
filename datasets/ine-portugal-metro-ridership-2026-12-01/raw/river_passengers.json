@@ -1,0 +1,931 @@
+[ {
+  "IndicadorCod" : "0000896",
+  "IndicadorDsg" : "Movimento de passageiros em vias navegáveis interiores (N.º) por Carreira fluvial (Passageiros); Anual - INE, Inquérito ao transporte fluvial de passageiros e veículos",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0000896&lingua=PT",
+  "DataExtracao" : "2026-12-01T18:43:39.863Z",
+  "DataUltimoAtualizacao" : "2026-08-31",
+  "UltimoPref" : "2025",
+  "Dados" : {
+    "2019" : [ {
+      "geocod" : "14B",
+      "geodsg" : "Faro – Ilha da Culatra",
+      "ind_string" : "1 908",
+      "valor" : "1908"
+    }, {
+      "geocod" : "141",
+      "geodsg" : "Faro - Ilha Deserta",
+      "ind_string" : "32 567",
+      "valor" : "32567"
+    }, {
+      "geocod" : "148",
+      "geodsg" : "Faro - Ilha de Faro",
+      "ind_string" : "58 829",
+      "valor" : "58829"
+    }, {
+      "geocod" : "22",
+      "geodsg" : "Rio Minho",
+      "ind_string" : "75 605",
+      "valor" : "75605"
+    }, {
+      "geocod" : "221",
+      "geodsg" : "Caminha - La Guardia",
+      "ind_string" : "75 605",
+      "valor" : "75605"
+    }, {
+      "geocod" : "142",
+      "geodsg" : "Faro - Ilha do Farol",
+      "ind_string" : "81 344",
+      "valor" : "81344"
+    }, {
+      "geocod" : "14C",
+      "geodsg" : "Cabanas - Ilha de Cabanas",
+      "ind_string" : "104 400",
+      "valor" : "104400"
+    }, {
+      "geocod" : "15",
+      "geodsg" : "Rio Douro",
+      "ind_string" : "109 672",
+      "valor" : "109672"
+    }, {
+      "geocod" : "21",
+      "geodsg" : "Rio Guadiana",
+      "ind_string" : "143 623",
+      "valor" : "143623"
+    }, {
+      "geocod" : "211",
+      "geodsg" : "V. R. S. António - Ayamonte",
+      "ind_string" : "143 623",
+      "valor" : "143623"
+    }, {
+      "geocod" : "143",
+      "geodsg" : "Olhão - Ilha do Farol",
+      "ind_string" : "148 098",
+      "valor" : "148098"
+    }, {
+      "geocod" : "144",
+      "geodsg" : "Olhão - Ilha da Culatra",
+      "ind_string" : "157 708",
+      "valor" : "157708"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Ria de Aveiro",
+      "ind_string" : "163 396",
+      "valor" : "163396"
+    }, {
+      "geocod" : "111",
+      "geodsg" : "S. Jacinto - Forte da Barra",
+      "ind_string" : "163 396",
+      "valor" : "163396"
+    }, {
+      "geocod" : "14A",
+      "geodsg" : "Sta. Luzia - Terra Estreita",
+      "ind_string" : "213 385",
+      "valor" : "213385"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Internacional",
+      "ind_string" : "219 228",
+      "valor" : "219228"
+    }, {
+      "geocod" : "149",
+      "geodsg" : "Quatro-Águas - Ilha de Tavira",
+      "ind_string" : "281 700",
+      "valor" : "281700"
+    }, {
+      "geocod" : "145",
+      "geodsg" : "Olhão - Ilha da Armona",
+      "ind_string" : "372 791",
+      "valor" : "372791"
+    }, {
+      "geocod" : "147",
+      "geodsg" : "Fuzeta - Ilha da Armona",
+      "ind_string" : "390 504",
+      "valor" : "390504"
+    }, {
+      "geocod" : "127",
+      "geodsg" : "Belém - Trafaria",
+      "ind_string" : "421 873",
+      "valor" : "421873"
+    }, {
+      "geocod" : "146",
+      "geodsg" : "Tavira - Ilha de Tavira",
+      "ind_string" : "443 600",
+      "valor" : "443600"
+    }, {
+      "geocod" : "13",
+      "geodsg" : "Rio Sado",
+      "ind_string" : "715 470",
+      "valor" : "715470"
+    }, {
+      "geocod" : "131",
+      "geodsg" : "Setúbal - Tróia",
+      "ind_string" : "715 470",
+      "valor" : "715470"
+    }, {
+      "geocod" : "122",
+      "geodsg" : "Cais do Sodré - Montijo",
+      "ind_string" : "1 146 458",
+      "valor" : "1146458"
+    }, {
+      "geocod" : "123",
+      "geodsg" : "Cais do Sodré - Seixal",
+      "ind_string" : "1 225 489",
+      "valor" : "1225489"
+    }, {
+      "geocod" : "14",
+      "geodsg" : "Praias - Ria Formosa",
+      "ind_string" : "2 286 834",
+      "valor" : "2286834"
+    }, {
+      "geocod" : "125",
+      "geodsg" : "Cais do Sodré - Cacilhas",
+      "ind_string" : "7 420 079",
+      "valor" : "7420079"
+    }, {
+      "geocod" : "121",
+      "geodsg" : "Terreiro do Paço - Barreiro",
+      "ind_string" : "9 149 315",
+      "valor" : "9149315"
+    }, {
+      "geocod" : "12",
+      "geodsg" : "Rio Tejo",
+      "ind_string" : "19 363 214",
+      "valor" : "19363214"
+    }, {
+      "geocod" : "1",
+      "geodsg" : "Nacional",
+      "ind_string" : "22 638 586",
+      "valor" : "22638586"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "22 857 814",
+      "valor" : "22857814"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "S. Jacinto - Vera Cruz",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "124",
+      "geodsg" : "Cais da Alfândega - Cacilhas",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "126",
+      "geodsg" : "Belém - Porto Brandão",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "128",
+      "geodsg" : "Terreiro do Paço - Montijo",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "129",
+      "geodsg" : "Terreiro do Paço - Seixal",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "151",
+      "geodsg" : "Sardoura - Entre-os-Rios",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "222",
+      "geodsg" : "Cerveira - Goian",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "152",
+      "geodsg" : "Afurada - Cais do Douro",
+      "sinal_conv" : "…",
+      "sinal_conv_desc" : "Dado confidencial",
+      "ind_string" : "…"
+    }, {
+      "geocod" : "153",
+      "geodsg" : "Cais da Estiva - Cais da Av. de Diogo Leite",
+      "sinal_conv" : "…",
+      "sinal_conv_desc" : "Dado confidencial",
+      "ind_string" : "…"
+    }, {
+      "geocod" : "154",
+      "geodsg" : "Estação Caldas de Aregos (MN) - Caldas de Aregos (MS)",
+      "sinal_conv" : "…",
+      "sinal_conv_desc" : "Dado confidencial",
+      "ind_string" : "…"
+    }, {
+      "geocod" : "16",
+      "geodsg" : "Rio Mondego",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "161",
+      "geodsg" : "Cais Norte (Figueira da Foz) - Cais Sul (São Pedro)",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2023" : [ {
+      "geocod" : "14B",
+      "geodsg" : "Faro – Ilha da Culatra",
+      "ind_string" : "1 760",
+      "valor" : "1760"
+    }, {
+      "geocod" : "15",
+      "geodsg" : "Rio Douro",
+      "ind_string" : "41 681",
+      "valor" : "41681"
+    }, {
+      "geocod" : "141",
+      "geodsg" : "Faro - Ilha Deserta",
+      "ind_string" : "43 601",
+      "valor" : "43601"
+    }, {
+      "geocod" : "142",
+      "geodsg" : "Faro - Ilha do Farol",
+      "ind_string" : "64 369",
+      "valor" : "64369"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Internacional",
+      "ind_string" : "111 642",
+      "valor" : "111642"
+    }, {
+      "geocod" : "21",
+      "geodsg" : "Rio Guadiana",
+      "ind_string" : "111 642",
+      "valor" : "111642"
+    }, {
+      "geocod" : "211",
+      "geodsg" : "V. R. S. António - Ayamonte",
+      "ind_string" : "111 642",
+      "valor" : "111642"
+    }, {
+      "geocod" : "14C",
+      "geodsg" : "Cabanas - Ilha de Cabanas",
+      "ind_string" : "118 251",
+      "valor" : "118251"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Ria de Aveiro",
+      "ind_string" : "166 483",
+      "valor" : "166483"
+    }, {
+      "geocod" : "111",
+      "geodsg" : "S. Jacinto - Forte da Barra",
+      "ind_string" : "166 483",
+      "valor" : "166483"
+    }, {
+      "geocod" : "14A",
+      "geodsg" : "Sta. Luzia - Terra Estreita",
+      "ind_string" : "189 048",
+      "valor" : "189048"
+    }, {
+      "geocod" : "143",
+      "geodsg" : "Olhão - Ilha do Farol",
+      "ind_string" : "197 284",
+      "valor" : "197284"
+    }, {
+      "geocod" : "144",
+      "geodsg" : "Olhão - Ilha da Culatra",
+      "ind_string" : "210 728",
+      "valor" : "210728"
+    }, {
+      "geocod" : "149",
+      "geodsg" : "Quatro-Águas - Ilha de Tavira",
+      "ind_string" : "238 500",
+      "valor" : "238500"
+    }, {
+      "geocod" : "148",
+      "geodsg" : "Faro - Ilha de Faro",
+      "ind_string" : "250 710",
+      "valor" : "250710"
+    }, {
+      "geocod" : "147",
+      "geodsg" : "Fuzeta - Ilha da Armona",
+      "ind_string" : "347 355",
+      "valor" : "347355"
+    }, {
+      "geocod" : "127",
+      "geodsg" : "Belém - Trafaria",
+      "ind_string" : "410 498",
+      "valor" : "410498"
+    }, {
+      "geocod" : "145",
+      "geodsg" : "Olhão - Ilha da Armona",
+      "ind_string" : "516 611",
+      "valor" : "516611"
+    }, {
+      "geocod" : "146",
+      "geodsg" : "Tavira - Ilha de Tavira",
+      "ind_string" : "560 301",
+      "valor" : "560301"
+    }, {
+      "geocod" : "13",
+      "geodsg" : "Rio Sado",
+      "ind_string" : "726 302",
+      "valor" : "726302"
+    }, {
+      "geocod" : "131",
+      "geodsg" : "Setúbal - Tróia",
+      "ind_string" : "726 302",
+      "valor" : "726302"
+    }, {
+      "geocod" : "123",
+      "geodsg" : "Cais do Sodré - Seixal",
+      "ind_string" : "909 302",
+      "valor" : "909302"
+    }, {
+      "geocod" : "122",
+      "geodsg" : "Cais do Sodré - Montijo",
+      "ind_string" : "1 081 439",
+      "valor" : "1081439"
+    }, {
+      "geocod" : "14",
+      "geodsg" : "Praias - Ria Formosa",
+      "ind_string" : "2 738 518",
+      "valor" : "2738518"
+    }, {
+      "geocod" : "125",
+      "geodsg" : "Cais do Sodré - Cacilhas",
+      "ind_string" : "6 952 404",
+      "valor" : "6952404"
+    }, {
+      "geocod" : "121",
+      "geodsg" : "Terreiro do Paço - Barreiro",
+      "ind_string" : "10 306 508",
+      "valor" : "10306508"
+    }, {
+      "geocod" : "12",
+      "geodsg" : "Rio Tejo",
+      "ind_string" : "19 660 151",
+      "valor" : "19660151"
+    }, {
+      "geocod" : "1",
+      "geodsg" : "Nacional",
+      "ind_string" : "23 333 135",
+      "valor" : "23333135"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "23 444 777",
+      "valor" : "23444777"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "S. Jacinto - Vera Cruz",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "124",
+      "geodsg" : "Cais da Alfândega - Cacilhas",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "126",
+      "geodsg" : "Belém - Porto Brandão",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "128",
+      "geodsg" : "Terreiro do Paço - Montijo",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "129",
+      "geodsg" : "Terreiro do Paço - Seixal",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "151",
+      "geodsg" : "Sardoura - Entre-os-Rios",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "22",
+      "geodsg" : "Rio Minho",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "221",
+      "geodsg" : "Caminha - La Guardia",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "222",
+      "geodsg" : "Cerveira - Goian",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "152",
+      "geodsg" : "Afurada - Cais do Douro",
+      "sinal_conv" : "…",
+      "sinal_conv_desc" : "Dado confidencial",
+      "ind_string" : "…"
+    }, {
+      "geocod" : "153",
+      "geodsg" : "Cais da Estiva - Cais da Av. de Diogo Leite",
+      "sinal_conv" : "…",
+      "sinal_conv_desc" : "Dado confidencial",
+      "ind_string" : "…"
+    }, {
+      "geocod" : "154",
+      "geodsg" : "Estação Caldas de Aregos (MN) - Caldas de Aregos (MS)",
+      "sinal_conv" : "…",
+      "sinal_conv_desc" : "Dado confidencial",
+      "ind_string" : "…"
+    }, {
+      "geocod" : "161",
+      "geodsg" : "Cais Norte (Figueira da Foz) - Cais Sul (São Pedro)",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "16",
+      "geodsg" : "Rio Mondego",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    } ],
+    "2024" : [ {
+      "geocod" : "14B",
+      "geodsg" : "Faro – Ilha da Culatra",
+      "ind_string" : "2 755",
+      "valor" : "2755"
+    }, {
+      "geocod" : "15",
+      "geodsg" : "Rio Douro",
+      "ind_string" : "28 884",
+      "valor" : "28884"
+    }, {
+      "geocod" : "141",
+      "geodsg" : "Faro - Ilha Deserta",
+      "ind_string" : "30 705",
+      "valor" : "30705"
+    }, {
+      "geocod" : "142",
+      "geodsg" : "Faro - Ilha do Farol",
+      "ind_string" : "74 326",
+      "valor" : "74326"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Internacional",
+      "ind_string" : "115 320",
+      "valor" : "115320"
+    }, {
+      "geocod" : "21",
+      "geodsg" : "Rio Guadiana",
+      "ind_string" : "115 320",
+      "valor" : "115320"
+    }, {
+      "geocod" : "211",
+      "geodsg" : "V. R. S. António - Ayamonte",
+      "ind_string" : "115 320",
+      "valor" : "115320"
+    }, {
+      "geocod" : "14C",
+      "geodsg" : "Cabanas - Ilha de Cabanas",
+      "ind_string" : "147 129",
+      "valor" : "147129"
+    }, {
+      "geocod" : "14A",
+      "geodsg" : "Sta. Luzia - Terra Estreita",
+      "ind_string" : "175 232",
+      "valor" : "175232"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Ria de Aveiro",
+      "ind_string" : "194 218",
+      "valor" : "194218"
+    }, {
+      "geocod" : "111",
+      "geodsg" : "S. Jacinto - Forte da Barra",
+      "ind_string" : "194 218",
+      "valor" : "194218"
+    }, {
+      "geocod" : "143",
+      "geodsg" : "Olhão - Ilha do Farol",
+      "ind_string" : "194 527",
+      "valor" : "194527"
+    }, {
+      "geocod" : "144",
+      "geodsg" : "Olhão - Ilha da Culatra",
+      "ind_string" : "213 356",
+      "valor" : "213356"
+    }, {
+      "geocod" : "149",
+      "geodsg" : "Quatro-Águas - Ilha de Tavira",
+      "ind_string" : "238 100",
+      "valor" : "238100"
+    }, {
+      "geocod" : "148",
+      "geodsg" : "Faro - Ilha de Faro",
+      "ind_string" : "260 581",
+      "valor" : "260581"
+    }, {
+      "geocod" : "147",
+      "geodsg" : "Fuzeta - Ilha da Armona",
+      "ind_string" : "360 319",
+      "valor" : "360319"
+    }, {
+      "geocod" : "127",
+      "geodsg" : "Belém - Trafaria",
+      "ind_string" : "360 441",
+      "valor" : "360441"
+    }, {
+      "geocod" : "146",
+      "geodsg" : "Tavira - Ilha de Tavira",
+      "ind_string" : "542 700",
+      "valor" : "542700"
+    }, {
+      "geocod" : "145",
+      "geodsg" : "Olhão - Ilha da Armona",
+      "ind_string" : "548 049",
+      "valor" : "548049"
+    }, {
+      "geocod" : "13",
+      "geodsg" : "Rio Sado",
+      "ind_string" : "707 609",
+      "valor" : "707609"
+    }, {
+      "geocod" : "131",
+      "geodsg" : "Setúbal - Tróia",
+      "ind_string" : "707 609",
+      "valor" : "707609"
+    }, {
+      "geocod" : "123",
+      "geodsg" : "Cais do Sodré - Seixal",
+      "ind_string" : "1 040 043",
+      "valor" : "1040043"
+    }, {
+      "geocod" : "122",
+      "geodsg" : "Cais do Sodré - Montijo",
+      "ind_string" : "1 163 649",
+      "valor" : "1163649"
+    }, {
+      "geocod" : "14",
+      "geodsg" : "Praias - Ria Formosa",
+      "ind_string" : "2 787 779",
+      "valor" : "2787779"
+    }, {
+      "geocod" : "125",
+      "geodsg" : "Cais do Sodré - Cacilhas",
+      "ind_string" : "7 184 645",
+      "valor" : "7184645"
+    }, {
+      "geocod" : "121",
+      "geodsg" : "Terreiro do Paço - Barreiro",
+      "ind_string" : "11 465 482",
+      "valor" : "11465482"
+    }, {
+      "geocod" : "12",
+      "geodsg" : "Rio Tejo",
+      "ind_string" : "21 214 260",
+      "valor" : "21214260"
+    }, {
+      "geocod" : "1",
+      "geodsg" : "Nacional",
+      "ind_string" : "24 932 750",
+      "valor" : "24932750"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "25 048 070",
+      "valor" : "25048070"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "S. Jacinto - Vera Cruz",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "124",
+      "geodsg" : "Cais da Alfândega - Cacilhas",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "126",
+      "geodsg" : "Belém - Porto Brandão",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "128",
+      "geodsg" : "Terreiro do Paço - Montijo",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "129",
+      "geodsg" : "Terreiro do Paço - Seixal",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "151",
+      "geodsg" : "Sardoura - Entre-os-Rios",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "22",
+      "geodsg" : "Rio Minho",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "221",
+      "geodsg" : "Caminha - La Guardia",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "222",
+      "geodsg" : "Cerveira - Goian",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "16",
+      "geodsg" : "Rio Mondego",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "161",
+      "geodsg" : "Cais Norte (Figueira da Foz) - Cais Sul (São Pedro)",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "152",
+      "geodsg" : "Afurada - Cais do Douro",
+      "sinal_conv" : "…",
+      "sinal_conv_desc" : "Dado confidencial",
+      "ind_string" : "…"
+    }, {
+      "geocod" : "153",
+      "geodsg" : "Cais da Estiva - Cais da Av. de Diogo Leite",
+      "sinal_conv" : "…",
+      "sinal_conv_desc" : "Dado confidencial",
+      "ind_string" : "…"
+    }, {
+      "geocod" : "154",
+      "geodsg" : "Estação Caldas de Aregos (MN) - Caldas de Aregos (MS)",
+      "sinal_conv" : "…",
+      "sinal_conv_desc" : "Dado confidencial",
+      "ind_string" : "…"
+    } ],
+    "2025" : [ {
+      "geocod" : "14B",
+      "geodsg" : "Faro – Ilha da Culatra",
+      "ind_string" : "2 635",
+      "valor" : "2635"
+    }, {
+      "geocod" : "15",
+      "geodsg" : "Rio Douro",
+      "ind_string" : "16 865",
+      "valor" : "16865"
+    }, {
+      "geocod" : "141",
+      "geodsg" : "Faro - Ilha Deserta",
+      "ind_string" : "38 285",
+      "valor" : "38285"
+    }, {
+      "geocod" : "142",
+      "geodsg" : "Faro - Ilha do Farol",
+      "ind_string" : "82 569",
+      "valor" : "82569"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Internacional",
+      "ind_string" : "105 127",
+      "valor" : "105127"
+    }, {
+      "geocod" : "21",
+      "geodsg" : "Rio Guadiana",
+      "ind_string" : "105 127",
+      "valor" : "105127"
+    }, {
+      "geocod" : "211",
+      "geodsg" : "V. R. S. António - Ayamonte",
+      "ind_string" : "105 127",
+      "valor" : "105127"
+    }, {
+      "geocod" : "16",
+      "geodsg" : "Rio Mondego",
+      "ind_string" : "132 112",
+      "valor" : "132112"
+    }, {
+      "geocod" : "161",
+      "geodsg" : "Cais Norte (Figueira da Foz) - Cais Sul (São Pedro)",
+      "ind_string" : "132 112",
+      "valor" : "132112"
+    }, {
+      "geocod" : "14C",
+      "geodsg" : "Cabanas - Ilha de Cabanas",
+      "ind_string" : "150 512",
+      "valor" : "150512"
+    }, {
+      "geocod" : "14A",
+      "geodsg" : "Sta. Luzia - Terra Estreita",
+      "ind_string" : "177 159",
+      "valor" : "177159"
+    }, {
+      "geocod" : "143",
+      "geodsg" : "Olhão - Ilha do Farol",
+      "ind_string" : "188 285",
+      "valor" : "188285"
+    }, {
+      "geocod" : "144",
+      "geodsg" : "Olhão - Ilha da Culatra",
+      "ind_string" : "216 937",
+      "valor" : "216937"
+    }, {
+      "geocod" : "11",
+      "geodsg" : "Ria de Aveiro",
+      "ind_string" : "222 805",
+      "valor" : "222805"
+    }, {
+      "geocod" : "111",
+      "geodsg" : "S. Jacinto - Forte da Barra",
+      "ind_string" : "222 805",
+      "valor" : "222805"
+    }, {
+      "geocod" : "148",
+      "geodsg" : "Faro - Ilha de Faro",
+      "ind_string" : "247 966",
+      "valor" : "247966"
+    }, {
+      "geocod" : "149",
+      "geodsg" : "Quatro-Águas - Ilha de Tavira",
+      "ind_string" : "303 000",
+      "valor" : "303000"
+    }, {
+      "geocod" : "147",
+      "geodsg" : "Fuzeta - Ilha da Armona",
+      "ind_string" : "334 943",
+      "valor" : "334943"
+    }, {
+      "geocod" : "127",
+      "geodsg" : "Belém - Trafaria",
+      "ind_string" : "375 109",
+      "valor" : "375109"
+    }, {
+      "geocod" : "146",
+      "geodsg" : "Tavira - Ilha de Tavira",
+      "ind_string" : "579 200",
+      "valor" : "579200"
+    }, {
+      "geocod" : "145",
+      "geodsg" : "Olhão - Ilha da Armona",
+      "ind_string" : "592 083",
+      "valor" : "592083"
+    }, {
+      "geocod" : "13",
+      "geodsg" : "Rio Sado",
+      "ind_string" : "718 781",
+      "valor" : "718781"
+    }, {
+      "geocod" : "131",
+      "geodsg" : "Setúbal - Tróia",
+      "ind_string" : "718 781",
+      "valor" : "718781"
+    }, {
+      "geocod" : "122",
+      "geodsg" : "Cais do Sodré - Montijo",
+      "ind_string" : "1 060 661",
+      "valor" : "1060661"
+    }, {
+      "geocod" : "123",
+      "geodsg" : "Cais do Sodré - Seixal",
+      "ind_string" : "1 082 470",
+      "valor" : "1082470"
+    }, {
+      "geocod" : "14",
+      "geodsg" : "Praias - Ria Formosa",
+      "ind_string" : "2 913 574",
+      "valor" : "2913574"
+    }, {
+      "geocod" : "125",
+      "geodsg" : "Cais do Sodré - Cacilhas",
+      "ind_string" : "6 996 873",
+      "valor" : "6996873"
+    }, {
+      "geocod" : "121",
+      "geodsg" : "Terreiro do Paço - Barreiro",
+      "ind_string" : "11 291 666",
+      "valor" : "11291666"
+    }, {
+      "geocod" : "12",
+      "geodsg" : "Rio Tejo",
+      "ind_string" : "20 806 779",
+      "valor" : "20806779"
+    }, {
+      "geocod" : "1",
+      "geodsg" : "Nacional",
+      "ind_string" : "24 810 916",
+      "valor" : "24810916"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "24 916 043",
+      "valor" : "24916043"
+    }, {
+      "geocod" : "112",
+      "geodsg" : "S. Jacinto - Vera Cruz",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "124",
+      "geodsg" : "Cais da Alfândega - Cacilhas",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "126",
+      "geodsg" : "Belém - Porto Brandão",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "128",
+      "geodsg" : "Terreiro do Paço - Montijo",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "129",
+      "geodsg" : "Terreiro do Paço - Seixal",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "151",
+      "geodsg" : "Sardoura - Entre-os-Rios",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "22",
+      "geodsg" : "Rio Minho",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "221",
+      "geodsg" : "Caminha - La Guardia",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "222",
+      "geodsg" : "Cerveira - Goian",
+      "sinal_conv" : "-",
+      "sinal_conv_desc" : "Dado nulo ou não aplicável",
+      "ind_string" : "-"
+    }, {
+      "geocod" : "152",
+      "geodsg" : "Afurada - Cais do Douro",
+      "sinal_conv" : "…",
+      "sinal_conv_desc" : "Dado confidencial",
+      "ind_string" : "…"
+    }, {
+      "geocod" : "153",
+      "geodsg" : "Cais da Estiva - Cais da Av. de Diogo Leite",
+      "sinal_conv" : "…",
+      "sinal_conv_desc" : "Dado confidencial",
+      "ind_string" : "…"
+    }, {
+      "geocod" : "154",
+      "geodsg" : "Estação Caldas de Aregos (MN) - Caldas de Aregos (MS)",
+      "sinal_conv" : "…",
+      "sinal_conv_desc" : "Dado confidencial",
+      "ind_string" : "…"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

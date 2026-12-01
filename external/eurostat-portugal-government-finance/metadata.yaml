@@ -14,6 +14,7 @@ usage:
   redistribution: allowed
   attribution_required: true
   note: >-
+    Since 2026-12-01 the consumers read the exact responses stored as the canonical dataset eurostat-portugal-government-finance-2026-12-01; this record keeps the history of the live-API pins.
     Medium-Blog/portugal-debt-2035-probability downloads four Eurostat API responses
     for Portugal (gov_10dd_edpt1 in % of GDP and EUR million, nama_10_gdp,
     irt_lt_mcby_a), verifies the SHA-256 recorded here and rebuilds its annual panel
@@ -21,8 +22,6 @@ usage:
     vintage retrieved on 22 November 2026 (EDP notification of 21 October 2026); after
     a revision the consumer stops unless run with --accept-revision. No bytes are
     stored in Medium-Blog or in this registry.
-consumers:
-  - medium-blog/portugal-debt-2035-probability
 medium_blog:
   folder: portugal-debt-2035-probability
   fetch: "portugal-debt-2035-probability/fetch_data.py"

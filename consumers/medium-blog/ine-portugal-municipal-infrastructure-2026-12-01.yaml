@@ -1,0 +1,17 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: ine-portugal-municipal-infrastructure-2026-12-01
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: bcbbbae5103b10c59f55fbc0549e345aa447dda6
+path: datasets/ine-portugal-municipal-infrastructure-2026-12-01/raw/pop_est_2011.json
+sha256: eea1b0f5b2e6654d02e882495faf1d38d633c3e8168fd8fe4c2af59c9565307d
+consumer_commit: fbe6dc98e85cad87b71f722dae1ba8767cdfc1a1
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/fbe6dc98e85cad87b71f722dae1ba8767cdfc1a1/data_sources/ine-portugal-municipal-infrastructure.json
+notes: centres-users-residents, lisbon-metro-ridership, portugal-infrastructure-saturation read the 46
+  stored responses through data_sources/ine-portugal-municipal-infrastructure.json, which gives each file's
+  snapshot URL, bytes and SHA-256 (and, for INE, the content hash) and keeps the live query as source_url.
+  Before 2026-12-01 they downloaded the live API; on that day their reference outputs were reproduced
+  unchanged on these files.

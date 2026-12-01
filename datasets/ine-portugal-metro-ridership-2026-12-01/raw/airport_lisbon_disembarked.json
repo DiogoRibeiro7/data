@@ -1,0 +1,5195 @@
+[ {
+  "IndicadorCod" : "0000862",
+  "IndicadorDsg" : "Passageiros desembarcados (N.º) nos aeroportos por Localização geográfica, Tipo de tráfego e Natureza do tráfego; Mensal - INE, Inquérito aos aeroportos e aeródromos",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0000862&lingua=PT",
+  "DataExtracao" : "2026-12-01T18:43:19.034Z",
+  "DataUltimoAtualizacao" : "2026-11-13",
+  "UltimoPref" : "Setembro de 2026",
+  "Dados" : {
+    "Janeiro de 2015" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "28 268",
+      "valor" : "28268"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "52 608",
+      "valor" : "52608"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "535 423",
+      "valor" : "535423"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "616 299",
+      "valor" : "616299"
+    } ],
+    "Fevereiro de 2015" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "24 487",
+      "valor" : "24487"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "42 289",
+      "valor" : "42289"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "543 764",
+      "valor" : "543764"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "610 540",
+      "valor" : "610540"
+    } ],
+    "Março de 2015" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "32 580",
+      "valor" : "32580"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "54 527",
+      "valor" : "54527"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "662 207",
+      "valor" : "662207"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "749 314",
+      "valor" : "749314"
+    } ],
+    "Abril de 2015" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "36 996",
+      "valor" : "36996"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "70 257",
+      "valor" : "70257"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "755 312",
+      "valor" : "755312"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "862 565",
+      "valor" : "862565"
+    } ],
+    "Maio de 2015" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "34 008",
+      "valor" : "34008"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "70 683",
+      "valor" : "70683"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "770 286",
+      "valor" : "770286"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "874 977",
+      "valor" : "874977"
+    } ],
+    "Junho de 2015" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "37 744",
+      "valor" : "37744"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "74 480",
+      "valor" : "74480"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "821 636",
+      "valor" : "821636"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "933 860",
+      "valor" : "933860"
+    } ],
+    "Julho de 2015" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "41 904",
+      "valor" : "41904"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "80 827",
+      "valor" : "80827"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "955 426",
+      "valor" : "955426"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 078 157",
+      "valor" : "1078157"
+    } ],
+    "Agosto de 2015" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "44 850",
+      "valor" : "44850"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "95 917",
+      "valor" : "95917"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "894 174",
+      "valor" : "894174"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 034 941",
+      "valor" : "1034941"
+    } ],
+    "Setembro de 2015" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "43 266",
+      "valor" : "43266"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "80 596",
+      "valor" : "80596"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "846 168",
+      "valor" : "846168"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "970 030",
+      "valor" : "970030"
+    } ],
+    "Outubro de 2015" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "40 074",
+      "valor" : "40074"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "68 930",
+      "valor" : "68930"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "793 153",
+      "valor" : "793153"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "902 157",
+      "valor" : "902157"
+    } ],
+    "Novembro de 2015" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "37 003",
+      "valor" : "37003"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "58 675",
+      "valor" : "58675"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "593 063",
+      "valor" : "593063"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "688 741",
+      "valor" : "688741"
+    } ],
+    "Dezembro de 2015" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "32 043",
+      "valor" : "32043"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "52 487",
+      "valor" : "52487"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "660 263",
+      "valor" : "660263"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "744 793",
+      "valor" : "744793"
+    } ],
+    "Janeiro de 2016" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "35 037",
+      "valor" : "35037"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "63 384",
+      "valor" : "63384"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "559 553",
+      "valor" : "559553"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "657 974",
+      "valor" : "657974"
+    } ],
+    "Fevereiro de 2016" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "33 084",
+      "valor" : "33084"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "53 648",
+      "valor" : "53648"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "593 314",
+      "valor" : "593314"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "680 046",
+      "valor" : "680046"
+    } ],
+    "Março de 2016" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "38 814",
+      "valor" : "38814"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "70 386",
+      "valor" : "70386"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "686 804",
+      "valor" : "686804"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "796 004",
+      "valor" : "796004"
+    } ],
+    "Abril de 2016" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "46 243",
+      "valor" : "46243"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "71 318",
+      "valor" : "71318"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "767 148",
+      "valor" : "767148"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "884 709",
+      "valor" : "884709"
+    } ],
+    "Maio de 2016" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "50 240",
+      "valor" : "50240"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "82 185",
+      "valor" : "82185"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "829 818",
+      "valor" : "829818"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "962 243",
+      "valor" : "962243"
+    } ],
+    "Junho de 2016" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "52 101",
+      "valor" : "52101"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "82 590",
+      "valor" : "82590"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "879 557",
+      "valor" : "879557"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 014 248",
+      "valor" : "1014248"
+    } ],
+    "Julho de 2016" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "56 755",
+      "valor" : "56755"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "89 700",
+      "valor" : "89700"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 052 797",
+      "valor" : "1052797"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 199 252",
+      "valor" : "1199252"
+    } ],
+    "Agosto de 2016" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "66 349",
+      "valor" : "66349"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "101 073",
+      "valor" : "101073"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "988 943",
+      "valor" : "988943"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 156 365",
+      "valor" : "1156365"
+    } ],
+    "Setembro de 2016" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "62 715",
+      "valor" : "62715"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "93 036",
+      "valor" : "93036"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "952 209",
+      "valor" : "952209"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 107 960",
+      "valor" : "1107960"
+    } ],
+    "Outubro de 2016" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "62 831",
+      "valor" : "62831"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "79 585",
+      "valor" : "79585"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "915 053",
+      "valor" : "915053"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 057 469",
+      "valor" : "1057469"
+    } ],
+    "Novembro de 2016" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "61 222",
+      "valor" : "61222"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "64 564",
+      "valor" : "64564"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "705 858",
+      "valor" : "705858"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "831 644",
+      "valor" : "831644"
+    } ],
+    "Dezembro de 2016" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "54 297",
+      "valor" : "54297"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "59 760",
+      "valor" : "59760"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "799 114",
+      "valor" : "799114"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "913 171",
+      "valor" : "913171"
+    } ],
+    "Janeiro de 2017" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "58 426",
+      "valor" : "58426"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "69 402",
+      "valor" : "69402"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "676 223",
+      "valor" : "676223"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "804 051",
+      "valor" : "804051"
+    } ],
+    "Fevereiro de 2017" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "49 226",
+      "valor" : "49226"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "58 546",
+      "valor" : "58546"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "702 987",
+      "valor" : "702987"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "810 759",
+      "valor" : "810759"
+    } ],
+    "Março de 2017" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "53 052",
+      "valor" : "53052"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "73 148",
+      "valor" : "73148"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "845 592",
+      "valor" : "845592"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "971 792",
+      "valor" : "971792"
+    } ],
+    "Abril de 2017" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "53 872",
+      "valor" : "53872"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "94 087",
+      "valor" : "94087"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "997 026",
+      "valor" : "997026"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 144 985",
+      "valor" : "1144985"
+    } ],
+    "Maio de 2017" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "55 091",
+      "valor" : "55091"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "91 814",
+      "valor" : "91814"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 008 802",
+      "valor" : "1008802"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 155 707",
+      "valor" : "1155707"
+    } ],
+    "Junho de 2017" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "58 128",
+      "valor" : "58128"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "99 279",
+      "valor" : "99279"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 066 073",
+      "valor" : "1066073"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 223 480",
+      "valor" : "1223480"
+    } ],
+    "Julho de 2017" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "61 565",
+      "valor" : "61565"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "110 360",
+      "valor" : "110360"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 224 385",
+      "valor" : "1224385"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 396 310",
+      "valor" : "1396310"
+    } ],
+    "Agosto de 2017" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "68 885",
+      "valor" : "68885"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "125 172",
+      "valor" : "125172"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 142 765",
+      "valor" : "1142765"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 336 822",
+      "valor" : "1336822"
+    } ],
+    "Setembro de 2017" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "61 156",
+      "valor" : "61156"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "111 566",
+      "valor" : "111566"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 116 597",
+      "valor" : "1116597"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 289 319",
+      "valor" : "1289319"
+    } ],
+    "Outubro de 2017" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "58 595",
+      "valor" : "58595"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "94 966",
+      "valor" : "94966"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 069 955",
+      "valor" : "1069955"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 223 516",
+      "valor" : "1223516"
+    } ],
+    "Novembro de 2017" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "56 776",
+      "valor" : "56776"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "74 422",
+      "valor" : "74422"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "843 565",
+      "valor" : "843565"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "974 763",
+      "valor" : "974763"
+    } ],
+    "Dezembro de 2017" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "50 530",
+      "valor" : "50530"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "66 308",
+      "valor" : "66308"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "938 697",
+      "valor" : "938697"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 055 535",
+      "valor" : "1055535"
+    } ],
+    "Janeiro de 2018" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "55 778",
+      "valor" : "55778"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "78 023",
+      "valor" : "78023"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "792 948",
+      "valor" : "792948"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "926 749",
+      "valor" : "926749"
+    } ],
+    "Fevereiro de 2018" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "48 752",
+      "valor" : "48752"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "65 457",
+      "valor" : "65457"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "828 574",
+      "valor" : "828574"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "942 783",
+      "valor" : "942783"
+    } ],
+    "Março de 2018" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "55 481",
+      "valor" : "55481"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "81 482",
+      "valor" : "81482"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 000 092",
+      "valor" : "1000092"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 137 055",
+      "valor" : "1137055"
+    } ],
+    "Abril de 2018" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "59 296",
+      "valor" : "59296"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "89 344",
+      "valor" : "89344"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 101 417",
+      "valor" : "1101417"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 250 057",
+      "valor" : "1250057"
+    } ],
+    "Maio de 2018" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "62 915",
+      "valor" : "62915"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "95 947",
+      "valor" : "95947"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 144 680",
+      "valor" : "1144680"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 303 542",
+      "valor" : "1303542"
+    } ],
+    "Junho de 2018" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "63 586",
+      "valor" : "63586"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "100 422",
+      "valor" : "100422"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 182 532",
+      "valor" : "1182532"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 346 540",
+      "valor" : "1346540"
+    } ],
+    "Julho de 2018" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "63 593",
+      "valor" : "63593"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "106 927",
+      "valor" : "106927"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 316 315",
+      "valor" : "1316315"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 486 835",
+      "valor" : "1486835"
+    } ],
+    "Agosto de 2018" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "72 846",
+      "valor" : "72846"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "124 381",
+      "valor" : "124381"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 219 178",
+      "valor" : "1219178"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 416 405",
+      "valor" : "1416405"
+    } ],
+    "Setembro de 2018" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "68 083",
+      "valor" : "68083"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "110 685",
+      "valor" : "110685"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 202 323",
+      "valor" : "1202323"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 381 091",
+      "valor" : "1381091"
+    } ],
+    "Outubro de 2018" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "66 398",
+      "valor" : "66398"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "97 301",
+      "valor" : "97301"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 143 335",
+      "valor" : "1143335"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 307 034",
+      "valor" : "1307034"
+    } ],
+    "Novembro de 2018" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "57 710",
+      "valor" : "57710"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "73 261",
+      "valor" : "73261"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "887 184",
+      "valor" : "887184"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 018 155",
+      "valor" : "1018155"
+    } ],
+    "Dezembro de 2018" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "51 836",
+      "valor" : "51836"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "64 516",
+      "valor" : "64516"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "956 549",
+      "valor" : "956549"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 072 901",
+      "valor" : "1072901"
+    } ],
+    "Janeiro de 2019" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "58 173",
+      "valor" : "58173"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "75 806",
+      "valor" : "75806"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "827 018",
+      "valor" : "827018"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "960 997",
+      "valor" : "960997"
+    } ],
+    "Fevereiro de 2019" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "49 056",
+      "valor" : "49056"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "64 904",
+      "valor" : "64904"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "847 531",
+      "valor" : "847531"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "961 491",
+      "valor" : "961491"
+    } ],
+    "Março de 2019" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "58 378",
+      "valor" : "58378"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "83 047",
+      "valor" : "83047"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 067 336",
+      "valor" : "1067336"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 208 761",
+      "valor" : "1208761"
+    } ],
+    "Abril de 2019" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "51 276",
+      "valor" : "51276"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "101 302",
+      "valor" : "101302"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 212 865",
+      "valor" : "1212865"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 365 443",
+      "valor" : "1365443"
+    } ],
+    "Maio de 2019" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "54 694",
+      "valor" : "54694"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "100 726",
+      "valor" : "100726"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 248 703",
+      "valor" : "1248703"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 404 123",
+      "valor" : "1404123"
+    } ],
+    "Junho de 2019" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "56 131",
+      "valor" : "56131"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "107 393",
+      "valor" : "107393"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 301 485",
+      "valor" : "1301485"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 465 009",
+      "valor" : "1465009"
+    } ],
+    "Julho de 2019" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "58 346",
+      "valor" : "58346"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "116 248",
+      "valor" : "116248"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 415 418",
+      "valor" : "1415418"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 590 012",
+      "valor" : "1590012"
+    } ],
+    "Agosto de 2019" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "64 712",
+      "valor" : "64712"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "133 614",
+      "valor" : "133614"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 337 847",
+      "valor" : "1337847"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 536 173",
+      "valor" : "1536173"
+    } ],
+    "Setembro de 2019" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "61 660",
+      "valor" : "61660"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "123 848",
+      "valor" : "123848"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 301 075",
+      "valor" : "1301075"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 486 583",
+      "valor" : "1486583"
+    } ],
+    "Outubro de 2019" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "57 647",
+      "valor" : "57647"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "98 489",
+      "valor" : "98489"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 226 736",
+      "valor" : "1226736"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 382 872",
+      "valor" : "1382872"
+    } ],
+    "Novembro de 2019" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "47 192",
+      "valor" : "47192"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "79 657",
+      "valor" : "79657"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "992 476",
+      "valor" : "992476"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 119 325",
+      "valor" : "1119325"
+    } ],
+    "Dezembro de 2019" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "44 372",
+      "valor" : "44372"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "68 394",
+      "valor" : "68394"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 059 939",
+      "valor" : "1059939"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 172 705",
+      "valor" : "1172705"
+    } ],
+    "Janeiro de 2020" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "46 037",
+      "valor" : "46037"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "79 891",
+      "valor" : "79891"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "944 333",
+      "valor" : "944333"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 070 261",
+      "valor" : "1070261"
+    } ],
+    "Fevereiro de 2020" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "39 299",
+      "valor" : "39299"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "70 189",
+      "valor" : "70189"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "962 362",
+      "valor" : "962362"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 071 850",
+      "valor" : "1071850"
+    } ],
+    "Março de 2020" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "23 953",
+      "valor" : "23953"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "39 092",
+      "valor" : "39092"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "473 836",
+      "valor" : "473836"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "536 881",
+      "valor" : "536881"
+    } ],
+    "Abril de 2020" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "18",
+      "valor" : "18"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "500",
+      "valor" : "500"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "11 878",
+      "valor" : "11878"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "12 396",
+      "valor" : "12396"
+    } ],
+    "Maio de 2020" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "320",
+      "valor" : "320"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "2 099",
+      "valor" : "2099"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "29 804",
+      "valor" : "29804"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "32 223",
+      "valor" : "32223"
+    } ],
+    "Junho de 2020" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "999",
+      "valor" : "999"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "6 578",
+      "valor" : "6578"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "78 965",
+      "valor" : "78965"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "86 542",
+      "valor" : "86542"
+    } ],
+    "Julho de 2020" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "7 871",
+      "valor" : "7871"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "21 721",
+      "valor" : "21721"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "250 147",
+      "valor" : "250147"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "279 739",
+      "valor" : "279739"
+    } ],
+    "Agosto de 2020" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "18 745",
+      "valor" : "18745"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "56 350",
+      "valor" : "56350"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "351 904",
+      "valor" : "351904"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "426 999",
+      "valor" : "426999"
+    } ],
+    "Setembro de 2020" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "15 936",
+      "valor" : "15936"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "52 812",
+      "valor" : "52812"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "289 263",
+      "valor" : "289263"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "358 011",
+      "valor" : "358011"
+    } ],
+    "Outubro de 2020" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "15 221",
+      "valor" : "15221"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "39 515",
+      "valor" : "39515"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "241 226",
+      "valor" : "241226"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "295 962",
+      "valor" : "295962"
+    } ],
+    "Novembro de 2020" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "9 627",
+      "valor" : "9627"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "21 035",
+      "valor" : "21035"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "139 253",
+      "valor" : "139253"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "169 915",
+      "valor" : "169915"
+    } ],
+    "Dezembro de 2020" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "10 642",
+      "valor" : "10642"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "19 855",
+      "valor" : "19855"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "237 277",
+      "valor" : "237277"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "267 774",
+      "valor" : "267774"
+    } ],
+    "Janeiro de 2021" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "11 528",
+      "valor" : "11528"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "26 612",
+      "valor" : "26612"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "155 673",
+      "valor" : "155673"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "193 813",
+      "valor" : "193813"
+    } ],
+    "Fevereiro de 2021" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "2 594",
+      "valor" : "2594"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "10 496",
+      "valor" : "10496"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "44 657",
+      "valor" : "44657"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "57 747",
+      "valor" : "57747"
+    } ],
+    "Março de 2021" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "3 507",
+      "valor" : "3507"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "19 693",
+      "valor" : "19693"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "77 670",
+      "valor" : "77670"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "100 870",
+      "valor" : "100870"
+    } ],
+    "Abril de 2021" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "9 036",
+      "valor" : "9036"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "35 545",
+      "valor" : "35545"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "144 891",
+      "valor" : "144891"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "189 472",
+      "valor" : "189472"
+    } ],
+    "Maio de 2021" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "12 223",
+      "valor" : "12223"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "41 094",
+      "valor" : "41094"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "241 165",
+      "valor" : "241165"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "294 482",
+      "valor" : "294482"
+    } ],
+    "Junho de 2021" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "15 415",
+      "valor" : "15415"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "65 410",
+      "valor" : "65410"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "355 170",
+      "valor" : "355170"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "435 995",
+      "valor" : "435995"
+    } ],
+    "Julho de 2021" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "18 730",
+      "valor" : "18730"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "76 932",
+      "valor" : "76932"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "559 587",
+      "valor" : "559587"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "655 249",
+      "valor" : "655249"
+    } ],
+    "Agosto de 2021" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "28 179",
+      "valor" : "28179"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "111 940",
+      "valor" : "111940"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "692 467",
+      "valor" : "692467"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "832 586",
+      "valor" : "832586"
+    } ],
+    "Setembro de 2021" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "26 075",
+      "valor" : "26075"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "103 484",
+      "valor" : "103484"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "689 556",
+      "valor" : "689556"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "819 115",
+      "valor" : "819115"
+    } ],
+    "Outubro de 2021" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "30 254",
+      "valor" : "30254"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "95 498",
+      "valor" : "95498"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "808 866",
+      "valor" : "808866"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "934 618",
+      "valor" : "934618"
+    } ],
+    "Novembro de 2021" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "32 254",
+      "valor" : "32254"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "72 128",
+      "valor" : "72128"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "730 732",
+      "valor" : "730732"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "835 114",
+      "valor" : "835114"
+    } ],
+    "Dezembro de 2021" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "23 990",
+      "valor" : "23990"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "59 717",
+      "valor" : "59717"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "683 483",
+      "valor" : "683483"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "767 190",
+      "valor" : "767190"
+    } ],
+    "Janeiro de 2022" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "24 396",
+      "valor" : "24396"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "58 571",
+      "valor" : "58571"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "499 873",
+      "valor" : "499873"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "582 840",
+      "valor" : "582840"
+    } ],
+    "Fevereiro de 2022" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "20 519",
+      "valor" : "20519"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "55 148",
+      "valor" : "55148"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "651 542",
+      "valor" : "651542"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "727 209",
+      "valor" : "727209"
+    } ],
+    "Março de 2022" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "27 357",
+      "valor" : "27357"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "76 849",
+      "valor" : "76849"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "872 155",
+      "valor" : "872155"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "976 361",
+      "valor" : "976361"
+    } ],
+    "Abril de 2022" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "38 956",
+      "valor" : "38956"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "110 521",
+      "valor" : "110521"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 055 960",
+      "valor" : "1055960"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 205 437",
+      "valor" : "1205437"
+    } ],
+    "Maio de 2022" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "42 863",
+      "valor" : "42863"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "112 196",
+      "valor" : "112196"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 129 328",
+      "valor" : "1129328"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 284 387",
+      "valor" : "1284387"
+    } ],
+    "Junho de 2022" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "46 125",
+      "valor" : "46125"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "128 452",
+      "valor" : "128452"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 202 930",
+      "valor" : "1202930"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 377 507",
+      "valor" : "1377507"
+    } ],
+    "Julho de 2022" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "45 381",
+      "valor" : "45381"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "131 667",
+      "valor" : "131667"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 325 801",
+      "valor" : "1325801"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 502 849",
+      "valor" : "1502849"
+    } ],
+    "Agosto de 2022" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "51 386",
+      "valor" : "51386"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "149 410",
+      "valor" : "149410"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 249 022",
+      "valor" : "1249022"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 449 818",
+      "valor" : "1449818"
+    } ],
+    "Setembro de 2022" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "47 681",
+      "valor" : "47681"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "137 225",
+      "valor" : "137225"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 234 038",
+      "valor" : "1234038"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 418 944",
+      "valor" : "1418944"
+    } ],
+    "Outubro de 2022" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "46 982",
+      "valor" : "46982"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "120 988",
+      "valor" : "120988"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 220 201",
+      "valor" : "1220201"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 388 171",
+      "valor" : "1388171"
+    } ],
+    "Novembro de 2022" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "45 082",
+      "valor" : "45082"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "93 213",
+      "valor" : "93213"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 003 166",
+      "valor" : "1003166"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 141 461",
+      "valor" : "1141461"
+    } ],
+    "Dezembro de 2022" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "37 948",
+      "valor" : "37948"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "85 378",
+      "valor" : "85378"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 060 233",
+      "valor" : "1060233"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 183 559",
+      "valor" : "1183559"
+    } ],
+    "Janeiro de 2023" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "45 439",
+      "valor" : "45439"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "97 598",
+      "valor" : "97598"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "952 602",
+      "valor" : "952602"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 095 639",
+      "valor" : "1095639"
+    } ],
+    "Fevereiro de 2023" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "40 585",
+      "valor" : "40585"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "90 635",
+      "valor" : "90635"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 021 401",
+      "valor" : "1021401"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 152 621",
+      "valor" : "1152621"
+    } ],
+    "Março de 2023" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "46 478",
+      "valor" : "46478"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "104 751",
+      "valor" : "104751"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 187 317",
+      "valor" : "1187317"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 338 546",
+      "valor" : "1338546"
+    } ],
+    "Abril de 2023" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "45 111",
+      "valor" : "45111"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "127 320",
+      "valor" : "127320"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 271 729",
+      "valor" : "1271729"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 444 160",
+      "valor" : "1444160"
+    } ],
+    "Maio de 2023" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "46 406",
+      "valor" : "46406"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "122 675",
+      "valor" : "122675"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 318 331",
+      "valor" : "1318331"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 487 412",
+      "valor" : "1487412"
+    } ],
+    "Junho de 2023" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "45 557",
+      "valor" : "45557"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "129 102",
+      "valor" : "129102"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 337 796",
+      "valor" : "1337796"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 512 455",
+      "valor" : "1512455"
+    } ],
+    "Julho de 2023" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "48 948",
+      "valor" : "48948"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "138 374",
+      "valor" : "138374"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 485 902",
+      "valor" : "1485902"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 673 224",
+      "valor" : "1673224"
+    } ],
+    "Agosto de 2023" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "49 492",
+      "valor" : "49492"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "152 991",
+      "valor" : "152991"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 417 633",
+      "valor" : "1417633"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 620 116",
+      "valor" : "1620116"
+    } ],
+    "Setembro de 2023" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "46 495",
+      "valor" : "46495"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "146 441",
+      "valor" : "146441"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 389 590",
+      "valor" : "1389590"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 582 526",
+      "valor" : "1582526"
+    } ],
+    "Outubro de 2023" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "44 861",
+      "valor" : "44861"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "128 275",
+      "valor" : "128275"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 355 108",
+      "valor" : "1355108"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 528 244",
+      "valor" : "1528244"
+    } ],
+    "Novembro de 2023" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "45 335",
+      "valor" : "45335"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "97 255",
+      "valor" : "97255"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 065 881",
+      "valor" : "1065881"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 208 471",
+      "valor" : "1208471"
+    } ],
+    "Dezembro de 2023" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "38 255",
+      "valor" : "38255"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "91 243",
+      "valor" : "91243"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 154 047",
+      "valor" : "1154047"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 283 545",
+      "valor" : "1283545"
+    } ],
+    "Janeiro de 2024" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "43 503",
+      "valor" : "43503"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "93 147",
+      "valor" : "93147"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "963 652",
+      "valor" : "963652"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 100 302",
+      "valor" : "1100302"
+    } ],
+    "Fevereiro de 2024" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "36 799",
+      "valor" : "36799"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "94 836",
+      "valor" : "94836"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 113 324",
+      "valor" : "1113324"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 244 959",
+      "valor" : "1244959"
+    } ],
+    "Março de 2024" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "45 625",
+      "valor" : "45625"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "112 135",
+      "valor" : "112135"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 282 994",
+      "valor" : "1282994"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 440 754",
+      "valor" : "1440754"
+    } ],
+    "Abril de 2024" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "43 291",
+      "valor" : "43291"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "124 104",
+      "valor" : "124104"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 345 832",
+      "valor" : "1345832"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 513 227",
+      "valor" : "1513227"
+    } ],
+    "Maio de 2024" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "45 531",
+      "valor" : "45531"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "134 939",
+      "valor" : "134939"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 403 054",
+      "valor" : "1403054"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 583 524",
+      "valor" : "1583524"
+    } ],
+    "Junho de 2024" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "43 078",
+      "valor" : "43078"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "135 923",
+      "valor" : "135923"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 390 560",
+      "valor" : "1390560"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 569 561",
+      "valor" : "1569561"
+    } ],
+    "Julho de 2024" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "46 656",
+      "valor" : "46656"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "136 713",
+      "valor" : "136713"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 509 434",
+      "valor" : "1509434"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 692 803",
+      "valor" : "1692803"
+    } ],
+    "Agosto de 2024" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "53 238",
+      "valor" : "53238"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "151 930",
+      "valor" : "151930"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 464 584",
+      "valor" : "1464584"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 669 752",
+      "valor" : "1669752"
+    } ],
+    "Setembro de 2024" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "48 247",
+      "valor" : "48247"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "147 270",
+      "valor" : "147270"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 460 664",
+      "valor" : "1460664"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 656 181",
+      "valor" : "1656181"
+    } ],
+    "Outubro de 2024" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "49 401",
+      "valor" : "49401"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "130 483",
+      "valor" : "130483"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 390 936",
+      "valor" : "1390936"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 570 820",
+      "valor" : "1570820"
+    } ],
+    "Novembro de 2024" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "45 258",
+      "valor" : "45258"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "102 690",
+      "valor" : "102690"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 129 412",
+      "valor" : "1129412"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 277 360",
+      "valor" : "1277360"
+    } ],
+    "Dezembro de 2024" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "41 928",
+      "valor" : "41928"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "85 781",
+      "valor" : "85781"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 190 175",
+      "valor" : "1190175"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 317 884",
+      "valor" : "1317884"
+    } ],
+    "Janeiro de 2025" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "42 609",
+      "valor" : "42609"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "97 121",
+      "valor" : "97121"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 045 677",
+      "valor" : "1045677"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 185 407",
+      "valor" : "1185407"
+    } ],
+    "Fevereiro de 2025" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "35 467",
+      "valor" : "35467"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "88 221",
+      "valor" : "88221"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 081 445",
+      "valor" : "1081445"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 205 133",
+      "valor" : "1205133"
+    } ],
+    "Março de 2025" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "41 931",
+      "valor" : "41931"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "115 047",
+      "valor" : "115047"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 298 017",
+      "valor" : "1298017"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 454 995",
+      "valor" : "1454995"
+    } ],
+    "Abril de 2025" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "41 615",
+      "valor" : "41615"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "134 845",
+      "valor" : "134845"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 392 779",
+      "valor" : "1392779"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 569 239",
+      "valor" : "1569239"
+    } ],
+    "Maio de 2025" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "41 902",
+      "valor" : "41902"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "139 567",
+      "valor" : "139567"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 482 040",
+      "valor" : "1482040"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 663 509",
+      "valor" : "1663509"
+    } ],
+    "Junho de 2025" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "39 621",
+      "valor" : "39621"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "141 087",
+      "valor" : "141087"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 444 507",
+      "valor" : "1444507"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 625 215",
+      "valor" : "1625215"
+    } ],
+    "Julho de 2025" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "42 613",
+      "valor" : "42613"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "145 518",
+      "valor" : "145518"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 559 937",
+      "valor" : "1559937"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 748 068",
+      "valor" : "1748068"
+    } ],
+    "Agosto de 2025" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "44 836",
+      "valor" : "44836"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "164 605",
+      "valor" : "164605"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 512 524",
+      "valor" : "1512524"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 721 965",
+      "valor" : "1721965"
+    } ],
+    "Setembro de 2025" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "40 682",
+      "valor" : "40682"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "148 219",
+      "valor" : "148219"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 482 372",
+      "valor" : "1482372"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 671 273",
+      "valor" : "1671273"
+    } ],
+    "Outubro de 2025" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "43 375",
+      "valor" : "43375"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "135 711",
+      "valor" : "135711"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 452 843",
+      "valor" : "1452843"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 631 929",
+      "valor" : "1631929"
+    } ],
+    "Novembro de 2025" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "44 863",
+      "valor" : "44863"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "100 281",
+      "valor" : "100281"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 164 028",
+      "valor" : "1164028"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 309 172",
+      "valor" : "1309172"
+    } ],
+    "Dezembro de 2025" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "38 502",
+      "valor" : "38502"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "85 820",
+      "valor" : "85820"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 243 774",
+      "valor" : "1243774"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 368 096",
+      "valor" : "1368096"
+    } ],
+    "Janeiro de 2026" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "43 490",
+      "valor" : "43490"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "88 667",
+      "valor" : "88667"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 088 064",
+      "valor" : "1088064"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 220 221",
+      "valor" : "1220221"
+    } ],
+    "Fevereiro de 2026" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "39 895",
+      "valor" : "39895"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "84 599",
+      "valor" : "84599"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 121 167",
+      "valor" : "1121167"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 245 661",
+      "valor" : "1245661"
+    } ],
+    "Março de 2026" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "44 768",
+      "valor" : "44768"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "104 100",
+      "valor" : "104100"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 332 688",
+      "valor" : "1332688"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 481 556",
+      "valor" : "1481556"
+    } ],
+    "Abril de 2026" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "42 578",
+      "valor" : "42578"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "124 332",
+      "valor" : "124332"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 431 088",
+      "valor" : "1431088"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 597 998",
+      "valor" : "1597998"
+    } ],
+    "Maio de 2026" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "45 708",
+      "valor" : "45708"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "129 626",
+      "valor" : "129626"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 486 013",
+      "valor" : "1486013"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 661 347",
+      "valor" : "1661347"
+    } ],
+    "Junho de 2026" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "40 581",
+      "valor" : "40581"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "130 180",
+      "valor" : "130180"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 419 627",
+      "valor" : "1419627"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 590 388",
+      "valor" : "1590388"
+    } ],
+    "Julho de 2026" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "43 669",
+      "valor" : "43669"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "138 136",
+      "valor" : "138136"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 557 832",
+      "valor" : "1557832"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 739 637",
+      "valor" : "1739637"
+    } ],
+    "Agosto de 2026" : [ {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "1",
+      "dim_4_t" : "Interior",
+      "ind_string" : "47 713",
+      "valor" : "47713"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "2",
+      "dim_4_t" : "Territorial",
+      "ind_string" : "156 488",
+      "valor" : "156488"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "3",
+      "dim_4_t" : "Internacional",
+      "ind_string" : "1 512 656",
+      "valor" : "1512656"
+    }, {
+      "geocod" : "LPPT",
+      "geodsg" : "Lisboa",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "1 716 857",
+      "valor" : "1716857"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

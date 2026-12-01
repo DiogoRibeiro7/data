@@ -1,5 +1,7 @@
 # INE Portugal metro survey, Lisbon airport passengers, regional bus and river-line passengers
 
+**Since 1 December 2026 the consumers read the stored snapshot [`datasets/ine-portugal-metro-ridership-2026-12-01`](../../datasets/ine-portugal-metro-ridership-2026-12-01/), not the live API.** This record keeps the history of the live-API pins.
+
 Statistics Portugal (INE) publishes, through its [public API](https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_api_v2&xlang=pt), a monthly survey of the three Portuguese metro systems (Metropolitano de Lisboa, Metro do Porto, Metro Sul do Tejo) and annual surveys of road and river passenger transport. This record pins the seven responses that one consumer uses to study the fall in Lisbon metro ridership in 2025 and 2026.
 
 ## Consumer contract
