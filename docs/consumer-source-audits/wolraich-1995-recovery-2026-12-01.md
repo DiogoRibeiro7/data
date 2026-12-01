@@ -1,6 +1,6 @@
 # Wolraich et al. (1995): experimental evidence recovery audit
 
-Reviewed 2026-12-01. Follow-up to [the November source audit](sugar-rush-evidence-2026-11-28.md) and the existing [external source record](../../external/wolraich-1995-sugar-behaviour-meta-analysis/README.md). Downstream project: Medium-Blog/sugar-rush-evidence-audit; editorial manuscript #253. This is a source inventory and extraction audit, not a canonical data promotion. No original authors were contacted.
+Reviewed 2026-12-01. Follow-up to [the November source audit](sugar-rush-evidence-2026-11-28.md) and the existing [external source record](https://github.com/DiogoRibeiro7/data/blob/d1eeb28cd2a2ca8b20f71911f0b62d911501b6c7/external/wolraich-1995-sugar-behaviour-meta-analysis/README.md). Downstream project: Medium-Blog/sugar-rush-evidence-audit; editorial manuscript #253. This is a source inventory and extraction audit, not a canonical data promotion. No original authors were contacted.
 
 ## Verified bibliographic identity and new recovery routes
 
