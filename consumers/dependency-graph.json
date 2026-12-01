@@ -132,6 +132,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "sports-franchise-relocation-1950-2025",
+          "path": "datasets/sports-franchise-relocation-1950-2025/raw/relocations.csv",
+          "registry_commit": "e5947191a31146aeb1fb60cc5a0c213baae05b4d",
+          "sha256": "dc041a280e9a3cb3b9b99e4b1809beb31bd791ec14bd7616ea9fec9c256a6277",
+          "status": "active"
+        },
+        {
           "dataset_id": "structural-break-ar1-benchmark-2026",
           "path": "datasets/structural-break-ar1-benchmark-2026/raw/structural_break_benchmark_series.csv",
           "registry_commit": "a5b54f5846ddb2e5995530ce36744d0d7930e084",
@@ -333,6 +340,18 @@
           "path": "datasets/shi-2026-ssb-adhd-study-estimates/raw/effects.csv",
           "registry_commit": "4f111147c1a208434f680a3823ac1633f47f4f59",
           "sha256": "b16cc671cd7ce4aea12dbaa8b6357ba0d2f49862b3e6086d23bbd3a504dabf75",
+          "status": "active"
+        }
+      ]
+    },
+    "sports-franchise-relocation-1950-2025": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/sports-franchise-relocation-1950-2025/raw/relocations.csv",
+          "registry_commit": "e5947191a31146aeb1fb60cc5a0c213baae05b4d",
+          "sha256": "dc041a280e9a3cb3b9b99e4b1809beb31bd791ec14bd7616ea9fec9c256a6277",
           "status": "active"
         }
       ]

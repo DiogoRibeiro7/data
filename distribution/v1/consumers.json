@@ -205,6 +205,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "40aaef57b9e02a814c6fe09674615d4b545487cc",
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "sports-franchise-relocation-1950-2025",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/40aaef57b9e02a814c6fe09674615d4b545487cc/data_sources/sports-franchise-relocation-1950-2025.json",
+      "path": "datasets/sports-franchise-relocation-1950-2025/raw/relocations.csv",
+      "registry_commit": "e5947191a31146aeb1fb60cc5a0c213baae05b4d",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "dc041a280e9a3cb3b9b99e4b1809beb31bd791ec14bd7616ea9fec9c256a6277",
+      "status": "active"
+    },
+    {
       "consumer_commit": "4ce321297c1b0aa7002f43429f093f0db069328a",
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
