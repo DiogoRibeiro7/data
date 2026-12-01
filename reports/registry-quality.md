@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **25**
-- Canonical files: **164**
-- Files with verified SHA-256: **164**
-- Canonical datasets with complete licence metadata: **25**
+- Canonical datasets: **26**
+- Canonical files: **165**
+- Files with verified SHA-256: **165**
+- Canonical datasets with complete licence metadata: **26**
 
 ## External sources
 
@@ -18,8 +18,8 @@ It makes no live network requests.
 
 External source usage annotations:
 
-- Referenced consumer repositories: **42**
-- Source usage references: **108**
+- Referenced consumer repositories: **40**
+- Source usage references: **103**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -44,8 +44,6 @@ External source usage annotations:
 - `medium-blog/oecd-health-spending-outcomes`
 - `medium-blog/pca-monitoring-pumps`
 - `medium-blog/portugal-debt-2035-probability`
-- `medium-blog/portugal-fiscal-reaction`
-- `medium-blog/portugal-fiscal-rules`
 - `medium-blog/portugal-infrastructure-saturation`
 - `medium-blog/portugal-realtime-output-gap`
 - `medium-blog/post-cutoff-forecasting`
@@ -67,11 +65,11 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **4**
-- Active canonical relationships: **28**
+- Active canonical relationships: **29**
 - Deprecated relationships: **0**
-- Pinned contracts: **28 / 28**
+- Pinned contracts: **29 / 29**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **24**
+- Canonical datasets with >=1 active consumer: **25**
 - Canonical datasets with zero active consumers: **1**
 - Canonical dataset adoption coverage: **96%**
 - Lifecycle migration coverage: **100%** (0 / 0)
@@ -88,9 +86,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **25**
-- Added since baseline: **23**
-- Added with active consumers: **22**
+- Current canonical datasets: **26**
+- Added since baseline: **24**
+- Added with active consumers: **23**
 - Added with exemptions: **1**
 - Uncovered canonical datasets: **0**
 
@@ -98,6 +96,7 @@ Datasets added since baseline:
 
 - `bls-cpi-rent-us-metros`
 - `census-acs-housing-costs-msa`
+- `ec-ameco-autumn-2026-2026-11-27`
 - `european-football-club-control-2026-27`
 - `eurostat-eu-convergence-education`
 - `eurostat-europe-quality-of-life-2026-12-01`

@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **25**
-- Canonical byte-archive eligible: **25**
+- Canonical datasets: **26**
+- Canonical byte-archive eligible: **26**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **99**
 - Legacy packages (metadata-only): **2**
@@ -19,6 +19,7 @@ the recorded upstream licence/terms.
 | --- | --- | --- | --- |
 | `bls-cpi-rent-us-metros` | eligible | allowed | U.S. Government work, public domain (17 U.S.C. 105) |
 | `census-acs-housing-costs-msa` | eligible | allowed | U.S. Government work, public domain (17 U.S.C. 105) |
+| `ec-ameco-autumn-2026-2026-11-27` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU) |
 | `european-football-club-control-2026-27` | eligible | allowed | CC BY 4.0 |
 | `eurostat-eu-convergence-education` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-europe-quality-of-life-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |

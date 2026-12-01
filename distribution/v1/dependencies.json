@@ -81,6 +81,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "ec-ameco-autumn-2026-2026-11-27",
+          "path": "datasets/ec-ameco-autumn-2026-2026-11-27/raw/ameco0.zip",
+          "registry_commit": "572cdcfcfb36cef234c471f33108b89cd1983853",
+          "sha256": "c7dabc8029bdc69fa56ca67963a83895bbcda0969849eb22b4ef6ec499341dbd",
+          "status": "active"
+        },
+        {
           "dataset_id": "european-football-club-control-2026-27",
           "path": "datasets/european-football-club-control-2026-27/raw/clubs.csv",
           "registry_commit": "34be2dd6c3b4417707b4738b4d4195bc4955ca79",
@@ -238,6 +245,18 @@
           "path": "datasets/census-acs-housing-costs-msa/raw/acsdt1y2023-b25077.dat",
           "registry_commit": "547c25d42b5607c6c29fc60918b8fb74b42d5b2e",
           "sha256": "c39987ce683bc4ac8d5831ac9fb67cbcdfaa9bbb81193bc3af4582ad97353723",
+          "status": "active"
+        }
+      ]
+    },
+    "ec-ameco-autumn-2026-2026-11-27": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/ec-ameco-autumn-2026-2026-11-27/raw/ameco0.zip",
+          "registry_commit": "572cdcfcfb36cef234c471f33108b89cd1983853",
+          "sha256": "c7dabc8029bdc69fa56ca67963a83895bbcda0969849eb22b4ef6ec499341dbd",
           "status": "active"
         }
       ]
