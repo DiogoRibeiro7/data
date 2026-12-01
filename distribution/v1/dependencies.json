@@ -83,6 +83,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "eurostat-government-ppp-off-balance-2026-12-01",
+          "path": "datasets/eurostat-government-ppp-off-balance-2026-12-01/raw/gov_cl_ppp.json",
+          "registry_commit": "76691b864e8eb3caebeace2a93b3de60638c2408",
+          "sha256": "3eeef728a8eb6f4f3df5a9a8f1ad8a8c9916f050a0ac90803cf11a1d199ba22d",
+          "status": "active"
+        },
+        {
           "dataset_id": "eurostat-government-spending-gdp-2026-11-28",
           "path": "datasets/eurostat-government-spending-gdp-2026-11-28/raw/fiscal.json",
           "registry_commit": "09351da319637ac0c5dc40793d707919949fbaf7",
@@ -111,6 +118,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "ine-portugal-municipal-population-2023",
+          "path": "datasets/ine-portugal-municipal-population-2023/raw/population_2023.json",
+          "registry_commit": "76691b864e8eb3caebeace2a93b3de60638c2408",
+          "sha256": "fd066a308c7f4e355365e1274a582d8a95121238bd2cd1b5353d2b8cba819f34",
+          "status": "active"
+        },
+        {
           "dataset_id": "oecd-share-prices-bond-yields-cpi",
           "path": "datasets/oecd-share-prices-bond-yields-cpi/raw/finmark_share.csv",
           "registry_commit": "4a7bae8f116aea0831bd8f58e5fe993d74b667ce",
@@ -122,6 +136,13 @@
           "path": "datasets/online-retail-ii/raw/online_retail_II.xlsx",
           "registry_commit": "e90eed21a474c0a54ab9bf658c01dbd778bf58f1",
           "sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+          "status": "active"
+        },
+        {
+          "dataset_id": "portal-base-contracts-extract-2026-11-29",
+          "path": "datasets/portal-base-contracts-extract-2026-11-29/derived/manifest.json",
+          "registry_commit": "76691b864e8eb3caebeace2a93b3de60638c2408",
+          "sha256": "0c6fedafa8cd4616ca73fd70ed69a0957c2808f2f59aa54a306c188eec022898",
           "status": "active"
         },
         {
@@ -248,6 +269,18 @@
         }
       ]
     },
+    "eurostat-government-ppp-off-balance-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/eurostat-government-ppp-off-balance-2026-12-01/raw/gov_cl_ppp.json",
+          "registry_commit": "76691b864e8eb3caebeace2a93b3de60638c2408",
+          "sha256": "3eeef728a8eb6f4f3df5a9a8f1ad8a8c9916f050a0ac90803cf11a1d199ba22d",
+          "status": "active"
+        }
+      ]
+    },
     "eurostat-government-spending-gdp-2026-11-28": {
       "consumers": [
         {
@@ -296,6 +329,18 @@
         }
       ]
     },
+    "ine-portugal-municipal-population-2023": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/ine-portugal-municipal-population-2023/raw/population_2023.json",
+          "registry_commit": "76691b864e8eb3caebeace2a93b3de60638c2408",
+          "sha256": "fd066a308c7f4e355365e1274a582d8a95121238bd2cd1b5353d2b8cba819f34",
+          "status": "active"
+        }
+      ]
+    },
     "oecd-share-prices-bond-yields-cpi": {
       "consumers": [
         {
@@ -328,6 +373,18 @@
           "path": "datasets/ons-gross-median-weekly-pay/raw/gross-median-weekly-pay.csv",
           "registry_commit": "886278edfd3948494378e4d4b1aead42f66b92d6",
           "sha256": "285a76982afdfd38e9366535b43bf3e68c878ada7b819d722d2ec188c38eff17",
+          "status": "active"
+        }
+      ]
+    },
+    "portal-base-contracts-extract-2026-11-29": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/portal-base-contracts-extract-2026-11-29/derived/manifest.json",
+          "registry_commit": "76691b864e8eb3caebeace2a93b3de60638c2408",
+          "sha256": "0c6fedafa8cd4616ca73fd70ed69a0957c2808f2f59aa54a306c188eec022898",
           "status": "active"
         }
       ]

@@ -164,6 +164,28 @@
       "path": "datasets/eurostat-government-capital-subsectors-2026-12-01"
     },
     {
+      "id": "eurostat-government-ppp-off-balance-2026-12-01",
+      "title": "Eurostat: liabilities of PPPs recorded off the government balance sheet, EU27, 2010–2024",
+      "description": "Adjusted capital value of public-private partnerships recorded off the balance sheet of government (OFF_PPP) for general government and its subsectors, in millions of national currency and percent of GDP, EU27, 2010–2024. 3136 non-null cells. Exact JSON-stat response; no transformation.",
+      "domain": [
+        "economics",
+        "public-finance",
+        "national-accounts",
+        "public-private-partnerships"
+      ],
+      "snapshot": "gov_cl_ppp updated 2026-02-02T23:00:00+0100; manifest SHA-256 ed894bf86d6a018041dfaf42679b11dec1a6b4718c826ee11fc679e9b5e12ef4",
+      "source": {
+        "publisher": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_ppp/default/table?lang=en"
+      },
+      "license": {
+        "name": "Eurostat statistical data reuse policy (attribution required)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-government-ppp-off-balance-2026-12-01"
+    },
+    {
       "id": "eurostat-government-spending-gdp-2026-11-28",
       "title": "Eurostat: government expenditure, value added and GDP, EU27, 1995–2025",
       "description": "11 fiscal series for S13 in percent of GDP, nominal GDP in EUR millions and annual real GDP growth. Fixed EU27 membership, 1995–2025; 10,849 non-null of 10,881 cells. 32 missing cells; 58 provisional flags and 29 time-series break flags.",
@@ -259,6 +281,27 @@
       "path": "datasets/eurostat-services-relative-prices"
     },
     {
+      "id": "ine-portugal-municipal-population-2023",
+      "title": "INE Portugal: resident population by municipality, 2023 estimates",
+      "description": "Official indicator 0008273 (annual resident population estimates), reference year 2023, both sexes, all ages, for Portugal, its NUTS regions and its 308 municipalities (NUTS 2013 geography, CAOP 2020). Exact API response; no transformation.",
+      "domain": [
+        "demography",
+        "portugal",
+        "subnational"
+      ],
+      "snapshot": "Indicator 0008273, period S7A2023, source update 2026-07-17; retrieved 2026-12-01T17:23:14.264602+00:00.",
+      "source": {
+        "publisher": "Instituto Nacional de Estatística, I.P. (Statistics Portugal)",
+        "url": "https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008273&Dim1=S7A2023&Dim3=T&Dim4=T&lang=PT"
+      },
+      "license": {
+        "name": "CC BY 4.0 (INE statistical information)",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/ine-portugal-municipal-population-2023"
+    },
+    {
       "id": "ine-portugal-new-lease-rents",
       "title": "INE Portugal: median new-lease rents, 2025",
       "description": "Official indicator 0014698: median monthly rent per square metre of gross private area for new family-dwelling leases in 2025, methodology 2026 and NUTS 2024 geography. Preserves the October 2026 observation response and separately collected November 2026 metadata and methodology; no transformation.\n",
@@ -346,6 +389,28 @@
         "redistribution": "allowed"
       },
       "path": "datasets/ons-gross-median-weekly-pay"
+    },
+    {
+      "id": "portal-base-contracts-extract-2026-11-29",
+      "title": "Portal BASE (IMPIC): Portuguese public contracts 2012–2026, pseudonymised extract of the 29 November 2026 files",
+      "description": "Every contract in the fifteen yearly files that IMPIC publishes on dados.gov.pt (contracts signed 2012 to 29 November 2026; 2,305,354 rows), reduced to 42 columns: procedure, legal basis, regime, contract type, buyer, CPV code, place of execution, dates, contract, base, estimated and effective prices, numbers of bidders, proposals, lots and invited firms. Suppliers appear only as integer codes (95,572), with their kind (company, person, public body, foreign), country, SME flag and, for firms, NUTS region. No supplier, bidder or invited-firm name and no free text is kept. The raw files (16–77 MB each, replaced every two weeks) are not stored; each is identified by URL, size, SHA-1 and SHA-256.",
+      "domain": [
+        "public-procurement",
+        "public-finance",
+        "portugal",
+        "administrative-data"
+      ],
+      "snapshot": "Fifteen zipped JSON files contratos2012.zip ... contratos2026.zip, last modified 2026-11-29 10:06-10:07 UTC; SHA-1 of each download equal to the one published by dados.gov.pt (see derived/manifest.json).",
+      "source": {
+        "publisher": "IMPIC - Instituto dos Mercados Públicos, do Imobiliário e da Construção, via dados.gov.pt (AMA)",
+        "url": "https://dados.gov.pt/pt/datasets/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/"
+      },
+      "license": {
+        "name": "Public domain (dados.gov.pt licence \"Outra (Domínio Público)\", other-pd)",
+        "url": "https://dados.gov.pt/pt/datasets/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/portal-base-contracts-extract-2026-11-29"
     },
     {
       "id": "shi-2026-ssb-adhd-study-estimates",

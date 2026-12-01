@@ -1,0 +1,40 @@
+schema_version: 1
+id: ine-portugal-municipal-population-2023
+title: 'INE Portugal: resident population by municipality, 2023 estimates'
+description: Official indicator 0008273 (annual resident population estimates), reference year 2023, both sexes,
+  all ages, for Portugal, its NUTS regions and its 308 municipalities (NUTS 2013 geography, CAOP 2020). Exact API
+  response; no transformation.
+domain:
+- demography
+- portugal
+- subnational
+source:
+  publisher: Instituto Nacional de Estatística, I.P. (Statistics Portugal)
+  url: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008273&Dim1=S7A2023&Dim3=T&Dim4=T&lang=PT
+  retrieved_at: '2026-12-01'
+  snapshot: Indicator 0008273, period S7A2023, source update 2026-07-17; retrieved 2026-12-01T17:23:14.264602+00:00.
+license:
+  name: CC BY 4.0 (INE statistical information)
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistribution: allowed
+citation:
+  text: 'Fonte: Instituto Nacional de Estatística, I.P. – Portugal. Indicator 0008273, resident population estimates,
+    2023. Retrieved 2026-12-01. CC BY 4.0. Raw source bytes unchanged.'
+  url: https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0008273&lingua=PT
+files:
+- path: raw/population_2023.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: fd066a308c7f4e355365e1274a582d8a95121238bd2cd1b5353d2b8cba819f34
+  row_count: 344
+  notes: Exact INE JSON response; 74984 bytes; 344 geographies, of which 308 municipalities (7-digit geocod).
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 0319079d3c146721d518e25fa3b674b41122400820738dd92491344c056c05c2
+  notes: Original acquisition manifest, not an observation response.
+lineage: []

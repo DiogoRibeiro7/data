@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **22**
-- Canonical files: **143**
-- Files with verified SHA-256: **143**
-- Canonical datasets with complete licence metadata: **22**
+- Canonical datasets: **25**
+- Canonical files: **164**
+- Files with verified SHA-256: **164**
+- Canonical datasets with complete licence metadata: **25**
 
 ## External sources
 
@@ -67,13 +67,13 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **3**
-- Active canonical relationships: **21**
+- Active canonical relationships: **24**
 - Deprecated relationships: **0**
-- Pinned contracts: **21 / 21**
+- Pinned contracts: **24 / 24**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **21**
+- Canonical datasets with >=1 active consumer: **24**
 - Canonical datasets with zero active consumers: **1**
-- Canonical dataset adoption coverage: **95%**
+- Canonical dataset adoption coverage: **96%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -87,9 +87,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **22**
-- Added since baseline: **20**
-- Added with active consumers: **19**
+- Current canonical datasets: **25**
+- Added since baseline: **23**
+- Added with active consumers: **22**
 - Added with exemptions: **1**
 - Uncovered canonical datasets: **0**
 
@@ -102,13 +102,16 @@ Datasets added since baseline:
 - `eurostat-europe-quality-of-life-2026-12-01`
 - `eurostat-food-vat-incidence`
 - `eurostat-government-capital-subsectors-2026-12-01`
+- `eurostat-government-ppp-off-balance-2026-12-01`
 - `eurostat-government-spending-gdp-2026-11-28`
 - `eurostat-material-use`
 - `eurostat-services-energy-time`
 - `eurostat-services-relative-prices`
+- `ine-portugal-municipal-population-2023`
 - `ine-portugal-new-lease-rents`
 - `oecd-share-prices-bond-yields-cpi`
 - `ons-gross-median-weekly-pay`
+- `portal-base-contracts-extract-2026-11-29`
 - `shi-2026-ssb-adhd-study-estimates`
 - `sports-franchise-relocation-1950-2025`
 - `structural-break-ar1-benchmark-2026`

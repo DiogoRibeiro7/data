@@ -1,0 +1,14 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: eurostat-government-ppp-off-balance-2026-12-01
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 76691b864e8eb3caebeace2a93b3de60638c2408
+path: datasets/eurostat-government-ppp-off-balance-2026-12-01/raw/gov_cl_ppp.json
+sha256: 3eeef728a8eb6f4f3df5a9a8f1ad8a8c9916f050a0ac90803cf11a1d199ba22d
+consumer_commit: 4a6ce548ef9606c7894b44e7d00934328a09430e
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/4a6ce548ef9606c7894b44e7d00934328a09430e/data_sources/eurostat-government-ppp-off-balance-2026-12-01.json
+notes: Consumer folder portugal-procurement-thresholds verifies every file of the dataset by path, size and SHA-256
+  (fetch.py) and rebuilds its tables on each run; reference output portugal-procurement-thresholds/output.txt.
