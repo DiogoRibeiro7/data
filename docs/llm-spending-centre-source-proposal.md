@@ -9,7 +9,7 @@
 
 Evaluate the thesis that language models reproduce dominant contemporary political discourse and may present a geographically and historically contingent centre as neutral. Use already published studies, replication data and independent political or fiscal reference data. Do not query language models, download weights, or generate synthetic answers. Publicly available files can be downloaded directly; this does not require access to any inference API.
 
-This is an external-source/canonical-candidate proposal under [CONTRIBUTING.md](../CONTRIBUTING.md). No third-party data bytes are included, no checksum is represented as independently verified, and no active consumer or canonical coverage is claimed. Each source needs separate acquisition, identity and rights review before it is promoted or added to the generated catalog.
+This is an external-source/canonical-candidate proposal under [CONTRIBUTING.md](https://github.com/DiogoRibeiro7/data/blob/main/CONTRIBUTING.md). No third-party data bytes are included, no checksum is represented as independently verified, and no active consumer or canonical coverage is claimed. Each source needs separate acquisition, identity and rights review before it is promoted or added to the generated catalog.
 
 ## Source inventory
 
