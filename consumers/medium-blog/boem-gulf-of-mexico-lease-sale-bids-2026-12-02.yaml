@@ -1,0 +1,16 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: boem-gulf-of-mexico-lease-sale-bids-2026-12-02
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 2b87573933d62dd0995436cd70ef96eeec25b033
+path: datasets/boem-gulf-of-mexico-lease-sale-bids-2026-12-02/raw/boem/231/data.zip
+sha256: 46921e1b73c2f8c5b42a2a4e8e2d0815d5f8de001b915a7e7822ec0ecec2914c
+consumer_commit: e9d3f40740fb242583fbc29c070fbb1a5dd81e28
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/e9d3f40740fb242583fbc29c070fbb1a5dd81e28/data_sources/boem-gulf-of-mexico-lease-sale-bids.json
+notes: auction-entry-boem reads the 23 stored BOEM files and the case-study bid table through data_sources/boem-gulf-of-mexico-lease-sale-bids.json,
+  which gives each file's snapshot URL, bytes and SHA-256 and keeps the original URL as source_url. Before 2026-12-02
+  it downloaded them from boem.gov and GitLab, on that day every stored file matched its earlier pin and the reference
+  outputs were reproduced unchanged.

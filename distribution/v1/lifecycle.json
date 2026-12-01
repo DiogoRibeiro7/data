@@ -67,6 +67,14 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
+      "preferred_dataset_id": "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "census-acs-housing-costs-msa",
       "preferred_dataset_id": "census-acs-housing-costs-msa",
       "rationale": null,
@@ -219,6 +227,14 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "imhof-wallimann-bid-rigging-tenders-2026-12-02",
+      "preferred_dataset_id": "imhof-wallimann-bid-rigging-tenders-2026-12-02",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "ine-portugal-centre-users-homes-2026-12-01",
       "preferred_dataset_id": "ine-portugal-centre-users-homes-2026-12-01",
       "rationale": null,
@@ -338,7 +354,7 @@
       "title": "BLS consumer price index: rent of primary residence for the U.S. and 16 metropolitan areas, and all-items CPI-U"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -638,7 +654,7 @@
       "title": "Eurostat city statistics (Urban Audit) for cities and functional urban areas, with national-accounts employment (snapshot 2026-12-01)"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -911,10 +927,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 40,
+    "active_consumer_relationship_count": 42,
     "active_count": 39,
     "canonical_dataset_count": 39,
-    "current_consumer_relationship_count": 40,
+    "current_consumer_relationship_count": 42,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,
