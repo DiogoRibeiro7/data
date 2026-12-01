@@ -28,7 +28,7 @@ files:
   role: raw
   format: csv
   encoding: utf-8
-  sha256: fa83ef46fc23cdf56d307a47a54919774d0f9bebd697904a26ba53448db74c5b
+  sha256: 16bb039d4d02f3f4c6902d50427f8661600020cb5d5cdd91cfb07869ba0f50d8
   row_count: 114
   column_count: 16
   notes: Author compilation of facts (who controls each club and since when), not a copy of any one

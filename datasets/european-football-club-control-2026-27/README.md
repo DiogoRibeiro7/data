@@ -8,7 +8,7 @@ Author compilation: 78 rows verified against 2025-2026 sources retrieved on 1 De
 
 | File | Rows | Columns | SHA-256 |
 | --- | ---: | ---: | --- |
-| `raw/clubs.csv` | 114 | 16 | `fa83ef46fc23cdf56d307a47a54919774d0f9bebd697904a26ba53448db74c5b` |
+| `raw/clubs.csv` | 114 | 16 | `16bb039d4d02f3f4c6902d50427f8661600020cb5d5cdd91cfb07869ba0f50d8` |
 
 ## Columns
 
