@@ -1,0 +1,75 @@
+schema_version: 1
+
+id: sports-franchise-relocation-1950-2025
+title: "Franchise relocations and anti-relocation guardrails: US major leagues and European football, 1950-2025"
+description: >
+  Author compilation in three files. relocations.csv lists every metropolitan relocation of a
+  top-tier franchise from 1950 on in the five North American major leagues (NFL, NBA, MLB, NHL,
+  MLS) and in European top-division football (big five plus Portugal); the one professional
+  city move in European football in the window, Wimbledon to Milton Keynes in 2003, is included
+  and flagged as a second-tier case. league_sizes.csv gives team-count segments per league, to
+  size the exposure (franchise-seasons) that the relocation rate is divided by. guardrails.csv
+  scores six structural features that work against relocation for each league and country.
+  Used to compare how often teams change city on each side of the Atlantic, and why.
+
+domain:
+  - sport
+  - sport-finance
+  - sport-governance
+  - north-america
+  - europe
+
+source:
+  publisher: "Author compilation"
+  url: "https://en.wikipedia.org/wiki/Relocation_of_professional_sports_teams_in_the_United_States_and_Canada"
+  retrieved_at: 2026-12-01
+  snapshot: "Compiled 1 December 2026 from league franchise histories and the Wikipedia relocation record; cross-checked against the 2024 Coyotes-to-Utah and 2025 Athletics-to-Sacramento/Las Vegas cases"
+
+license:
+  name: "CC BY 4.0"
+  url: "https://creativecommons.org/licenses/by/4.0/"
+  redistribution: allowed
+
+citation:
+  text: "Franchise relocations and anti-relocation guardrails, US major leagues and European football 1950-2025 (author compilation), retrieved 1 December 2026."
+  url: "https://github.com/DiogoRibeiro7/data"
+
+files:
+  - path: raw/relocations.csv
+    role: raw
+    format: csv
+    encoding: utf-8
+    compression: null
+    sha256: "3c3d67bd11a9987d5778ed60b7f08f78bb8ce5c2375da93c791ae507345c7efc"
+    notes: >-
+      One row per metropolitan relocation of a top-tier franchise, 1950 on. Columns: league, year,
+      from_metro, to_metro, country (USA, CAN or GBR), official_note (flags cases a league treats as
+      something other than a plain relocation, such as the Browns/Ravens split or the Coyotes/Utah
+      deactivation, and the second-tier status of the Wimbledon case). 56 rows: 55 US and
+      Canadian major-league moves and one European football case. Temporary moves (a stadium being
+      rebuilt) and mergers or phoenix refoundings are excluded.
+  - path: raw/league_sizes.csv
+    role: raw
+    format: csv
+    encoding: utf-8
+    compression: null
+    sha256: "30ffc233cd2c245412fe4c69624bf6141e9de93d81358b1bb76625b2badb024d"
+    notes: >-
+      Team-count step segments per league. Columns: league, from_year, to_year, teams. North American
+      counts follow documented expansion and merger history (pre-merger AFL teams folded into the NFL
+      count for 1960-69; the ABA and WHA mergers folded in for 1976 and 1979). European top divisions
+      are held at 18-20 clubs. Counts are approximate at the ends of segments; the relocation rate is
+      robust to small errors in the denominator.
+  - path: raw/guardrails.csv
+    role: raw
+    format: csv
+    encoding: utf-8
+    compression: null
+    sha256: "e4261028856e345281ea6fed71f5d6ace548685dc7d609a86ac06993a5767645"
+    notes: >-
+      Structural features that work against a club being moved to another city, scored 0/1. Columns:
+      entity, kind (US league or EU country), promotion_relegation, no_territorial_monopoly,
+      no_closed_membership, local_licensing, fan_member_ownership, identity_tied_to_place. Author
+      classification; the guardrail index in the companion is the row sum (0-6).
+
+lineage: []
