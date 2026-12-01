@@ -1,0 +1,29 @@
+{
+  "files": [
+    {
+      "bytes": 30880,
+      "dataset": "gov_10a_main",
+      "doi": "10.2908/gov_10a_main",
+      "non_null_observations": 2511,
+      "path": "capital.json",
+      "retrieved_utc": "2026-12-01T13:05:11.812445+00:00",
+      "sha256": "4136363e4cbbfb68ca4ddc77804fbfe838fc4d99f43285b84f07ae63a21c0a08",
+      "source_updated": "2026-10-21T11:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?lang=EN&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&sinceTimePeriod=1995&untilTimePeriod=2025&freq=A&sector=S13&unit=PC_GDP&na_item=P51C&na_item=D9PAY&na_item=D9REC"
+    },
+    {
+      "bytes": 41589,
+      "dataset": "gov_10a_main",
+      "doi": "10.2908/gov_10a_main",
+      "non_null_observations": 2602,
+      "path": "subsector_balances.json",
+      "retrieved_utc": "2026-12-01T13:05:13.013815+00:00",
+      "sha256": "eb8778be32196974d23c8ac252aa947a91b156d60d0405655641c40cb2e048c9",
+      "source_updated": "2026-10-21T11:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?lang=EN&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&sinceTimePeriod=1995&untilTimePeriod=2025&freq=A&sector=S1311&sector=S1312&sector=S1313&sector=S1314&unit=PC_GDP&na_item=B9"
+    }
+  ],
+  "reuse_policy": "https://ec.europa.eu/eurostat/help/copyright-notice",
+  "source": "Eurostat",
+  "status": "candidate-not-canonical"
+}
