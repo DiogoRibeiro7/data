@@ -8,8 +8,8 @@ and the committed consumer catalog. Do not edit it by hand.
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **25**
-- Current consumer relationships: **25**
+- Active consumer relationships: **31**
+- Current consumer relationships: **31**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -32,14 +32,14 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-government-ppp-off-balance-2026-12-01` | active | -- | eurostat-government-ppp-off-balance-2026-12-01 | 1 | 0 |
 | `eurostat-government-spending-gdp-2026-11-28` | active | -- | eurostat-government-spending-gdp-2026-11-28 | 1 | 0 |
 | `eurostat-material-use` | active | -- | eurostat-material-use | 1 | 0 |
-| `eurostat-portugal-government-finance-2026-12-01` | active | -- | eurostat-portugal-government-finance-2026-12-01 | 0 | 0 |
-| `eurostat-regional-employment-pt-2026-12-01` | active | -- | eurostat-regional-employment-pt-2026-12-01 | 0 | 0 |
+| `eurostat-portugal-government-finance-2026-12-01` | active | -- | eurostat-portugal-government-finance-2026-12-01 | 1 | 0 |
+| `eurostat-regional-employment-pt-2026-12-01` | active | -- | eurostat-regional-employment-pt-2026-12-01 | 1 | 0 |
 | `eurostat-services-energy-time` | active | -- | eurostat-services-energy-time | 1 | 0 |
 | `eurostat-services-relative-prices` | active | -- | eurostat-services-relative-prices | 1 | 0 |
-| `eurostat-urban-audit-cities-fuas-2026-12-01` | active | -- | eurostat-urban-audit-cities-fuas-2026-12-01 | 0 | 0 |
-| `ine-portugal-centre-users-homes-2026-12-01` | active | -- | ine-portugal-centre-users-homes-2026-12-01 | 0 | 0 |
-| `ine-portugal-metro-ridership-2026-12-01` | active | -- | ine-portugal-metro-ridership-2026-12-01 | 0 | 0 |
-| `ine-portugal-municipal-infrastructure-2026-12-01` | active | -- | ine-portugal-municipal-infrastructure-2026-12-01 | 0 | 0 |
+| `eurostat-urban-audit-cities-fuas-2026-12-01` | active | -- | eurostat-urban-audit-cities-fuas-2026-12-01 | 1 | 0 |
+| `ine-portugal-centre-users-homes-2026-12-01` | active | -- | ine-portugal-centre-users-homes-2026-12-01 | 1 | 0 |
+| `ine-portugal-metro-ridership-2026-12-01` | active | -- | ine-portugal-metro-ridership-2026-12-01 | 1 | 0 |
+| `ine-portugal-municipal-infrastructure-2026-12-01` | active | -- | ine-portugal-municipal-infrastructure-2026-12-01 | 1 | 0 |
 | `ine-portugal-municipal-population-2023` | active | -- | ine-portugal-municipal-population-2023 | 1 | 0 |
 | `ine-portugal-new-lease-rents` | active | -- | ine-portugal-new-lease-rents | 0 | 0 |
 | `oecd-share-prices-bond-yields-cpi` | active | -- | oecd-share-prices-bond-yields-cpi | 1 | 0 |
@@ -76,8 +76,14 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `eurostat-government-ppp-off-balance-2026-12-01` | current | `eurostat-government-ppp-off-balance-2026-12-01` | -- |
 | `medium-blog` | `eurostat-government-spending-gdp-2026-11-28` | current | `eurostat-government-spending-gdp-2026-11-28` | -- |
 | `medium-blog` | `eurostat-material-use` | current | `eurostat-material-use` | -- |
+| `medium-blog` | `eurostat-portugal-government-finance-2026-12-01` | current | `eurostat-portugal-government-finance-2026-12-01` | -- |
+| `medium-blog` | `eurostat-regional-employment-pt-2026-12-01` | current | `eurostat-regional-employment-pt-2026-12-01` | -- |
 | `medium-blog` | `eurostat-services-energy-time` | current | `eurostat-services-energy-time` | -- |
 | `medium-blog` | `eurostat-services-relative-prices` | current | `eurostat-services-relative-prices` | -- |
+| `medium-blog` | `eurostat-urban-audit-cities-fuas-2026-12-01` | current | `eurostat-urban-audit-cities-fuas-2026-12-01` | -- |
+| `medium-blog` | `ine-portugal-centre-users-homes-2026-12-01` | current | `ine-portugal-centre-users-homes-2026-12-01` | -- |
+| `medium-blog` | `ine-portugal-metro-ridership-2026-12-01` | current | `ine-portugal-metro-ridership-2026-12-01` | -- |
+| `medium-blog` | `ine-portugal-municipal-infrastructure-2026-12-01` | current | `ine-portugal-municipal-infrastructure-2026-12-01` | -- |
 | `medium-blog` | `ine-portugal-municipal-population-2023` | current | `ine-portugal-municipal-population-2023` | -- |
 | `medium-blog` | `oecd-share-prices-bond-yields-cpi` | current | `oecd-share-prices-bond-yields-cpi` | -- |
 | `medium-blog` | `online-retail-ii` | current | `online-retail-ii` | -- |

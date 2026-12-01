@@ -427,9 +427,7 @@
       },
       "redistribution": "allowed",
       "storage": "authoritative-upstream",
-      "consumers": [
-        "medium-blog/portugal-debt-2035-probability"
-      ],
+      "consumers": [],
       "path": "external/eurostat-portugal-government-finance"
     },
     {
@@ -461,9 +459,7 @@
       },
       "redistribution": "allowed",
       "storage": "authoritative-upstream",
-      "consumers": [
-        "medium-blog/lisbon-metro-ridership"
-      ],
+      "consumers": [],
       "path": "external/eurostat-regional-employment-pt"
     },
     {
@@ -477,9 +473,7 @@
       },
       "redistribution": "allowed",
       "storage": "authoritative-upstream",
-      "consumers": [
-        "medium-blog/centres-users-residents"
-      ],
+      "consumers": [],
       "path": "external/eurostat-urban-audit-cities-fuas"
     },
     {
@@ -755,9 +749,7 @@
       },
       "redistribution": "allowed",
       "storage": "authoritative-upstream",
-      "consumers": [
-        "medium-blog/centres-users-residents"
-      ],
+      "consumers": [],
       "path": "external/ine-portugal-centre-users-homes"
     },
     {
@@ -789,9 +781,7 @@
       },
       "redistribution": "allowed",
       "storage": "authoritative-upstream",
-      "consumers": [
-        "medium-blog/lisbon-metro-ridership"
-      ],
+      "consumers": [],
       "path": "external/ine-portugal-metro-ridership"
     },
     {
@@ -805,11 +795,7 @@
       },
       "redistribution": "allowed",
       "storage": "authoritative-upstream",
-      "consumers": [
-        "medium-blog/centres-users-residents",
-        "medium-blog/lisbon-metro-ridership",
-        "medium-blog/portugal-infrastructure-saturation"
-      ],
+      "consumers": [],
       "path": "external/ine-portugal-municipal-infrastructure"
     },
     {

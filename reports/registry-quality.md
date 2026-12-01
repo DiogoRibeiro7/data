@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **26**
-- Canonical files: **165**
-- Files with verified SHA-256: **165**
-- Canonical datasets with complete licence metadata: **26**
+- Canonical datasets: **32**
+- Canonical files: **239**
+- Files with verified SHA-256: **239**
+- Canonical datasets with complete licence metadata: **32**
 
 ## External sources
 
@@ -18,8 +18,8 @@ It makes no live network requests.
 
 External source usage annotations:
 
-- Referenced consumer repositories: **40**
-- Source usage references: **103**
+- Referenced consumer repositories: **36**
+- Source usage references: **95**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -30,21 +30,17 @@ External source usage annotations:
 - `medium-blog/airline-operations-optimization`
 - `medium-blog/auction-entry-boem`
 - `medium-blog/bid-rigging-screens`
-- `medium-blog/centres-users-residents`
 - `medium-blog/curvature-prior`
 - `medium-blog/estado-novo-legacy`
 - `medium-blog/europe-industrial-regions`
 - `medium-blog/europe-pay-ratchet`
 - `medium-blog/growth-finite-world`
 - `medium-blog/letter-loops`
-- `medium-blog/lisbon-metro-ridership`
 - `medium-blog/long-horizon-stock-risk`
 - `medium-blog/model-swap-tails`
 - `medium-blog/oecd-health-austerity`
 - `medium-blog/oecd-health-spending-outcomes`
 - `medium-blog/pca-monitoring-pumps`
-- `medium-blog/portugal-debt-2035-probability`
-- `medium-blog/portugal-infrastructure-saturation`
 - `medium-blog/portugal-realtime-output-gap`
 - `medium-blog/post-cutoff-forecasting`
 - `medium-blog/ranking-extremes`
@@ -65,13 +61,13 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **3**
-- Active canonical relationships: **25**
+- Active canonical relationships: **31**
 - Deprecated relationships: **0**
-- Pinned contracts: **25 / 25**
+- Pinned contracts: **31 / 31**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **25**
+- Canonical datasets with >=1 active consumer: **31**
 - Canonical datasets with zero active consumers: **1**
-- Canonical dataset adoption coverage: **96%**
+- Canonical dataset adoption coverage: **97%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -85,9 +81,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **26**
-- Added since baseline: **24**
-- Added with active consumers: **23**
+- Current canonical datasets: **32**
+- Added since baseline: **30**
+- Added with active consumers: **29**
 - Added with exemptions: **1**
 - Uncovered canonical datasets: **0**
 
@@ -104,8 +100,14 @@ Datasets added since baseline:
 - `eurostat-government-ppp-off-balance-2026-12-01`
 - `eurostat-government-spending-gdp-2026-11-28`
 - `eurostat-material-use`
+- `eurostat-portugal-government-finance-2026-12-01`
+- `eurostat-regional-employment-pt-2026-12-01`
 - `eurostat-services-energy-time`
 - `eurostat-services-relative-prices`
+- `eurostat-urban-audit-cities-fuas-2026-12-01`
+- `ine-portugal-centre-users-homes-2026-12-01`
+- `ine-portugal-metro-ridership-2026-12-01`
+- `ine-portugal-municipal-infrastructure-2026-12-01`
 - `ine-portugal-municipal-population-2023`
 - `ine-portugal-new-lease-rents`
 - `oecd-share-prices-bond-yields-cpi`
