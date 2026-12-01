@@ -150,6 +150,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "structural-break-ar1-benchmark-2026",
+      "license_name": "CC BY 4.0",
+      "metadata_path": "datasets/structural-break-ar1-benchmark-2026/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Structural-break benchmark: simulated AR(1) series with a known break (13 scenarios, 100 replications each)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "ucdp-ged-25-1",
       "license_name": "CC BY 4.0",
       "metadata_path": "datasets/ucdp-ged-25-1/metadata.yaml",
@@ -804,8 +813,8 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 17,
-    "canonical_dataset_count": 17,
+    "canonical_byte_archive_eligible_count": 18,
+    "canonical_dataset_count": 18,
     "canonical_metadata_only_count": 0,
     "external_metadata_only_count": 99,
     "external_source_count": 99,

@@ -326,6 +326,21 @@
       "title": "Shi et al. 2026: sugar-sweetened beverages and ADHD-related outcomes"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "structural-break-ar1-benchmark-2026",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "structural-break-ar1-benchmark-2026",
+      "replacement_chain": [
+        "structural-break-ar1-benchmark-2026"
+      ],
+      "status": "active",
+      "title": "Structural-break benchmark: simulated AR(1) series with a known break (13 scenarios, 100 replications each)"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -390,8 +405,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 16,
-    "active_count": 17,
-    "canonical_dataset_count": 17,
+    "active_count": 18,
+    "canonical_dataset_count": 18,
     "current_consumer_relationship_count": 16,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
