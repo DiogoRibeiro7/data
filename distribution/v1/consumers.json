@@ -85,6 +85,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "971b1d14e6964c938f1675f3d76b3610333fa211",
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "eurostat-europe-quality-of-life-2026-12-01",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/tree/971b1d14e6964c938f1675f3d76b3610333fa211/portugal-quality-of-life",
+      "path": "datasets/eurostat-europe-quality-of-life-2026-12-01/raw/prc_ppp_ind.json",
+      "registry_commit": "86e052ae2508f6a3616581356bdf08b00be2ef5e",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "2c8d5bfd51a78f4e88f44e9b681ceaf7de88afb78c72cc141c3d25dda5f3e771",
+      "status": "active"
+    },
+    {
       "consumer_commit": "382b5589d17f81c71eef16dfaf5e8dbb8eaaa980",
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",

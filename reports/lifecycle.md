@@ -3,13 +3,13 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **18**
-- Active: **18**
+- Canonical datasets: **19**
+- Active: **19**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **17**
-- Current consumer relationships: **17**
+- Active consumer relationships: **18**
+- Current consumer relationships: **18**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -25,6 +25,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `census-acs-housing-costs-msa` | active | -- | census-acs-housing-costs-msa | 1 | 0 |
 | `european-football-club-control-2026-27` | active | -- | european-football-club-control-2026-27 | 1 | 0 |
 | `eurostat-eu-convergence-education` | active | -- | eurostat-eu-convergence-education | 1 | 0 |
+| `eurostat-europe-quality-of-life-2026-12-01` | active | -- | eurostat-europe-quality-of-life-2026-12-01 | 1 | 0 |
 | `eurostat-food-vat-incidence` | active | -- | eurostat-food-vat-incidence | 1 | 0 |
 | `eurostat-government-spending-gdp-2026-11-28` | active | -- | eurostat-government-spending-gdp-2026-11-28 | 1 | 0 |
 | `eurostat-material-use` | active | -- | eurostat-material-use | 1 | 0 |
@@ -55,6 +56,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `census-acs-housing-costs-msa` | current | `census-acs-housing-costs-msa` | -- |
 | `medium-blog` | `european-football-club-control-2026-27` | current | `european-football-club-control-2026-27` | -- |
 | `medium-blog` | `eurostat-eu-convergence-education` | current | `eurostat-eu-convergence-education` | -- |
+| `medium-blog` | `eurostat-europe-quality-of-life-2026-12-01` | current | `eurostat-europe-quality-of-life-2026-12-01` | -- |
 | `medium-blog` | `eurostat-food-vat-incidence` | current | `eurostat-food-vat-incidence` | -- |
 | `medium-blog` | `eurostat-government-spending-gdp-2026-11-28` | current | `eurostat-government-spending-gdp-2026-11-28` | -- |
 | `medium-blog` | `eurostat-material-use` | current | `eurostat-material-use` | -- |

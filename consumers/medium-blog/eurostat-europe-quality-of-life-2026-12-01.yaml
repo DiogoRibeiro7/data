@@ -1,0 +1,25 @@
+schema_version: 1
+status: active
+
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+
+dataset_id: eurostat-europe-quality-of-life-2026-12-01
+
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: "86e052ae2508f6a3616581356bdf08b00be2ef5e"
+
+path: datasets/eurostat-europe-quality-of-life-2026-12-01/raw/prc_ppp_ind.json
+sha256: "2c8d5bfd51a78f4e88f44e9b681ceaf7de88afb78c72cc141c3d25dda5f3e771"
+
+consumer_commit: "971b1d14e6964c938f1675f3d76b3610333fa211"
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/tree/971b1d14e6964c938f1675f3d76b3610333fa211/portugal-quality-of-life
+
+notes: >
+  Folder portugal-quality-of-life reads all thirteen raw files of the dataset,
+  not only the one named here. Medium-Blog records the registry commit, URL,
+  size and SHA-256 of each file in
+  data_sources/eurostat-europe-quality-of-life-2026-12-01.json;
+  portugal-quality-of-life/fetch.py downloads them at every run and stops if
+  any byte differs.
