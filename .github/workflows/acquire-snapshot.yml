@@ -67,7 +67,8 @@ jobs:
               done_any=true
             else
               rm -rf "datasets/$id"
-              git checkout -- .gitattributes
+              grep -vxF "datasets/$id/raw/** -text" .gitattributes > .gitattributes.tmp || true
+              mv .gitattributes.tmp .gitattributes
               failed="$failed $request"
               echo "::error::$request failed"
             fi
