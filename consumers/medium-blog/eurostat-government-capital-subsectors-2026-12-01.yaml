@@ -1,0 +1,14 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: eurostat-government-capital-subsectors-2026-12-01
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 9170420dc59d96418eab753726589bf7b2cdd5a7
+path: datasets/eurostat-government-capital-subsectors-2026-12-01/raw/capital.json
+sha256: 4136363e4cbbfb68ca4ddc77804fbfe838fc4d99f43285b84f07ae63a21c0a08
+consumer_commit: 5b6e5bfc00aeac8f852ae39bdf18cb5be6a16f26
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/5b6e5bfc00aeac8f852ae39bdf18cb5be6a16f26/data_sources/eurostat-government-capital-subsectors-2026-12-01.json
+notes: Consumer folder golden-rule-fixed-baseline verifies every file of the dataset by path, size and SHA-256
+  (fetch.py) and rebuilds its panel on each run; reference output golden-rule-fixed-baseline/output.txt.
