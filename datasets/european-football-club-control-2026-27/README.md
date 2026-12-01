@@ -8,7 +8,7 @@ Author compilation, state as of 1 December 2026. [CC BY 4.0](https://creativecom
 
 | File | Rows | Columns | SHA-256 |
 | --- | ---: | ---: | --- |
-| `raw/clubs.csv` | 114 | 16 | `6e30c12af3731343573531d73c9508b5650f542ff2561efe8212bcf3ab515791` |
+| `raw/clubs.csv` | 114 | 16 | `f9142d4c984ef62900df988f3f29166110e77d91b96fc8540bfc6b8125acdfa0` |
 
 ## Columns
 
