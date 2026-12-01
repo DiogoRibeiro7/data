@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "status": "external-reference",
+  "id": "ches-europe-trend-1999-2024",
+  "title": "Chapel Hill Expert Survey Europe trend file, 1999–2024 (CSV V2)",
+  "publisher": "CHES-Europe survey team",
+  "source_url": "https://www.chesdata.eu/ches-europe/",
+  "doi": "10.1016/j.electstud.2025.102981",
+  "redistribution": "unresolved",
+  "storage": "authoritative-upstream",
+  "source_path": "1999-2024_CHES_dataset_meansV2.csv",
+  "usage": {
+    "storage": "consumer-downloads-and-verifies",
+    "redistribution": "unresolved",
+    "attribution_required": true,
+    "note": "Official seven-wave release. The source page specifies a citation; dataset-specific permission to mirror the CSV was not established. The DOI identifies the accompanying paper."
+  },
+  "consumers": [
+    "medium-blog/llm-spending-centre"
+  ],
+  "resolution": {
+    "review_status": "actionable",
+    "last_reviewed": "2026-12-01",
+    "blocker_category": "redistribution-rights",
+    "blocker_summary": "The official download and required citation were confirmed, but explicit redistribution terms for the specific trend CSV were not established.",
+    "evidence": [
+      "https://www.chesdata.eu/ches-europe/",
+      "https://github.com/chesdata/chesdata.github.io/releases/download/ches-trend/1999-2024_CHES_dataset_meansV2.csv",
+      "https://github.com/DiogoRibeiro7/Medium-Blog/actions/runs/46742608577"
+    ],
+    "next_action": "Confirm dataset-specific reuse and republication terms with the publisher before any canonical promotion.",
+    "terminal": false
+  },
+  "medium_blog": {
+    "folder": "llm-spending-centre",
+    "consumer_commit": "aacc507e33a525e338f3fd046b52f33db29c5888",
+    "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/aacc507e33a525e338f3fd046b52f33db29c5888/llm-spending-centre/historical_reference.py",
+    "validation_run": "https://github.com/DiogoRibeiro7/Medium-Blog/actions/runs/46742608577",
+    "retrieved": "2026-12-01",
+    "files": [
+      {
+        "path": "1999-2024_CHES_dataset_meansV2.csv",
+        "url": "https://github.com/chesdata/chesdata.github.io/releases/download/ches-trend/1999-2024_CHES_dataset_meansV2.csv",
+        "bytes": 634466,
+        "sha256": "254384ab9f542bbaa62ec7e0dc36f2d0cc0471629c2c9587d0ecaed34914a033"
+      }
+    ]
+  }
+}

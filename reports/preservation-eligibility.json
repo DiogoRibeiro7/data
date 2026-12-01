@@ -60,12 +60,30 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "ecb-distributional-wealth-accounts-2026-12-01",
+      "license_name": "ECB statistics reuse policy (attribution required)",
+      "metadata_path": "datasets/ecb-distributional-wealth-accounts-2026-12-01/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "ECB Distributional Wealth Accounts: household net wealth, assets and liabilities by wealth group, euro area and countries, 2009-Q1 to 2026-Q2"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "european-football-club-control-2026-27",
       "license_name": "CC BY 4.0",
       "metadata_path": "datasets/european-football-club-control-2026-27/metadata.yaml",
       "reason": "canonical metadata explicitly permits redistribution",
       "redistribution": "allowed",
       "title": "Who controls Europe's first-division football clubs, 2026/27: big five leagues and Liga Portugal"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "eurostat-debt-adjustment-incidence-2026-12-01",
+      "license_name": "Eurostat statistical data reuse policy (attribution required)",
+      "metadata_path": "datasets/eurostat-debt-adjustment-incidence-2026-12-01/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Eurostat: who bore the adjustment after 2008 - income by decile, anchored poverty, deprivation, unemployment by age, education and duration, emigration, HICP"
     },
     {
       "byte_archive_eligibility": "eligible",
@@ -120,6 +138,24 @@
       "reason": "canonical metadata explicitly permits redistribution",
       "redistribution": "allowed",
       "title": "Eurostat: government expenditure, value added and GDP, EU27, 1995–2025"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "eurostat-government-subsector-accounts-2026-12-01",
+      "license_name": "Eurostat statistical data reuse policy (attribution required)",
+      "metadata_path": "datasets/eurostat-government-subsector-accounts-2026-12-01/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Eurostat: government accounts by subsector (central, state, local, social security funds), EU27, 1995–2025"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "eurostat-income-consumption-wealth-2026-12-01",
+      "license_name": "Eurostat statistical data reuse policy (attribution required)",
+      "metadata_path": "datasets/eurostat-income-consumption-wealth-2026-12-01/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Eurostat: joint distribution of income, consumption and wealth (propensity to consume and resource shares by quantile), 2010, 2015, 2020"
     },
     {
       "byte_archive_eligibility": "eligible",
@@ -219,6 +255,15 @@
       "reason": "canonical metadata explicitly permits redistribution",
       "redistribution": "allowed",
       "title": "INE Portugal: median new-lease rents, 2025"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "oecd-household-distribution-sector-debt-2026-12-01",
+      "license_name": "Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024)",
+      "metadata_path": "datasets/oecd-household-distribution-sector-debt-2026-12-01/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "OECD: debt and net lending by sector, distributional household accounts by income quintile, and wealth distribution, euro area members and the United States"
     },
     {
       "byte_archive_eligibility": "eligible",
@@ -383,6 +428,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "ches-europe-trend-1999-2024",
+      "metadata_path": "external/ches-europe-trend-1999-2024/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "criteo-uplift-prediction-benchmark",
       "metadata_path": "external/criteo-uplift-prediction-benchmark/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -515,6 +566,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "globalopinionqa-2023",
+      "metadata_path": "external/globalopinionqa-2023/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "gpp-sima-orange-wholesale-quotations",
       "metadata_path": "external/gpp-sima-orange-wholesale-quotations/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -631,6 +688,12 @@
       "byte_archive_eligibility": "metadata-only",
       "id": "maize-bipolaris-disease-progress",
       "metadata_path": "external/maize-bipolaris-disease-progress/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "manifesto-project-2026a",
+      "metadata_path": "external/manifesto-project-2026a/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -809,6 +872,18 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "rozado-llm-political-preferences-2024-v2",
+      "metadata_path": "external/rozado-llm-political-preferences-2024-v2/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "ryan-held-yang-globalopinionqa-2024",
+      "metadata_path": "external/ryan-held-yang-globalopinionqa-2024/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "sef-rifa-foreign-residents-2017-2022",
       "metadata_path": "external/sef-rifa-foreign-residents-2017-2022/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -939,11 +1014,11 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 32,
-    "canonical_dataset_count": 32,
+    "canonical_byte_archive_eligible_count": 37,
+    "canonical_dataset_count": 37,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 99,
-    "external_source_count": 99,
+    "external_metadata_only_count": 104,
+    "external_source_count": 104,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

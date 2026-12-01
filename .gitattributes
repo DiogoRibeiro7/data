@@ -19,6 +19,8 @@ legacy/**/raw/** -text
 datasets/ons-gross-median-weekly-pay/raw/** -text
 datasets/ine-portugal-new-lease-rents/raw/** -text
 datasets/oecd-share-prices-bond-yields-cpi/raw/** -text
+datasets/ecb-distributional-wealth-accounts-2026-12-01/raw/** -text
+datasets/oecd-household-distribution-sector-debt-2026-12-01/raw/** -text
 
 # Common binary data/archive formats.
 *.xlsx -text

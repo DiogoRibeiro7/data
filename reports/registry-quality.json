@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 32,
-    "dataset_count": 32,
-    "file_count": 239,
-    "verified_checksum_files": 239
+    "complete_license_datasets": 37,
+    "dataset_count": 37,
+    "file_count": 263,
+    "verified_checksum_files": 263
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -13,13 +13,17 @@
       "bls-cpi-rent-us-metros",
       "census-acs-housing-costs-msa",
       "ec-ameco-autumn-2026-2026-11-27",
+      "ecb-distributional-wealth-accounts-2026-12-01",
       "european-football-club-control-2026-27",
+      "eurostat-debt-adjustment-incidence-2026-12-01",
       "eurostat-eu-convergence-education",
       "eurostat-europe-quality-of-life-2026-12-01",
       "eurostat-food-vat-incidence",
       "eurostat-government-capital-subsectors-2026-12-01",
       "eurostat-government-ppp-off-balance-2026-12-01",
       "eurostat-government-spending-gdp-2026-11-28",
+      "eurostat-government-subsector-accounts-2026-12-01",
+      "eurostat-income-consumption-wealth-2026-12-01",
       "eurostat-material-use",
       "eurostat-portugal-government-finance-2026-12-01",
       "eurostat-regional-employment-pt-2026-12-01",
@@ -30,6 +34,7 @@
       "ine-portugal-metro-ridership-2026-12-01",
       "ine-portugal-municipal-infrastructure-2026-12-01",
       "ine-portugal-municipal-population-2023",
+      "oecd-household-distribution-sector-debt-2026-12-01",
       "oecd-share-prices-bond-yields-cpi",
       "ons-gross-median-weekly-pay",
       "portal-base-contracts-extract-2026-11-29",
@@ -42,18 +47,22 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 32,
+    "current_dataset_count": 37,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "census-acs-housing-costs-msa",
       "ec-ameco-autumn-2026-2026-11-27",
+      "ecb-distributional-wealth-accounts-2026-12-01",
       "european-football-club-control-2026-27",
+      "eurostat-debt-adjustment-incidence-2026-12-01",
       "eurostat-eu-convergence-education",
       "eurostat-europe-quality-of-life-2026-12-01",
       "eurostat-food-vat-incidence",
       "eurostat-government-capital-subsectors-2026-12-01",
       "eurostat-government-ppp-off-balance-2026-12-01",
       "eurostat-government-spending-gdp-2026-11-28",
+      "eurostat-government-subsector-accounts-2026-12-01",
+      "eurostat-income-consumption-wealth-2026-12-01",
       "eurostat-material-use",
       "eurostat-portugal-government-finance-2026-12-01",
       "eurostat-regional-employment-pt-2026-12-01",
@@ -65,6 +74,7 @@
       "ine-portugal-municipal-infrastructure-2026-12-01",
       "ine-portugal-municipal-population-2023",
       "ine-portugal-new-lease-rents",
+      "oecd-household-distribution-sector-debt-2026-12-01",
       "oecd-share-prices-bond-yields-cpi",
       "ons-gross-median-weekly-pay",
       "portal-base-contracts-extract-2026-11-29",
@@ -90,29 +100,35 @@
     "active_consumer_repositories": [
       "DiogoRibeiro7/Medium-Blog",
       "DiogoRibeiro7/city-wage-cost-global",
+      "DiogoRibeiro7/data-platform-lab",
       "DiogoRibeiro7/displacement-risk-lab-dynamodb"
     ],
-    "active_consumer_repository_count": 3,
+    "active_consumer_repository_count": 4,
     "active_consumers": [
       "city-wage-cost-global",
+      "data-platform-lab",
       "displacement-risk-lab-dynamodb",
       "medium-blog"
     ],
-    "active_relationship_count": 31,
-    "canonical_dataset_adoption_coverage": 0.96875,
-    "canonical_datasets_with_consumers": 31,
+    "active_relationship_count": 40,
+    "canonical_dataset_adoption_coverage": 0.972972972972973,
+    "canonical_datasets_with_consumers": 36,
     "canonical_datasets_without_consumers": 1,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "census-acs-housing-costs-msa",
       "ec-ameco-autumn-2026-2026-11-27",
+      "ecb-distributional-wealth-accounts-2026-12-01",
       "european-football-club-control-2026-27",
+      "eurostat-debt-adjustment-incidence-2026-12-01",
       "eurostat-eu-convergence-education",
       "eurostat-europe-quality-of-life-2026-12-01",
       "eurostat-food-vat-incidence",
       "eurostat-government-capital-subsectors-2026-12-01",
       "eurostat-government-ppp-off-balance-2026-12-01",
       "eurostat-government-spending-gdp-2026-11-28",
+      "eurostat-government-subsector-accounts-2026-12-01",
+      "eurostat-income-consumption-wealth-2026-12-01",
       "eurostat-material-use",
       "eurostat-portugal-government-finance-2026-12-01",
       "eurostat-regional-employment-pt-2026-12-01",
@@ -123,6 +139,7 @@
       "ine-portugal-metro-ridership-2026-12-01",
       "ine-portugal-municipal-infrastructure-2026-12-01",
       "ine-portugal-municipal-population-2023",
+      "oecd-household-distribution-sector-debt-2026-12-01",
       "oecd-share-prices-bond-yields-cpi",
       "online-retail-ii",
       "ons-gross-median-weekly-pay",
@@ -149,20 +166,20 @@
     "migration_planned_count": 0,
     "migration_required_count": 0,
     "migration_retained_count": 0,
-    "pinned_contract_count": 31,
+    "pinned_contract_count": 40,
     "pinned_contract_coverage": 1.0,
     "uncovered_datasets_without_consumers": []
   },
   "external": {
-    "pinned_immutable_identity_sources": 15,
+    "pinned_immutable_identity_sources": 16,
     "redistribution": {
-      "resolved": 48,
-      "unresolved": 51
+      "resolved": 50,
+      "unresolved": 54
     },
-    "source_count": 99,
+    "source_count": 104,
     "source_usage": {
-      "consumer_count": 36,
-      "consumer_references": 95,
+      "consumer_count": 37,
+      "consumer_references": 98,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -179,6 +196,7 @@
         "medium-blog/europe-pay-ratchet",
         "medium-blog/growth-finite-world",
         "medium-blog/letter-loops",
+        "medium-blog/llm-spending-centre",
         "medium-blog/long-horizon-stock-risk",
         "medium-blog/model-swap-tails",
         "medium-blog/oecd-health-austerity",
@@ -214,22 +232,22 @@
   "provenance_debt": {
     "by_blocker_category": {
       "authoritative-source-identity": 2,
-      "dataset-vs-repository-licence-scope": 3,
+      "dataset-vs-repository-licence-scope": 4,
       "exact-snapshot-identity": 5,
       "historical-export-route": 1,
-      "redistribution-rights": 38
+      "redistribution-rights": 40
     },
     "external": {
-      "actionable": 19,
+      "actionable": 22,
       "terminal": 28
     },
     "legacy": {
       "actionable": 0,
       "terminal": 2
     },
-    "oldest_age_days": 56,
+    "oldest_age_days": 57,
     "oldest_review_date": "2026-10-05",
-    "total_count": 54
+    "total_count": 57
   },
   "schema_version": 1,
   "snapshots": {

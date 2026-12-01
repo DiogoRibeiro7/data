@@ -1,0 +1,14 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: eurostat-government-subsector-accounts-2026-12-01
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: f45d692fcd3fbc89c2c05c69300a2a3d2e857eac
+path: datasets/eurostat-government-subsector-accounts-2026-12-01/raw/annual_mio_eur.json
+sha256: f3d80839f71143976a7e7d444aa6f2921f29948e7c2b801e23f2954c21eb3ba8
+consumer_commit: b53067abe5b6789eb9605ae42f4a3470c8f9b579
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/b53067abe5b6789eb9605ae42f4a3470c8f9b579/data_sources/eurostat-government-subsector-accounts-2026-12-01.json
+notes: Consumer folder social-security-surplus verifies every file of the dataset by path, size and SHA-256
+  (fetch.py) and rebuilds its tables on each run; reference output social-security-surplus/output.txt.

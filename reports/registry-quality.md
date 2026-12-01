@@ -5,21 +5,21 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **32**
-- Canonical files: **239**
-- Files with verified SHA-256: **239**
-- Canonical datasets with complete licence metadata: **32**
+- Canonical datasets: **37**
+- Canonical files: **263**
+- Files with verified SHA-256: **263**
+- Canonical datasets with complete licence metadata: **37**
 
 ## External sources
 
-- External source records: **99**
-- Redistribution resolved / unresolved: **48 / 51**
-- Sources pinned to an immutable Git commit: **15**
+- External source records: **104**
+- Redistribution resolved / unresolved: **50 / 54**
+- Sources pinned to an immutable Git commit: **16**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **36**
-- Source usage references: **95**
+- Referenced consumer repositories: **37**
+- Source usage references: **98**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -36,6 +36,7 @@ External source usage annotations:
 - `medium-blog/europe-pay-ratchet`
 - `medium-blog/growth-finite-world`
 - `medium-blog/letter-loops`
+- `medium-blog/llm-spending-centre`
 - `medium-blog/long-horizon-stock-risk`
 - `medium-blog/model-swap-tails`
 - `medium-blog/oecd-health-austerity`
@@ -60,12 +61,12 @@ External source usage annotations:
 
 ## Canonical consumer adoption
 
-- Active consumer repositories: **3**
-- Active canonical relationships: **31**
+- Active consumer repositories: **4**
+- Active canonical relationships: **40**
 - Deprecated relationships: **0**
-- Pinned contracts: **31 / 31**
+- Pinned contracts: **40 / 40**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **31**
+- Canonical datasets with >=1 active consumer: **36**
 - Canonical datasets with zero active consumers: **1**
 - Canonical dataset adoption coverage: **97%**
 - Lifecycle migration coverage: **100%** (0 / 0)
@@ -74,6 +75,7 @@ External source usage annotations:
 Active consumers:
 
 - `city-wage-cost-global`
+- `data-platform-lab`
 - `displacement-risk-lab-dynamodb`
 - `medium-blog`
 
@@ -81,9 +83,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **32**
-- Added since baseline: **30**
-- Added with active consumers: **29**
+- Current canonical datasets: **37**
+- Added since baseline: **35**
+- Added with active consumers: **34**
 - Added with exemptions: **1**
 - Uncovered canonical datasets: **0**
 
@@ -92,13 +94,17 @@ Datasets added since baseline:
 - `bls-cpi-rent-us-metros`
 - `census-acs-housing-costs-msa`
 - `ec-ameco-autumn-2026-2026-11-27`
+- `ecb-distributional-wealth-accounts-2026-12-01`
 - `european-football-club-control-2026-27`
+- `eurostat-debt-adjustment-incidence-2026-12-01`
 - `eurostat-eu-convergence-education`
 - `eurostat-europe-quality-of-life-2026-12-01`
 - `eurostat-food-vat-incidence`
 - `eurostat-government-capital-subsectors-2026-12-01`
 - `eurostat-government-ppp-off-balance-2026-12-01`
 - `eurostat-government-spending-gdp-2026-11-28`
+- `eurostat-government-subsector-accounts-2026-12-01`
+- `eurostat-income-consumption-wealth-2026-12-01`
 - `eurostat-material-use`
 - `eurostat-portugal-government-finance-2026-12-01`
 - `eurostat-regional-employment-pt-2026-12-01`
@@ -110,6 +116,7 @@ Datasets added since baseline:
 - `ine-portugal-municipal-infrastructure-2026-12-01`
 - `ine-portugal-municipal-population-2023`
 - `ine-portugal-new-lease-rents`
+- `oecd-household-distribution-sector-debt-2026-12-01`
 - `oecd-share-prices-bond-yields-cpi`
 - `ons-gross-median-weekly-pay`
 - `portal-base-contracts-extract-2026-11-29`
@@ -131,19 +138,19 @@ Adoption exemptions:
 
 ## Provenance and licensing debt
 
-- Total debt items: **54**
-- External actionable / terminal: **19 / 28**
+- Total debt items: **57**
+- External actionable / terminal: **22 / 28**
 - Legacy actionable / terminal: **0 / 2**
 - Oldest review date: **2026-10-05**
-- Oldest deterministic debt age (days): **56**
+- Oldest deterministic debt age (days): **57**
 
 Debt by blocker category:
 
 - `authoritative-source-identity`: **2**
-- `dataset-vs-repository-licence-scope`: **3**
+- `dataset-vs-repository-licence-scope`: **4**
 - `exact-snapshot-identity`: **5**
 - `historical-export-route`: **1**
-- `redistribution-rights`: **38**
+- `redistribution-rights`: **40**
 
 ## Generated catalog freshness
 

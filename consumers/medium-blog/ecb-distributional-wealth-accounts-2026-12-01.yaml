@@ -1,0 +1,14 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: ecb-distributional-wealth-accounts-2026-12-01
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 9ab77217ba0778ba82bbb1f2b50f490535a1b645
+path: datasets/ecb-distributional-wealth-accounts-2026-12-01/raw/dwa.csv
+sha256: 514b7d1394b763764fa5d77f0ff4efd9a4edd6c9e4e98f1378e9df1c3759e8a6
+consumer_commit: 2da20af5ffe63792ff08b91f713f221f74f7860f
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/2da20af5ffe63792ff08b91f713f221f74f7860f/data_sources/ecb-distributional-wealth-accounts-2026-12-01.json
+notes: Consumer folder wealth-debt-demand verifies every file of the dataset by path, size and SHA-256
+  (fetch.py) and rebuilds its tables on each run; reference output wealth-debt-demand/output.txt.
