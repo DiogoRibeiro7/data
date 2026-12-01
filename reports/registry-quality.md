@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **30**
-- Canonical files: **179**
-- Files with verified SHA-256: **179**
-- Canonical datasets with complete licence metadata: **30**
+- Canonical datasets: **31**
+- Canonical files: **189**
+- Files with verified SHA-256: **189**
+- Canonical datasets with complete licence metadata: **31**
 
 ## External sources
 
@@ -65,11 +65,11 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **3**
-- Active canonical relationships: **29**
+- Active canonical relationships: **30**
 - Deprecated relationships: **0**
-- Pinned contracts: **29 / 29**
+- Pinned contracts: **30 / 30**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **29**
+- Canonical datasets with >=1 active consumer: **30**
 - Canonical datasets with zero active consumers: **1**
 - Canonical dataset adoption coverage: **97%**
 - Lifecycle migration coverage: **100%** (0 / 0)
@@ -85,9 +85,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **30**
-- Added since baseline: **28**
-- Added with active consumers: **27**
+- Current canonical datasets: **31**
+- Added since baseline: **29**
+- Added with active consumers: **28**
 - Added with exemptions: **1**
 - Uncovered canonical datasets: **0**
 
@@ -98,6 +98,7 @@ Datasets added since baseline:
 - `ec-ameco-autumn-2026-2026-11-27`
 - `ecb-distributional-wealth-accounts-2026-12-01`
 - `european-football-club-control-2026-27`
+- `eurostat-debt-adjustment-incidence-2026-12-01`
 - `eurostat-eu-convergence-education`
 - `eurostat-europe-quality-of-life-2026-12-01`
 - `eurostat-food-vat-incidence`

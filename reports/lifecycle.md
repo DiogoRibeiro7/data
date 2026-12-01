@@ -3,13 +3,13 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **30**
-- Active: **30**
+- Canonical datasets: **31**
+- Active: **31**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **29**
-- Current consumer relationships: **29**
+- Active consumer relationships: **30**
+- Current consumer relationships: **30**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -26,6 +26,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `ec-ameco-autumn-2026-2026-11-27` | active | -- | ec-ameco-autumn-2026-2026-11-27 | 1 | 0 |
 | `ecb-distributional-wealth-accounts-2026-12-01` | active | -- | ecb-distributional-wealth-accounts-2026-12-01 | 1 | 0 |
 | `european-football-club-control-2026-27` | active | -- | european-football-club-control-2026-27 | 1 | 0 |
+| `eurostat-debt-adjustment-incidence-2026-12-01` | active | -- | eurostat-debt-adjustment-incidence-2026-12-01 | 1 | 0 |
 | `eurostat-eu-convergence-education` | active | -- | eurostat-eu-convergence-education | 1 | 0 |
 | `eurostat-europe-quality-of-life-2026-12-01` | active | -- | eurostat-europe-quality-of-life-2026-12-01 | 1 | 0 |
 | `eurostat-food-vat-incidence` | active | -- | eurostat-food-vat-incidence | 1 | 0 |
@@ -68,6 +69,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `ec-ameco-autumn-2026-2026-11-27` | current | `ec-ameco-autumn-2026-2026-11-27` | -- |
 | `medium-blog` | `ecb-distributional-wealth-accounts-2026-12-01` | current | `ecb-distributional-wealth-accounts-2026-12-01` | -- |
 | `medium-blog` | `european-football-club-control-2026-27` | current | `european-football-club-control-2026-27` | -- |
+| `medium-blog` | `eurostat-debt-adjustment-incidence-2026-12-01` | current | `eurostat-debt-adjustment-incidence-2026-12-01` | -- |
 | `medium-blog` | `eurostat-eu-convergence-education` | current | `eurostat-eu-convergence-education` | -- |
 | `medium-blog` | `eurostat-europe-quality-of-life-2026-12-01` | current | `eurostat-europe-quality-of-life-2026-12-01` | -- |
 | `medium-blog` | `eurostat-food-vat-incidence` | current | `eurostat-food-vat-incidence` | -- |

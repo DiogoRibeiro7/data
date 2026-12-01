@@ -1,0 +1,97 @@
+{
+  "files": [
+    {
+      "bytes": 1862689,
+      "dataset": "ilc_di01",
+      "non_null_observations": 129150,
+      "path": "ilc_di01.json",
+      "retrieved_utc": "2026-12-01T20:21:04.256131+00:00",
+      "sha256": "667734ac7b4484ed8a97b70c2054fa0e7b2c0222a2e2a7abadd403872562c1c1",
+      "source_updated": "2026-10-23T23:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_di01?lang=EN&sinceTimePeriod=2003"
+    },
+    {
+      "bytes": 68192,
+      "dataset": "ilc_di03",
+      "non_null_observations": 4634,
+      "path": "ilc_di03.json",
+      "retrieved_utc": "2026-12-01T20:21:04.886303+00:00",
+      "sha256": "551f3de167e36c43f7b00ffb54898b203d709fb1962343dccbbaa30c9e097e34",
+      "source_updated": "2026-10-20T11:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_di03?lang=EN&age=TOTAL&sex=T&sinceTimePeriod=2003"
+    },
+    {
+      "bytes": 13960,
+      "dataset": "ilc_di12",
+      "non_null_observations": 790,
+      "path": "ilc_di12.json",
+      "retrieved_utc": "2026-12-01T20:21:05.396120+00:00",
+      "sha256": "979c65cd95dd191f73a26d9c9cfe1bf455f5b8da2496291fc695239bc92ec123",
+      "source_updated": "2026-11-12T23:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_di12?lang=EN&age=TOTAL&sinceTimePeriod=2003"
+    },
+    {
+      "bytes": 34479,
+      "dataset": "ilc_li22b",
+      "non_null_observations": 2372,
+      "path": "ilc_li22b.json",
+      "retrieved_utc": "2026-12-01T20:21:05.809401+00:00",
+      "sha256": "57e01640e54b46ae9e9454744583145065a1c1edbbe470f985351551965e2f49",
+      "source_updated": "2026-10-05T23:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_li22b?lang=EN&sex=T"
+    },
+    {
+      "bytes": 36182,
+      "dataset": "ilc_mddd11",
+      "non_null_observations": 2612,
+      "path": "ilc_mddd11.json",
+      "retrieved_utc": "2026-12-01T20:21:06.318446+00:00",
+      "sha256": "cd8f8369346bba86557b19ec20838569f7996c83e23761f070588c4667fc1fdc",
+      "source_updated": "2025-10-28T23:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mddd11?lang=EN&unit=PC&age=TOTAL&age=Y_LT18&age=Y18-64&age=Y_GE65&sex=T&sinceTimePeriod=2003"
+    },
+    {
+      "bytes": 275003,
+      "dataset": "lfsa_urgaed",
+      "non_null_observations": 16741,
+      "path": "lfsa_urgaed.json",
+      "retrieved_utc": "2026-12-01T20:21:07.085158+00:00",
+      "sha256": "65fb00701818c3385b02c5ca898d1007744aed45eef621229134540120bfe2f3",
+      "source_updated": "2026-10-30T23:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_urgaed?lang=EN&sex=T&age=Y15-24&age=Y25-64&age=Y15-74&age=Y20-64&sinceTimePeriod=2000"
+    },
+    {
+      "bytes": 131174,
+      "dataset": "lfsa_ugad",
+      "non_null_observations": 8246,
+      "path": "lfsa_ugad.json",
+      "retrieved_utc": "2026-12-01T20:21:08.408063+00:00",
+      "sha256": "74ede0c3166a8c0ef1cf718236e2055dda0cc3620a65cce64ae4f24763c68320",
+      "source_updated": "2026-10-30T23:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_ugad?lang=EN&sex=T&age=Y15-74&sinceTimePeriod=2000"
+    },
+    {
+      "bytes": 56892,
+      "dataset": "migr_emi1ctz",
+      "non_null_observations": 3922,
+      "path": "migr_emi1ctz.json",
+      "retrieved_utc": "2026-12-01T20:21:08.806987+00:00",
+      "sha256": "2d1509e77dbcf1507ba48f446a9fcbc158b8e3dee5c47be03a6e103ab081b9a9",
+      "source_updated": "2026-11-28T23:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_emi1ctz?lang=EN&citizen=NAT&citizen=TOTAL&age=TOTAL&age=Y20-24&age=Y25-29&age=Y30-34&agedef=COMPLET&sex=T&unit=NR&sinceTimePeriod=2000"
+    },
+    {
+      "bytes": 37794,
+      "dataset": "prc_hicp_aind",
+      "non_null_observations": 2436,
+      "path": "prc_hicp_aind.json",
+      "retrieved_utc": "2026-12-01T20:21:09.209606+00:00",
+      "sha256": "bdb9ceab6bff24d7dd4d8095926228d2d1f3d633804497cd6e99a631df3aed98",
+      "source_updated": "2026-02-06T23:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_aind?lang=EN&coicop=CP00&unit=INX_A_AVG&unit=RCH_A_AVG&sinceTimePeriod=1996"
+    }
+  ],
+  "reuse_policy": "https://ec.europa.eu/eurostat/help/copyright-notice",
+  "source": "Eurostat",
+  "status": "candidate-not-canonical"
+}
