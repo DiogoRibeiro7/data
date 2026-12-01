@@ -61,15 +61,15 @@
       "status": "active"
     },
     {
-      "consumer_commit": "ad2c270ba49ca4846746f7986752095e9dc12624",
+      "consumer_commit": "7ff4d3debb976d8456af784c9ae5643efa0b59f3",
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "european-football-club-control-2026-27",
-      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/ad2c270ba49ca4846746f7986752095e9dc12624/data_sources/european-football-club-control-2026-27.json",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/7ff4d3debb976d8456af784c9ae5643efa0b59f3/data_sources/european-football-club-control-2026-27.json",
       "path": "datasets/european-football-club-control-2026-27/raw/clubs.csv",
-      "registry_commit": "3f92131311dbcb31dfdd997acc48857e6b162af9",
+      "registry_commit": "778a9b1c7c4c95d866df5b30641952d582011830",
       "registry_repository": "DiogoRibeiro7/data",
-      "sha256": "6e30c12af3731343573531d73c9508b5650f542ff2561efe8212bcf3ab515791",
+      "sha256": "f9142d4c984ef62900df988f3f29166110e77d91b96fc8540bfc6b8125acdfa0",
       "status": "active"
     },
     {
