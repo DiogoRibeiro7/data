@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **48**
-- Canonical byte-archive eligible: **48**
+- Canonical datasets: **50**
+- Canonical byte-archive eligible: **50**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **109**
 - Legacy packages (metadata-only): **2**
@@ -36,6 +36,7 @@ the recorded upstream licence/terms.
 | `eurostat-government-subsector-accounts-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-income-consumption-wealth-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-material-use` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
+| `eurostat-portugal-births-age-groups-2026-12-02` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-portugal-government-finance-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-regional-employment-pt-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-rrf-government-flows-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
@@ -57,6 +58,7 @@ the recorded upstream licence/terms.
 | `online-retail-ii` | eligible | allowed | CC BY 4.0 |
 | `ons-gross-median-weekly-pay` | eligible | allowed | Open Government Licence v3.0 |
 | `portal-base-contracts-extract-2026-11-29` | eligible | allowed | Public domain (dados.gov.pt licence "Outra (Domínio Público)", other-pd) |
+| `portugal-electronic-music-1990s-2026-12-02` | eligible | allowed | CC BY 4.0 |
 | `shi-2026-ssb-adhd-study-estimates` | eligible | allowed | CC BY 4.0 (article and attributed table transcription) |
 | `sports-franchise-relocation-1950-2025` | eligible | allowed | CC BY 4.0 |
 | `structural-break-ar1-benchmark-2026` | eligible | allowed | CC BY 4.0 |

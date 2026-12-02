@@ -204,6 +204,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "eurostat-portugal-births-age-groups-2026-12-02",
+      "license_name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+      "metadata_path": "datasets/eurostat-portugal-births-age-groups-2026-12-02/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Eurostat: live births and population by five-year age group, Portugal, 1960-2025"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "eurostat-portugal-government-finance-2026-12-01",
       "license_name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
       "metadata_path": "datasets/eurostat-portugal-government-finance-2026-12-01/metadata.yaml",
@@ -390,6 +399,15 @@
       "reason": "canonical metadata explicitly permits redistribution",
       "redistribution": "allowed",
       "title": "Portal BASE (IMPIC): Portuguese public contracts 2012–2026, pseudonymised extract of the 29 November 2026 files"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "portugal-electronic-music-1990s-2026-12-02",
+      "license_name": "CC BY 4.0",
+      "metadata_path": "datasets/portugal-electronic-music-1990s-2026-12-02/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Portuguese electronic dance music, 1982-2026: a dated timeline, reported figures and Kaos Records catalogue milestones"
     },
     {
       "byte_archive_eligibility": "eligible",
@@ -1143,8 +1161,8 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 48,
-    "canonical_dataset_count": 48,
+    "canonical_byte_archive_eligible_count": 50,
+    "canonical_dataset_count": 50,
     "canonical_metadata_only_count": 0,
     "external_metadata_only_count": 109,
     "external_source_count": 109,

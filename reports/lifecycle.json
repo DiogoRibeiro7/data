@@ -211,6 +211,14 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "eurostat-portugal-births-age-groups-2026-12-02",
+      "preferred_dataset_id": "eurostat-portugal-births-age-groups-2026-12-02",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "eurostat-portugal-government-finance-2026-12-01",
       "preferred_dataset_id": "eurostat-portugal-government-finance-2026-12-01",
       "rationale": null,
@@ -357,6 +365,14 @@
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "portal-base-contracts-extract-2026-11-29",
       "preferred_dataset_id": "portal-base-contracts-extract-2026-11-29",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "portugal-electronic-music-1990s-2026-12-02",
+      "preferred_dataset_id": "portugal-electronic-music-1990s-2026-12-02",
       "rationale": null,
       "status": "current"
     },
@@ -700,6 +716,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "eurostat-portugal-births-age-groups-2026-12-02",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-portugal-births-age-groups-2026-12-02",
+      "replacement_chain": [
+        "eurostat-portugal-births-age-groups-2026-12-02"
+      ],
+      "status": "active",
+      "title": "Eurostat: live births and population by five-year age group, Portugal, 1960-2025"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "eurostat-portugal-government-finance-2026-12-01",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -1015,6 +1046,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "portugal-electronic-music-1990s-2026-12-02",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "portugal-electronic-music-1990s-2026-12-02",
+      "replacement_chain": [
+        "portugal-electronic-music-1990s-2026-12-02"
+      ],
+      "status": "active",
+      "title": "Portuguese electronic dance music, 1982-2026: a dated timeline, reported figures and Kaos Records catalogue milestones"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "shi-2026-ssb-adhd-study-estimates",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -1134,10 +1180,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 51,
-    "active_count": 48,
-    "canonical_dataset_count": 48,
-    "current_consumer_relationship_count": 51,
+    "active_consumer_relationship_count": 53,
+    "active_count": 50,
+    "canonical_dataset_count": 50,
+    "current_consumer_relationship_count": 53,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,

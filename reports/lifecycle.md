@@ -3,13 +3,13 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **48**
-- Active: **48**
+- Canonical datasets: **50**
+- Active: **50**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **51**
-- Current consumer relationships: **51**
+- Active consumer relationships: **53**
+- Current consumer relationships: **53**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -40,6 +40,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-government-subsector-accounts-2026-12-01` | active | -- | eurostat-government-subsector-accounts-2026-12-01 | 1 | 0 |
 | `eurostat-income-consumption-wealth-2026-12-01` | active | -- | eurostat-income-consumption-wealth-2026-12-01 | 1 | 0 |
 | `eurostat-material-use` | active | -- | eurostat-material-use | 1 | 0 |
+| `eurostat-portugal-births-age-groups-2026-12-02` | active | -- | eurostat-portugal-births-age-groups-2026-12-02 | 1 | 0 |
 | `eurostat-portugal-government-finance-2026-12-01` | active | -- | eurostat-portugal-government-finance-2026-12-01 | 1 | 0 |
 | `eurostat-regional-employment-pt-2026-12-01` | active | -- | eurostat-regional-employment-pt-2026-12-01 | 1 | 0 |
 | `eurostat-rrf-government-flows-2026-12-01` | active | -- | eurostat-rrf-government-flows-2026-12-01 | 1 | 0 |
@@ -61,6 +62,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `online-retail-ii` | active | -- | online-retail-ii | 1 | 0 |
 | `ons-gross-median-weekly-pay` | active | -- | ons-gross-median-weekly-pay | 1 | 0 |
 | `portal-base-contracts-extract-2026-11-29` | active | -- | portal-base-contracts-extract-2026-11-29 | 1 | 0 |
+| `portugal-electronic-music-1990s-2026-12-02` | active | -- | portugal-electronic-music-1990s-2026-12-02 | 1 | 0 |
 | `shi-2026-ssb-adhd-study-estimates` | active | -- | shi-2026-ssb-adhd-study-estimates | 1 | 0 |
 | `sports-franchise-relocation-1950-2025` | active | -- | sports-franchise-relocation-1950-2025 | 1 | 0 |
 | `structural-break-ar1-benchmark-2026` | active | -- | structural-break-ar1-benchmark-2026 | 1 | 0 |
@@ -104,6 +106,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `eurostat-government-subsector-accounts-2026-12-01` | current | `eurostat-government-subsector-accounts-2026-12-01` | -- |
 | `medium-blog` | `eurostat-income-consumption-wealth-2026-12-01` | current | `eurostat-income-consumption-wealth-2026-12-01` | -- |
 | `medium-blog` | `eurostat-material-use` | current | `eurostat-material-use` | -- |
+| `medium-blog` | `eurostat-portugal-births-age-groups-2026-12-02` | current | `eurostat-portugal-births-age-groups-2026-12-02` | -- |
 | `medium-blog` | `eurostat-portugal-government-finance-2026-12-01` | current | `eurostat-portugal-government-finance-2026-12-01` | -- |
 | `medium-blog` | `eurostat-regional-employment-pt-2026-12-01` | current | `eurostat-regional-employment-pt-2026-12-01` | -- |
 | `medium-blog` | `eurostat-rrf-government-flows-2026-12-01` | current | `eurostat-rrf-government-flows-2026-12-01` | -- |
@@ -123,6 +126,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `oecd-union-density-life-expectancy-2026-12-02` | current | `oecd-union-density-life-expectancy-2026-12-02` | -- |
 | `medium-blog` | `online-retail-ii` | current | `online-retail-ii` | -- |
 | `medium-blog` | `portal-base-contracts-extract-2026-11-29` | current | `portal-base-contracts-extract-2026-11-29` | -- |
+| `medium-blog` | `portugal-electronic-music-1990s-2026-12-02` | current | `portugal-electronic-music-1990s-2026-12-02` | -- |
 | `medium-blog` | `shi-2026-ssb-adhd-study-estimates` | current | `shi-2026-ssb-adhd-study-estimates` | -- |
 | `medium-blog` | `sports-franchise-relocation-1950-2025` | current | `sports-franchise-relocation-1950-2025` | -- |
 | `medium-blog` | `structural-break-ar1-benchmark-2026` | current | `structural-break-ar1-benchmark-2026` | -- |
