@@ -17,7 +17,7 @@ source:
   publisher: 'Diogo Ribeiro (compiler). Upstream publishers, named per row: U.S. Census Bureau, WDET, FHFA, Roland
     Corporation, Wikipedia, Attack Magazine, Forbes (as reproduced by Synthtopia, Spin, Alternative Press, Complex,
     DJ Mag, The Fader, MusicRadar and Yahoo), DJ Mag, VRT NWS, Rolling Stone, Chicago magazine and Resident Advisor'
-  url: https://github.com/DiogoRibeiro7/data/tree/main/datasets/house-techno-origins-and-earnings-2026-12-01
+  url: https://github.com/DiogoRibeiro7/data/tree/c43b399a494e5b0fe5ce770dcfed6b29bdf59606/datasets/house-techno-origins-and-earnings-2026-12-01
   retrieved_at: '2026-12-01'
   snapshot: Author compilation from sources retrieved on 1 December 2026. On 2 December 2026 mirror and
     mismatched source URLs were replaced with canonical sources checked that day, and notes were revised. No
