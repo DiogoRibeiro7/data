@@ -83,6 +83,14 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "ec-cohesion-absorption-2026-12-01",
+      "preferred_dataset_id": "ec-cohesion-absorption-2026-12-01",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "ecb-distributional-wealth-accounts-2026-12-01",
       "preferred_dataset_id": "ecb-distributional-wealth-accounts-2026-12-01",
       "rationale": null,
@@ -189,6 +197,14 @@
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "eurostat-regional-employment-pt-2026-12-01",
       "preferred_dataset_id": "eurostat-regional-employment-pt-2026-12-01",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "eurostat-rrf-government-flows-2026-12-01",
+      "preferred_dataset_id": "eurostat-rrf-government-flows-2026-12-01",
       "rationale": null,
       "status": "current"
     },
@@ -319,6 +335,14 @@
       "preferred_dataset_id": "world-bank-wdi-gdp-resilience-2026-11-26",
       "rationale": null,
       "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "world-bank-wgi-2026-12-01",
+      "preferred_dataset_id": "world-bank-wgi-2026-12-01",
+      "rationale": null,
+      "status": "current"
     }
   ],
   "datasets": [
@@ -366,6 +390,21 @@
       ],
       "status": "active",
       "title": "European Commission AMECO database, autumn 2026 release as re-issued on 27 November 2026 (bulk file ameco0.zip)"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "ec-cohesion-absorption-2026-12-01",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "ec-cohesion-absorption-2026-12-01",
+      "replacement_chain": [
+        "ec-cohesion-absorption-2026-12-01"
+      ],
+      "status": "active",
+      "title": "European Commission cohesion open data: payments, selection and spending of the 2007-2013, 2014-2020 and 2021-2027 programmes"
     },
     {
       "active_consumer_count": 1,
@@ -576,6 +615,21 @@
       ],
       "status": "active",
       "title": "Eurostat employed persons aged 15-74 by NUTS 2 region, Portugal, Grande Lisboa and Península de Setúbal (snapshot 2026-12-01)"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eurostat-rrf-government-flows-2026-12-01",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-rrf-government-flows-2026-12-01",
+      "replacement_chain": [
+        "eurostat-rrf-government-flows-2026-12-01"
+      ],
+      "status": "active",
+      "title": "Eurostat: Recovery and Resilience Facility in government accounts - funds received and expenditure financed (gov_rrf_fa, gov_rrf_use)"
     },
     {
       "active_consumer_count": 2,
@@ -876,15 +930,30 @@
       ],
       "status": "active",
       "title": "World Bank WDI: GDP, population and sectoral value added, 33 countries, 1995–2025"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "world-bank-wgi-2026-12-01",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "world-bank-wgi-2026-12-01",
+      "replacement_chain": [
+        "world-bank-wgi-2026-12-01"
+      ],
+      "status": "active",
+      "title": "World Bank Worldwide Governance Indicators: government effectiveness (estimate and standard error), regulatory quality, rule of law, control of corruption"
     }
   ],
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 40,
-    "active_count": 37,
-    "canonical_dataset_count": 37,
-    "current_consumer_relationship_count": 40,
+    "active_consumer_relationship_count": 43,
+    "active_count": 40,
+    "canonical_dataset_count": 40,
+    "current_consumer_relationship_count": 43,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,

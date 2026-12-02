@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **37**
-- Canonical files: **263**
-- Files with verified SHA-256: **263**
-- Canonical datasets with complete licence metadata: **37**
+- Canonical datasets: **40**
+- Canonical files: **279**
+- Files with verified SHA-256: **279**
+- Canonical datasets with complete licence metadata: **40**
 
 ## External sources
 
@@ -62,13 +62,13 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **4**
-- Active canonical relationships: **40**
+- Active canonical relationships: **43**
 - Deprecated relationships: **0**
-- Pinned contracts: **40 / 40**
+- Pinned contracts: **43 / 43**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **36**
+- Canonical datasets with >=1 active consumer: **39**
 - Canonical datasets with zero active consumers: **1**
-- Canonical dataset adoption coverage: **97%**
+- Canonical dataset adoption coverage: **98%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -83,9 +83,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **37**
-- Added since baseline: **35**
-- Added with active consumers: **34**
+- Current canonical datasets: **40**
+- Added since baseline: **38**
+- Added with active consumers: **37**
 - Added with exemptions: **1**
 - Uncovered canonical datasets: **0**
 
@@ -94,6 +94,7 @@ Datasets added since baseline:
 - `bls-cpi-rent-us-metros`
 - `census-acs-housing-costs-msa`
 - `ec-ameco-autumn-2026-2026-11-27`
+- `ec-cohesion-absorption-2026-12-01`
 - `ecb-distributional-wealth-accounts-2026-12-01`
 - `european-football-club-control-2026-27`
 - `eurostat-debt-adjustment-incidence-2026-12-01`
@@ -108,6 +109,7 @@ Datasets added since baseline:
 - `eurostat-material-use`
 - `eurostat-portugal-government-finance-2026-12-01`
 - `eurostat-regional-employment-pt-2026-12-01`
+- `eurostat-rrf-government-flows-2026-12-01`
 - `eurostat-services-energy-time`
 - `eurostat-services-relative-prices`
 - `eurostat-urban-audit-cities-fuas-2026-12-01`
@@ -126,6 +128,7 @@ Datasets added since baseline:
 - `unhcr-refugee-population-2024`
 - `world-bank-cwon-2024-gdp-resilience-2026-11-26`
 - `world-bank-wdi-gdp-resilience-2026-11-26`
+- `world-bank-wgi-2026-12-01`
 
 Adoption exemptions:
 
