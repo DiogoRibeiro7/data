@@ -316,6 +316,26 @@
       "path": "datasets/eurostat-government-spending-gdp-2026-11-28"
     },
     {
+      "id": "eurostat-government-spending-lines-2026-12-02",
+      "title": "Eurostat: general government expenditure by spending line, quarterly 1995-2026 (gov_10q_ggnfa), quarterly GDP and consumption (namq_10_gdp), and cash benefits by social protection function (gov_10a_exp), EU27",
+      "description": "Three exact JSON-stat responses from Eurostat for the 27 member states. Quarterly general government expenditure and revenue by ESA transaction, not seasonally adjusted, million euro, 1995-Q1 to 2026-Q2 (compensation of employees, social benefits in cash, social transfers in kind bought from market producers, intermediate consumption, subsidies, gross fixed capital formation, interest and every other expenditure transaction), quarterly GDP, household and NPISH consumption, government consumption, investment and trade, seasonally and calendar adjusted, in 2020 chain-linked volumes and current prices, and annual expenditure on social protection by COFOG function (sickness and disability, old age, survivors, family, unemployment, housing, social exclusion) for social benefits in cash, transfers in kind, compensation of employees, intermediate consumption and the total, 1995-2025. No transformation.",
+      "domain": [
+        "public-finance",
+        "national-accounts"
+      ],
+      "snapshot": "gov_10q_ggnfa updated 2026-10-21, namq_10_gdp updated 2026-12-01, gov_10a_exp updated 2026-10-21; manifest SHA-256 475ee7ff7ba35990943ebc027c320bd8184b1ac2d0f817eda73fdb2a6689477c",
+      "source": {
+        "publisher": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10q_ggnfa/default/table?lang=en"
+      },
+      "license": {
+        "name": "Eurostat statistical data reuse policy (attribution required)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-government-spending-lines-2026-12-02"
+    },
+    {
       "id": "eurostat-government-subsector-accounts-2026-12-01",
       "title": "Eurostat: government accounts by subsector (central, state, local, social security funds), EU27, 1995–2025",
       "description": "Revenue, expenditure, net lending and the flows between subsectors (social contributions, social benefits, current transfers within general government, property income) for general government (S13), central government (S1311), state government (S1312), local government (S1313) and social security funds (S1314), EU27, annual 1995–2025 in million euro and percent of GDP, quarterly net lending 1999–2026, with GDP and the economy's compensation of employees. Four exact JSON-stat responses, 102115 non-null cells; no transformation.",

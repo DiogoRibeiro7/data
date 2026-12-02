@@ -171,6 +171,14 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "eurostat-government-spending-lines-2026-12-02",
+      "preferred_dataset_id": "eurostat-government-spending-lines-2026-12-02",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "eurostat-government-subsector-accounts-2026-12-01",
       "preferred_dataset_id": "eurostat-government-subsector-accounts-2026-12-01",
       "rationale": null,
@@ -571,6 +579,21 @@
       ],
       "status": "active",
       "title": "Eurostat: government expenditure, value added and GDP, EU27, 1995–2025"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eurostat-government-spending-lines-2026-12-02",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-government-spending-lines-2026-12-02",
+      "replacement_chain": [
+        "eurostat-government-spending-lines-2026-12-02"
+      ],
+      "status": "active",
+      "title": "Eurostat: general government expenditure by spending line, quarterly 1995-2026 (gov_10q_ggnfa), quarterly GDP and consumption (namq_10_gdp), and cash benefits by social protection function (gov_10a_exp), EU27"
     },
     {
       "active_consumer_count": 1,
@@ -996,10 +1019,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 45,
-    "active_count": 42,
-    "canonical_dataset_count": 42,
-    "current_consumer_relationship_count": 45,
+    "active_consumer_relationship_count": 46,
+    "active_count": 43,
+    "canonical_dataset_count": 43,
+    "current_consumer_relationship_count": 46,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,

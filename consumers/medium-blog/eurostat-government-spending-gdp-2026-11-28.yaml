@@ -14,3 +14,5 @@ notes: The implemented consumer verifies all four exact-byte canonical files (pa
   sizes and SHA-256), including the acquisition manifest. Full-data reproducibility
   workflow 46203609239 passed, producing 837 country-years, seven numerical/metadata
   output files and four PNG figures.
+  A second folder, spending-line-multipliers, reads fiscal.json, nominal_gdp.json and growth.json through the
+  same contract (Medium-Blog commit 3df9ce4) for the annual pension test.

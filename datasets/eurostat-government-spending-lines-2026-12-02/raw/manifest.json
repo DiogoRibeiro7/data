@@ -1,0 +1,43 @@
+{
+  "files": [
+    {
+      "bytes": 787040,
+      "dataset": "gov_10q_ggnfa",
+      "doi": "10.2908/GOV_10Q_GGNFA",
+      "items_missing": [],
+      "non_null_observations": 53376,
+      "path": "gov_10q_ggnfa.json",
+      "retrieved_utc": "2026-12-02T16:54:24.129297+00:00",
+      "sha256": "b1a4676e2acc1f333a3010a0317eb13d41cec03d05dda40bb1ce736fd372464b",
+      "source_updated": "2026-10-21T11:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10q_ggnfa?lang=EN&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&sinceTimePeriod=1995-Q1&untilTimePeriod=2026-Q4&freq=Q&unit=MIO_EUR&s_adj=NSA&sector=S13&na_item=TE&na_item=TR&na_item=D1PAY&na_item=D62PAY&na_item=D632PAY&na_item=P2&na_item=D3PAY&na_item=P51G&na_item=D41PAY&na_item=D4PAY&na_item=D5PAY&na_item=D7PAY&na_item=D8&na_item=D9PAY&na_item=D29PAY&na_item=NP&na_item=P52_P53&na_item=P11_P12_P131"
+    },
+    {
+      "bytes": 763413,
+      "dataset": "namq_10_gdp",
+      "doi": "10.2908/NAMQ_10_GDP",
+      "items_missing": [],
+      "non_null_observations": 47608,
+      "path": "namq_10_gdp.json",
+      "retrieved_utc": "2026-12-02T16:54:25.602557+00:00",
+      "sha256": "c222a53de600180637d9f85e4b0ddf88b9c4f167cc8bbba9b570e0cb18bbb6bc",
+      "source_updated": "2026-12-01T23:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?lang=EN&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&sinceTimePeriod=1995-Q1&untilTimePeriod=2026-Q4&freq=Q&unit=CLV20_MEUR&unit=CP_MEUR&s_adj=SCA&na_item=B1GQ&na_item=P31_S14_S15&na_item=P31_S14&na_item=P3_S13&na_item=P51G&na_item=P6&na_item=P7"
+    },
+    {
+      "bytes": 406755,
+      "dataset": "gov_10a_exp",
+      "doi": "10.2908/GOV_10A_EXP",
+      "items_missing": [],
+      "non_null_observations": 28688,
+      "path": "gov_10a_exp.json",
+      "retrieved_utc": "2026-12-02T16:54:28.315157+00:00",
+      "sha256": "a65451d3c23f4129707407a6d64afd0bff7c356f12f320ecec4b1f29c17799be",
+      "source_updated": "2026-10-21T23:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?lang=EN&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE&sinceTimePeriod=1995&untilTimePeriod=2025&freq=A&unit=MIO_EUR&sector=S13&cofog99=GF10&cofog99=GF1001&cofog99=GF1002&cofog99=GF1003&cofog99=GF1004&cofog99=GF1005&cofog99=GF1006&cofog99=GF1007&na_item=D62&na_item=D632&na_item=D1&na_item=P2&na_item=TE"
+    }
+  ],
+  "reuse_policy": "https://ec.europa.eu/eurostat/help/copyright-notice",
+  "source": "Eurostat",
+  "status": "candidate-not-canonical"
+}

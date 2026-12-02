@@ -18,4 +18,5 @@ notes: Five folders read this snapshot through two contracts, data_sources/ec-am
   were reproduced on this file. A sixth folder, wealth-debt-demand, reads this canonical copy through
   data_sources/ec-ameco-autumn-2026-2026-11-27-canonical.json (Medium-Blog commit 2da20af), and a
   seventh, debt-limit-who-pays, through the same contract (Medium-Blog commit 47bb5fc), and an eighth,
-  eu-funds-absorption, through the same contract (Medium-Blog commit 49b1c8c).
+  eu-funds-absorption, through the same contract (Medium-Blog commit 49b1c8c), and a ninth,
+  spending-line-multipliers, through the same contract (Medium-Blog commit 3df9ce4).
