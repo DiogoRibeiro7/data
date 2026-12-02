@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "status": "external-reference",
+  "id": "parlgov-2024",
+  "title": "Parliaments and Governments Database (ParlGov): release 2024, V1",
+  "publisher": "Holger Döring and Philip Manow (ParlGov; Harvard Dataverse)",
+  "source_url": "https://doi.org/10.7910/DVN/2VZ5ZC",
+  "doi": "10.7910/DVN/2VZ5ZC",
+  "license": {
+    "name": "CC0 1.0 (ParlGov Dataverse data)",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "redistribution": "allowed",
+  "storage": "authoritative-upstream",
+  "usage": {
+    "storage": "project-local",
+    "redistribution": "allowed",
+    "attribution_required": true,
+    "note": "The project documents CC0 for Dataverse data; attribution is requested as scientific citation practice. Stable 2024 V1 covers elections and cabinets through June 2023. Verify exact release files and file-specific terms before canonical ingestion. No data bytes are mirrored; no consumer contract exists yet."
+  }
+}
