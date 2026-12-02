@@ -397,6 +397,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "664f5ea92653e14aa8bac6ab4091b88015ab5c2f",
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "ibiza-tourism-clubs-history-2026-12-02",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/664f5ea92653e14aa8bac6ab4091b88015ab5c2f/data_sources/ibiza-tourism-clubs-history-2026-12-02.json",
+      "path": "datasets/ibiza-tourism-clubs-history-2026-12-02/raw/lodging_structure_1960_2000.csv",
+      "registry_commit": "745bf0b402c721baba9ae5948deec9d995a93d05",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "e1c8fdbbf464247b90c089d3122094ea766d8251d79949b6ccc6daf5514fffca",
+      "status": "active"
+    },
+    {
       "consumer_commit": "e9d3f40740fb242583fbc29c070fbb1a5dd81e28",
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
