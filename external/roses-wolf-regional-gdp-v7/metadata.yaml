@@ -11,6 +11,7 @@ usage:
   redistribution: unresolved
   attribution_required: true
   note: >-
+    Since 2026-12-02 a private copy of the pinned files is kept in the registry's R2 bucket only (restricted/, requested in private-backups/roses-wolf-regional-gdp-v7.json) for the owner's reproductions; it is not redistributed.
     The host refuses automated downloads, so the files are downloaded by hand in a
     browser and placed in the consumer's data folder; the consumer verifies the
     SHA-256 recorded here before reading them. The bytes are not stored in this
