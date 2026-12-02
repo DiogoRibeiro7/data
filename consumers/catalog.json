@@ -121,6 +121,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "763b901b10232d31db725985710a3bcdd37f6f0f",
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "detroit-berlin-techno-heritage-2026-12-02",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/763b901b10232d31db725985710a3bcdd37f6f0f/data_sources/detroit-berlin-techno-heritage-2026-12-02.json",
+      "path": "datasets/detroit-berlin-techno-heritage-2026-12-02/raw/recognition_timeline.csv",
+      "registry_commit": "2dc3af847235479b9f2a2e06a689bb5c46103ca9",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "9879d9314426bdaac748534d4c63a509f126914d03be0d6c9a45bcb71989a866",
+      "status": "active"
+    },
+    {
       "consumer_commit": "4fa70da0603885fe3f49a47f56bd81df7f131f89",
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
