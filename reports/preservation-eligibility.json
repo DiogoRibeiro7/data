@@ -60,6 +60,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "detroit-berlin-techno-heritage-2026-12-02",
+      "license_name": "CC BY 4.0",
+      "metadata_path": "datasets/detroit-berlin-techno-heritage-2026-12-02/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Techno heritage in Detroit and Berlin: tourism, club economics, the Love Parade, Movement and public recognition"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "ec-ameco-autumn-2026-2026-11-27",
       "license_name": "Commission reuse policy (Commission Decision 2011/833/EU)",
       "metadata_path": "datasets/ec-ameco-autumn-2026-2026-11-27/metadata.yaml",
@@ -785,6 +794,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "nltk-gutenberg-selections",
+      "metadata_path": "external/nltk-gutenberg-selections/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "oecd-analytical-house-price-indicators",
       "metadata_path": "external/oecd-analytical-house-price-indicators/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -947,6 +962,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "sec-edgar-8k-form4-buyback-events",
+      "metadata_path": "external/sec-edgar-8k-form4-buyback-events/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "sef-rifa-foreign-residents-2017-2022",
       "metadata_path": "external/sef-rifa-foreign-residents-2017-2022/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -967,6 +988,12 @@
       "byte_archive_eligibility": "metadata-only",
       "id": "sp-corelogic-case-shiller-datahub",
       "metadata_path": "external/sp-corelogic-case-shiller-datahub/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "sp500-buybacks-ceo-pay-aggregates",
+      "metadata_path": "external/sp500-buybacks-ceo-pay-aggregates/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -1077,11 +1104,11 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 44,
-    "canonical_dataset_count": 44,
+    "canonical_byte_archive_eligible_count": 45,
+    "canonical_dataset_count": 45,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 104,
-    "external_source_count": 104,
+    "external_metadata_only_count": 107,
+    "external_source_count": 107,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

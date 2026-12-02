@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 44,
-    "dataset_count": 44,
-    "file_count": 315,
-    "verified_checksum_files": 315
+    "complete_license_datasets": 45,
+    "dataset_count": 45,
+    "file_count": 320,
+    "verified_checksum_files": 320
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -13,6 +13,7 @@
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
       "census-acs-housing-costs-msa",
+      "detroit-berlin-techno-heritage-2026-12-02",
       "ec-ameco-autumn-2026-2026-11-27",
       "ec-cohesion-absorption-2026-12-01",
       "ecb-distributional-wealth-accounts-2026-12-01",
@@ -54,11 +55,12 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 44,
+    "current_dataset_count": 45,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
       "census-acs-housing-costs-msa",
+      "detroit-berlin-techno-heritage-2026-12-02",
       "ec-ameco-autumn-2026-2026-11-27",
       "ec-cohesion-absorption-2026-12-01",
       "ecb-distributional-wealth-accounts-2026-12-01",
@@ -124,14 +126,15 @@
       "displacement-risk-lab-dynamodb",
       "medium-blog"
     ],
-    "active_relationship_count": 47,
-    "canonical_dataset_adoption_coverage": 0.9772727272727273,
-    "canonical_datasets_with_consumers": 43,
+    "active_relationship_count": 48,
+    "canonical_dataset_adoption_coverage": 0.9777777777777777,
+    "canonical_datasets_with_consumers": 44,
     "canonical_datasets_without_consumers": 1,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
       "census-acs-housing-costs-msa",
+      "detroit-berlin-techno-heritage-2026-12-02",
       "ec-ameco-autumn-2026-2026-11-27",
       "ec-cohesion-absorption-2026-12-01",
       "ecb-distributional-wealth-accounts-2026-12-01",
@@ -187,20 +190,20 @@
     "migration_planned_count": 0,
     "migration_required_count": 0,
     "migration_retained_count": 0,
-    "pinned_contract_count": 47,
+    "pinned_contract_count": 48,
     "pinned_contract_coverage": 1.0,
     "uncovered_datasets_without_consumers": []
   },
   "external": {
     "pinned_immutable_identity_sources": 16,
     "redistribution": {
-      "resolved": 50,
-      "unresolved": 54
+      "resolved": 52,
+      "unresolved": 55
     },
-    "source_count": 104,
+    "source_count": 107,
     "source_usage": {
-      "consumer_count": 36,
-      "consumer_references": 97,
+      "consumer_count": 39,
+      "consumer_references": 100,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -210,6 +213,7 @@
         "empirical-analysis-r",
         "medium-blog/airline-operations-optimization",
         "medium-blog/curvature-prior",
+        "medium-blog/decoding-loops",
         "medium-blog/estado-novo-legacy",
         "medium-blog/europe-industrial-regions",
         "medium-blog/europe-pay-ratchet",
@@ -227,6 +231,8 @@
         "medium-blog/rent-or-buy-us",
         "medium-blog/social-contract-break-dates",
         "medium-blog/spending-line-multipliers",
+        "medium-blog/stock-buybacks-ceo-wealth",
+        "medium-blog/stock-buybacks-insider-sales",
         "medium-blog/suffrage-public-health",
         "medium-blog/sugar-rush-evidence-audit",
         "medium-blog/uk-innovation-ownership",
@@ -253,12 +259,12 @@
     "by_blocker_category": {
       "authoritative-source-identity": 2,
       "dataset-vs-repository-licence-scope": 4,
-      "exact-snapshot-identity": 5,
+      "exact-snapshot-identity": 6,
       "historical-export-route": 1,
-      "redistribution-rights": 40
+      "redistribution-rights": 41
     },
     "external": {
-      "actionable": 22,
+      "actionable": 24,
       "terminal": 28
     },
     "legacy": {
@@ -267,7 +273,7 @@
     },
     "oldest_age_days": 57,
     "oldest_review_date": "2026-10-05",
-    "total_count": 57
+    "total_count": 59
   },
   "schema_version": 1,
   "snapshots": {

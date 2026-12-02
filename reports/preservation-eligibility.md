@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **44**
-- Canonical byte-archive eligible: **44**
+- Canonical datasets: **45**
+- Canonical byte-archive eligible: **45**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **104**
+- External sources (metadata-only): **107**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -20,6 +20,7 @@ the recorded upstream licence/terms.
 | `bls-cpi-rent-us-metros` | eligible | allowed | U.S. Government work, public domain (17 U.S.C. 105) |
 | `boem-gulf-of-mexico-lease-sale-bids-2026-12-02` | eligible | allowed | U.S. federal government work (generally public domain) |
 | `census-acs-housing-costs-msa` | eligible | allowed | U.S. Government work, public domain (17 U.S.C. 105) |
+| `detroit-berlin-techno-heritage-2026-12-02` | eligible | allowed | CC BY 4.0 |
 | `ec-ameco-autumn-2026-2026-11-27` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU) |
 | `ec-cohesion-absorption-2026-12-01` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU) |
 | `ecb-distributional-wealth-accounts-2026-12-01` | eligible | allowed | ECB statistics reuse policy (attribution required) |

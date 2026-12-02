@@ -3,12 +3,12 @@
 This file is generated deterministically from committed external and legacy metadata.
 Do not edit it by hand.
 
-- Total debt items: **57**
-- External records: **55**
+- Total debt items: **59**
+- External records: **57**
 - Legacy packages: **2**
-- Structured evidence: **52**
+- Structured evidence: **54**
 - Unstructured debt: **5**
-- Actionable: **22**
+- Actionable: **24**
 - Terminal: **30**
 - Age reference date: **2026-12-01**
 
@@ -16,9 +16,9 @@ Do not edit it by hand.
 
 - `authoritative-source-identity`: **2**
 - `dataset-vs-repository-licence-scope`: **4**
-- `exact-snapshot-identity`: **5**
+- `exact-snapshot-identity`: **6**
 - `historical-export-route`: **1**
-- `redistribution-rights`: **40**
+- `redistribution-rights`: **41**
 - `unstructured`: **5**
 
 ## Queue
@@ -75,7 +75,9 @@ Do not edit it by hand.
 | external | `roses-wolf-regional-gdp-v7` | actionable | The data-set page asks users to cite the database but states no licence or redistribution terms, and the host answers automated requests with HTTP 403, so neither a mirror nor a run-time download is available. | 2026-11-22 | 9 | 2 | unresolved | Keep the files consumer-supplied and checksum-verified. Ask the authors for redistribution terms; with written permission the files can become a canonical dataset. |
 | external | `rozado-llm-political-preferences-2024-v2` | actionable | The corrected Zenodo file was verified by checksum, but the dataset-specific licence was not confirmed from the release metadata. | 2026-12-01 | 0 | 3 | unresolved | Confirm the licence attached to the exact v2 dataset record before any redistribution or canonical promotion. |
 | external | `ryan-held-yang-globalopinionqa-2024` | actionable | The repository is MIT-licensed software, but its replication CSVs incorporate survey material and the upstream GlobalOpinionQA card specifies non-commercial share-alike terms. | 2026-12-01 | 0 | 3 | unresolved | Confirm rights for the exact replication outputs and any proposed reuse, especially commercial publication, before redistributing source rows or promoting bytes. |
+| external | `sec-edgar-8k-form4-buyback-events` | actionable | The SEC files are public and immutable, but the run has no frozen input snapshot: the S&P 500 ticker list is current membership only, and the full-universe results exist only as outputs of one workflow run (GitHub Actions run 46267531806). | 2026-11-29 | 2 | 2 | allowed | Freeze the ticker list with historical index membership, and publish the events table of one pinned run as a canonical dataset if the project needs replay without re-fetching. |
 | external | `sef-rifa-foreign-residents-2017-2022` | terminal | SEF annual reports are publicly available through official/archival copies, but an explicit licence authorizing republication of the PDF files or machine-readable annex transcriptions is not established. | 2026-10-31 | 31 | 3 | unresolved | Preserve distinct original vintages and archival links; reconsider canonical storage only if the responsible publisher confirms data-table redistribution rights for this exact report family. |
+| external | `sp500-buybacks-ceo-pay-aggregates` | actionable | The figures were transcribed from web pages whose reuse terms have not been checked (S&P DJI press releases, EPI data page). They are small aggregates, but there is no upstream file, revision identifier or checksum to pin. | 2026-11-28 | 3 | 3 | unresolved | Check S&P DJI and EPI reuse terms; if clear, replace the transcription by the S&P DJI buyback spreadsheet and the EPI downloadable series with a dated retrieval and hash. A firm-level follow-up (ExecuComp, Form 4) would need a licensed source and stays outside this registry. |
 | external | `who-2015-free-sugars-guideline` | actionable | No explicit redistribution permission established for this source. Metadata only. | 2026-11-28 | 3 | 1 | unresolved | Verify source access and article-specific reuse terms before mirroring any bytes. |
 | external | `wolraich-1994-sucrose-diet-trial` | actionable | No explicit redistribution permission established for this source. Metadata only. | 2026-11-28 | 3 | 1 | unresolved | Verify source access and article-specific reuse terms before mirroring any bytes. |
 | external | `wolraich-1995-sugar-behaviour-meta-analysis` | actionable | No explicit redistribution permission established for this source. Metadata only. | 2026-11-28 | 3 | 1 | unresolved | Verify source access and article-specific reuse terms before mirroring any bytes. |

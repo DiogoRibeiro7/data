@@ -50,7 +50,7 @@ medium_blog:
 resolution:
   review_status: actionable
   last_reviewed: 2026-11-29
-  blocker_category: reproducibility-pin
+  blocker_category: exact-snapshot-identity
   blocker_summary: >-
     The SEC files are public and immutable, but the run has no frozen input snapshot: the S&P 500
     ticker list is current membership only, and the full-universe results exist only as outputs of
