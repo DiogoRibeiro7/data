@@ -25,7 +25,7 @@ SHA-256 checksums are in `metadata.yaml`.
 
 ## Related data
 
-Detroit's census population 1950-2020 is not repeated here. It is in `datasets/house-techno-origins-and-earnings-2026-12-01/raw/city_population.csv` (registry commit `bccfde59c724b1b75919db0fcb4a8b0555bee2a3`), which the companion reuses at that pinned commit.
+Detroit's census population 1950-2020 is not repeated here. It is in `datasets/house-techno-origins-and-earnings-2026-12-01/raw/city_population.csv` (registry commit `7efa16952c5072bca830baab1becd8bfaaba3221`, after the source-URL corrections of PR #329), which the companion reuses at that pinned commit.
 
 ## Consumers
 
