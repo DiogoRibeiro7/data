@@ -1,0 +1,9 @@
+period_start,period_end,months,passengers,source_url,note
+2025-01,2025-05,5,2394028,https://www.aena.es/es/prensa/el-aeropuerto-de-ibiza-registra-mas-de-1-millon-de-pasajeros-durante-el-mes-de-mayo.html,"January to May combined, as printed in the May release (May alone 1,031,136)"
+2025-06,2025-06,1,1259645,https://www.aena.es/es/prensa/el-aeropuerto-de-ibiza-registra-12-millones--de-pasajeros-durante-el-mes---de-junio.html,
+2025-07,2025-07,1,1446589,https://www.aena.es/doc/detalleprensa/250812-ibz-estadisticas-julio.pdf,
+2025-08,2025-08,1,1481444,https://www.aena.es/es/prensa/el-aeropuerto-de-ibiza-registra-en-agosto-14-millones-de-pasajeros-y-casi---13.000-vuelos.html,
+2025-09,2025-09,1,1227406,https://www.aena.es/doc/detalleprensa/251013-ibz-estadisticas-septiembre.pdf,"The release prints January to September as 7,809,112"
+2025-10,2025-10,1,833101,https://www.aena.es/doc/detalleprensa/251114-ibz-estadisticas-octubre.pdf,
+2025-11,2025-11,1,260069,https://www.aena.es/doc/detalleprensa/251212-ibz-estadisticas-noviembre.pdf,"The release prints January to November as 8,902,282"
+2025-12,2025-12,1,235942,https://www.aena.es/doc/detalleprensa/260113-ibz-estadisticas-2025.pdf,"The annual release prints 2025 as 9,138,224"

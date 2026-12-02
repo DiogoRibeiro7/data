@@ -1,9 +1,9 @@
 schema_version: 1
 id: ibiza-tourism-clubs-history-2026-12-02
 title: 'Ibiza 1900-2025: population, tourist beds, hotel concentration, airport traffic, club ticketing and a dated timeline'
-description: Nine small tables compiled by hand from public sources for an essay on the history of Ibiza from the
+description: Ten small tables compiled by hand from public sources for an essay on the history of Ibiza from the
   hippie years to the hyperclub. Island population at dated points 1900-2025, tourist lodgings and beds in Ibiza and
-  Formentera 1960-2000 with the share of the five largest hotel companies, airport passengers 2000-2025, IMS club
+  Formentera 1960-2000 with the share of the five largest hotel companies, airport passengers 2000-2025 and by month in 2025, IMS club
   ticketing figures 2019-2025, tourism and human pressure indicators for 2023-2024, and a dated timeline of
   venues, owners and public measures. Every row carries the URL of the source used.
 domain:
@@ -98,4 +98,14 @@ files:
   row_count: 27
   column_count: 7
   notes: 'Dated events in Ibiza tourism, club history and policy, 1966-2025, with owner or operator where relevant and one source URL per row. A documented list, not a census of venues. Where sources disagree on a date or a price the note says so.'
+- path: raw/airport_monthly_2025.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 3ca65cdb845424c7f62575a5c7838b214bf9c3d32f79803ed2e59f54d2496285
+  row_count: 8
+  column_count: 6
+  notes: 'Ibiza airport passengers in 2025 by month from Aena''s monthly press releases, with January to May as
+    one period because the releases print it combined. The rows add up to the cumulative totals the releases print
+    for January-September (7,809,112), January-November (8,902,282) and the year (9,138,224).'
 lineage: []
