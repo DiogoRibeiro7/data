@@ -1,0 +1,16 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: oecd-union-density-life-expectancy-2026-12-02
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 3afb2bd1d6d53bc7ee563c37fc2e28676233caf7
+path: datasets/oecd-union-density-life-expectancy-2026-12-02/raw/external/tud.csv
+sha256: c4b76973876f0a64f278647a3e5543159e387d39f405899162ddfd87b7a02928
+consumer_commit: 23374ed707c4e363586934dcb733fa89af7d2b1c
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/23374ed707c4e363586934dcb733fa89af7d2b1c/data_sources/oecd-union-density-life-expectancy.json
+notes: social-contract-break-dates reads the 2 stored OECD SDMX responses through data_sources/oecd-union-density-life-expectancy.json,
+  which gives each file's snapshot URL, bytes and SHA-256 and keeps the live query as source_url. Before 2026-12-02
+  it downloaded the live API (pinned on 2026-11-28), on 2026-12-02 the live API still returned the same bytes and
+  the reference outputs were reproduced unchanged.

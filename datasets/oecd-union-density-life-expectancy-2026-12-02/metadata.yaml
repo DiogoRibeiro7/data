@@ -1,0 +1,35 @@
+schema_version: 1
+id: oecd-union-density-life-expectancy-2026-12-02
+title: 'OECD SDMX responses: trade union density (DF_TUD) and life expectancy at birth (DF_LE), 13 countries,
+  1960-2024, retrieved 2026-11-28 (snapshot 2026-12-02)'
+description: Exact upstream files behind the external reference oecd-union-density-life-expectancy, downloaded
+  on 2026-12-02 in GitHub Actions and checked against the consumer contract, so consumers read immutable
+  bytes instead of the live host. 2 files.
+domain:
+- economics
+- labour
+- health
+source:
+  publisher: Organisation for Economic Co-operation and Development (OECD); union density from the OECD/AIAS
+    ICTWSS database
+  url: https://sdmx.oecd.org/public/rest/data
+  retrieved_at: '2026-12-02'
+  snapshot: 2 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/cd8e92401e6e4550760b4c2a8f390b746f47b432/data_sources/oecd-union-density-life-expectancy.json
+license:
+  name: 'OECD Terms and Conditions, section 3 (Data): distribution for any purpose with attribution'
+  url: https://www.oecd.org/en/about/terms-conditions.html
+  redistribution: allowed
+files:
+- path: raw/external/tud.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: c4b76973876f0a64f278647a3e5543159e387d39f405899162ddfd87b7a02928
+  notes: 'Exact upstream file, 58,395 bytes. URL: https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_TUD_CBC@DF_TUD,1.0/USA+GBR+AUT+BEL+DNK+FIN+FRA+DEU+ITA+NLD+NOR+SWE+CHE.TUD.PT_SAL?startPeriod=1960&endPeriod=2024&format=csvfile'
+- path: raw/external/le.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: e8d4eaa099fc754d9505a59478b8512a5d48c362940ee5c3c3f99215952f96bd
+  notes: 'Exact upstream file, 78,897 bytes. URL: https://sdmx.oecd.org/public/rest/data/OECD.ELS.HD,DSD_HEALTH_STAT@DF_LE,1.1/USA+GBR+AUT+BEL+DNK+FIN+FRA+DEU+ITA+NLD+NOR+SWE+CHE.A.LFEXP.Y.Y0._T.......?startPeriod=1960&endPeriod=2024&format=csvfile'
+lineage: []

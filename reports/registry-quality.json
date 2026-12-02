@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 45,
-    "dataset_count": 45,
-    "file_count": 320,
-    "verified_checksum_files": 320
+    "complete_license_datasets": 47,
+    "dataset_count": 47,
+    "file_count": 323,
+    "verified_checksum_files": 323
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -43,6 +43,8 @@
       "ine-portugal-municipal-population-2023",
       "oecd-household-distribution-sector-debt-2026-12-01",
       "oecd-share-prices-bond-yields-cpi",
+      "oecd-trade-union-density-eu12-2026-12-02",
+      "oecd-union-density-life-expectancy-2026-12-02",
       "ons-gross-median-weekly-pay",
       "portal-base-contracts-extract-2026-11-29",
       "shi-2026-ssb-adhd-study-estimates",
@@ -55,7 +57,7 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 45,
+    "current_dataset_count": 47,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -91,6 +93,8 @@
       "ine-portugal-new-lease-rents",
       "oecd-household-distribution-sector-debt-2026-12-01",
       "oecd-share-prices-bond-yields-cpi",
+      "oecd-trade-union-density-eu12-2026-12-02",
+      "oecd-union-density-life-expectancy-2026-12-02",
       "ons-gross-median-weekly-pay",
       "portal-base-contracts-extract-2026-11-29",
       "shi-2026-ssb-adhd-study-estimates",
@@ -126,9 +130,9 @@
       "displacement-risk-lab-dynamodb",
       "medium-blog"
     ],
-    "active_relationship_count": 48,
-    "canonical_dataset_adoption_coverage": 0.9777777777777777,
-    "canonical_datasets_with_consumers": 44,
+    "active_relationship_count": 50,
+    "canonical_dataset_adoption_coverage": 0.9787234042553191,
+    "canonical_datasets_with_consumers": 46,
     "canonical_datasets_without_consumers": 1,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
@@ -164,6 +168,8 @@
       "ine-portugal-municipal-population-2023",
       "oecd-household-distribution-sector-debt-2026-12-01",
       "oecd-share-prices-bond-yields-cpi",
+      "oecd-trade-union-density-eu12-2026-12-02",
+      "oecd-union-density-life-expectancy-2026-12-02",
       "online-retail-ii",
       "ons-gross-median-weekly-pay",
       "portal-base-contracts-extract-2026-11-29",
@@ -190,20 +196,20 @@
     "migration_planned_count": 0,
     "migration_required_count": 0,
     "migration_retained_count": 0,
-    "pinned_contract_count": 48,
+    "pinned_contract_count": 50,
     "pinned_contract_coverage": 1.0,
     "uncovered_datasets_without_consumers": []
   },
   "external": {
     "pinned_immutable_identity_sources": 16,
     "redistribution": {
-      "resolved": 52,
-      "unresolved": 55
+      "resolved": 54,
+      "unresolved": 53
     },
     "source_count": 107,
     "source_usage": {
-      "consumer_count": 39,
-      "consumer_references": 100,
+      "consumer_count": 38,
+      "consumer_references": 98,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -216,7 +222,6 @@
         "medium-blog/decoding-loops",
         "medium-blog/estado-novo-legacy",
         "medium-blog/europe-industrial-regions",
-        "medium-blog/europe-pay-ratchet",
         "medium-blog/growth-finite-world",
         "medium-blog/letter-loops",
         "medium-blog/llm-spending-centre",
@@ -259,13 +264,13 @@
     "by_blocker_category": {
       "authoritative-source-identity": 2,
       "dataset-vs-repository-licence-scope": 4,
-      "exact-snapshot-identity": 6,
+      "exact-snapshot-identity": 4,
       "historical-export-route": 1,
       "redistribution-rights": 41
     },
     "external": {
       "actionable": 24,
-      "terminal": 28
+      "terminal": 26
     },
     "legacy": {
       "actionable": 0,
@@ -273,7 +278,7 @@
     },
     "oldest_age_days": 57,
     "oldest_review_date": "2026-10-05",
-    "total_count": 59
+    "total_count": 57
   },
   "schema_version": 1,
   "snapshots": {

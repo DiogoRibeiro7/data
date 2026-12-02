@@ -610,38 +610,6 @@
       "title": "OECD SDBS business demography: medium- and high-growth employer enterprises (ICT and R&D industries)"
     },
     {
-      "age_days": 1,
-      "blocker_category": "exact-snapshot-identity",
-      "blocker_summary": "The OECD API serves only the current vintage, so the recorded hash identifies a retrieval that can be repeated only while the OECD serves the same data; no snapshot is stored.",
-      "evidence_count": 2,
-      "id": "oecd-trade-union-density-eu12",
-      "last_reviewed": "2026-11-30",
-      "layer": "external",
-      "next_action": "If the series must stay replayable after an OECD revision, propose a canonical snapshot (see the data-platform-lab proposal europe-pay-productivity-panel).",
-      "path": "external/oecd-trade-union-density-eu12/metadata.yaml",
-      "redistribution": "unresolved",
-      "review_status": "terminal",
-      "structured_evidence": true,
-      "terminal": true,
-      "title": "OECD SDMX response: trade union density (DF_TUD), twelve EU countries, 1960-2025, retrieved 2026-11-30"
-    },
-    {
-      "age_days": 3,
-      "blocker_category": "exact-snapshot-identity",
-      "blocker_summary": "The OECD API serves only the current vintage, so the recorded hashes identify a retrieval that can be repeated only while the OECD serves the same data; no snapshot is stored.",
-      "evidence_count": 3,
-      "id": "oecd-union-density-life-expectancy",
-      "last_reviewed": "2026-11-28",
-      "layer": "external",
-      "next_action": "If the series must stay replayable after an OECD revision, propose a canonical snapshot of these two responses (see the data-platform-lab proposal postwar-settlement-panel).",
-      "path": "external/oecd-union-density-life-expectancy/metadata.yaml",
-      "redistribution": "unresolved",
-      "review_status": "terminal",
-      "structured_evidence": true,
-      "terminal": true,
-      "title": "OECD SDMX responses: trade union density (DF_TUD) and life expectancy at birth (DF_LE), 13 countries, 1960-2024, retrieved 2026-11-28"
-    },
-    {
       "age_days": null,
       "blocker_category": null,
       "blocker_summary": "Structured resolution evidence not yet recorded.",
@@ -952,16 +920,16 @@
     "by_blocker_category": {
       "authoritative-source-identity": 2,
       "dataset-vs-repository-licence-scope": 4,
-      "exact-snapshot-identity": 6,
+      "exact-snapshot-identity": 4,
       "historical-export-route": 1,
       "redistribution-rights": 41,
       "unstructured": 5
     },
-    "external_count": 57,
+    "external_count": 55,
     "legacy_count": 2,
-    "structured_count": 54,
-    "terminal_count": 30,
-    "total_debt": 59,
+    "structured_count": 52,
+    "terminal_count": 28,
+    "total_debt": 57,
     "unstructured_count": 5
   }
 }
