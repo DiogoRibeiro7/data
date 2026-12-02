@@ -58,3 +58,51 @@ Planned research use:
 [the electoral-fatigue companion](https://github.com/DiogoRibeiro7/Medium-Blog/tree/main/electoral-fatigue-analysis).
 The initial analysis cutoff is 31 December 2025, retaining older history
 for continuous-incumbency coding. No active consumer is registered yet.
+
+## Release discrepancy discovered during acquisition review (2026-12-02)
+
+The [October download page](https://repdem.org/index.php/current-dataset/)
+reports 33 democracies through 30 September 2026. Its linked
+[election codebook, p. 1](https://repdem.org/index.php/download/128/election-dataset/5566/repdem-election-dataset-codebook-oct-2026.pdf)
+is internally dated 21 September 2026 and describes 34 countries through
+1 July 2026 with version 2026.09. The party codebook identifies 2026.10.
+Do not silently reconcile the discrepant release descriptions. Determine
+actual file coverage, verify release/schema correspondence and record
+a reviewed exception or publisher clarification before analytical use.
+The codebook also lists ParlGov among its underlying sources; comparisons
+with ParlGov are cross-source consistency checks, not independent
+validation.
+
+The [candidate election plan](election-candidate-plan.json) records the
+four exact publisher links exposed on the October download page: election
+CSV, alliance CSV and both codebooks. It deliberately has
+`local_research_access_reviewed: false`. These URLs are observed links,
+not confirmed downloadable byte streams or checksums. The candidate
+captures only the electoral component; the full profile additionally
+requires the government and party tables, Basic codebook, coding notes
+and change log. Confirm those exact file URLs and release identities
+before constructing a full plan.
+
+After confirming local research rights and documenting the version
+discrepancy, copy the candidate JSON outside the checkout, update the
+review note and explicitly set the local research access review gate to
+true. This gate is an operator attestation, not a licence determination
+by software. Do not use any output for modelling until the complete
+release and its coverage have been reviewed.
+
+```bash
+python scripts/acquire_electoral_sources.py stage \
+  --plan "$HOME/electoral-staging/repdem-reviewed-plan.json" \
+  --output "$HOME/electoral-staging/repdem-election"
+```
+
+If necessary, acquire the same files through the publisher's documented
+download interface and provide their local directory with
+`--source-dir`. This is useful if direct downloads are unavailable to
+command-line clients. The receipt explicitly distinguishes operator-
+supplied local files from HTTPS retrieval and reports whether an
+upstream checksum was available. It cannot certify publisher identity
+for unpinned local inputs. Store the resulting receipt digest separately
+and use the script's offline `verify` command as described in the
+[ParlGov acquisition instructions](../parlgov-2024/README.md).
+No restricted source files are uploaded to GitHub or R2 by this tool.
