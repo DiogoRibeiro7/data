@@ -13,6 +13,12 @@ disappears. To restore one source on your own machine, with the four R2 variable
 python scripts/backup_restricted_to_r2.py --restore roses-wolf-regional-gdp-v7 --to restored
 ```
 
+Current backups:
+
+- `freddie-mac-pmms-fred`: FRED's MORTGAGE30US download (Freddie Mac PMMS), read by Medium-Blog/rent-or-buy-us.
+- `roses-wolf-regional-gdp-v7`: the Rosés-Wolf v7 workbook and shapefile, read by Medium-Blog/europe-industrial-regions.
+- `miller-2008-suffrage-mortality-finance`: two Stata files of Miller (2008), read by Medium-Blog/suffrage-public-health.
+
 Format of a request:
 
 ```json

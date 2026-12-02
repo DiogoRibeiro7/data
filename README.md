@@ -125,6 +125,11 @@ change to `datasets/`, hashes each upload back, and once a month downloads and
 checks every object. `manifests/latest.json` in the bucket maps dataset, path
 and SHA-256 to the key.
 
+Sources whose licence does not allow storing their bytes here keep a private
+copy in the same bucket only, under `restricted/`, so the owner can still
+reproduce an article if an upstream file disappears. See
+[`private-backups/`](private-backups/README.md).
+
 ## External sources
 
 [`external/`](external/) records authoritative upstream sources that are useful
