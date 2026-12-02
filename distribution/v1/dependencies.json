@@ -88,6 +88,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "detroit-berlin-techno-heritage-2026-12-02",
+          "path": "datasets/detroit-berlin-techno-heritage-2026-12-02/raw/recognition_timeline.csv",
+          "registry_commit": "2dc3af847235479b9f2a2e06a689bb5c46103ca9",
+          "sha256": "9879d9314426bdaac748534d4c63a509f126914d03be0d6c9a45bcb71989a866",
+          "status": "active"
+        },
+        {
           "dataset_id": "ec-ameco-autumn-2026-2026-11-27",
           "path": "datasets/ec-ameco-autumn-2026-2026-11-27/raw/ameco0.zip",
           "registry_commit": "572cdcfcfb36cef234c471f33108b89cd1983853",
@@ -291,6 +298,20 @@
           "status": "active"
         },
         {
+          "dataset_id": "oecd-trade-union-density-eu12-2026-12-02",
+          "path": "datasets/oecd-trade-union-density-eu12-2026-12-02/raw/external/tud_europe12.csv",
+          "registry_commit": "3afb2bd1d6d53bc7ee563c37fc2e28676233caf7",
+          "sha256": "ccb844ba32755b29b829c547e0349a7edfec892c92631cacf13acabab639ba00",
+          "status": "active"
+        },
+        {
+          "dataset_id": "oecd-union-density-life-expectancy-2026-12-02",
+          "path": "datasets/oecd-union-density-life-expectancy-2026-12-02/raw/external/tud.csv",
+          "registry_commit": "3afb2bd1d6d53bc7ee563c37fc2e28676233caf7",
+          "sha256": "c4b76973876f0a64f278647a3e5543159e387d39f405899162ddfd87b7a02928",
+          "status": "active"
+        },
+        {
           "dataset_id": "online-retail-ii",
           "path": "datasets/online-retail-ii/raw/online_retail_II.xlsx",
           "registry_commit": "e90eed21a474c0a54ab9bf658c01dbd778bf58f1",
@@ -383,6 +404,18 @@
           "path": "datasets/census-acs-housing-costs-msa/raw/acsdt1y2023-b25077.dat",
           "registry_commit": "547c25d42b5607c6c29fc60918b8fb74b42d5b2e",
           "sha256": "c39987ce683bc4ac8d5831ac9fb67cbcdfaa9bbb81193bc3af4582ad97353723",
+          "status": "active"
+        }
+      ]
+    },
+    "detroit-berlin-techno-heritage-2026-12-02": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/detroit-berlin-techno-heritage-2026-12-02/raw/recognition_timeline.csv",
+          "registry_commit": "2dc3af847235479b9f2a2e06a689bb5c46103ca9",
+          "sha256": "9879d9314426bdaac748534d4c63a509f126914d03be0d6c9a45bcb71989a866",
           "status": "active"
         }
       ]
@@ -747,6 +780,30 @@
           "path": "datasets/oecd-share-prices-bond-yields-cpi/raw/finmark_share.csv",
           "registry_commit": "4a7bae8f116aea0831bd8f58e5fe993d74b667ce",
           "sha256": "fe8d95a1b4e513a2ece424e5089a605f0c7d2df03f4efecfe3b107c3f2642efa",
+          "status": "active"
+        }
+      ]
+    },
+    "oecd-trade-union-density-eu12-2026-12-02": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/oecd-trade-union-density-eu12-2026-12-02/raw/external/tud_europe12.csv",
+          "registry_commit": "3afb2bd1d6d53bc7ee563c37fc2e28676233caf7",
+          "sha256": "ccb844ba32755b29b829c547e0349a7edfec892c92631cacf13acabab639ba00",
+          "status": "active"
+        }
+      ]
+    },
+    "oecd-union-density-life-expectancy-2026-12-02": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/oecd-union-density-life-expectancy-2026-12-02/raw/external/tud.csv",
+          "registry_commit": "3afb2bd1d6d53bc7ee563c37fc2e28676233caf7",
+          "sha256": "c4b76973876f0a64f278647a3e5543159e387d39f405899162ddfd87b7a02928",
           "status": "active"
         }
       ]

@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 44,
-    "dataset_count": 44,
-    "file_count": 315,
-    "verified_checksum_files": 315
+    "complete_license_datasets": 47,
+    "dataset_count": 47,
+    "file_count": 323,
+    "verified_checksum_files": 323
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -13,6 +13,7 @@
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
       "census-acs-housing-costs-msa",
+      "detroit-berlin-techno-heritage-2026-12-02",
       "ec-ameco-autumn-2026-2026-11-27",
       "ec-cohesion-absorption-2026-12-01",
       "ecb-distributional-wealth-accounts-2026-12-01",
@@ -42,6 +43,8 @@
       "ine-portugal-municipal-population-2023",
       "oecd-household-distribution-sector-debt-2026-12-01",
       "oecd-share-prices-bond-yields-cpi",
+      "oecd-trade-union-density-eu12-2026-12-02",
+      "oecd-union-density-life-expectancy-2026-12-02",
       "ons-gross-median-weekly-pay",
       "portal-base-contracts-extract-2026-11-29",
       "shi-2026-ssb-adhd-study-estimates",
@@ -54,11 +57,12 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 44,
+    "current_dataset_count": 47,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
       "census-acs-housing-costs-msa",
+      "detroit-berlin-techno-heritage-2026-12-02",
       "ec-ameco-autumn-2026-2026-11-27",
       "ec-cohesion-absorption-2026-12-01",
       "ecb-distributional-wealth-accounts-2026-12-01",
@@ -89,6 +93,8 @@
       "ine-portugal-new-lease-rents",
       "oecd-household-distribution-sector-debt-2026-12-01",
       "oecd-share-prices-bond-yields-cpi",
+      "oecd-trade-union-density-eu12-2026-12-02",
+      "oecd-union-density-life-expectancy-2026-12-02",
       "ons-gross-median-weekly-pay",
       "portal-base-contracts-extract-2026-11-29",
       "shi-2026-ssb-adhd-study-estimates",
@@ -124,14 +130,15 @@
       "displacement-risk-lab-dynamodb",
       "medium-blog"
     ],
-    "active_relationship_count": 47,
-    "canonical_dataset_adoption_coverage": 0.9772727272727273,
-    "canonical_datasets_with_consumers": 43,
+    "active_relationship_count": 50,
+    "canonical_dataset_adoption_coverage": 0.9787234042553191,
+    "canonical_datasets_with_consumers": 46,
     "canonical_datasets_without_consumers": 1,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
       "census-acs-housing-costs-msa",
+      "detroit-berlin-techno-heritage-2026-12-02",
       "ec-ameco-autumn-2026-2026-11-27",
       "ec-cohesion-absorption-2026-12-01",
       "ecb-distributional-wealth-accounts-2026-12-01",
@@ -161,6 +168,8 @@
       "ine-portugal-municipal-population-2023",
       "oecd-household-distribution-sector-debt-2026-12-01",
       "oecd-share-prices-bond-yields-cpi",
+      "oecd-trade-union-density-eu12-2026-12-02",
+      "oecd-union-density-life-expectancy-2026-12-02",
       "online-retail-ii",
       "ons-gross-median-weekly-pay",
       "portal-base-contracts-extract-2026-11-29",
@@ -187,20 +196,20 @@
     "migration_planned_count": 0,
     "migration_required_count": 0,
     "migration_retained_count": 0,
-    "pinned_contract_count": 47,
+    "pinned_contract_count": 50,
     "pinned_contract_coverage": 1.0,
     "uncovered_datasets_without_consumers": []
   },
   "external": {
     "pinned_immutable_identity_sources": 16,
     "redistribution": {
-      "resolved": 50,
-      "unresolved": 54
+      "resolved": 52,
+      "unresolved": 52
     },
     "source_count": 104,
     "source_usage": {
-      "consumer_count": 36,
-      "consumer_references": 97,
+      "consumer_count": 35,
+      "consumer_references": 95,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -212,7 +221,6 @@
         "medium-blog/curvature-prior",
         "medium-blog/estado-novo-legacy",
         "medium-blog/europe-industrial-regions",
-        "medium-blog/europe-pay-ratchet",
         "medium-blog/growth-finite-world",
         "medium-blog/letter-loops",
         "medium-blog/llm-spending-centre",
@@ -253,13 +261,13 @@
     "by_blocker_category": {
       "authoritative-source-identity": 2,
       "dataset-vs-repository-licence-scope": 4,
-      "exact-snapshot-identity": 5,
+      "exact-snapshot-identity": 3,
       "historical-export-route": 1,
       "redistribution-rights": 40
     },
     "external": {
       "actionable": 22,
-      "terminal": 28
+      "terminal": 26
     },
     "legacy": {
       "actionable": 0,
@@ -267,7 +275,7 @@
     },
     "oldest_age_days": 57,
     "oldest_review_date": "2026-10-05",
-    "total_count": 57
+    "total_count": 55
   },
   "schema_version": 1,
   "snapshots": {

@@ -1,0 +1,16 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: oecd-trade-union-density-eu12-2026-12-02
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 3afb2bd1d6d53bc7ee563c37fc2e28676233caf7
+path: datasets/oecd-trade-union-density-eu12-2026-12-02/raw/external/tud_europe12.csv
+sha256: ccb844ba32755b29b829c547e0349a7edfec892c92631cacf13acabab639ba00
+consumer_commit: 23374ed707c4e363586934dcb733fa89af7d2b1c
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/23374ed707c4e363586934dcb733fa89af7d2b1c/data_sources/oecd-trade-union-density-eu12.json
+notes: europe-pay-ratchet reads the 1 stored OECD SDMX response through data_sources/oecd-trade-union-density-eu12.json,
+  which gives each file's snapshot URL, bytes and SHA-256 and keeps the live query as source_url. Before 2026-12-02
+  it downloaded the live API (pinned on 2026-11-30), on 2026-12-02 the live API still returned the same bytes and
+  the reference outputs were reproduced unchanged.

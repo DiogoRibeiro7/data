@@ -1,0 +1,11 @@
+{
+  "dataset_id": "oecd-trade-union-density-eu12-2026-12-02",
+  "external_record": "oecd-trade-union-density-eu12",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/cd8e92401e6e4550760b4c2a8f390b746f47b432/data_sources/oecd-trade-union-density-eu12.json",
+  "domain": [
+    "economics",
+    "labour",
+    "industrial-relations"
+  ],
+  "allow_revised": false
+}

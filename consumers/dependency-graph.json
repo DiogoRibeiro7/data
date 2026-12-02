@@ -298,6 +298,20 @@
           "status": "active"
         },
         {
+          "dataset_id": "oecd-trade-union-density-eu12-2026-12-02",
+          "path": "datasets/oecd-trade-union-density-eu12-2026-12-02/raw/external/tud_europe12.csv",
+          "registry_commit": "3afb2bd1d6d53bc7ee563c37fc2e28676233caf7",
+          "sha256": "ccb844ba32755b29b829c547e0349a7edfec892c92631cacf13acabab639ba00",
+          "status": "active"
+        },
+        {
+          "dataset_id": "oecd-union-density-life-expectancy-2026-12-02",
+          "path": "datasets/oecd-union-density-life-expectancy-2026-12-02/raw/external/tud.csv",
+          "registry_commit": "3afb2bd1d6d53bc7ee563c37fc2e28676233caf7",
+          "sha256": "c4b76973876f0a64f278647a3e5543159e387d39f405899162ddfd87b7a02928",
+          "status": "active"
+        },
+        {
           "dataset_id": "online-retail-ii",
           "path": "datasets/online-retail-ii/raw/online_retail_II.xlsx",
           "registry_commit": "e90eed21a474c0a54ab9bf658c01dbd778bf58f1",
@@ -766,6 +780,30 @@
           "path": "datasets/oecd-share-prices-bond-yields-cpi/raw/finmark_share.csv",
           "registry_commit": "4a7bae8f116aea0831bd8f58e5fe993d74b667ce",
           "sha256": "fe8d95a1b4e513a2ece424e5089a605f0c7d2df03f4efecfe3b107c3f2642efa",
+          "status": "active"
+        }
+      ]
+    },
+    "oecd-trade-union-density-eu12-2026-12-02": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/oecd-trade-union-density-eu12-2026-12-02/raw/external/tud_europe12.csv",
+          "registry_commit": "3afb2bd1d6d53bc7ee563c37fc2e28676233caf7",
+          "sha256": "ccb844ba32755b29b829c547e0349a7edfec892c92631cacf13acabab639ba00",
+          "status": "active"
+        }
+      ]
+    },
+    "oecd-union-density-life-expectancy-2026-12-02": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/oecd-union-density-life-expectancy-2026-12-02/raw/external/tud.csv",
+          "registry_commit": "3afb2bd1d6d53bc7ee563c37fc2e28676233caf7",
+          "sha256": "c4b76973876f0a64f278647a3e5543159e387d39f405899162ddfd87b7a02928",
           "status": "active"
         }
       ]
