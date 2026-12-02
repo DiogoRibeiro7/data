@@ -32,7 +32,7 @@ def metadata() -> dict:
             },
         })
     return {"status": "OK", "data": {
-        "versionNumber": 1, "versionMinorNumber": 0,
+        "versionNumber": 1, "versionMinorNumber": 0, "versionState": "RELEASED",
         "datasetPersistentId": acq.DOI,
         "license": {"uri": "https://creativecommons.org/publicdomain/zero/1.0/"},
         "files": files,
@@ -51,6 +51,7 @@ class ElectoralAcquisitionTests(unittest.TestCase):
     def test_reject_wrong_version_license_and_restriction(self) -> None:
         for field, value in (("versionMinorNumber", 1),
                              ("datasetPersistentId", "doi:wrong"),
+                             ("versionState", "DRAFT"),
                              ("license", {"uri": "https://example.org/terms"})):
             with self.subTest(field=field):
                 payload = metadata()
