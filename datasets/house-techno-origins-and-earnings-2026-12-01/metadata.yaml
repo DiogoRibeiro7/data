@@ -5,17 +5,23 @@ description: Six small tables compiled by hand from public sources for an essay 
   techno. Census population of Detroit and Chicago 1950-2020; production years, list prices and units of the
   Roland TR-808, TB-303 and TR-909 and three TB-303 price points; Forbes' top ten highest-paid DJs 2012-2019;
   the DJ Mag Top 100 number one 1997-2026 with country; and the reference list of founding-generation DJs and
-  producers. Every row carries the URL of the source used.
+  producers. Every row carries the URL of the source used. The rows hold facts (counts, years, prices,
+  names, ranks, roles) and a few short attributed phrases, not copies of the upstream pages, which keep their
+  own terms (see README, Sources and terms).
 domain:
 - music
 - culture
 - urban-history
 - creative-industries
 source:
-  publisher: Diogo Ribeiro (compilation of public sources listed per row)
+  publisher: 'Diogo Ribeiro (compiler). Upstream publishers, named per row: U.S. Census Bureau, WDET, FHFA, Roland
+    Corporation, Wikipedia, Attack Magazine, Forbes (as reproduced by Synthtopia, Spin, Alternative Press, Complex,
+    DJ Mag, The Fader, MusicRadar and Yahoo), DJ Mag, VRT NWS, Rolling Stone, Chicago magazine and Resident Advisor'
   url: https://github.com/DiogoRibeiro7/data/tree/main/datasets/house-techno-origins-and-earnings-2026-12-01
   retrieved_at: '2026-12-01'
-  snapshot: Author compilation from sources retrieved on 1 December 2026
+  snapshot: Author compilation from sources retrieved on 1 December 2026. On 2 December 2026 mirror and
+    mismatched source URLs were replaced with canonical sources checked that day, and notes were revised. No
+    value changed.
 license:
   name: CC BY 4.0
   url: https://creativecommons.org/licenses/by/4.0/
@@ -28,7 +34,7 @@ files:
   role: raw
   format: csv
   encoding: utf-8
-  sha256: 92e8265cf204d34f64898637a75241661a2894b008fb5f95ca341e2ea084b2bd
+  sha256: b57c4cacbee52ba3e0994aa381915c912b04acc548486af2cb5f1b0b754bad24
   row_count: 16
   column_count: 5
   notes: 'Census population of Detroit and Chicago, 1950-2020 (city limits), one row per city and census year.'
@@ -36,18 +42,20 @@ files:
   role: raw
   format: csv
   encoding: utf-8
-  sha256: 4fb83f747546fdfc56a820cb37622495cc27f5c2e1b58368327a667731217327
+  sha256: 7bf4f84011726d5b8644b61b433dd84a59b22599508263df6f8a80e9b308c8f5
   row_count: 3
-  column_count: 8
-  notes: 'Roland TR-808, TB-303 and TR-909: production years, US list price and approximate units made.'
+  column_count: 9
+  notes: 'Roland TR-808, TB-303 and TR-909: production years, US list price and approximate units made. source_url
+    gives the units, secondary_source_url the list price and end year where they come from another source.'
 - path: raw/tb303_price_points.csv
   role: raw
   format: csv
   encoding: utf-8
-  sha256: 9fbd17963b5bdc86909f9e9d0d7d07cdaff0c89fb585d08ec506cf46ca69c8c7
+  sha256: 70f9d918edc2a19acaad36bf16760acb80f8171e54990639c09fd2de61dbcab6
   row_count: 3
   column_count: 6
-  notes: 'Three price points for the TB-303: list price at launch, a mid-1980s second-hand lower bound in Chicago, and a 2014 second-hand lower bound.'
+  notes: 'Three price points for the TB-303: list price at launch, a mid-1980s (1984-1987, undated by the source)
+    second-hand lower bound in Chicago, and a 2014 second-hand lower bound.'
 - path: raw/forbes_top10_djs_2012_2019.csv
   role: raw
   format: csv
@@ -60,7 +68,7 @@ files:
   role: raw
   format: csv
   encoding: utf-8
-  sha256: 2bb9c3a29c52c6c552dfa4017319d392640162eb3336e4e37f4ed292583c5946
+  sha256: 8964e2abb81e1ad01f57a05b25e0b9dadce358e20474056db7e08c6a5f893678
   row_count: 30
   column_count: 5
   notes: 'Number one of the DJ Mag Top 100 DJs public poll, 1997-2026, with the country of the DJ or act.'
@@ -68,7 +76,7 @@ files:
   role: raw
   format: csv
   encoding: utf-8
-  sha256: 9a921dbecaf1c5e01cf53eec1395607240a3e3e8eb79d7be58df3a1fe2e4ae6c
+  sha256: 8ec76ea01e1e6ca78806879636bb4b1f0ebe2962e52668fc9b450aacfeba6988
   row_count: 19
   column_count: 4
   notes: 'The founding-generation DJs and producers of Chicago house, New York garage and Detroit techno named in the companion article, used as the reference list for presence checks.'
