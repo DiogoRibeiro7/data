@@ -315,6 +315,22 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "oecd-trade-union-density-eu12-2026-12-02",
+      "preferred_dataset_id": "oecd-trade-union-density-eu12-2026-12-02",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "oecd-union-density-life-expectancy-2026-12-02",
+      "preferred_dataset_id": "oecd-union-density-life-expectancy-2026-12-02",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "online-retail-ii",
       "preferred_dataset_id": "online-retail-ii",
       "rationale": null,
@@ -874,7 +890,7 @@
       "title": "OECD: share price indices, long-term government bond yields and consumer prices, 23 markets, 1914-2025"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -889,7 +905,7 @@
       "title": "OECD SDMX response: trade union density (DF_TUD), twelve EU countries, 1960-2025, retrieved 2026-11-30 (snapshot 2026-12-02)"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -1072,10 +1088,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 47,
+    "active_consumer_relationship_count": 49,
     "active_count": 46,
     "canonical_dataset_count": 46,
-    "current_consumer_relationship_count": 47,
+    "current_consumer_relationship_count": 49,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,

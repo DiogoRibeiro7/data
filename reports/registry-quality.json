@@ -7,9 +7,7 @@
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
-      "ine-portugal-new-lease-rents",
-      "oecd-trade-union-density-eu12-2026-12-02",
-      "oecd-union-density-life-expectancy-2026-12-02"
+      "ine-portugal-new-lease-rents"
     ],
     "added_datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
@@ -44,6 +42,8 @@
       "ine-portugal-municipal-population-2023",
       "oecd-household-distribution-sector-debt-2026-12-01",
       "oecd-share-prices-bond-yields-cpi",
+      "oecd-trade-union-density-eu12-2026-12-02",
+      "oecd-union-density-life-expectancy-2026-12-02",
       "ons-gross-median-weekly-pay",
       "portal-base-contracts-extract-2026-11-29",
       "shi-2026-ssb-adhd-study-estimates",
@@ -105,9 +105,7 @@
     ],
     "datasets_removed_since_baseline": [],
     "exemptions": {
-      "ine-portugal-new-lease-rents": "Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.",
-      "oecd-trade-union-density-eu12-2026-12-02": "Acquired on 2026-12-02 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/cd8e92401e6e4550760b4c2a8f390b746f47b432/data_sources/oecd-trade-union-density-eu12.json. medium-blog/europe-pay-ratchet switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
-      "oecd-union-density-life-expectancy-2026-12-02": "Acquired on 2026-12-02 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/cd8e92401e6e4550760b4c2a8f390b746f47b432/data_sources/oecd-union-density-life-expectancy.json. medium-blog/social-contract-break-dates switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
+      "ine-portugal-new-lease-rents": "Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes."
     },
     "uncovered_datasets": []
   },
@@ -130,10 +128,10 @@
       "displacement-risk-lab-dynamodb",
       "medium-blog"
     ],
-    "active_relationship_count": 47,
-    "canonical_dataset_adoption_coverage": 0.9347826086956522,
-    "canonical_datasets_with_consumers": 43,
-    "canonical_datasets_without_consumers": 3,
+    "active_relationship_count": 49,
+    "canonical_dataset_adoption_coverage": 0.9782608695652174,
+    "canonical_datasets_with_consumers": 45,
+    "canonical_datasets_without_consumers": 1,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -167,6 +165,8 @@
       "ine-portugal-municipal-population-2023",
       "oecd-household-distribution-sector-debt-2026-12-01",
       "oecd-share-prices-bond-yields-cpi",
+      "oecd-trade-union-density-eu12-2026-12-02",
+      "oecd-union-density-life-expectancy-2026-12-02",
       "online-retail-ii",
       "ons-gross-median-weekly-pay",
       "portal-base-contracts-extract-2026-11-29",
@@ -180,15 +180,11 @@
       "world-bank-wgi-2026-12-01"
     ],
     "datasets_without_consumers": [
-      "ine-portugal-new-lease-rents",
-      "oecd-trade-union-density-eu12-2026-12-02",
-      "oecd-union-density-life-expectancy-2026-12-02"
+      "ine-portugal-new-lease-rents"
     ],
     "deprecated_relationship_count": 0,
     "exempted_datasets_without_consumers": [
-      "ine-portugal-new-lease-rents",
-      "oecd-trade-union-density-eu12-2026-12-02",
-      "oecd-union-density-life-expectancy-2026-12-02"
+      "ine-portugal-new-lease-rents"
     ],
     "migration_applicable_relationship_count": 0,
     "migration_coverage": 1.0,
@@ -197,7 +193,7 @@
     "migration_planned_count": 0,
     "migration_required_count": 0,
     "migration_retained_count": 0,
-    "pinned_contract_count": 47,
+    "pinned_contract_count": 49,
     "pinned_contract_coverage": 1.0,
     "uncovered_datasets_without_consumers": []
   },
@@ -209,8 +205,8 @@
     },
     "source_count": 104,
     "source_usage": {
-      "consumer_count": 36,
-      "consumer_references": 97,
+      "consumer_count": 35,
+      "consumer_references": 95,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -222,7 +218,6 @@
         "medium-blog/curvature-prior",
         "medium-blog/estado-novo-legacy",
         "medium-blog/europe-industrial-regions",
-        "medium-blog/europe-pay-ratchet",
         "medium-blog/growth-finite-world",
         "medium-blog/letter-loops",
         "medium-blog/llm-spending-centre",

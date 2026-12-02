@@ -1136,9 +1136,7 @@
       },
       "redistribution": "allowed",
       "storage": "authoritative-upstream",
-      "consumers": [
-        "medium-blog/europe-pay-ratchet"
-      ],
+      "consumers": [],
       "path": "external/oecd-trade-union-density-eu12"
     },
     {
@@ -1152,9 +1150,7 @@
       },
       "redistribution": "allowed",
       "storage": "authoritative-upstream",
-      "consumers": [
-        "medium-blog/social-contract-break-dates"
-      ],
+      "consumers": [],
       "path": "external/oecd-union-density-life-expectancy"
     },
     {

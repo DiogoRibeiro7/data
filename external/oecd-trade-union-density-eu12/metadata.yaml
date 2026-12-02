@@ -14,6 +14,7 @@ usage:
   redistribution: allowed
   attribution_required: true
   note: >-
+    Since 2026-12-02 the consumer reads the exact responses stored as the canonical dataset oecd-trade-union-density-eu12-2026-12-02; this record keeps the history of the live-API pins.
     One SDMX-CSV response with trade union density in per cent of employees (OECD.ELS.SAE
     DSD_TUD_CBC@DF_TUD 1.0, MEASURE TUD, UNIT PT_SAL) for Austria, Belgium, Germany, Denmark, Spain,
     Finland, France, Greece, Italy, the Netherlands, Portugal and Sweden, 1960-2025. Two complete
@@ -24,8 +25,6 @@ usage:
     from 1977 to 2016 plus 2020, Portugal has 20 scattered years from 1973 to 2020, and the other
     countries end in 2023 or 2024. The consumer fills interior gaps of up to three years by linear
     interpolation and leaves longer gaps missing. No bytes are mirrored here.
-consumers:
-  - medium-blog/europe-pay-ratchet
 medium_blog:
   folder: europe-pay-ratchet
   contract: data_sources/oecd-trade-union-density-eu12.json

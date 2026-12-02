@@ -10,14 +10,6 @@
     {
       "dataset_id": "ine-portugal-new-lease-rents",
       "rationale": "Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes."
-    },
-    {
-      "dataset_id": "oecd-trade-union-density-eu12-2026-12-02",
-      "rationale": "Acquired on 2026-12-02 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/cd8e92401e6e4550760b4c2a8f390b746f47b432/data_sources/oecd-trade-union-density-eu12.json. medium-blog/europe-pay-ratchet switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
-    },
-    {
-      "dataset_id": "oecd-union-density-life-expectancy-2026-12-02",
-      "rationale": "Acquired on 2026-12-02 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/cd8e92401e6e4550760b4c2a8f390b746f47b432/data_sources/oecd-union-density-life-expectancy.json. medium-blog/social-contract-break-dates switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
     }
   ]
 }

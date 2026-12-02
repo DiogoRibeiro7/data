@@ -8,8 +8,8 @@ and the committed consumer catalog. Do not edit it by hand.
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **47**
-- Current consumer relationships: **47**
+- Active consumer relationships: **49**
+- Current consumer relationships: **49**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -54,8 +54,8 @@ and the committed consumer catalog. Do not edit it by hand.
 | `ine-portugal-new-lease-rents` | active | -- | ine-portugal-new-lease-rents | 0 | 0 |
 | `oecd-household-distribution-sector-debt-2026-12-01` | active | -- | oecd-household-distribution-sector-debt-2026-12-01 | 1 | 0 |
 | `oecd-share-prices-bond-yields-cpi` | active | -- | oecd-share-prices-bond-yields-cpi | 1 | 0 |
-| `oecd-trade-union-density-eu12-2026-12-02` | active | -- | oecd-trade-union-density-eu12-2026-12-02 | 0 | 0 |
-| `oecd-union-density-life-expectancy-2026-12-02` | active | -- | oecd-union-density-life-expectancy-2026-12-02 | 0 | 0 |
+| `oecd-trade-union-density-eu12-2026-12-02` | active | -- | oecd-trade-union-density-eu12-2026-12-02 | 1 | 0 |
+| `oecd-union-density-life-expectancy-2026-12-02` | active | -- | oecd-union-density-life-expectancy-2026-12-02 | 1 | 0 |
 | `online-retail-ii` | active | -- | online-retail-ii | 1 | 0 |
 | `ons-gross-median-weekly-pay` | active | -- | ons-gross-median-weekly-pay | 1 | 0 |
 | `portal-base-contracts-extract-2026-11-29` | active | -- | portal-base-contracts-extract-2026-11-29 | 1 | 0 |
@@ -115,6 +115,8 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `ine-portugal-municipal-population-2023` | current | `ine-portugal-municipal-population-2023` | -- |
 | `medium-blog` | `oecd-household-distribution-sector-debt-2026-12-01` | current | `oecd-household-distribution-sector-debt-2026-12-01` | -- |
 | `medium-blog` | `oecd-share-prices-bond-yields-cpi` | current | `oecd-share-prices-bond-yields-cpi` | -- |
+| `medium-blog` | `oecd-trade-union-density-eu12-2026-12-02` | current | `oecd-trade-union-density-eu12-2026-12-02` | -- |
+| `medium-blog` | `oecd-union-density-life-expectancy-2026-12-02` | current | `oecd-union-density-life-expectancy-2026-12-02` | -- |
 | `medium-blog` | `online-retail-ii` | current | `online-retail-ii` | -- |
 | `medium-blog` | `portal-base-contracts-extract-2026-11-29` | current | `portal-base-contracts-extract-2026-11-29` | -- |
 | `medium-blog` | `shi-2026-ssb-adhd-study-estimates` | current | `shi-2026-ssb-adhd-study-estimates` | -- |

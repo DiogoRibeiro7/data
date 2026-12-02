@@ -14,6 +14,7 @@ usage:
   redistribution: allowed
   attribution_required: true
   note: >-
+    Since 2026-12-02 the consumer reads the exact responses stored as the canonical dataset oecd-union-density-life-expectancy-2026-12-02; this record keeps the history of the live-API pins.
     Two SDMX-CSV responses for the United States, the United Kingdom, Austria, Belgium, Denmark,
     Finland, France, Germany, Italy, the Netherlands, Norway, Sweden and Switzerland, 1960-2024:
     trade union density in per cent of employees (OECD.ELS.SAE DSD_TUD_CBC@DF_TUD 1.0, MEASURE TUD,
@@ -24,8 +25,6 @@ usage:
     as they are: life expectancy for the United Kingdom is missing in 1962-1969 and 1972-1979, for
     Denmark in 1961-1966 and for Italy in several 1960s years; union density for the United States is
     missing in 1981-1982 and for France before 1971. No bytes are mirrored here.
-consumers:
-  - medium-blog/social-contract-break-dates
 medium_blog:
   folder: social-contract-break-dates
   contract: data_sources/oecd-union-density-life-expectancy.json
