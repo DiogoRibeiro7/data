@@ -1,0 +1,11 @@
+year,area,indicator,value,unit,source_name,source_url,note
+2024,Eivissa-Formentera,tourists,3667320,persons,AETIB from FRONTUR/EGATUR microdata,https://www.caib.es/sites/estadistiquesdelturisme/f/503838,Provisional. Tourists with the islands as main destination
+2024,Eivissa-Formentera,overnight_stays,23186974,nights,AETIB from FRONTUR/EGATUR microdata,https://www.caib.es/sites/estadistiquesdelturisme/f/503838,Provisional
+2024,Eivissa-Formentera,average_stay,6.3,nights,AETIB from FRONTUR/EGATUR microdata,https://www.caib.es/sites/estadistiquesdelturisme/f/503838,Provisional
+2024,Eivissa-Formentera,tourist_spending,4416.4,EUR million,AETIB from FRONTUR/EGATUR microdata,https://www.caib.es/sites/estadistiquesdelturisme/f/503838,Provisional
+2024,Eivissa-Formentera,tourists_from_uk,821620,persons,AETIB from FRONTUR/EGATUR microdata,https://www.caib.es/sites/estadistiquesdelturisme/f/503838,Provisional. 22.4% of the total
+2023,Ibiza,tourist_pressure,2123,visitors per 100 residents,IbizaPreservation sustainability report via Noudiari,https://www.noudiari.es/?p=497049,
+2024,Ibiza,tourist_pressure,2028,visitors per 100 residents,IbizaPreservation sustainability report via Noudiari,https://www.noudiari.es/?p=497049,
+2017,Ibiza,peak_human_pressure,336903,persons on the island on the busiest day,Ibestat human pressure indicator via Periodico de Ibiza,https://www.periodicodeibiza.es/pitiusas/ibiza/2025/03/07/2340495/dia-mas-gente-ibiza-formentera-fue-agosto-2024-casi-343000-personas.html,"9 August 2017, record of the series for Ibiza alone (available from 2016)"
+2023,Ibiza,peak_human_pressure,320859,persons on the island on the busiest day,Ibestat human pressure indicator via Periodico de Ibiza,https://www.periodicodeibiza.es/pitiusas/ibiza/2025/03/07/2340495/dia-mas-gente-ibiza-formentera-fue-agosto-2024-casi-343000-personas.html,"9 August 2023. A monthly release in 2023 printed 340,953 for the same day"
+2024,Ibiza,peak_human_pressure,309218,persons on the island on the busiest day,Ibestat human pressure indicator via Periodico de Ibiza,https://www.periodicodeibiza.es/pitiusas/ibiza/2025/03/07/2340495/dia-mas-gente-ibiza-formentera-fue-agosto-2024-casi-343000-personas.html,"16 August 2024. A later article printed 332,015 for the same day"
