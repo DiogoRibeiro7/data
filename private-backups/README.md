@@ -1,0 +1,30 @@
+# Private backups of restricted sources
+
+Each file here asks the workflow [`r2-restricted-backup.yml`](../.github/workflows/r2-restricted-backup.yml)
+to keep a private copy of one source whose licence does not allow storing its bytes in this public
+repository. The files listed in the consumer contract are downloaded, checked against their pinned
+SHA-256 and stored only in the private R2 bucket, under `restricted/sha256/<hash>`, with a manifest at
+`restricted/manifests/<external record>.json`. Nothing is committed here and nothing is published.
+
+The copies exist so the owner can still reproduce an article if an upstream file changes or
+disappears. To restore one source on your own machine, with the four R2 variables in the environment:
+
+```sh
+python scripts/backup_restricted_to_r2.py --restore roses-wolf-regional-gdp-v7 --to restored
+```
+
+Current backups:
+
+- `freddie-mac-pmms-fred`: FRED's MORTGAGE30US download (Freddie Mac PMMS), read by Medium-Blog/rent-or-buy-us.
+- `roses-wolf-regional-gdp-v7`: the Rosés-Wolf v7 workbook and shapefile, read by Medium-Blog/europe-industrial-regions.
+- `miller-2008-suffrage-mortality-finance`: two Stata files of Miller (2008), read by Medium-Blog/suffrage-public-health.
+
+Format of a request:
+
+```json
+{
+  "external_record": "<id in external/>",
+  "contract_url": "https://raw.githubusercontent.com/<owner>/<repo>/<commit>/data_sources/<name>.json",
+  "reason": "<why the bytes cannot be stored in the public registry>"
+}
+```

@@ -1,0 +1,5 @@
+{
+  "external_record": "roses-wolf-regional-gdp-v7",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/055188d239698c852cb1dd66071b6a2452729f29/data_sources/roses-wolf-regional-gdp-v7.json",
+  "reason": "The data-set page asks for a citation but states no licence or redistribution terms, so the bytes cannot be stored in the public registry."
+}
