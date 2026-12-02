@@ -17,7 +17,10 @@ The following file identities were observed in the successful reproducibility wo
 | --- | ---: | --- |
 | [1999-2024_CHES_dataset_meansV2.csv](https://github.com/chesdata/chesdata.github.io/releases/download/ches-trend/1999-2024_CHES_dataset_meansV2.csv) | 634466 | `254384ab9f542bbaa62ec7e0dc36f2d0cc0471629c2c9587d0ecaed34914a033` |
 
-**Consumer:** [llm-spending-centre](https://github.com/DiogoRibeiro7/Medium-Blog/blob/aacc507e33a525e338f3fd046b52f33db29c5888/llm-spending-centre/README.md), pinned at `aacc507e33a525e338f3fd046b52f33db29c5888`. [Acquisition and analysis](https://github.com/DiogoRibeiro7/Medium-Blog/blob/aacc507e33a525e338f3fd046b52f33db29c5888/llm-spending-centre/historical_reference.py). [Verified run](https://github.com/DiogoRibeiro7/Medium-Blog/actions/runs/46742608577).
+**Consumers:**
+
+- [llm-spending-centre](https://github.com/DiogoRibeiro7/Medium-Blog/blob/aacc507e33a525e338f3fd046b52f33db29c5888/llm-spending-centre/README.md), pinned at `aacc507e33a525e338f3fd046b52f33db29c5888`. [Acquisition and analysis](https://github.com/DiogoRibeiro7/Medium-Blog/blob/aacc507e33a525e338f3fd046b52f33db29c5888/llm-spending-centre/historical_reference.py). [Verified run](https://github.com/DiogoRibeiro7/Medium-Blog/actions/runs/46742608577).
+- [psd-name-outlived-party](https://github.com/DiogoRibeiro7/Medium-Blog/blob/322b9c20a8bbf8879ff5c48573973d04bcc29884/psd-name-outlived-party/README.md), pinned at `322b9c20a8bbf8879ff5c48573973d04bcc29884`. Reuses the same file and digest, with no new acquisition. [Acquisition and verification](https://github.com/DiogoRibeiro7/Medium-Blog/blob/322b9c20a8bbf8879ff5c48573973d04bcc29884/psd-name-outlived-party/ches.py). Reads `year`, `country`, `party_id`, `party`, `family`, `vote`, `lrgen`, `lrecon`, `galtan` and `immigrate_policy`. Downloaded into an ignored cache and checked against the SHA-256 above. Only aggregate numbers and figures are committed.
 
 ## Outstanding rights review
 

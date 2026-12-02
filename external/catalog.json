@@ -184,7 +184,8 @@
       "redistribution": "unresolved",
       "storage": "authoritative-upstream",
       "consumers": [
-        "medium-blog/llm-spending-centre"
+        "medium-blog/llm-spending-centre",
+        "medium-blog/psd-name-outlived-party"
       ],
       "path": "external/ches-europe-trend-1999-2024",
       "resolution": {
