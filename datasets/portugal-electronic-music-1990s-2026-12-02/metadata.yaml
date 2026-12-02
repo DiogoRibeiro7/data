@@ -28,7 +28,7 @@ files:
   role: raw
   format: csv
   encoding: utf-8
-  sha256: 57c60b84a0ae1aa55f1c9e6b62c575c7b6454b6374c7f344566029a569313645
+  sha256: 119f8e97455c801eb3c7c3455800cdd645ff4ac624e3c9ed0225baf423c444a3
   row_count: 28
   column_count: 8
   notes: 'Dated events of Portuguese electronic dance music, 1982-2026: clubs, raves, records, press, festivals, a chart entry, and the revival (Paraíso label, compilations and film). One source URL per row. A documented list, not a census of clubs or raves.'
@@ -36,7 +36,7 @@ files:
   role: raw
   format: csv
   encoding: utf-8
-  sha256: c402b67394de49a28b65c64fe25f210e20bdb77f39e9982dbbb48bab6187174c
+  sha256: 75a8dd081b30b3135f931d424808659915ff0b0c83613c3a7e200395c09e951a
   row_count: 14
   column_count: 8
   notes: 'Long format, one reported figure per row: sales claimed in an artist biography, sound and light power of the 1994 Santa Maria da Feira rave as quoted from the press of the time, order-of-magnitude rave attendance, Boom Festival attendance in 1997 and 2014, the UK week sales of Touch Me, figures about the Paraíso film, and the value stated by an organiser of 1990s revival parties. The basis column says who reported each figure. None is audited.'
