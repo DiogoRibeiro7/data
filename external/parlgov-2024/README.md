@@ -51,3 +51,43 @@ The stable release is not a source for July 2023 onward. Crosswalk
 party IDs, election types, caretaker governments and political entities;
 do not concatenate sources as if they were independent elections.
 No implemented consumer or accepted analytical archive is claimed.
+
+## Executable acquisition
+
+Use the [local acquisition script](../../scripts/acquire_electoral_sources.py)
+with Python 3.12+ (standard library only). Run from the registry root:
+
+```bash
+python scripts/acquire_electoral_sources.py discover-parlgov \
+  --output "$HOME/electoral-staging/parlgov-discovery" \
+  --review-note "Reviewed ParlGov CC0 release and local research use"
+python scripts/acquire_electoral_sources.py stage \
+  --plan "$HOME/electoral-staging/parlgov-discovery/plan.json" \
+  --output "$HOME/electoral-staging/parlgov-v1"
+```
+
+Discovery retrieves the precise Dataverse 1.0 file inventory, checks DOI,
+released version, explicit CC0 and unrestricted file status, and refuses
+ambiguous SQLite/codebook candidates. It records the original metadata
+locally and pins publisher size/checksum. The staging command preserves
+original file bytes, checks their size, format and publisher checksum,
+and records actual SHA-256 in a receipt. Keep the receipt SHA-256 from the
+terminal in trusted run evidence, then verify offline:
+
+```bash
+python scripts/acquire_electoral_sources.py verify \
+  --directory "$HOME/electoral-staging/parlgov-v1" \
+  --receipt-sha256 <trusted-receipt-sha256>
+```
+
+The optional manual **Electoral source acquisition — ParlGov** workflow
+performs the same live steps and uploads the reviewed plan and receipt
+only. No source bytes or original Dataverse metadata are uploaded or
+committed. A checksum receipt is not a canonical approval or a validated
+relational schema. If discovery fails, inspect the upstream version and
+file metadata; never switch to a floating latest release to bypass it.
+
+The REPDEM election codebook identifies ParlGov as an input source.
+Accordingly, overlap checks may find coding discrepancies but are not
+independent verification of electoral facts. Use original national
+electoral authorities for genuinely independent spot checks.
