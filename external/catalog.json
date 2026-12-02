@@ -1131,20 +1131,15 @@
       "publisher": "Organisation for Economic Co-operation and Development (OECD); union density from the OECD/AIAS ICTWSS database",
       "source_url": "https://sdmx.oecd.org/public/rest/data",
       "license": {
-        "name": "OECD terms and conditions (open access, attribution)",
+        "name": "OECD Terms and Conditions, section 3 (Data): distribution for any purpose with attribution",
         "url": "https://www.oecd.org/en/about/terms-conditions.html"
       },
-      "redistribution": "unresolved",
+      "redistribution": "allowed",
       "storage": "authoritative-upstream",
       "consumers": [
         "medium-blog/europe-pay-ratchet"
       ],
-      "path": "external/oecd-trade-union-density-eu12",
-      "resolution": {
-        "review_status": "terminal",
-        "terminal": true,
-        "blocker_category": "exact-snapshot-identity"
-      }
+      "path": "external/oecd-trade-union-density-eu12"
     },
     {
       "id": "oecd-union-density-life-expectancy",
@@ -1152,20 +1147,15 @@
       "publisher": "Organisation for Economic Co-operation and Development (OECD); union density from the OECD/AIAS ICTWSS database",
       "source_url": "https://sdmx.oecd.org/public/rest/data",
       "license": {
-        "name": "OECD terms and conditions (open access, attribution)",
+        "name": "OECD Terms and Conditions, section 3 (Data): distribution for any purpose with attribution",
         "url": "https://www.oecd.org/en/about/terms-conditions.html"
       },
-      "redistribution": "unresolved",
+      "redistribution": "allowed",
       "storage": "authoritative-upstream",
       "consumers": [
         "medium-blog/social-contract-break-dates"
       ],
-      "path": "external/oecd-union-density-life-expectancy",
-      "resolution": {
-        "review_status": "terminal",
-        "terminal": true,
-        "blocker_category": "exact-snapshot-identity"
-      }
+      "path": "external/oecd-union-density-life-expectancy"
     },
     {
       "id": "oecd-venture-capital-investments",

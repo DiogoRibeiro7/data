@@ -5,13 +5,13 @@ title: "OECD SDMX responses: trade union density (DF_TUD) and life expectancy at
 publisher: "Organisation for Economic Co-operation and Development (OECD); union density from the OECD/AIAS ICTWSS database"
 source_url: "https://sdmx.oecd.org/public/rest/data"
 license:
-  name: "OECD terms and conditions (open access, attribution)"
+  name: "OECD Terms and Conditions, section 3 (Data): distribution for any purpose with attribution"
   url: "https://www.oecd.org/en/about/terms-conditions.html"
-redistribution: unresolved
+redistribution: allowed
 storage: authoritative-upstream
 usage:
   storage: consumer-downloads-and-verifies
-  redistribution: unresolved
+  redistribution: allowed
   attribution_required: true
   note: >-
     Two SDMX-CSV responses for the United States, the United Kingdom, Austria, Belgium, Denmark,
@@ -26,21 +26,6 @@ usage:
     missing in 1981-1982 and for France before 1971. No bytes are mirrored here.
 consumers:
   - medium-blog/social-contract-break-dates
-resolution:
-  review_status: terminal
-  last_reviewed: 2026-11-28
-  blocker_category: exact-snapshot-identity
-  blocker_summary: >-
-    The OECD API serves only the current vintage, so the recorded hashes identify a retrieval that
-    can be repeated only while the OECD serves the same data; no snapshot is stored.
-  evidence:
-    - "https://sdmx.oecd.org/public/rest/dataflow/OECD.ELS.SAE/DSD_TUD_CBC@DF_TUD/1.0"
-    - "https://sdmx.oecd.org/public/rest/dataflow/OECD.ELS.HD/DSD_HEALTH_STAT@DF_LE/1.1"
-    - "https://www.oecd.org/en/about/terms-conditions.html"
-  next_action: >-
-    If the series must stay replayable after an OECD revision, propose a canonical snapshot of these
-    two responses (see the data-platform-lab proposal postwar-settlement-panel).
-  terminal: true
 medium_blog:
   folder: social-contract-break-dates
   contract: data_sources/oecd-union-density-life-expectancy.json
