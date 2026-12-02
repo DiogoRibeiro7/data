@@ -28,7 +28,7 @@ files:
   role: raw
   format: csv
   encoding: utf-8
-  sha256: 119f8e97455c801eb3c7c3455800cdd645ff4ac624e3c9ed0225baf423c444a3
+  sha256: f809939ea963a247d3716cd39bdba4678ab8d1a5b8eb1498a49751bb5023865f
   row_count: 28
   column_count: 8
   notes: 'Dated events of Portuguese electronic dance music, 1982-2026: clubs, raves, records, press, festivals, a chart entry, and the revival (Paraíso label, compilations and film). One source URL per row. A documented list, not a census of clubs or raves.'
