@@ -14,13 +14,12 @@ usage:
   redistribution: public-domain-federal-work
   attribution_required: false
   note: >-
+    Since 2026-12-02 the consumer reads the exact files stored as the canonical dataset boem-gulf-of-mexico-lease-sale-bids-2026-12-02; this record keeps the history of the live-host pins.
     Medium-Blog/auction-entry-boem downloads, for sales 231 to 248 (2013-2016), BOEM's
     fixed-format bid archive, sale statistics and final bid recap, and for sales 249 to
     BBG3 the parsed bid table of the game- and auction-theory case study at a pinned
     GitLab commit (itself built from BOEM files and checked against BOEM's totals). It
     verifies the SHA-256 recorded here and rebuilds the bid table at each run.
-consumers:
-  - medium-blog/auction-entry-boem
 medium_blog:
   folder: auction-entry-boem
   contract: data_sources/boem-gulf-of-mexico-lease-sale-bids.json

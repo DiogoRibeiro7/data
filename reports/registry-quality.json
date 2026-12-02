@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 41,
-    "dataset_count": 41,
-    "file_count": 283,
-    "verified_checksum_files": 283
+    "complete_license_datasets": 43,
+    "dataset_count": 43,
+    "file_count": 309,
+    "verified_checksum_files": 309
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -11,6 +11,7 @@
     ],
     "added_datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
+      "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
       "census-acs-housing-costs-msa",
       "ec-ameco-autumn-2026-2026-11-27",
       "ec-cohesion-absorption-2026-12-01",
@@ -33,6 +34,7 @@
       "eurostat-services-energy-time",
       "eurostat-services-relative-prices",
       "eurostat-urban-audit-cities-fuas-2026-12-01",
+      "imhof-wallimann-bid-rigging-tenders-2026-12-02",
       "ine-portugal-centre-users-homes-2026-12-01",
       "ine-portugal-metro-ridership-2026-12-01",
       "ine-portugal-municipal-infrastructure-2026-12-01",
@@ -51,9 +53,10 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 41,
+    "current_dataset_count": 43,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
+      "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
       "census-acs-housing-costs-msa",
       "ec-ameco-autumn-2026-2026-11-27",
       "ec-cohesion-absorption-2026-12-01",
@@ -76,6 +79,7 @@
       "eurostat-services-energy-time",
       "eurostat-services-relative-prices",
       "eurostat-urban-audit-cities-fuas-2026-12-01",
+      "imhof-wallimann-bid-rigging-tenders-2026-12-02",
       "ine-portugal-centre-users-homes-2026-12-01",
       "ine-portugal-metro-ridership-2026-12-01",
       "ine-portugal-municipal-infrastructure-2026-12-01",
@@ -118,12 +122,13 @@
       "displacement-risk-lab-dynamodb",
       "medium-blog"
     ],
-    "active_relationship_count": 44,
-    "canonical_dataset_adoption_coverage": 0.975609756097561,
-    "canonical_datasets_with_consumers": 40,
+    "active_relationship_count": 46,
+    "canonical_dataset_adoption_coverage": 0.9767441860465116,
+    "canonical_datasets_with_consumers": 42,
     "canonical_datasets_without_consumers": 1,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
+      "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
       "census-acs-housing-costs-msa",
       "ec-ameco-autumn-2026-2026-11-27",
       "ec-cohesion-absorption-2026-12-01",
@@ -146,6 +151,7 @@
       "eurostat-services-energy-time",
       "eurostat-services-relative-prices",
       "eurostat-urban-audit-cities-fuas-2026-12-01",
+      "imhof-wallimann-bid-rigging-tenders-2026-12-02",
       "ine-portugal-centre-users-homes-2026-12-01",
       "ine-portugal-metro-ridership-2026-12-01",
       "ine-portugal-municipal-infrastructure-2026-12-01",
@@ -178,7 +184,7 @@
     "migration_planned_count": 0,
     "migration_required_count": 0,
     "migration_retained_count": 0,
-    "pinned_contract_count": 44,
+    "pinned_contract_count": 46,
     "pinned_contract_coverage": 1.0,
     "uncovered_datasets_without_consumers": []
   },
@@ -190,8 +196,8 @@
     },
     "source_count": 104,
     "source_usage": {
-      "consumer_count": 38,
-      "consumer_references": 99,
+      "consumer_count": 36,
+      "consumer_references": 97,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -200,8 +206,6 @@
         "ds-projects-portfolio",
         "empirical-analysis-r",
         "medium-blog/airline-operations-optimization",
-        "medium-blog/auction-entry-boem",
-        "medium-blog/bid-rigging-screens",
         "medium-blog/curvature-prior",
         "medium-blog/estado-novo-legacy",
         "medium-blog/europe-industrial-regions",

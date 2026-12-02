@@ -74,6 +74,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
+          "path": "datasets/boem-gulf-of-mexico-lease-sale-bids-2026-12-02/raw/boem/231/data.zip",
+          "registry_commit": "2b87573933d62dd0995436cd70ef96eeec25b033",
+          "sha256": "46921e1b73c2f8c5b42a2a4e8e2d0815d5f8de001b915a7e7822ec0ecec2914c",
+          "status": "active"
+        },
+        {
           "dataset_id": "census-acs-housing-costs-msa",
           "path": "datasets/census-acs-housing-costs-msa/raw/acsdt1y2023-b25077.dat",
           "registry_commit": "547c25d42b5607c6c29fc60918b8fb74b42d5b2e",
@@ -228,6 +235,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "imhof-wallimann-bid-rigging-tenders-2026-12-02",
+          "path": "datasets/imhof-wallimann-bid-rigging-tenders-2026-12-02/raw/Italiandata.csv",
+          "registry_commit": "2b87573933d62dd0995436cd70ef96eeec25b033",
+          "sha256": "58b1d0f2960c6439c5bbe6e7c1eeb2d246866c52db15af5ea73a580f76b0c038",
+          "status": "active"
+        },
+        {
           "dataset_id": "ine-portugal-centre-users-homes-2026-12-01",
           "path": "datasets/ine-portugal-centre-users-homes-2026-12-01/raw/commute_in_share.json",
           "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
@@ -338,6 +352,18 @@
           "path": "datasets/bls-cpi-rent-us-metros/raw/CUUR0000SEHA.csv",
           "registry_commit": "547c25d42b5607c6c29fc60918b8fb74b42d5b2e",
           "sha256": "62795a0ad3241321ea98ce53732950e2ba35551ff044699749f2ef088f6376ba",
+          "status": "active"
+        }
+      ]
+    },
+    "boem-gulf-of-mexico-lease-sale-bids-2026-12-02": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/boem-gulf-of-mexico-lease-sale-bids-2026-12-02/raw/boem/231/data.zip",
+          "registry_commit": "2b87573933d62dd0995436cd70ef96eeec25b033",
+          "sha256": "46921e1b73c2f8c5b42a2a4e8e2d0815d5f8de001b915a7e7822ec0ecec2914c",
           "status": "active"
         }
       ]
@@ -618,6 +644,18 @@
           "path": "datasets/eurostat-urban-audit-cities-fuas-2026-12-01/raw/eu_pop_city.json",
           "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
           "sha256": "53d488ccb020160d67fa972c49860fcfa810e6bc0253dde31ad303e7dfdcd089",
+          "status": "active"
+        }
+      ]
+    },
+    "imhof-wallimann-bid-rigging-tenders-2026-12-02": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/imhof-wallimann-bid-rigging-tenders-2026-12-02/raw/Italiandata.csv",
+          "registry_commit": "2b87573933d62dd0995436cd70ef96eeec25b033",
+          "sha256": "58b1d0f2960c6439c5bbe6e7c1eeb2d246866c52db15af5ea73a580f76b0c038",
           "status": "active"
         }
       ]

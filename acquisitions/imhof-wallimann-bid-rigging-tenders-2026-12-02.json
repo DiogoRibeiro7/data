@@ -1,0 +1,7 @@
+{
+  "dataset_id": "imhof-wallimann-bid-rigging-tenders-2026-12-02",
+  "external_record": "imhof-wallimann-bid-rigging-tenders",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/4985bab8b346df1c1a3e3859b52ae89d031bf3e1/data_sources/imhof-wallimann-bid-rigging-tenders.json",
+  "domain": ["economics", "auctions", "competition-policy"],
+  "allow_revised": false
+}
