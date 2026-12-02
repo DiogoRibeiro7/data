@@ -1,0 +1,40 @@
+schema_version: 1
+id: imhof-wallimann-bid-rigging-tenders-2026-12-02
+title: Swiss, Japanese (Okinawa) and Italian tender data for detecting bid-rigging coalitions (snapshot
+  2026-12-01)
+description: Exact upstream files behind the external reference imhof-wallimann-bid-rigging-tenders, downloaded
+  on 2026-12-01 in GitHub Actions and checked against the consumer contract, so consumers read immutable
+  bytes instead of the live host. 3 files.
+domain:
+- economics
+- auctions
+- competition-policy
+source:
+  publisher: Hannes Wallimann (Mendeley Data)
+  url: https://data.mendeley.com/datasets/x8jwmbcpgn/1
+  retrieved_at: '2026-12-01'
+  snapshot: 3 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/4985bab8b346df1c1a3e3859b52ae89d031bf3e1/data_sources/imhof-wallimann-bid-rigging-tenders.json
+license:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistribution: allowed
+files:
+- path: raw/Italiandata.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 58b1d0f2960c6439c5bbe6e7c1eeb2d246866c52db15af5ea73a580f76b0c038
+  notes: 'Exact upstream file, 7,452,588 bytes. URL: https://data.mendeley.com/public-files/datasets/x8jwmbcpgn/files/4e40bd38-b1dc-4e42-8565-a9c37c07844f/file_downloaded'
+- path: raw/Japanesedata.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 8dd425f53cef56be290396dea59ec89cf7fbeee9ca37b43ac3a9c18678885766
+  notes: 'Exact upstream file, 867,017 bytes. URL: https://data.mendeley.com/public-files/datasets/x8jwmbcpgn/files/0d5d30f4-0e02-4a83-a42d-c01d155e1950/file_downloaded'
+- path: raw/Swissdata_addpred.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 1424122753de9fbdf9e1a0f481ae9d75edaf5db73a396d136ec068122c5dd71e
+  notes: 'Exact upstream file, 2,365,451 bytes. URL: https://data.mendeley.com/public-files/datasets/x8jwmbcpgn/files/7e571d20-97a0-4100-bcbd-3d3d4d8dc013/file_downloaded'
+lineage: []

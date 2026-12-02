@@ -3,13 +3,13 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **40**
-- Active: **40**
+- Canonical datasets: **42**
+- Active: **42**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **43**
-- Current consumer relationships: **43**
+- Active consumer relationships: **45**
+- Current consumer relationships: **45**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -22,6 +22,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | Dataset | Status | Direct replacement | Preferred dataset | Consumers | Migration needed |
 | --- | --- | --- | --- | ---: | ---: |
 | `bls-cpi-rent-us-metros` | active | -- | bls-cpi-rent-us-metros | 1 | 0 |
+| `boem-gulf-of-mexico-lease-sale-bids-2026-12-02` | active | -- | boem-gulf-of-mexico-lease-sale-bids-2026-12-02 | 1 | 0 |
 | `census-acs-housing-costs-msa` | active | -- | census-acs-housing-costs-msa | 1 | 0 |
 | `ec-ameco-autumn-2026-2026-11-27` | active | -- | ec-ameco-autumn-2026-2026-11-27 | 1 | 0 |
 | `ec-cohesion-absorption-2026-12-01` | active | -- | ec-cohesion-absorption-2026-12-01 | 1 | 0 |
@@ -43,6 +44,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-services-energy-time` | active | -- | eurostat-services-energy-time | 2 | 0 |
 | `eurostat-services-relative-prices` | active | -- | eurostat-services-relative-prices | 2 | 0 |
 | `eurostat-urban-audit-cities-fuas-2026-12-01` | active | -- | eurostat-urban-audit-cities-fuas-2026-12-01 | 1 | 0 |
+| `imhof-wallimann-bid-rigging-tenders-2026-12-02` | active | -- | imhof-wallimann-bid-rigging-tenders-2026-12-02 | 1 | 0 |
 | `ine-portugal-centre-users-homes-2026-12-01` | active | -- | ine-portugal-centre-users-homes-2026-12-01 | 1 | 0 |
 | `ine-portugal-metro-ridership-2026-12-01` | active | -- | ine-portugal-metro-ridership-2026-12-01 | 1 | 0 |
 | `ine-portugal-municipal-infrastructure-2026-12-01` | active | -- | ine-portugal-municipal-infrastructure-2026-12-01 | 1 | 0 |
@@ -78,6 +80,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `displacement-risk-lab-dynamodb` | `ucdp-ged-25-1` | current | `ucdp-ged-25-1` | -- |
 | `displacement-risk-lab-dynamodb` | `unhcr-refugee-population-2024` | current | `unhcr-refugee-population-2024` | -- |
 | `medium-blog` | `bls-cpi-rent-us-metros` | current | `bls-cpi-rent-us-metros` | -- |
+| `medium-blog` | `boem-gulf-of-mexico-lease-sale-bids-2026-12-02` | current | `boem-gulf-of-mexico-lease-sale-bids-2026-12-02` | -- |
 | `medium-blog` | `census-acs-housing-costs-msa` | current | `census-acs-housing-costs-msa` | -- |
 | `medium-blog` | `ec-ameco-autumn-2026-2026-11-27` | current | `ec-ameco-autumn-2026-2026-11-27` | -- |
 | `medium-blog` | `ec-cohesion-absorption-2026-12-01` | current | `ec-cohesion-absorption-2026-12-01` | -- |
@@ -99,6 +102,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `eurostat-services-energy-time` | current | `eurostat-services-energy-time` | -- |
 | `medium-blog` | `eurostat-services-relative-prices` | current | `eurostat-services-relative-prices` | -- |
 | `medium-blog` | `eurostat-urban-audit-cities-fuas-2026-12-01` | current | `eurostat-urban-audit-cities-fuas-2026-12-01` | -- |
+| `medium-blog` | `imhof-wallimann-bid-rigging-tenders-2026-12-02` | current | `imhof-wallimann-bid-rigging-tenders-2026-12-02` | -- |
 | `medium-blog` | `ine-portugal-centre-users-homes-2026-12-01` | current | `ine-portugal-centre-users-homes-2026-12-01` | -- |
 | `medium-blog` | `ine-portugal-metro-ridership-2026-12-01` | current | `ine-portugal-metro-ridership-2026-12-01` | -- |
 | `medium-blog` | `ine-portugal-municipal-infrastructure-2026-12-01` | current | `ine-portugal-municipal-infrastructure-2026-12-01` | -- |

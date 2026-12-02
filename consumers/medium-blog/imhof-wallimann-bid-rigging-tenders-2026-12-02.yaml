@@ -1,0 +1,16 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: imhof-wallimann-bid-rigging-tenders-2026-12-02
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 2b87573933d62dd0995436cd70ef96eeec25b033
+path: datasets/imhof-wallimann-bid-rigging-tenders-2026-12-02/raw/Italiandata.csv
+sha256: 58b1d0f2960c6439c5bbe6e7c1eeb2d246866c52db15af5ea73a580f76b0c038
+consumer_commit: e9d3f40740fb242583fbc29c070fbb1a5dd81e28
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/e9d3f40740fb242583fbc29c070fbb1a5dd81e28/data_sources/imhof-wallimann-bid-rigging-tenders.json
+notes: bid-rigging-screens reads the 3 stored Mendeley Data files through data_sources/imhof-wallimann-bid-rigging-tenders.json,
+  which gives each file's snapshot URL, bytes and SHA-256 and keeps the original URL as source_url. Before 2026-12-02
+  it downloaded them from Mendeley Data, on that day every stored file matched its earlier pin and the reference
+  outputs were reproduced unchanged.

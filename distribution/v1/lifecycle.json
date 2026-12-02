@@ -67,6 +67,14 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
+      "preferred_dataset_id": "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "census-acs-housing-costs-msa",
       "preferred_dataset_id": "census-acs-housing-costs-msa",
       "rationale": null,
@@ -235,6 +243,14 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "imhof-wallimann-bid-rigging-tenders-2026-12-02",
+      "preferred_dataset_id": "imhof-wallimann-bid-rigging-tenders-2026-12-02",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "ine-portugal-centre-users-homes-2026-12-01",
       "preferred_dataset_id": "ine-portugal-centre-users-homes-2026-12-01",
       "rationale": null,
@@ -360,6 +376,21 @@
       ],
       "status": "active",
       "title": "BLS consumer price index: rent of primary residence for the U.S. and 16 metropolitan areas, and all-items CPI-U"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
+      "replacement_chain": [
+        "boem-gulf-of-mexico-lease-sale-bids-2026-12-02"
+      ],
+      "status": "active",
+      "title": "BOEM Gulf of America (Gulf of Mexico) oil and gas lease sale bids, sales 231 to BBG3 (snapshot 2026-12-01)"
     },
     {
       "active_consumer_count": 1,
@@ -681,6 +712,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "imhof-wallimann-bid-rigging-tenders-2026-12-02",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "imhof-wallimann-bid-rigging-tenders-2026-12-02",
+      "replacement_chain": [
+        "imhof-wallimann-bid-rigging-tenders-2026-12-02"
+      ],
+      "status": "active",
+      "title": "Swiss, Japanese (Okinawa) and Italian tender data for detecting bid-rigging coalitions (snapshot 2026-12-01)"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "ine-portugal-centre-users-homes-2026-12-01",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -950,10 +996,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 43,
-    "active_count": 40,
-    "canonical_dataset_count": 40,
-    "current_consumer_relationship_count": 43,
+    "active_consumer_relationship_count": 45,
+    "active_count": 42,
+    "canonical_dataset_count": 42,
+    "current_consumer_relationship_count": 45,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,

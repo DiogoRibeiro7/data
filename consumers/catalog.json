@@ -97,6 +97,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "e9d3f40740fb242583fbc29c070fbb1a5dd81e28",
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/e9d3f40740fb242583fbc29c070fbb1a5dd81e28/data_sources/boem-gulf-of-mexico-lease-sale-bids.json",
+      "path": "datasets/boem-gulf-of-mexico-lease-sale-bids-2026-12-02/raw/boem/231/data.zip",
+      "registry_commit": "2b87573933d62dd0995436cd70ef96eeec25b033",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "46921e1b73c2f8c5b42a2a4e8e2d0815d5f8de001b915a7e7822ec0ecec2914c",
+      "status": "active"
+    },
+    {
       "consumer_commit": "3d1d2d48c9d519929ef7db0349e499de32326e8f",
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
@@ -346,6 +358,18 @@
       "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
       "registry_repository": "DiogoRibeiro7/data",
       "sha256": "53d488ccb020160d67fa972c49860fcfa810e6bc0253dde31ad303e7dfdcd089",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "e9d3f40740fb242583fbc29c070fbb1a5dd81e28",
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "imhof-wallimann-bid-rigging-tenders-2026-12-02",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/e9d3f40740fb242583fbc29c070fbb1a5dd81e28/data_sources/imhof-wallimann-bid-rigging-tenders.json",
+      "path": "datasets/imhof-wallimann-bid-rigging-tenders-2026-12-02/raw/Italiandata.csv",
+      "registry_commit": "2b87573933d62dd0995436cd70ef96eeec25b033",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "58b1d0f2960c6439c5bbe6e7c1eeb2d246866c52db15af5ea73a580f76b0c038",
       "status": "active"
     },
     {

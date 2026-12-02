@@ -15,13 +15,12 @@ usage:
   redistribution: permitted-with-attribution
   attribution_required: true
   note: >-
+    Since 2026-12-02 the consumer reads the exact files stored as the canonical dataset imhof-wallimann-bid-rigging-tenders-2026-12-02; this record keeps the history of the live-host pins.
     Medium-Blog/bid-rigging-screens downloads three files of version 1 of the dataset,
     verifies the SHA-256 that Mendeley Data publishes for each file (recorded here) and
     rebuilds every table at each run. The upstream files use CRLF line endings; the
     checksums are of the upstream bytes. Prepared for Imhof and Wallimann (2021),
     International Review of Law and Economics 68, 106016.
-consumers:
-  - medium-blog/bid-rigging-screens
 medium_blog:
   folder: bid-rigging-screens
   contract: data_sources/imhof-wallimann-bid-rigging-tenders.json

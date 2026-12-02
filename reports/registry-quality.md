@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **40**
-- Canonical files: **279**
-- Files with verified SHA-256: **279**
-- Canonical datasets with complete licence metadata: **40**
+- Canonical datasets: **42**
+- Canonical files: **305**
+- Files with verified SHA-256: **305**
+- Canonical datasets with complete licence metadata: **42**
 
 ## External sources
 
@@ -18,8 +18,8 @@ It makes no live network requests.
 
 External source usage annotations:
 
-- Referenced consumer repositories: **37**
-- Source usage references: **98**
+- Referenced consumer repositories: **35**
+- Source usage references: **96**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -28,8 +28,6 @@ External source usage annotations:
 - `ds-projects-portfolio`
 - `empirical-analysis-r`
 - `medium-blog/airline-operations-optimization`
-- `medium-blog/auction-entry-boem`
-- `medium-blog/bid-rigging-screens`
 - `medium-blog/curvature-prior`
 - `medium-blog/estado-novo-legacy`
 - `medium-blog/europe-industrial-regions`
@@ -62,11 +60,11 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **4**
-- Active canonical relationships: **43**
+- Active canonical relationships: **45**
 - Deprecated relationships: **0**
-- Pinned contracts: **43 / 43**
+- Pinned contracts: **45 / 45**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **39**
+- Canonical datasets with >=1 active consumer: **41**
 - Canonical datasets with zero active consumers: **1**
 - Canonical dataset adoption coverage: **98%**
 - Lifecycle migration coverage: **100%** (0 / 0)
@@ -83,15 +81,16 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **40**
-- Added since baseline: **38**
-- Added with active consumers: **37**
+- Current canonical datasets: **42**
+- Added since baseline: **40**
+- Added with active consumers: **39**
 - Added with exemptions: **1**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
 
 - `bls-cpi-rent-us-metros`
+- `boem-gulf-of-mexico-lease-sale-bids-2026-12-02`
 - `census-acs-housing-costs-msa`
 - `ec-ameco-autumn-2026-2026-11-27`
 - `ec-cohesion-absorption-2026-12-01`
@@ -113,6 +112,7 @@ Datasets added since baseline:
 - `eurostat-services-energy-time`
 - `eurostat-services-relative-prices`
 - `eurostat-urban-audit-cities-fuas-2026-12-01`
+- `imhof-wallimann-bid-rigging-tenders-2026-12-02`
 - `ine-portugal-centre-users-homes-2026-12-01`
 - `ine-portugal-metro-ridership-2026-12-01`
 - `ine-portugal-municipal-infrastructure-2026-12-01`
