@@ -1,0 +1,80 @@
+schema_version: 1
+id: detroit-berlin-techno-heritage-2026-12-02
+title: 'Techno heritage in Detroit and Berlin: tourism, club economics, the Love Parade, Movement and public recognition'
+description: Five small tables compiled by hand from public sources for an essay on how Berlin came to hold the
+  heritage of techno, a music made in Detroit. Berlin guests and overnight stays 1996-2025 as published by the
+  Senate; headline figures of the Club Culture Berlin 2019 and Clubkultur Berlin 2026 studies; Love Parade
+  attendance as listed, 1989-2010; Movement festival attendance and economic figures for Detroit as reported
+  by the press and the organisers; and a dated list of public acts that recognised or funded techno in each
+  place, from tax rulings and funds to mayoral proclamations. Every row carries the URL of the source used.
+domain:
+- music
+- culture
+- tourism
+- creative-industries
+- urban-history
+source:
+  publisher: Diogo Ribeiro (compilation of public sources listed per row)
+  url: https://github.com/DiogoRibeiro7/data/tree/main/datasets/detroit-berlin-techno-heritage-2026-12-02
+  retrieved_at: '2026-12-02'
+  snapshot: Author compilation from sources retrieved on 2 December 2026
+license:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistribution: allowed
+citation:
+  text: 'Ribeiro, D. (2026). Techno heritage in Detroit and Berlin: tourism, club economics, the Love Parade,
+    Movement and public recognition. DiogoRibeiro7/data, dataset detroit-berlin-techno-heritage-2026-12-02.
+    CC BY 4.0.'
+files:
+- path: raw/berlin_tourism_1996_2025.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 5d4840b325eca8b49bca19bab8146905ab6caba70a466a05b96abb2b436b76ce
+  row_count: 12
+  column_count: 5
+  notes: 'Guests and overnight stays in Berlin accommodation, with the share of guests from abroad, for the
+    twelve years the Senate page tabulates (1996, 2006, 2016-2025). Source: Amt fuer Statistik Berlin-Brandenburg
+    via berlin.de. The 2018 foreign share (45.9%) is printed as such and looks out of line with its neighbours.'
+- path: raw/berlin_club_culture_studies.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 653cdcb2336d5f0c1becac3bf4cddefc97c85228733aea3ecfaa59b52bb93530
+  row_count: 17
+  column_count: 7
+  notes: 'Long format, one figure per row. Club Culture Berlin 2019 (Clubcommission and Goldmedia for the Berlin
+    Senate; reference year 2017, page numbers in note) and Clubkultur Berlin 2026 (survey of 102 clubs and
+    organisers, shares compared with 2017).'
+- path: raw/love_parade_attendance.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 05a2f59924f17caa727d4b4a726a82e13664c56b362fcdec0716ce0baefbface
+  row_count: 22
+  column_count: 6
+  notes: 'Love Parade attendance as listed, 1989-2010, with city and motto; empty attendance for cancelled years.
+    Organiser figures for most years; entry was free and uncounted, so treat them as orders of magnitude.'
+- path: raw/movement_detroit_figures.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: bb445182a0a3962e0ce64be46a79d27bcc310905790b70f54ccb3ff758722dcf
+  row_count: 6
+  column_count: 7
+  notes: 'Movement festival (Hart Plaza, Detroit): attendance per day and per weekend, expected attendance,
+    line-up size, and the organisers'' estimate of USD 20 million of economic activity a year. value_low and
+    value_high hold a range or a lower bound.'
+- path: raw/recognition_timeline.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 9879d9314426bdaac748534d4c63a509f126914d03be0d6c9a45bcb71989a866
+  row_count: 17
+  column_count: 11
+  notes: 'Dated public acts that recognised or funded techno in Germany and Berlin (9) and in Detroit (8),
+    2005-2026. binding_or_monetary is the author''s coding: yes when the act changed a tax rate by ruling or
+    committed public money, no for proclamations, honours, studies, exhibitions, non-binding resolutions and
+    the heritage listing. The list holds the acts the author could document; it is not exhaustive.'
+lineage: []

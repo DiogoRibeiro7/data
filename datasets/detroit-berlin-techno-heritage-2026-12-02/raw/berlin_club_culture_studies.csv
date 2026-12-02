@@ -1,0 +1,18 @@
+study,reference_year,metric,value,unit,note,source_url
+Club Culture Berlin 2019,2017,club_tourists,3.0,million persons per year,"Visitors who came to Berlin mainly for its clubs (brochure pp. 34-35); press reports dated the figure to 2018",https://www.clubcommission.de/wp-content/uploads/sites/2/2019/10/club-culture-study.pdf
+Club Culture Berlin 2019,2017,berlin_tourists_base,12.97,million guests,"All Berlin guests the brochure divides by (p. 35); the Senate series gives 12966347 for 2017",https://www.clubcommission.de/wp-content/uploads/sites/2/2019/10/club-culture-study.pdf
+Club Culture Berlin 2019,2017,club_tourist_share,23,percent of Berlin guests,"As printed (p. 35), rounded",https://www.clubcommission.de/wp-content/uploads/sites/2/2019/10/club-culture-study.pdf
+Club Culture Berlin 2019,2017,average_stay,2.4,days,"Club tourists (p. 35)",https://www.clubcommission.de/wp-content/uploads/sites/2/2019/10/club-culture-study.pdf
+Club Culture Berlin 2019,2017,spending_per_day,205,EUR per person per day,"Club tourists, all spending in the city (p. 35)",https://www.clubcommission.de/wp-content/uploads/sites/2/2019/10/club-culture-study.pdf
+Club Culture Berlin 2019,2017,club_tourist_spending,1.48,billion EUR per year,"Total spending of club tourists in Berlin (pp. 27 and 34-35)",https://www.clubcommission.de/wp-content/uploads/sites/2/2019/10/club-culture-study.pdf
+Club Culture Berlin 2019,2017,organiser_turnover,168,million EUR per year,"Gross turnover of clubs and event organisers, mostly drinks (pp. 26-27)",https://www.clubcommission.de/wp-content/uploads/sites/2/2019/10/club-culture-study.pdf
+Club Culture Berlin 2019,2017,employees,9040,persons,"People working in the professional club scene (pp. 30-31)",https://www.clubcommission.de/wp-content/uploads/sites/2/2019/10/club-culture-study.pdf
+Club Culture Berlin 2019,2017,professional_actors,280,clubs and event organisers,"226 clubs and 54 event organisers; more than 400 further actors in the informal scene (pp. 18-19)",https://www.clubcommission.de/wp-content/uploads/sites/2/2019/10/club-culture-study.pdf
+Club Culture Berlin 2019,2017,events,57830,events per year,"Club events (pp. 22-23)",https://www.clubcommission.de/wp-content/uploads/sites/2/2019/10/club-culture-study.pdf
+Clubkultur Berlin 2026,2017,share_turnover_below_100k,16,percent of respondents,"Comparison year quoted in the 2026 study",https://miz.org/de/nachrichten/neue-studie-zur-berliner-clubkultur
+Clubkultur Berlin 2026,2026,share_turnover_below_100k,45,percent of respondents,"Annual turnover under EUR 100000; survey 19 March to 24 April 2026, 102 complete questionnaires",https://miz.org/de/nachrichten/neue-studie-zur-berliner-clubkultur
+Clubkultur Berlin 2026,2026,share_turnover_above_2m,7,percent of respondents,"Annual turnover over EUR 2 million; no comparison year given",https://miz.org/de/nachrichten/neue-studie-zur-berliner-clubkultur
+Clubkultur Berlin 2026,2017,share_loss_making,21,percent of respondents,"Comparison year quoted in the 2026 study",https://miz.org/de/nachrichten/neue-studie-zur-berliner-clubkultur
+Clubkultur Berlin 2026,2026,share_loss_making,39,percent of respondents,"Loss in the last financial year",https://miz.org/de/nachrichten/neue-studie-zur-berliner-clubkultur
+Clubkultur Berlin 2026,2017,share_entry_fees_main_revenue,21,percent of respondents,"Comparison year quoted in the 2026 study",https://miz.org/de/nachrichten/neue-studie-zur-berliner-clubkultur
+Clubkultur Berlin 2026,2026,share_entry_fees_main_revenue,59,percent of respondents,"Entry fees as the main source of revenue",https://miz.org/de/nachrichten/neue-studie-zur-berliner-clubkultur
