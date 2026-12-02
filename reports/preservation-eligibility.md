@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **43**
-- Canonical byte-archive eligible: **43**
+- Canonical datasets: **44**
+- Canonical byte-archive eligible: **44**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **104**
 - Legacy packages (metadata-only): **2**
@@ -31,6 +31,7 @@ the recorded upstream licence/terms.
 | `eurostat-government-capital-subsectors-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-government-ppp-off-balance-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-government-spending-gdp-2026-11-28` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
+| `eurostat-government-spending-lines-2026-12-02` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-government-subsector-accounts-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-income-consumption-wealth-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-material-use` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |

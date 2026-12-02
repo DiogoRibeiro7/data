@@ -3,13 +3,13 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **43**
-- Active: **43**
+- Canonical datasets: **44**
+- Active: **44**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **46**
-- Current consumer relationships: **46**
+- Active consumer relationships: **47**
+- Current consumer relationships: **47**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -35,6 +35,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-government-capital-subsectors-2026-12-01` | active | -- | eurostat-government-capital-subsectors-2026-12-01 | 1 | 0 |
 | `eurostat-government-ppp-off-balance-2026-12-01` | active | -- | eurostat-government-ppp-off-balance-2026-12-01 | 1 | 0 |
 | `eurostat-government-spending-gdp-2026-11-28` | active | -- | eurostat-government-spending-gdp-2026-11-28 | 1 | 0 |
+| `eurostat-government-spending-lines-2026-12-02` | active | -- | eurostat-government-spending-lines-2026-12-02 | 1 | 0 |
 | `eurostat-government-subsector-accounts-2026-12-01` | active | -- | eurostat-government-subsector-accounts-2026-12-01 | 1 | 0 |
 | `eurostat-income-consumption-wealth-2026-12-01` | active | -- | eurostat-income-consumption-wealth-2026-12-01 | 1 | 0 |
 | `eurostat-material-use` | active | -- | eurostat-material-use | 1 | 0 |
@@ -94,6 +95,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `eurostat-government-capital-subsectors-2026-12-01` | current | `eurostat-government-capital-subsectors-2026-12-01` | -- |
 | `medium-blog` | `eurostat-government-ppp-off-balance-2026-12-01` | current | `eurostat-government-ppp-off-balance-2026-12-01` | -- |
 | `medium-blog` | `eurostat-government-spending-gdp-2026-11-28` | current | `eurostat-government-spending-gdp-2026-11-28` | -- |
+| `medium-blog` | `eurostat-government-spending-lines-2026-12-02` | current | `eurostat-government-spending-lines-2026-12-02` | -- |
 | `medium-blog` | `eurostat-government-subsector-accounts-2026-12-01` | current | `eurostat-government-subsector-accounts-2026-12-01` | -- |
 | `medium-blog` | `eurostat-income-consumption-wealth-2026-12-01` | current | `eurostat-income-consumption-wealth-2026-12-01` | -- |
 | `medium-blog` | `eurostat-material-use` | current | `eurostat-material-use` | -- |
