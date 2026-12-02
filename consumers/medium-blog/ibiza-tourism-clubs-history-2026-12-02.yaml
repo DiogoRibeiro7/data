@@ -1,0 +1,21 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: ibiza-tourism-clubs-history-2026-12-02
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 745bf0b402c721baba9ae5948deec9d995a93d05
+path: datasets/ibiza-tourism-clubs-history-2026-12-02/raw/lodging_structure_1960_2000.csv
+sha256: e1c8fdbbf464247b90c089d3122094ea766d8251d79949b6ccc6daf5514fffca
+consumer_commit: a43e78547431b76700a338736b60580385897194
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/a43e78547431b76700a338736b60580385897194/data_sources/ibiza-tourism-clubs-history-2026-12-02.json
+notes: >
+  Folder ibiza-history reads all ten raw files of the dataset, not only the one named here: Ibiza town's
+  share of the island, island population, airport passengers by year and by month in 2025, lodgings and
+  beds, the five largest hotel companies and the concentration indices, IMS club ticketing, tourism and
+  human pressure indicators, and the timeline. It also reuses Spain's annual HICP from
+  eurostat-services-relative-prices at registry commit 61f6309 (contract
+  data_sources/ibiza-tourism-clubs-history-2026-12-02-spain-hicp.json). fetch.py checks the size and
+  SHA-256 of every file before the analysis runs, and the workflow reruns the analysis and compares it
+  with the committed output.txt. Consumer commit on branch ibiza-history of Medium-Blog (not yet merged).
