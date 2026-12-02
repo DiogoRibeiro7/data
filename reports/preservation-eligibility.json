@@ -69,6 +69,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "ec-cohesion-absorption-2026-12-01",
+      "license_name": "Commission reuse policy (Commission Decision 2011/833/EU)",
+      "metadata_path": "datasets/ec-cohesion-absorption-2026-12-01/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "European Commission cohesion open data: payments, selection and spending of the 2007-2013, 2014-2020 and 2021-2027 programmes"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "ecb-distributional-wealth-accounts-2026-12-01",
       "license_name": "ECB statistics reuse policy (attribution required)",
       "metadata_path": "datasets/ecb-distributional-wealth-accounts-2026-12-01/metadata.yaml",
@@ -192,6 +201,15 @@
       "reason": "canonical metadata explicitly permits redistribution",
       "redistribution": "allowed",
       "title": "Eurostat employed persons aged 15-74 by NUTS 2 region, Portugal, Grande Lisboa and Península de Setúbal (snapshot 2026-12-01)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "eurostat-rrf-government-flows-2026-12-01",
+      "license_name": "Eurostat statistical data reuse policy (attribution required)",
+      "metadata_path": "datasets/eurostat-rrf-government-flows-2026-12-01/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Eurostat: Recovery and Resilience Facility in government accounts - funds received and expenditure financed (gov_rrf_fa, gov_rrf_use)"
     },
     {
       "byte_archive_eligibility": "eligible",
@@ -381,6 +399,15 @@
       "reason": "canonical metadata explicitly permits redistribution",
       "redistribution": "allowed",
       "title": "World Bank WDI: GDP, population and sectoral value added, 33 countries, 1995–2025"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "world-bank-wgi-2026-12-01",
+      "license_name": "CC BY 4.0 (World Bank dataset terms, attribution required)",
+      "metadata_path": "datasets/world-bank-wgi-2026-12-01/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "World Bank Worldwide Governance Indicators: government effectiveness (estimate and standard error), regulatory quality, rule of law, control of corruption"
     }
   ],
   "external": [
@@ -1032,8 +1059,8 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 39,
-    "canonical_dataset_count": 39,
+    "canonical_byte_archive_eligible_count": 42,
+    "canonical_dataset_count": 42,
     "canonical_metadata_only_count": 0,
     "external_metadata_only_count": 104,
     "external_source_count": 104,

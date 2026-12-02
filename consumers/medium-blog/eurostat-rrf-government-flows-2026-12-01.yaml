@@ -1,0 +1,14 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: eurostat-rrf-government-flows-2026-12-01
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: b41876fb412c475307715e1fffdfb95fbc55441a
+path: datasets/eurostat-rrf-government-flows-2026-12-01/raw/gov_rrf_use.json
+sha256: c5153d448e3ae41059e6ad015124fcab5be5b77e1fe5d608ff9c22f7a73c3e39
+consumer_commit: 49b1c8c841da1d6d96c84224ca86fc6ed3b9b133
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/49b1c8c841da1d6d96c84224ca86fc6ed3b9b133/data_sources/eurostat-rrf-government-flows-2026-12-01.json
+notes: Consumer folder eu-funds-absorption verifies every file of the dataset by path, size and SHA-256
+  (fetch.py) and rebuilds its tables on each run (RRF grants received and grant-financed expenditure as a share of allocation); reference output eu-funds-absorption/output.txt.

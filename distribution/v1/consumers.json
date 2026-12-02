@@ -133,6 +133,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "49b1c8c841da1d6d96c84224ca86fc6ed3b9b133",
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "ec-cohesion-absorption-2026-12-01",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/49b1c8c841da1d6d96c84224ca86fc6ed3b9b133/data_sources/ec-cohesion-absorption-2026-12-01.json",
+      "path": "datasets/ec-cohesion-absorption-2026-12-01/raw/pbbz-hmfu_payments_2021_2027.csv",
+      "registry_commit": "b41876fb412c475307715e1fffdfb95fbc55441a",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "77cc38efd89c429ecda4b9c8620912a2f4d2bc19d3e8adbeb70d9ecd2016a6ea",
+      "status": "active"
+    },
+    {
       "consumer_commit": "2da20af5ffe63792ff08b91f713f221f74f7860f",
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
@@ -298,6 +310,18 @@
       "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
       "registry_repository": "DiogoRibeiro7/data",
       "sha256": "e276499211acb7d0f790d4fd5084bbf3f0ed03f568dffbd3672c835eed1d4fd8",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "49b1c8c841da1d6d96c84224ca86fc6ed3b9b133",
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "eurostat-rrf-government-flows-2026-12-01",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/49b1c8c841da1d6d96c84224ca86fc6ed3b9b133/data_sources/eurostat-rrf-government-flows-2026-12-01.json",
+      "path": "datasets/eurostat-rrf-government-flows-2026-12-01/raw/gov_rrf_use.json",
+      "registry_commit": "b41876fb412c475307715e1fffdfb95fbc55441a",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "c5153d448e3ae41059e6ad015124fcab5be5b77e1fe5d608ff9c22f7a73c3e39",
       "status": "active"
     },
     {
@@ -502,6 +526,18 @@
       "registry_commit": "ce3cc0995411c124534408e2086772275ee2c7c8",
       "registry_repository": "DiogoRibeiro7/data",
       "sha256": "78a7321e45521c73b724f5f96afc2e8463cb07aa7ee42c53c4ce6b095b02423d",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "49b1c8c841da1d6d96c84224ca86fc6ed3b9b133",
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "world-bank-wgi-2026-12-01",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/49b1c8c841da1d6d96c84224ca86fc6ed3b9b133/data_sources/world-bank-wgi-2026-12-01.json",
+      "path": "datasets/world-bank-wgi-2026-12-01/raw/wgi_ge_est.json",
+      "registry_commit": "b41876fb412c475307715e1fffdfb95fbc55441a",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "d319ef9e019480f86909fcb6befa40ffb77046e2c69f43905c08421a360b58ef",
       "status": "active"
     }
   ],

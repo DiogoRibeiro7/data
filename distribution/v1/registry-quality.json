@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 39,
-    "dataset_count": 39,
-    "file_count": 289,
-    "verified_checksum_files": 289
+    "complete_license_datasets": 42,
+    "dataset_count": 42,
+    "file_count": 305,
+    "verified_checksum_files": 305
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -14,6 +14,7 @@
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
       "census-acs-housing-costs-msa",
       "ec-ameco-autumn-2026-2026-11-27",
+      "ec-cohesion-absorption-2026-12-01",
       "ecb-distributional-wealth-accounts-2026-12-01",
       "european-football-club-control-2026-27",
       "eurostat-debt-adjustment-incidence-2026-12-01",
@@ -28,6 +29,7 @@
       "eurostat-material-use",
       "eurostat-portugal-government-finance-2026-12-01",
       "eurostat-regional-employment-pt-2026-12-01",
+      "eurostat-rrf-government-flows-2026-12-01",
       "eurostat-services-energy-time",
       "eurostat-services-relative-prices",
       "eurostat-urban-audit-cities-fuas-2026-12-01",
@@ -45,16 +47,18 @@
       "structural-break-ar1-benchmark-2026",
       "unhcr-refugee-population-2024",
       "world-bank-cwon-2024-gdp-resilience-2026-11-26",
-      "world-bank-wdi-gdp-resilience-2026-11-26"
+      "world-bank-wdi-gdp-resilience-2026-11-26",
+      "world-bank-wgi-2026-12-01"
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 39,
+    "current_dataset_count": 42,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
       "census-acs-housing-costs-msa",
       "ec-ameco-autumn-2026-2026-11-27",
+      "ec-cohesion-absorption-2026-12-01",
       "ecb-distributional-wealth-accounts-2026-12-01",
       "european-football-club-control-2026-27",
       "eurostat-debt-adjustment-incidence-2026-12-01",
@@ -69,6 +73,7 @@
       "eurostat-material-use",
       "eurostat-portugal-government-finance-2026-12-01",
       "eurostat-regional-employment-pt-2026-12-01",
+      "eurostat-rrf-government-flows-2026-12-01",
       "eurostat-services-energy-time",
       "eurostat-services-relative-prices",
       "eurostat-urban-audit-cities-fuas-2026-12-01",
@@ -87,7 +92,8 @@
       "structural-break-ar1-benchmark-2026",
       "unhcr-refugee-population-2024",
       "world-bank-cwon-2024-gdp-resilience-2026-11-26",
-      "world-bank-wdi-gdp-resilience-2026-11-26"
+      "world-bank-wdi-gdp-resilience-2026-11-26",
+      "world-bank-wgi-2026-12-01"
     ],
     "datasets_removed_since_baseline": [],
     "exemptions": {
@@ -114,15 +120,16 @@
       "displacement-risk-lab-dynamodb",
       "medium-blog"
     ],
-    "active_relationship_count": 42,
-    "canonical_dataset_adoption_coverage": 0.9743589743589743,
-    "canonical_datasets_with_consumers": 38,
+    "active_relationship_count": 45,
+    "canonical_dataset_adoption_coverage": 0.9761904761904762,
+    "canonical_datasets_with_consumers": 41,
     "canonical_datasets_without_consumers": 1,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
       "census-acs-housing-costs-msa",
       "ec-ameco-autumn-2026-2026-11-27",
+      "ec-cohesion-absorption-2026-12-01",
       "ecb-distributional-wealth-accounts-2026-12-01",
       "european-football-club-control-2026-27",
       "eurostat-debt-adjustment-incidence-2026-12-01",
@@ -137,6 +144,7 @@
       "eurostat-material-use",
       "eurostat-portugal-government-finance-2026-12-01",
       "eurostat-regional-employment-pt-2026-12-01",
+      "eurostat-rrf-government-flows-2026-12-01",
       "eurostat-services-energy-time",
       "eurostat-services-relative-prices",
       "eurostat-urban-audit-cities-fuas-2026-12-01",
@@ -156,7 +164,8 @@
       "ucdp-ged-25-1",
       "unhcr-refugee-population-2024",
       "world-bank-cwon-2024-gdp-resilience-2026-11-26",
-      "world-bank-wdi-gdp-resilience-2026-11-26"
+      "world-bank-wdi-gdp-resilience-2026-11-26",
+      "world-bank-wgi-2026-12-01"
     ],
     "datasets_without_consumers": [
       "ine-portugal-new-lease-rents"
@@ -172,7 +181,7 @@
     "migration_planned_count": 0,
     "migration_required_count": 0,
     "migration_retained_count": 0,
-    "pinned_contract_count": 42,
+    "pinned_contract_count": 45,
     "pinned_contract_coverage": 1.0,
     "uncovered_datasets_without_consumers": []
   },
