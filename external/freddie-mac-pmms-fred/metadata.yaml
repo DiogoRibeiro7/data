@@ -11,6 +11,7 @@ usage:
   redistribution: dataset-specific
   attribution_required: true
   note: >-
+    Since 2026-12-02 a private copy of the pinned files is kept in the registry's R2 bucket only (restricted/, requested in private-backups/freddie-mac-pmms-fred.json) for the owner's reproductions; it is not redistributed.
     Freddie Mac's terms grant a limited licence to publish automatically updated
     data content such as the PMMS with attribution, but not to republish
     Freddie Mac content in general, so no bytes are kept here. The consumer

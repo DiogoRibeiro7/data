@@ -12,6 +12,7 @@ usage:
   redistribution: unresolved
   attribution_required: true
   note: >-
+    Since 2026-12-02 a private copy of the pinned files is kept in the registry's R2 bucket only (restricted/, requested in private-backups/miller-2008-suffrage-mortality-finance.json) for the owner's reproductions; it is not redistributed.
     Medium-Blog/suffrage-public-health downloads the two harmonized Stata files linked
     from the paper's page, verifies the SHA-256 recorded here and rebuilds every table at
     each run. The bytes are not stored in Medium-Blog or in this registry. The page links

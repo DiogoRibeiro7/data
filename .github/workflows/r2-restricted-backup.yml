@@ -1,0 +1,82 @@
+name: Private R2 backups of restricted sources
+
+# Keeps a private copy, in the R2 bucket only, of sources whose licence does not allow storing their
+# bytes in this public repository (requests in private-backups/). Each file of the consumer contract is
+# downloaded, checked against its pinned SHA-256 and stored under restricted/sha256/<hash> with a
+# manifest in restricted/manifests/. A file whose upstream bytes changed is reported, not stored.
+# Once a month every stored object is hashed back, and a failure opens an issue. File contents are
+# never printed. Details in scripts/backup_restricted_to_r2.py.
+#
+# The repository is public, so the secrets are used only on pushes to main, the schedule and manual
+# runs, never on pull requests.
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "private-backups/**"
+      - "scripts/backup_restricted_to_r2.py"
+      - ".github/workflows/r2-restricted-backup.yml"
+  schedule:
+    - cron: "23 5 4 * *"
+  workflow_dispatch:
+    inputs:
+      verify_all:
+        description: "Hash every stored object back from R2"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: r2-restricted-backup
+  cancel-in-progress: false
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements-dev.txt "boto3>=1.36,<2"
+
+      - name: Test the backup script offline
+        run: python -m unittest tests.test_backup_restricted_to_r2 -v
+
+      - name: Back up restricted sources
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          VERIFY_ALL: ${{ github.event_name == 'schedule' || inputs.verify_all == true }}
+        run: |
+          if [ "$VERIFY_ALL" = "true" ]; then
+            python scripts/backup_restricted_to_r2.py --verify-all
+          else
+            python scripts/backup_restricted_to_r2.py
+          fi
+
+      - name: Open an issue when the monthly check fails
+        if: failure() && github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "$GITHUB_REPOSITORY" \
+            --title "Restricted R2 backups: monthly check failed ($(date -u +%Y-%m-%d))" \
+            --body "The monthly check of the private R2 backups failed: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}. A file whose upstream bytes changed is reported, not stored. Rerun the workflow by hand after fixing the cause."

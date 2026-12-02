@@ -267,6 +267,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "ibiza-tourism-clubs-history-2026-12-02",
+      "license_name": "CC BY 4.0",
+      "metadata_path": "datasets/ibiza-tourism-clubs-history-2026-12-02/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Ibiza 1900-2025: population, tourist beds, hotel concentration, airport traffic, club ticketing and a dated timeline"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "imhof-wallimann-bid-rigging-tenders-2026-12-02",
       "license_name": "CC BY 4.0",
       "metadata_path": "datasets/imhof-wallimann-bid-rigging-tenders-2026-12-02/metadata.yaml",
@@ -1122,8 +1131,8 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 47,
-    "canonical_dataset_count": 47,
+    "canonical_byte_archive_eligible_count": 48,
+    "canonical_dataset_count": 48,
     "canonical_metadata_only_count": 0,
     "external_metadata_only_count": 107,
     "external_source_count": 107,
