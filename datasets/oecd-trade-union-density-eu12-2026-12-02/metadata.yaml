@@ -1,0 +1,29 @@
+schema_version: 1
+id: oecd-trade-union-density-eu12-2026-12-02
+title: 'OECD SDMX response: trade union density (DF_TUD), twelve EU countries, 1960-2025, retrieved 2026-11-30
+  (snapshot 2026-12-02)'
+description: Exact upstream files behind the external reference oecd-trade-union-density-eu12, downloaded
+  on 2026-12-02 in GitHub Actions and checked against the consumer contract, so consumers read immutable
+  bytes instead of the live host. 1 files.
+domain:
+- economics
+- labour
+- industrial-relations
+source:
+  publisher: Organisation for Economic Co-operation and Development (OECD); union density from the OECD/AIAS
+    ICTWSS database
+  url: https://sdmx.oecd.org/public/rest/data
+  retrieved_at: '2026-12-02'
+  snapshot: 1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/cd8e92401e6e4550760b4c2a8f390b746f47b432/data_sources/oecd-trade-union-density-eu12.json
+license:
+  name: 'OECD Terms and Conditions, section 3 (Data): distribution for any purpose with attribution'
+  url: https://www.oecd.org/en/about/terms-conditions.html
+  redistribution: allowed
+files:
+- path: raw/external/tud_europe12.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: ccb844ba32755b29b829c547e0349a7edfec892c92631cacf13acabab639ba00
+  notes: 'Exact upstream file, 45,765 bytes. URL: https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_TUD_CBC@DF_TUD,1.0/AUT+BEL+DEU+DNK+ESP+FIN+FRA+GRC+ITA+NLD+PRT+SWE.TUD.PT_SAL?startPeriod=1960&endPeriod=2025&format=csvfile'
+lineage: []

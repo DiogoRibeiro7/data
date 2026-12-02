@@ -730,6 +730,48 @@
       "path": "datasets/oecd-share-prices-bond-yields-cpi"
     },
     {
+      "id": "oecd-trade-union-density-eu12-2026-12-02",
+      "title": "OECD SDMX response: trade union density (DF_TUD), twelve EU countries, 1960-2025, retrieved 2026-11-30 (snapshot 2026-12-02)",
+      "description": "Exact upstream files behind the external reference oecd-trade-union-density-eu12, downloaded on 2026-12-02 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
+      "domain": [
+        "economics",
+        "labour",
+        "industrial-relations"
+      ],
+      "snapshot": "1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/cd8e92401e6e4550760b4c2a8f390b746f47b432/data_sources/oecd-trade-union-density-eu12.json",
+      "source": {
+        "publisher": "Organisation for Economic Co-operation and Development (OECD); union density from the OECD/AIAS ICTWSS database",
+        "url": "https://sdmx.oecd.org/public/rest/data"
+      },
+      "license": {
+        "name": "OECD Terms and Conditions, section 3 (Data): distribution for any purpose with attribution",
+        "url": "https://www.oecd.org/en/about/terms-conditions.html",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/oecd-trade-union-density-eu12-2026-12-02"
+    },
+    {
+      "id": "oecd-union-density-life-expectancy-2026-12-02",
+      "title": "OECD SDMX responses: trade union density (DF_TUD) and life expectancy at birth (DF_LE), 13 countries, 1960-2024, retrieved 2026-11-28 (snapshot 2026-12-02)",
+      "description": "Exact upstream files behind the external reference oecd-union-density-life-expectancy, downloaded on 2026-12-02 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 2 files.",
+      "domain": [
+        "economics",
+        "labour",
+        "health"
+      ],
+      "snapshot": "2 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/cd8e92401e6e4550760b4c2a8f390b746f47b432/data_sources/oecd-union-density-life-expectancy.json",
+      "source": {
+        "publisher": "Organisation for Economic Co-operation and Development (OECD); union density from the OECD/AIAS ICTWSS database",
+        "url": "https://sdmx.oecd.org/public/rest/data"
+      },
+      "license": {
+        "name": "OECD Terms and Conditions, section 3 (Data): distribution for any purpose with attribution",
+        "url": "https://www.oecd.org/en/about/terms-conditions.html",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/oecd-union-density-life-expectancy-2026-12-02"
+    },
+    {
       "id": "online-retail-ii",
       "title": "Online Retail II",
       "description": "Two years of transactions from a UK-based non-store online retailer, covering 1 December 2009 through 9 December 2011.\n",

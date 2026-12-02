@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **44**
-- Canonical byte-archive eligible: **44**
+- Canonical datasets: **46**
+- Canonical byte-archive eligible: **46**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **104**
 - Legacy packages (metadata-only): **2**
@@ -50,6 +50,8 @@ the recorded upstream licence/terms.
 | `ine-portugal-new-lease-rents` | eligible | allowed | CC BY 4.0 (INE statistical information) |
 | `oecd-household-distribution-sector-debt-2026-12-01` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
 | `oecd-share-prices-bond-yields-cpi` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
+| `oecd-trade-union-density-eu12-2026-12-02` | eligible | allowed | OECD Terms and Conditions, section 3 (Data): distribution for any purpose with attribution |
+| `oecd-union-density-life-expectancy-2026-12-02` | eligible | allowed | OECD Terms and Conditions, section 3 (Data): distribution for any purpose with attribution |
 | `online-retail-ii` | eligible | allowed | CC BY 4.0 |
 | `ons-gross-median-weekly-pay` | eligible | allowed | Open Government Licence v3.0 |
 | `portal-base-contracts-extract-2026-11-29` | eligible | allowed | Public domain (dados.gov.pt licence "Outra (Domínio Público)", other-pd) |

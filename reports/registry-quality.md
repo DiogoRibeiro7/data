@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **44**
-- Canonical files: **315**
-- Files with verified SHA-256: **315**
-- Canonical datasets with complete licence metadata: **44**
+- Canonical datasets: **46**
+- Canonical files: **318**
+- Files with verified SHA-256: **318**
+- Canonical datasets with complete licence metadata: **46**
 
 ## External sources
 
@@ -66,8 +66,8 @@ External source usage annotations:
 - Pinned contracts: **47 / 47**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **43**
-- Canonical datasets with zero active consumers: **1**
-- Canonical dataset adoption coverage: **98%**
+- Canonical datasets with zero active consumers: **3**
+- Canonical dataset adoption coverage: **93%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -82,10 +82,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **44**
-- Added since baseline: **42**
+- Current canonical datasets: **46**
+- Added since baseline: **44**
 - Added with active consumers: **41**
-- Added with exemptions: **1**
+- Added with exemptions: **3**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -123,6 +123,8 @@ Datasets added since baseline:
 - `ine-portugal-new-lease-rents`
 - `oecd-household-distribution-sector-debt-2026-12-01`
 - `oecd-share-prices-bond-yields-cpi`
+- `oecd-trade-union-density-eu12-2026-12-02`
+- `oecd-union-density-life-expectancy-2026-12-02`
 - `ons-gross-median-weekly-pay`
 - `portal-base-contracts-extract-2026-11-29`
 - `shi-2026-ssb-adhd-study-estimates`
@@ -136,6 +138,8 @@ Datasets added since baseline:
 Adoption exemptions:
 
 - `ine-portugal-new-lease-rents`: Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.
+- `oecd-trade-union-density-eu12-2026-12-02`: Acquired on 2026-12-02 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/cd8e92401e6e4550760b4c2a8f390b746f47b432/data_sources/oecd-trade-union-density-eu12.json. medium-blog/europe-pay-ratchet switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `oecd-union-density-life-expectancy-2026-12-02`: Acquired on 2026-12-02 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/cd8e92401e6e4550760b4c2a8f390b746f47b432/data_sources/oecd-union-density-life-expectancy.json. medium-blog/social-contract-break-dates switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 
 ## Legacy quarantine
 
