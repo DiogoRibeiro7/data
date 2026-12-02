@@ -1,0 +1,5 @@
+{
+  "external_record": "freddie-mac-pmms-fred",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/055188d239698c852cb1dd66071b6a2452729f29/data_sources/freddie-mac-pmms-fred.json",
+  "reason": "Freddie Mac allows publishing PMMS data only as automatically updated content on a website, so a fixed copy cannot be stored in the public registry."
+}
