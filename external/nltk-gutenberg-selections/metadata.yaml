@@ -10,7 +10,7 @@ license:
 redistribution: allowed
 storage: authoritative-upstream
 usage:
-  storage: project-local
+  storage: consumer-downloads-and-verifies
   redistribution: allowed
   attribution_required: false
   note: >-

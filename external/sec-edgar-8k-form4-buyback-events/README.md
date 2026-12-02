@@ -14,12 +14,16 @@ Filings used to test whether insiders sell more after a company announces a buyb
 
 ## Why the bytes are not mirrored
 
-Filings are public, immutable and addressed by accession number, so the record pins the code that reads them and the run, not copies of the files.
+Filings are public, immutable and addressed by accession number. The record pins the consumer's code that fetches and parses them (commit and SHA-256 per file) and names the workflow run behind the published results. It does not pin the run outputs: they sit on the throwaway `ci-results` branch and are not retained, so a replay means fetching the filings again (see the `resolution` block).
+
+## Personal data
+
+Form 4 filings name the reporting insiders. They are public under Section 16 of the Securities Exchange Act of 1934, which requires officers, directors and holders of more than 10 percent of a class of equity to report their transactions, and the SEC publishes them on EDGAR and in its Insider Transactions Data Sets. The consumer keeps the reporting owner's CIK, role flags and officer title, never names, and this registry stores no filing bytes.
 
 ## Known data characteristics
 
 - The ticker list is today's S&P 500, so firms that left the index are missing.
-- Announcements are detected by wording; firms that announce only in the annual report or on their website (Microsoft, Coca-Cola, Procter and Gamble) show none.
+- Announcements are detected by wording, and firms that announce only in the annual report or on their website (Microsoft, Coca-Cola, Procter and Gamble) show none.
 - 8-K dates are filing dates, which can lag the board decision by a few days.
 
 ## Open items

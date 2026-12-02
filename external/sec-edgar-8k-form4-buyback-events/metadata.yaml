@@ -24,6 +24,11 @@ usage:
     by wording in 8-K bodies and press-release exhibits; firms that announce through the annual
     report or a website release only (for example Microsoft, Coca-Cola, Procter and Gamble) have
     no detected announcements. Form 4 sales exclude trades marked as under a Rule 10b5-1 plan.
+    Publication basis for the personal fields: Form 4 filings name the reporting insiders and are
+    public under Section 16 of the Securities Exchange Act of 1934, which requires officers,
+    directors and holders of more than 10 percent to report their transactions. The SEC publishes
+    them on EDGAR and in its Insider Transactions Data Sets. The consumer keeps the reporting
+    owner's CIK, role flags and officer title, never names, and no filing bytes are stored here.
 consumers:
   - medium-blog/stock-buybacks-insider-sales
 medium_blog:
@@ -58,6 +63,8 @@ resolution:
   evidence:
     - "https://www.sec.gov/about/privacy-information"
     - "https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data"
+    - "https://www.sec.gov/data-research/sec-markets-data/insider-transactions-data-sets"
+    - "https://www.sec.gov/resources-small-businesses/going-public/officers-directors-10-shareholders"
   reviewer_note: >-
     Buyback announcements are found by text rules, so recall is incomplete (about 78 percent of
     firms with data have at least one detected announcement) and precision in a hand-read
