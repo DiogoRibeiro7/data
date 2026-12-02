@@ -10,7 +10,6 @@ from __future__ import annotations
 import argparse
 import csv
 import hashlib
-import io
 import json
 import re
 import shutil
@@ -153,7 +152,7 @@ def validate_plan(payload: object) -> Plan:
             raise ValueError("Unknown file role")
         name = safe_filename(raw.get("filename"))
         kind = raw.get("format")
-        if kind not in {"sqlite", "pdf", "csv", "xlsx"}:
+        if not isinstance(kind, str) or kind not in {"sqlite", "pdf", "csv", "xlsx"}:
             raise ValueError("Unsupported format")
         if role == "database" and kind != "sqlite":
             raise ValueError("ParlGov database must be SQLite")
@@ -221,6 +220,8 @@ def parlgov_plan(metadata: object, review_note: str) -> dict[str, Any]:
     version = require_object(envelope.get("data"), "dataset version")
     if (version.get("versionNumber"), version.get("versionMinorNumber")) != (1, 0):
         raise ValueError("Expected Dataverse version 1.0")
+    if version.get("versionState") != "RELEASED":
+        raise ValueError("Dataverse version is not released")
     persistent_id = version.get("datasetPersistentId")
     if not isinstance(persistent_id, str) or persistent_id.lower() != DOI.lower():
         raise ValueError("Unexpected Dataverse dataset identity")
@@ -274,13 +275,15 @@ def parlgov_plan(metadata: object, review_note: str) -> dict[str, Any]:
 def discover_parlgov(review_note: str) -> tuple[dict[str, Any], bytes]:
     """Retrieve original version metadata without falling back to latest."""
     url = f"{DATAVERSE}/api/datasets/:persistentId/versions/1.0?" + urlencode(
-        {"persistentId": DOI}
+        {"persistentId": DOI, "excludeFiles": "false"}
     )
     with open_public(url) as response:
         raw = response.read(8 * 1024 * 1024 + 1)
     if len(raw) > 8 * 1024 * 1024:
         raise ValueError("Dataverse metadata exceeds the configured limit")
-    return parlgov_plan(json.loads(raw), review_note), raw
+    payload = parlgov_plan(json.loads(raw), review_note)
+    payload["dataverse_metadata_sha256"] = hashlib.sha256(raw).hexdigest()
+    return payload, raw
 
 
 def check_format(path: Path, spec: FileSpec) -> None:
