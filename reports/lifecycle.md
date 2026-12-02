@@ -3,13 +3,13 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **43**
-- Active: **43**
+- Canonical datasets: **44**
+- Active: **44**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **46**
-- Current consumer relationships: **46**
+- Active consumer relationships: **47**
+- Current consumer relationships: **47**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -45,6 +45,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-services-energy-time` | active | -- | eurostat-services-energy-time | 2 | 0 |
 | `eurostat-services-relative-prices` | active | -- | eurostat-services-relative-prices | 2 | 0 |
 | `eurostat-urban-audit-cities-fuas-2026-12-01` | active | -- | eurostat-urban-audit-cities-fuas-2026-12-01 | 1 | 0 |
+| `house-techno-origins-and-earnings-2026-12-01` | active | -- | house-techno-origins-and-earnings-2026-12-01 | 1 | 0 |
 | `imhof-wallimann-bid-rigging-tenders-2026-12-02` | active | -- | imhof-wallimann-bid-rigging-tenders-2026-12-02 | 1 | 0 |
 | `ine-portugal-centre-users-homes-2026-12-01` | active | -- | ine-portugal-centre-users-homes-2026-12-01 | 1 | 0 |
 | `ine-portugal-metro-ridership-2026-12-01` | active | -- | ine-portugal-metro-ridership-2026-12-01 | 1 | 0 |
@@ -104,6 +105,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `eurostat-services-energy-time` | current | `eurostat-services-energy-time` | -- |
 | `medium-blog` | `eurostat-services-relative-prices` | current | `eurostat-services-relative-prices` | -- |
 | `medium-blog` | `eurostat-urban-audit-cities-fuas-2026-12-01` | current | `eurostat-urban-audit-cities-fuas-2026-12-01` | -- |
+| `medium-blog` | `house-techno-origins-and-earnings-2026-12-01` | current | `house-techno-origins-and-earnings-2026-12-01` | -- |
 | `medium-blog` | `imhof-wallimann-bid-rigging-tenders-2026-12-02` | current | `imhof-wallimann-bid-rigging-tenders-2026-12-02` | -- |
 | `medium-blog` | `ine-portugal-centre-users-homes-2026-12-01` | current | `ine-portugal-centre-users-homes-2026-12-01` | -- |
 | `medium-blog` | `ine-portugal-metro-ridership-2026-12-01` | current | `ine-portugal-metro-ridership-2026-12-01` | -- |

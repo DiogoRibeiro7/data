@@ -1,0 +1,21 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: house-techno-origins-and-earnings-2026-12-01
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: bccfde59c724b1b75919db0fcb4a8b0555bee2a3
+path: datasets/house-techno-origins-and-earnings-2026-12-01/raw/forbes_top10_djs_2012_2019.csv
+sha256: 960367e73066f13a776190c07f737c71f9aaf13bfb29e93d47f3365e6780a6e9
+consumer_commit: bb57bba714377a7a172f89f6f99e47e513b397f4
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/tree/house-techno-origins/house-techno-origins
+notes: >
+  Folder house-techno-origins reads all six raw files of the dataset, not only the one named here:
+  city populations, the Roland machines, the TB-303 price points, Forbes' top ten, the DJ Mag number
+  ones and the founding-figures reference list. Medium-Blog records the registry commit, URL, size and
+  SHA-256 of each file in data_sources/house-techno-origins-and-earnings-2026-12-01.json;
+  house-techno-origins/fetch.py downloads them at every run and stops if any byte differs.
+  The pin stays at bccfde5. Later commits on this branch replaced mirror and mismatched source URLs,
+  revised notes and added a secondary_source_url column to roland_machines.csv, with every value unchanged,
+  so the companion's inputs and results are not affected.

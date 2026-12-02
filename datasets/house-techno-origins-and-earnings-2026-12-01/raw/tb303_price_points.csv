@@ -1,0 +1,4 @@
+period,price,currency,kind,source_url,note
+1981,395,USD,list price at launch,https://en.wikipedia.org/wiki/Roland_TB-303,
+mid-1980s,50,USD,"second-hand price in Chicago, lower bound",https://www.attackmagazine.com/?p=75822,"'as little as $50', the source gives no year but places these prices after Roland discontinued the TB-303 and sold off its stock (1984 end year, see roland_machines.csv) and before Acid Tracks (1987), so mid-1980s here means 1984-1987"
+2014,1000,GBP,"second-hand price, lower bound",https://en.wikipedia.org/wiki/Roland_TB-303,"Wikipedia, citing Tess Reidy, The Guardian, 15 February 2014, the copy read on 1 December 2026 gave over GBP 1,000 and the current article gives over GBP 1,200, 1,000 is kept as the lower bound both versions support"
