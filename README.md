@@ -118,6 +118,13 @@ Browse:
 Canonical promotion is intentionally difficult. Public availability alone is
 not enough.
 
+Every canonical file also has a second copy in a private Cloudflare R2 bucket,
+stored under `sha256/<hash>` of its bytes. The workflow
+[`r2-mirror.yml`](.github/workflows/r2-mirror.yml) uploads new files after each
+change to `datasets/`, hashes each upload back, and once a month downloads and
+checks every object. `manifests/latest.json` in the bucket maps dataset, path
+and SHA-256 to the key.
+
 ## External sources
 
 [`external/`](external/) records authoritative upstream sources that are useful
