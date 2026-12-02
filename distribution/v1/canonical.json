@@ -69,6 +69,29 @@
       "path": "datasets/census-acs-housing-costs-msa"
     },
     {
+      "id": "detroit-berlin-techno-heritage-2026-12-02",
+      "title": "Techno heritage in Detroit and Berlin: tourism, club economics, the Love Parade, Movement and public recognition",
+      "description": "Five small tables compiled by hand from public sources for an essay on how Berlin came to hold the heritage of techno, a music made in Detroit. Berlin guests and overnight stays 1996-2025 as published by the Senate; headline figures of the Club Culture Berlin 2019 and Clubkultur Berlin 2026 studies; Love Parade attendance as listed, 1989-2010; Movement festival attendance and economic figures for Detroit as reported by the press and the organisers; and a dated list of public acts that recognised or funded techno in each place, from tax rulings and funds to mayoral proclamations. Every row carries the URL of the source used.",
+      "domain": [
+        "music",
+        "culture",
+        "tourism",
+        "creative-industries",
+        "urban-history"
+      ],
+      "snapshot": "Author compilation from sources retrieved on 2 December 2026",
+      "source": {
+        "publisher": "Diogo Ribeiro (compilation of public sources listed per row)",
+        "url": "https://github.com/DiogoRibeiro7/data/tree/main/datasets/detroit-berlin-techno-heritage-2026-12-02"
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/detroit-berlin-techno-heritage-2026-12-02"
+    },
+    {
       "id": "ec-ameco-autumn-2026-2026-11-27",
       "title": "European Commission AMECO database, autumn 2026 release as re-issued on 27 November 2026 (bulk file ameco0.zip)",
       "description": "Exact bytes of AMECO's bulk download ameco0.zip, autumn 2026 economic forecast, in the re-issue whose member AMECO16.TXT is dated 27 November 2026 (the other 17 members are dated 24 November 2026). Eighteen semicolon-separated text files with every AMECO series for the EU members, candidate and partner countries and aggregates, 1960 to the forecast horizon 2028. Stored so that consumers no longer depend on the live download URL, which the Commission replaces at every forecast and re-issue.",
@@ -537,17 +560,17 @@
     {
       "id": "house-techno-origins-and-earnings-2026-12-01",
       "title": "House and techno: the cities, the machines and who earns now (Detroit, Chicago, Roland, Forbes, DJ Mag)",
-      "description": "Six small tables compiled by hand from public sources for an essay on the origins of house and techno. Census population of Detroit and Chicago 1950-2020; production years, list prices and units of the Roland TR-808, TB-303 and TR-909 and three TB-303 price points; Forbes' top ten highest-paid DJs 2012-2019; the DJ Mag Top 100 number one 1997-2026 with country; and the reference list of founding-generation DJs and producers. Every row carries the URL of the source used.",
+      "description": "Six small tables compiled by hand from public sources for an essay on the origins of house and techno. Census population of Detroit and Chicago 1950-2020; production years, list prices and units of the Roland TR-808, TB-303 and TR-909 and three TB-303 price points; Forbes' top ten highest-paid DJs 2012-2019; the DJ Mag Top 100 number one 1997-2026 with country; and the reference list of founding-generation DJs and producers. Every row carries the URL of the source used. The rows hold facts (counts, years, prices, names, ranks, roles) and a few short attributed phrases, not copies of the upstream pages, which keep their own terms (see README, Sources and terms).",
       "domain": [
         "music",
         "culture",
         "urban-history",
         "creative-industries"
       ],
-      "snapshot": "Author compilation from sources retrieved on 1 December 2026",
+      "snapshot": "Author compilation from sources retrieved on 1 December 2026. On 2 December 2026 mirror and mismatched source URLs were replaced with canonical sources checked that day, and notes were revised. No value changed.",
       "source": {
-        "publisher": "Diogo Ribeiro (compilation of public sources listed per row)",
-        "url": "https://github.com/DiogoRibeiro7/data/tree/main/datasets/house-techno-origins-and-earnings-2026-12-01"
+        "publisher": "Diogo Ribeiro (compiler). Upstream publishers, named per row: U.S. Census Bureau, WDET, FHFA, Roland Corporation, Wikipedia, Attack Magazine, Forbes (as reproduced by Synthtopia, Spin, Alternative Press, Complex, DJ Mag, The Fader, MusicRadar and Yahoo), DJ Mag, VRT NWS, Rolling Stone, Chicago magazine and Resident Advisor",
+        "url": "https://github.com/DiogoRibeiro7/data/tree/c43b399a494e5b0fe5ce770dcfed6b29bdf59606/datasets/house-techno-origins-and-earnings-2026-12-01"
       },
       "license": {
         "name": "CC BY 4.0",

@@ -3,13 +3,13 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **46**
-- Active: **46**
+- Canonical datasets: **47**
+- Active: **47**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **49**
-- Current consumer relationships: **49**
+- Active consumer relationships: **50**
+- Current consumer relationships: **50**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -24,6 +24,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `bls-cpi-rent-us-metros` | active | -- | bls-cpi-rent-us-metros | 1 | 0 |
 | `boem-gulf-of-mexico-lease-sale-bids-2026-12-02` | active | -- | boem-gulf-of-mexico-lease-sale-bids-2026-12-02 | 1 | 0 |
 | `census-acs-housing-costs-msa` | active | -- | census-acs-housing-costs-msa | 1 | 0 |
+| `detroit-berlin-techno-heritage-2026-12-02` | active | -- | detroit-berlin-techno-heritage-2026-12-02 | 1 | 0 |
 | `ec-ameco-autumn-2026-2026-11-27` | active | -- | ec-ameco-autumn-2026-2026-11-27 | 1 | 0 |
 | `ec-cohesion-absorption-2026-12-01` | active | -- | ec-cohesion-absorption-2026-12-01 | 1 | 0 |
 | `ecb-distributional-wealth-accounts-2026-12-01` | active | -- | ecb-distributional-wealth-accounts-2026-12-01 | 1 | 0 |
@@ -86,6 +87,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `bls-cpi-rent-us-metros` | current | `bls-cpi-rent-us-metros` | -- |
 | `medium-blog` | `boem-gulf-of-mexico-lease-sale-bids-2026-12-02` | current | `boem-gulf-of-mexico-lease-sale-bids-2026-12-02` | -- |
 | `medium-blog` | `census-acs-housing-costs-msa` | current | `census-acs-housing-costs-msa` | -- |
+| `medium-blog` | `detroit-berlin-techno-heritage-2026-12-02` | current | `detroit-berlin-techno-heritage-2026-12-02` | -- |
 | `medium-blog` | `ec-ameco-autumn-2026-2026-11-27` | current | `ec-ameco-autumn-2026-2026-11-27` | -- |
 | `medium-blog` | `ec-cohesion-absorption-2026-12-01` | current | `ec-cohesion-absorption-2026-12-01` | -- |
 | `medium-blog` | `ecb-distributional-wealth-accounts-2026-12-01` | current | `ecb-distributional-wealth-accounts-2026-12-01` | -- |

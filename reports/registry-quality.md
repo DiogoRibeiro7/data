@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **46**
-- Canonical files: **318**
-- Files with verified SHA-256: **318**
-- Canonical datasets with complete licence metadata: **46**
+- Canonical datasets: **47**
+- Canonical files: **323**
+- Files with verified SHA-256: **323**
+- Canonical datasets with complete licence metadata: **47**
 
 ## External sources
 
@@ -60,11 +60,11 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **4**
-- Active canonical relationships: **49**
+- Active canonical relationships: **50**
 - Deprecated relationships: **0**
-- Pinned contracts: **49 / 49**
+- Pinned contracts: **50 / 50**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **45**
+- Canonical datasets with >=1 active consumer: **46**
 - Canonical datasets with zero active consumers: **1**
 - Canonical dataset adoption coverage: **98%**
 - Lifecycle migration coverage: **100%** (0 / 0)
@@ -81,9 +81,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **46**
-- Added since baseline: **44**
-- Added with active consumers: **43**
+- Current canonical datasets: **47**
+- Added since baseline: **45**
+- Added with active consumers: **44**
 - Added with exemptions: **1**
 - Uncovered canonical datasets: **0**
 
@@ -92,6 +92,7 @@ Datasets added since baseline:
 - `bls-cpi-rent-us-metros`
 - `boem-gulf-of-mexico-lease-sale-bids-2026-12-02`
 - `census-acs-housing-costs-msa`
+- `detroit-berlin-techno-heritage-2026-12-02`
 - `ec-ameco-autumn-2026-2026-11-27`
 - `ec-cohesion-absorption-2026-12-01`
 - `ecb-distributional-wealth-accounts-2026-12-01`

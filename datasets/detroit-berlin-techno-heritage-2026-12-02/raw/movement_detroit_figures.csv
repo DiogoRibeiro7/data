@@ -1,0 +1,7 @@
+year,metric,value_low,value_high,unit,basis,source_url
+2023,attendance_per_day,30000,,persons per day,"Reporter's narration, 'over 30,000 people a day', no named source; lower bound",https://www.cbsnews.com/amp/detroit/news/movement-fest-draws-over-90000-visitors-over-holiday-weekend
+2023,attendance_weekend,90000,,attendances over three days,"Headline, 'over 90,000 visitors'; counts people once per day attended; lower bound",https://www.cbsnews.com/amp/detroit/news/movement-fest-draws-over-90000-visitors-over-holiday-weekend
+2024,attendance_per_day,25000,30000,persons per day,"Early estimates, said to be the usual range",https://edmidentity.com/2024/05/31/movement-detroit-2024-review/
+2026,attendance_expected,30000,,persons,"Expected attendance, not stated whether per day or in total; no source given",https://mixmag.net/read/detroit-techno-week-officially-declared-by-citys-mayor-news
+2026,performers,115,,performers,"Expected line-up size",https://mixmag.net/read/detroit-techno-week-officially-declared-by-citys-mayor-news
+2026,economic_activity,20,,million USD per year,"'Estimated' figure repeated by the festival's organisers and the press; no method published",https://6amgroup.com/articles/events-all/detroit-declares-techno-week-as-movement-festival-marks-20-years

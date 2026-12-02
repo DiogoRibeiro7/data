@@ -16,3 +16,6 @@ notes: >
   ones and the founding-figures reference list. Medium-Blog records the registry commit, URL, size and
   SHA-256 of each file in data_sources/house-techno-origins-and-earnings-2026-12-01.json;
   house-techno-origins/fetch.py downloads them at every run and stops if any byte differs.
+  The pin stays at bccfde5. Later commits on this branch replaced mirror and mismatched source URLs,
+  revised notes and added a secondary_source_url column to roland_machines.csv, with every value unchanged,
+  so the companion's inputs and results are not affected.
