@@ -121,6 +121,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "49107f9ec18d0dcaeb86d238bf273692e237834b",
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "detroit-berlin-techno-heritage-2026-12-02",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/49107f9ec18d0dcaeb86d238bf273692e237834b/data_sources/detroit-berlin-techno-heritage-2026-12-02.json",
+      "path": "datasets/detroit-berlin-techno-heritage-2026-12-02/raw/recognition_timeline.csv",
+      "registry_commit": "2dc3af847235479b9f2a2e06a689bb5c46103ca9",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "9879d9314426bdaac748534d4c63a509f126914d03be0d6c9a45bcb71989a866",
+      "status": "active"
+    },
+    {
       "consumer_commit": "4fa70da0603885fe3f49a47f56bd81df7f131f89",
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
@@ -466,6 +478,30 @@
       "registry_commit": "4a7bae8f116aea0831bd8f58e5fe993d74b667ce",
       "registry_repository": "DiogoRibeiro7/data",
       "sha256": "fe8d95a1b4e513a2ece424e5089a605f0c7d2df03f4efecfe3b107c3f2642efa",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "23374ed707c4e363586934dcb733fa89af7d2b1c",
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "oecd-trade-union-density-eu12-2026-12-02",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/23374ed707c4e363586934dcb733fa89af7d2b1c/data_sources/oecd-trade-union-density-eu12.json",
+      "path": "datasets/oecd-trade-union-density-eu12-2026-12-02/raw/external/tud_europe12.csv",
+      "registry_commit": "3afb2bd1d6d53bc7ee563c37fc2e28676233caf7",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "ccb844ba32755b29b829c547e0349a7edfec892c92631cacf13acabab639ba00",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "23374ed707c4e363586934dcb733fa89af7d2b1c",
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "oecd-union-density-life-expectancy-2026-12-02",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/23374ed707c4e363586934dcb733fa89af7d2b1c/data_sources/oecd-union-density-life-expectancy.json",
+      "path": "datasets/oecd-union-density-life-expectancy-2026-12-02/raw/external/tud.csv",
+      "registry_commit": "3afb2bd1d6d53bc7ee563c37fc2e28676233caf7",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "c4b76973876f0a64f278647a3e5543159e387d39f405899162ddfd87b7a02928",
       "status": "active"
     },
     {

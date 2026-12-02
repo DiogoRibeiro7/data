@@ -5,21 +5,21 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **44**
-- Canonical files: **315**
-- Files with verified SHA-256: **315**
-- Canonical datasets with complete licence metadata: **44**
+- Canonical datasets: **47**
+- Canonical files: **323**
+- Files with verified SHA-256: **323**
+- Canonical datasets with complete licence metadata: **47**
 
 ## External sources
 
-- External source records: **104**
-- Redistribution resolved / unresolved: **50 / 54**
+- External source records: **107**
+- Redistribution resolved / unresolved: **54 / 53**
 - Sources pinned to an immutable Git commit: **16**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **36**
-- Source usage references: **97**
+- Referenced consumer repositories: **38**
+- Source usage references: **98**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -29,9 +29,9 @@ External source usage annotations:
 - `empirical-analysis-r`
 - `medium-blog/airline-operations-optimization`
 - `medium-blog/curvature-prior`
+- `medium-blog/decoding-loops`
 - `medium-blog/estado-novo-legacy`
 - `medium-blog/europe-industrial-regions`
-- `medium-blog/europe-pay-ratchet`
 - `medium-blog/growth-finite-world`
 - `medium-blog/letter-loops`
 - `medium-blog/llm-spending-centre`
@@ -46,6 +46,8 @@ External source usage annotations:
 - `medium-blog/rent-or-buy-us`
 - `medium-blog/social-contract-break-dates`
 - `medium-blog/spending-line-multipliers`
+- `medium-blog/stock-buybacks-ceo-wealth`
+- `medium-blog/stock-buybacks-insider-sales`
 - `medium-blog/suffrage-public-health`
 - `medium-blog/sugar-rush-evidence-audit`
 - `medium-blog/uk-innovation-ownership`
@@ -61,11 +63,11 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **4**
-- Active canonical relationships: **47**
+- Active canonical relationships: **50**
 - Deprecated relationships: **0**
-- Pinned contracts: **47 / 47**
+- Pinned contracts: **50 / 50**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **43**
+- Canonical datasets with >=1 active consumer: **46**
 - Canonical datasets with zero active consumers: **1**
 - Canonical dataset adoption coverage: **98%**
 - Lifecycle migration coverage: **100%** (0 / 0)
@@ -82,9 +84,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **44**
-- Added since baseline: **42**
-- Added with active consumers: **41**
+- Current canonical datasets: **47**
+- Added since baseline: **45**
+- Added with active consumers: **44**
 - Added with exemptions: **1**
 - Uncovered canonical datasets: **0**
 
@@ -93,6 +95,7 @@ Datasets added since baseline:
 - `bls-cpi-rent-us-metros`
 - `boem-gulf-of-mexico-lease-sale-bids-2026-12-02`
 - `census-acs-housing-costs-msa`
+- `detroit-berlin-techno-heritage-2026-12-02`
 - `ec-ameco-autumn-2026-2026-11-27`
 - `ec-cohesion-absorption-2026-12-01`
 - `ecb-distributional-wealth-accounts-2026-12-01`
@@ -123,6 +126,8 @@ Datasets added since baseline:
 - `ine-portugal-new-lease-rents`
 - `oecd-household-distribution-sector-debt-2026-12-01`
 - `oecd-share-prices-bond-yields-cpi`
+- `oecd-trade-union-density-eu12-2026-12-02`
+- `oecd-union-density-life-expectancy-2026-12-02`
 - `ons-gross-median-weekly-pay`
 - `portal-base-contracts-extract-2026-11-29`
 - `shi-2026-ssb-adhd-study-estimates`
@@ -145,7 +150,7 @@ Adoption exemptions:
 ## Provenance and licensing debt
 
 - Total debt items: **57**
-- External actionable / terminal: **22 / 28**
+- External actionable / terminal: **24 / 26**
 - Legacy actionable / terminal: **0 / 2**
 - Oldest review date: **2026-10-05**
 - Oldest deterministic debt age (days): **57**
@@ -154,9 +159,9 @@ Debt by blocker category:
 
 - `authoritative-source-identity`: **2**
 - `dataset-vs-repository-licence-scope`: **4**
-- `exact-snapshot-identity`: **5**
+- `exact-snapshot-identity`: **4**
 - `historical-export-route`: **1**
-- `redistribution-rights`: **40**
+- `redistribution-rights`: **41**
 
 ## Generated catalog freshness
 

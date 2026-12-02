@@ -1,0 +1,75 @@
+schema_version: 1
+status: external-reference
+id: sec-edgar-8k-form4-buyback-events
+title: "SEC EDGAR 8-K filings (buyback authorizations) and Form 4 open-market insider sales, S&P 500 constituents, 2010-2026"
+publisher: "U.S. Securities and Exchange Commission (EDGAR)"
+source_url: "https://www.sec.gov/edgar/sec-api-documentation"
+license:
+  name: "SEC treats information on sec.gov as public and asks for citation of the SEC as the source; EDGAR fair-access policy of at most 10 requests per second and a descriptive User-Agent"
+  url: "https://www.sec.gov/about/privacy-information"
+redistribution: allowed
+storage: authoritative-upstream
+usage:
+  storage: consumer-fetched
+  redistribution: allowed
+  attribution_required: true
+  note: >-
+    Medium-Blog/stock-buybacks-insider-sales fetches the filing index (data.sec.gov submissions),
+    8-K full-submission text files and Form 4 XML directly from sec.gov in a GitHub Actions
+    workflow, with a disk cache, a descriptive User-Agent set in the repository variable
+    EDGAR_USER_AGENT and a 0.15 s pause between requests. Nothing is mirrored here: filings are
+    immutable, each is addressed by CIK and accession number, and the derived event table is
+    rebuilt on every run. Universe: 503 current S&P 500 tickers (Wikipedia list of 2026-11-28),
+    so firms that left the index are missing (survivorship). Buyback announcements are detected
+    by wording in 8-K bodies and press-release exhibits; firms that announce through the annual
+    report or a website release only (for example Microsoft, Coca-Cola, Procter and Gamble) have
+    no detected announcements. Form 4 sales exclude trades marked as under a Rule 10b5-1 plan.
+    Publication basis for the personal fields: Form 4 filings name the reporting insiders and are
+    public under Section 16 of the Securities Exchange Act of 1934, which requires officers,
+    directors and holders of more than 10 percent to report their transactions. The SEC publishes
+    them on EDGAR and in its Insider Transactions Data Sets. The consumer keeps the reporting
+    owner's CIK, role flags and officer title, never names, and no filing bytes are stored here.
+consumers:
+  - medium-blog/stock-buybacks-insider-sales
+medium_blog:
+  folder: stock-buybacks-insider-sales
+  fetch: "stock-buybacks-insider-sales/src/run.py"
+  retrieved: "2026-11"
+  derived_output: "events.csv, summary.json, profile.csv, by_period.json (built by the workflow stock-buybacks-insider-sales-auto, published to the throwaway branch ci-results, not committed)"
+  files:
+    - path: "src/edgar.py"
+      dataset: "rate-limited, cached SEC client (submissions index, full-submission text, Form 4 XML)"
+      url: "https://github.com/DiogoRibeiro7/Medium-Blog/blob/c8375fc/stock-buybacks-insider-sales/src/edgar.py"
+      sha256: "7afa979a57709b7af5b3f34de6022da9cb202c6a0d393baedf19956bdc1e14aa"
+      note: "hash is of the committed code at the pinned commit, not of any SEC file"
+    - path: "src/events.py"
+      dataset: "buyback-announcement detector (wording, position, restatement rules)"
+      url: "https://github.com/DiogoRibeiro7/Medium-Blog/blob/c8375fc/stock-buybacks-insider-sales/src/events.py"
+      sha256: "351aa0aab7e1e4a73683a51e3120bf2d37c7c88fb69454b44f5cc9a620d2a26a"
+      note: "hash is of the committed code at the pinned commit"
+    - path: "src/form4.py"
+      dataset: "Form 4 parser for open-market sales (code S) outside 10b5-1 plans"
+      url: "https://github.com/DiogoRibeiro7/Medium-Blog/blob/c8375fc/stock-buybacks-insider-sales/src/form4.py"
+      sha256: "0cde65eea1639c97a91e21007e0af7e904e3533823090de2c073e3345917952d"
+      note: "hash is of the committed code at the pinned commit"
+resolution:
+  review_status: actionable
+  last_reviewed: 2026-11-29
+  blocker_category: exact-snapshot-identity
+  blocker_summary: >-
+    The SEC files are public and immutable, but the run has no frozen input snapshot: the S&P 500
+    ticker list is current membership only, and the full-universe results exist only as outputs of
+    one workflow run (GitHub Actions run 46267531806).
+  evidence:
+    - "https://www.sec.gov/about/privacy-information"
+    - "https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data"
+    - "https://www.sec.gov/data-research/sec-markets-data/insider-transactions-data-sets"
+    - "https://www.sec.gov/resources-small-businesses/going-public/officers-directors-10-shareholders"
+  reviewer_note: >-
+    Buyback announcements are found by text rules, so recall is incomplete (about 78 percent of
+    firms with data have at least one detected announcement) and precision in a hand-read
+    sample was about 90 percent. Firms that announce outside 8-Ks are absent.
+  next_action: >-
+    Freeze the ticker list with historical index membership, and publish the events table of one
+    pinned run as a canonical dataset if the project needs replay without re-fetching.
+  terminal: false

@@ -998,6 +998,22 @@
       }
     },
     {
+      "id": "nltk-gutenberg-selections",
+      "title": "Project Gutenberg Selections (NLTK corpus gutenberg): 18 public-domain books",
+      "publisher": "NLTK Project (nltk_data), texts from Project Gutenberg",
+      "source_url": "https://raw.githubusercontent.com/nltk/nltk_data/550b6625bcef1f2abff2ff770a5a0d272c9c6b2a/packages/corpora/gutenberg.zip",
+      "license": {
+        "name": "Public domain (as stated in the nltk_data index)",
+        "url": "https://www.gutenberg.org/policy/license.html"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/decoding-loops"
+      ],
+      "path": "external/nltk-gutenberg-selections"
+    },
+    {
       "id": "oecd-analytical-house-price-indicators",
       "title": "OECD analytical house-price, rent and affordability indicators",
       "publisher": "Organisation for Economic Co-operation and Development (OECD)",
@@ -1131,20 +1147,13 @@
       "publisher": "Organisation for Economic Co-operation and Development (OECD); union density from the OECD/AIAS ICTWSS database",
       "source_url": "https://sdmx.oecd.org/public/rest/data",
       "license": {
-        "name": "OECD terms and conditions (open access, attribution)",
+        "name": "OECD Terms and Conditions, section 3 (Data): distribution for any purpose with attribution",
         "url": "https://www.oecd.org/en/about/terms-conditions.html"
       },
-      "redistribution": "unresolved",
+      "redistribution": "allowed",
       "storage": "authoritative-upstream",
-      "consumers": [
-        "medium-blog/europe-pay-ratchet"
-      ],
-      "path": "external/oecd-trade-union-density-eu12",
-      "resolution": {
-        "review_status": "terminal",
-        "terminal": true,
-        "blocker_category": "exact-snapshot-identity"
-      }
+      "consumers": [],
+      "path": "external/oecd-trade-union-density-eu12"
     },
     {
       "id": "oecd-union-density-life-expectancy",
@@ -1152,20 +1161,13 @@
       "publisher": "Organisation for Economic Co-operation and Development (OECD); union density from the OECD/AIAS ICTWSS database",
       "source_url": "https://sdmx.oecd.org/public/rest/data",
       "license": {
-        "name": "OECD terms and conditions (open access, attribution)",
+        "name": "OECD Terms and Conditions, section 3 (Data): distribution for any purpose with attribution",
         "url": "https://www.oecd.org/en/about/terms-conditions.html"
       },
-      "redistribution": "unresolved",
+      "redistribution": "allowed",
       "storage": "authoritative-upstream",
-      "consumers": [
-        "medium-blog/social-contract-break-dates"
-      ],
-      "path": "external/oecd-union-density-life-expectancy",
-      "resolution": {
-        "review_status": "terminal",
-        "terminal": true,
-        "blocker_category": "exact-snapshot-identity"
-      }
+      "consumers": [],
+      "path": "external/oecd-union-density-life-expectancy"
     },
     {
       "id": "oecd-venture-capital-investments",
@@ -1474,6 +1476,27 @@
       }
     },
     {
+      "id": "sec-edgar-8k-form4-buyback-events",
+      "title": "SEC EDGAR 8-K filings (buyback authorizations) and Form 4 open-market insider sales, S&P 500 constituents, 2010-2026",
+      "publisher": "U.S. Securities and Exchange Commission (EDGAR)",
+      "source_url": "https://www.sec.gov/edgar/sec-api-documentation",
+      "license": {
+        "name": "SEC treats information on sec.gov as public and asks for citation of the SEC as the source; EDGAR fair-access policy of at most 10 requests per second and a descriptive User-Agent",
+        "url": "https://www.sec.gov/about/privacy-information"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/stock-buybacks-insider-sales"
+      ],
+      "path": "external/sec-edgar-8k-form4-buyback-events",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "exact-snapshot-identity"
+      }
+    },
+    {
       "id": "sef-rifa-foreign-residents-2017-2022",
       "title": "SEF RIFA original foreign-resident nationality and sex tables (2017–2022)",
       "publisher": "Serviço de Estrangeiros e Fronteiras (SEF); archived by AIMA/Observatório das Migrações",
@@ -1539,6 +1562,27 @@
         "medium-blog/rent-or-buy-us"
       ],
       "path": "external/sp-corelogic-case-shiller-datahub"
+    },
+    {
+      "id": "sp500-buybacks-ceo-pay-aggregates",
+      "title": "S&P 500 annual buybacks (S&P Dow Jones Indices), EPI CEO-to-worker pay ratios and S&P 500 annual price returns, transcribed from web pages",
+      "publisher": "S&P Dow Jones Indices (buybacks); Economic Policy Institute (CEO pay); Wikipedia table of S&P 500 annual returns (price return)",
+      "source_url": "https://www.epi.org/publication/ceo-pay/",
+      "license": {
+        "name": "Not stated for reuse of the figures (S&P press releases, EPI web data page, Wikipedia CC BY-SA table); verify before redistribution",
+        "url": "https://www.epi.org/publication/ceo-pay/"
+      },
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/stock-buybacks-ceo-wealth"
+      ],
+      "path": "external/sp500-buybacks-ceo-pay-aggregates",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
     },
     {
       "id": "turing-change-point-dataset",
