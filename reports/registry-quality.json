@@ -206,10 +206,10 @@
   "external": {
     "pinned_immutable_identity_sources": 16,
     "redistribution": {
-      "resolved": 54,
-      "unresolved": 53
+      "resolved": 55,
+      "unresolved": 54
     },
-    "source_count": 107,
+    "source_count": 109,
     "source_usage": {
       "consumer_count": 38,
       "consumer_references": 98,
@@ -269,19 +269,19 @@
       "dataset-vs-repository-licence-scope": 4,
       "exact-snapshot-identity": 4,
       "historical-export-route": 1,
-      "redistribution-rights": 41
+      "redistribution-rights": 42
     },
     "external": {
-      "actionable": 24,
+      "actionable": 25,
       "terminal": 26
     },
     "legacy": {
       "actionable": 0,
       "terminal": 2
     },
-    "oldest_age_days": 57,
+    "oldest_age_days": 58,
     "oldest_review_date": "2026-10-05",
-    "total_count": 57
+    "total_count": 58
   },
   "schema_version": 1,
   "snapshots": {

@@ -1285,6 +1285,20 @@
       "path": "external/owid-energy-data"
     },
     {
+      "id": "parlgov-2024",
+      "title": "Parliaments and Governments Database (ParlGov): release 2024, V1",
+      "publisher": "Holger Döring and Philip Manow (ParlGov; Harvard Dataverse)",
+      "source_url": "https://doi.org/10.7910/DVN/2VZ5ZC",
+      "license": {
+        "name": "CC0 1.0 (ParlGov Dataverse data)",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/parlgov-2024"
+    },
+    {
       "id": "penn-world-table-10-01",
       "title": "Penn World Table 10.01 (Feenstra, Inklaar and Timmer), as shipped in the CRAN package pwt10 10.01-0",
       "publisher": "Groningen Growth and Development Centre, University of Groningen; R packaging by Achim Zeileis (CRAN, mirrored at github.com/cran/pwt10)",
@@ -1417,6 +1431,22 @@
       "storage": "authoritative-upstream",
       "consumers": [],
       "path": "external/r-base-example-datasets"
+    },
+    {
+      "id": "repdem-basic-election-2026-10",
+      "title": "REPDEM Basic and Election datasets, version 2026.10",
+      "publisher": "Johan Hellström, Jonas Lindahl and Elsa Karlsson Gustafsson (REPDEM; DEMSCORE)",
+      "source_url": "https://repdem.org/index.php/current-dataset/",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/repdem-basic-election-2026-10",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
     },
     {
       "id": "roses-wolf-regional-gdp-v7",
