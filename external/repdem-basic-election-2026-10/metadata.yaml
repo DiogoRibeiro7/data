@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "status": "external-reference",
+  "id": "repdem-basic-election-2026-10",
+  "title": "REPDEM Basic and Election datasets, version 2026.10",
+  "publisher": "Johan Hellström, Jonas Lindahl and Elsa Karlsson Gustafsson (REPDEM; DEMSCORE)",
+  "source_url": "https://repdem.org/index.php/current-dataset/",
+  "redistribution": "unresolved",
+  "storage": "authoritative-upstream",
+  "usage": {
+    "storage": "project-local",
+    "redistribution": "unresolved",
+    "attribution_required": true,
+    "note": "October 2026 version covers 33 parliamentary democracies through 2026-09-30. Lower-house election records include only parties and alliances winning a seat. Missing party rows cannot be treated as zero votes. Obtain exact release files, codebooks and change log; no data mirrored and no consumer contract exists yet."
+  },
+  "resolution": {
+    "review_status": "actionable",
+    "last_reviewed": "2026-12-02",
+    "blocker_category": "redistribution-rights",
+    "blocker_summary": "The REPDEM release page establishes version, scope and citation, but explicit redistribution permission for the selected data files and documentation has not been verified.",
+    "evidence": [
+      "https://repdem.org/index.php/current-dataset/",
+      "https://repdem.org/index.php/2026/10/16/new-data-release-october-2026/",
+      "https://www.demscore.se/data/static-datasets/repdem-static-datasets/"
+    ],
+    "next_action": "Verify release-specific terms and exact download file identities; retain source metadata only until redistribution is explicitly permitted and snapshot acquisition is reviewed.",
+    "terminal": false
+  }
+}
