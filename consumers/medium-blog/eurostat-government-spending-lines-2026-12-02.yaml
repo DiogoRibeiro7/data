@@ -1,0 +1,15 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: eurostat-government-spending-lines-2026-12-02
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 1fb3eeaa8d1fbfb6df4be1f8c4958b17884f26c1
+path: datasets/eurostat-government-spending-lines-2026-12-02/raw/gov_10q_ggnfa.json
+sha256: b1a4676e2acc1f333a3010a0317eb13d41cec03d05dda40bb1ce736fd372464b
+consumer_commit: d06c6ec14cfcdc485564ec1b373195801ed618b6
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/d06c6ec14cfcdc485564ec1b373195801ed618b6/data_sources/eurostat-government-spending-lines-2026-12-02.json
+notes: Consumer folder spending-line-multipliers verifies every file of the dataset by path, size and SHA-256
+  (fetch.py) and rebuilds its tables on each run (quarterly spending lines seasonally adjusted in the consumer,
+  real GDP and consumption, the COFOG split of cash benefits); reference output spending-line-multipliers/output.txt.

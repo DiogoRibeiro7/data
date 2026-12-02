@@ -12,3 +12,5 @@ consumer_commit: b53067abe5b6789eb9605ae42f4a3470c8f9b579
 evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/b53067abe5b6789eb9605ae42f4a3470c8f9b579/data_sources/eurostat-government-subsector-accounts-2026-12-01.json
 notes: Consumer folder social-security-surplus verifies every file of the dataset by path, size and SHA-256
   (fetch.py) and rebuilds its tables on each run; reference output social-security-surplus/output.txt.
+  A second folder, spending-line-multipliers, reads annual_mio_eur.json through the same contract (Medium-Blog
+  commit d06c6ec) for the annual pension test; reference output spending-line-multipliers/output.txt.

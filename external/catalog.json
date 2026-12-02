@@ -323,7 +323,8 @@
       "redistribution": "allowed",
       "storage": "authoritative-upstream",
       "consumers": [
-        "medium-blog/portugal-realtime-output-gap"
+        "medium-blog/portugal-realtime-output-gap",
+        "medium-blog/spending-line-multipliers"
       ],
       "path": "external/ec-ameco-vintages-2011-2021"
     },

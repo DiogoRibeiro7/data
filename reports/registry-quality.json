@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 40,
-    "dataset_count": 40,
-    "file_count": 279,
-    "verified_checksum_files": 279
+    "complete_license_datasets": 41,
+    "dataset_count": 41,
+    "file_count": 283,
+    "verified_checksum_files": 283
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -23,6 +23,7 @@
       "eurostat-government-capital-subsectors-2026-12-01",
       "eurostat-government-ppp-off-balance-2026-12-01",
       "eurostat-government-spending-gdp-2026-11-28",
+      "eurostat-government-spending-lines-2026-12-02",
       "eurostat-government-subsector-accounts-2026-12-01",
       "eurostat-income-consumption-wealth-2026-12-01",
       "eurostat-material-use",
@@ -50,7 +51,7 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 40,
+    "current_dataset_count": 41,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "census-acs-housing-costs-msa",
@@ -65,6 +66,7 @@
       "eurostat-government-capital-subsectors-2026-12-01",
       "eurostat-government-ppp-off-balance-2026-12-01",
       "eurostat-government-spending-gdp-2026-11-28",
+      "eurostat-government-spending-lines-2026-12-02",
       "eurostat-government-subsector-accounts-2026-12-01",
       "eurostat-income-consumption-wealth-2026-12-01",
       "eurostat-material-use",
@@ -116,9 +118,9 @@
       "displacement-risk-lab-dynamodb",
       "medium-blog"
     ],
-    "active_relationship_count": 43,
-    "canonical_dataset_adoption_coverage": 0.975,
-    "canonical_datasets_with_consumers": 39,
+    "active_relationship_count": 44,
+    "canonical_dataset_adoption_coverage": 0.975609756097561,
+    "canonical_datasets_with_consumers": 40,
     "canonical_datasets_without_consumers": 1,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
@@ -134,6 +136,7 @@
       "eurostat-government-capital-subsectors-2026-12-01",
       "eurostat-government-ppp-off-balance-2026-12-01",
       "eurostat-government-spending-gdp-2026-11-28",
+      "eurostat-government-spending-lines-2026-12-02",
       "eurostat-government-subsector-accounts-2026-12-01",
       "eurostat-income-consumption-wealth-2026-12-01",
       "eurostat-material-use",
@@ -175,7 +178,7 @@
     "migration_planned_count": 0,
     "migration_required_count": 0,
     "migration_retained_count": 0,
-    "pinned_contract_count": 43,
+    "pinned_contract_count": 44,
     "pinned_contract_coverage": 1.0,
     "uncovered_datasets_without_consumers": []
   },
@@ -187,8 +190,8 @@
     },
     "source_count": 104,
     "source_usage": {
-      "consumer_count": 37,
-      "consumer_references": 98,
+      "consumer_count": 38,
+      "consumer_references": 99,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -216,6 +219,7 @@
         "medium-blog/ranking-extremes",
         "medium-blog/rent-or-buy-us",
         "medium-blog/social-contract-break-dates",
+        "medium-blog/spending-line-multipliers",
         "medium-blog/suffrage-public-health",
         "medium-blog/sugar-rush-evidence-audit",
         "medium-blog/uk-innovation-ownership",

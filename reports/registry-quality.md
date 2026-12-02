@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **40**
-- Canonical files: **279**
-- Files with verified SHA-256: **279**
-- Canonical datasets with complete licence metadata: **40**
+- Canonical datasets: **41**
+- Canonical files: **283**
+- Files with verified SHA-256: **283**
+- Canonical datasets with complete licence metadata: **41**
 
 ## External sources
 
@@ -18,8 +18,8 @@ It makes no live network requests.
 
 External source usage annotations:
 
-- Referenced consumer repositories: **37**
-- Source usage references: **98**
+- Referenced consumer repositories: **38**
+- Source usage references: **99**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -47,6 +47,7 @@ External source usage annotations:
 - `medium-blog/ranking-extremes`
 - `medium-blog/rent-or-buy-us`
 - `medium-blog/social-contract-break-dates`
+- `medium-blog/spending-line-multipliers`
 - `medium-blog/suffrage-public-health`
 - `medium-blog/sugar-rush-evidence-audit`
 - `medium-blog/uk-innovation-ownership`
@@ -62,11 +63,11 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **4**
-- Active canonical relationships: **43**
+- Active canonical relationships: **44**
 - Deprecated relationships: **0**
-- Pinned contracts: **43 / 43**
+- Pinned contracts: **44 / 44**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **39**
+- Canonical datasets with >=1 active consumer: **40**
 - Canonical datasets with zero active consumers: **1**
 - Canonical dataset adoption coverage: **98%**
 - Lifecycle migration coverage: **100%** (0 / 0)
@@ -83,9 +84,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **40**
-- Added since baseline: **38**
-- Added with active consumers: **37**
+- Current canonical datasets: **41**
+- Added since baseline: **39**
+- Added with active consumers: **38**
 - Added with exemptions: **1**
 - Uncovered canonical datasets: **0**
 
@@ -104,6 +105,7 @@ Datasets added since baseline:
 - `eurostat-government-capital-subsectors-2026-12-01`
 - `eurostat-government-ppp-off-balance-2026-12-01`
 - `eurostat-government-spending-gdp-2026-11-28`
+- `eurostat-government-spending-lines-2026-12-02`
 - `eurostat-government-subsector-accounts-2026-12-01`
 - `eurostat-income-consumption-wealth-2026-12-01`
 - `eurostat-material-use`
