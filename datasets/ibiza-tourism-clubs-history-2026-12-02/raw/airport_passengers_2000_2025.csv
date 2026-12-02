@@ -1,0 +1,27 @@
+year,passengers,aircraft_movements,source_name,source_url,note
+2000,4475708,52544,Aena traffic statistics as tabulated by es.wikipedia,https://es.wikipedia.org/wiki/Aeropuerto_de_Ibiza,
+2001,4472279,52079,Aena traffic statistics as tabulated by es.wikipedia,https://es.wikipedia.org/wiki/Aeropuerto_de_Ibiza,
+2002,4094446,48344,Aena traffic statistics as tabulated by es.wikipedia,https://es.wikipedia.org/wiki/Aeropuerto_de_Ibiza,
+2003,4157291,47990,Aena traffic statistics as tabulated by es.wikipedia,https://es.wikipedia.org/wiki/Aeropuerto_de_Ibiza,
+2004,4171580,48798,Aena traffic statistics as tabulated by es.wikipedia,https://es.wikipedia.org/wiki/Aeropuerto_de_Ibiza,
+2005,4164703,49603,Aena traffic statistics as tabulated by es.wikipedia,https://es.wikipedia.org/wiki/Aeropuerto_de_Ibiza,
+2006,4460141,54146,Aena traffic statistics as tabulated by es.wikipedia,https://es.wikipedia.org/wiki/Aeropuerto_de_Ibiza,
+2007,4765625,57855,Aena traffic statistics as tabulated by es.wikipedia,https://es.wikipedia.org/wiki/Aeropuerto_de_Ibiza,
+2008,4647487,57235,Aena traffic statistics as tabulated by es.wikipedia,https://es.wikipedia.org/wiki/Aeropuerto_de_Ibiza,
+2009,4572819,53552,Aena traffic statistics as tabulated by es.wikipedia,https://es.wikipedia.org/wiki/Aeropuerto_de_Ibiza,
+2010,5040800,56988,Aena traffic statistics as tabulated by es.wikipedia,https://es.wikipedia.org/wiki/Aeropuerto_de_Ibiza,
+2011,5643180,61768,Aena traffic statistics as tabulated by es.wikipedia,https://es.wikipedia.org/wiki/Aeropuerto_de_Ibiza,
+2012,5555048,57738,Aena traffic statistics as tabulated by es.wikipedia,https://es.wikipedia.org/wiki/Aeropuerto_de_Ibiza,
+2013,5726579,56304,Aena traffic statistics as tabulated by es.wikipedia,https://es.wikipedia.org/wiki/Aeropuerto_de_Ibiza,
+2014,6212198,60142,Aena traffic statistics as tabulated by es.wikipedia,https://es.wikipedia.org/wiki/Aeropuerto_de_Ibiza,
+2015,6477283,64612,Aena traffic statistics as tabulated by es.wikipedia,https://es.wikipedia.org/wiki/Aeropuerto_de_Ibiza,
+2016,7416368,72503,Aena traffic statistics as tabulated by es.wikipedia,https://es.wikipedia.org/wiki/Aeropuerto_de_Ibiza,
+2017,7903892,75691,Aena traffic statistics as tabulated by es.wikipedia,https://es.wikipedia.org/wiki/Aeropuerto_de_Ibiza,
+2018,8104316,76995,Aena traffic statistics as tabulated by es.wikipedia,https://es.wikipedia.org/wiki/Aeropuerto_de_Ibiza,
+2019,8155635,75378,Aena traffic statistics as tabulated by es.wikipedia,https://es.wikipedia.org/wiki/Aeropuerto_de_Ibiza,
+2020,2110348,33185,Aena traffic statistics as tabulated by es.wikipedia,https://es.wikipedia.org/wiki/Aeropuerto_de_Ibiza,
+2021,4851941,61612,Aena traffic statistics as tabulated by es.wikipedia,https://es.wikipedia.org/wiki/Aeropuerto_de_Ibiza,"EFE/Aena press reported 4,851,819"
+2022,8156708,80723,Aena traffic statistics as tabulated by es.wikipedia,https://es.wikipedia.org/wiki/Aeropuerto_de_Ibiza,"Aena press release reported 8,156,675"
+2023,8931598,82803,Aena traffic statistics as tabulated by es.wikipedia,https://es.wikipedia.org/wiki/Aeropuerto_de_Ibiza,Matches the Aena 2023 annual press release
+2024,9069410,83049,Aena traffic statistics as tabulated by es.wikipedia,https://es.wikipedia.org/wiki/Aeropuerto_de_Ibiza,
+2025,9138224,85086,"Aena annual press release, 13 Jan 2026",https://www.aena.es/doc/detalleprensa/260113-ibz-estadisticas-2025.pdf,"5,345,383 international passengers"

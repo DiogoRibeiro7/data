@@ -1,0 +1,111 @@
+schema_version: 1
+id: ibiza-tourism-clubs-history-2026-12-02
+title: 'Ibiza 1900-2025: population, tourist beds, hotel concentration, airport traffic, club ticketing and a dated timeline'
+description: Ten small tables compiled by hand from public sources for an essay on the history of Ibiza from the
+  hippie years to the hyperclub. Island population at dated points 1900-2025, tourist lodgings and beds in Ibiza and
+  Formentera 1960-2000 with the share of the five largest hotel companies, airport passengers 2000-2025 and by month in 2025, IMS club
+  ticketing figures 2019-2025, tourism and human pressure indicators for 2023-2024, and a dated timeline of
+  venues, owners and public measures. Every row carries the URL of the source used.
+domain:
+- tourism
+- music
+- culture
+- demography
+- economic-history
+source:
+  publisher: Diogo Ribeiro (compilation of public sources listed per row)
+  url: https://github.com/DiogoRibeiro7/data/tree/main/datasets/ibiza-tourism-clubs-history-2026-12-02
+  retrieved_at: '2026-12-02'
+  snapshot: Author compilation from sources retrieved on 2 December 2026
+license:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistribution: allowed
+citation:
+  text: 'Ribeiro, D. (2026). Ibiza 1900-2025: population, tourist beds, hotel concentration, airport traffic,
+    club ticketing and a dated timeline. DiogoRibeiro7/data, dataset ibiza-tourism-clubs-history-2026-12-02.
+    CC BY 4.0.'
+files:
+- path: raw/ibiza_town_share_1900_1978.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: c05e56be4c49de9f9381a03b1d39966ff730daa3c6038acffd676cb15372f5e8
+  row_count: 11
+  column_count: 5
+  notes: 'Population of Ibiza town and its share of the island''s population, 1900-1978, from table V.2 of the 1979 field guide by Vila Valenti and Valles (table by Rosa Valles). Island population is not printed by year and is implied as town population divided by share. Census years 1900-1960, then 1965, 1970, 1975 (register years) and 1978.'
+- path: raw/island_population.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: bfa4c50bf59e14368e7b8c918a004fe47f7d1b8efc9f7406e62d1a661809c04e
+  row_count: 8
+  column_count: 7
+  notes: 'Island of Ibiza population at dated points, 1978-2025, with series_type: estimate (1978), census de derecho (1981, 2001), municipal register or padron (2016, 2023) and INE annual census (2023-2025). Do not mix series types for year-to-year growth. The 2023 padron count (157,805) is below the INE figure for the same date (159,180).'
+- path: raw/airport_passengers_2000_2025.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: b82512397585438395464d696d5c7bb5ca2421fa2531a18a8a7f8ed7db0bf6d5
+  row_count: 26
+  column_count: 6
+  notes: 'Ibiza airport passengers and aircraft movements, 2000-2025. 2000-2024 are Aena figures as tabulated by es.wikipedia, 2025 is the Aena annual press release. Aena press releases for 2021 and 2022 differ from the table by 122 and 33 passengers.'
+- path: raw/lodging_structure_1960_2000.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: e1c8fdbbf464247b90c089d3122094ea766d8251d79949b6ccc6daf5514fffca
+  row_count: 34
+  column_count: 5
+  notes: 'Tourist lodgings in Ibiza and Formentera by type (inns and guest houses, apartments, hotels, total) and average beds per lodging, every five years 1960-2000, from Table 1 of Cirer Costa (2010), Cuadernos de Turismo 26. Apartments are absent before 1970. The apartment values are placed in 1970-2000 because only that placement makes lodgings add up to the printed totals.'
+- path: raw/hotel_top5_companies_1970_2000.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 9d0c1dbafc5273faa2999127a8524a0beec8fb5e7f3393f0dbe54a04da14ee8a
+  row_count: 35
+  column_count: 5
+  notes: 'The five largest hotel companies and their percentage of hotel beds in Ibiza and Formentera, 1970-2000, Table 2 of Cirer Costa (2010). Fiesta, the Matutes group, ranks first in every year. The shares are consistent with the hotel Herfindahl index of Table 3 and not with the all-lodgings index.'
+- path: raw/hotel_concentration_indices_1970_2000.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 1351e228718cc081fa8281ab9f94f5a2c5ecaa08c4b9be410e3ba3536d80c1cc
+  row_count: 7
+  column_count: 9
+  notes: 'Printed five-firm concentration (C5) and Table 3 of Cirer Costa (2010): Herfindahl index, size of the representative company (beds) and number of equivalent companies, for all lodgings and for hotels, 1970-2000.'
+- path: raw/club_ticketing_ims.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 29f89ad16fa632c9a53a86243b3915e011c87643582d8250e5f48e05e182e969
+  row_count: 5
+  column_count: 8
+  notes: 'Ibiza club ticketing revenue (EUR million, nominal, tickets only, VIP excluded), average events per venue, average ticket price and tickets sold as printed in the IMS Business Reports by MIDiA Research for 2019 and 2022-2025, via press coverage. Empty cells were not reported. The 2022 ticket count and average price do not multiply to the revenue.'
+- path: raw/tourism_pressure_indicators.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 87fba0f5529e0fbb556e8cc99bfa0c783f44e28973ae5de25e72f9462d289386
+  row_count: 10
+  column_count: 8
+  notes: 'Long format. Tourists, overnight stays, average stay, spending and UK tourists in Eivissa-Formentera in 2024 (AETIB, provisional), tourist pressure in Ibiza for 2023 and 2024 (IbizaPreservation), and peak daily human pressure on the island for 2017, 2023 and 2024 (Ibestat). Peak human pressure is revised between releases, and the notes give the alternative figures.'
+- path: raw/timeline.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: da840368de9f78971d9b7addc10311b14daa5b9080d6f32bacfd5a8a291136e7
+  row_count: 27
+  column_count: 7
+  notes: 'Dated events in Ibiza tourism, club history and policy, 1966-2025, with owner or operator where relevant and one source URL per row. A documented list, not a census of venues. Where sources disagree on a date or a price the note says so.'
+- path: raw/airport_monthly_2025.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 3ca65cdb845424c7f62575a5c7838b214bf9c3d32f79803ed2e59f54d2496285
+  row_count: 8
+  column_count: 6
+  notes: 'Ibiza airport passengers in 2025 by month from Aena''s monthly press releases, with January to May as
+    one period because the releases print it combined. The rows add up to the cumulative totals the releases print
+    for January-September (7,809,112), January-November (8,902,282) and the year (9,138,224).'
+lineage: []

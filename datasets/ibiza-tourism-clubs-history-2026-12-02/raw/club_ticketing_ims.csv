@@ -1,0 +1,6 @@
+year,ticket_revenue_eur_m,events_per_venue,avg_ticket_price_eur,tickets_m,report,source_url,note
+2019,80,123,,2.0,IMS Business Report 2023 and 2024,https://radiox.cms.socastsrm.com/?p=221041,"Tickets from IMS 2023 (iq-mag.net/tag/ben-turner). Ticketing only, VIP excluded"
+2022,124,,44,2.5,IMS Business Report 2023 and 2024,https://www.musicweek.com/public_html/index.php/labels/read/ims-business-report-2023-global-dance-music-sector-revenues-up-34/087826,"Average price 44 from IMS 2024 (iq-mag.net 2024/04). 124 / 2.5 = 49.6, which does not match the printed average"
+2023,141,147,51,,IMS Business Report 2024,https://www.iq-mag.net/2024/04/live-business-drives-dance-music-value-to-11-8bn/,Events per venue from radiox.cms.socastsrm.com/?p=221041. One 2026 article gives 144 for 2023
+2024,150,144,,,IMS Business Report 2025,https://www.midiaresearch.com/blog/ims-business-report-2025,"Up 6% on 2023. Ticketing only, VIP excluded"
+2025,160,140,,,IMS Electronic Music Business Report 2025/26,https://djmag.com/global-electronic-music-industry-value-hits-record-151-billion-ims-report-reveals,Ticketing only

@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **47**
-- Canonical files: **323**
-- Files with verified SHA-256: **323**
-- Canonical datasets with complete licence metadata: **47**
+- Canonical datasets: **48**
+- Canonical files: **333**
+- Files with verified SHA-256: **333**
+- Canonical datasets with complete licence metadata: **48**
 
 ## External sources
 
@@ -63,11 +63,11 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **4**
-- Active canonical relationships: **50**
+- Active canonical relationships: **51**
 - Deprecated relationships: **0**
-- Pinned contracts: **50 / 50**
+- Pinned contracts: **51 / 51**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **46**
+- Canonical datasets with >=1 active consumer: **47**
 - Canonical datasets with zero active consumers: **1**
 - Canonical dataset adoption coverage: **98%**
 - Lifecycle migration coverage: **100%** (0 / 0)
@@ -84,9 +84,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **47**
-- Added since baseline: **45**
-- Added with active consumers: **44**
+- Current canonical datasets: **48**
+- Added since baseline: **46**
+- Added with active consumers: **45**
 - Added with exemptions: **1**
 - Uncovered canonical datasets: **0**
 
@@ -118,6 +118,7 @@ Datasets added since baseline:
 - `eurostat-services-relative-prices`
 - `eurostat-urban-audit-cities-fuas-2026-12-01`
 - `house-techno-origins-and-earnings-2026-12-01`
+- `ibiza-tourism-clubs-history-2026-12-02`
 - `imhof-wallimann-bid-rigging-tenders-2026-12-02`
 - `ine-portugal-centre-users-homes-2026-12-01`
 - `ine-portugal-metro-ridership-2026-12-01`

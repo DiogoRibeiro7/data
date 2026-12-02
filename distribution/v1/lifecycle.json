@@ -267,6 +267,14 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "ibiza-tourism-clubs-history-2026-12-02",
+      "preferred_dataset_id": "ibiza-tourism-clubs-history-2026-12-02",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "imhof-wallimann-bid-rigging-tenders-2026-12-02",
       "preferred_dataset_id": "imhof-wallimann-bid-rigging-tenders-2026-12-02",
       "rationale": null,
@@ -797,6 +805,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "ibiza-tourism-clubs-history-2026-12-02",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "ibiza-tourism-clubs-history-2026-12-02",
+      "replacement_chain": [
+        "ibiza-tourism-clubs-history-2026-12-02"
+      ],
+      "status": "active",
+      "title": "Ibiza 1900-2025: population, tourist beds, hotel concentration, airport traffic, club ticketing and a dated timeline"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "imhof-wallimann-bid-rigging-tenders-2026-12-02",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -1111,10 +1134,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 50,
-    "active_count": 47,
-    "canonical_dataset_count": 47,
-    "current_consumer_relationship_count": 50,
+    "active_consumer_relationship_count": 51,
+    "active_count": 48,
+    "canonical_dataset_count": 48,
+    "current_consumer_relationship_count": 51,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,

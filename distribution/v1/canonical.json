@@ -580,6 +580,29 @@
       "path": "datasets/house-techno-origins-and-earnings-2026-12-01"
     },
     {
+      "id": "ibiza-tourism-clubs-history-2026-12-02",
+      "title": "Ibiza 1900-2025: population, tourist beds, hotel concentration, airport traffic, club ticketing and a dated timeline",
+      "description": "Ten small tables compiled by hand from public sources for an essay on the history of Ibiza from the hippie years to the hyperclub. Island population at dated points 1900-2025, tourist lodgings and beds in Ibiza and Formentera 1960-2000 with the share of the five largest hotel companies, airport passengers 2000-2025 and by month in 2025, IMS club ticketing figures 2019-2025, tourism and human pressure indicators for 2023-2024, and a dated timeline of venues, owners and public measures. Every row carries the URL of the source used.",
+      "domain": [
+        "tourism",
+        "music",
+        "culture",
+        "demography",
+        "economic-history"
+      ],
+      "snapshot": "Author compilation from sources retrieved on 2 December 2026",
+      "source": {
+        "publisher": "Diogo Ribeiro (compilation of public sources listed per row)",
+        "url": "https://github.com/DiogoRibeiro7/data/tree/main/datasets/ibiza-tourism-clubs-history-2026-12-02"
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/ibiza-tourism-clubs-history-2026-12-02"
+    },
+    {
       "id": "imhof-wallimann-bid-rigging-tenders-2026-12-02",
       "title": "Swiss, Japanese (Okinawa) and Italian tender data for detecting bid-rigging coalitions (snapshot 2026-12-01)",
       "description": "Exact upstream files behind the external reference imhof-wallimann-bid-rigging-tenders, downloaded on 2026-12-01 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 3 files.",
