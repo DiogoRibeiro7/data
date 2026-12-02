@@ -5,12 +5,14 @@ name: Mirror registry files to R2
 # are skipped and each new upload is hashed back from R2. Once a month every object is downloaded
 # and hashed, and a mismatch opens an issue. Each run writes manifests/<commit>.json and
 # manifests/latest.json. Details in scripts/mirror_to_r2.py.
+#
+# The repository is public, so the secrets are used only on pushes to main, the schedule and
+# manual runs, never on pull requests. The token can only read and write objects in this one bucket.
 
 on:
   push:
     branches:
       - main
-      - "r2/**"
     paths:
       - "datasets/**"
       - "scripts/mirror_to_r2.py"
