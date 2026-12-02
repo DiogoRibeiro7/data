@@ -8,6 +8,12 @@ only those that match the pinned SHA-256, and stores them in the private R2 buck
 ``restricted/manifests/<external record>.json`` with the paths, original URLs, hashes and licence status.
 The copy is for the owner's own reproductions if an upstream file disappears. It is not published.
 
+Some hosts refuse automated downloads from servers (cepr.org answers GitHub's runners with HTTP 403).
+Such a file is reported as unreachable and the run fails, while the other sources carry on. Upload it
+once from your own machine to ``restricted/sha256/<its pinned SHA-256>``, for example with
+``npx wrangler r2 object put <bucket>/restricted/sha256/<hash> --file <file> --remote``. The next run
+finds it, hashes it back and lists it in the manifest.
+
 A request file in ``private-backups/`` names the external record and the contract at a fixed commit:
 
     {
@@ -81,7 +87,7 @@ def back_up(
     record_id = request["external_record"]
     record = yaml.safe_load((root / "external" / record_id / "metadata.yaml").read_text(encoding="utf-8"))
     contract = json.loads(fetch(request["contract_url"]).decode("utf-8"))
-    stored, present, differs, failed, files = [], [], [], [], []
+    stored, present, differs, unreachable, failed, files = [], [], [], [], [], []
     for item in contract["files"]:
         sha, key = item["sha256"], key_for(item["sha256"])
         size = _remote_size(client, bucket, key)
@@ -90,7 +96,11 @@ def back_up(
             if verify_all and _remote_sha256(client, bucket, key) != sha:
                 failed.append(f"{item['path']}: object in R2 does not hash to {sha}")
         else:
-            body = fetch(item["url"])
+            try:
+                body = fetch(item["url"])
+            except Exception as exc:  # a host that refuses the runner must not stop the other sources
+                unreachable.append(f"{item['path']}: {exc}")
+                continue
             digest = hashlib.sha256(body).hexdigest()
             if digest != sha or len(body) != item["bytes"]:
                 differs.append(f"{item['path']}: upstream now {len(body)} bytes, SHA-256 {digest}, pinned {sha}. Not stored.")
@@ -114,7 +124,8 @@ def back_up(
     if files:
         client.put_object(Bucket=bucket, Key=manifest_key(record_id), Body=(json.dumps(manifest, indent=1) + "\n").encode(),
                           ContentType="application/json")
-    return {"record": record_id, "stored": stored, "present": present, "differs": differs, "failed": failed}
+    return {"record": record_id, "stored": stored, "present": present, "differs": differs,
+            "unreachable": unreachable, "failed": failed}
 
 
 def restore(client: Any, bucket: str, record: str, target: Path) -> list[Path]:
@@ -136,8 +147,8 @@ def report(results: list[dict[str, Any]], bucket: str) -> str:
     lines = [f"### Restricted R2 backups: {bucket}", ""]
     for r in results:
         lines.append(f"- {r['record']}: stored {len(r['stored'])}, already present {len(r['present'])}, "
-                     f"upstream differs {len(r['differs'])}, failed {len(r['failed'])}")
-        lines += [f"  - {line}" for line in r["differs"] + r["failed"]]
+                     f"upstream differs {len(r['differs'])}, unreachable {len(r['unreachable'])}, failed {len(r['failed'])}")
+        lines += [f"  - {line}" for line in r["differs"] + r["unreachable"] + r["failed"]]
     return "\n".join(lines) + "\n"
 
 
@@ -158,7 +169,7 @@ def main() -> int:
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as handle:
             handle.write(text)
-    return 1 if any(r["differs"] or r["failed"] for r in results) else 0
+    return 1 if any(r["differs"] or r["unreachable"] or r["failed"] for r in results) else 0
 
 
 if __name__ == "__main__":
