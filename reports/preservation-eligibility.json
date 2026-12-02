@@ -923,6 +923,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "parlgov-2024",
+      "metadata_path": "external/parlgov-2024/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "penn-world-table-10-01",
       "metadata_path": "external/penn-world-table-10-01/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -967,6 +973,12 @@
       "byte_archive_eligibility": "metadata-only",
       "id": "r-base-example-datasets",
       "metadata_path": "external/r-base-example-datasets/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "repdem-basic-election-2026-10",
+      "metadata_path": "external/repdem-basic-election-2026-10/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -1134,8 +1146,8 @@
     "canonical_byte_archive_eligible_count": 48,
     "canonical_dataset_count": 48,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 107,
-    "external_source_count": 107,
+    "external_metadata_only_count": 109,
+    "external_source_count": 109,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }
