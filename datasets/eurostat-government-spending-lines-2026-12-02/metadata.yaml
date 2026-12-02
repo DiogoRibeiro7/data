@@ -1,0 +1,57 @@
+schema_version: 1
+id: eurostat-government-spending-lines-2026-12-02
+title: 'Eurostat: general government expenditure by spending line, quarterly 1995-2026 (gov_10q_ggnfa), quarterly GDP and consumption (namq_10_gdp), and cash benefits by social protection function (gov_10a_exp), EU27'
+description: Three exact JSON-stat responses from Eurostat for the 27 member states. Quarterly general government
+  expenditure and revenue by ESA transaction, not seasonally adjusted, million euro, 1995-Q1 to 2026-Q2 (compensation
+  of employees, social benefits in cash, social transfers in kind bought from market producers, intermediate
+  consumption, subsidies, gross fixed capital formation, interest and every other expenditure transaction); quarterly
+  GDP, household and NPISH consumption, government consumption, investment and trade, seasonally and calendar adjusted,
+  in 2020 chain-linked volumes and current prices; and annual expenditure on social protection by COFOG function
+  (sickness and disability, old age, survivors, family, unemployment, housing, social exclusion) for social benefits in
+  cash, transfers in kind, compensation of employees, intermediate consumption and the total, 1995-2025. No
+  transformation.
+domain:
+- public-finance
+- national-accounts
+source:
+  publisher: Eurostat
+  url: https://ec.europa.eu/eurostat/databrowser/view/gov_10q_ggnfa/default/table?lang=en
+  retrieved_at: '2026-12-02'
+  snapshot: gov_10q_ggnfa updated 2026-10-21, namq_10_gdp updated 2026-12-01, gov_10a_exp updated 2026-10-21; manifest SHA-256 475ee7ff7ba35990943ebc027c320bd8184b1ac2d0f817eda73fdb2a6689477c
+license:
+  name: Eurostat statistical data reuse policy (attribution required)
+  url: https://ec.europa.eu/eurostat/help/copyright-notice
+  redistribution: allowed
+citation:
+  text: Eurostat, gov_10q_ggnfa, namq_10_gdp and gov_10a_exp, accessed 2026-12-02.
+  url: https://ec.europa.eu/eurostat/databrowser/view/gov_10q_ggnfa/default/table?lang=en
+files:
+- path: raw/gov_10q_ggnfa.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: b1a4676e2acc1f333a3010a0317eb13d41cec03d05dda40bb1ce736fd372464b
+  notes: 'Exact response, Eurostat JSON-stat, gov_10q_ggnfa (DOI 10.2908/GOV_10Q_GGNFA), quarterly non-financial accounts of general government (S13), million euro, not seasonally adjusted, 18 transactions (TE, TR, D1PAY, D62PAY, D632PAY, P2, D3PAY, P51G, D41PAY, D4PAY, D5PAY, D7PAY, D8, D9PAY, D29PAY, NP, P52_P53, P11_P12_P131), EU27, 1995-Q1 to 2026-Q2 (most countries from 1999 or 2002); 787040 bytes; 53376 non-null cells; retrieved 2026-12-02T16:54:24.129297+00:00; updated 2026-10-21T11:00:00+0200.'
+- path: raw/namq_10_gdp.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: c222a53de600180637d9f85e4b0ddf88b9c4f167cc8bbba9b570e0cb18bbb6bc
+  notes: 'Exact response, Eurostat JSON-stat, namq_10_gdp (DOI 10.2908/NAMQ_10_GDP), GDP and main components, seasonally and calendar adjusted, chain-linked volumes (2020, million euro) and current prices (million euro), 7 items (B1GQ, P31_S14_S15, P31_S14, P3_S13, P51G, P6, P7), EU27, 1995-Q1 to 2026-Q3; 763413 bytes; 47608 non-null cells; retrieved 2026-12-02T16:54:25.602557+00:00; updated 2026-12-01T23:00:00+0100.'
+- path: raw/gov_10a_exp.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: a65451d3c23f4129707407a6d64afd0bff7c356f12f320ecec4b1f29c17799be
+  notes: 'Exact response, Eurostat JSON-stat, gov_10a_exp (DOI 10.2908/GOV_10A_EXP), general government expenditure by function (COFOG 10 social protection and its seven groups GF1001-GF1007), million euro, 5 transactions (D62, D632, D1, P2, TE), EU27, 1995-2025 (2024 for most countries); 406755 bytes; 28688 non-null cells; retrieved 2026-12-02T16:54:28.315157+00:00; updated 2026-10-21T23:00:00+0200.'
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 475ee7ff7ba35990943ebc027c320bd8184b1ac2d0f817eda73fdb2a6689477c
+  notes: Original acquisition manifest, not an observation response.
+lineage: []
