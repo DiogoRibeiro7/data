@@ -1,0 +1,20 @@
+schema_version: 1
+status: active
+consumer_id: data-platform-lab
+consumer_repository: DiogoRibeiro7/data-platform-lab
+dataset_id: eurostat-services-relative-prices
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 61f630990532bd6bcf6793621d6646d50be23d5c
+path: datasets/eurostat-services-relative-prices/raw/nama_10_a64.json
+sha256: 11ee27e6a719fc8a255c7b48ddae42c3301e0632578191e5e7545c0b2602a8c4
+consumer_commit: c534f10b55d88ea42ce1f318d35c21f3de6d2950
+evidence_url: https://github.com/DiogoRibeiro7/data-platform-lab/blob/c534f10b55d88ea42ce1f318d35c21f3de6d2950/configs/gdp-resilience-sources.json
+notes: The immutable platform inventory pins all 5 canonical objects; Bronze ingestion
+  and verified replay consume every object. Silver materializes nama_10_a64 and nama_10_a64_e;
+  the Gold publisher and research reader consume the curated results. End-to-end workflow
+  https://github.com/DiogoRibeiro7/data-platform-lab/actions/runs/46665681135 passed
+  using disposable local storage and PostgreSQL, including Python and R research clients.
+  The single canonical path in this record is representative; the linked complete
+  inventory is authoritative. Hosted R2 and Neon execution is not attested by this
+  record.

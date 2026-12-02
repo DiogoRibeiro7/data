@@ -1,0 +1,17 @@
+{
+  "files": [
+    {
+      "bytes": 74984,
+      "indicator": "0008273",
+      "municipalities": 308,
+      "path": "population_2023.json",
+      "retrieved_utc": "2026-12-01T17:23:14.264602+00:00",
+      "rows": 344,
+      "sha256": "fd066a308c7f4e355365e1274a582d8a95121238bd2cd1b5353d2b8cba819f34",
+      "source_updated": "2026-07-17",
+      "url": "https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008273&Dim1=S7A2023&Dim3=T&Dim4=T&lang=PT"
+    }
+  ],
+  "source": "INE, Statistics Portugal",
+  "status": "candidate-not-canonical"
+}

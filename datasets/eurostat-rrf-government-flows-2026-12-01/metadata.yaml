@@ -1,0 +1,47 @@
+schema_version: 1
+id: eurostat-rrf-government-flows-2026-12-01
+title: 'Eurostat: Recovery and Resilience Facility in government accounts - funds received and expenditure financed (gov_rrf_fa, gov_rrf_use)'
+description: Two exact JSON-stat responses from Eurostat on the Recovery and Resilience Facility as recorded in
+  government finance statistics, every member state and the EU, 2020-2025. gov_rrf_fa gives funds received and
+  the resulting financial positions, gov_rrf_use the government expenditure the funds financed, both split into
+  grants and loans and expressed in million euro, % of GDP and % of each country's allocation. No transformation.
+domain:
+- public-finance
+- eu-funds
+source:
+  publisher: Eurostat
+  url: https://ec.europa.eu/eurostat/databrowser/view/gov_rrf_use/default/table?lang=en
+  retrieved_at: '2026-12-01'
+  snapshot: gov_rrf_fa and gov_rrf_use updated 2026-11-10; manifest SHA-256 73e2caa48672c85d255347af30c10f2e40107e00846275a7d13df707ec5936b6
+license:
+  name: Eurostat statistical data reuse policy (attribution required)
+  url: https://ec.europa.eu/eurostat/help/copyright-notice
+  redistribution: allowed
+citation:
+  text: Eurostat, gov_rrf_fa and gov_rrf_use, accessed 2026-12-01.
+  url: https://ec.europa.eu/eurostat/databrowser/view/gov_rrf_use/default/table?lang=en
+files:
+- path: raw/gov_rrf_fa.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 6323af5b59523db10684bc946193eb250043642ad69b7373293ce24903a0a3e4
+  notes: 'Exact response, Eurostat JSON-stat, gov_rrf_fa, RRF financial flows: funds received (of which advance payments), net position, currency and deposits, loans and other accounts, grants and loans, transactions and stocks, in million euro, % of GDP and % of allocation, every member state and EU27; 133483 bytes; 10126 non-null cells; retrieved 2026-12-01T23:25:13.639715+00:00; updated 2026-11-10T11:00:00+0100.
+    URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_rrf_fa?lang=EN'
+- path: raw/gov_rrf_use.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: c5153d448e3ae41059e6ad015124fcab5be5b77e1fe5d608ff9c22f7a73c3e39
+  notes: 'Exact response, Eurostat JSON-stat, gov_rrf_use, RRF uses: government expenditure financed by the RRF, total, capital (gross fixed capital formation, capital transfers, other) and current, grants and loans, in million euro, % of GDP and % of allocation, every member state and EU27; 82004 bytes; 6847 non-null cells; retrieved 2026-12-01T23:25:14.352557+00:00; updated 2026-11-10T11:00:00+0100.
+    URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_rrf_use?lang=EN'
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 73e2caa48672c85d255347af30c10f2e40107e00846275a7d13df707ec5936b6
+  notes: Original acquisition manifest, not an observation response.
+lineage: []

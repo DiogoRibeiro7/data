@@ -1,0 +1,12 @@
+entity,kind,promotion_relegation,no_territorial_monopoly,no_closed_membership,local_licensing,fan_member_ownership,identity_tied_to_place
+NFL,US league,0,0,0,0,0,0
+NBA,US league,0,0,0,0,0,0
+MLB,US league,0,0,0,0,0,0
+NHL,US league,0,0,0,0,0,0
+MLS,US league,0,0,0,0,0,0
+England,EU country,1,1,1,1,0,1
+Spain,EU country,1,1,1,1,1,1
+Italy,EU country,1,1,1,1,0,1
+Germany,EU country,1,1,1,1,1,1
+France,EU country,1,1,1,1,0,1
+Portugal,EU country,1,1,1,1,1,1

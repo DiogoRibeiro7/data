@@ -1,0 +1,43 @@
+{
+  "files": [
+    {
+      "areas": [
+        "AT",
+        "BE",
+        "CY",
+        "DE",
+        "EE",
+        "ES",
+        "FI",
+        "FR",
+        "GR",
+        "HR",
+        "HU",
+        "I10",
+        "I9",
+        "IE",
+        "IT",
+        "LT",
+        "LU",
+        "LV",
+        "MT",
+        "NL",
+        "PT",
+        "SI",
+        "SK"
+      ],
+      "bytes": 9566373,
+      "dataflow": "ECB:DWA",
+      "first_period": "2009-Q1",
+      "last_period": "2026-Q2",
+      "path": "dwa.csv",
+      "retrieved_utc": "2026-12-01T19:30:52.256271+00:00",
+      "rows": 118920,
+      "sha256": "514b7d1394b763764fa5d77f0ff4efd9a4edd6c9e4e98f1378e9df1c3759e8a6",
+      "url": "https://data-api.ecb.europa.eu/service/data/DWA/Q..S14.A+L+N+_Z.LE+_Z.F2M+F3+F5+F52+F62+F_NNA+NUB+NUN+F4B+F4X+NWA.B50+D6+D7+D8+D9+D10+T10+T5+_Z.EUR+PT+GI.S.N?format=csvdata&detail=dataonly"
+    }
+  ],
+  "reuse_policy": "https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html",
+  "source": "European Central Bank",
+  "status": "candidate-not-canonical"
+}

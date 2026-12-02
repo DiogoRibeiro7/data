@@ -25,6 +25,27 @@
       "path": "datasets/bls-cpi-rent-us-metros"
     },
     {
+      "id": "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
+      "title": "BOEM Gulf of America (Gulf of Mexico) oil and gas lease sale bids, sales 231 to BBG3 (snapshot 2026-12-01)",
+      "description": "Exact upstream files behind the external reference boem-gulf-of-mexico-lease-sale-bids, downloaded on 2026-12-01 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 23 files.",
+      "domain": [
+        "economics",
+        "auctions",
+        "energy"
+      ],
+      "snapshot": "23 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/4985bab8b346df1c1a3e3859b52ae89d031bf3e1/data_sources/boem-gulf-of-mexico-lease-sale-bids.json",
+      "source": {
+        "publisher": "Bureau of Ocean Energy Management (U.S. Department of the Interior)",
+        "url": "https://www.boem.gov/Sale-231/"
+      },
+      "license": {
+        "name": "U.S. federal government work (generally public domain)",
+        "url": "https://www.boem.gov/copyright",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/boem-gulf-of-mexico-lease-sale-bids-2026-12-02"
+    },
+    {
       "id": "census-acs-housing-costs-msa",
       "title": "Census ACS 1-year 2022 and 2023: median home value, rents, real estate taxes, rooms and tenure for all geographies",
       "description": "Twelve table-based summary files of the American Community Survey 1-year estimates, kept byte for byte: median value of owner-occupied homes (B25077), median gross rent (B25064), median contract rent (B25058), median real estate taxes paid (B25103), median rooms by tenure (B25021) and tenure counts (B25003), for 2022 and 2023, every geography in the release including the nation and metropolitan statistical areas. Used to set price, rent and property-tax levels in one year so that index series can be turned into dollars. Taken from the static summary-file directory because the Census data API now requires a key.",
@@ -48,6 +69,71 @@
       "path": "datasets/census-acs-housing-costs-msa"
     },
     {
+      "id": "ec-ameco-autumn-2026-2026-11-27",
+      "title": "European Commission AMECO database, autumn 2026 release as re-issued on 27 November 2026 (bulk file ameco0.zip)",
+      "description": "Exact bytes of AMECO's bulk download ameco0.zip, autumn 2026 economic forecast, in the re-issue whose member AMECO16.TXT is dated 27 November 2026 (the other 17 members are dated 24 November 2026). Eighteen semicolon-separated text files with every AMECO series for the EU members, candidate and partner countries and aggregates, 1960 to the forecast horizon 2028. Stored so that consumers no longer depend on the live download URL, which the Commission replaces at every forecast and re-issue.",
+      "domain": [
+        "economics",
+        "macroeconomics",
+        "national-accounts",
+        "public-finance"
+      ],
+      "snapshot": "Autumn 2026 economic forecast, re-issued; member AMECO16.TXT dated 2026-11-27, the other 17 members dated 2026-11-24; 7,358,991 bytes, SHA-256 c7dabc8029bdc69fa56ca67963a83895bbcda0969849eb22b4ef6ec499341dbd (the same bytes as downloads on 2026-11-30)",
+      "source": {
+        "publisher": "European Commission, Directorate-General for Economic and Financial Affairs",
+        "url": "https://ec.europa.eu/economy_finance/db_indicators/ameco/documents/ameco0.zip"
+      },
+      "license": {
+        "name": "Commission reuse policy (Commission Decision 2011/833/EU)",
+        "url": "https://commission.europa.eu/legal-notice_en",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/ec-ameco-autumn-2026-2026-11-27"
+    },
+    {
+      "id": "ec-cohesion-absorption-2026-12-01",
+      "title": "European Commission cohesion open data: payments, selection and spending of the 2007-2013, 2014-2020 and 2021-2027 programmes",
+      "description": "Six exact CSV responses from the Commission's Cohesion Open Data Platform (Socrata), ordered so a repeated download is comparable. Annual EU payments by member state (2007-2013), programme allocations and closure payments (2007-2013), programme payments by year (2014-2020 and 2021-2027), and two grouped queries of planned, selected and spent amounts by member state and fund (2014-2020 by year, 2021-2027 by reporting cycle, intervention field rows only so amounts are not counted twice). Every member state, cross-border programmes included under their own codes. No transformation.",
+      "domain": [
+        "public-finance",
+        "economics",
+        "eu-funds"
+      ],
+      "snapshot": "views kk86-ceun, aqhg-azqx, gayr-92qh, pbbz-hmfu, 99js-gm52, 3git-md5z as served on 2026-12-01; manifest SHA-256 4f533a7cb2f01491f72071619b09f9dec7600990de3d40192912981fe5419728",
+      "source": {
+        "publisher": "European Commission, Directorate-General for Regional and Urban Policy (Cohesion Open Data Platform)",
+        "url": "https://cohesiondata.ec.europa.eu/"
+      },
+      "license": {
+        "name": "Commission reuse policy (Commission Decision 2011/833/EU)",
+        "url": "https://commission.europa.eu/legal-notice_en",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/ec-cohesion-absorption-2026-12-01"
+    },
+    {
+      "id": "ecb-distributional-wealth-accounts-2026-12-01",
+      "title": "ECB Distributional Wealth Accounts: household net wealth, assets and liabilities by wealth group, euro area and countries, 2009-Q1 to 2026-Q2",
+      "description": "Household net wealth and its components (deposits, debt securities, equity and investment fund shares, pension and life insurance entitlements, housing, business wealth, loans for house purchase, other loans, total assets and liabilities) by wealth group (bottom 50%, deciles 6 to 10), shares of net wealth of the bottom 50%, top 10% and top 5%, and the Gini coefficient, for the euro area at fixed composition (EA20 code I9, EA21 code I10) and 21 reporting countries, quarterly from 2009-Q1. One exact SDMX-CSV response (observations only), 118,920 rows; no transformation.",
+      "domain": [
+        "economics",
+        "household-finance",
+        "wealth-distribution",
+        "national-accounts"
+      ],
+      "snapshot": "DWA as served on 2026-12-01, last period 2026-Q2; manifest SHA-256 5eac72c57f134317afce224fde4164a6e4b9ae8db515da7d33b07bdf2fcfb995",
+      "source": {
+        "publisher": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/DWA"
+      },
+      "license": {
+        "name": "ECB statistics reuse policy (attribution required)",
+        "url": "https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/ecb-distributional-wealth-accounts-2026-12-01"
+    },
+    {
       "id": "european-football-club-control-2026-27",
       "title": "Who controls Europe's first-division football clubs, 2026/27: big five leagues and Liga Portugal",
       "description": "One row per club for the 114 first-division clubs of 2026/27 in England, Spain, Italy, Germany, France and Portugal. Controlling party, kind of controller, nationality, year control was taken, the route by which it was taken, multi-club links and the source of each row. Hand-compiled from public filings, federation transparency reports, club statements and press reports.",
@@ -68,6 +154,28 @@
         "redistribution": "allowed"
       },
       "path": "datasets/european-football-club-control-2026-27"
+    },
+    {
+      "id": "eurostat-debt-adjustment-incidence-2026-12-01",
+      "title": "Eurostat: who bore the adjustment after 2008 - income by decile, anchored poverty, deprivation, unemployment by age, education and duration, emigration, HICP",
+      "description": "Nine exact JSON-stat responses from Eurostat - EU-SILC income by quantile, mean and median income, Gini coefficient, poverty rate anchored at 2008 and severe material deprivation (ilc_di01, ilc_di03, ilc_di12, ilc_li22b, ilc_mddd11), EU-LFS unemployment rates by age and educational attainment and unemployed persons by duration (lfsa_urgaed, lfsa_ugad), emigration by citizenship (migr_emi1ctz) and the all-items HICP annual index (prc_hicp_aind), every reporting country and the EU and euro area aggregates, from 1996-2003 to the latest year. Only dimensions were narrowed in the queries, never countries. No transformation.",
+      "domain": [
+        "economics",
+        "labour-market",
+        "income-distribution",
+        "public-finance"
+      ],
+      "snapshot": "ilc_di01 updated 2026-10-23, ilc_di03 updated 2026-10-20, ilc_di12 updated 2026-11-12, ilc_li22b updated 2026-10-05, ilc_mddd11 updated 2025-10-28, lfsa_urgaed updated 2026-10-30, lfsa_ugad updated 2026-10-30, migr_emi1ctz updated 2026-11-28, prc_hicp_aind updated 2026-02-06; manifest SHA-256 ddca97cf59553472bc64cf6461625ccbdf9b4adc3a09206bb2e705707c912362",
+      "source": {
+        "publisher": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di01/default/table?lang=en"
+      },
+      "license": {
+        "name": "Eurostat statistical data reuse policy (attribution required)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-debt-adjustment-incidence-2026-12-01"
     },
     {
       "id": "eurostat-eu-convergence-education",
@@ -164,6 +272,28 @@
       "path": "datasets/eurostat-government-capital-subsectors-2026-12-01"
     },
     {
+      "id": "eurostat-government-ppp-off-balance-2026-12-01",
+      "title": "Eurostat: liabilities of PPPs recorded off the government balance sheet, EU27, 2010–2024",
+      "description": "Adjusted capital value of public-private partnerships recorded off the balance sheet of government (OFF_PPP) for general government and its subsectors, in millions of national currency and percent of GDP, EU27, 2010–2024. 3136 non-null cells. Exact JSON-stat response; no transformation.",
+      "domain": [
+        "economics",
+        "public-finance",
+        "national-accounts",
+        "public-private-partnerships"
+      ],
+      "snapshot": "gov_cl_ppp updated 2026-02-02T23:00:00+0100; manifest SHA-256 ed894bf86d6a018041dfaf42679b11dec1a6b4718c826ee11fc679e9b5e12ef4",
+      "source": {
+        "publisher": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_cl_ppp/default/table?lang=en"
+      },
+      "license": {
+        "name": "Eurostat statistical data reuse policy (attribution required)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-government-ppp-off-balance-2026-12-01"
+    },
+    {
       "id": "eurostat-government-spending-gdp-2026-11-28",
       "title": "Eurostat: government expenditure, value added and GDP, EU27, 1995–2025",
       "description": "11 fiscal series for S13 in percent of GDP, nominal GDP in EUR millions and annual real GDP growth. Fixed EU27 membership, 1995–2025; 10,849 non-null of 10,881 cells. 32 missing cells; 58 provisional flags and 29 time-series break flags.",
@@ -184,6 +314,50 @@
         "redistribution": "allowed"
       },
       "path": "datasets/eurostat-government-spending-gdp-2026-11-28"
+    },
+    {
+      "id": "eurostat-government-subsector-accounts-2026-12-01",
+      "title": "Eurostat: government accounts by subsector (central, state, local, social security funds), EU27, 1995–2025",
+      "description": "Revenue, expenditure, net lending and the flows between subsectors (social contributions, social benefits, current transfers within general government, property income) for general government (S13), central government (S1311), state government (S1312), local government (S1313) and social security funds (S1314), EU27, annual 1995–2025 in million euro and percent of GDP, quarterly net lending 1999–2026, with GDP and the economy's compensation of employees. Four exact JSON-stat responses, 102115 non-null cells; no transformation.",
+      "domain": [
+        "economics",
+        "public-finance",
+        "national-accounts",
+        "social-security"
+      ],
+      "snapshot": "gov_10a_main and gov_10q_ggnfa updated 2026-10-21T11:00:00+0200, nama_10_gdp updated 2026-11-30T23:00:00+0100; manifest SHA-256 c6de186195b9d5cf957949f835d7554e717cff4e9b92606579c5217fe05d1a95",
+      "source": {
+        "publisher": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table?lang=en"
+      },
+      "license": {
+        "name": "Eurostat statistical data reuse policy (attribution required)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-government-subsector-accounts-2026-12-01"
+    },
+    {
+      "id": "eurostat-income-consumption-wealth-2026-12-01",
+      "title": "Eurostat: joint distribution of income, consumption and wealth (propensity to consume and resource shares by quantile), 2010, 2015, 2020",
+      "description": "Two exact JSON-stat responses from Eurostat's experimental statistics on the joint distribution of household income, consumption and wealth (statistical matching of the Household Budget Survey, EU-SILC and the Household Finance and Consumption Survey) - the aggregate propensity to consume by income quintile (icw_sr_10) and the shares of households, disposable income, consumption and net wealth by income, consumption and wealth quantiles (icw_res_01), every country and the EU and euro area aggregates, reference years 2010, 2015 and 2020. No transformation.",
+      "domain": [
+        "economics",
+        "household-finance",
+        "consumption",
+        "wealth-distribution"
+      ],
+      "snapshot": "icw_sr_10 updated 2026-02-04, icw_res_01 updated 2026-06-17; manifest SHA-256 7a7785a1ed5cc7194d76391d64b1458a382f4ddd47d2a895ad1d511dc7c16510",
+      "source": {
+        "publisher": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/icw_sr_10/default/table?lang=en"
+      },
+      "license": {
+        "name": "Eurostat statistical data reuse policy (attribution required)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-income-consumption-wealth-2026-12-01"
     },
     {
       "id": "eurostat-material-use",
@@ -208,6 +382,67 @@
         "redistribution": "allowed"
       },
       "path": "datasets/eurostat-material-use"
+    },
+    {
+      "id": "eurostat-portugal-government-finance-2026-12-01",
+      "title": "Eurostat Portugal general government debt, deficit, interest, GDP and bond yields (snapshot 2026-12-01)",
+      "description": "Exact API responses behind the external reference eurostat-portugal-government-finance, as downloaded on 2026-12-01 by the Medium-Blog folder(s) that use them, stored so that consumers read immutable bytes instead of the live API. 4 JSON files.",
+      "domain": [
+        "economics",
+        "public-finance"
+      ],
+      "snapshot": "4 API responses retrieved 2026-12-01; queries and provider timestamps per file below",
+      "source": {
+        "publisher": "Eurostat (European Commission)",
+        "url": "https://ec.europa.eu/eurostat/data/database"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-portugal-government-finance-2026-12-01"
+    },
+    {
+      "id": "eurostat-regional-employment-pt-2026-12-01",
+      "title": "Eurostat employed persons aged 15-74 by NUTS 2 region, Portugal, Grande Lisboa and Península de Setúbal (snapshot 2026-12-01)",
+      "description": "Exact API responses behind the external reference eurostat-regional-employment-pt, as downloaded on 2026-12-01 by the Medium-Blog folder(s) that use them, stored so that consumers read immutable bytes instead of the live API. 1 JSON files.",
+      "domain": [
+        "economics",
+        "labour-market",
+        "regional-statistics"
+      ],
+      "snapshot": "1 API responses retrieved 2026-12-01; queries and provider timestamps per file below",
+      "source": {
+        "publisher": "Eurostat (European Commission)",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfe2emp/default/table"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-regional-employment-pt-2026-12-01"
+    },
+    {
+      "id": "eurostat-rrf-government-flows-2026-12-01",
+      "title": "Eurostat: Recovery and Resilience Facility in government accounts - funds received and expenditure financed (gov_rrf_fa, gov_rrf_use)",
+      "description": "Two exact JSON-stat responses from Eurostat on the Recovery and Resilience Facility as recorded in government finance statistics, every member state and the EU, 2020-2025. gov_rrf_fa gives funds received and the resulting financial positions, gov_rrf_use the government expenditure the funds financed, both split into grants and loans and expressed in million euro, % of GDP and % of each country's allocation. No transformation.",
+      "domain": [
+        "public-finance",
+        "eu-funds"
+      ],
+      "snapshot": "gov_rrf_fa and gov_rrf_use updated 2026-11-10; manifest SHA-256 73e2caa48672c85d255347af30c10f2e40107e00846275a7d13df707ec5936b6",
+      "source": {
+        "publisher": "Eurostat",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_rrf_use/default/table?lang=en"
+      },
+      "license": {
+        "name": "Eurostat statistical data reuse policy (attribution required)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-rrf-government-flows-2026-12-01"
     },
     {
       "id": "eurostat-services-energy-time",
@@ -259,6 +494,154 @@
       "path": "datasets/eurostat-services-relative-prices"
     },
     {
+      "id": "eurostat-urban-audit-cities-fuas-2026-12-01",
+      "title": "Eurostat city statistics (Urban Audit) for cities and functional urban areas, with national-accounts employment (snapshot 2026-12-01)",
+      "description": "Exact API responses behind the external reference eurostat-urban-audit-cities-fuas, as downloaded on 2026-12-01 by the Medium-Blog folder(s) that use them, stored so that consumers read immutable bytes instead of the live API. 7 JSON files.",
+      "domain": [
+        "urban-statistics",
+        "demography",
+        "labour-market"
+      ],
+      "snapshot": "7 API responses retrieved 2026-12-01; queries and provider timestamps per file below",
+      "source": {
+        "publisher": "Eurostat (European Commission)",
+        "url": "https://ec.europa.eu/eurostat/web/cities/database"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-urban-audit-cities-fuas-2026-12-01"
+    },
+    {
+      "id": "house-techno-origins-and-earnings-2026-12-01",
+      "title": "House and techno: the cities, the machines and who earns now (Detroit, Chicago, Roland, Forbes, DJ Mag)",
+      "description": "Six small tables compiled by hand from public sources for an essay on the origins of house and techno. Census population of Detroit and Chicago 1950-2020; production years, list prices and units of the Roland TR-808, TB-303 and TR-909 and three TB-303 price points; Forbes' top ten highest-paid DJs 2012-2019; the DJ Mag Top 100 number one 1997-2026 with country; and the reference list of founding-generation DJs and producers. Every row carries the URL of the source used.",
+      "domain": [
+        "music",
+        "culture",
+        "urban-history",
+        "creative-industries"
+      ],
+      "snapshot": "Author compilation from sources retrieved on 1 December 2026",
+      "source": {
+        "publisher": "Diogo Ribeiro (compilation of public sources listed per row)",
+        "url": "https://github.com/DiogoRibeiro7/data/tree/main/datasets/house-techno-origins-and-earnings-2026-12-01"
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/house-techno-origins-and-earnings-2026-12-01"
+    },
+    {
+      "id": "imhof-wallimann-bid-rigging-tenders-2026-12-02",
+      "title": "Swiss, Japanese (Okinawa) and Italian tender data for detecting bid-rigging coalitions (snapshot 2026-12-01)",
+      "description": "Exact upstream files behind the external reference imhof-wallimann-bid-rigging-tenders, downloaded on 2026-12-01 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 3 files.",
+      "domain": [
+        "economics",
+        "auctions",
+        "competition-policy"
+      ],
+      "snapshot": "3 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/4985bab8b346df1c1a3e3859b52ae89d031bf3e1/data_sources/imhof-wallimann-bid-rigging-tenders.json",
+      "source": {
+        "publisher": "Hannes Wallimann (Mendeley Data)",
+        "url": "https://data.mendeley.com/datasets/x8jwmbcpgn/1"
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/imhof-wallimann-bid-rigging-tenders-2026-12-02"
+    },
+    {
+      "id": "ine-portugal-centre-users-homes-2026-12-01",
+      "title": "INE Portugal municipal in-commuting, employees by place of work, tourist beds and dwellings completed (snapshot 2026-12-01)",
+      "description": "Exact API responses behind the external reference ine-portugal-centre-users-homes, as downloaded on 2026-12-01 by the Medium-Blog folder(s) that use them, stored so that consumers read immutable bytes instead of the live API. 9 JSON files.",
+      "domain": [
+        "housing",
+        "commuting",
+        "official-statistics"
+      ],
+      "snapshot": "9 API responses retrieved 2026-12-01; queries and provider timestamps per file below",
+      "source": {
+        "publisher": "Instituto Nacional de Estatística, I.P. (Statistics Portugal)",
+        "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_api_v2&xlang=pt"
+      },
+      "license": {
+        "name": "CC BY 4.0 (INE statistical information)",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/ine-portugal-centre-users-homes-2026-12-01"
+    },
+    {
+      "id": "ine-portugal-metro-ridership-2026-12-01",
+      "title": "INE Portugal metro survey (passengers, passenger-km, place-km), Lisbon airport passengers, regional bus and river-line passengers (snapshot 2026-12-01)",
+      "description": "Exact API responses behind the external reference ine-portugal-metro-ridership, as downloaded on 2026-12-01 by the Medium-Blog folder(s) that use them, stored so that consumers read immutable bytes instead of the live API. 7 JSON files.",
+      "domain": [
+        "transport",
+        "official-statistics"
+      ],
+      "snapshot": "7 API responses retrieved 2026-12-01; queries and provider timestamps per file below",
+      "source": {
+        "publisher": "Instituto Nacional de Estatística, I.P. (Statistics Portugal)",
+        "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_api_v2&xlang=pt"
+      },
+      "license": {
+        "name": "CC BY 4.0 (INE statistical information)",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/ine-portugal-metro-ridership-2026-12-01"
+    },
+    {
+      "id": "ine-portugal-municipal-infrastructure-2026-12-01",
+      "title": "INE Portugal municipal population, housing, schools, transport and hospital indicators (snapshot 2026-12-01)",
+      "description": "Exact API responses behind the external reference ine-portugal-municipal-infrastructure, as downloaded on 2026-12-01 by the Medium-Blog folder(s) that use them, stored so that consumers read immutable bytes instead of the live API. 46 JSON files.",
+      "domain": [
+        "housing",
+        "demography",
+        "infrastructure",
+        "official-statistics"
+      ],
+      "snapshot": "46 API responses retrieved 2026-12-01; queries and provider timestamps per file below",
+      "source": {
+        "publisher": "Instituto Nacional de Estatística, I.P. (Statistics Portugal)",
+        "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_api_v2&xlang=pt"
+      },
+      "license": {
+        "name": "CC BY 4.0 (INE statistical information)",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/ine-portugal-municipal-infrastructure-2026-12-01"
+    },
+    {
+      "id": "ine-portugal-municipal-population-2023",
+      "title": "INE Portugal: resident population by municipality, 2023 estimates",
+      "description": "Official indicator 0008273 (annual resident population estimates), reference year 2023, both sexes, all ages, for Portugal, its NUTS regions and its 308 municipalities (NUTS 2013 geography, CAOP 2020). Exact API response; no transformation.",
+      "domain": [
+        "demography",
+        "portugal",
+        "subnational"
+      ],
+      "snapshot": "Indicator 0008273, period S7A2023, source update 2026-07-17; retrieved 2026-12-01T17:23:14.264602+00:00.",
+      "source": {
+        "publisher": "Instituto Nacional de Estatística, I.P. (Statistics Portugal)",
+        "url": "https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008273&Dim1=S7A2023&Dim3=T&Dim4=T&lang=PT"
+      },
+      "license": {
+        "name": "CC BY 4.0 (INE statistical information)",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/ine-portugal-municipal-population-2023"
+    },
+    {
       "id": "ine-portugal-new-lease-rents",
       "title": "INE Portugal: median new-lease rents, 2025",
       "description": "Official indicator 0014698: median monthly rent per square metre of gross private area for new family-dwelling leases in 2025, methodology 2026 and NUTS 2024 geography. Preserves the October 2026 observation response and separately collected November 2026 metadata and methodology; no transformation.\n",
@@ -279,6 +662,29 @@
         "redistribution": "allowed"
       },
       "path": "datasets/ine-portugal-new-lease-rents"
+    },
+    {
+      "id": "oecd-household-distribution-sector-debt-2026-12-01",
+      "title": "OECD: debt and net lending by sector, distributional household accounts by income quintile, and wealth distribution, euro area members and the United States",
+      "description": "Three OECD SDMX-CSV responses, kept byte for byte. The financial dashboard gives debt of households, non-financial corporations and general government and net financial transactions by sector for the 17 OECD members that use the euro and the United States, annual to 2025. The distributional household accounts (Expert Group on Disparities in National Accounts) split household disposable income, saving, wages and property income by income quintile. The Wealth Distribution Database gives survey-based wealth shares (top 10%, top 5%, top 1%, bottom 40%) and debt indicators. Snapshotted because the OECD API serves only the current vintage.",
+      "domain": [
+        "economics",
+        "national-accounts",
+        "household-finance",
+        "debt",
+        "oecd"
+      ],
+      "snapshot": "OECD SDMX REST API, SDMX-CSV with labels, three queries retrieved 2026-12-01T19:21Z; manifest SHA-256 5c516debc2799c0233878aa8519ca06897bd60f26b8a823280851f54e3f5a0ba",
+      "source": {
+        "publisher": "Organisation for Economic Co-operation and Development (OECD)",
+        "url": "https://sdmx.oecd.org/public/rest/data"
+      },
+      "license": {
+        "name": "Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024)",
+        "url": "https://www.oecd.org/en/about/terms-conditions.html",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/oecd-household-distribution-sector-debt-2026-12-01"
     },
     {
       "id": "oecd-share-prices-bond-yields-cpi",
@@ -348,6 +754,28 @@
       "path": "datasets/ons-gross-median-weekly-pay"
     },
     {
+      "id": "portal-base-contracts-extract-2026-11-29",
+      "title": "Portal BASE (IMPIC): Portuguese public contracts 2012–2026, pseudonymised extract of the 29 November 2026 files",
+      "description": "Every contract in the fifteen yearly files that IMPIC publishes on dados.gov.pt (contracts signed 2012 to 29 November 2026; 2,305,354 rows), reduced to 42 columns: procedure, legal basis, regime, contract type, buyer, CPV code, place of execution, dates, contract, base, estimated and effective prices, numbers of bidders, proposals, lots and invited firms. Suppliers appear only as integer codes (95,572), with their kind (company, person, public body, foreign), country, SME flag and, for firms, NUTS region. No supplier, bidder or invited-firm name and no free text is kept. The raw files (16–77 MB each, replaced every two weeks) are not stored; each is identified by URL, size, SHA-1 and SHA-256.",
+      "domain": [
+        "public-procurement",
+        "public-finance",
+        "portugal",
+        "administrative-data"
+      ],
+      "snapshot": "Fifteen zipped JSON files contratos2012.zip ... contratos2026.zip, last modified 2026-11-29 10:06-10:07 UTC; SHA-1 of each download equal to the one published by dados.gov.pt (see derived/manifest.json).",
+      "source": {
+        "publisher": "IMPIC - Instituto dos Mercados Públicos, do Imobiliário e da Construção, via dados.gov.pt (AMA)",
+        "url": "https://dados.gov.pt/pt/datasets/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/"
+      },
+      "license": {
+        "name": "Public domain (dados.gov.pt licence \"Outra (Domínio Público)\", other-pd)",
+        "url": "https://dados.gov.pt/pt/datasets/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/portal-base-contracts-extract-2026-11-29"
+    },
+    {
       "id": "shi-2026-ssb-adhd-study-estimates",
       "title": "Shi et al. 2026: sugar-sweetened beverages and ADHD-related outcomes",
       "description": "Nine observational studies; ten published adjusted OR estimates. Separate study denominators, sex strata and published summary benchmarks.",
@@ -368,6 +796,29 @@
         "redistribution": "allowed"
       },
       "path": "datasets/shi-2026-ssb-adhd-study-estimates"
+    },
+    {
+      "id": "sports-franchise-relocation-1950-2025",
+      "title": "Franchise relocations and anti-relocation guardrails: US major leagues and European football, 1950-2025",
+      "description": "Author compilation in three files. relocations.csv lists every metropolitan relocation of a top-tier franchise from 1950 on in the five North American major leagues (NFL, NBA, MLB, NHL, MLS) and in European top-division football (big five plus Portugal); the one professional city move in European football in the window, Wimbledon to Milton Keynes in 2003, is included and flagged as a second-tier case. league_sizes.csv gives team-count segments per league, to size the exposure (franchise-seasons) that the relocation rate is divided by. guardrails.csv scores six structural features that work against relocation for each league and country. Used to compare how often teams change city on each side of the Atlantic, and why.\n",
+      "domain": [
+        "sport",
+        "sport-finance",
+        "sport-governance",
+        "north-america",
+        "europe"
+      ],
+      "snapshot": "Compiled 1 December 2026 from league franchise histories and the Wikipedia relocation record; cross-checked against the 2024 Coyotes-to-Utah and 2025 Athletics-to-Sacramento/Las Vegas cases",
+      "source": {
+        "publisher": "Author compilation",
+        "url": "https://en.wikipedia.org/wiki/Relocation_of_professional_sports_teams_in_the_United_States_and_Canada"
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/sports-franchise-relocation-1950-2025"
     },
     {
       "id": "structural-break-ar1-benchmark-2026",
@@ -480,6 +931,27 @@
         "redistribution": "allowed"
       },
       "path": "datasets/world-bank-wdi-gdp-resilience-2026-11-26"
+    },
+    {
+      "id": "world-bank-wgi-2026-12-01",
+      "title": "World Bank Worldwide Governance Indicators: government effectiveness (estimate and standard error), regulatory quality, rule of law, control of corruption",
+      "description": "Five exact World Bank API responses from the Worldwide Governance Indicators (source 3), every country, territory and aggregate, 1996-2025 (biennial to 2002, annual after). Estimates are on a standard normal scale (about -2.5 to 2.5); the standard error of government effectiveness is kept to show measurement precision. No transformation.",
+      "domain": [
+        "governance",
+        "public-administration",
+        "economics"
+      ],
+      "snapshot": "WGI source last updated 2026-09-25; manifest SHA-256 1b302811f797eee644be2b46543254dfc38593690066549b1928ad6b3998668b",
+      "source": {
+        "publisher": "World Bank",
+        "url": "https://www.worldbank.org/en/publication/worldwide-governance-indicators"
+      },
+      "license": {
+        "name": "CC BY 4.0 (World Bank dataset terms, attribution required)",
+        "url": "https://datacatalog.worldbank.org/search/dataset/0038026/worldwide-governance-indicators",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/world-bank-wgi-2026-12-01"
     }
   ]
 }

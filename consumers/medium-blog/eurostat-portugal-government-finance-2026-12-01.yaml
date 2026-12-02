@@ -1,0 +1,16 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: eurostat-portugal-government-finance-2026-12-01
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: bcbbbae5103b10c59f55fbc0549e345aa447dda6
+path: datasets/eurostat-portugal-government-finance-2026-12-01/raw/edp_pc.json
+sha256: 93474c7b042499ed3da17814845ec67739bbdef9ba9bddaa414412fadaf12502
+consumer_commit: fbe6dc98e85cad87b71f722dae1ba8767cdfc1a1
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/fbe6dc98e85cad87b71f722dae1ba8767cdfc1a1/data_sources/eurostat-portugal-government-finance.json
+notes: portugal-debt-2035-probability read the 4 stored responses through data_sources/eurostat-portugal-government-finance.json,
+  which gives each file's snapshot URL, bytes and SHA-256 (and, for INE, the content hash) and keeps the
+  live query as source_url. Before 2026-12-01 they downloaded the live API; on that day their reference
+  outputs were reproduced unchanged on these files.

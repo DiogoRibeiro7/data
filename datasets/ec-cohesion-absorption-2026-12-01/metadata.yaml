@@ -1,0 +1,82 @@
+schema_version: 1
+id: ec-cohesion-absorption-2026-12-01
+title: 'European Commission cohesion open data: payments, selection and spending of the 2007-2013, 2014-2020 and 2021-2027 programmes'
+description: Six exact CSV responses from the Commission's Cohesion Open Data Platform (Socrata), ordered so a
+  repeated download is comparable. Annual EU payments by member state (2007-2013), programme allocations and closure
+  payments (2007-2013), programme payments by year (2014-2020 and 2021-2027), and two grouped queries of planned,
+  selected and spent amounts by member state and fund (2014-2020 by year, 2021-2027 by reporting cycle, intervention
+  field rows only so amounts are not counted twice). Every member state, cross-border programmes included under their
+  own codes. No transformation.
+domain:
+- public-finance
+- economics
+- eu-funds
+source:
+  publisher: European Commission, Directorate-General for Regional and Urban Policy (Cohesion Open Data Platform)
+  url: https://cohesiondata.ec.europa.eu/
+  retrieved_at: '2026-12-01'
+  snapshot: views kk86-ceun, aqhg-azqx, gayr-92qh, pbbz-hmfu, 99js-gm52, 3git-md5z as served on 2026-12-01; manifest SHA-256 4f533a7cb2f01491f72071619b09f9dec7600990de3d40192912981fe5419728
+license:
+  name: Commission reuse policy (Commission Decision 2011/833/EU)
+  url: https://commission.europa.eu/legal-notice_en
+  redistribution: allowed
+citation:
+  text: European Commission, Cohesion Open Data Platform, datasets kk86-ceun, aqhg-azqx, gayr-92qh, pbbz-hmfu, 99js-gm52 and 3git-md5z, accessed 2026-12-01.
+  url: https://cohesiondata.ec.europa.eu/
+files:
+- path: raw/kk86-ceun_payments_2007_2013.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: e619ccc02c4c0cad8cdc48888b2dbbaa2da96e181f4a2b5beea65f0356d1625b
+  notes: 'Exact Socrata CSV response from cohesiondata.ec.europa.eu, view kk86-ceun (SF 2007-2013 Funds Absorption Rate): annual EU payments by member state and fund (ERDF, ESF, CF and total), with advances, interim and final payments, 2007-2013 programmes; 1301 rows; 79684 bytes; retrieved 2026-12-01T23:25:30.226758+00:00.
+    URL: https://cohesiondata.ec.europa.eu/resource/kk86-ceun.csv?%24order=country%2Cfund%2Cyear&%24limit=500000'
+- path: raw/aqhg-azqx_programmes_2007_2013.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: cbcee4c85027f242dca9b598097db7c107b9fb04fa656466a9f5b0f5fc118bee
+  notes: 'Exact Socrata CSV response from cohesiondata.ec.europa.eu, view aqhg-azqx (ESIF 2007-2013 EU Payments (daily update)): 2007-2013 programmes: initially planned and net planned EU amounts, decommitments and cumulative payments at closure; 620 rows; 163794 bytes; retrieved 2026-12-01T23:25:31.950096+00:00.
+    URL: https://cohesiondata.ec.europa.eu/resource/aqhg-azqx.csv?%24order=ms%2Ccci%2Cfund&%24limit=500000'
+- path: raw/gayr-92qh_payments_2014_2020.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: bbe45d1357cf41bf9df17c7a941b7c9950ba9ed73d411adec2928e7575d95c07
+  notes: 'Exact Socrata CSV response from cohesiondata.ec.europa.eu, view gayr-92qh (ESIF 2014-2020 EU payments (daily update) timeseries): 2014-2020 programmes by fund, category of region and year: planned EU amount, pre-financing, interim payments and total net payments (cumulative); 14569 rows; 3826821 bytes; retrieved 2026-12-01T23:25:34.518214+00:00.
+    URL: https://cohesiondata.ec.europa.eu/resource/gayr-92qh.csv?%24order=ms%2Ccci%2Cfund%2Ccategory_of_region%2Cyear&%24limit=500000'
+- path: raw/pbbz-hmfu_payments_2021_2027.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: 77cc38efd89c429ecda4b9c8620912a2f4d2bc19d3e8adbeb70d9ecd2016a6ea
+  notes: 'Exact Socrata CSV response from cohesiondata.ec.europa.eu, view pbbz-hmfu (2021-2027 EU payment details (timeseries)): 2021-2027 programmes by fund, category of region and year: planned EU amount, pre-financing, interim payments and total net payments (cumulative); 4150 rows; 950096 bytes; retrieved 2026-12-01T23:25:36.525126+00:00.
+    URL: https://cohesiondata.ec.europa.eu/resource/pbbz-hmfu.csv?%24order=ms%2Ccci%2Cfund%2Ccategory_of_region%2Cyear&%24limit=500000'
+- path: raw/99js-gm52_planned_selected_spent_2014_2020.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: ef755119056868fa6ff6c1a7f026aa62b2fa52ea669a0d9fe39e1a6a0b6320d7
+  notes: 'Exact Socrata CSV response from cohesiondata.ec.europa.eu, view 99js-gm52 (ESIF 2014-2020 Finance Implementation Details): grouped query of ESIF 2014-2020 finance implementation: planned EU and total amounts, total cost of selected projects and eligible expenditure declared, by member state, fund and year; 1480 rows; 111676 bytes; retrieved 2026-12-01T23:25:38.185523+00:00.
+    URL: https://cohesiondata.ec.europa.eu/resource/99js-gm52.csv?%24select=ms%2Cfund%2Cyear%2Csum%28eu_amount%29+as+eu_planned%2Csum%28total_amount%29+as+total_planned%2Csum%28total_eligible_cost%29+as+total_selected%2Csum%28total_eligible_expenditure%29+as+total_spent&%24group=ms%2Cfund%2Cyear&%24order=ms%2Cfund%2Cyear&%24limit=500000'
+- path: raw/3git-md5z_planned_selected_spent_2021_2027.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: 2e8080f9e2717d60f2e3b71d3393f564d6fe04537a52ab459b32744773d87de0
+  notes: 'Exact Socrata CSV response from cohesiondata.ec.europa.eu, view 3git-md5z (2021-2027 Finances Detailed Planned vs Implemented (timeseries)): grouped query of 2021-2027 finances planned vs implemented, intervention-field rows only: planned EU and total amounts, cost of selected operations and eligible expenditure declared, by member state, fund and reporting cycle; 1443 rows; 114923 bytes; retrieved 2026-12-01T23:25:40.276191+00:00.
+    URL: https://cohesiondata.ec.europa.eu/resource/3git-md5z.csv?%24select=ms%2Cfund%2Ctod_cycle%2Ctod_year%2Csum%28eu_amount%29+as+eu_planned%2Csum%28total_amount%29+as+total_planned%2Csum%28total_eligiblecost_of_selectedoperations%29+as+total_selected%2Csum%28totalspendeligibleexpenditure_declared%29+as+total_spent&%24where=dimension_type%3D%27Intervention+Field%27&%24group=ms%2Cfund%2Ctod_cycle%2Ctod_year&%24order=ms%2Cfund%2Ctod_cycle%2Ctod_year&%24limit=500000'
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 4f533a7cb2f01491f72071619b09f9dec7600990de3d40192912981fe5419728
+  notes: Acquisition manifest with each view's name, last update time and column definitions (the view metadata itself is not stored because it names staff).
+lineage: []

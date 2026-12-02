@@ -5,21 +5,21 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **21**
-- Canonical files: **140**
-- Files with verified SHA-256: **140**
-- Canonical datasets with complete licence metadata: **21**
+- Canonical datasets: **43**
+- Canonical files: **311**
+- Files with verified SHA-256: **311**
+- Canonical datasets with complete licence metadata: **43**
 
 ## External sources
 
-- External source records: **99**
-- Redistribution resolved / unresolved: **48 / 51**
-- Sources pinned to an immutable Git commit: **15**
+- External source records: **104**
+- Redistribution resolved / unresolved: **50 / 54**
+- Sources pinned to an immutable Git commit: **16**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **42**
-- Source usage references: **108**
+- Referenced consumer repositories: **35**
+- Source usage references: **96**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -28,25 +28,18 @@ External source usage annotations:
 - `ds-projects-portfolio`
 - `empirical-analysis-r`
 - `medium-blog/airline-operations-optimization`
-- `medium-blog/auction-entry-boem`
-- `medium-blog/bid-rigging-screens`
-- `medium-blog/centres-users-residents`
 - `medium-blog/curvature-prior`
 - `medium-blog/estado-novo-legacy`
 - `medium-blog/europe-industrial-regions`
 - `medium-blog/europe-pay-ratchet`
 - `medium-blog/growth-finite-world`
 - `medium-blog/letter-loops`
-- `medium-blog/lisbon-metro-ridership`
+- `medium-blog/llm-spending-centre`
 - `medium-blog/long-horizon-stock-risk`
 - `medium-blog/model-swap-tails`
 - `medium-blog/oecd-health-austerity`
 - `medium-blog/oecd-health-spending-outcomes`
 - `medium-blog/pca-monitoring-pumps`
-- `medium-blog/portugal-debt-2035-probability`
-- `medium-blog/portugal-fiscal-reaction`
-- `medium-blog/portugal-fiscal-rules`
-- `medium-blog/portugal-infrastructure-saturation`
 - `medium-blog/portugal-realtime-output-gap`
 - `medium-blog/post-cutoff-forecasting`
 - `medium-blog/ranking-extremes`
@@ -66,20 +59,21 @@ External source usage annotations:
 
 ## Canonical consumer adoption
 
-- Active consumer repositories: **3**
-- Active canonical relationships: **20**
+- Active consumer repositories: **4**
+- Active canonical relationships: **46**
 - Deprecated relationships: **0**
-- Pinned contracts: **20 / 20**
+- Pinned contracts: **46 / 46**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **20**
+- Canonical datasets with >=1 active consumer: **42**
 - Canonical datasets with zero active consumers: **1**
-- Canonical dataset adoption coverage: **95%**
+- Canonical dataset adoption coverage: **98%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
 Active consumers:
 
 - `city-wage-cost-global`
+- `data-platform-lab`
 - `displacement-risk-lab-dynamodb`
 - `medium-blog`
 
@@ -87,33 +81,55 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **21**
-- Added since baseline: **19**
-- Added with active consumers: **18**
+- Current canonical datasets: **43**
+- Added since baseline: **41**
+- Added with active consumers: **40**
 - Added with exemptions: **1**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
 
 - `bls-cpi-rent-us-metros`
+- `boem-gulf-of-mexico-lease-sale-bids-2026-12-02`
 - `census-acs-housing-costs-msa`
+- `ec-ameco-autumn-2026-2026-11-27`
+- `ec-cohesion-absorption-2026-12-01`
+- `ecb-distributional-wealth-accounts-2026-12-01`
 - `european-football-club-control-2026-27`
+- `eurostat-debt-adjustment-incidence-2026-12-01`
 - `eurostat-eu-convergence-education`
 - `eurostat-europe-quality-of-life-2026-12-01`
 - `eurostat-food-vat-incidence`
 - `eurostat-government-capital-subsectors-2026-12-01`
+- `eurostat-government-ppp-off-balance-2026-12-01`
 - `eurostat-government-spending-gdp-2026-11-28`
+- `eurostat-government-subsector-accounts-2026-12-01`
+- `eurostat-income-consumption-wealth-2026-12-01`
 - `eurostat-material-use`
+- `eurostat-portugal-government-finance-2026-12-01`
+- `eurostat-regional-employment-pt-2026-12-01`
+- `eurostat-rrf-government-flows-2026-12-01`
 - `eurostat-services-energy-time`
 - `eurostat-services-relative-prices`
+- `eurostat-urban-audit-cities-fuas-2026-12-01`
+- `house-techno-origins-and-earnings-2026-12-01`
+- `imhof-wallimann-bid-rigging-tenders-2026-12-02`
+- `ine-portugal-centre-users-homes-2026-12-01`
+- `ine-portugal-metro-ridership-2026-12-01`
+- `ine-portugal-municipal-infrastructure-2026-12-01`
+- `ine-portugal-municipal-population-2023`
 - `ine-portugal-new-lease-rents`
+- `oecd-household-distribution-sector-debt-2026-12-01`
 - `oecd-share-prices-bond-yields-cpi`
 - `ons-gross-median-weekly-pay`
+- `portal-base-contracts-extract-2026-11-29`
 - `shi-2026-ssb-adhd-study-estimates`
+- `sports-franchise-relocation-1950-2025`
 - `structural-break-ar1-benchmark-2026`
 - `unhcr-refugee-population-2024`
 - `world-bank-cwon-2024-gdp-resilience-2026-11-26`
 - `world-bank-wdi-gdp-resilience-2026-11-26`
+- `world-bank-wgi-2026-12-01`
 
 Adoption exemptions:
 
@@ -126,19 +142,19 @@ Adoption exemptions:
 
 ## Provenance and licensing debt
 
-- Total debt items: **54**
-- External actionable / terminal: **19 / 28**
+- Total debt items: **57**
+- External actionable / terminal: **22 / 28**
 - Legacy actionable / terminal: **0 / 2**
 - Oldest review date: **2026-10-05**
-- Oldest deterministic debt age (days): **56**
+- Oldest deterministic debt age (days): **57**
 
 Debt by blocker category:
 
 - `authoritative-source-identity`: **2**
-- `dataset-vs-repository-licence-scope`: **3**
+- `dataset-vs-repository-licence-scope`: **4**
 - `exact-snapshot-identity`: **5**
 - `historical-export-route`: **1**
-- `redistribution-rights`: **38**
+- `redistribution-rights`: **40**
 
 ## Generated catalog freshness
 

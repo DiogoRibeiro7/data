@@ -12,6 +12,39 @@
       ],
       "repository": "DiogoRibeiro7/city-wage-cost-global"
     },
+    "data-platform-lab": {
+      "datasets": [
+        {
+          "dataset_id": "eurostat-services-energy-time",
+          "path": "datasets/eurostat-services-energy-time/raw/nama_10_a10.json",
+          "registry_commit": "6911646f783bad0475e5942b1e043169e4e5cb02",
+          "sha256": "6a100cf6bbe75ca4d0e88203bc12a35088c740bc48491b037cca0b4f2816a652",
+          "status": "active"
+        },
+        {
+          "dataset_id": "eurostat-services-relative-prices",
+          "path": "datasets/eurostat-services-relative-prices/raw/nama_10_a64.json",
+          "registry_commit": "61f630990532bd6bcf6793621d6646d50be23d5c",
+          "sha256": "11ee27e6a719fc8a255c7b48ddae42c3301e0632578191e5e7545c0b2602a8c4",
+          "status": "active"
+        },
+        {
+          "dataset_id": "world-bank-cwon-2024-gdp-resilience-2026-11-26",
+          "path": "datasets/world-bank-cwon-2024-gdp-resilience-2026-11-26/raw/NW.TOW.PC.page-1.json",
+          "registry_commit": "ce3cc0995411c124534408e2086772275ee2c7c8",
+          "sha256": "f27d55c56eb7a9e01b5a7d0292248d1fc4935a93848a8da5375b925e9886b7aa",
+          "status": "active"
+        },
+        {
+          "dataset_id": "world-bank-wdi-gdp-resilience-2026-11-26",
+          "path": "datasets/world-bank-wdi-gdp-resilience-2026-11-26/raw/NY.GDP.MKTP.KD.page-1.json",
+          "registry_commit": "ce3cc0995411c124534408e2086772275ee2c7c8",
+          "sha256": "78a7321e45521c73b724f5f96afc2e8463cb07aa7ee42c53c4ce6b095b02423d",
+          "status": "active"
+        }
+      ],
+      "repository": "DiogoRibeiro7/data-platform-lab"
+    },
     "displacement-risk-lab-dynamodb": {
       "datasets": [
         {
@@ -41,6 +74,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
+          "path": "datasets/boem-gulf-of-mexico-lease-sale-bids-2026-12-02/raw/boem/231/data.zip",
+          "registry_commit": "2b87573933d62dd0995436cd70ef96eeec25b033",
+          "sha256": "46921e1b73c2f8c5b42a2a4e8e2d0815d5f8de001b915a7e7822ec0ecec2914c",
+          "status": "active"
+        },
+        {
           "dataset_id": "census-acs-housing-costs-msa",
           "path": "datasets/census-acs-housing-costs-msa/raw/acsdt1y2023-b25077.dat",
           "registry_commit": "547c25d42b5607c6c29fc60918b8fb74b42d5b2e",
@@ -48,10 +88,38 @@
           "status": "active"
         },
         {
+          "dataset_id": "ec-ameco-autumn-2026-2026-11-27",
+          "path": "datasets/ec-ameco-autumn-2026-2026-11-27/raw/ameco0.zip",
+          "registry_commit": "572cdcfcfb36cef234c471f33108b89cd1983853",
+          "sha256": "c7dabc8029bdc69fa56ca67963a83895bbcda0969849eb22b4ef6ec499341dbd",
+          "status": "active"
+        },
+        {
+          "dataset_id": "ec-cohesion-absorption-2026-12-01",
+          "path": "datasets/ec-cohesion-absorption-2026-12-01/raw/pbbz-hmfu_payments_2021_2027.csv",
+          "registry_commit": "b41876fb412c475307715e1fffdfb95fbc55441a",
+          "sha256": "77cc38efd89c429ecda4b9c8620912a2f4d2bc19d3e8adbeb70d9ecd2016a6ea",
+          "status": "active"
+        },
+        {
+          "dataset_id": "ecb-distributional-wealth-accounts-2026-12-01",
+          "path": "datasets/ecb-distributional-wealth-accounts-2026-12-01/raw/dwa.csv",
+          "registry_commit": "9ab77217ba0778ba82bbb1f2b50f490535a1b645",
+          "sha256": "514b7d1394b763764fa5d77f0ff4efd9a4edd6c9e4e98f1378e9df1c3759e8a6",
+          "status": "active"
+        },
+        {
           "dataset_id": "european-football-club-control-2026-27",
           "path": "datasets/european-football-club-control-2026-27/raw/clubs.csv",
           "registry_commit": "34be2dd6c3b4417707b4738b4d4195bc4955ca79",
           "sha256": "16bb039d4d02f3f4c6902d50427f8661600020cb5d5cdd91cfb07869ba0f50d8",
+          "status": "active"
+        },
+        {
+          "dataset_id": "eurostat-debt-adjustment-incidence-2026-12-01",
+          "path": "datasets/eurostat-debt-adjustment-incidence-2026-12-01/raw/ilc_di01.json",
+          "registry_commit": "4a19b859e6626be0557fe7013897c4f983b3a101",
+          "sha256": "667734ac7b4484ed8a97b70c2054fa0e7b2c0222a2e2a7abadd403872562c1c1",
           "status": "active"
         },
         {
@@ -83,6 +151,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "eurostat-government-ppp-off-balance-2026-12-01",
+          "path": "datasets/eurostat-government-ppp-off-balance-2026-12-01/raw/gov_cl_ppp.json",
+          "registry_commit": "76691b864e8eb3caebeace2a93b3de60638c2408",
+          "sha256": "3eeef728a8eb6f4f3df5a9a8f1ad8a8c9916f050a0ac90803cf11a1d199ba22d",
+          "status": "active"
+        },
+        {
           "dataset_id": "eurostat-government-spending-gdp-2026-11-28",
           "path": "datasets/eurostat-government-spending-gdp-2026-11-28/raw/fiscal.json",
           "registry_commit": "09351da319637ac0c5dc40793d707919949fbaf7",
@@ -90,10 +165,45 @@
           "status": "active"
         },
         {
+          "dataset_id": "eurostat-government-subsector-accounts-2026-12-01",
+          "path": "datasets/eurostat-government-subsector-accounts-2026-12-01/raw/annual_mio_eur.json",
+          "registry_commit": "f45d692fcd3fbc89c2c05c69300a2a3d2e857eac",
+          "sha256": "f3d80839f71143976a7e7d444aa6f2921f29948e7c2b801e23f2954c21eb3ba8",
+          "status": "active"
+        },
+        {
+          "dataset_id": "eurostat-income-consumption-wealth-2026-12-01",
+          "path": "datasets/eurostat-income-consumption-wealth-2026-12-01/raw/icw_sr_10.json",
+          "registry_commit": "9ab77217ba0778ba82bbb1f2b50f490535a1b645",
+          "sha256": "d10c86e514cc2b90ef3012cbc443fdf6a3538b2db7c0890bdef8a4112b4bee26",
+          "status": "active"
+        },
+        {
           "dataset_id": "eurostat-material-use",
           "path": "datasets/eurostat-material-use/raw/env_ac_mfa.json",
           "registry_commit": "4b79d15530674d62c7fee0935509c88f0555e8f6",
           "sha256": "bf8404fac88be14279c658d508316476b3ff2050a4a267e953f770e761f431db",
+          "status": "active"
+        },
+        {
+          "dataset_id": "eurostat-portugal-government-finance-2026-12-01",
+          "path": "datasets/eurostat-portugal-government-finance-2026-12-01/raw/edp_pc.json",
+          "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
+          "sha256": "93474c7b042499ed3da17814845ec67739bbdef9ba9bddaa414412fadaf12502",
+          "status": "active"
+        },
+        {
+          "dataset_id": "eurostat-regional-employment-pt-2026-12-01",
+          "path": "datasets/eurostat-regional-employment-pt-2026-12-01/raw/employment_nuts2.json",
+          "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
+          "sha256": "e276499211acb7d0f790d4fd5084bbf3f0ed03f568dffbd3672c835eed1d4fd8",
+          "status": "active"
+        },
+        {
+          "dataset_id": "eurostat-rrf-government-flows-2026-12-01",
+          "path": "datasets/eurostat-rrf-government-flows-2026-12-01/raw/gov_rrf_use.json",
+          "registry_commit": "b41876fb412c475307715e1fffdfb95fbc55441a",
+          "sha256": "c5153d448e3ae41059e6ad015124fcab5be5b77e1fe5d608ff9c22f7a73c3e39",
           "status": "active"
         },
         {
@@ -111,6 +221,62 @@
           "status": "active"
         },
         {
+          "dataset_id": "eurostat-urban-audit-cities-fuas-2026-12-01",
+          "path": "datasets/eurostat-urban-audit-cities-fuas-2026-12-01/raw/eu_pop_city.json",
+          "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
+          "sha256": "53d488ccb020160d67fa972c49860fcfa810e6bc0253dde31ad303e7dfdcd089",
+          "status": "active"
+        },
+        {
+          "dataset_id": "house-techno-origins-and-earnings-2026-12-01",
+          "path": "datasets/house-techno-origins-and-earnings-2026-12-01/raw/forbes_top10_djs_2012_2019.csv",
+          "registry_commit": "bccfde59c724b1b75919db0fcb4a8b0555bee2a3",
+          "sha256": "960367e73066f13a776190c07f737c71f9aaf13bfb29e93d47f3365e6780a6e9",
+          "status": "active"
+        },
+        {
+          "dataset_id": "imhof-wallimann-bid-rigging-tenders-2026-12-02",
+          "path": "datasets/imhof-wallimann-bid-rigging-tenders-2026-12-02/raw/Italiandata.csv",
+          "registry_commit": "2b87573933d62dd0995436cd70ef96eeec25b033",
+          "sha256": "58b1d0f2960c6439c5bbe6e7c1eeb2d246866c52db15af5ea73a580f76b0c038",
+          "status": "active"
+        },
+        {
+          "dataset_id": "ine-portugal-centre-users-homes-2026-12-01",
+          "path": "datasets/ine-portugal-centre-users-homes-2026-12-01/raw/commute_in_share.json",
+          "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
+          "sha256": "66d5eea44439c1fc0518c9bd6bc43bee00bef8a848c8b5421e4050c09bd8dd3f",
+          "status": "active"
+        },
+        {
+          "dataset_id": "ine-portugal-metro-ridership-2026-12-01",
+          "path": "datasets/ine-portugal-metro-ridership-2026-12-01/raw/metro_passengers.json",
+          "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
+          "sha256": "2588e19fb7a0c78cd85e6682ae1b80c7462f005c3e689238bc353bd8b4b6aa3c",
+          "status": "active"
+        },
+        {
+          "dataset_id": "ine-portugal-municipal-infrastructure-2026-12-01",
+          "path": "datasets/ine-portugal-municipal-infrastructure-2026-12-01/raw/pop_est_2011.json",
+          "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
+          "sha256": "eea1b0f5b2e6654d02e882495faf1d38d633c3e8168fd8fe4c2af59c9565307d",
+          "status": "active"
+        },
+        {
+          "dataset_id": "ine-portugal-municipal-population-2023",
+          "path": "datasets/ine-portugal-municipal-population-2023/raw/population_2023.json",
+          "registry_commit": "76691b864e8eb3caebeace2a93b3de60638c2408",
+          "sha256": "fd066a308c7f4e355365e1274a582d8a95121238bd2cd1b5353d2b8cba819f34",
+          "status": "active"
+        },
+        {
+          "dataset_id": "oecd-household-distribution-sector-debt-2026-12-01",
+          "path": "datasets/oecd-household-distribution-sector-debt-2026-12-01/raw/financial_dashboard.csv",
+          "registry_commit": "9ab77217ba0778ba82bbb1f2b50f490535a1b645",
+          "sha256": "099af6371d39fb6613d7e565f1e0bb6c3688258e71d905bd51256288d5e259c7",
+          "status": "active"
+        },
+        {
           "dataset_id": "oecd-share-prices-bond-yields-cpi",
           "path": "datasets/oecd-share-prices-bond-yields-cpi/raw/finmark_share.csv",
           "registry_commit": "4a7bae8f116aea0831bd8f58e5fe993d74b667ce",
@@ -125,10 +291,24 @@
           "status": "active"
         },
         {
+          "dataset_id": "portal-base-contracts-extract-2026-11-29",
+          "path": "datasets/portal-base-contracts-extract-2026-11-29/derived/manifest.json",
+          "registry_commit": "76691b864e8eb3caebeace2a93b3de60638c2408",
+          "sha256": "0c6fedafa8cd4616ca73fd70ed69a0957c2808f2f59aa54a306c188eec022898",
+          "status": "active"
+        },
+        {
           "dataset_id": "shi-2026-ssb-adhd-study-estimates",
           "path": "datasets/shi-2026-ssb-adhd-study-estimates/raw/effects.csv",
           "registry_commit": "4f111147c1a208434f680a3823ac1633f47f4f59",
           "sha256": "b16cc671cd7ce4aea12dbaa8b6357ba0d2f49862b3e6086d23bbd3a504dabf75",
+          "status": "active"
+        },
+        {
+          "dataset_id": "sports-franchise-relocation-1950-2025",
+          "path": "datasets/sports-franchise-relocation-1950-2025/raw/relocations.csv",
+          "registry_commit": "e5947191a31146aeb1fb60cc5a0c213baae05b4d",
+          "sha256": "dc041a280e9a3cb3b9b99e4b1809beb31bd791ec14bd7616ea9fec9c256a6277",
           "status": "active"
         },
         {
@@ -151,6 +331,13 @@
           "registry_commit": "ce3cc0995411c124534408e2086772275ee2c7c8",
           "sha256": "78a7321e45521c73b724f5f96afc2e8463cb07aa7ee42c53c4ce6b095b02423d",
           "status": "active"
+        },
+        {
+          "dataset_id": "world-bank-wgi-2026-12-01",
+          "path": "datasets/world-bank-wgi-2026-12-01/raw/wgi_ge_est.json",
+          "registry_commit": "b41876fb412c475307715e1fffdfb95fbc55441a",
+          "sha256": "d319ef9e019480f86909fcb6befa40ffb77046e2c69f43905c08421a360b58ef",
+          "status": "active"
         }
       ],
       "repository": "DiogoRibeiro7/Medium-Blog"
@@ -169,6 +356,18 @@
         }
       ]
     },
+    "boem-gulf-of-mexico-lease-sale-bids-2026-12-02": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/boem-gulf-of-mexico-lease-sale-bids-2026-12-02/raw/boem/231/data.zip",
+          "registry_commit": "2b87573933d62dd0995436cd70ef96eeec25b033",
+          "sha256": "46921e1b73c2f8c5b42a2a4e8e2d0815d5f8de001b915a7e7822ec0ecec2914c",
+          "status": "active"
+        }
+      ]
+    },
     "census-acs-housing-costs-msa": {
       "consumers": [
         {
@@ -181,6 +380,42 @@
         }
       ]
     },
+    "ec-ameco-autumn-2026-2026-11-27": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/ec-ameco-autumn-2026-2026-11-27/raw/ameco0.zip",
+          "registry_commit": "572cdcfcfb36cef234c471f33108b89cd1983853",
+          "sha256": "c7dabc8029bdc69fa56ca67963a83895bbcda0969849eb22b4ef6ec499341dbd",
+          "status": "active"
+        }
+      ]
+    },
+    "ec-cohesion-absorption-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/ec-cohesion-absorption-2026-12-01/raw/pbbz-hmfu_payments_2021_2027.csv",
+          "registry_commit": "b41876fb412c475307715e1fffdfb95fbc55441a",
+          "sha256": "77cc38efd89c429ecda4b9c8620912a2f4d2bc19d3e8adbeb70d9ecd2016a6ea",
+          "status": "active"
+        }
+      ]
+    },
+    "ecb-distributional-wealth-accounts-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/ecb-distributional-wealth-accounts-2026-12-01/raw/dwa.csv",
+          "registry_commit": "9ab77217ba0778ba82bbb1f2b50f490535a1b645",
+          "sha256": "514b7d1394b763764fa5d77f0ff4efd9a4edd6c9e4e98f1378e9df1c3759e8a6",
+          "status": "active"
+        }
+      ]
+    },
     "european-football-club-control-2026-27": {
       "consumers": [
         {
@@ -189,6 +424,18 @@
           "path": "datasets/european-football-club-control-2026-27/raw/clubs.csv",
           "registry_commit": "34be2dd6c3b4417707b4738b4d4195bc4955ca79",
           "sha256": "16bb039d4d02f3f4c6902d50427f8661600020cb5d5cdd91cfb07869ba0f50d8",
+          "status": "active"
+        }
+      ]
+    },
+    "eurostat-debt-adjustment-incidence-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/eurostat-debt-adjustment-incidence-2026-12-01/raw/ilc_di01.json",
+          "registry_commit": "4a19b859e6626be0557fe7013897c4f983b3a101",
+          "sha256": "667734ac7b4484ed8a97b70c2054fa0e7b2c0222a2e2a7abadd403872562c1c1",
           "status": "active"
         }
       ]
@@ -241,6 +488,18 @@
         }
       ]
     },
+    "eurostat-government-ppp-off-balance-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/eurostat-government-ppp-off-balance-2026-12-01/raw/gov_cl_ppp.json",
+          "registry_commit": "76691b864e8eb3caebeace2a93b3de60638c2408",
+          "sha256": "3eeef728a8eb6f4f3df5a9a8f1ad8a8c9916f050a0ac90803cf11a1d199ba22d",
+          "status": "active"
+        }
+      ]
+    },
     "eurostat-government-spending-gdp-2026-11-28": {
       "consumers": [
         {
@@ -249,6 +508,30 @@
           "path": "datasets/eurostat-government-spending-gdp-2026-11-28/raw/fiscal.json",
           "registry_commit": "09351da319637ac0c5dc40793d707919949fbaf7",
           "sha256": "79b09a14b89cf193b4d228e7d598a81389e041e3f8b3ff85a3efe56e3e16addb",
+          "status": "active"
+        }
+      ]
+    },
+    "eurostat-government-subsector-accounts-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/eurostat-government-subsector-accounts-2026-12-01/raw/annual_mio_eur.json",
+          "registry_commit": "f45d692fcd3fbc89c2c05c69300a2a3d2e857eac",
+          "sha256": "f3d80839f71143976a7e7d444aa6f2921f29948e7c2b801e23f2954c21eb3ba8",
+          "status": "active"
+        }
+      ]
+    },
+    "eurostat-income-consumption-wealth-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/eurostat-income-consumption-wealth-2026-12-01/raw/icw_sr_10.json",
+          "registry_commit": "9ab77217ba0778ba82bbb1f2b50f490535a1b645",
+          "sha256": "d10c86e514cc2b90ef3012cbc443fdf6a3538b2db7c0890bdef8a4112b4bee26",
           "status": "active"
         }
       ]
@@ -265,8 +548,52 @@
         }
       ]
     },
+    "eurostat-portugal-government-finance-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/eurostat-portugal-government-finance-2026-12-01/raw/edp_pc.json",
+          "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
+          "sha256": "93474c7b042499ed3da17814845ec67739bbdef9ba9bddaa414412fadaf12502",
+          "status": "active"
+        }
+      ]
+    },
+    "eurostat-regional-employment-pt-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/eurostat-regional-employment-pt-2026-12-01/raw/employment_nuts2.json",
+          "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
+          "sha256": "e276499211acb7d0f790d4fd5084bbf3f0ed03f568dffbd3672c835eed1d4fd8",
+          "status": "active"
+        }
+      ]
+    },
+    "eurostat-rrf-government-flows-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/eurostat-rrf-government-flows-2026-12-01/raw/gov_rrf_use.json",
+          "registry_commit": "b41876fb412c475307715e1fffdfb95fbc55441a",
+          "sha256": "c5153d448e3ae41059e6ad015124fcab5be5b77e1fe5d608ff9c22f7a73c3e39",
+          "status": "active"
+        }
+      ]
+    },
     "eurostat-services-energy-time": {
       "consumers": [
+        {
+          "consumer_id": "data-platform-lab",
+          "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+          "path": "datasets/eurostat-services-energy-time/raw/nama_10_a10.json",
+          "registry_commit": "6911646f783bad0475e5942b1e043169e4e5cb02",
+          "sha256": "6a100cf6bbe75ca4d0e88203bc12a35088c740bc48491b037cca0b4f2816a652",
+          "status": "active"
+        },
         {
           "consumer_id": "medium-blog",
           "consumer_repository": "DiogoRibeiro7/Medium-Blog",
@@ -280,11 +607,115 @@
     "eurostat-services-relative-prices": {
       "consumers": [
         {
+          "consumer_id": "data-platform-lab",
+          "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+          "path": "datasets/eurostat-services-relative-prices/raw/nama_10_a64.json",
+          "registry_commit": "61f630990532bd6bcf6793621d6646d50be23d5c",
+          "sha256": "11ee27e6a719fc8a255c7b48ddae42c3301e0632578191e5e7545c0b2602a8c4",
+          "status": "active"
+        },
+        {
           "consumer_id": "medium-blog",
           "consumer_repository": "DiogoRibeiro7/Medium-Blog",
           "path": "datasets/eurostat-services-relative-prices/raw/nama_10_a64.json",
           "registry_commit": "61f630990532bd6bcf6793621d6646d50be23d5c",
           "sha256": "11ee27e6a719fc8a255c7b48ddae42c3301e0632578191e5e7545c0b2602a8c4",
+          "status": "active"
+        }
+      ]
+    },
+    "eurostat-urban-audit-cities-fuas-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/eurostat-urban-audit-cities-fuas-2026-12-01/raw/eu_pop_city.json",
+          "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
+          "sha256": "53d488ccb020160d67fa972c49860fcfa810e6bc0253dde31ad303e7dfdcd089",
+          "status": "active"
+        }
+      ]
+    },
+    "house-techno-origins-and-earnings-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/house-techno-origins-and-earnings-2026-12-01/raw/forbes_top10_djs_2012_2019.csv",
+          "registry_commit": "bccfde59c724b1b75919db0fcb4a8b0555bee2a3",
+          "sha256": "960367e73066f13a776190c07f737c71f9aaf13bfb29e93d47f3365e6780a6e9",
+          "status": "active"
+        }
+      ]
+    },
+    "imhof-wallimann-bid-rigging-tenders-2026-12-02": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/imhof-wallimann-bid-rigging-tenders-2026-12-02/raw/Italiandata.csv",
+          "registry_commit": "2b87573933d62dd0995436cd70ef96eeec25b033",
+          "sha256": "58b1d0f2960c6439c5bbe6e7c1eeb2d246866c52db15af5ea73a580f76b0c038",
+          "status": "active"
+        }
+      ]
+    },
+    "ine-portugal-centre-users-homes-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/ine-portugal-centre-users-homes-2026-12-01/raw/commute_in_share.json",
+          "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
+          "sha256": "66d5eea44439c1fc0518c9bd6bc43bee00bef8a848c8b5421e4050c09bd8dd3f",
+          "status": "active"
+        }
+      ]
+    },
+    "ine-portugal-metro-ridership-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/ine-portugal-metro-ridership-2026-12-01/raw/metro_passengers.json",
+          "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
+          "sha256": "2588e19fb7a0c78cd85e6682ae1b80c7462f005c3e689238bc353bd8b4b6aa3c",
+          "status": "active"
+        }
+      ]
+    },
+    "ine-portugal-municipal-infrastructure-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/ine-portugal-municipal-infrastructure-2026-12-01/raw/pop_est_2011.json",
+          "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
+          "sha256": "eea1b0f5b2e6654d02e882495faf1d38d633c3e8168fd8fe4c2af59c9565307d",
+          "status": "active"
+        }
+      ]
+    },
+    "ine-portugal-municipal-population-2023": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/ine-portugal-municipal-population-2023/raw/population_2023.json",
+          "registry_commit": "76691b864e8eb3caebeace2a93b3de60638c2408",
+          "sha256": "fd066a308c7f4e355365e1274a582d8a95121238bd2cd1b5353d2b8cba819f34",
+          "status": "active"
+        }
+      ]
+    },
+    "oecd-household-distribution-sector-debt-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/oecd-household-distribution-sector-debt-2026-12-01/raw/financial_dashboard.csv",
+          "registry_commit": "9ab77217ba0778ba82bbb1f2b50f490535a1b645",
+          "sha256": "099af6371d39fb6613d7e565f1e0bb6c3688258e71d905bd51256288d5e259c7",
           "status": "active"
         }
       ]
@@ -325,6 +756,18 @@
         }
       ]
     },
+    "portal-base-contracts-extract-2026-11-29": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/portal-base-contracts-extract-2026-11-29/derived/manifest.json",
+          "registry_commit": "76691b864e8eb3caebeace2a93b3de60638c2408",
+          "sha256": "0c6fedafa8cd4616ca73fd70ed69a0957c2808f2f59aa54a306c188eec022898",
+          "status": "active"
+        }
+      ]
+    },
     "shi-2026-ssb-adhd-study-estimates": {
       "consumers": [
         {
@@ -333,6 +776,18 @@
           "path": "datasets/shi-2026-ssb-adhd-study-estimates/raw/effects.csv",
           "registry_commit": "4f111147c1a208434f680a3823ac1633f47f4f59",
           "sha256": "b16cc671cd7ce4aea12dbaa8b6357ba0d2f49862b3e6086d23bbd3a504dabf75",
+          "status": "active"
+        }
+      ]
+    },
+    "sports-franchise-relocation-1950-2025": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/sports-franchise-relocation-1950-2025/raw/relocations.csv",
+          "registry_commit": "e5947191a31146aeb1fb60cc5a0c213baae05b4d",
+          "sha256": "dc041a280e9a3cb3b9b99e4b1809beb31bd791ec14bd7616ea9fec9c256a6277",
           "status": "active"
         }
       ]
@@ -376,6 +831,14 @@
     "world-bank-cwon-2024-gdp-resilience-2026-11-26": {
       "consumers": [
         {
+          "consumer_id": "data-platform-lab",
+          "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+          "path": "datasets/world-bank-cwon-2024-gdp-resilience-2026-11-26/raw/NW.TOW.PC.page-1.json",
+          "registry_commit": "ce3cc0995411c124534408e2086772275ee2c7c8",
+          "sha256": "f27d55c56eb7a9e01b5a7d0292248d1fc4935a93848a8da5375b925e9886b7aa",
+          "status": "active"
+        },
+        {
           "consumer_id": "medium-blog",
           "consumer_repository": "DiogoRibeiro7/Medium-Blog",
           "path": "datasets/world-bank-cwon-2024-gdp-resilience-2026-11-26/raw/NW.TOW.PC.page-1.json",
@@ -388,11 +851,31 @@
     "world-bank-wdi-gdp-resilience-2026-11-26": {
       "consumers": [
         {
+          "consumer_id": "data-platform-lab",
+          "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+          "path": "datasets/world-bank-wdi-gdp-resilience-2026-11-26/raw/NY.GDP.MKTP.KD.page-1.json",
+          "registry_commit": "ce3cc0995411c124534408e2086772275ee2c7c8",
+          "sha256": "78a7321e45521c73b724f5f96afc2e8463cb07aa7ee42c53c4ce6b095b02423d",
+          "status": "active"
+        },
+        {
           "consumer_id": "medium-blog",
           "consumer_repository": "DiogoRibeiro7/Medium-Blog",
           "path": "datasets/world-bank-wdi-gdp-resilience-2026-11-26/raw/NY.GDP.MKTP.KD.page-1.json",
           "registry_commit": "ce3cc0995411c124534408e2086772275ee2c7c8",
           "sha256": "78a7321e45521c73b724f5f96afc2e8463cb07aa7ee42c53c4ce6b095b02423d",
+          "status": "active"
+        }
+      ]
+    },
+    "world-bank-wgi-2026-12-01": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/world-bank-wgi-2026-12-01/raw/wgi_ge_est.json",
+          "registry_commit": "b41876fb412c475307715e1fffdfb95fbc55441a",
+          "sha256": "d319ef9e019480f86909fcb6befa40ffb77046e2c69f43905c08421a360b58ef",
           "status": "active"
         }
       ]

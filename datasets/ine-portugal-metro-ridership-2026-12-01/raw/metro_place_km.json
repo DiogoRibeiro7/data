@@ -1,0 +1,6123 @@
+[ {
+  "IndicadorCod" : "0000900",
+  "IndicadorDsg" : "Lugares-quilómetro oferecidos (N.º) pelas empresas exploradoras de sistema ferroviário ligeiro por Sistema de metropolitano; Mensal - INE, Inquérito ao transporte por metropolitano",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0000900&lingua=PT",
+  "DataExtracao" : "2026-12-01T18:42:46.713Z",
+  "DataUltimoAtualizacao" : "2026-11-30",
+  "UltimoPref" : "Setembro de 2026",
+  "Dados" : {
+    "Janeiro de 2004" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "274 978",
+      "valor" : "274978"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "27 825",
+      "valor" : "27825"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "302 803",
+      "valor" : "302803"
+    } ],
+    "Fevereiro de 2004" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "255 414",
+      "valor" : "255414"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "25 414",
+      "valor" : "25414"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "280 828",
+      "valor" : "280828"
+    } ],
+    "Março de 2004" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "296 027",
+      "valor" : "296027"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "28 443",
+      "valor" : "28443"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "324 470",
+      "valor" : "324470"
+    } ],
+    "Abril de 2004" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "312 873",
+      "valor" : "312873"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "26 920",
+      "valor" : "26920"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "339 793",
+      "valor" : "339793"
+    } ],
+    "Maio de 2004" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "335 198",
+      "valor" : "335198"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "28 285",
+      "valor" : "28285"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "363 483",
+      "valor" : "363483"
+    } ],
+    "Junho de 2004" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "366 323",
+      "valor" : "366323"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "41 514",
+      "valor" : "41514"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "407 837",
+      "valor" : "407837"
+    } ],
+    "Julho de 2004" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "319 511",
+      "valor" : "319511"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "38 930",
+      "valor" : "38930"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "358 441",
+      "valor" : "358441"
+    } ],
+    "Agosto de 2004" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "298 241",
+      "valor" : "298241"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "37 433",
+      "valor" : "37433"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "335 674",
+      "valor" : "335674"
+    } ],
+    "Setembro de 2004" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "318 053",
+      "valor" : "318053"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "39 756",
+      "valor" : "39756"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "357 809",
+      "valor" : "357809"
+    } ],
+    "Outubro de 2004" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "334 439",
+      "valor" : "334439"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "40 591",
+      "valor" : "40591"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "375 030",
+      "valor" : "375030"
+    } ],
+    "Novembro de 2004" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "329 108",
+      "valor" : "329108"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "40 785",
+      "valor" : "40785"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "369 893",
+      "valor" : "369893"
+    } ],
+    "Dezembro de 2004" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "336 079",
+      "valor" : "336079"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "41 901",
+      "valor" : "41901"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "377 980",
+      "valor" : "377980"
+    } ],
+    "Janeiro de 2005" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "339 065",
+      "valor" : "339065"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "40 491",
+      "valor" : "40491"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "379 556",
+      "valor" : "379556"
+    } ],
+    "Fevereiro de 2005" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "303 380",
+      "valor" : "303380"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "37 791",
+      "valor" : "37791"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "341 171",
+      "valor" : "341171"
+    } ],
+    "Março de 2005" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "340 244",
+      "valor" : "340244"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "50 472",
+      "valor" : "50472"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "390 716",
+      "valor" : "390716"
+    } ],
+    "Abril de 2005" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "326 906",
+      "valor" : "326906"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "52 652",
+      "valor" : "52652"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "379 558",
+      "valor" : "379558"
+    } ],
+    "Maio de 2005" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "336 301",
+      "valor" : "336301"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "54 870",
+      "valor" : "54870"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "391 171",
+      "valor" : "391171"
+    } ],
+    "Junho de 2005" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "323 882",
+      "valor" : "323882"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "52 475",
+      "valor" : "52475"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "376 357",
+      "valor" : "376357"
+    } ],
+    "Julho de 2005" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "315 500",
+      "valor" : "315500"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "56 500",
+      "valor" : "56500"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "372 000",
+      "valor" : "372000"
+    } ],
+    "Agosto de 2005" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "315 416",
+      "valor" : "315416"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "54 894",
+      "valor" : "54894"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "370 310",
+      "valor" : "370310"
+    } ],
+    "Setembro de 2005" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "317 825",
+      "valor" : "317825"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "75 559",
+      "valor" : "75559"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "393 384",
+      "valor" : "393384"
+    } ],
+    "Outubro de 2005" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "332 454",
+      "valor" : "332454"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "85 208",
+      "valor" : "85208"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "417 662",
+      "valor" : "417662"
+    } ],
+    "Novembro de 2005" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "325 831",
+      "valor" : "325831"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "84 091",
+      "valor" : "84091"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "409 922",
+      "valor" : "409922"
+    } ],
+    "Dezembro de 2005" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "327 746",
+      "valor" : "327746"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "88 942",
+      "valor" : "88942"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "416 688",
+      "valor" : "416688"
+    } ],
+    "Janeiro de 2006" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "337 134",
+      "valor" : "337134"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "91 904",
+      "valor" : "91904"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "429 038",
+      "valor" : "429038"
+    } ],
+    "Fevereiro de 2006" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "301 081",
+      "valor" : "301081"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "81 135",
+      "valor" : "81135"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "382 216",
+      "valor" : "382216"
+    } ],
+    "Março de 2006" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "337 990",
+      "valor" : "337990"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "108 418",
+      "valor" : "108418"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "446 408",
+      "valor" : "446408"
+    } ],
+    "Abril de 2006" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "318 882",
+      "valor" : "318882"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "116 631",
+      "valor" : "116631"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "435 513",
+      "valor" : "435513"
+    } ],
+    "Maio de 2006" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "337 369",
+      "valor" : "337369"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "130 112",
+      "valor" : "130112"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "467 481",
+      "valor" : "467481"
+    } ],
+    "Junho de 2006" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "320 380",
+      "valor" : "320380"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "131 880",
+      "valor" : "131880"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "452 260",
+      "valor" : "452260"
+    } ],
+    "Julho de 2006" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "314 995",
+      "valor" : "314995"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "120 459",
+      "valor" : "120459"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "435 454",
+      "valor" : "435454"
+    } ],
+    "Agosto de 2006" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "311 426",
+      "valor" : "311426"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "118 489",
+      "valor" : "118489"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "429 915",
+      "valor" : "429915"
+    } ],
+    "Setembro de 2006" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "307 279",
+      "valor" : "307279"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "124 802",
+      "valor" : "124802"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "432 081",
+      "valor" : "432081"
+    } ],
+    "Outubro de 2006" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "333 476",
+      "valor" : "333476"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "133 009",
+      "valor" : "133009"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "466 485",
+      "valor" : "466485"
+    } ],
+    "Novembro de 2006" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "321 192",
+      "valor" : "321192"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "131 610",
+      "valor" : "131610"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "452 802",
+      "valor" : "452802"
+    } ],
+    "Dezembro de 2006" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "323 026",
+      "valor" : "323026"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "128 985",
+      "valor" : "128985"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "452 011",
+      "valor" : "452011"
+    } ],
+    "Janeiro de 2007" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "332 244 *",
+      "valor" : "332244"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "137 441 *",
+      "valor" : "137441"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "469 685 *",
+      "valor" : "469685"
+    } ],
+    "Fevereiro de 2007" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "304 602 *",
+      "valor" : "304602"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "121 570 *",
+      "valor" : "121570"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "426 172 *",
+      "valor" : "426172"
+    } ],
+    "Março de 2007" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "339 226 *",
+      "valor" : "339226"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "137 554 *",
+      "valor" : "137554"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "476 780 *",
+      "valor" : "476780"
+    } ],
+    "Abril de 2007" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "322 794 *",
+      "valor" : "322794"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "129 066 *",
+      "valor" : "129066"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "451 860 *",
+      "valor" : "451860"
+    } ],
+    "Maio de 2007" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "339 921 *",
+      "valor" : "339921"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "141 975 *",
+      "valor" : "141975"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "481 896 *",
+      "valor" : "481896"
+    } ],
+    "Junho de 2007" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "324 077 *",
+      "valor" : "324077"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "132 928 *",
+      "valor" : "132928"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "457 005 *",
+      "valor" : "457005"
+    } ],
+    "Julho de 2007" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "305 998 *",
+      "valor" : "305998"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "127 141 *",
+      "valor" : "127141"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "433 139 *",
+      "valor" : "433139"
+    } ],
+    "Agosto de 2007" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "294 802 *",
+      "valor" : "294802"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "111 203 *",
+      "valor" : "111203"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "406 005 *",
+      "valor" : "406005"
+    } ],
+    "Setembro de 2007" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "298 162 *",
+      "valor" : "298162"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "112 656 *",
+      "valor" : "112656"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "410 818 *",
+      "valor" : "410818"
+    } ],
+    "Outubro de 2007" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "323 246 *",
+      "valor" : "323246"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "120 705 *",
+      "valor" : "120705"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "443 951 *",
+      "valor" : "443951"
+    } ],
+    "Novembro de 2007" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "313 838 *",
+      "valor" : "313838"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "116 700 *",
+      "valor" : "116700"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "430 538 *",
+      "valor" : "430538"
+    } ],
+    "Dezembro de 2007" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "319 103 *",
+      "valor" : "319103"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "117 389 *",
+      "valor" : "117389"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "436 492 *",
+      "valor" : "436492"
+    } ],
+    "Janeiro de 2008" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "347 368 *",
+      "valor" : "347368"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "120 067 *",
+      "valor" : "120067"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "467 435 *",
+      "valor" : "467435"
+    } ],
+    "Fevereiro de 2008" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "316 089 *",
+      "valor" : "316089"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "112 109 *",
+      "valor" : "112109"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "428 198 *",
+      "valor" : "428198"
+    } ],
+    "Março de 2008" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "327 947 *",
+      "valor" : "327947"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "118 009 *",
+      "valor" : "118009"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "445 956 *",
+      "valor" : "445956"
+    } ],
+    "Abril de 2008" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "324 947 *",
+      "valor" : "324947"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "114 006 *",
+      "valor" : "114006"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "438 953 *",
+      "valor" : "438953"
+    } ],
+    "Maio de 2008" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "333 849 *",
+      "valor" : "333849"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "116 237 *",
+      "valor" : "116237"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "450 086 *",
+      "valor" : "450086"
+    } ],
+    "Junho de 2008" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "318 236 *",
+      "valor" : "318236"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "113 427 *",
+      "valor" : "113427"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "431 663 *",
+      "valor" : "431663"
+    } ],
+    "Julho de 2008" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "329 226 *",
+      "valor" : "329226"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "123 087 *",
+      "valor" : "123087"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "452 313 *",
+      "valor" : "452313"
+    } ],
+    "Agosto de 2008" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "318 908 *",
+      "valor" : "318908"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "96 747 *",
+      "valor" : "96747"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "415 655 *",
+      "valor" : "415655"
+    } ],
+    "Setembro de 2008" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "329 540 *",
+      "valor" : "329540"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "123 549 *",
+      "valor" : "123549"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "453 089 *",
+      "valor" : "453089"
+    } ],
+    "Outubro de 2008" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "348 290 *",
+      "valor" : "348290"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "124 162 *",
+      "valor" : "124162"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "472 452 *",
+      "valor" : "472452"
+    } ],
+    "Novembro de 2008" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "332 763 *",
+      "valor" : "332763"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "115 519 *",
+      "valor" : "115519"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "448 282 *",
+      "valor" : "448282"
+    } ],
+    "Dezembro de 2008" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "341 430 *",
+      "valor" : "341430"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "122 865 *",
+      "valor" : "122865"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "464 295 *",
+      "valor" : "464295"
+    } ],
+    "Janeiro de 2009" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "349 707 *",
+      "valor" : "349707"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "113 785 *",
+      "valor" : "113785"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "463 492 *",
+      "valor" : "463492"
+    } ],
+    "Fevereiro de 2009" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "317 310 *",
+      "valor" : "317310"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "106 303 *",
+      "valor" : "106303"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "423 613 *",
+      "valor" : "423613"
+    } ],
+    "Março de 2009" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "354 168 *",
+      "valor" : "354168"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "122 011 *",
+      "valor" : "122011"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "476 179 *",
+      "valor" : "476179"
+    } ],
+    "Abril de 2009" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "343 007 *",
+      "valor" : "343007"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "114 803 *",
+      "valor" : "114803"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "457 810 *",
+      "valor" : "457810"
+    } ],
+    "Maio de 2009" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "350 038 *",
+      "valor" : "350038"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "124 844 *",
+      "valor" : "124844"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "474 882 *",
+      "valor" : "474882"
+    } ],
+    "Junho de 2009" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "335 523 *",
+      "valor" : "335523"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "112 606 *",
+      "valor" : "112606"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "448 129 *",
+      "valor" : "448129"
+    } ],
+    "Julho de 2009" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "336 824 *",
+      "valor" : "336824"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "121 373 *",
+      "valor" : "121373"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "458 197 *",
+      "valor" : "458197"
+    } ],
+    "Agosto de 2009" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "323 749 *",
+      "valor" : "323749"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "114 429 *",
+      "valor" : "114429"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "438 178 *",
+      "valor" : "438178"
+    } ],
+    "Setembro de 2009" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "375 433 *",
+      "valor" : "375433"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "118 177 *",
+      "valor" : "118177"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "493 610 *",
+      "valor" : "493610"
+    } ],
+    "Outubro de 2009" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "401 126 *",
+      "valor" : "401126"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "118 302 *",
+      "valor" : "118302"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "519 428 *",
+      "valor" : "519428"
+    } ],
+    "Novembro de 2009" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "390 271 *",
+      "valor" : "390271"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "115 471 *",
+      "valor" : "115471"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "505 742 *",
+      "valor" : "505742"
+    } ],
+    "Dezembro de 2009" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "394 184 *",
+      "valor" : "394184"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "115 944 *",
+      "valor" : "115944"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "510 128 *",
+      "valor" : "510128"
+    } ],
+    "Janeiro de 2010" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "399 558",
+      "valor" : "399558"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "121 452",
+      "valor" : "121452"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "521 010",
+      "valor" : "521010"
+    } ],
+    "Fevereiro de 2010" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "363 861",
+      "valor" : "363861"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "118 989",
+      "valor" : "118989"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "482 850",
+      "valor" : "482850"
+    } ],
+    "Março de 2010" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "409 107",
+      "valor" : "409107"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "135 594",
+      "valor" : "135594"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "544 701",
+      "valor" : "544701"
+    } ],
+    "Abril de 2010" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "391 542",
+      "valor" : "391542"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "127 749",
+      "valor" : "127749"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "519 291",
+      "valor" : "519291"
+    } ],
+    "Maio de 2010" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "407 669",
+      "valor" : "407669"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "140 323",
+      "valor" : "140323"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "547 992",
+      "valor" : "547992"
+    } ],
+    "Junho de 2010" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "385 618",
+      "valor" : "385618"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "125 591",
+      "valor" : "125591"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "511 209",
+      "valor" : "511209"
+    } ],
+    "Julho de 2010" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "384 119",
+      "valor" : "384119"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "123 046",
+      "valor" : "123046"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "507 165",
+      "valor" : "507165"
+    } ],
+    "Agosto de 2010" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "371 489",
+      "valor" : "371489"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "111 105",
+      "valor" : "111105"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "482 594",
+      "valor" : "482594"
+    } ],
+    "Setembro de 2010" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "379 283",
+      "valor" : "379283"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "117 024",
+      "valor" : "117024"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "496 307",
+      "valor" : "496307"
+    } ],
+    "Outubro de 2010" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "395 825",
+      "valor" : "395825"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "115 231",
+      "valor" : "115231"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "511 056",
+      "valor" : "511056"
+    } ],
+    "Novembro de 2010" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "388 915",
+      "valor" : "388915"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "109 438",
+      "valor" : "109438"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "498 353",
+      "valor" : "498353"
+    } ],
+    "Dezembro de 2010" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "395 557",
+      "valor" : "395557"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "118 870",
+      "valor" : "118870"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "514 427",
+      "valor" : "514427"
+    } ],
+    "Janeiro de 2011" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "299 491",
+      "valor" : "299491"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "127 134",
+      "valor" : "127134"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "426 625",
+      "valor" : "426625"
+    } ],
+    "Fevereiro de 2011" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "265 876",
+      "valor" : "265876"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "118 193",
+      "valor" : "118193"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "384 069",
+      "valor" : "384069"
+    } ],
+    "Março de 2011" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "290 398",
+      "valor" : "290398"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "129 779",
+      "valor" : "129779"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "420 177",
+      "valor" : "420177"
+    } ],
+    "Abril de 2011" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "279 518",
+      "valor" : "279518"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "122 554",
+      "valor" : "122554"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "402 072",
+      "valor" : "402072"
+    } ],
+    "Maio de 2011" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "301 354",
+      "valor" : "301354"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "136 068",
+      "valor" : "136068"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "437 422",
+      "valor" : "437422"
+    } ],
+    "Junho de 2011" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "278 548",
+      "valor" : "278548"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "124 124",
+      "valor" : "124124"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "402 672",
+      "valor" : "402672"
+    } ],
+    "Julho de 2011" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "276 041",
+      "valor" : "276041"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "124 322",
+      "valor" : "124322"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "400 363",
+      "valor" : "400363"
+    } ],
+    "Agosto de 2011" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "269 809",
+      "valor" : "269809"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "119 361",
+      "valor" : "119361"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "389 170",
+      "valor" : "389170"
+    } ],
+    "Setembro de 2011" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "274 863",
+      "valor" : "274863"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "135 161",
+      "valor" : "135161"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "410 024",
+      "valor" : "410024"
+    } ],
+    "Outubro de 2011" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "283 243",
+      "valor" : "283243"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "135 470",
+      "valor" : "135470"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "418 713",
+      "valor" : "418713"
+    } ],
+    "Novembro de 2011" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "264 581",
+      "valor" : "264581"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "130 525",
+      "valor" : "130525"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "395 106",
+      "valor" : "395106"
+    } ],
+    "Dezembro de 2011" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "277 164",
+      "valor" : "277164"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "137 479",
+      "valor" : "137479"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "414 643",
+      "valor" : "414643"
+    } ],
+    "Janeiro de 2012" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "282 956",
+      "valor" : "282956"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "142 555",
+      "valor" : "142555"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "425 511",
+      "valor" : "425511"
+    } ],
+    "Fevereiro de 2012" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "254 052",
+      "valor" : "254052"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "134 296",
+      "valor" : "134296"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "388 348",
+      "valor" : "388348"
+    } ],
+    "Março de 2012" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "234 592",
+      "valor" : "234592"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "132 640",
+      "valor" : "132640"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "367 232",
+      "valor" : "367232"
+    } ],
+    "Abril de 2012" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "216 421",
+      "valor" : "216421"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "131 232",
+      "valor" : "131232"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "347 653",
+      "valor" : "347653"
+    } ],
+    "Maio de 2012" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "218 006",
+      "valor" : "218006"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "151 268",
+      "valor" : "151268"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "369 274",
+      "valor" : "369274"
+    } ],
+    "Junho de 2012" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "211 755",
+      "valor" : "211755"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "126 289",
+      "valor" : "126289"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "338 044",
+      "valor" : "338044"
+    } ],
+    "Julho de 2012" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "218 974",
+      "valor" : "218974"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "134 206",
+      "valor" : "134206"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "353 180",
+      "valor" : "353180"
+    } ],
+    "Agosto de 2012" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "216 413",
+      "valor" : "216413"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "128 709",
+      "valor" : "128709"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "345 122",
+      "valor" : "345122"
+    } ],
+    "Setembro de 2012" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "224 885",
+      "valor" : "224885"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "132 504",
+      "valor" : "132504"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "357 389",
+      "valor" : "357389"
+    } ],
+    "Outubro de 2012" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "235 338",
+      "valor" : "235338"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "140 435",
+      "valor" : "140435"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "375 773",
+      "valor" : "375773"
+    } ],
+    "Novembro de 2012" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "220 329",
+      "valor" : "220329"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "130 014",
+      "valor" : "130014"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "350 343",
+      "valor" : "350343"
+    } ],
+    "Dezembro de 2012" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "215 201",
+      "valor" : "215201"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "129 896",
+      "valor" : "129896"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "345 097",
+      "valor" : "345097"
+    } ],
+    "Janeiro de 2013" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "234 885",
+      "valor" : "234885"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "137 753",
+      "valor" : "137753"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "372 638",
+      "valor" : "372638"
+    } ],
+    "Fevereiro de 2013" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "218 602",
+      "valor" : "218602"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "123 758",
+      "valor" : "123758"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "342 360",
+      "valor" : "342360"
+    } ],
+    "Março de 2013" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "234 592",
+      "valor" : "234592"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "132 640",
+      "valor" : "132640"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "367 232",
+      "valor" : "367232"
+    } ],
+    "Abril de 2013" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "236 176",
+      "valor" : "236176"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "132 406",
+      "valor" : "132406"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "368 582",
+      "valor" : "368582"
+    } ],
+    "Maio de 2013" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "237 522",
+      "valor" : "237522"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "147 539",
+      "valor" : "147539"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "385 061",
+      "valor" : "385061"
+    } ],
+    "Junho de 2013" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "211 755",
+      "valor" : "211755"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "126 289",
+      "valor" : "126289"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "338 044",
+      "valor" : "338044"
+    } ],
+    "Julho de 2013" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "230 801",
+      "valor" : "230801"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "136 508",
+      "valor" : "136508"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "367 309",
+      "valor" : "367309"
+    } ],
+    "Agosto de 2013" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "227 766",
+      "valor" : "227766"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "127 143",
+      "valor" : "127143"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "354 909",
+      "valor" : "354909"
+    } ],
+    "Setembro de 2013" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "224 885",
+      "valor" : "224885"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "132 504",
+      "valor" : "132504"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "357 389",
+      "valor" : "357389"
+    } ],
+    "Outubro de 2013" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "233 388",
+      "valor" : "233388"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "142 478",
+      "valor" : "142478"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "375 866",
+      "valor" : "375866"
+    } ],
+    "Novembro de 2013" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "223 215",
+      "valor" : "223215"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "135 665",
+      "valor" : "135665"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "358 880",
+      "valor" : "358880"
+    } ],
+    "Dezembro de 2013" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "238 227",
+      "valor" : "238227"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "133 868",
+      "valor" : "133868"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "sinal_conv" : "x",
+      "sinal_conv_desc" : "Dado não disponível",
+      "ind_string" : "x"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "372 095",
+      "valor" : "372095"
+    } ],
+    "Janeiro de 2014" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "234 297",
+      "valor" : "234297"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "140 454",
+      "valor" : "140454"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "27 373",
+      "valor" : "27373"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "402 124",
+      "valor" : "402124"
+    } ],
+    "Fevereiro de 2014" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "218 509",
+      "valor" : "218509"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "127 600",
+      "valor" : "127600"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "24 828",
+      "valor" : "24828"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "370 937",
+      "valor" : "370937"
+    } ],
+    "Março de 2014" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "234 398",
+      "valor" : "234398"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "136 885",
+      "valor" : "136885"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 529",
+      "valor" : "25529"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "396 812",
+      "valor" : "396812"
+    } ],
+    "Abril de 2014" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "236 261",
+      "valor" : "236261"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "132 328",
+      "valor" : "132328"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 766",
+      "valor" : "25766"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "394 355",
+      "valor" : "394355"
+    } ],
+    "Maio de 2014" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "263 225",
+      "valor" : "263225"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "145 841",
+      "valor" : "145841"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "27 216",
+      "valor" : "27216"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "436 282",
+      "valor" : "436282"
+    } ],
+    "Junho de 2014" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "233 072",
+      "valor" : "233072"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "124 754",
+      "valor" : "124754"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 527",
+      "valor" : "25527"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "383 353",
+      "valor" : "383353"
+    } ],
+    "Julho de 2014" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "229 135",
+      "valor" : "229135"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "140 899",
+      "valor" : "140899"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 953",
+      "valor" : "25953"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "395 987",
+      "valor" : "395987"
+    } ],
+    "Agosto de 2014" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "216 716",
+      "valor" : "216716"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "130 157",
+      "valor" : "130157"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "23 243",
+      "valor" : "23243"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "370 116",
+      "valor" : "370116"
+    } ],
+    "Setembro de 2014" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "224 836",
+      "valor" : "224836"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "141 532",
+      "valor" : "141532"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 883",
+      "valor" : "25883"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "392 251",
+      "valor" : "392251"
+    } ],
+    "Outubro de 2014" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "245 711",
+      "valor" : "245711"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "150 598",
+      "valor" : "150598"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "27 937",
+      "valor" : "27937"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "424 246",
+      "valor" : "424246"
+    } ],
+    "Novembro de 2014" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "237 088",
+      "valor" : "237088"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "133 510",
+      "valor" : "133510"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 998",
+      "valor" : "25998"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "396 596",
+      "valor" : "396596"
+    } ],
+    "Dezembro de 2014" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "229 025",
+      "valor" : "229025"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "133 400",
+      "valor" : "133400"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 642",
+      "valor" : "26642"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "389 067",
+      "valor" : "389067"
+    } ],
+    "Janeiro de 2015" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "249 580",
+      "valor" : "249580"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "134 613",
+      "valor" : "134613"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "27 072",
+      "valor" : "27072"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "411 265",
+      "valor" : "411265"
+    } ],
+    "Fevereiro de 2015" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "220 122",
+      "valor" : "220122"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "123 813",
+      "valor" : "123813"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "24 843",
+      "valor" : "24843"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "368 778",
+      "valor" : "368778"
+    } ],
+    "Março de 2015" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "243 045",
+      "valor" : "243045"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "138 522",
+      "valor" : "138522"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "30 369",
+      "valor" : "30369"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "411 936",
+      "valor" : "411936"
+    } ],
+    "Abril de 2015" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "237 069",
+      "valor" : "237069"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "132 627",
+      "valor" : "132627"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 032",
+      "valor" : "26032"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "395 728",
+      "valor" : "395728"
+    } ],
+    "Maio de 2015" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "239 403",
+      "valor" : "239403"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "146 414",
+      "valor" : "146414"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 509",
+      "valor" : "26509"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "412 326",
+      "valor" : "412326"
+    } ],
+    "Junho de 2015" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "221 643",
+      "valor" : "221643"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "137 190",
+      "valor" : "137190"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 018",
+      "valor" : "26018"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "384 851",
+      "valor" : "384851"
+    } ],
+    "Julho de 2015" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "236 490",
+      "valor" : "236490"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "140 494",
+      "valor" : "140494"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 335",
+      "valor" : "25335"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "402 319",
+      "valor" : "402319"
+    } ],
+    "Agosto de 2015" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "232 483",
+      "valor" : "232483"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "128 271",
+      "valor" : "128271"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "22 273",
+      "valor" : "22273"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "383 027",
+      "valor" : "383027"
+    } ],
+    "Setembro de 2015" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "239 366",
+      "valor" : "239366"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "140 204",
+      "valor" : "140204"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 974",
+      "valor" : "25974"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "405 544",
+      "valor" : "405544"
+    } ],
+    "Outubro de 2015" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "254 787",
+      "valor" : "254787"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "144 238",
+      "valor" : "144238"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "27 166",
+      "valor" : "27166"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "426 191",
+      "valor" : "426191"
+    } ],
+    "Novembro de 2015" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "237 697",
+      "valor" : "237697"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "132 636",
+      "valor" : "132636"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 384",
+      "valor" : "26384"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "396 717",
+      "valor" : "396717"
+    } ],
+    "Dezembro de 2015" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "253 653",
+      "valor" : "253653"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "131 701",
+      "valor" : "131701"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 466",
+      "valor" : "26466"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "411 820",
+      "valor" : "411820"
+    } ],
+    "Janeiro de 2016" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "250 351",
+      "valor" : "250351"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "131 063",
+      "valor" : "131063"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 496",
+      "valor" : "26496"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "407 910",
+      "valor" : "407910"
+    } ],
+    "Fevereiro de 2016" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "218 596",
+      "valor" : "218596"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "127 337",
+      "valor" : "127337"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 905",
+      "valor" : "25905"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "371 838",
+      "valor" : "371838"
+    } ],
+    "Março de 2016" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "243 779",
+      "valor" : "243779"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "136 776",
+      "valor" : "136776"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "27 561",
+      "valor" : "27561"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "408 116",
+      "valor" : "408116"
+    } ],
+    "Abril de 2016" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "246 014",
+      "valor" : "246014"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "129 266",
+      "valor" : "129266"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 878",
+      "valor" : "25878"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "401 158",
+      "valor" : "401158"
+    } ],
+    "Maio de 2016" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "273 479",
+      "valor" : "273479"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "143 894",
+      "valor" : "143894"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 973",
+      "valor" : "26973"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "444 346",
+      "valor" : "444346"
+    } ],
+    "Junho de 2016" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "251 311",
+      "valor" : "251311"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "130 923",
+      "valor" : "130923"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 681",
+      "valor" : "26681"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "408 915",
+      "valor" : "408915"
+    } ],
+    "Julho de 2016" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "258 731",
+      "valor" : "258731"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "130 259",
+      "valor" : "130259"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 056",
+      "valor" : "25056"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "414 046",
+      "valor" : "414046"
+    } ],
+    "Agosto de 2016" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "248 846",
+      "valor" : "248846"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "130 706",
+      "valor" : "130706"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "23 665",
+      "valor" : "23665"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "403 217",
+      "valor" : "403217"
+    } ],
+    "Setembro de 2016" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "255 355",
+      "valor" : "255355"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "133 735",
+      "valor" : "133735"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 948",
+      "valor" : "25948"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "415 038",
+      "valor" : "415038"
+    } ],
+    "Outubro de 2016" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "258 610",
+      "valor" : "258610"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "134 677",
+      "valor" : "134677"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 712",
+      "valor" : "26712"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "419 999",
+      "valor" : "419999"
+    } ],
+    "Novembro de 2016" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "263 038",
+      "valor" : "263038"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "134 385",
+      "valor" : "134385"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 471",
+      "valor" : "26471"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "423 894",
+      "valor" : "423894"
+    } ],
+    "Dezembro de 2016" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "256 735",
+      "valor" : "256735"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "131 817",
+      "valor" : "131817"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "28 307",
+      "valor" : "28307"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "416 859",
+      "valor" : "416859"
+    } ],
+    "Janeiro de 2017" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "272 449",
+      "valor" : "272449"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "136 277",
+      "valor" : "136277"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "27 210",
+      "valor" : "27210"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "435 936",
+      "valor" : "435936"
+    } ],
+    "Fevereiro de 2017" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "242 123",
+      "valor" : "242123"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "121 970",
+      "valor" : "121970"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "24 950",
+      "valor" : "24950"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "389 043",
+      "valor" : "389043"
+    } ],
+    "Março de 2017" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "270 547",
+      "valor" : "270547"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "135 808",
+      "valor" : "135808"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "27 943",
+      "valor" : "27943"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "434 298",
+      "valor" : "434298"
+    } ],
+    "Abril de 2017" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "254 409",
+      "valor" : "254409"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "122 902",
+      "valor" : "122902"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "24 936",
+      "valor" : "24936"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "402 247",
+      "valor" : "402247"
+    } ],
+    "Maio de 2017" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "266 887",
+      "valor" : "266887"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "138 161",
+      "valor" : "138161"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "27 405",
+      "valor" : "27405"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "432 453",
+      "valor" : "432453"
+    } ],
+    "Junho de 2017" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "244 921",
+      "valor" : "244921"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "131 085",
+      "valor" : "131085"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 227",
+      "valor" : "26227"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "402 233",
+      "valor" : "402233"
+    } ],
+    "Julho de 2017" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "266 452",
+      "valor" : "266452"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "131 800",
+      "valor" : "131800"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 284",
+      "valor" : "25284"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "423 536",
+      "valor" : "423536"
+    } ],
+    "Agosto de 2017" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "282 817",
+      "valor" : "282817"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "128 777",
+      "valor" : "128777"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "23 861",
+      "valor" : "23861"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "435 455",
+      "valor" : "435455"
+    } ],
+    "Setembro de 2017" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "283 424",
+      "valor" : "283424"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "138 157",
+      "valor" : "138157"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 029",
+      "valor" : "26029"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "447 610",
+      "valor" : "447610"
+    } ],
+    "Outubro de 2017" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "283 657",
+      "valor" : "283657"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "138 746",
+      "valor" : "138746"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "27 030",
+      "valor" : "27030"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "449 433",
+      "valor" : "449433"
+    } ],
+    "Novembro de 2017" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "259 035",
+      "valor" : "259035"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "137 395",
+      "valor" : "137395"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 470",
+      "valor" : "26470"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "422 900",
+      "valor" : "422900"
+    } ],
+    "Dezembro de 2017" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "252 674",
+      "valor" : "252674"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "133 208",
+      "valor" : "133208"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 618",
+      "valor" : "25618"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "411 500",
+      "valor" : "411500"
+    } ],
+    "Janeiro de 2018" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "261 223 *",
+      "valor" : "261223"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "142 766",
+      "valor" : "142766"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "27 538",
+      "valor" : "27538"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "431 527 *",
+      "valor" : "431527"
+    } ],
+    "Fevereiro de 2018" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "229 545 *",
+      "valor" : "229545"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "127 192",
+      "valor" : "127192"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "24 958",
+      "valor" : "24958"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "381 695 *",
+      "valor" : "381695"
+    } ],
+    "Março de 2018" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "260 726 *",
+      "valor" : "260726"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "140 096 *",
+      "valor" : "140096"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 947",
+      "valor" : "26947"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "427 769 *",
+      "valor" : "427769"
+    } ],
+    "Abril de 2018" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "257 827 *",
+      "valor" : "257827"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "139 952 *",
+      "valor" : "139952"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 021",
+      "valor" : "26021"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "423 800 *",
+      "valor" : "423800"
+    } ],
+    "Maio de 2018" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "294 407 *",
+      "valor" : "294407"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "153 698 *",
+      "valor" : "153698"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 848",
+      "valor" : "26848"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "474 953 *",
+      "valor" : "474953"
+    } ],
+    "Junho de 2018" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "290 277 *",
+      "valor" : "290277"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "150 450 *",
+      "valor" : "150450"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 639",
+      "valor" : "26639"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "467 366 *",
+      "valor" : "467366"
+    } ],
+    "Julho de 2018" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "285 700 *",
+      "valor" : "285700"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "140 649 *",
+      "valor" : "140649"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 499",
+      "valor" : "25499"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "451 848 *",
+      "valor" : "451848"
+    } ],
+    "Agosto de 2018" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "283 104 *",
+      "valor" : "283104"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "130 178 *",
+      "valor" : "130178"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "23 853",
+      "valor" : "23853"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "437 135 *",
+      "valor" : "437135"
+    } ],
+    "Setembro de 2018" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "284 542 *",
+      "valor" : "284542"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "133 320",
+      "valor" : "133320"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 331",
+      "valor" : "25331"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "443 193 *",
+      "valor" : "443193"
+    } ],
+    "Outubro de 2018" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "292 034 *",
+      "valor" : "292034"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "142 784",
+      "valor" : "142784"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "27 516",
+      "valor" : "27516"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "462 334 *",
+      "valor" : "462334"
+    } ],
+    "Novembro de 2018" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "284 912",
+      "valor" : "284912"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "137 727 *",
+      "valor" : "137727"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 274",
+      "valor" : "26274"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "448 913 *",
+      "valor" : "448913"
+    } ],
+    "Dezembro de 2018" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "297 766",
+      "valor" : "297766"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "131 280 *",
+      "valor" : "131280"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 171",
+      "valor" : "26171"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "sinal_conv" : "*",
+      "sinal_conv_desc" : "Dado rectificado",
+      "ind_string" : "455 217 *",
+      "valor" : "455217"
+    } ],
+    "Janeiro de 2019" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "296 781",
+      "valor" : "296781"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "143 927",
+      "valor" : "143927"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "27 604",
+      "valor" : "27604"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "468 312",
+      "valor" : "468312"
+    } ],
+    "Fevereiro de 2019" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "270 403",
+      "valor" : "270403"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "130 929",
+      "valor" : "130929"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 022",
+      "valor" : "25022"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "426 354",
+      "valor" : "426354"
+    } ],
+    "Março de 2019" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "290 675",
+      "valor" : "290675"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "139 269",
+      "valor" : "139269"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "27 188",
+      "valor" : "27188"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "457 132",
+      "valor" : "457132"
+    } ],
+    "Abril de 2019" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "287 995",
+      "valor" : "287995"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "135 595",
+      "valor" : "135595"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 084",
+      "valor" : "26084"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "449 674",
+      "valor" : "449674"
+    } ],
+    "Maio de 2019" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "306 139",
+      "valor" : "306139"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "152 523",
+      "valor" : "152523"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "27 334",
+      "valor" : "27334"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "485 996",
+      "valor" : "485996"
+    } ],
+    "Junho de 2019" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "282 991",
+      "valor" : "282991"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "146 163",
+      "valor" : "146163"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 360",
+      "valor" : "25360"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "454 514",
+      "valor" : "454514"
+    } ],
+    "Julho de 2019" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "293 854",
+      "valor" : "293854"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "144 145",
+      "valor" : "144145"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 992",
+      "valor" : "25992"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "463 991",
+      "valor" : "463991"
+    } ],
+    "Agosto de 2019" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "283 876",
+      "valor" : "283876"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "135 064",
+      "valor" : "135064"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "23 779",
+      "valor" : "23779"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "442 719",
+      "valor" : "442719"
+    } ],
+    "Setembro de 2019" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "288 439",
+      "valor" : "288439"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "144 549",
+      "valor" : "144549"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 594",
+      "valor" : "25594"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "458 582",
+      "valor" : "458582"
+    } ],
+    "Outubro de 2019" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "309 010",
+      "valor" : "309010"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "153 340",
+      "valor" : "153340"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "27 839",
+      "valor" : "27839"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "490 189",
+      "valor" : "490189"
+    } ],
+    "Novembro de 2019" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "305 732",
+      "valor" : "305732"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "138 882",
+      "valor" : "138882"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 259",
+      "valor" : "26259"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "470 873",
+      "valor" : "470873"
+    } ],
+    "Dezembro de 2019" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "318 163",
+      "valor" : "318163"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "140 969",
+      "valor" : "140969"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 349",
+      "valor" : "26349"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "485 481",
+      "valor" : "485481"
+    } ],
+    "Janeiro de 2020" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "313 015",
+      "valor" : "313015"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "139 522",
+      "valor" : "139522"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "27 194",
+      "valor" : "27194"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "479 731",
+      "valor" : "479731"
+    } ],
+    "Fevereiro de 2020" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "280 446",
+      "valor" : "280446"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "130 725",
+      "valor" : "130725"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 359",
+      "valor" : "25359"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "436 530",
+      "valor" : "436530"
+    } ],
+    "Março de 2020" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "293 340",
+      "valor" : "293340"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "131 066",
+      "valor" : "131066"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "22 102",
+      "valor" : "22102"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "446 508",
+      "valor" : "446508"
+    } ],
+    "Abril de 2020" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "219 561",
+      "valor" : "219561"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "87 974",
+      "valor" : "87974"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "14 520",
+      "valor" : "14520"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "322 055",
+      "valor" : "322055"
+    } ],
+    "Maio de 2020" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "260 318",
+      "valor" : "260318"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "138 493",
+      "valor" : "138493"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 137",
+      "valor" : "26137"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "424 948",
+      "valor" : "424948"
+    } ],
+    "Junho de 2020" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "257 701",
+      "valor" : "257701"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "144 883",
+      "valor" : "144883"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 509",
+      "valor" : "25509"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "428 093",
+      "valor" : "428093"
+    } ],
+    "Julho de 2020" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "293 257",
+      "valor" : "293257"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "155 863",
+      "valor" : "155863"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "24 516",
+      "valor" : "24516"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "473 636",
+      "valor" : "473636"
+    } ],
+    "Agosto de 2020" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "279 363",
+      "valor" : "279363"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "156 082",
+      "valor" : "156082"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "23 098",
+      "valor" : "23098"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "458 543",
+      "valor" : "458543"
+    } ],
+    "Setembro de 2020" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "287 246",
+      "valor" : "287246"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "156 806",
+      "valor" : "156806"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 417",
+      "valor" : "25417"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "469 469",
+      "valor" : "469469"
+    } ],
+    "Outubro de 2020" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "301 968",
+      "valor" : "301968"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "159 927",
+      "valor" : "159927"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 035",
+      "valor" : "26035"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "487 930",
+      "valor" : "487930"
+    } ],
+    "Novembro de 2020" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "292 640",
+      "valor" : "292640"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "153 605",
+      "valor" : "153605"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 156",
+      "valor" : "26156"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "472 401",
+      "valor" : "472401"
+    } ],
+    "Dezembro de 2020" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "296 902",
+      "valor" : "296902"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "148 472",
+      "valor" : "148472"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "24 727",
+      "valor" : "24727"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "470 101",
+      "valor" : "470101"
+    } ],
+    "Janeiro de 2021" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "270 053",
+      "valor" : "270053"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "146 437",
+      "valor" : "146437"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 335",
+      "valor" : "26335"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "442 825",
+      "valor" : "442825"
+    } ],
+    "Fevereiro de 2021" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "211 100",
+      "valor" : "211100"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "110 219",
+      "valor" : "110219"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "24 834",
+      "valor" : "24834"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "346 153",
+      "valor" : "346153"
+    } ],
+    "Março de 2021" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "237 158",
+      "valor" : "237158"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "124 838",
+      "valor" : "124838"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "28 182",
+      "valor" : "28182"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "390 178",
+      "valor" : "390178"
+    } ],
+    "Abril de 2021" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "249 470",
+      "valor" : "249470"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "136 532",
+      "valor" : "136532"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 661",
+      "valor" : "26661"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "412 663",
+      "valor" : "412663"
+    } ],
+    "Maio de 2021" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "259 503",
+      "valor" : "259503"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "147 325",
+      "valor" : "147325"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 869",
+      "valor" : "26869"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "433 697",
+      "valor" : "433697"
+    } ],
+    "Junho de 2021" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "243 298",
+      "valor" : "243298"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "139 132",
+      "valor" : "139132"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 891",
+      "valor" : "25891"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "408 321",
+      "valor" : "408321"
+    } ],
+    "Julho de 2021" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "258 491",
+      "valor" : "258491"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "137 307",
+      "valor" : "137307"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 138",
+      "valor" : "25138"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "420 936",
+      "valor" : "420936"
+    } ],
+    "Agosto de 2021" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "262 822",
+      "valor" : "262822"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "146 887",
+      "valor" : "146887"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "23 735",
+      "valor" : "23735"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "433 444",
+      "valor" : "433444"
+    } ],
+    "Setembro de 2021" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "268 047",
+      "valor" : "268047"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "148 382",
+      "valor" : "148382"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 170",
+      "valor" : "26170"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "442 599",
+      "valor" : "442599"
+    } ],
+    "Outubro de 2021" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "274 428",
+      "valor" : "274428"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "151 748",
+      "valor" : "151748"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 570",
+      "valor" : "26570"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "452 746",
+      "valor" : "452746"
+    } ],
+    "Novembro de 2021" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "283 820",
+      "valor" : "283820"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "149 900",
+      "valor" : "149900"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 331",
+      "valor" : "26331"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "460 051",
+      "valor" : "460051"
+    } ],
+    "Dezembro de 2021" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "302 688",
+      "valor" : "302688"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "137 463",
+      "valor" : "137463"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 770",
+      "valor" : "26770"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "466 921",
+      "valor" : "466921"
+    } ],
+    "Janeiro de 2022" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "302 764",
+      "valor" : "302764"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "153 350",
+      "valor" : "153350"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 725",
+      "valor" : "26725"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "482 839",
+      "valor" : "482839"
+    } ],
+    "Fevereiro de 2022" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "279 818",
+      "valor" : "279818"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "143 071",
+      "valor" : "143071"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "24 995",
+      "valor" : "24995"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "447 884",
+      "valor" : "447884"
+    } ],
+    "Março de 2022" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "305 572",
+      "valor" : "305572"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "158 332",
+      "valor" : "158332"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "28 096",
+      "valor" : "28096"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "492 000",
+      "valor" : "492000"
+    } ],
+    "Abril de 2022" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "290 845",
+      "valor" : "290845"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "150 330",
+      "valor" : "150330"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 465",
+      "valor" : "25465"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "466 640",
+      "valor" : "466640"
+    } ],
+    "Maio de 2022" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "295 254",
+      "valor" : "295254"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "165 679",
+      "valor" : "165679"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "27 770",
+      "valor" : "27770"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "488 703",
+      "valor" : "488703"
+    } ],
+    "Junho de 2022" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "284 311",
+      "valor" : "284311"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "159 594",
+      "valor" : "159594"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 984",
+      "valor" : "25984"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "469 889",
+      "valor" : "469889"
+    } ],
+    "Julho de 2022" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "291 702",
+      "valor" : "291702"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "156 931",
+      "valor" : "156931"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "22 891",
+      "valor" : "22891"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "471 524",
+      "valor" : "471524"
+    } ],
+    "Agosto de 2022" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "292 504",
+      "valor" : "292504"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "152 169",
+      "valor" : "152169"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "23 845",
+      "valor" : "23845"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "468 518",
+      "valor" : "468518"
+    } ],
+    "Setembro de 2022" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "302 602",
+      "valor" : "302602"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "154 076",
+      "valor" : "154076"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 756",
+      "valor" : "25756"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "482 434",
+      "valor" : "482434"
+    } ],
+    "Outubro de 2022" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "302 865",
+      "valor" : "302865"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "154 124",
+      "valor" : "154124"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "24 770",
+      "valor" : "24770"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "481 759",
+      "valor" : "481759"
+    } ],
+    "Novembro de 2022" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "307 302",
+      "valor" : "307302"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "149 563",
+      "valor" : "149563"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "23 826",
+      "valor" : "23826"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "480 691",
+      "valor" : "480691"
+    } ],
+    "Dezembro de 2022" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "324 036",
+      "valor" : "324036"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "148 222",
+      "valor" : "148222"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "24 695",
+      "valor" : "24695"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "496 953",
+      "valor" : "496953"
+    } ],
+    "Janeiro de 2023" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "319 536",
+      "valor" : "319536"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "154 463",
+      "valor" : "154463"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 967",
+      "valor" : "26967"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "500 966",
+      "valor" : "500966"
+    } ],
+    "Fevereiro de 2023" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "291 872",
+      "valor" : "291872"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "137 534",
+      "valor" : "137534"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "24 893",
+      "valor" : "24893"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "454 299",
+      "valor" : "454299"
+    } ],
+    "Março de 2023" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "328 633",
+      "valor" : "328633"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "157 123",
+      "valor" : "157123"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "28 033",
+      "valor" : "28033"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "513 789",
+      "valor" : "513789"
+    } ],
+    "Abril de 2023" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "292 692",
+      "valor" : "292692"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "149 156",
+      "valor" : "149156"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "24 961",
+      "valor" : "24961"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "466 809",
+      "valor" : "466809"
+    } ],
+    "Maio de 2023" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "270 543",
+      "valor" : "270543"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "173 377",
+      "valor" : "173377"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 543",
+      "valor" : "25543"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "469 463",
+      "valor" : "469463"
+    } ],
+    "Junho de 2023" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "286 257",
+      "valor" : "286257"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "161 431",
+      "valor" : "161431"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 825",
+      "valor" : "25825"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "473 513",
+      "valor" : "473513"
+    } ],
+    "Julho de 2023" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "317 411",
+      "valor" : "317411"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "163 362",
+      "valor" : "163362"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 274",
+      "valor" : "25274"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "506 047",
+      "valor" : "506047"
+    } ],
+    "Agosto de 2023" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "334 478",
+      "valor" : "334478"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "159 669",
+      "valor" : "159669"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 623",
+      "valor" : "25623"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "519 770",
+      "valor" : "519770"
+    } ],
+    "Setembro de 2023" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "310 284",
+      "valor" : "310284"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "161 566",
+      "valor" : "161566"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 818",
+      "valor" : "25818"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "497 668",
+      "valor" : "497668"
+    } ],
+    "Outubro de 2023" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "324 128",
+      "valor" : "324128"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "164 481",
+      "valor" : "164481"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 858",
+      "valor" : "26858"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "515 467",
+      "valor" : "515467"
+    } ],
+    "Novembro de 2023" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "315 169",
+      "valor" : "315169"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "159 117",
+      "valor" : "159117"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 497",
+      "valor" : "26497"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "500 783",
+      "valor" : "500783"
+    } ],
+    "Dezembro de 2023" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "316 783",
+      "valor" : "316783"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "162 385",
+      "valor" : "162385"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 696",
+      "valor" : "25696"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "504 864",
+      "valor" : "504864"
+    } ],
+    "Janeiro de 2024" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "316 552",
+      "valor" : "316552"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "168 728",
+      "valor" : "168728"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "27 465",
+      "valor" : "27465"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "512 745",
+      "valor" : "512745"
+    } ],
+    "Fevereiro de 2024" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "298 306",
+      "valor" : "298306"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "158 075",
+      "valor" : "158075"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "22 520",
+      "valor" : "22520"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "478 901",
+      "valor" : "478901"
+    } ],
+    "Março de 2024" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "318 151",
+      "valor" : "318151"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "165 074",
+      "valor" : "165074"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 788",
+      "valor" : "26788"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "510 013",
+      "valor" : "510013"
+    } ],
+    "Abril de 2024" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "317 738",
+      "valor" : "317738"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "165 896",
+      "valor" : "165896"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 380",
+      "valor" : "26380"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "510 014",
+      "valor" : "510014"
+    } ],
+    "Maio de 2024" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "325 727",
+      "valor" : "325727"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "177 607",
+      "valor" : "177607"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "27 055",
+      "valor" : "27055"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "530 389",
+      "valor" : "530389"
+    } ],
+    "Junho de 2024" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "307 312",
+      "valor" : "307312"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "165 808",
+      "valor" : "165808"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 638",
+      "valor" : "25638"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "498 758",
+      "valor" : "498758"
+    } ],
+    "Julho de 2024" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "310 375",
+      "valor" : "310375"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "188 647",
+      "valor" : "188647"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 767",
+      "valor" : "25767"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "524 789",
+      "valor" : "524789"
+    } ],
+    "Agosto de 2024" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "298 538",
+      "valor" : "298538"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "181 841",
+      "valor" : "181841"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "23 960",
+      "valor" : "23960"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "504 339",
+      "valor" : "504339"
+    } ],
+    "Setembro de 2024" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "311 812",
+      "valor" : "311812"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "182 358",
+      "valor" : "182358"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 584",
+      "valor" : "25584"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "519 754",
+      "valor" : "519754"
+    } ],
+    "Outubro de 2024" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "333 075",
+      "valor" : "333075"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "193 495",
+      "valor" : "193495"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "27 427",
+      "valor" : "27427"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "553 997",
+      "valor" : "553997"
+    } ],
+    "Novembro de 2024" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "310 073",
+      "valor" : "310073"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "181 100",
+      "valor" : "181100"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 759",
+      "valor" : "25759"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "516 932",
+      "valor" : "516932"
+    } ],
+    "Dezembro de 2024" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "319 867",
+      "valor" : "319867"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "175 518",
+      "valor" : "175518"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 025",
+      "valor" : "26025"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "521 410",
+      "valor" : "521410"
+    } ],
+    "Janeiro de 2025" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "334 039",
+      "valor" : "334039"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "185 687",
+      "valor" : "185687"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "27 388",
+      "valor" : "27388"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "547 114",
+      "valor" : "547114"
+    } ],
+    "Fevereiro de 2025" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "302 776",
+      "valor" : "302776"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "171 546",
+      "valor" : "171546"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "24 910",
+      "valor" : "24910"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "499 232",
+      "valor" : "499232"
+    } ],
+    "Março de 2025" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "327 057",
+      "valor" : "327057"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "183 561",
+      "valor" : "183561"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 920",
+      "valor" : "26920"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "537 538",
+      "valor" : "537538"
+    } ],
+    "Abril de 2025" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "311 070",
+      "valor" : "311070"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "175 202",
+      "valor" : "175202"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 181",
+      "valor" : "25181"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "511 453",
+      "valor" : "511453"
+    } ],
+    "Maio de 2025" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "329 004",
+      "valor" : "329004"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "196 265",
+      "valor" : "196265"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "27 200",
+      "valor" : "27200"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "552 469",
+      "valor" : "552469"
+    } ],
+    "Junho de 2025" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "308 287",
+      "valor" : "308287"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "181 504",
+      "valor" : "181504"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 451",
+      "valor" : "25451"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "515 242",
+      "valor" : "515242"
+    } ],
+    "Julho de 2025" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "321 351",
+      "valor" : "321351"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "189 876",
+      "valor" : "189876"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 946",
+      "valor" : "25946"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "537 173",
+      "valor" : "537173"
+    } ],
+    "Agosto de 2025" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "315 528",
+      "valor" : "315528"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "180 270",
+      "valor" : "180270"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "23 572",
+      "valor" : "23572"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "519 370",
+      "valor" : "519370"
+    } ],
+    "Setembro de 2025" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "305 517",
+      "valor" : "305517"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "186 293",
+      "valor" : "186293"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 923",
+      "valor" : "25923"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "517 733",
+      "valor" : "517733"
+    } ],
+    "Outubro de 2025" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "328 244",
+      "valor" : "328244"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "195 274",
+      "valor" : "195274"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "28 132",
+      "valor" : "28132"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "551 650",
+      "valor" : "551650"
+    } ],
+    "Novembro de 2025" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "316 376",
+      "valor" : "316376"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "179 403",
+      "valor" : "179403"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 967",
+      "valor" : "25967"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "521 746",
+      "valor" : "521746"
+    } ],
+    "Dezembro de 2025" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "310 589",
+      "valor" : "310589"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "180 032",
+      "valor" : "180032"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "24 918",
+      "valor" : "24918"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "515 539",
+      "valor" : "515539"
+    } ],
+    "Janeiro de 2026" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "325 785",
+      "valor" : "325785"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "178 189",
+      "valor" : "178189"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "27 057",
+      "valor" : "27057"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "531 031",
+      "valor" : "531031"
+    } ],
+    "Fevereiro de 2026" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "295 561",
+      "valor" : "295561"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "155 085",
+      "valor" : "155085"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "24 970",
+      "valor" : "24970"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "475 616",
+      "valor" : "475616"
+    } ],
+    "Março de 2026" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "326 148",
+      "valor" : "326148"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "173 619",
+      "valor" : "173619"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "27 434",
+      "valor" : "27434"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "527 201",
+      "valor" : "527201"
+    } ],
+    "Abril de 2026" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "304 262",
+      "valor" : "304262"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "181 355",
+      "valor" : "181355"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 316",
+      "valor" : "26316"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "511 933",
+      "valor" : "511933"
+    } ],
+    "Maio de 2026" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "321 591",
+      "valor" : "321591"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "196 080",
+      "valor" : "196080"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "26 745",
+      "valor" : "26745"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "544 416",
+      "valor" : "544416"
+    } ],
+    "Junho de 2026" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "306 648",
+      "valor" : "306648"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "183 226",
+      "valor" : "183226"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 436",
+      "valor" : "25436"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "515 310",
+      "valor" : "515310"
+    } ],
+    "Julho de 2026" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "327 748",
+      "valor" : "327748"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "187 729",
+      "valor" : "187729"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "25 799",
+      "valor" : "25799"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "541 276",
+      "valor" : "541276"
+    } ],
+    "Agosto de 2026" : [ {
+      "geocod" : "1",
+      "geodsg" : "Lisboa",
+      "ind_string" : "320 422",
+      "valor" : "320422"
+    }, {
+      "geocod" : "2",
+      "geodsg" : "Porto",
+      "ind_string" : "183 081",
+      "valor" : "183081"
+    }, {
+      "geocod" : "3",
+      "geodsg" : "Metro Sul do Tejo",
+      "ind_string" : "23 396",
+      "valor" : "23396"
+    }, {
+      "geocod" : "T",
+      "geodsg" : "Total",
+      "ind_string" : "526 899",
+      "valor" : "526899"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

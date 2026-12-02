@@ -1,5 +1,7 @@
 # Eurostat employed persons by NUTS 2 region, Portugal
 
+**Since 1 December 2026 the consumers read the stored snapshot [`datasets/eurostat-regional-employment-pt-2026-12-01`](../../datasets/eurostat-regional-employment-pt-2026-12-01/), not the live API.** This record keeps the history of the live-API pins.
+
 Eurostat's regional labour-market statistics give the number of employed persons by NUTS 2 region from the Labour Force Survey. This record pins one response, for Portugal and the two NUTS 2 regions of the Lisbon metro area, used by one consumer to set jobs against metro ridership.
 
 ## Consumer contract
