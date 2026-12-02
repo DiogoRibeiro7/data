@@ -770,6 +770,22 @@
       "title": "Ryan, Held and Yang: published GlobalOpinionQA model-country similarities (eight checkpoints)"
     },
     {
+      "age_days": 2,
+      "blocker_category": "exact-snapshot-identity",
+      "blocker_summary": "The SEC files are public and immutable, but the run has no frozen input snapshot: the S&P 500 ticker list is current membership only, and the full-universe results exist only as outputs of one workflow run (GitHub Actions run 46267531806).",
+      "evidence_count": 4,
+      "id": "sec-edgar-8k-form4-buyback-events",
+      "last_reviewed": "2026-11-29",
+      "layer": "external",
+      "next_action": "Freeze the ticker list with historical index membership, and publish the events table of one pinned run as a canonical dataset if the project needs replay without re-fetching.",
+      "path": "external/sec-edgar-8k-form4-buyback-events/metadata.yaml",
+      "redistribution": "allowed",
+      "review_status": "actionable",
+      "structured_evidence": true,
+      "terminal": false,
+      "title": "SEC EDGAR 8-K filings (buyback authorizations) and Form 4 open-market insider sales, S&P 500 constituents, 2010-2026"
+    },
+    {
       "age_days": 31,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "SEF annual reports are publicly available through official/archival copies, but an explicit licence authorizing republication of the PDF files or machine-readable annex transcriptions is not established.",
@@ -784,6 +800,22 @@
       "structured_evidence": true,
       "terminal": true,
       "title": "SEF RIFA original foreign-resident nationality and sex tables (2017–2022)"
+    },
+    {
+      "age_days": 3,
+      "blocker_category": "redistribution-rights",
+      "blocker_summary": "The figures were transcribed from web pages whose reuse terms have not been checked (S&P DJI press releases, EPI data page). They are small aggregates, but there is no upstream file, revision identifier or checksum to pin.",
+      "evidence_count": 3,
+      "id": "sp500-buybacks-ceo-pay-aggregates",
+      "last_reviewed": "2026-11-28",
+      "layer": "external",
+      "next_action": "Check S&P DJI and EPI reuse terms; if clear, replace the transcription by the S&P DJI buyback spreadsheet and the EPI downloadable series with a dated retrieval and hash. A firm-level follow-up (ExecuComp, Form 4) would need a licensed source and stays outside this registry.",
+      "path": "external/sp500-buybacks-ceo-pay-aggregates/metadata.yaml",
+      "redistribution": "unresolved",
+      "review_status": "actionable",
+      "structured_evidence": true,
+      "terminal": false,
+      "title": "S&P 500 annual buybacks (S&P Dow Jones Indices), EPI CEO-to-worker pay ratios and S&P 500 annual price returns, transcribed from web pages"
     },
     {
       "age_days": 3,
@@ -884,20 +916,20 @@
   ],
   "schema_version": 1,
   "summary": {
-    "actionable_count": 22,
+    "actionable_count": 24,
     "by_blocker_category": {
       "authoritative-source-identity": 2,
       "dataset-vs-repository-licence-scope": 4,
-      "exact-snapshot-identity": 3,
+      "exact-snapshot-identity": 4,
       "historical-export-route": 1,
-      "redistribution-rights": 40,
+      "redistribution-rights": 41,
       "unstructured": 5
     },
-    "external_count": 53,
+    "external_count": 55,
     "legacy_count": 2,
-    "structured_count": 50,
+    "structured_count": 52,
     "terminal_count": 28,
-    "total_debt": 55,
+    "total_debt": 57,
     "unstructured_count": 5
   }
 }

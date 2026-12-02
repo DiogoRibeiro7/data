@@ -812,6 +812,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "nltk-gutenberg-selections",
+      "metadata_path": "external/nltk-gutenberg-selections/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "oecd-analytical-house-price-indicators",
       "metadata_path": "external/oecd-analytical-house-price-indicators/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -974,6 +980,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "sec-edgar-8k-form4-buyback-events",
+      "metadata_path": "external/sec-edgar-8k-form4-buyback-events/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "sef-rifa-foreign-residents-2017-2022",
       "metadata_path": "external/sef-rifa-foreign-residents-2017-2022/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -994,6 +1006,12 @@
       "byte_archive_eligibility": "metadata-only",
       "id": "sp-corelogic-case-shiller-datahub",
       "metadata_path": "external/sp-corelogic-case-shiller-datahub/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "sp500-buybacks-ceo-pay-aggregates",
+      "metadata_path": "external/sp500-buybacks-ceo-pay-aggregates/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -1107,8 +1125,8 @@
     "canonical_byte_archive_eligible_count": 47,
     "canonical_dataset_count": 47,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 104,
-    "external_source_count": 104,
+    "external_metadata_only_count": 107,
+    "external_source_count": 107,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

@@ -12,14 +12,14 @@ It makes no live network requests.
 
 ## External sources
 
-- External source records: **104**
-- Redistribution resolved / unresolved: **52 / 52**
+- External source records: **107**
+- Redistribution resolved / unresolved: **54 / 53**
 - Sources pinned to an immutable Git commit: **16**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **35**
-- Source usage references: **95**
+- Referenced consumer repositories: **38**
+- Source usage references: **98**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -29,6 +29,7 @@ External source usage annotations:
 - `empirical-analysis-r`
 - `medium-blog/airline-operations-optimization`
 - `medium-blog/curvature-prior`
+- `medium-blog/decoding-loops`
 - `medium-blog/estado-novo-legacy`
 - `medium-blog/europe-industrial-regions`
 - `medium-blog/growth-finite-world`
@@ -45,6 +46,8 @@ External source usage annotations:
 - `medium-blog/rent-or-buy-us`
 - `medium-blog/social-contract-break-dates`
 - `medium-blog/spending-line-multipliers`
+- `medium-blog/stock-buybacks-ceo-wealth`
+- `medium-blog/stock-buybacks-insider-sales`
 - `medium-blog/suffrage-public-health`
 - `medium-blog/sugar-rush-evidence-audit`
 - `medium-blog/uk-innovation-ownership`
@@ -146,8 +149,8 @@ Adoption exemptions:
 
 ## Provenance and licensing debt
 
-- Total debt items: **55**
-- External actionable / terminal: **22 / 26**
+- Total debt items: **57**
+- External actionable / terminal: **24 / 26**
 - Legacy actionable / terminal: **0 / 2**
 - Oldest review date: **2026-10-05**
 - Oldest deterministic debt age (days): **57**
@@ -156,9 +159,9 @@ Debt by blocker category:
 
 - `authoritative-source-identity`: **2**
 - `dataset-vs-repository-licence-scope`: **4**
-- `exact-snapshot-identity`: **3**
+- `exact-snapshot-identity`: **4**
 - `historical-export-route`: **1**
-- `redistribution-rights`: **40**
+- `redistribution-rights`: **41**
 
 ## Generated catalog freshness
 
