@@ -1,0 +1,19 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: eurostat-portugal-births-age-groups-2026-12-02
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: d34e2bc4d780503731bdd1ea5302ad1e48fa5da0
+path: datasets/eurostat-portugal-births-age-groups-2026-12-02/raw/demo_pjangroup_pt.json
+sha256: 91736b997663a543ba305ddb40f2ff34a7109c426ecb973aa0e219641353ebc3
+consumer_commit: 4ae6f21322a02bf9edcc8495b606458660e6c141
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/4ae6f21322a02bf9edcc8495b606458660e6c141/data_sources/eurostat-portugal-births-age-groups-2026-12-02.json
+notes: >
+  Folder portugal-rave-decade reads both raw files of the dataset, not only the one named here: population
+  on 1 January by five-year age group (demo_pjangroup) and live births (demo_gind), Portugal, 1960-2025.
+  The analysis prints the 2022 break in series with every comparison that crosses it. fetch.py checks the
+  size and SHA-256 of every file before the analysis runs, and the workflow reruns the analysis and compares
+  it with the committed output.txt. Consumer commit on branch portugal-rave-decade of Medium-Blog (not yet
+  merged).
