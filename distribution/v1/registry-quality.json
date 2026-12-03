@@ -211,8 +211,8 @@
     },
     "source_count": 109,
     "source_usage": {
-      "consumer_count": 38,
-      "consumer_references": 98,
+      "consumer_count": 39,
+      "consumer_references": 99,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -235,6 +235,7 @@
         "medium-blog/pca-monitoring-pumps",
         "medium-blog/portugal-realtime-output-gap",
         "medium-blog/post-cutoff-forecasting",
+        "medium-blog/psd-name-outlived-party",
         "medium-blog/ranking-extremes",
         "medium-blog/rent-or-buy-us",
         "medium-blog/social-contract-break-dates",

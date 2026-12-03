@@ -16,7 +16,8 @@
     "note": "Official seven-wave release. The source page specifies a citation; dataset-specific permission to mirror the CSV was not established. The DOI identifies the accompanying paper."
   },
   "consumers": [
-    "medium-blog/llm-spending-centre"
+    "medium-blog/llm-spending-centre",
+    "medium-blog/psd-name-outlived-party"
   ],
   "resolution": {
     "review_status": "actionable",
