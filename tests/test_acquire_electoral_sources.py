@@ -21,7 +21,7 @@ def metadata() -> dict:
     """Synthetic Dataverse envelope with actual fixture checksums."""
     files = []
     for index, (name, data) in enumerate(
-        (("parlgov.sqlite", SQLITE), ("codebook.pdf", PDF)), start=10
+        (("parlgov-experimental.db", SQLITE), ("codebook.pdf", PDF)), start=10
     ):
         files.append({
             "restricted": False,
@@ -47,6 +47,46 @@ class ElectoralAcquisitionTests(unittest.TestCase):
         plan = self.plan()
         self.assertEqual(acq.validate_plan(plan).profile, "parlgov-2024-v1")
         self.assertTrue(all(f["url"].endswith("?format=original") for f in plan["files"]))
+
+    def test_select_full_database_from_multi_file_release(self) -> None:
+        payload = metadata()
+        files = payload["data"]["files"]
+        stable = copy.deepcopy(files[0])
+        stable["dataFile"].update(id=20, filename="parlgov-stable.db")
+        # An alternative representation is not the selected database and
+        # must not trigger the selected-file access checks.
+        stable["restricted"] = True
+        files.insert(0, stable)
+        alternate = copy.deepcopy(files[-1])
+        alternate["dataFile"].update(id=21, filename="parlgov-codebook.pdf")
+        files.append(alternate)
+        plan = acq.parlgov_plan(payload, "Multiple publisher representations")
+        selected = {f["role"]: f for f in plan["files"]}
+        self.assertEqual(selected["database"]["filename"], "parlgov-experimental.db")
+        self.assertEqual(selected["database"]["url"],
+                         f"{acq.DATAVERSE}/api/access/datafile/10?format=original")
+        self.assertEqual(selected["codebook"]["filename"], "codebook.pdf")
+
+    def test_reject_missing_or_duplicate_full_database(self) -> None:
+        payload = metadata()
+        payload["data"]["files"][0]["dataFile"]["filename"] = "parlgov-stable.db"
+        with self.assertRaisesRegex(ValueError, "exactly one parlgov-experimental"):
+            acq.parlgov_plan(payload, "Missing full database")
+        payload = metadata()
+        payload["data"]["files"].append(copy.deepcopy(payload["data"]["files"][0]))
+        with self.assertRaisesRegex(ValueError, "exactly one parlgov-experimental"):
+            acq.parlgov_plan(payload, "Duplicate full database")
+
+    def test_codebook_selection_and_ambiguity(self) -> None:
+        payload = metadata()
+        payload["data"]["files"][1]["dataFile"]["filename"] = "parlgov-codebook.pdf"
+        selected = acq.parlgov_plan(payload, "Single alternate codebook")
+        self.assertEqual(selected["files"][0]["filename"], "parlgov-codebook.pdf")
+        alternate = copy.deepcopy(payload["data"]["files"][1])
+        alternate["dataFile"].update(id=22, filename="second-codebook.pdf")
+        payload["data"]["files"].append(alternate)
+        with self.assertRaisesRegex(ValueError, "one identifiable release codebook"):
+            acq.parlgov_plan(payload, "Ambiguous codebooks")
 
     def test_reject_wrong_version_license_and_restriction(self) -> None:
         for field, value in (("versionMinorNumber", 1),
@@ -86,7 +126,7 @@ class ElectoralAcquisitionTests(unittest.TestCase):
             root = Path(work)
             source = root / "inputs"
             source.mkdir()
-            (source / "parlgov.sqlite").write_bytes(SQLITE)
+            (source / "parlgov-experimental.db").write_bytes(SQLITE)
             (source / "codebook.pdf").write_bytes(PDF)
             output = root / "captured"
             with patch.object(acq, "open_public", side_effect=AssertionError("network used")):
@@ -105,7 +145,7 @@ class ElectoralAcquisitionTests(unittest.TestCase):
     def test_checksum_failure_never_promotes_partial_directory(self) -> None:
         with tempfile.TemporaryDirectory() as work:
             root = Path(work)
-            (root / "parlgov.sqlite").write_bytes(SQLITE)
+            (root / "parlgov-experimental.db").write_bytes(SQLITE)
             (root / "codebook.pdf").write_bytes(PDF[:-1] + b"!")
             output = root / "captured"
             with self.assertRaisesRegex(ValueError, "checksum"):
