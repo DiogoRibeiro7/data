@@ -14,7 +14,7 @@ path: datasets/bls-cpi-rent-us-metros/raw/CUUR0000SEHA.csv
 sha256: "62795a0ad3241321ea98ce53732950e2ba35551ff044699749f2ef088f6376ba"
 
 consumer_commit: "3d1d2d48c9d519929ef7db0349e499de32326e8f"
-evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/tree/rent-or-buy-us/rent-or-buy-us
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/tree/3d1d2d48c9d519929ef7db0349e499de32326e8f/rent-or-buy-us
 
 notes: >
   Folder rent-or-buy-us reads all eighteen raw files of the dataset, not only

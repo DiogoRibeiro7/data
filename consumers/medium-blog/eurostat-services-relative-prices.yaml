@@ -14,7 +14,7 @@ path: datasets/eurostat-services-relative-prices/raw/nama_10_a64.json
 sha256: "11ee27e6a719fc8a255c7b48ddae42c3301e0632578191e5e7545c0b2602a8c4"
 
 consumer_commit: "74df3f78b0cc1fab2a514bfffc20bef1a4b3a1b9"
-evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/tree/services-relative-prices/services-relative-prices
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/tree/74df3f78b0cc1fab2a514bfffc20bef1a4b3a1b9/services-relative-prices
 
 notes: >
   Folder services-relative-prices reads all five raw files of the dataset, not

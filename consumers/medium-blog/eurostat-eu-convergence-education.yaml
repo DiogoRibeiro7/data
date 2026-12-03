@@ -14,7 +14,7 @@ path: datasets/eurostat-eu-convergence-education/raw/nama_10_pc.json
 sha256: "15b5e3f72789bbd76fa4c17f890aae40d80cd11c0a2f6acce7265d52a7b1e4ff"
 
 consumer_commit: "4bdd3152128b44c01a28e2662a04022c3ac76fe3"
-evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/tree/estado-novo-legacy/estado-novo-legacy
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/tree/4bdd3152128b44c01a28e2662a04022c3ac76fe3/estado-novo-legacy
 
 notes: >
   Folder estado-novo-legacy reads all four raw files of the dataset, not only
