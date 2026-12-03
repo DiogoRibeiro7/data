@@ -14,7 +14,7 @@ path: datasets/census-acs-housing-costs-msa/raw/acsdt1y2023-b25077.dat
 sha256: "c39987ce683bc4ac8d5831ac9fb67cbcdfaa9bbb81193bc3af4582ad97353723"
 
 consumer_commit: "3d1d2d48c9d519929ef7db0349e499de32326e8f"
-evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/tree/rent-or-buy-us/rent-or-buy-us
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/tree/3d1d2d48c9d519929ef7db0349e499de32326e8f/rent-or-buy-us
 
 notes: >
   Folder rent-or-buy-us reads all twelve raw files of the dataset, not only the
