@@ -67,8 +67,13 @@ python scripts/acquire_electoral_sources.py stage \
 ```
 
 Discovery retrieves the precise Dataverse 1.0 file inventory, checks DOI,
-released version, explicit CC0 and unrestricted file status, and refuses
-ambiguous SQLite/codebook candidates. It records the original metadata
+released version, explicit CC0 and unrestricted file status. It selects
+`parlgov-experimental.db`, identified by the [publisher as the complete
+public database](https://parlgov.org/2024/10/01/retiring-from-parlgov/), rather
+than selecting every SQLite representation. The release codebook is selected
+by its conventional `codebook.pdf` name or a unique identifiable PDF;
+missing or ambiguous required files fail with the logged release inventory.
+It records the original metadata
 locally and pins publisher size/checksum. The staging command preserves
 original file bytes, checks their size, format and publisher checksum,
 and records actual SHA-256 in a receipt. Keep the receipt SHA-256 from the
@@ -80,9 +85,10 @@ python scripts/acquire_electoral_sources.py verify \
   --receipt-sha256 <trusted-receipt-sha256>
 ```
 
-The optional manual **Electoral source acquisition — ParlGov** workflow
-performs the same live steps and uploads the reviewed plan and receipt
-only. No source bytes or original Dataverse metadata are uploaded or
+The **Electoral source acquisition — ParlGov** workflow can run manually
+and also runs on pull requests touching its acquisition script, tests or
+workflow definition. It performs the same live steps and uploads the
+reviewed plan and receipt only. No source bytes or original Dataverse metadata are uploaded or
 committed. A checksum receipt is not a canonical approval or a validated
 relational schema. If discovery fails, inspect the upstream version and
 file metadata; never switch to a floating latest release to bypass it.
