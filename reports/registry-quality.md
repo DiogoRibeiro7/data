@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **48**
-- Canonical files: **333**
-- Files with verified SHA-256: **333**
-- Canonical datasets with complete licence metadata: **48**
+- Canonical datasets: **50**
+- Canonical files: **338**
+- Files with verified SHA-256: **338**
+- Canonical datasets with complete licence metadata: **50**
 
 ## External sources
 
@@ -63,11 +63,11 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **4**
-- Active canonical relationships: **51**
+- Active canonical relationships: **53**
 - Deprecated relationships: **0**
-- Pinned contracts: **51 / 51**
+- Pinned contracts: **53 / 53**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **47**
+- Canonical datasets with >=1 active consumer: **49**
 - Canonical datasets with zero active consumers: **1**
 - Canonical dataset adoption coverage: **98%**
 - Lifecycle migration coverage: **100%** (0 / 0)
@@ -84,9 +84,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **48**
-- Added since baseline: **46**
-- Added with active consumers: **45**
+- Current canonical datasets: **50**
+- Added since baseline: **48**
+- Added with active consumers: **47**
 - Added with exemptions: **1**
 - Uncovered canonical datasets: **0**
 
@@ -111,6 +111,7 @@ Datasets added since baseline:
 - `eurostat-government-subsector-accounts-2026-12-01`
 - `eurostat-income-consumption-wealth-2026-12-01`
 - `eurostat-material-use`
+- `eurostat-portugal-births-age-groups-2026-12-02`
 - `eurostat-portugal-government-finance-2026-12-01`
 - `eurostat-regional-employment-pt-2026-12-01`
 - `eurostat-rrf-government-flows-2026-12-01`
@@ -131,6 +132,7 @@ Datasets added since baseline:
 - `oecd-union-density-life-expectancy-2026-12-02`
 - `ons-gross-median-weekly-pay`
 - `portal-base-contracts-extract-2026-11-29`
+- `portugal-electronic-music-1990s-2026-12-02`
 - `shi-2026-ssb-adhd-study-estimates`
 - `sports-franchise-relocation-1950-2025`
 - `structural-break-ar1-benchmark-2026`

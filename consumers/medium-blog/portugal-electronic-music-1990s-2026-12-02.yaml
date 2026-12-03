@@ -1,0 +1,18 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: portugal-electronic-music-1990s-2026-12-02
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: d34e2bc4d780503731bdd1ea5302ad1e48fa5da0
+path: datasets/portugal-electronic-music-1990s-2026-12-02/raw/timeline.csv
+sha256: f809939ea963a247d3716cd39bdba4678ab8d1a5b8eb1498a49751bb5023865f
+consumer_commit: 4ae6f21322a02bf9edcc8495b606458660e6c141
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/4ae6f21322a02bf9edcc8495b606458660e6c141/data_sources/portugal-electronic-music-1990s-2026-12-02.json
+notes: >
+  Folder portugal-rave-decade reads all three raw files of the dataset, not only the one named here: the
+  dated timeline, the reported figures with their basis and the Kaos Records catalogue milestones.
+  fetch.py checks the size and SHA-256 of every file before the analysis runs, and the workflow reruns the
+  analysis and compares it with the committed output.txt. Consumer commit on branch portugal-rave-decade
+  of Medium-Blog (not yet merged).

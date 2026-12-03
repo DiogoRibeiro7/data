@@ -427,6 +427,27 @@
       "path": "datasets/eurostat-material-use"
     },
     {
+      "id": "eurostat-portugal-births-age-groups-2026-12-02",
+      "title": "Eurostat: live births and population by five-year age group, Portugal, 1960-2025",
+      "description": "Two Eurostat API responses, kept byte for byte: live births in Portugal by year (demo_gind, indicator LBIRTH) and the population on 1 January by five-year age group from 15 to 64 and in total (demo_pjangroup), both sexes, 1960-2025. Snapshotted because Eurostat's API serves only the current vintage of each dataset.\n",
+      "domain": [
+        "demography",
+        "population",
+        "portugal"
+      ],
+      "snapshot": "Eurostat dissemination API, JSON-stat 2.0, two queries retrieved 2026-12-02 around 19:15 UTC; both files record the upstream update timestamp 2026-11-26T11:00:00+0100",
+      "source": {
+        "publisher": "Eurostat (European Commission)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-portugal-births-age-groups-2026-12-02"
+    },
+    {
       "id": "eurostat-portugal-government-finance-2026-12-01",
       "title": "Eurostat Portugal general government debt, deficit, interest, GDP and bond yields (snapshot 2026-12-01)",
       "description": "Exact API responses behind the external reference eurostat-portugal-government-finance, as downloaded on 2026-12-01 by the Medium-Blog folder(s) that use them, stored so that consumers read immutable bytes instead of the live API. 4 JSON files.",
@@ -882,6 +903,29 @@
         "redistribution": "allowed"
       },
       "path": "datasets/portal-base-contracts-extract-2026-11-29"
+    },
+    {
+      "id": "portugal-electronic-music-1990s-2026-12-02",
+      "title": "Portuguese electronic dance music, 1982-2026: a dated timeline, reported figures and Kaos Records catalogue milestones",
+      "description": "Three small tables compiled by hand from public sources for an essay on Portugal's rave decade, Kaos Records and the phrase \"underground house music from a paradise called Portugal\". A dated timeline of clubs, raves, records, press and the 2016-2026 revival, a long table of reported figures with their basis, and seven Kaos Records catalogue milestones. Every row carries the URL of the source used.",
+      "domain": [
+        "music",
+        "culture",
+        "nightlife",
+        "portugal",
+        "cultural-history"
+      ],
+      "snapshot": "Author compilation from sources retrieved on 2 December 2026",
+      "source": {
+        "publisher": "Diogo Ribeiro (compilation of public sources listed per row)",
+        "url": "https://github.com/DiogoRibeiro7/data/tree/main/datasets/portugal-electronic-music-1990s-2026-12-02"
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/portugal-electronic-music-1990s-2026-12-02"
     },
     {
       "id": "shi-2026-ssb-adhd-study-estimates",

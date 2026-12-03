@@ -1,0 +1,51 @@
+schema_version: 1
+id: portugal-electronic-music-1990s-2026-12-02
+title: 'Portuguese electronic dance music, 1982-2026: a dated timeline, reported figures and Kaos Records catalogue milestones'
+description: Three small tables compiled by hand from public sources for an essay on Portugal's rave decade, Kaos Records
+  and the phrase "underground house music from a paradise called Portugal". A dated timeline of clubs, raves, records,
+  press and the 2016-2026 revival, a long table of reported figures with their basis, and seven Kaos Records catalogue
+  milestones. Every row carries the URL of the source used.
+domain:
+- music
+- culture
+- nightlife
+- portugal
+- cultural-history
+source:
+  publisher: Diogo Ribeiro (compilation of public sources listed per row)
+  url: https://github.com/DiogoRibeiro7/data/tree/main/datasets/portugal-electronic-music-1990s-2026-12-02
+  retrieved_at: '2026-12-02'
+  snapshot: Author compilation from sources retrieved on 2 December 2026
+license:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistribution: allowed
+citation:
+  text: 'Ribeiro, D. (2026). Portuguese electronic dance music, 1982-2026: a dated timeline, reported figures and Kaos
+    Records catalogue milestones. DiogoRibeiro7/data, dataset portugal-electronic-music-1990s-2026-12-02. CC BY 4.0.'
+files:
+- path: raw/timeline.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: f809939ea963a247d3716cd39bdba4678ab8d1a5b8eb1498a49751bb5023865f
+  row_count: 28
+  column_count: 8
+  notes: 'Dated events of Portuguese electronic dance music, 1982-2026: clubs, raves, records, press, festivals, a chart entry, and the revival (Paraíso label, compilations and film). One source URL per row. A documented list, not a census of clubs or raves.'
+- path: raw/reported_figures.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 75a8dd081b30b3135f931d424808659915ff0b0c83613c3a7e200395c09e951a
+  row_count: 14
+  column_count: 8
+  notes: 'Long format, one reported figure per row: sales claimed in an artist biography, sound and light power of the 1994 Santa Maria da Feira rave as quoted from the press of the time, order-of-magnitude rave attendance, Boom Festival attendance in 1997 and 2014, the UK week sales of Touch Me, figures about the Paraíso film, and the value stated by an organiser of 1990s revival parties. The basis column says who reported each figure. None is audited.'
+- path: raw/kaos_catalogue_milestones.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: d2afc1d99b4ea5cbb76e567d12e5092b018dfc80704e32efcbe69aef6825e083
+  row_count: 7
+  column_count: 7
+  notes: 'Seven Kaos Records releases with their catalogue numbers and years, as listed by MusicBrainz and Deezer. Two numbering schemes appear (year-coded numbers such as K 93102 and KCD9815, and a sequence K11, K50, K51, K60CD). Catalogue numbers mark positions in a sequence, not counts of releases.'
+lineage: []
