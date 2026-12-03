@@ -1,0 +1,18 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: new-york-dance-clubs-1977-2018-2026-12-03
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 83ac6af93292f7520abaeb4c4d637ae31295fad3
+path: datasets/new-york-dance-clubs-1977-2018-2026-12-03/raw/venues.csv
+sha256: 8f78b9926ca4fa80d38e3cc992cb177dd5c93dc849e89e7f0573b4d089f66dfb
+consumer_commit: 7f653495425d05ade075a01edd9d78d46c2523dc
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/7f653495425d05ade075a01edd9d78d46c2523dc/data_sources/new-york-dance-clubs-1977-2018-2026-12-03.json
+notes: >
+  Folder new-york-dance-clubs reads all three raw files of the dataset, not only the one named here: the
+  venues and parties with their coded closing causes, the dated events and the reported figures. fetch.py
+  checks the size and SHA-256 of every file before the analysis runs, and the workflow reruns the analysis
+  and compares it with the committed output.txt. Consumer commit on branch new-york-dance-clubs of
+  Medium-Blog (not yet merged).
