@@ -213,7 +213,7 @@ def open_public(url: str) -> Any:
 
 
 def parlgov_plan(metadata: object, review_note: str) -> dict[str, Any]:
-    """Create a plan from version 1.0 metadata; refuse ambiguous file selection."""
+    """Select the documented full database and release codebook from version 1.0."""
     envelope = require_object(metadata, "Dataverse response")
     if envelope.get("status") != "OK":
         raise ValueError("Dataverse returned an unsuccessful status")
@@ -235,22 +235,54 @@ def parlgov_plan(metadata: object, review_note: str) -> dict[str, Any]:
     rows = version.get("files")
     if not isinstance(rows, list):
         raise ValueError("Dataverse version has no file inventory")
-    candidates: list[dict[str, Any]] = []
+    # The publisher identifies the experimental database as the complete
+    # public source. A release can contain both stable and experimental
+    # SQLite files; selecting every file by extension is ambiguous.
+    inventory: list[tuple[dict[str, Any], dict[str, Any]]] = []
     for row in rows:
         record = require_object(row, "version file")
         data = require_object(record.get("dataFile"), "dataFile")
-        name = data.get("filename")
-        if not isinstance(name, str):
+        if not isinstance(data.get("filename"), str):
             raise ValueError("Missing Dataverse filename")
-        suffix = Path(name).suffix.lower()
-        if suffix in {".sqlite", ".sqlite3", ".db"}:
-            role, kind = "database", "sqlite"
-        elif suffix == ".pdf" and "codebook" in name.lower():
-            role, kind = "codebook", "pdf"
-        else:
-            continue
+        inventory.append((record, data))
+
+    # Log the entire public filename/ID inventory, even if selection fails.
+    # JSON escaping prevents embedded newlines from becoming log commands.
+    print("Dataverse release file inventory: " + json.dumps(
+        [{"filename": data["filename"], "id": data.get("id"),
+          "size": data.get("filesize"), "restricted": record.get("restricted")}
+         for record, data in inventory],
+        ensure_ascii=True, sort_keys=True,
+    ))
+    databases = [(record, data) for record, data in inventory
+                 if data["filename"] == "parlgov-experimental.db"]
+    if len(databases) != 1:
+        raise ValueError(
+            "Expected exactly one parlgov-experimental.db in release 1.0; "
+            f"found {len(databases)}. Inspect the logged inventory."
+        )
+    codebooks = [(record, data) for record, data in inventory
+                 if Path(data["filename"]).suffix.lower() == ".pdf"
+                 and "codebook" in data["filename"].lower()]
+    # The historical Dataverse filename is codebook.pdf. If the release
+    # contains it, select it; otherwise accept one uniquely identified PDF.
+    preferred_codebooks = [(record, data) for record, data in codebooks
+                           if data["filename"] == "codebook.pdf"]
+    selected_codebooks = preferred_codebooks or codebooks
+    if len(selected_codebooks) != 1:
+        raise ValueError(
+            "Expected one identifiable release codebook PDF; "
+            f"found {len(selected_codebooks)}. Inspect the logged inventory."
+        )
+
+    candidates: list[dict[str, Any]] = []
+    for role, kind, (record, data) in (
+        ("database", "sqlite", databases[0]),
+        ("codebook", "pdf", selected_codebooks[0]),
+    ):
+        name = data["filename"]
         if record.get("restricted") is not False:
-            raise ValueError("Selected Dataverse file is restricted or status unknown")
+            raise ValueError(f"Selected Dataverse file is restricted or status unknown: {name}")
         file_id = data.get("id")
         if type(file_id) is not int or file_id <= 0:
             raise ValueError("Invalid Dataverse file ID")

@@ -1557,7 +1557,8 @@
       "storage": "authoritative-upstream",
       "consumers": [
         "medium-blog/growth-finite-world",
-        "medium-blog/long-horizon-stock-risk"
+        "medium-blog/long-horizon-stock-risk",
+        "medium-blog/us-germany-gdp-gap"
       ],
       "path": "external/shiller-sp-composite-monthly"
     },

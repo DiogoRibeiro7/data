@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 50,
-    "dataset_count": 50,
-    "file_count": 338,
-    "verified_checksum_files": 338
+    "complete_license_datasets": 51,
+    "dataset_count": 51,
+    "file_count": 340,
+    "verified_checksum_files": 340
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -43,6 +43,7 @@
       "ine-portugal-metro-ridership-2026-12-01",
       "ine-portugal-municipal-infrastructure-2026-12-01",
       "ine-portugal-municipal-population-2023",
+      "oecd-household-balance-sheets-usa-deu-2026-12-04",
       "oecd-household-distribution-sector-debt-2026-12-01",
       "oecd-share-prices-bond-yields-cpi",
       "oecd-trade-union-density-eu12-2026-12-02",
@@ -60,7 +61,7 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 50,
+    "current_dataset_count": 51,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -96,6 +97,7 @@
       "ine-portugal-municipal-infrastructure-2026-12-01",
       "ine-portugal-municipal-population-2023",
       "ine-portugal-new-lease-rents",
+      "oecd-household-balance-sheets-usa-deu-2026-12-04",
       "oecd-household-distribution-sector-debt-2026-12-01",
       "oecd-share-prices-bond-yields-cpi",
       "oecd-trade-union-density-eu12-2026-12-02",
@@ -136,9 +138,9 @@
       "displacement-risk-lab-dynamodb",
       "medium-blog"
     ],
-    "active_relationship_count": 53,
-    "canonical_dataset_adoption_coverage": 0.98,
-    "canonical_datasets_with_consumers": 49,
+    "active_relationship_count": 54,
+    "canonical_dataset_adoption_coverage": 0.9803921568627451,
+    "canonical_datasets_with_consumers": 50,
     "canonical_datasets_without_consumers": 1,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
@@ -174,6 +176,7 @@
       "ine-portugal-metro-ridership-2026-12-01",
       "ine-portugal-municipal-infrastructure-2026-12-01",
       "ine-portugal-municipal-population-2023",
+      "oecd-household-balance-sheets-usa-deu-2026-12-04",
       "oecd-household-distribution-sector-debt-2026-12-01",
       "oecd-share-prices-bond-yields-cpi",
       "oecd-trade-union-density-eu12-2026-12-02",
@@ -205,7 +208,7 @@
     "migration_planned_count": 0,
     "migration_required_count": 0,
     "migration_retained_count": 0,
-    "pinned_contract_count": 53,
+    "pinned_contract_count": 54,
     "pinned_contract_coverage": 1.0,
     "uncovered_datasets_without_consumers": []
   },
@@ -217,8 +220,8 @@
     },
     "source_count": 109,
     "source_usage": {
-      "consumer_count": 38,
-      "consumer_references": 98,
+      "consumer_count": 39,
+      "consumer_references": 99,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -250,6 +253,7 @@
         "medium-blog/suffrage-public-health",
         "medium-blog/sugar-rush-evidence-audit",
         "medium-blog/uk-innovation-ownership",
+        "medium-blog/us-germany-gdp-gap",
         "medium-statistical-dynamics",
         "perishable-inventory-decision-lab",
         "porto-metro-demand-analysis",

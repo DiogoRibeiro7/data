@@ -1,0 +1,23 @@
+{
+  "files": [
+    {
+      "areas": [
+        "DEU",
+        "USA"
+      ],
+      "bytes": 1416586,
+      "dataflow": "OECD.SDD.NAD,DSD_FIN_DASH@DF_FIN_DASH",
+      "first_period": "1995",
+      "last_period": "2025",
+      "measures": 55,
+      "path": "financial_dashboard_usa_deu.csv",
+      "retrieved_utc": "2026-12-04T08:05:32.209330+00:00",
+      "rows": 3308,
+      "sha256": "6f0018133b56308a871ef664151c5f5a270cca318b919618e32901b897b8f661",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_FIN_DASH@DF_FIN_DASH,/A.USA+DEU..?format=csvfilewithlabels"
+    }
+  ],
+  "reuse_policy": "https://www.oecd.org/en/about/terms-conditions.html",
+  "source": "OECD",
+  "status": "candidate-not-canonical"
+}

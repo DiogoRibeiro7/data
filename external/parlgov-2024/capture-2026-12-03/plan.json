@@ -1,0 +1,30 @@
+{
+  "dataverse_metadata_sha256": "ec592ae1e82c8f562894f1aece14c3d5ecb56c5a068de229cdaef5924d6c8989",
+  "files": [
+    {
+      "filename": "codebook.pdf",
+      "format": "pdf",
+      "publisher_checksum": "f32ad48bb75b44bfbda6035013ec9bc3",
+      "publisher_checksum_type": "MD5",
+      "publisher_size": 248194,
+      "role": "codebook",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/10437091?format=original"
+    },
+    {
+      "filename": "parlgov-experimental.db",
+      "format": "sqlite",
+      "publisher_checksum": "78232eb9af0904a14887ec9c0db5d45e",
+      "publisher_checksum_type": "MD5",
+      "publisher_size": 7307264,
+      "role": "database",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/10437084?format=original"
+    }
+  ],
+  "local_research_access_reviewed": true,
+  "profile": "parlgov-2024-v1",
+  "registry_commit": "db57753126df738ab60347a8c6791aec9084c387",
+  "release": "1.0",
+  "review_note": "CC0 public source research capture; no canonical promotion",
+  "schema_version": 1,
+  "storage": "local-only"
+}

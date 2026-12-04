@@ -312,6 +312,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "oecd-household-balance-sheets-usa-deu-2026-12-04",
+          "path": "datasets/oecd-household-balance-sheets-usa-deu-2026-12-04/raw/financial_dashboard_usa_deu.csv",
+          "registry_commit": "d68dc8eb604aff70e1b153fef0da6ad72a7b160c",
+          "sha256": "6f0018133b56308a871ef664151c5f5a270cca318b919618e32901b897b8f661",
+          "status": "active"
+        },
+        {
           "dataset_id": "oecd-household-distribution-sector-debt-2026-12-01",
           "path": "datasets/oecd-household-distribution-sector-debt-2026-12-01/raw/financial_dashboard.csv",
           "registry_commit": "9ab77217ba0778ba82bbb1f2b50f490535a1b645",
@@ -839,6 +846,18 @@
           "path": "datasets/nypd-murders-1939-2017-2026-12-03/raw/nypd_murders_1939_2017.csv",
           "registry_commit": "83ac6af93292f7520abaeb4c4d637ae31295fad3",
           "sha256": "0a7dd7a4435f521a4df866d621f362d28f700f1aa93065faf75c27697200007d",
+          "status": "active"
+        }
+      ]
+    },
+    "oecd-household-balance-sheets-usa-deu-2026-12-04": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/oecd-household-balance-sheets-usa-deu-2026-12-04/raw/financial_dashboard_usa_deu.csv",
+          "registry_commit": "d68dc8eb604aff70e1b153fef0da6ad72a7b160c",
+          "sha256": "6f0018133b56308a871ef664151c5f5a270cca318b919618e32901b897b8f661",
           "status": "active"
         }
       ]

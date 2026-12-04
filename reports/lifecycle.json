@@ -323,6 +323,14 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "oecd-household-balance-sheets-usa-deu-2026-12-04",
+      "preferred_dataset_id": "oecd-household-balance-sheets-usa-deu-2026-12-04",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "oecd-household-distribution-sector-debt-2026-12-01",
       "preferred_dataset_id": "oecd-household-distribution-sector-debt-2026-12-01",
       "rationale": null,
@@ -941,6 +949,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "oecd-household-balance-sheets-usa-deu-2026-12-04",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "oecd-household-balance-sheets-usa-deu-2026-12-04",
+      "replacement_chain": [
+        "oecd-household-balance-sheets-usa-deu-2026-12-04"
+      ],
+      "status": "active",
+      "title": "OECD financial dashboard, every measure, United States and Germany: household balance sheets and the composition of household financial assets"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "oecd-household-distribution-sector-debt-2026-12-01",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -1180,10 +1203,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 53,
-    "active_count": 50,
-    "canonical_dataset_count": 50,
-    "current_consumer_relationship_count": 53,
+    "active_consumer_relationship_count": 54,
+    "active_count": 51,
+    "canonical_dataset_count": 51,
+    "current_consumer_relationship_count": 54,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,

@@ -67,8 +67,13 @@ python scripts/acquire_electoral_sources.py stage \
 ```
 
 Discovery retrieves the precise Dataverse 1.0 file inventory, checks DOI,
-released version, explicit CC0 and unrestricted file status, and refuses
-ambiguous SQLite/codebook candidates. It records the original metadata
+released version, explicit CC0 and unrestricted file status. It selects
+`parlgov-experimental.db`, identified by the [publisher as the complete
+public database](https://parlgov.org/2024/10/01/retiring-from-parlgov/), rather
+than selecting every SQLite representation. The release codebook is selected
+by its conventional `codebook.pdf` name or a unique identifiable PDF;
+missing or ambiguous required files fail with the logged release inventory.
+It records the original metadata
 locally and pins publisher size/checksum. The staging command preserves
 original file bytes, checks their size, format and publisher checksum,
 and records actual SHA-256 in a receipt. Keep the receipt SHA-256 from the
@@ -80,9 +85,10 @@ python scripts/acquire_electoral_sources.py verify \
   --receipt-sha256 <trusted-receipt-sha256>
 ```
 
-The optional manual **Electoral source acquisition — ParlGov** workflow
-performs the same live steps and uploads the reviewed plan and receipt
-only. No source bytes or original Dataverse metadata are uploaded or
+The **Electoral source acquisition — ParlGov** workflow can run manually
+and also runs on pull requests touching its acquisition script, tests or
+workflow definition. It performs the same live steps and uploads the
+reviewed plan and receipt only. No source bytes or original Dataverse metadata are uploaded or
 committed. A checksum receipt is not a canonical approval or a validated
 relational schema. If discovery fails, inspect the upstream version and
 file metadata; never switch to a floating latest release to bypass it.
@@ -91,3 +97,49 @@ The REPDEM election codebook identifies ParlGov as an input source.
 Accordingly, overlap checks may find coding discrepancies but are not
 independent verification of electoral facts. Use original national
 electoral authorities for genuinely independent spot checks.
+
+## Verified capture and pinned candidate (3 December 2026)
+
+[Acquisition run 47099945285](https://github.com/DiogoRibeiro7/data/actions/runs/47099945285)
+completed successfully, including nine offline tests and original-format
+downloads. The original [plan](capture-2026-12-03/plan.json) and
+[receipt](capture-2026-12-03/receipt.json) are preserved byte for byte from
+the workflow artifact. The receipt digest was also reported in the run log.
+
+| File | Dataverse file ID | Bytes | SHA-256 |
+| --- | ---: | ---: | --- |
+| parlgov-experimental.db | 10437084 | 7307264 | `e7ed3de0d22f31085b09edb1b08de3e74b25b1e0b473706630c6ff4066a2877f` |
+| codebook.pdf | 10437091 | 248194 | `a445af6a4e9e8b396c1dc777c070ae491c44963f2cae6f42903f9545dc29199d` |
+
+Both upstream MD5 values were checked during capture. The first run
+discarded the raw bytes after publishing its metadata-only artifact.
+Therefore the next recovery obtains **only these pinned bytes**, reusing
+a local cache where available rather than acquiring a new release.
+
+```bash
+python scripts/capture_pinned_parlgov.py \
+  --output "$HOME/electoral-staging/parlgov-reviewed"
+# Or add --source-dir /path/to/previously-captured/raw to avoid a new download.
+```
+
+The [recovery workflow](../../.github/workflows/capture-pinned-parlgov.yml)
+runs automatically for relevant PRs and supports manual dispatch. It
+compares recovered SHA-256 and sizes with the original receipt, checks
+SQLite integrity and inspects the actual schema and the three core views
+(view_party, view_election, view_cabinet). It retains original raw bytes,
+both receipts, the plan and schema-audit.json as a review candidate artifact.
+The database and codebook were unrestricted files in the release with
+verified CC0 metadata; no REPDEM bytes are captured or uploaded.
+
+Review the observed column definitions, election type codes, cabinet
+membership/formation grain, missingness and date ranges before constructing
+a source-specific normalization adapter. Duplicate groups in a candidate
+key are diagnostic; they are not silently dropped or taken as proof of
+invalid data. SQLite integrity does not establish historical completeness,
+correctness, or compatible political/economic definitions.
+
+No canonical dataset is registered yet. Following review of the candidate
+and approval of the [dataset proposal](https://github.com/DiogoRibeiro7/data/issues/335),
+promote the exact files under the registry's immutable snapshot and
+adoption rules. Any subsequent consumer must pin the accepted commit and
+hashes. The new schema audit is not a real electoral panel or model result.

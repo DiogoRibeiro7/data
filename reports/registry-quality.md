@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **50**
-- Canonical files: **338**
-- Files with verified SHA-256: **338**
-- Canonical datasets with complete licence metadata: **50**
+- Canonical datasets: **51**
+- Canonical files: **340**
+- Files with verified SHA-256: **340**
+- Canonical datasets with complete licence metadata: **51**
 
 ## External sources
 
@@ -18,8 +18,8 @@ It makes no live network requests.
 
 External source usage annotations:
 
-- Referenced consumer repositories: **38**
-- Source usage references: **98**
+- Referenced consumer repositories: **39**
+- Source usage references: **99**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -51,6 +51,7 @@ External source usage annotations:
 - `medium-blog/suffrage-public-health`
 - `medium-blog/sugar-rush-evidence-audit`
 - `medium-blog/uk-innovation-ownership`
+- `medium-blog/us-germany-gdp-gap`
 - `medium-statistical-dynamics`
 - `perishable-inventory-decision-lab`
 - `porto-metro-demand-analysis`
@@ -63,11 +64,11 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **4**
-- Active canonical relationships: **53**
+- Active canonical relationships: **54**
 - Deprecated relationships: **0**
-- Pinned contracts: **53 / 53**
+- Pinned contracts: **54 / 54**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **49**
+- Canonical datasets with >=1 active consumer: **50**
 - Canonical datasets with zero active consumers: **1**
 - Canonical dataset adoption coverage: **98%**
 - Lifecycle migration coverage: **100%** (0 / 0)
@@ -84,9 +85,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **50**
-- Added since baseline: **48**
-- Added with active consumers: **47**
+- Current canonical datasets: **51**
+- Added since baseline: **49**
+- Added with active consumers: **48**
 - Added with exemptions: **1**
 - Uncovered canonical datasets: **0**
 
@@ -126,6 +127,7 @@ Datasets added since baseline:
 - `ine-portugal-municipal-infrastructure-2026-12-01`
 - `ine-portugal-municipal-population-2023`
 - `ine-portugal-new-lease-rents`
+- `oecd-household-balance-sheets-usa-deu-2026-12-04`
 - `oecd-household-distribution-sector-debt-2026-12-01`
 - `oecd-share-prices-bond-yields-cpi`
 - `oecd-trade-union-density-eu12-2026-12-02`
