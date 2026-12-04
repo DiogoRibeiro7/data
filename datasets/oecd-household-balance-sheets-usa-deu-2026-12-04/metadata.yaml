@@ -1,0 +1,46 @@
+schema_version: 1
+id: oecd-household-balance-sheets-usa-deu-2026-12-04
+title: 'OECD financial dashboard, every measure, United States and Germany: household balance sheets and the composition of household financial assets'
+description: One OECD SDMX-CSV response, kept byte for byte. The OECD financial dashboard (DSD_FIN_DASH@DF_FIN_DASH)
+  for the United States and Germany, annual, 1995 to 2025, with all 55 measure and unit combinations the OECD
+  publishes for the two areas. It adds what the earlier dashboard snapshot oecd-household-distribution-sector-debt-2026-12-01
+  does not hold - the shares of currency and deposits, debt securities, equity, investment fund shares, pension
+  entitlements and life insurance in household financial assets, and household financial assets relative to gross
+  and net disposable income - together with household net worth, net financial worth and debt. Snapshotted because
+  the OECD API serves only the current vintage.
+domain:
+- economics
+- national-accounts
+- household-finance
+- financial-accounts
+- oecd
+source:
+  publisher: Organisation for Economic Co-operation and Development (OECD)
+  url: https://sdmx.oecd.org/public/rest/data
+  retrieved_at: '2026-12-04'
+  snapshot: OECD SDMX REST API, SDMX-CSV with labels, one query retrieved 2026-12-04T08:05Z; manifest SHA-256 3d4662b8ddb4382734428668c20abf336b4471a750ad97e67739f0e5d4d5c663
+license:
+  name: Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024)
+  url: https://www.oecd.org/en/about/terms-conditions.html
+  redistribution: allowed
+citation:
+  text: OECD, Financial Dashboard (DSD_FIN_DASH@DF_FIN_DASH), United States and Germany, all measures, retrieved
+    4 December 2026.
+  url: https://data-explorer.oecd.org/
+files:
+- path: raw/financial_dashboard_usa_deu.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: 6f0018133b56308a871ef664151c5f5a270cca318b919618e32901b897b8f661
+  notes: 'Exact response, OECD financial dashboard (DSD_FIN_DASH@DF_FIN_DASH), every measure and unit, annual, United States and Germany, 1995-2025; 1416586 bytes; 3308 rows; 55 measure-unit pairs; retrieved 2026-12-04T08:05:32.209330+00:00;
+    URL: https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_FIN_DASH@DF_FIN_DASH,/A.USA+DEU..?format=csvfilewithlabels'
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 3d4662b8ddb4382734428668c20abf336b4471a750ad97e67739f0e5d4d5c663
+  notes: Original acquisition manifest, not an observation response.
+lineage: []

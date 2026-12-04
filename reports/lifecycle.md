@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **50**
-- Active: **50**
+- Canonical datasets: **51**
+- Active: **51**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -55,6 +55,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `ine-portugal-municipal-infrastructure-2026-12-01` | active | -- | ine-portugal-municipal-infrastructure-2026-12-01 | 1 | 0 |
 | `ine-portugal-municipal-population-2023` | active | -- | ine-portugal-municipal-population-2023 | 1 | 0 |
 | `ine-portugal-new-lease-rents` | active | -- | ine-portugal-new-lease-rents | 0 | 0 |
+| `oecd-household-balance-sheets-usa-deu-2026-12-04` | active | -- | oecd-household-balance-sheets-usa-deu-2026-12-04 | 0 | 0 |
 | `oecd-household-distribution-sector-debt-2026-12-01` | active | -- | oecd-household-distribution-sector-debt-2026-12-01 | 1 | 0 |
 | `oecd-share-prices-bond-yields-cpi` | active | -- | oecd-share-prices-bond-yields-cpi | 1 | 0 |
 | `oecd-trade-union-density-eu12-2026-12-02` | active | -- | oecd-trade-union-density-eu12-2026-12-02 | 1 | 0 |

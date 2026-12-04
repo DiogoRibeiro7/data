@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **50**
-- Canonical files: **338**
-- Files with verified SHA-256: **338**
-- Canonical datasets with complete licence metadata: **50**
+- Canonical datasets: **51**
+- Canonical files: **340**
+- Files with verified SHA-256: **340**
+- Canonical datasets with complete licence metadata: **51**
 
 ## External sources
 
@@ -68,8 +68,8 @@ External source usage annotations:
 - Pinned contracts: **53 / 53**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **49**
-- Canonical datasets with zero active consumers: **1**
-- Canonical dataset adoption coverage: **98%**
+- Canonical datasets with zero active consumers: **2**
+- Canonical dataset adoption coverage: **96%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -84,10 +84,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **50**
-- Added since baseline: **48**
+- Current canonical datasets: **51**
+- Added since baseline: **49**
 - Added with active consumers: **47**
-- Added with exemptions: **1**
+- Added with exemptions: **2**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -126,6 +126,7 @@ Datasets added since baseline:
 - `ine-portugal-municipal-infrastructure-2026-12-01`
 - `ine-portugal-municipal-population-2023`
 - `ine-portugal-new-lease-rents`
+- `oecd-household-balance-sheets-usa-deu-2026-12-04`
 - `oecd-household-distribution-sector-debt-2026-12-01`
 - `oecd-share-prices-bond-yields-cpi`
 - `oecd-trade-union-density-eu12-2026-12-02`
@@ -144,6 +145,7 @@ Datasets added since baseline:
 Adoption exemptions:
 
 - `ine-portugal-new-lease-rents`: Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.
+- `oecd-household-balance-sheets-usa-deu-2026-12-04`: Acquired on 2026-12-04 with scripts/acquire_oecd_household_balance_sheets_usa_deu.py for Medium-Blog/us-germany-gdp-gap, which pins this registry commit in a following change. Remove this exemption when consumers/ records that consumer commit, the registry commit and the SHA-256 of the file it reads.
 
 ## Legacy quarantine
 

@@ -937,6 +937,21 @@
       "title": "INE Portugal: median new-lease rents, 2025"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "oecd-household-balance-sheets-usa-deu-2026-12-04",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "oecd-household-balance-sheets-usa-deu-2026-12-04",
+      "replacement_chain": [
+        "oecd-household-balance-sheets-usa-deu-2026-12-04"
+      ],
+      "status": "active",
+      "title": "OECD financial dashboard, every measure, United States and Germany: household balance sheets and the composition of household financial assets"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -1181,8 +1196,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 53,
-    "active_count": 50,
-    "canonical_dataset_count": 50,
+    "active_count": 51,
+    "canonical_dataset_count": 51,
     "current_consumer_relationship_count": 53,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
