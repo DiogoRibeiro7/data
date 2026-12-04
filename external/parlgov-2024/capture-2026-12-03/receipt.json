@@ -1,0 +1,35 @@
+{
+  "analytical_schema_verified": false,
+  "canonical_promotion_approved": false,
+  "files": [
+    {
+      "bytes": 248194,
+      "capture_method": "publisher-https",
+      "captured_at": "2026-12-03T11:51:46.041147+00:00",
+      "filename": "codebook.pdf",
+      "publisher_checksum": "f32ad48bb75b44bfbda6035013ec9bc3",
+      "publisher_checksum_type": "MD5",
+      "publisher_checksum_verified": true,
+      "role": "codebook",
+      "sha256": "a445af6a4e9e8b396c1dc777c070ae491c44963f2cae6f42903f9545dc29199d",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/10437091?format=original"
+    },
+    {
+      "bytes": 7307264,
+      "capture_method": "publisher-https",
+      "captured_at": "2026-12-03T11:51:46.388262+00:00",
+      "filename": "parlgov-experimental.db",
+      "publisher_checksum": "78232eb9af0904a14887ec9c0db5d45e",
+      "publisher_checksum_type": "MD5",
+      "publisher_checksum_verified": true,
+      "role": "database",
+      "sha256": "e7ed3de0d22f31085b09edb1b08de3e74b25b1e0b473706630c6ff4066a2877f",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/10437084?format=original"
+    }
+  ],
+  "plan_sha256": "625d02a845c17bb46c83f2d8ed7d40704de3e37e03e86c8dcb4c7202ee9174b9",
+  "profile": "parlgov-2024-v1",
+  "registry_commit": "db57753126df738ab60347a8c6791aec9084c387",
+  "schema_version": 1,
+  "status": "local-capture-only"
+}
