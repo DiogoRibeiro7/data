@@ -8,8 +8,8 @@ and the committed consumer catalog. Do not edit it by hand.
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **53**
-- Current consumer relationships: **53**
+- Active consumer relationships: **54**
+- Current consumer relationships: **54**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -55,7 +55,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `ine-portugal-municipal-infrastructure-2026-12-01` | active | -- | ine-portugal-municipal-infrastructure-2026-12-01 | 1 | 0 |
 | `ine-portugal-municipal-population-2023` | active | -- | ine-portugal-municipal-population-2023 | 1 | 0 |
 | `ine-portugal-new-lease-rents` | active | -- | ine-portugal-new-lease-rents | 0 | 0 |
-| `oecd-household-balance-sheets-usa-deu-2026-12-04` | active | -- | oecd-household-balance-sheets-usa-deu-2026-12-04 | 0 | 0 |
+| `oecd-household-balance-sheets-usa-deu-2026-12-04` | active | -- | oecd-household-balance-sheets-usa-deu-2026-12-04 | 1 | 0 |
 | `oecd-household-distribution-sector-debt-2026-12-01` | active | -- | oecd-household-distribution-sector-debt-2026-12-01 | 1 | 0 |
 | `oecd-share-prices-bond-yields-cpi` | active | -- | oecd-share-prices-bond-yields-cpi | 1 | 0 |
 | `oecd-trade-union-density-eu12-2026-12-02` | active | -- | oecd-trade-union-density-eu12-2026-12-02 | 1 | 0 |
@@ -121,6 +121,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `ine-portugal-metro-ridership-2026-12-01` | current | `ine-portugal-metro-ridership-2026-12-01` | -- |
 | `medium-blog` | `ine-portugal-municipal-infrastructure-2026-12-01` | current | `ine-portugal-municipal-infrastructure-2026-12-01` | -- |
 | `medium-blog` | `ine-portugal-municipal-population-2023` | current | `ine-portugal-municipal-population-2023` | -- |
+| `medium-blog` | `oecd-household-balance-sheets-usa-deu-2026-12-04` | current | `oecd-household-balance-sheets-usa-deu-2026-12-04` | -- |
 | `medium-blog` | `oecd-household-distribution-sector-debt-2026-12-01` | current | `oecd-household-distribution-sector-debt-2026-12-01` | -- |
 | `medium-blog` | `oecd-share-prices-bond-yields-cpi` | current | `oecd-share-prices-bond-yields-cpi` | -- |
 | `medium-blog` | `oecd-trade-union-density-eu12-2026-12-02` | current | `oecd-trade-union-density-eu12-2026-12-02` | -- |

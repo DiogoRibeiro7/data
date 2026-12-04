@@ -27,6 +27,8 @@ usage:
     for CAPE in the first ten years. The Medium-Blog folder long-horizon-stock-risk reads the same pinned file through
     data_sources/shiller-sp-composite-monthly.json in Medium-Blog and uses the
     monthly price, dividend, CPI and long rate from January 1871 to June 2023.
+    The Medium-Blog folder us-germany-gdp-gap reads it through the same contract
+    and uses the monthly real price and CAPE for complete years to 2022.
 medium_blog:
   folder: growth-finite-world
   fetch: "growth-finite-world/fetch_data.py"
@@ -36,3 +38,4 @@ medium_blog:
 consumers:
   - medium-blog/growth-finite-world
   - medium-blog/long-horizon-stock-risk
+  - medium-blog/us-germany-gdp-gap

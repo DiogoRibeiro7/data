@@ -1,0 +1,18 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: oecd-household-balance-sheets-usa-deu-2026-12-04
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: d68dc8eb604aff70e1b153fef0da6ad72a7b160c
+path: datasets/oecd-household-balance-sheets-usa-deu-2026-12-04/raw/financial_dashboard_usa_deu.csv
+sha256: 6f0018133b56308a871ef664151c5f5a270cca318b919618e32901b897b8f661
+consumer_commit: a3448f216a66520a486f33ccec82dd965502ec9a
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/a3448f216a66520a486f33ccec82dd965502ec9a/data_sources/oecd-household-balance-sheets-usa-deu-2026-12-04.json
+notes: Folder us-germany-gdp-gap downloads the file through the contract
+  data_sources/oecd-household-balance-sheets-usa-deu-2026-12-04.json and stops if size or SHA-256 differ.
+  It reads the household asset shares (deposits, debt securities, equity, investment fund shares,
+  pensions, life insurance), financial assets, net worth and debt relative to gross disposable income
+  for the United States and Germany, 1995-2025. The reference output (us-germany-gdp-gap/output.txt)
+  was reproduced locally on these bytes.
