@@ -368,6 +368,27 @@
           "status": "active"
         },
         {
+          "dataset_id": "san-francisco-dance-floor-1966-2025-2026-12-04",
+          "path": "datasets/san-francisco-dance-floor-1966-2025-2026-12-04/raw/venues.csv",
+          "registry_commit": "d0b18df8f643aa6e95cd330d8f0ea77656564106",
+          "sha256": "2f24ed976eb7c701e043da777e5ddb39e53ee179be84a80e72bbd991b2cdd634",
+          "status": "active"
+        },
+        {
+          "dataset_id": "sf-rent-board-ellis-notices-1997-2026-2026-12-04",
+          "path": "datasets/sf-rent-board-ellis-notices-1997-2026-2026-12-04/raw/sf_eviction_notices_1997_2026.csv",
+          "registry_commit": "d0b18df8f643aa6e95cd330d8f0ea77656564106",
+          "sha256": "333e6ac46523610ea637e85e5a6c45853c5a47496b338972154c9829ca419a81",
+          "status": "active"
+        },
+        {
+          "dataset_id": "sfdph-aids-cases-deaths-1980-2025-2026-12-04",
+          "path": "datasets/sfdph-aids-cases-deaths-1980-2025-2026-12-04/raw/sf_aids_by_year_1980_2025.csv",
+          "registry_commit": "d0b18df8f643aa6e95cd330d8f0ea77656564106",
+          "sha256": "5f32ceb5c1c7cecddc1f38931c91bf70fea2d5a951f24528aefd6ecf5cd77a7f",
+          "status": "active"
+        },
+        {
           "dataset_id": "shi-2026-ssb-adhd-study-estimates",
           "path": "datasets/shi-2026-ssb-adhd-study-estimates/raw/effects.csv",
           "registry_commit": "4f111147c1a208434f680a3823ac1633f47f4f59",
@@ -954,6 +975,42 @@
           "path": "datasets/portugal-electronic-music-1990s-2026-12-02/raw/timeline.csv",
           "registry_commit": "d34e2bc4d780503731bdd1ea5302ad1e48fa5da0",
           "sha256": "f809939ea963a247d3716cd39bdba4678ab8d1a5b8eb1498a49751bb5023865f",
+          "status": "active"
+        }
+      ]
+    },
+    "san-francisco-dance-floor-1966-2025-2026-12-04": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/san-francisco-dance-floor-1966-2025-2026-12-04/raw/venues.csv",
+          "registry_commit": "d0b18df8f643aa6e95cd330d8f0ea77656564106",
+          "sha256": "2f24ed976eb7c701e043da777e5ddb39e53ee179be84a80e72bbd991b2cdd634",
+          "status": "active"
+        }
+      ]
+    },
+    "sf-rent-board-ellis-notices-1997-2026-2026-12-04": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/sf-rent-board-ellis-notices-1997-2026-2026-12-04/raw/sf_eviction_notices_1997_2026.csv",
+          "registry_commit": "d0b18df8f643aa6e95cd330d8f0ea77656564106",
+          "sha256": "333e6ac46523610ea637e85e5a6c45853c5a47496b338972154c9829ca419a81",
+          "status": "active"
+        }
+      ]
+    },
+    "sfdph-aids-cases-deaths-1980-2025-2026-12-04": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/sfdph-aids-cases-deaths-1980-2025-2026-12-04/raw/sf_aids_by_year_1980_2025.csv",
+          "registry_commit": "d0b18df8f643aa6e95cd330d8f0ea77656564106",
+          "sha256": "5f32ceb5c1c7cecddc1f38931c91bf70fea2d5a951f24528aefd6ecf5cd77a7f",
           "status": "active"
         }
       ]

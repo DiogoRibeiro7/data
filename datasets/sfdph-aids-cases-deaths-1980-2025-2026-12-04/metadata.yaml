@@ -1,0 +1,38 @@
+schema_version: 1
+id: sfdph-aids-cases-deaths-1980-2025-2026-12-04
+title: 'San Francisco AIDS diagnoses, deaths and persons living with AIDS, 1980-2025 (SFDPH Table 10)'
+description: Table 10 of the San Francisco Department of Public Health preliminary HIV surveillance annual report for
+  2025, transcribed by hand because the PDF could not be downloaded from the compiling environment. One row per year
+  with the number of persons diagnosed with HIV infection stage 3 (AIDS), the number of deaths among persons ever
+  diagnosed with AIDS (all causes) and the number of persons living with AIDS at the end of the year. Counts refer to
+  residents of San Francisco at diagnosis.
+domain:
+- health
+- epidemiology
+- united-states
+- san-francisco
+source:
+  publisher: San Francisco Department of Public Health, Population Health Division, HIV Epidemiology (ARCHES), transcribed
+    by Diogo Ribeiro
+  url: https://media.api.sf.gov/documents/Preliminary_HIV_Surveillance_Annual_Report_2025_post.pdf
+  retrieved_at: '2026-12-04'
+  snapshot: Preliminary HIV Surveillance Annual Report 2025, Table 10, read on 4 December 2026
+license:
+  name: Public record of the City and County of San Francisco (facts), transcription under CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistribution: allowed
+citation:
+  text: 'San Francisco Department of Public Health (2026). Preliminary HIV Surveillance Annual Report 2025, Table 10:
+    Diagnoses of HIV infection stage 3 (AIDS), AIDS deaths and persons living with AIDS by year, San Francisco,
+    1980-2025. Table transcribed in DiogoRibeiro7/data, dataset sfdph-aids-cases-deaths-1980-2025-2026-12-04.'
+  url: https://media.api.sf.gov/documents/Preliminary_HIV_Surveillance_Annual_Report_2025_post.pdf
+files:
+- path: raw/sf_aids_by_year_1980_2025.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 5f32ceb5c1c7cecddc1f38931c91bf70fea2d5a951f24528aefd6ecf5cd77a7f
+  row_count: 46
+  column_count: 4
+  notes: 'One row per year, 1980-2025, as printed. Column sums equal the printed totals (30,645 diagnoses and 22,419 deaths) and every year satisfies living(t) = living(t-1) + diagnoses(t) - deaths(t), which checks the transcription. The report marks 2025 as incomplete. Earlier vintages of the same table differ slightly because cases and deaths are reported late, so the numbers belong to this vintage.'
+lineage: []

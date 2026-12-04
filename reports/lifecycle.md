@@ -3,13 +3,13 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **53**
-- Active: **53**
+- Canonical datasets: **56**
+- Active: **56**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **56**
-- Current consumer relationships: **56**
+- Active consumer relationships: **59**
+- Current consumer relationships: **59**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -66,6 +66,9 @@ and the committed consumer catalog. Do not edit it by hand.
 | `ons-gross-median-weekly-pay` | active | -- | ons-gross-median-weekly-pay | 1 | 0 |
 | `portal-base-contracts-extract-2026-11-29` | active | -- | portal-base-contracts-extract-2026-11-29 | 1 | 0 |
 | `portugal-electronic-music-1990s-2026-12-02` | active | -- | portugal-electronic-music-1990s-2026-12-02 | 1 | 0 |
+| `san-francisco-dance-floor-1966-2025-2026-12-04` | active | -- | san-francisco-dance-floor-1966-2025-2026-12-04 | 1 | 0 |
+| `sf-rent-board-ellis-notices-1997-2026-2026-12-04` | active | -- | sf-rent-board-ellis-notices-1997-2026-2026-12-04 | 1 | 0 |
+| `sfdph-aids-cases-deaths-1980-2025-2026-12-04` | active | -- | sfdph-aids-cases-deaths-1980-2025-2026-12-04 | 1 | 0 |
 | `shi-2026-ssb-adhd-study-estimates` | active | -- | shi-2026-ssb-adhd-study-estimates | 1 | 0 |
 | `sports-franchise-relocation-1950-2025` | active | -- | sports-franchise-relocation-1950-2025 | 1 | 0 |
 | `structural-break-ar1-benchmark-2026` | active | -- | structural-break-ar1-benchmark-2026 | 1 | 0 |
@@ -133,6 +136,9 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `online-retail-ii` | current | `online-retail-ii` | -- |
 | `medium-blog` | `portal-base-contracts-extract-2026-11-29` | current | `portal-base-contracts-extract-2026-11-29` | -- |
 | `medium-blog` | `portugal-electronic-music-1990s-2026-12-02` | current | `portugal-electronic-music-1990s-2026-12-02` | -- |
+| `medium-blog` | `san-francisco-dance-floor-1966-2025-2026-12-04` | current | `san-francisco-dance-floor-1966-2025-2026-12-04` | -- |
+| `medium-blog` | `sf-rent-board-ellis-notices-1997-2026-2026-12-04` | current | `sf-rent-board-ellis-notices-1997-2026-2026-12-04` | -- |
+| `medium-blog` | `sfdph-aids-cases-deaths-1980-2025-2026-12-04` | current | `sfdph-aids-cases-deaths-1980-2025-2026-12-04` | -- |
 | `medium-blog` | `shi-2026-ssb-adhd-study-estimates` | current | `shi-2026-ssb-adhd-study-estimates` | -- |
 | `medium-blog` | `sports-franchise-relocation-1950-2025` | current | `sports-franchise-relocation-1950-2025` | -- |
 | `medium-blog` | `structural-break-ar1-benchmark-2026` | current | `structural-break-ar1-benchmark-2026` | -- |

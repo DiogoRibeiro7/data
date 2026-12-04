@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 53,
-    "dataset_count": 53,
-    "file_count": 344,
-    "verified_checksum_files": 344
+    "complete_license_datasets": 56,
+    "dataset_count": 56,
+    "file_count": 350,
+    "verified_checksum_files": 350
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -53,6 +53,9 @@
       "ons-gross-median-weekly-pay",
       "portal-base-contracts-extract-2026-11-29",
       "portugal-electronic-music-1990s-2026-12-02",
+      "san-francisco-dance-floor-1966-2025-2026-12-04",
+      "sf-rent-board-ellis-notices-1997-2026-2026-12-04",
+      "sfdph-aids-cases-deaths-1980-2025-2026-12-04",
       "shi-2026-ssb-adhd-study-estimates",
       "sports-franchise-relocation-1950-2025",
       "structural-break-ar1-benchmark-2026",
@@ -63,7 +66,7 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 53,
+    "current_dataset_count": 56,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -109,6 +112,9 @@
       "ons-gross-median-weekly-pay",
       "portal-base-contracts-extract-2026-11-29",
       "portugal-electronic-music-1990s-2026-12-02",
+      "san-francisco-dance-floor-1966-2025-2026-12-04",
+      "sf-rent-board-ellis-notices-1997-2026-2026-12-04",
+      "sfdph-aids-cases-deaths-1980-2025-2026-12-04",
       "shi-2026-ssb-adhd-study-estimates",
       "sports-franchise-relocation-1950-2025",
       "structural-break-ar1-benchmark-2026",
@@ -142,9 +148,9 @@
       "displacement-risk-lab-dynamodb",
       "medium-blog"
     ],
-    "active_relationship_count": 56,
-    "canonical_dataset_adoption_coverage": 0.9811320754716981,
-    "canonical_datasets_with_consumers": 52,
+    "active_relationship_count": 59,
+    "canonical_dataset_adoption_coverage": 0.9821428571428571,
+    "canonical_datasets_with_consumers": 55,
     "canonical_datasets_without_consumers": 1,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
@@ -191,6 +197,9 @@
       "ons-gross-median-weekly-pay",
       "portal-base-contracts-extract-2026-11-29",
       "portugal-electronic-music-1990s-2026-12-02",
+      "san-francisco-dance-floor-1966-2025-2026-12-04",
+      "sf-rent-board-ellis-notices-1997-2026-2026-12-04",
+      "sfdph-aids-cases-deaths-1980-2025-2026-12-04",
       "shi-2026-ssb-adhd-study-estimates",
       "sports-franchise-relocation-1950-2025",
       "structural-break-ar1-benchmark-2026",
@@ -214,7 +223,7 @@
     "migration_planned_count": 0,
     "migration_required_count": 0,
     "migration_retained_count": 0,
-    "pinned_contract_count": 56,
+    "pinned_contract_count": 59,
     "pinned_contract_coverage": 1.0,
     "uncovered_datasets_without_consumers": []
   },

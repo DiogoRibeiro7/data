@@ -996,6 +996,73 @@
       "path": "datasets/portugal-electronic-music-1990s-2026-12-02"
     },
     {
+      "id": "san-francisco-dance-floor-1966-2025-2026-12-04",
+      "title": "San Francisco dance floors, 1966-2025: venues and parties, dated events, Burning Man population and reported figures",
+      "description": "Four small tables compiled by hand from public sources for an essay on San Francisco dance culture from Hi-NRG to the raves and the technology booms. Twelve venues and parties with opening and closing years and the coded cause of each closing, thirty-nine dated events on music, health, policing, real estate and archives, the yearly population of Burning Man from 1986 to 2025, and thirteen reported figures with their basis. Every row carries the URL of the source used.",
+      "domain": [
+        "music",
+        "culture",
+        "nightlife",
+        "united-states",
+        "urban-history"
+      ],
+      "snapshot": "Author compilation from sources retrieved on 4 December 2026",
+      "source": {
+        "publisher": "Diogo Ribeiro (compilation of public sources listed per row)",
+        "url": "https://github.com/DiogoRibeiro7/data/tree/main/datasets/san-francisco-dance-floor-1966-2025-2026-12-04"
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/san-francisco-dance-floor-1966-2025-2026-12-04"
+    },
+    {
+      "id": "sf-rent-board-ellis-notices-1997-2026-2026-12-04",
+      "title": "San Francisco Ellis Act eviction notices filed with the Rent Board, 1997-98 to 2025-26",
+      "description": "Ellis Act (withdrawal of units from the rental market) eviction notices filed with the San Francisco Residential Rent Stabilization and Arbitration Board by Rent Board year, which runs from March to February. For 1997-98 to 2012-13 the row also carries owner move-in, no-fault and total notices from Exhibit 4 of a Budget and Legislative Analyst memo. Later years carry the Ellis count only, from the Rent Board annual reports or from news reports citing them. Two years are missing and are left blank.",
+      "domain": [
+        "housing",
+        "tenancy",
+        "united-states",
+        "san-francisco"
+      ],
+      "snapshot": "Rent Board annual eviction reports and the BLA memo of 30 October 2013, read on 4 December 2026",
+      "source": {
+        "publisher": "San Francisco Rent Board and Budget and Legislative Analyst, compiled by Diogo Ribeiro (source per row)",
+        "url": "https://www.sf.gov/information/rent-board-annual-eviction-reports"
+      },
+      "license": {
+        "name": "Public records of the City and County of San Francisco (facts), compilation under CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/sf-rent-board-ellis-notices-1997-2026-2026-12-04"
+    },
+    {
+      "id": "sfdph-aids-cases-deaths-1980-2025-2026-12-04",
+      "title": "San Francisco AIDS diagnoses, deaths and persons living with AIDS, 1980-2025 (SFDPH Table 10)",
+      "description": "Table 10 of the San Francisco Department of Public Health preliminary HIV surveillance annual report for 2025, transcribed by hand because the PDF could not be downloaded from the compiling environment. One row per year with the number of persons diagnosed with HIV infection stage 3 (AIDS), the number of deaths among persons ever diagnosed with AIDS (all causes) and the number of persons living with AIDS at the end of the year. Counts refer to residents of San Francisco at diagnosis.",
+      "domain": [
+        "health",
+        "epidemiology",
+        "united-states",
+        "san-francisco"
+      ],
+      "snapshot": "Preliminary HIV Surveillance Annual Report 2025, Table 10, read on 4 December 2026",
+      "source": {
+        "publisher": "San Francisco Department of Public Health, Population Health Division, HIV Epidemiology (ARCHES), transcribed by Diogo Ribeiro",
+        "url": "https://media.api.sf.gov/documents/Preliminary_HIV_Surveillance_Annual_Report_2025_post.pdf"
+      },
+      "license": {
+        "name": "Public record of the City and County of San Francisco (facts), transcription under CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/sfdph-aids-cases-deaths-1980-2025-2026-12-04"
+    },
+    {
       "id": "shi-2026-ssb-adhd-study-estimates",
       "title": "Shi et al. 2026: sugar-sweetened beverages and ADHD-related outcomes",
       "description": "Nine observational studies; ten published adjusted OR estimates. Separate study denominators, sex strata and published summary benchmarks.",
