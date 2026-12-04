@@ -1,0 +1,14 @@
+year,subject,measure,value,unit,basis,source_url,note
+1977,I-Beam,capacity,500,people,"exhibition text, Haight Street Art Center",https://haightstreetart.org/pages/i-beam-disco-dancing-and-modern-rock-in-the-haight,
+1991,Toon Town New Year's Eve,attendance,7000,people,"flyer retrospective, lower bound",https://raverrafting.com/9-trippy-90s-san-francisco-rave-flyers/2014/02/24,"Reported as over 7,000. Not audited."
+2000,Ballot petition against office growth,signatures,30000,people,news summary,https://www.planetizen.com/node/1611,
+2003,Mezzanine,capacity,1000,people,trade press,https://news.pollstar.com/2018/11/21/sfs-mezzanine-announces-2019-closure/,
+2001,DNA Lounge,capacity_main_room_live,800,people,Wikipedia article,https://en.wikipedia.org/wiki/DNA_Lounge,
+2007,Megatone records collected by Honey Soundsystem,records,2000,records,"interview, lower bound",https://sfbgarchive.48hills.org/sfbgarchive/2013/09/24/porn-again/,"Reported as over 2,000."
+2010,Sylvester royalties paid to AIDS charities,amount,140000,US dollars,"news report, approximate",https://www.advocate.com/news/daily-news/2010/04/17/sylvesters-music-benefits-aids-agencies,"Reported as nearly 140,000."
+2016,The Stud,rent_before_sale,3800,US dollars per month,opinion article,https://www.nbcnews.com/think/opinion/closing-stud-san-francisco-means-losing-queer-community-space-not-ncna1218691,
+2016,The Stud,rent_after_sale,9500,US dollars per month,opinion article,https://www.nbcnews.com/think/opinion/closing-stud-san-francisco-means-losing-queer-community-space-not-ncna1218691,
+2016,Ghost Ship fire,deaths,36,people,Wikipedia article,https://en.wikipedia.org/wiki/Ghost_Ship_fire,
+2016,Ghost Ship fire,attendance_low,80,people,Wikipedia article,https://en.wikipedia.org/wiki/Ghost_Ship_fire,Range 80-100.
+2016,Ghost Ship fire,attendance_high,100,people,Wikipedia article,https://en.wikipedia.org/wiki/Ghost_Ship_fire,Range 80-100.
+2018,Mezzanine,potential_rent_increase,600,percent,trade press,https://news.pollstar.com/2018/11/21/sfs-mezzanine-announces-2019-closure/,

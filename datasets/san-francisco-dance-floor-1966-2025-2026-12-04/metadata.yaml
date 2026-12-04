@@ -1,0 +1,60 @@
+schema_version: 1
+id: san-francisco-dance-floor-1966-2025-2026-12-04
+title: 'San Francisco dance floors, 1966-2025: venues and parties, dated events, Burning Man population and reported figures'
+description: Four small tables compiled by hand from public sources for an essay on San Francisco dance culture from
+  Hi-NRG to the raves and the technology booms. Twelve venues and parties with opening and closing years and the coded
+  cause of each closing, thirty-nine dated events on music, health, policing, real estate and archives, the yearly
+  population of Burning Man from 1986 to 2025, and thirteen reported figures with their basis. Every row carries the URL
+  of the source used.
+domain:
+- music
+- culture
+- nightlife
+- united-states
+- urban-history
+source:
+  publisher: Diogo Ribeiro (compilation of public sources listed per row)
+  url: https://github.com/DiogoRibeiro7/data/tree/main/datasets/san-francisco-dance-floor-1966-2025-2026-12-04
+  retrieved_at: '2026-12-04'
+  snapshot: Author compilation from sources retrieved on 4 December 2026
+license:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistribution: allowed
+citation:
+  text: 'Ribeiro, D. (2026). San Francisco dance floors, 1966-2025: venues and parties, dated events, Burning Man
+    population and reported figures. DiogoRibeiro7/data, dataset san-francisco-dance-floor-1966-2025-2026-12-04. CC BY 4.0.'
+files:
+- path: raw/venues.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 2f24ed976eb7c701e043da777e5ddb39e53ee179be84a80e72bbd991b2cdd634
+  row_count: 12
+  column_count: 14
+  notes: 'Twelve venues and parties named in the essay, one row per venue run (the Stud has two). kind is bar_club, after_hours, dj_club, concert_hall, party or outdoor_party. cause_primary and cause_secondary are neighbours_noise, policing_licensing, real_estate, pandemic, unknown or running, coded from the cited source. closed is blank where no year is given. A selection, not a census of San Francisco clubs.'
+- path: raw/events.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: abef6c1f90dfb3691205992a0f10c687b828725116055d969d65167c440ce215
+  row_count: 39
+  column_count: 8
+  notes: 'Thirty-nine dated events from 1966 to 2024 in the categories venue, music, health, rave, outdoor, policing, real_estate, archive, fire and pandemic. date is ISO where the source gives a day or a month.'
+- path: raw/burning_man_population.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 2a25c3a6f6530fd79ce7f7fcafe73d80f01230161839d51f6a25acf0ff755db0
+  row_count: 40
+  column_count: 5
+  notes: 'Yearly population of Burning Man as printed in the event table of the Wikipedia article, 1986-2025. 1986-1989 on Baker Beach, 1990 the first desert trip only, 1997 at Hualapai Playa. Figures before the late 1990s are estimates and other sources differ for 1986, 1988 and 1990 (see note). 2020 and 2021 had no regular event.'
+- path: raw/reported_figures.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 4f7bf1e1811536494623b0101caf472441eb1dcc5c5abe693ea59d00ec14551a
+  row_count: 13
+  column_count: 8
+  notes: 'Long format, one reported figure per row, with its basis: capacities, a rave attendance, petition signatures, the Stud''s rent before and after the 2016 sale, the Ghost Ship toll and attendance, royalties paid to AIDS charities and Mezzanine''s reported rent increase. None is audited.'
+lineage: []
