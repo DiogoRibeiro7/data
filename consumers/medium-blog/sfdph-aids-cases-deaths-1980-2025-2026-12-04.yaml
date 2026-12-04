@@ -1,0 +1,17 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: sfdph-aids-cases-deaths-1980-2025-2026-12-04
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: d0b18df8f643aa6e95cd330d8f0ea77656564106
+path: datasets/sfdph-aids-cases-deaths-1980-2025-2026-12-04/raw/sf_aids_by_year_1980_2025.csv
+sha256: 5f32ceb5c1c7cecddc1f38931c91bf70fea2d5a951f24528aefd6ecf5cd77a7f
+consumer_commit: e64a73352ec4230b01b144349af7a32e278277db
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/e64a73352ec4230b01b144349af7a32e278277db/data_sources/sfdph-aids-cases-deaths-1980-2025-2026-12-04.json
+notes: >
+  Folder san-francisco-dance-floor reads the transcribed SFDPH Table 10 and uses the deaths and diagnoses for
+  1980-2025. fetch.py checks the size and SHA-256 before the analysis runs, and the tests check the column sums
+  against the printed totals and the stock-and-flow identity of every year. Consumer commit on branch
+  san-francisco-dance-floor of Medium-Blog (not yet merged).

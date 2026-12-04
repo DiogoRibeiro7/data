@@ -1,0 +1,17 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: sf-rent-board-ellis-notices-1997-2026-2026-12-04
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: d0b18df8f643aa6e95cd330d8f0ea77656564106
+path: datasets/sf-rent-board-ellis-notices-1997-2026-2026-12-04/raw/sf_eviction_notices_1997_2026.csv
+sha256: 333e6ac46523610ea637e85e5a6c45853c5a47496b338972154c9829ca419a81
+consumer_commit: e64a73352ec4230b01b144349af7a32e278277db
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/e64a73352ec4230b01b144349af7a32e278277db/data_sources/sf-rent-board-ellis-notices-1997-2026-2026-12-04.json
+notes: >
+  Folder san-francisco-dance-floor reads the Ellis Act eviction notices by Rent Board year, 1997-98 to
+  2025-26, with the two missing years left blank. fetch.py checks the size and SHA-256 before the analysis runs,
+  and the tests check the BLA exhibit's totals. Consumer commit on branch san-francisco-dance-floor of
+  Medium-Blog (not yet merged).

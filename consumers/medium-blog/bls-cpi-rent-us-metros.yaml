@@ -27,3 +27,7 @@ notes: >
   7f653495425d05ade075a01edd9d78d46c2523dc) reuses three of the files at the same
   registry commit, CPIAUCNS, CUUR0000SEHA and CUUSA101SEHA, through
   data_sources/new-york-dance-clubs-bls-rent.json, with the same checks.
+  Folder san-francisco-dance-floor (branch san-francisco-dance-floor, commit
+  e64a73352ec4230b01b144349af7a32e278277db) reuses three of the files at the same
+  registry commit, CPIAUCNS, CUUR0000SEHA and CUUSA422SEHA, through
+  data_sources/san-francisco-dance-floor-bls-rent.json, with the same checks.

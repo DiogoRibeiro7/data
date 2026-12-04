@@ -403,6 +403,30 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "san-francisco-dance-floor-1966-2025-2026-12-04",
+      "preferred_dataset_id": "san-francisco-dance-floor-1966-2025-2026-12-04",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "sf-rent-board-ellis-notices-1997-2026-2026-12-04",
+      "preferred_dataset_id": "sf-rent-board-ellis-notices-1997-2026-2026-12-04",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "sfdph-aids-cases-deaths-1980-2025-2026-12-04",
+      "preferred_dataset_id": "sfdph-aids-cases-deaths-1980-2025-2026-12-04",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "shi-2026-ssb-adhd-study-estimates",
       "preferred_dataset_id": "shi-2026-ssb-adhd-study-estimates",
       "rationale": null,
@@ -1130,6 +1154,51 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "san-francisco-dance-floor-1966-2025-2026-12-04",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "san-francisco-dance-floor-1966-2025-2026-12-04",
+      "replacement_chain": [
+        "san-francisco-dance-floor-1966-2025-2026-12-04"
+      ],
+      "status": "active",
+      "title": "San Francisco dance floors, 1966-2025: venues and parties, dated events, Burning Man population and reported figures"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "sf-rent-board-ellis-notices-1997-2026-2026-12-04",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "sf-rent-board-ellis-notices-1997-2026-2026-12-04",
+      "replacement_chain": [
+        "sf-rent-board-ellis-notices-1997-2026-2026-12-04"
+      ],
+      "status": "active",
+      "title": "San Francisco Ellis Act eviction notices filed with the Rent Board, 1997-98 to 2025-26"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "sfdph-aids-cases-deaths-1980-2025-2026-12-04",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "sfdph-aids-cases-deaths-1980-2025-2026-12-04",
+      "replacement_chain": [
+        "sfdph-aids-cases-deaths-1980-2025-2026-12-04"
+      ],
+      "status": "active",
+      "title": "San Francisco AIDS diagnoses, deaths and persons living with AIDS, 1980-2025 (SFDPH Table 10)"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "shi-2026-ssb-adhd-study-estimates",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -1249,10 +1318,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 56,
-    "active_count": 53,
-    "canonical_dataset_count": 53,
-    "current_consumer_relationship_count": 56,
+    "active_consumer_relationship_count": 59,
+    "active_count": 56,
+    "canonical_dataset_count": 56,
+    "current_consumer_relationship_count": 59,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,

@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **53**
-- Canonical byte-archive eligible: **53**
+- Canonical datasets: **56**
+- Canonical byte-archive eligible: **56**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **109**
 - Legacy packages (metadata-only): **2**
@@ -62,6 +62,9 @@ the recorded upstream licence/terms.
 | `ons-gross-median-weekly-pay` | eligible | allowed | Open Government Licence v3.0 |
 | `portal-base-contracts-extract-2026-11-29` | eligible | allowed | Public domain (dados.gov.pt licence "Outra (Domínio Público)", other-pd) |
 | `portugal-electronic-music-1990s-2026-12-02` | eligible | allowed | CC BY 4.0 |
+| `san-francisco-dance-floor-1966-2025-2026-12-04` | eligible | allowed | CC BY 4.0 |
+| `sf-rent-board-ellis-notices-1997-2026-2026-12-04` | eligible | allowed | Public records of the City and County of San Francisco (facts), compilation under CC BY 4.0 |
+| `sfdph-aids-cases-deaths-1980-2025-2026-12-04` | eligible | allowed | Public record of the City and County of San Francisco (facts), transcription under CC BY 4.0 |
 | `shi-2026-ssb-adhd-study-estimates` | eligible | allowed | CC BY 4.0 (article and attributed table transcription) |
 | `sports-franchise-relocation-1950-2025` | eligible | allowed | CC BY 4.0 |
 | `structural-break-ar1-benchmark-2026` | eligible | allowed | CC BY 4.0 |

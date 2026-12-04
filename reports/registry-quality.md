@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **53**
-- Canonical files: **344**
-- Files with verified SHA-256: **344**
-- Canonical datasets with complete licence metadata: **53**
+- Canonical datasets: **56**
+- Canonical files: **350**
+- Files with verified SHA-256: **350**
+- Canonical datasets with complete licence metadata: **56**
 
 ## External sources
 
@@ -64,11 +64,11 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **4**
-- Active canonical relationships: **56**
+- Active canonical relationships: **59**
 - Deprecated relationships: **0**
-- Pinned contracts: **56 / 56**
+- Pinned contracts: **59 / 59**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **52**
+- Canonical datasets with >=1 active consumer: **55**
 - Canonical datasets with zero active consumers: **1**
 - Canonical dataset adoption coverage: **98%**
 - Lifecycle migration coverage: **100%** (0 / 0)
@@ -85,9 +85,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **53**
-- Added since baseline: **51**
-- Added with active consumers: **50**
+- Current canonical datasets: **56**
+- Added since baseline: **54**
+- Added with active consumers: **53**
 - Added with exemptions: **1**
 - Uncovered canonical datasets: **0**
 
@@ -137,6 +137,9 @@ Datasets added since baseline:
 - `ons-gross-median-weekly-pay`
 - `portal-base-contracts-extract-2026-11-29`
 - `portugal-electronic-music-1990s-2026-12-02`
+- `san-francisco-dance-floor-1966-2025-2026-12-04`
+- `sf-rent-board-ellis-notices-1997-2026-2026-12-04`
+- `sfdph-aids-cases-deaths-1980-2025-2026-12-04`
 - `shi-2026-ssb-adhd-study-estimates`
 - `sports-franchise-relocation-1950-2025`
 - `structural-break-ar1-benchmark-2026`
