@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **51**
-- Canonical byte-archive eligible: **51**
+- Canonical datasets: **53**
+- Canonical byte-archive eligible: **53**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **109**
 - Legacy packages (metadata-only): **2**
@@ -51,6 +51,8 @@ the recorded upstream licence/terms.
 | `ine-portugal-municipal-infrastructure-2026-12-01` | eligible | allowed | CC BY 4.0 (INE statistical information) |
 | `ine-portugal-municipal-population-2023` | eligible | allowed | CC BY 4.0 (INE statistical information) |
 | `ine-portugal-new-lease-rents` | eligible | allowed | CC BY 4.0 (INE statistical information) |
+| `new-york-dance-clubs-1977-2018-2026-12-03` | eligible | allowed | CC BY 4.0 |
+| `nypd-murders-1939-2017-2026-12-03` | eligible | allowed | Public record of the City of New York (facts), transcription under CC BY 4.0 |
 | `oecd-household-balance-sheets-usa-deu-2026-12-04` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
 | `oecd-household-distribution-sector-debt-2026-12-01` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
 | `oecd-share-prices-bond-yields-cpi` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |

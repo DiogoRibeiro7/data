@@ -3,13 +3,13 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **51**
-- Active: **51**
+- Canonical datasets: **53**
+- Active: **53**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **54**
-- Current consumer relationships: **54**
+- Active consumer relationships: **56**
+- Current consumer relationships: **56**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -55,6 +55,8 @@ and the committed consumer catalog. Do not edit it by hand.
 | `ine-portugal-municipal-infrastructure-2026-12-01` | active | -- | ine-portugal-municipal-infrastructure-2026-12-01 | 1 | 0 |
 | `ine-portugal-municipal-population-2023` | active | -- | ine-portugal-municipal-population-2023 | 1 | 0 |
 | `ine-portugal-new-lease-rents` | active | -- | ine-portugal-new-lease-rents | 0 | 0 |
+| `new-york-dance-clubs-1977-2018-2026-12-03` | active | -- | new-york-dance-clubs-1977-2018-2026-12-03 | 1 | 0 |
+| `nypd-murders-1939-2017-2026-12-03` | active | -- | nypd-murders-1939-2017-2026-12-03 | 1 | 0 |
 | `oecd-household-balance-sheets-usa-deu-2026-12-04` | active | -- | oecd-household-balance-sheets-usa-deu-2026-12-04 | 1 | 0 |
 | `oecd-household-distribution-sector-debt-2026-12-01` | active | -- | oecd-household-distribution-sector-debt-2026-12-01 | 1 | 0 |
 | `oecd-share-prices-bond-yields-cpi` | active | -- | oecd-share-prices-bond-yields-cpi | 1 | 0 |
@@ -121,6 +123,8 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `ine-portugal-metro-ridership-2026-12-01` | current | `ine-portugal-metro-ridership-2026-12-01` | -- |
 | `medium-blog` | `ine-portugal-municipal-infrastructure-2026-12-01` | current | `ine-portugal-municipal-infrastructure-2026-12-01` | -- |
 | `medium-blog` | `ine-portugal-municipal-population-2023` | current | `ine-portugal-municipal-population-2023` | -- |
+| `medium-blog` | `new-york-dance-clubs-1977-2018-2026-12-03` | current | `new-york-dance-clubs-1977-2018-2026-12-03` | -- |
+| `medium-blog` | `nypd-murders-1939-2017-2026-12-03` | current | `nypd-murders-1939-2017-2026-12-03` | -- |
 | `medium-blog` | `oecd-household-balance-sheets-usa-deu-2026-12-04` | current | `oecd-household-balance-sheets-usa-deu-2026-12-04` | -- |
 | `medium-blog` | `oecd-household-distribution-sector-debt-2026-12-01` | current | `oecd-household-distribution-sector-debt-2026-12-01` | -- |
 | `medium-blog` | `oecd-share-prices-bond-yields-cpi` | current | `oecd-share-prices-bond-yields-cpi` | -- |

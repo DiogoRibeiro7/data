@@ -751,6 +751,51 @@
       "path": "datasets/ine-portugal-new-lease-rents"
     },
     {
+      "id": "new-york-dance-clubs-1977-2018-2026-12-03",
+      "title": "New York dance clubs, 1977-2018: venues and parties, policing and real estate events, and reported figures",
+      "description": "Three small tables compiled by hand from public sources for an essay on New York dance club culture from the late 1980s to 2001. Sixteen venues and parties with their opening and closing years and the primary and secondary cause of each closing, twenty-two dated events on licensing, policing, galleries and rezoning, and seventeen reported figures with their basis. Every row carries the URL of the source used.",
+      "domain": [
+        "music",
+        "culture",
+        "nightlife",
+        "united-states",
+        "urban-history"
+      ],
+      "snapshot": "Author compilation from sources retrieved on 3 December 2026",
+      "source": {
+        "publisher": "Diogo Ribeiro (compilation of public sources listed per row)",
+        "url": "https://github.com/DiogoRibeiro7/data/tree/main/datasets/new-york-dance-clubs-1977-2018-2026-12-03"
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/new-york-dance-clubs-1977-2018-2026-12-03"
+    },
+    {
+      "id": "nypd-murders-1939-2017-2026-12-03",
+      "title": "New York City murders, 1939-2017: the NYPD historical murder count table",
+      "description": "The table of annual murder counts, rates per 100,000 and population basis printed in the NYPD press release of 5 January 2018 on the fewest annual murders in the modern era. Transcribed by hand because the publication portal could not be reached from the compiling environment. The NYPD notes that the statistics are preliminary and subject to revision.",
+      "domain": [
+        "crime",
+        "public-safety",
+        "united-states",
+        "new-york-city"
+      ],
+      "snapshot": "Press release dated 5 January 2018 on the NYC Government Publications Portal, read on 3 December 2026",
+      "source": {
+        "publisher": "New York City Police Department (press release), transcribed by Diogo Ribeiro",
+        "url": "https://a860-gpp.nyc.gov/downloads/k3569494s?locale=en"
+      },
+      "license": {
+        "name": "Public record of the City of New York (facts), transcription under CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/nypd-murders-1939-2017-2026-12-03"
+    },
+    {
       "id": "oecd-household-balance-sheets-usa-deu-2026-12-04",
       "title": "OECD financial dashboard, every measure, United States and Germany: household balance sheets and the composition of household financial assets",
       "description": "One OECD SDMX-CSV response, kept byte for byte. The OECD financial dashboard (DSD_FIN_DASH@DF_FIN_DASH) for the United States and Germany, annual, 1995 to 2025, with all 55 measure and unit combinations the OECD publishes for the two areas. It adds what the earlier dashboard snapshot oecd-household-distribution-sector-debt-2026-12-01 does not hold - the shares of currency and deposits, debt securities, equity, investment fund shares, pension entitlements and life insurance in household financial assets, and household financial assets relative to gross and net disposable income - together with household net worth, net financial worth and debt. Snapshotted because the OECD API serves only the current vintage.",

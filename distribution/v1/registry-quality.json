@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 51,
-    "dataset_count": 51,
-    "file_count": 340,
-    "verified_checksum_files": 340
+    "complete_license_datasets": 53,
+    "dataset_count": 53,
+    "file_count": 344,
+    "verified_checksum_files": 344
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -43,6 +43,8 @@
       "ine-portugal-metro-ridership-2026-12-01",
       "ine-portugal-municipal-infrastructure-2026-12-01",
       "ine-portugal-municipal-population-2023",
+      "new-york-dance-clubs-1977-2018-2026-12-03",
+      "nypd-murders-1939-2017-2026-12-03",
       "oecd-household-balance-sheets-usa-deu-2026-12-04",
       "oecd-household-distribution-sector-debt-2026-12-01",
       "oecd-share-prices-bond-yields-cpi",
@@ -61,7 +63,7 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 51,
+    "current_dataset_count": 53,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -97,6 +99,8 @@
       "ine-portugal-municipal-infrastructure-2026-12-01",
       "ine-portugal-municipal-population-2023",
       "ine-portugal-new-lease-rents",
+      "new-york-dance-clubs-1977-2018-2026-12-03",
+      "nypd-murders-1939-2017-2026-12-03",
       "oecd-household-balance-sheets-usa-deu-2026-12-04",
       "oecd-household-distribution-sector-debt-2026-12-01",
       "oecd-share-prices-bond-yields-cpi",
@@ -138,9 +142,9 @@
       "displacement-risk-lab-dynamodb",
       "medium-blog"
     ],
-    "active_relationship_count": 54,
-    "canonical_dataset_adoption_coverage": 0.9803921568627451,
-    "canonical_datasets_with_consumers": 50,
+    "active_relationship_count": 56,
+    "canonical_dataset_adoption_coverage": 0.9811320754716981,
+    "canonical_datasets_with_consumers": 52,
     "canonical_datasets_without_consumers": 1,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
@@ -176,6 +180,8 @@
       "ine-portugal-metro-ridership-2026-12-01",
       "ine-portugal-municipal-infrastructure-2026-12-01",
       "ine-portugal-municipal-population-2023",
+      "new-york-dance-clubs-1977-2018-2026-12-03",
+      "nypd-murders-1939-2017-2026-12-03",
       "oecd-household-balance-sheets-usa-deu-2026-12-04",
       "oecd-household-distribution-sector-debt-2026-12-01",
       "oecd-share-prices-bond-yields-cpi",
@@ -208,7 +214,7 @@
     "migration_planned_count": 0,
     "migration_required_count": 0,
     "migration_retained_count": 0,
-    "pinned_contract_count": 54,
+    "pinned_contract_count": 56,
     "pinned_contract_coverage": 1.0,
     "uncovered_datasets_without_consumers": []
   },
