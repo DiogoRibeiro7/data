@@ -143,3 +143,40 @@ and approval of the [dataset proposal](https://github.com/DiogoRibeiro7/data/iss
 promote the exact files under the registry's immutable snapshot and
 adoption rules. Any subsequent consumer must pin the accepted commit and
 hashes. The new schema audit is not a real electoral panel or model result.
+
+## Canonical registration review (4 December 2026)
+
+The recovered artifact from [run 47222718194](https://github.com/DiogoRibeiro7/data/actions/runs/47222718194)
+(artifact 15781274063) was downloaded and inspected locally. Both original
+file SHA-256 and publisher MD5 values matched the receipt independently.
+The artifact ZIP SHA-256 is
+`f51a72ff296be2fc6e7c8b92cccb379e86ee4c057de323b5dafdc8967b611c0b`;
+its schema audit SHA-256 is
+`7f7ff29bea335e45573d441c4ffa44ced862135c6b58e98081b84756278ca21f`.
+
+Read-only SQLite inspection confirmed 40 tables/views; 845 distinct
+national parliamentary elections and 183 European Parliament elections,
+1,621 cabinets, 1,707 parties and 37 countries. Filtering national
+parliamentary election dates to 1952–2025 gives 610 candidates, not an
+eligible analysis sample. The latest source election is June 2023.
+Seven cabinet-party duplicate key groups and 37 cabinets with no recorded
+PM flag require documented review in normalization. The source codebook
+covers established democracies and uses experimental coverage before 1945.
+Source party identities and alliance conventions must be retained and
+reviewed rather than assumed comparable.
+
+The [registration script](../../scripts/promote_reviewed_parlgov.py)
+stages the exact source files under `datasets/parlgov-2024-v1/`, but does
+not commit or push them. The canonical-adoption policy records a temporary
+exemption until the real companion consumer is implemented. No source
+data are re-downloaded and no consumer contract is fabricated.
+
+The [registration workflow](../../.github/workflows/register-reviewed-parlgov.yml)
+runs a read-only staging/validation job on relevant PRs, regenerates the
+repository reports and static distribution, and saves a binary-safe
+registration patch for review. After merging the implementation, dispatch
+the workflow on main to create the separate
+`data/parlgov-2024-v1-canonical` branch. It refuses to overwrite an existing
+branch and does not write main. Review and merge the resulting dataset
+registration PR before declaring canonical adoption. If the original
+candidate artifact expires, stop rather than select another vintage.
