@@ -47,7 +47,7 @@ class PromotionTests(unittest.TestCase):
             self.make_root(root)
             policy = root / "reports" / "canonical-adoption-policy.json"
             original = policy.read_bytes()
-            with self.assertRaises(OSError):
+            with self.assertRaisesRegex(ValueError, "Expected regular file"):
                 promotion.promote(root / "absent", root)
             self.assertEqual(policy.read_bytes(), original)
             self.assertEqual(list((root / "datasets").iterdir()), [])
