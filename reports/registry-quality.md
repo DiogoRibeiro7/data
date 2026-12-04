@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **51**
-- Canonical files: **340**
-- Files with verified SHA-256: **340**
-- Canonical datasets with complete licence metadata: **51**
+- Canonical datasets: **53**
+- Canonical files: **344**
+- Files with verified SHA-256: **344**
+- Canonical datasets with complete licence metadata: **53**
 
 ## External sources
 
@@ -64,11 +64,11 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **4**
-- Active canonical relationships: **54**
+- Active canonical relationships: **56**
 - Deprecated relationships: **0**
-- Pinned contracts: **54 / 54**
+- Pinned contracts: **56 / 56**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **50**
+- Canonical datasets with >=1 active consumer: **52**
 - Canonical datasets with zero active consumers: **1**
 - Canonical dataset adoption coverage: **98%**
 - Lifecycle migration coverage: **100%** (0 / 0)
@@ -85,9 +85,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **51**
-- Added since baseline: **49**
-- Added with active consumers: **48**
+- Current canonical datasets: **53**
+- Added since baseline: **51**
+- Added with active consumers: **50**
 - Added with exemptions: **1**
 - Uncovered canonical datasets: **0**
 
@@ -127,6 +127,8 @@ Datasets added since baseline:
 - `ine-portugal-municipal-infrastructure-2026-12-01`
 - `ine-portugal-municipal-population-2023`
 - `ine-portugal-new-lease-rents`
+- `new-york-dance-clubs-1977-2018-2026-12-03`
+- `nypd-murders-1939-2017-2026-12-03`
 - `oecd-household-balance-sheets-usa-deu-2026-12-04`
 - `oecd-household-distribution-sector-debt-2026-12-01`
 - `oecd-share-prices-bond-yields-cpi`

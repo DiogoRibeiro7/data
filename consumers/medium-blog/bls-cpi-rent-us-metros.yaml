@@ -23,3 +23,7 @@ notes: >
   SHA-256 of each file in data_sources/bls-cpi-rent-us-metros.json;
   rent-or-buy-us/fetch.py downloads them at every run and stops if any byte
   differs.
+  Folder new-york-dance-clubs (branch new-york-dance-clubs, commit
+  7f653495425d05ade075a01edd9d78d46c2523dc) reuses three of the files at the same
+  registry commit, CPIAUCNS, CUUR0000SEHA and CUUSA101SEHA, through
+  data_sources/new-york-dance-clubs-bls-rent.json, with the same checks.

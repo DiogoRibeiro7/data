@@ -1,0 +1,36 @@
+schema_version: 1
+id: nypd-murders-1939-2017-2026-12-03
+title: 'New York City murders, 1939-2017: the NYPD historical murder count table'
+description: The table of annual murder counts, rates per 100,000 and population basis printed in the NYPD press
+  release of 5 January 2018 on the fewest annual murders in the modern era. Transcribed by hand because the
+  publication portal could not be reached from the compiling environment. The NYPD notes that the statistics are
+  preliminary and subject to revision.
+domain:
+- crime
+- public-safety
+- united-states
+- new-york-city
+source:
+  publisher: New York City Police Department (press release), transcribed by Diogo Ribeiro
+  url: https://a860-gpp.nyc.gov/downloads/k3569494s?locale=en
+  retrieved_at: '2026-12-03'
+  snapshot: Press release dated 5 January 2018 on the NYC Government Publications Portal, read on 3 December 2026
+license:
+  name: Public record of the City of New York (facts), transcription under CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistribution: allowed
+citation:
+  text: 'New York City Police Department (2018). Fewest Annual Murders and Shooting Incidents Ever Recorded in the
+    Modern Era, press release, 5 January 2018. Table transcribed in DiogoRibeiro7/data, dataset
+    nypd-murders-1939-2017-2026-12-03.'
+  url: https://a860-gpp.nyc.gov/downloads/k3569494s?locale=en
+files:
+- path: raw/nypd_murders_1939_2017.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 0a7dd7a4435f521a4df866d621f362d28f700f1aa93065faf75c27697200007d
+  row_count: 79
+  column_count: 4
+  notes: 'One row per year, 1939-2017: murders, rate per 100,000 and the population used for the rate, all as printed. The printed rates are truncated rather than rounded, and every row except 1959 and 1960 reproduces from the count and the population to one decimal. For 1959 and 1960 the printed rate (4.6) does not match the count and population (5.0), kept as printed. The population basis changes only at census or estimate updates. Other NYPD publications give slightly different totals for some years (for example 2,262 for 1990).'
+lineage: []

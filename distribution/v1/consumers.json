@@ -481,6 +481,30 @@
       "status": "active"
     },
     {
+      "consumer_commit": "7f653495425d05ade075a01edd9d78d46c2523dc",
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "new-york-dance-clubs-1977-2018-2026-12-03",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/7f653495425d05ade075a01edd9d78d46c2523dc/data_sources/new-york-dance-clubs-1977-2018-2026-12-03.json",
+      "path": "datasets/new-york-dance-clubs-1977-2018-2026-12-03/raw/venues.csv",
+      "registry_commit": "83ac6af93292f7520abaeb4c4d637ae31295fad3",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "8f78b9926ca4fa80d38e3cc992cb177dd5c93dc849e89e7f0573b4d089f66dfb",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "7f653495425d05ade075a01edd9d78d46c2523dc",
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "nypd-murders-1939-2017-2026-12-03",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/7f653495425d05ade075a01edd9d78d46c2523dc/data_sources/nypd-murders-1939-2017-2026-12-03.json",
+      "path": "datasets/nypd-murders-1939-2017-2026-12-03/raw/nypd_murders_1939_2017.csv",
+      "registry_commit": "83ac6af93292f7520abaeb4c4d637ae31295fad3",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "0a7dd7a4435f521a4df866d621f362d28f700f1aa93065faf75c27697200007d",
+      "status": "active"
+    },
+    {
       "consumer_commit": "a3448f216a66520a486f33ccec82dd965502ec9a",
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
