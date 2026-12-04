@@ -22,3 +22,5 @@ notes: >
   and SHA-256 of each file in data_sources/oecd-share-prices-bond-yields-cpi.json;
   long-horizon-stock-risk/fetch.py downloads them at every run and stops if any
   byte differs.
+  Folder us-germany-gdp-gap reads finmark_share.csv and prices_cpi.csv through the
+  same contract (Medium-Blog commit a3448f2), with the same byte check.
