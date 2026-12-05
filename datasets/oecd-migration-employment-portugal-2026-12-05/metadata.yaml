@@ -29,8 +29,11 @@ files:
   format: csv
   encoding: utf-8
   compression: null
-  sha256: 4863dff3d0f1696d9db03521be5cc57cf9764dafc203ceb6197709823deb426c
-  notes: 'Exact API response, 33192 bytes. URL: https://sdmx.oecd.org/public/rest/data/OECD.ELS.IMD,DSD_MIG@DF_MIG_EMP_EDU,/PRT.......?startPeriod=2005&format=csvfilewithlabels&dimensionAtObservation=AllDimensions'
+  sha256: 9f2383f1df4b5b59585333bb260cdbc656bbcbb353d6f8b2c3ba56a7991caf55
+  notes: 'Exact API response, 33192 bytes. URL: https://sdmx.oecd.org/public/rest/data/OECD.ELS.IMD,DSD_MIG@DF_MIG_EMP_EDU,/PRT.......?startPeriod=2005&format=csvfilewithlabels&dimensionAtObservation=AllDimensions
+    Line endings normalised from CRLF to LF by the repository''s .gitattributes (*.csv eol=lf); the SHA-256 above is
+    of the stored LF bytes. The response as served (CRLF, 33192 bytes) had SHA-256 4863dff3d0f1696d9db03521be5cc57cf9764dafc203ceb6197709823deb426c,
+    recorded in raw/manifest.json.'
 - path: raw/manifest.json
   role: raw
   format: json
