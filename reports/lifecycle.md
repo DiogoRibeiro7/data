@@ -3,13 +3,13 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **57**
-- Active: **57**
+- Canonical datasets: **61**
+- Active: **61**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **59**
-- Current consumer relationships: **59**
+- Active consumer relationships: **63**
+- Current consumer relationships: **63**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -42,6 +42,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-material-use` | active | -- | eurostat-material-use | 1 | 0 |
 | `eurostat-portugal-births-age-groups-2026-12-02` | active | -- | eurostat-portugal-births-age-groups-2026-12-02 | 1 | 0 |
 | `eurostat-portugal-government-finance-2026-12-01` | active | -- | eurostat-portugal-government-finance-2026-12-01 | 1 | 0 |
+| `eurostat-portugal-population-revision-2026-12-05` | active | -- | eurostat-portugal-population-revision-2026-12-05 | 1 | 0 |
 | `eurostat-regional-employment-pt-2026-12-01` | active | -- | eurostat-regional-employment-pt-2026-12-01 | 1 | 0 |
 | `eurostat-rrf-government-flows-2026-12-01` | active | -- | eurostat-rrf-government-flows-2026-12-01 | 1 | 0 |
 | `eurostat-services-energy-time` | active | -- | eurostat-services-energy-time | 2 | 0 |
@@ -59,6 +60,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `nypd-murders-1939-2017-2026-12-03` | active | -- | nypd-murders-1939-2017-2026-12-03 | 1 | 0 |
 | `oecd-household-balance-sheets-usa-deu-2026-12-04` | active | -- | oecd-household-balance-sheets-usa-deu-2026-12-04 | 1 | 0 |
 | `oecd-household-distribution-sector-debt-2026-12-01` | active | -- | oecd-household-distribution-sector-debt-2026-12-01 | 1 | 0 |
+| `oecd-migration-employment-portugal-2026-12-05` | active | -- | oecd-migration-employment-portugal-2026-12-05 | 1 | 0 |
 | `oecd-share-prices-bond-yields-cpi` | active | -- | oecd-share-prices-bond-yields-cpi | 1 | 0 |
 | `oecd-trade-union-density-eu12-2026-12-02` | active | -- | oecd-trade-union-density-eu12-2026-12-02 | 1 | 0 |
 | `oecd-union-density-life-expectancy-2026-12-02` | active | -- | oecd-union-density-life-expectancy-2026-12-02 | 1 | 0 |
@@ -67,6 +69,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `parlgov-2024-v1` | active | -- | parlgov-2024-v1 | 0 | 0 |
 | `portal-base-contracts-extract-2026-11-29` | active | -- | portal-base-contracts-extract-2026-11-29 | 1 | 0 |
 | `portugal-electronic-music-1990s-2026-12-02` | active | -- | portugal-electronic-music-1990s-2026-12-02 | 1 | 0 |
+| `portugal-gdp-population-revision-anchors-2026-12-05` | active | -- | portugal-gdp-population-revision-anchors-2026-12-05 | 1 | 0 |
 | `san-francisco-dance-floor-1966-2025-2026-12-04` | active | -- | san-francisco-dance-floor-1966-2025-2026-12-04 | 1 | 0 |
 | `sf-rent-board-ellis-notices-1997-2026-2026-12-04` | active | -- | sf-rent-board-ellis-notices-1997-2026-2026-12-04 | 1 | 0 |
 | `sfdph-aids-cases-deaths-1980-2025-2026-12-04` | active | -- | sfdph-aids-cases-deaths-1980-2025-2026-12-04 | 1 | 0 |
@@ -76,6 +79,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `ucdp-ged-25-1` | active | -- | ucdp-ged-25-1 | 1 | 0 |
 | `unhcr-refugee-population-2024` | active | -- | unhcr-refugee-population-2024 | 1 | 0 |
 | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | active | -- | world-bank-cwon-2024-gdp-resilience-2026-11-26 | 2 | 0 |
+| `world-bank-portugal-gdp-history-2026-12-05` | active | -- | world-bank-portugal-gdp-history-2026-12-05 | 1 | 0 |
 | `world-bank-wdi-gdp-resilience-2026-11-26` | active | -- | world-bank-wdi-gdp-resilience-2026-11-26 | 2 | 0 |
 | `world-bank-wgi-2026-12-01` | active | -- | world-bank-wgi-2026-12-01 | 1 | 0 |
 
@@ -115,6 +119,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `eurostat-material-use` | current | `eurostat-material-use` | -- |
 | `medium-blog` | `eurostat-portugal-births-age-groups-2026-12-02` | current | `eurostat-portugal-births-age-groups-2026-12-02` | -- |
 | `medium-blog` | `eurostat-portugal-government-finance-2026-12-01` | current | `eurostat-portugal-government-finance-2026-12-01` | -- |
+| `medium-blog` | `eurostat-portugal-population-revision-2026-12-05` | current | `eurostat-portugal-population-revision-2026-12-05` | -- |
 | `medium-blog` | `eurostat-regional-employment-pt-2026-12-01` | current | `eurostat-regional-employment-pt-2026-12-01` | -- |
 | `medium-blog` | `eurostat-rrf-government-flows-2026-12-01` | current | `eurostat-rrf-government-flows-2026-12-01` | -- |
 | `medium-blog` | `eurostat-services-energy-time` | current | `eurostat-services-energy-time` | -- |
@@ -131,12 +136,14 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `nypd-murders-1939-2017-2026-12-03` | current | `nypd-murders-1939-2017-2026-12-03` | -- |
 | `medium-blog` | `oecd-household-balance-sheets-usa-deu-2026-12-04` | current | `oecd-household-balance-sheets-usa-deu-2026-12-04` | -- |
 | `medium-blog` | `oecd-household-distribution-sector-debt-2026-12-01` | current | `oecd-household-distribution-sector-debt-2026-12-01` | -- |
+| `medium-blog` | `oecd-migration-employment-portugal-2026-12-05` | current | `oecd-migration-employment-portugal-2026-12-05` | -- |
 | `medium-blog` | `oecd-share-prices-bond-yields-cpi` | current | `oecd-share-prices-bond-yields-cpi` | -- |
 | `medium-blog` | `oecd-trade-union-density-eu12-2026-12-02` | current | `oecd-trade-union-density-eu12-2026-12-02` | -- |
 | `medium-blog` | `oecd-union-density-life-expectancy-2026-12-02` | current | `oecd-union-density-life-expectancy-2026-12-02` | -- |
 | `medium-blog` | `online-retail-ii` | current | `online-retail-ii` | -- |
 | `medium-blog` | `portal-base-contracts-extract-2026-11-29` | current | `portal-base-contracts-extract-2026-11-29` | -- |
 | `medium-blog` | `portugal-electronic-music-1990s-2026-12-02` | current | `portugal-electronic-music-1990s-2026-12-02` | -- |
+| `medium-blog` | `portugal-gdp-population-revision-anchors-2026-12-05` | current | `portugal-gdp-population-revision-anchors-2026-12-05` | -- |
 | `medium-blog` | `san-francisco-dance-floor-1966-2025-2026-12-04` | current | `san-francisco-dance-floor-1966-2025-2026-12-04` | -- |
 | `medium-blog` | `sf-rent-board-ellis-notices-1997-2026-2026-12-04` | current | `sf-rent-board-ellis-notices-1997-2026-2026-12-04` | -- |
 | `medium-blog` | `sfdph-aids-cases-deaths-1980-2025-2026-12-04` | current | `sfdph-aids-cases-deaths-1980-2025-2026-12-04` | -- |
@@ -144,6 +151,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `sports-franchise-relocation-1950-2025` | current | `sports-franchise-relocation-1950-2025` | -- |
 | `medium-blog` | `structural-break-ar1-benchmark-2026` | current | `structural-break-ar1-benchmark-2026` | -- |
 | `medium-blog` | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | current | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | -- |
+| `medium-blog` | `world-bank-portugal-gdp-history-2026-12-05` | current | `world-bank-portugal-gdp-history-2026-12-05` | -- |
 | `medium-blog` | `world-bank-wdi-gdp-resilience-2026-11-26` | current | `world-bank-wdi-gdp-resilience-2026-11-26` | -- |
 | `medium-blog` | `world-bank-wgi-2026-12-01` | current | `world-bank-wgi-2026-12-01` | -- |
 

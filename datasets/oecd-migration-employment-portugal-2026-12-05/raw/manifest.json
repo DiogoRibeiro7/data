@@ -1,0 +1,15 @@
+{
+  "files": [
+    {
+      "bytes": 33192,
+      "path": "oecd_mig_emp_edu_prt.csv",
+      "retrieved_utc": "2026-12-05T06:59:47.110340+00:00",
+      "rows": 88,
+      "sha256": "4863dff3d0f1696d9db03521be5cc57cf9764dafc203ceb6197709823deb426c",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.IMD,DSD_MIG@DF_MIG_EMP_EDU,/PRT.......?startPeriod=2005&format=csvfilewithlabels&dimensionAtObservation=AllDimensions"
+    }
+  ],
+  "reuse_policy": "https://www.oecd.org/en/about/terms-conditions.html",
+  "source": "OECD",
+  "status": "candidate-not-canonical"
+}

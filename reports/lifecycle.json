@@ -227,6 +227,14 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "eurostat-portugal-population-revision-2026-12-05",
+      "preferred_dataset_id": "eurostat-portugal-population-revision-2026-12-05",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "eurostat-regional-employment-pt-2026-12-01",
       "preferred_dataset_id": "eurostat-regional-employment-pt-2026-12-01",
       "rationale": null,
@@ -355,6 +363,14 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "oecd-migration-employment-portugal-2026-12-05",
+      "preferred_dataset_id": "oecd-migration-employment-portugal-2026-12-05",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "oecd-share-prices-bond-yields-cpi",
       "preferred_dataset_id": "oecd-share-prices-bond-yields-cpi",
       "rationale": null,
@@ -397,6 +413,14 @@
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "portugal-electronic-music-1990s-2026-12-02",
       "preferred_dataset_id": "portugal-electronic-music-1990s-2026-12-02",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "portugal-gdp-population-revision-anchors-2026-12-05",
+      "preferred_dataset_id": "portugal-gdp-population-revision-anchors-2026-12-05",
       "rationale": null,
       "status": "current"
     },
@@ -453,6 +477,14 @@
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "world-bank-cwon-2024-gdp-resilience-2026-11-26",
       "preferred_dataset_id": "world-bank-cwon-2024-gdp-resilience-2026-11-26",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "world-bank-portugal-gdp-history-2026-12-05",
+      "preferred_dataset_id": "world-bank-portugal-gdp-history-2026-12-05",
       "rationale": null,
       "status": "current"
     },
@@ -794,6 +826,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "eurostat-portugal-population-revision-2026-12-05",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-portugal-population-revision-2026-12-05",
+      "replacement_chain": [
+        "eurostat-portugal-population-revision-2026-12-05"
+      ],
+      "status": "active",
+      "title": "Eurostat: Portugal national accounts, two population bases, price levels and LFS employment rates, retrieved 5 December 2026"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "eurostat-regional-employment-pt-2026-12-01",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -1049,6 +1096,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "oecd-migration-employment-portugal-2026-12-05",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "oecd-migration-employment-portugal-2026-12-05",
+      "replacement_chain": [
+        "oecd-migration-employment-portugal-2026-12-05"
+      ],
+      "status": "active",
+      "title": "OECD International Migration Database: employment by place of birth and education, Portugal, from 2005, retrieved 5 December 2026"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "oecd-share-prices-bond-yields-cpi",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -1163,6 +1225,21 @@
       ],
       "status": "active",
       "title": "Portuguese electronic dance music, 1982-2026: a dated timeline, reported figures and Kaos Records catalogue milestones"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "portugal-gdp-population-revision-anchors-2026-12-05",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "portugal-gdp-population-revision-anchors-2026-12-05",
+      "replacement_chain": [
+        "portugal-gdp-population-revision-anchors-2026-12-05"
+      ],
+      "status": "active",
+      "title": "Portugal GDP per capita and the 2026 population revision: declared remuneration per job, official anchors and rebenchmarking episodes"
     },
     {
       "active_consumer_count": 1,
@@ -1300,6 +1377,21 @@
       "title": "World Bank CWON 2024: real wealth per capita and components, 33 requested countries, 1995–2020"
     },
     {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "world-bank-portugal-gdp-history-2026-12-05",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "world-bank-portugal-gdp-history-2026-12-05",
+      "replacement_chain": [
+        "world-bank-portugal-gdp-history-2026-12-05"
+      ],
+      "status": "active",
+      "title": "World Bank WDI: eight Portugal indicators, full history (GDP, deflator, population, labour force), retrieved 5 December 2026"
+    },
+    {
       "active_consumer_count": 2,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -1333,10 +1425,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 59,
-    "active_count": 57,
-    "canonical_dataset_count": 57,
-    "current_consumer_relationship_count": 59,
+    "active_consumer_relationship_count": 63,
+    "active_count": 61,
+    "canonical_dataset_count": 61,
+    "current_consumer_relationship_count": 63,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,

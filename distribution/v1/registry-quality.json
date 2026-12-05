@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 57,
-    "dataset_count": 57,
-    "file_count": 352,
-    "verified_checksum_files": 352
+    "complete_license_datasets": 61,
+    "dataset_count": 61,
+    "file_count": 375,
+    "verified_checksum_files": 375
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -32,6 +32,7 @@
       "eurostat-material-use",
       "eurostat-portugal-births-age-groups-2026-12-02",
       "eurostat-portugal-government-finance-2026-12-01",
+      "eurostat-portugal-population-revision-2026-12-05",
       "eurostat-regional-employment-pt-2026-12-01",
       "eurostat-rrf-government-flows-2026-12-01",
       "eurostat-services-energy-time",
@@ -48,12 +49,14 @@
       "nypd-murders-1939-2017-2026-12-03",
       "oecd-household-balance-sheets-usa-deu-2026-12-04",
       "oecd-household-distribution-sector-debt-2026-12-01",
+      "oecd-migration-employment-portugal-2026-12-05",
       "oecd-share-prices-bond-yields-cpi",
       "oecd-trade-union-density-eu12-2026-12-02",
       "oecd-union-density-life-expectancy-2026-12-02",
       "ons-gross-median-weekly-pay",
       "portal-base-contracts-extract-2026-11-29",
       "portugal-electronic-music-1990s-2026-12-02",
+      "portugal-gdp-population-revision-anchors-2026-12-05",
       "san-francisco-dance-floor-1966-2025-2026-12-04",
       "sf-rent-board-ellis-notices-1997-2026-2026-12-04",
       "sfdph-aids-cases-deaths-1980-2025-2026-12-04",
@@ -62,12 +65,13 @@
       "structural-break-ar1-benchmark-2026",
       "unhcr-refugee-population-2024",
       "world-bank-cwon-2024-gdp-resilience-2026-11-26",
+      "world-bank-portugal-gdp-history-2026-12-05",
       "world-bank-wdi-gdp-resilience-2026-11-26",
       "world-bank-wgi-2026-12-01"
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 57,
+    "current_dataset_count": 61,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -90,6 +94,7 @@
       "eurostat-material-use",
       "eurostat-portugal-births-age-groups-2026-12-02",
       "eurostat-portugal-government-finance-2026-12-01",
+      "eurostat-portugal-population-revision-2026-12-05",
       "eurostat-regional-employment-pt-2026-12-01",
       "eurostat-rrf-government-flows-2026-12-01",
       "eurostat-services-energy-time",
@@ -107,6 +112,7 @@
       "nypd-murders-1939-2017-2026-12-03",
       "oecd-household-balance-sheets-usa-deu-2026-12-04",
       "oecd-household-distribution-sector-debt-2026-12-01",
+      "oecd-migration-employment-portugal-2026-12-05",
       "oecd-share-prices-bond-yields-cpi",
       "oecd-trade-union-density-eu12-2026-12-02",
       "oecd-union-density-life-expectancy-2026-12-02",
@@ -114,6 +120,7 @@
       "parlgov-2024-v1",
       "portal-base-contracts-extract-2026-11-29",
       "portugal-electronic-music-1990s-2026-12-02",
+      "portugal-gdp-population-revision-anchors-2026-12-05",
       "san-francisco-dance-floor-1966-2025-2026-12-04",
       "sf-rent-board-ellis-notices-1997-2026-2026-12-04",
       "sfdph-aids-cases-deaths-1980-2025-2026-12-04",
@@ -122,6 +129,7 @@
       "structural-break-ar1-benchmark-2026",
       "unhcr-refugee-population-2024",
       "world-bank-cwon-2024-gdp-resilience-2026-11-26",
+      "world-bank-portugal-gdp-history-2026-12-05",
       "world-bank-wdi-gdp-resilience-2026-11-26",
       "world-bank-wgi-2026-12-01"
     ],
@@ -151,9 +159,9 @@
       "displacement-risk-lab-dynamodb",
       "medium-blog"
     ],
-    "active_relationship_count": 59,
-    "canonical_dataset_adoption_coverage": 0.9649122807017544,
-    "canonical_datasets_with_consumers": 55,
+    "active_relationship_count": 63,
+    "canonical_dataset_adoption_coverage": 0.9672131147540983,
+    "canonical_datasets_with_consumers": 59,
     "canonical_datasets_without_consumers": 2,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
@@ -177,6 +185,7 @@
       "eurostat-material-use",
       "eurostat-portugal-births-age-groups-2026-12-02",
       "eurostat-portugal-government-finance-2026-12-01",
+      "eurostat-portugal-population-revision-2026-12-05",
       "eurostat-regional-employment-pt-2026-12-01",
       "eurostat-rrf-government-flows-2026-12-01",
       "eurostat-services-energy-time",
@@ -193,6 +202,7 @@
       "nypd-murders-1939-2017-2026-12-03",
       "oecd-household-balance-sheets-usa-deu-2026-12-04",
       "oecd-household-distribution-sector-debt-2026-12-01",
+      "oecd-migration-employment-portugal-2026-12-05",
       "oecd-share-prices-bond-yields-cpi",
       "oecd-trade-union-density-eu12-2026-12-02",
       "oecd-union-density-life-expectancy-2026-12-02",
@@ -200,6 +210,7 @@
       "ons-gross-median-weekly-pay",
       "portal-base-contracts-extract-2026-11-29",
       "portugal-electronic-music-1990s-2026-12-02",
+      "portugal-gdp-population-revision-anchors-2026-12-05",
       "san-francisco-dance-floor-1966-2025-2026-12-04",
       "sf-rent-board-ellis-notices-1997-2026-2026-12-04",
       "sfdph-aids-cases-deaths-1980-2025-2026-12-04",
@@ -209,6 +220,7 @@
       "ucdp-ged-25-1",
       "unhcr-refugee-population-2024",
       "world-bank-cwon-2024-gdp-resilience-2026-11-26",
+      "world-bank-portugal-gdp-history-2026-12-05",
       "world-bank-wdi-gdp-resilience-2026-11-26",
       "world-bank-wgi-2026-12-01"
     ],
@@ -228,7 +240,7 @@
     "migration_planned_count": 0,
     "migration_required_count": 0,
     "migration_retained_count": 0,
-    "pinned_contract_count": 59,
+    "pinned_contract_count": 63,
     "pinned_contract_coverage": 1.0,
     "uncovered_datasets_without_consumers": []
   },

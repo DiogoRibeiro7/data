@@ -222,6 +222,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "eurostat-portugal-population-revision-2026-12-05",
+      "license_name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+      "metadata_path": "datasets/eurostat-portugal-population-revision-2026-12-05/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Eurostat: Portugal national accounts, two population bases, price levels and LFS employment rates, retrieved 5 December 2026"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "eurostat-regional-employment-pt-2026-12-01",
       "license_name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
       "metadata_path": "datasets/eurostat-regional-employment-pt-2026-12-01/metadata.yaml",
@@ -375,6 +384,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "oecd-migration-employment-portugal-2026-12-05",
+      "license_name": "Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024)",
+      "metadata_path": "datasets/oecd-migration-employment-portugal-2026-12-05/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "OECD International Migration Database: employment by place of birth and education, Portugal, from 2005, retrieved 5 December 2026"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "oecd-share-prices-bond-yields-cpi",
       "license_name": "Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024)",
       "metadata_path": "datasets/oecd-share-prices-bond-yields-cpi/metadata.yaml",
@@ -444,6 +462,15 @@
       "reason": "canonical metadata explicitly permits redistribution",
       "redistribution": "allowed",
       "title": "Portuguese electronic dance music, 1982-2026: a dated timeline, reported figures and Kaos Records catalogue milestones"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "portugal-gdp-population-revision-anchors-2026-12-05",
+      "license_name": "Facts from official statistics with attribution to each source; compilation under CC BY 4.0",
+      "metadata_path": "datasets/portugal-gdp-population-revision-anchors-2026-12-05/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Portugal GDP per capita and the 2026 population revision: declared remuneration per job, official anchors and rebenchmarking episodes"
     },
     {
       "byte_archive_eligibility": "eligible",
@@ -525,6 +552,15 @@
       "reason": "canonical metadata explicitly permits redistribution",
       "redistribution": "allowed",
       "title": "World Bank CWON 2024: real wealth per capita and components, 33 requested countries, 1995–2020"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "world-bank-portugal-gdp-history-2026-12-05",
+      "license_name": "CC BY 4.0 (World Bank dataset terms, attribution required)",
+      "metadata_path": "datasets/world-bank-portugal-gdp-history-2026-12-05/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "World Bank WDI: eight Portugal indicators, full history (GDP, deflator, population, labour force), retrieved 5 December 2026"
     },
     {
       "byte_archive_eligibility": "eligible",
@@ -1224,8 +1260,8 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 57,
-    "canonical_dataset_count": 57,
+    "canonical_byte_archive_eligible_count": 61,
+    "canonical_dataset_count": 61,
     "canonical_metadata_only_count": 0,
     "external_metadata_only_count": 109,
     "external_source_count": 109,

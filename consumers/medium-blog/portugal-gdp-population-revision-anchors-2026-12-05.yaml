@@ -1,0 +1,17 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: portugal-gdp-population-revision-anchors-2026-12-05
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 4cc241bb7dbe0f9bb9ba752faac351393315d189
+path: datasets/portugal-gdp-population-revision-anchors-2026-12-05/raw/declared_remuneration_per_job.csv
+sha256: 98c08a24135c07207783c863864f5e8417310f07f4aef1659a34d71e97b6ffd4
+consumer_commit: 4b823e9696b4dfe312a99e0290b0e8b84ba3fc95
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/4b823e9696b4dfe312a99e0290b0e8b84ba3fc95/data_sources/portugal-gdp-population-revision-anchors-2026-12-05.json
+notes: 'Folder portugal-gdp-population-revision-precision reads all 3 raw file(s) of the dataset, not only the one
+  named here: declared_remuneration_per_job.csv, anchors.csv, rebenchmark_episodes.csv. Medium-Blog records the
+  registry commit, URL, size and SHA-256 of each in data_sources/portugal-gdp-population-revision-anchors-2026-12-05.json,
+  and fetch.py stops if any byte differs. Consumer commit on branch portugal-gdp-population-revision-precision of
+  Medium-Blog (not yet merged).'
