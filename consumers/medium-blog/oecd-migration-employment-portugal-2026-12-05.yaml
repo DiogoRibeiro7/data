@@ -1,0 +1,16 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: oecd-migration-employment-portugal-2026-12-05
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 4cc241bb7dbe0f9bb9ba752faac351393315d189
+path: datasets/oecd-migration-employment-portugal-2026-12-05/raw/oecd_mig_emp_edu_prt.csv
+sha256: 9f2383f1df4b5b59585333bb260cdbc656bbcbb353d6f8b2c3ba56a7991caf55
+consumer_commit: 43571ead20e5e86f01921d67a380c9251ca3a3db
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/43571ead20e5e86f01921d67a380c9251ca3a3db/data_sources/oecd-migration-employment-portugal-2026-12-05.json
+notes: 'Folder portugal-gdp-population-revision-precision reads all 1 raw file(s) of the dataset, not only the one
+  named here: oecd_mig_emp_edu_prt.csv. Medium-Blog records the registry commit, URL, size and SHA-256 of each in
+  data_sources/oecd-migration-employment-portugal-2026-12-05.json, and fetch.py stops if any byte differs. Consumer
+  commit on branch portugal-gdp-population-revision-precision of Medium-Blog (not yet merged).'

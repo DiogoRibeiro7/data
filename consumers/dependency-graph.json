@@ -214,6 +214,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "eurostat-portugal-population-revision-2026-12-05",
+          "path": "datasets/eurostat-portugal-population-revision-2026-12-05/raw/nama_10_pe_pt.json",
+          "registry_commit": "4cc241bb7dbe0f9bb9ba752faac351393315d189",
+          "sha256": "0aa17deafb53dda9ea7c73f8a8f22b06503b5c0bec9ae9f97c146a98b22a48f9",
+          "status": "active"
+        },
+        {
           "dataset_id": "eurostat-regional-employment-pt-2026-12-01",
           "path": "datasets/eurostat-regional-employment-pt-2026-12-01/raw/employment_nuts2.json",
           "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
@@ -326,6 +333,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "oecd-migration-employment-portugal-2026-12-05",
+          "path": "datasets/oecd-migration-employment-portugal-2026-12-05/raw/oecd_mig_emp_edu_prt.csv",
+          "registry_commit": "4cc241bb7dbe0f9bb9ba752faac351393315d189",
+          "sha256": "9f2383f1df4b5b59585333bb260cdbc656bbcbb353d6f8b2c3ba56a7991caf55",
+          "status": "active"
+        },
+        {
           "dataset_id": "oecd-share-prices-bond-yields-cpi",
           "path": "datasets/oecd-share-prices-bond-yields-cpi/raw/finmark_share.csv",
           "registry_commit": "4a7bae8f116aea0831bd8f58e5fe993d74b667ce",
@@ -365,6 +379,13 @@
           "path": "datasets/portugal-electronic-music-1990s-2026-12-02/raw/timeline.csv",
           "registry_commit": "d34e2bc4d780503731bdd1ea5302ad1e48fa5da0",
           "sha256": "f809939ea963a247d3716cd39bdba4678ab8d1a5b8eb1498a49751bb5023865f",
+          "status": "active"
+        },
+        {
+          "dataset_id": "portugal-gdp-population-revision-anchors-2026-12-05",
+          "path": "datasets/portugal-gdp-population-revision-anchors-2026-12-05/raw/declared_remuneration_per_job.csv",
+          "registry_commit": "4cc241bb7dbe0f9bb9ba752faac351393315d189",
+          "sha256": "98c08a24135c07207783c863864f5e8417310f07f4aef1659a34d71e97b6ffd4",
           "status": "active"
         },
         {
@@ -414,6 +435,13 @@
           "path": "datasets/world-bank-cwon-2024-gdp-resilience-2026-11-26/raw/NW.TOW.PC.page-1.json",
           "registry_commit": "ce3cc0995411c124534408e2086772275ee2c7c8",
           "sha256": "f27d55c56eb7a9e01b5a7d0292248d1fc4935a93848a8da5375b925e9886b7aa",
+          "status": "active"
+        },
+        {
+          "dataset_id": "world-bank-portugal-gdp-history-2026-12-05",
+          "path": "datasets/world-bank-portugal-gdp-history-2026-12-05/raw/NY.GDP.MKTP.CN.json",
+          "registry_commit": "4cc241bb7dbe0f9bb9ba752faac351393315d189",
+          "sha256": "a1518d9d3ac3435334e43e98a7398a91a69860b566f791769caacddd50775629",
           "status": "active"
         },
         {
@@ -687,6 +715,18 @@
         }
       ]
     },
+    "eurostat-portugal-population-revision-2026-12-05": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/eurostat-portugal-population-revision-2026-12-05/raw/nama_10_pe_pt.json",
+          "registry_commit": "4cc241bb7dbe0f9bb9ba752faac351393315d189",
+          "sha256": "0aa17deafb53dda9ea7c73f8a8f22b06503b5c0bec9ae9f97c146a98b22a48f9",
+          "status": "active"
+        }
+      ]
+    },
     "eurostat-regional-employment-pt-2026-12-01": {
       "consumers": [
         {
@@ -895,6 +935,18 @@
         }
       ]
     },
+    "oecd-migration-employment-portugal-2026-12-05": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/oecd-migration-employment-portugal-2026-12-05/raw/oecd_mig_emp_edu_prt.csv",
+          "registry_commit": "4cc241bb7dbe0f9bb9ba752faac351393315d189",
+          "sha256": "9f2383f1df4b5b59585333bb260cdbc656bbcbb353d6f8b2c3ba56a7991caf55",
+          "status": "active"
+        }
+      ]
+    },
     "oecd-share-prices-bond-yields-cpi": {
       "consumers": [
         {
@@ -975,6 +1027,18 @@
           "path": "datasets/portugal-electronic-music-1990s-2026-12-02/raw/timeline.csv",
           "registry_commit": "d34e2bc4d780503731bdd1ea5302ad1e48fa5da0",
           "sha256": "f809939ea963a247d3716cd39bdba4678ab8d1a5b8eb1498a49751bb5023865f",
+          "status": "active"
+        }
+      ]
+    },
+    "portugal-gdp-population-revision-anchors-2026-12-05": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/portugal-gdp-population-revision-anchors-2026-12-05/raw/declared_remuneration_per_job.csv",
+          "registry_commit": "4cc241bb7dbe0f9bb9ba752faac351393315d189",
+          "sha256": "98c08a24135c07207783c863864f5e8417310f07f4aef1659a34d71e97b6ffd4",
           "status": "active"
         }
       ]
@@ -1091,6 +1155,18 @@
           "path": "datasets/world-bank-cwon-2024-gdp-resilience-2026-11-26/raw/NW.TOW.PC.page-1.json",
           "registry_commit": "ce3cc0995411c124534408e2086772275ee2c7c8",
           "sha256": "f27d55c56eb7a9e01b5a7d0292248d1fc4935a93848a8da5375b925e9886b7aa",
+          "status": "active"
+        }
+      ]
+    },
+    "world-bank-portugal-gdp-history-2026-12-05": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/world-bank-portugal-gdp-history-2026-12-05/raw/NY.GDP.MKTP.CN.json",
+          "registry_commit": "4cc241bb7dbe0f9bb9ba752faac351393315d189",
+          "sha256": "a1518d9d3ac3435334e43e98a7398a91a69860b566f791769caacddd50775629",
           "status": "active"
         }
       ]

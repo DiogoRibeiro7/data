@@ -1,0 +1,18 @@
+schema_version: 1
+status: active
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+dataset_id: eurostat-portugal-population-revision-2026-12-05
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 4cc241bb7dbe0f9bb9ba752faac351393315d189
+path: datasets/eurostat-portugal-population-revision-2026-12-05/raw/nama_10_pe_pt.json
+sha256: 0aa17deafb53dda9ea7c73f8a8f22b06503b5c0bec9ae9f97c146a98b22a48f9
+consumer_commit: 43571ead20e5e86f01921d67a380c9251ca3a3db
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/43571ead20e5e86f01921d67a380c9251ca3a3db/data_sources/eurostat-portugal-population-revision-2026-12-05.json
+notes: 'Folder portugal-gdp-population-revision-precision reads all 8 raw file(s) of the dataset, not only the one
+  named here: nama_10_pe_pt.json, demo_gind_pt.json, nama_10_gdp_pt.json, nama_10_a10_e_pt.json, nama_10_pc_pt_eu27.json,
+  tec00114_pt.json, prc_ppp_ind_pt.json, lfsi_emp_a_pt_es_ie_eu27.json. Medium-Blog records the registry commit,
+  URL, size and SHA-256 of each in data_sources/eurostat-portugal-population-revision-2026-12-05.json, and fetch.py
+  stops if any byte differs. Consumer commit on branch portugal-gdp-population-revision-precision of Medium-Blog
+  (not yet merged).'

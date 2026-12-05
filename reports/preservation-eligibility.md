@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **56**
-- Canonical byte-archive eligible: **56**
+- Canonical datasets: **60**
+- Canonical byte-archive eligible: **60**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **109**
 - Legacy packages (metadata-only): **2**
@@ -38,6 +38,7 @@ the recorded upstream licence/terms.
 | `eurostat-material-use` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-portugal-births-age-groups-2026-12-02` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-portugal-government-finance-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
+| `eurostat-portugal-population-revision-2026-12-05` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-regional-employment-pt-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-rrf-government-flows-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-services-energy-time` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
@@ -55,6 +56,7 @@ the recorded upstream licence/terms.
 | `nypd-murders-1939-2017-2026-12-03` | eligible | allowed | Public record of the City of New York (facts), transcription under CC BY 4.0 |
 | `oecd-household-balance-sheets-usa-deu-2026-12-04` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
 | `oecd-household-distribution-sector-debt-2026-12-01` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
+| `oecd-migration-employment-portugal-2026-12-05` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
 | `oecd-share-prices-bond-yields-cpi` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
 | `oecd-trade-union-density-eu12-2026-12-02` | eligible | allowed | OECD Terms and Conditions, section 3 (Data): distribution for any purpose with attribution |
 | `oecd-union-density-life-expectancy-2026-12-02` | eligible | allowed | OECD Terms and Conditions, section 3 (Data): distribution for any purpose with attribution |
@@ -62,6 +64,7 @@ the recorded upstream licence/terms.
 | `ons-gross-median-weekly-pay` | eligible | allowed | Open Government Licence v3.0 |
 | `portal-base-contracts-extract-2026-11-29` | eligible | allowed | Public domain (dados.gov.pt licence "Outra (Domínio Público)", other-pd) |
 | `portugal-electronic-music-1990s-2026-12-02` | eligible | allowed | CC BY 4.0 |
+| `portugal-gdp-population-revision-anchors-2026-12-05` | eligible | allowed | Facts from official statistics with attribution to each source; compilation under CC BY 4.0 |
 | `san-francisco-dance-floor-1966-2025-2026-12-04` | eligible | allowed | CC BY 4.0 |
 | `sf-rent-board-ellis-notices-1997-2026-2026-12-04` | eligible | allowed | Public records of the City and County of San Francisco (facts), compilation under CC BY 4.0 |
 | `sfdph-aids-cases-deaths-1980-2025-2026-12-04` | eligible | allowed | Public record of the City and County of San Francisco (facts), transcription under CC BY 4.0 |
@@ -71,6 +74,7 @@ the recorded upstream licence/terms.
 | `ucdp-ged-25-1` | eligible | allowed | CC BY 4.0 |
 | `unhcr-refugee-population-2024` | eligible | allowed | CC BY 4.0 |
 | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, including attribution and provider exceptions) |
+| `world-bank-portugal-gdp-history-2026-12-05` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, attribution required) |
 | `world-bank-wdi-gdp-resilience-2026-11-26` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, including attribution and provider exceptions) |
 | `world-bank-wgi-2026-12-01` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, attribution required) |
 
