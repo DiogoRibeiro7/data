@@ -87,10 +87,10 @@ jobs:
       - name: Validate consumer catalog
         run: python scripts/generate_consumer_catalog.py
 
+      # Check mode compares against the workspace regenerated above, not against HEAD,
+      # because pull requests no longer commit the generated reports.
       - name: Validate registry quality report
-        run: |
-          python scripts/registry_quality.py --write
-          git diff --exit-code -- reports/registry-quality.json reports/registry-quality.md
+        run: python scripts/registry_quality.py
 
       - name: Validate provenance debt report
         run: python scripts/generate_provenance_debt.py
