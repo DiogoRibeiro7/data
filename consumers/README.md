@@ -39,7 +39,11 @@ consumer records** workflow (daily, or by hand) reads them on Medium-Blog `main`
   record alone, so the registry never pins a companion commit by hand.
 - A record whose pins agree with a contract and whose commit is already on Medium-Blog `main`
   is left untouched, hand-written notes included.
-- Contracts with pins that no longer match the canonical metadata are reported as warnings.
+- A contract with some pins that no longer match the canonical metadata is used for the
+  files that still match, and reported under warnings. A contract with no matching pin, or
+  one that cannot be parsed, is reported under skipped and writes nothing.
+- Hand-written notes are kept when a record is rewritten, except the obsolete sentence that
+  pinned an unmerged Medium-Blog branch.
 
 For a new dataset, add its record in the dataset pull request with `evidence_url` pointing to
 the contract on the article's branch and no `consumer_commit`. The adoption invariant is

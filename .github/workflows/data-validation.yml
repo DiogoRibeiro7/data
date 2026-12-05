@@ -73,7 +73,15 @@ jobs:
         if: github.event_name == 'push'
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: python scripts/sync_medium_blog_consumers.py --check || echo "::warning::consumer records differ from Medium-Blog contracts; the daily sync will update them"
+        # Exit 1 is expected drift (the daily sync fixes it); any other failure is an error.
+        run: |
+          status=0
+          python scripts/sync_medium_blog_consumers.py --check || status=$?
+          if [ "$status" -eq 1 ]; then
+            echo "::warning::consumer records differ from Medium-Blog contracts; the daily sync will update them"
+          elif [ "$status" -ne 0 ]; then
+            exit "$status"
+          fi
 
       - name: Run validator tests
         run: python -m unittest discover -s tests -v

@@ -128,9 +128,11 @@ Do not introduce Git LFS automatically. Decide storage deliberately for each lar
 
 Canonical metadata is the source of truth.
 
-Pull requests change inputs only: dataset folders, consumer records, policies and scripts.
-After a merge, the **Regenerate registry artifacts** workflow rebuilds `datasets/CATALOG.md`,
-`datasets/catalog.json`, the consumer catalogue and every report, and commits them to `main`.
+Pull requests change inputs only, for example dataset folders, external and legacy records,
+consumer records, archive and preservation metadata, changelog entries, schemas, policies,
+scripts and source code. After a merge, the **Regenerate registry artifacts** workflow rebuilds
+`datasets/CATALOG.md`, `datasets/catalog.json`, the consumer catalogue and every report, and
+commits them to `main`, then rebuilds the documentation site.
 Data validation runs the same generators on each pull request, so a change that would break
 generation still fails before merge. To see the generated files locally:
 

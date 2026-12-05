@@ -16,6 +16,7 @@ on:
       - "archive/**"
       - "legacy/**"
       - "preservation/**"
+      - "changelog/**"
       - "schemas/**"
       - "scripts/**"
       - "src/data_registry/**"
@@ -25,6 +26,7 @@ on:
 
 permissions:
   contents: write
+  actions: write  # dispatch the documentation build after a push (GITHUB_TOKEN pushes trigger nothing)
 
 concurrency:
   group: registry-generated-writes
@@ -53,19 +55,12 @@ jobs:
           python -m pip install -r requirements-dev.txt
           python -m pip install -e .
 
-      - name: Regenerate catalogues and reports
-        run: python scripts/regenerate_all.py
+      - name: Regenerate catalogues and reports and commit them to main
+        id: commit
+        run: scripts/push_generated.sh "Regenerate registry catalogues and reports" python scripts/regenerate_all.py
 
-      - name: Commit regenerated artifacts
-        shell: bash
-        run: |
-          set -euo pipefail
-          if [ -z "$(git status --porcelain)" ]; then
-            echo "Generated artifacts are current."
-            exit 0
-          fi
-          git config user.name "Diogo Ribeiro"
-          git config user.email "diogo_dj@hotmail.com"
-          git add -A
-          git commit -m "Regenerate registry catalogues and reports"
-          git push origin HEAD:main
+      - name: Rebuild the documentation site
+        if: steps.commit.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run docs.yml --ref main -R "$GITHUB_REPOSITORY"

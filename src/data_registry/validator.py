@@ -11,7 +11,7 @@ import re
 import subprocess
 import sys
 from dataclasses import dataclass
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
 from typing import Any, Iterable
 
@@ -22,6 +22,12 @@ MAX_DIRECT_GIT_BYTES = 100 * 1024 * 1024
 REVIEW_LARGE_FILE_BYTES = 25 * 1024 * 1024
 SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+# Provider release stamps (JSON-stat "updated", World Bank "lastupdated"): a date, optionally
+# with a time and an offset written with or without the colon ("+0100" or "+01:00").
+RELEASE_STAMP_RE = re.compile(
+    r"^\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])"
+    r"([T ]([01]\d|2[0-3]):[0-5]\d(:[0-5]\d)?(Z|[+-](0\d|1[0-4]):?[0-5]\d)?)?$"
+)
 MARKDOWN_LINK_RE = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
 SCHEMA_DIR = Path(__file__).resolve().parent / "schemas"
 
@@ -42,6 +48,18 @@ class Problem:
 
     severity: str
     message: str
+
+
+def is_release_stamp(value: object) -> bool:
+    """Whether ``value`` is a provider release stamp that names a real calendar date and time."""
+
+    if not isinstance(value, str) or not RELEASE_STAMP_RE.fullmatch(value):
+        return False
+    try:
+        datetime.fromisoformat(value)
+    except ValueError:
+        return False
+    return True
 
 
 def sha256_file(path: Path) -> str:
@@ -528,6 +546,10 @@ def validate_canonical_dataset(
             problems.append(Problem("error", f"{context}: format must be non-empty text"))
         if not isinstance(expected_sha, str) or not SHA256_RE.fullmatch(expected_sha):
             problems.append(Problem("error", f"{context}: sha256 must be 64 lowercase hex chars"))
+        if "source_updated" in entry and not is_release_stamp(entry["source_updated"]):
+            problems.append(
+                Problem("error", f"{context}: source_updated must be a real date or date-time stamp")
+            )
 
         candidate = (dataset_dir / rel_value).resolve()
         if not is_within(candidate, dataset_dir):

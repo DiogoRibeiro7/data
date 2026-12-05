@@ -77,6 +77,27 @@ class SourceVintageTests(unittest.TestCase):
         self.assertIn("  sha256: aaa\n  source_updated: '2026-12-02T23:00:00+0100'\n", text)
         self.assertEqual(vintage.plan(self.dataset), {})
 
+    def test_write_keeps_the_stamps_of_unchanged_files(self) -> None:
+        vintage.write(self.dataset, vintage.plan(self.dataset))
+        (self.dataset / "raw/eurostat.json").write_text(
+            json.dumps({"version": "2.0", "class": "dataset", "id": ["geo"], "updated": "2026-12-04T11:00:00+0100"}),
+            encoding="utf-8",
+        )
+        changes = vintage.plan(self.dataset)
+        self.assertEqual(set(changes), {"raw/eurostat.json"})
+        vintage.write(self.dataset, changes)
+        after = yaml.safe_load((self.dataset / "metadata.yaml").read_text(encoding="utf-8"))
+        stamps = {entry["path"]: entry.get("source_updated") for entry in after["files"]}
+        self.assertEqual(stamps["raw/eurostat.json"], "2026-12-04T11:00:00+0100")
+        self.assertEqual(stamps["raw/worldbank.json"], "2026-11-11")
+
+    def test_impossible_calendar_stamps_are_not_read(self) -> None:
+        for stamp in ("2026-02-30", "2026-13-01", "2026-11-11T24:00:00", "2026-11-11T10:00:00+2500"):
+            (self.dataset / "raw/worldbank.json").write_text(
+                json.dumps([{"page": 1, "pages": 1, "lastupdated": stamp}, []]), encoding="utf-8"
+            )
+            self.assertIsNone(vintage.read_stamp(self.dataset / "raw/worldbank.json"), stamp)
+
     def test_check_fails_until_stamps_are_recorded(self) -> None:
         root = Path(self._tmp.name)
         (root / "datasets").mkdir()

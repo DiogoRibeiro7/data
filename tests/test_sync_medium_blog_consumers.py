@@ -168,6 +168,68 @@ class SyncTests(unittest.TestCase):
         self.assertIn(f"{DATASET}.json", plan.skipped)
         self.assertFalse(plan.pending)
 
+    def test_two_contracts_for_one_dataset(self) -> None:
+        second = contract(folder="second-folder", files=[{"path": "raw/b.csv", "sha256": SHA_2}])
+        contracts = {"z-second.json": second, "a-first.json": contract()}
+        runner, plan = self.run_sync(contracts)
+        record = plan.create[DATASET]
+        # No contract is named after the dataset, so the first by name is the primary one.
+        self.assertTrue(record["evidence_url"].endswith(f"/blob/{CONTRACT_COMMIT}/data_sources/a-first.json"))
+        self.assertEqual(record["path"], f"datasets/{DATASET}/raw/a.csv")
+        self.assertIn("from data_sources/a-first.json", record["notes"])
+        self.assertIn("Folder example-folder reads 2 file(s)", record["notes"])
+        self.assertIn("Folder second-folder reads 1 file(s)", record["notes"])
+        self.assertLess(record["notes"].index("a-first.json"), record["notes"].index("z-second.json"))
+        named = {**contracts, f"{DATASET}.json": contract(folder="named-folder")}
+        _, plan = self.run_sync(named)
+        self.assertTrue(plan.create[DATASET]["evidence_url"].endswith(f"/data_sources/{DATASET}.json"))
+        runner.write(plan)
+        written = yaml.safe_load((self.records / f"{DATASET}.yaml").read_text(encoding="utf-8"))
+        self.assertEqual(written, plan.create[DATASET])
+
+    def test_stale_branch_sentence_is_dropped_from_hand_notes(self) -> None:
+        notes = (
+            "Reads two files and compares the output. Consumer commit on branch some-folder of Medium-Blog\n"
+            "(not yet merged). Kept by hand."
+        )
+        existing = {
+            "schema_version": 1, "status": "active", "consumer_id": "medium-blog",
+            "consumer_repository": "DiogoRibeiro7/Medium-Blog", "dataset_id": DATASET,
+            "registry_layer": "canonical", "registry_repository": "DiogoRibeiro7/data",
+            "registry_commit": REGISTRY_COMMIT, "path": f"datasets/{DATASET}/raw/b.csv", "sha256": SHA_2,
+            "consumer_commit": OLD_COMMIT, "evidence_url": "https://example.invalid", "notes": notes,
+        }
+        (self.records / f"{DATASET}.yaml").write_text(yaml.safe_dump(existing), encoding="utf-8")
+        _, plan = self.run_sync({f"{DATASET}.json": contract()})
+        self.assertEqual(
+            plan.update[DATASET]["notes"], "Reads two files and compares the output. Kept by hand."
+        )
+
+    def test_commit_and_checksums_must_be_lowercase_hex(self) -> None:
+        with self.assertRaises(ValueError):
+            sync.parse_contract("x.json", contract(commit="A" * 40))
+        with self.assertRaises(ValueError):
+            sync.parse_contract("x.json", contract(commit="g" * 40))
+        upper = contract()
+        upper["files"][0]["sha256"] = "F" * 64
+        with self.assertRaises(ValueError):
+            sync.parse_contract("x.json", upper)
+
+    def test_check_reports_unreadable_contracts_apart_from_drift(self) -> None:
+        class Unreachable:
+            def __init__(self, token: str | None) -> None:
+                pass
+
+            def get_json(self, path: str) -> Any:
+                raise RuntimeError("HTTP 503")
+
+        original = sync.UrllibClient
+        sync.UrllibClient = Unreachable
+        try:
+            self.assertEqual(sync.main(["--root", str(self.root), "--check"]), 2)
+        finally:
+            sync.UrllibClient = original
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -27,8 +27,14 @@ from typing import Any
 
 import yaml
 
-STAMP = re.compile(r"^\d{4}-\d{2}-\d{2}([T ]\d{2}:\d{2}(:\d{2})?(Z|[+-]\d{2}:?\d{2})?)?$")
-_MAX_BYTES = 64 * 1024 * 1024
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT / "src") not in sys.path:
+    sys.path.insert(0, str(ROOT / "src"))
+
+from data_registry.validator import MAX_DIRECT_GIT_BYTES, is_release_stamp  # noqa: E402
+
+# Every file the registry stores directly is read, so no stamped response is skipped for its size.
+_MAX_BYTES = MAX_DIRECT_GIT_BYTES
 
 
 def read_stamp(path: Path) -> str | None:
@@ -50,7 +56,7 @@ def read_stamp(path: Path) -> str | None:
         and isinstance(payload[1], list)
     ):
         stamp = payload[0].get("lastupdated")
-    if isinstance(stamp, str) and STAMP.match(stamp.strip()):
+    if isinstance(stamp, str) and is_release_stamp(stamp.strip()):
         return stamp.strip()
     return None
 
@@ -96,8 +102,12 @@ def write(dataset_dir: Path, changes: dict[str, tuple[str | None, str]]) -> None
             pending = changes.get(current, (None, None))[1] if current in changes else None
             out.append(line)
             continue
-        if current is not None and re.match(rf"^{re.escape(indent)}  source_updated:", line):
-            continue  # replaced below
+        if (
+            current is not None
+            and current in changes
+            and re.match(rf"^{re.escape(indent)}  source_updated:", line)
+        ):
+            continue  # replaced below; entries without a change keep their stamp
         if current is not None and pending and re.match(rf"^{re.escape(indent)}  sha256:", line):
             out.append(line)
             out.append(f"{indent}  source_updated: '{pending}'\n")
@@ -119,11 +129,18 @@ def write(dataset_dir: Path, changes: dict[str, tuple[str | None, str]]) -> None
             entry.pop("source_updated", None)
     if before != check:
         raise ValueError(f"{path}: inserting source_updated would change other metadata")
-    check = yaml.safe_load(text)
-    stamps = {e["path"]: e.get("source_updated") for e in check.get("files", []) if isinstance(e, dict)}
-    for relative, (_, stamp) in changes.items():
-        if stamps.get(relative) != stamp:
-            raise ValueError(f"{path}: could not record source_updated for {relative}")
+    def stamps(document: Any) -> dict[str, object]:
+        return {
+            e["path"]: e.get("source_updated")
+            for e in document.get("files", [])
+            if isinstance(e, dict)
+        }
+
+    after, previous = stamps(yaml.safe_load(text)), stamps(yaml.safe_load("".join(lines)))
+    for relative in after:
+        expected = changes[relative][1] if relative in changes else previous.get(relative)
+        if after[relative] != expected:
+            raise ValueError(f"{path}: source_updated for {relative} would not be {expected!r}")
     path.write_text(text, encoding="utf-8")
 
 

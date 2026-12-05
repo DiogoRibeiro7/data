@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: write
+  actions: write  # dispatch the documentation build after a push (GITHUB_TOKEN pushes trigger nothing)
 
 concurrency:
   group: registry-generated-writes
@@ -21,12 +22,16 @@ concurrency:
 
 jobs:
   sync:
+    # Only main may write main: a dispatch from another branch does nothing.
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 20
 
     steps:
-      - name: Check out repository
+      - name: Check out main
         uses: actions/checkout@v7
+        with:
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v7
@@ -40,38 +45,31 @@ jobs:
           python -m pip install -r requirements-dev.txt
           python -m pip install -e .
 
-      - name: Derive consumer records from Medium-Blog contracts
+      # Sync, regenerate and test; push_generated.sh reruns all three on the latest main if a merge
+      # lands first.
+      - name: Derive consumer records and commit them to main
+        id: commit
+        shell: bash
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: python scripts/sync_medium_blog_consumers.py --write --summary sync-summary.json
-
-      - name: Add the sync summary to the run
-        shell: bash
         run: |
+          set -euo pipefail
+          generate() {
+            python scripts/sync_medium_blog_consumers.py --write --summary "$RUNNER_TEMP/sync-summary.json" &&
+              python scripts/regenerate_all.py &&
+              python -m unittest discover -s tests
+          }
+          export -f generate
+          scripts/push_generated.sh "Sync Medium-Blog consumer records from its contracts" bash -c generate
           {
             echo '### Medium-Blog consumer sync'
             echo '```json'
-            cat sync-summary.json
+            cat "$RUNNER_TEMP/sync-summary.json"
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
-          rm sync-summary.json
 
-      - name: Regenerate catalogues and reports
-        run: python scripts/regenerate_all.py
-
-      - name: Run validator tests
-        run: python -m unittest discover -s tests
-
-      - name: Commit changed records to main
-        shell: bash
-        run: |
-          set -euo pipefail
-          if [ -z "$(git status --porcelain)" ]; then
-            echo "Consumer records already match Medium-Blog."
-            exit 0
-          fi
-          git config user.name "Diogo Ribeiro"
-          git config user.email "diogo_dj@hotmail.com"
-          git add -A
-          git commit -m "Sync Medium-Blog consumer records from its contracts"
-          git push origin HEAD:main
+      - name: Rebuild the documentation site
+        if: steps.commit.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run docs.yml --ref main -R "$GITHUB_REPOSITORY"
