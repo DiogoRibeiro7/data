@@ -337,11 +337,11 @@
       "status": "active"
     },
     {
-      "consumer_commit": "04b6fe03e30bd6e5a0221b8250c54d6b384faa6f",
+      "consumer_commit": "09b8539c094f17ee522f502452b69d1cfb8359b3",
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "eurostat-portugal-population-revision-2026-12-05",
-      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/04b6fe03e30bd6e5a0221b8250c54d6b384faa6f/data_sources/eurostat-portugal-population-revision-2026-12-05.json",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/09b8539c094f17ee522f502452b69d1cfb8359b3/data_sources/eurostat-portugal-population-revision-2026-12-05.json",
       "path": "datasets/eurostat-portugal-population-revision-2026-12-05/raw/nama_10_pe_pt.json",
       "registry_commit": "4cc241bb7dbe0f9bb9ba752faac351393315d189",
       "registry_repository": "DiogoRibeiro7/data",
@@ -541,11 +541,11 @@
       "status": "active"
     },
     {
-      "consumer_commit": "04b6fe03e30bd6e5a0221b8250c54d6b384faa6f",
+      "consumer_commit": "09b8539c094f17ee522f502452b69d1cfb8359b3",
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "oecd-migration-employment-portugal-2026-12-05",
-      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/04b6fe03e30bd6e5a0221b8250c54d6b384faa6f/data_sources/oecd-migration-employment-portugal-2026-12-05.json",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/09b8539c094f17ee522f502452b69d1cfb8359b3/data_sources/oecd-migration-employment-portugal-2026-12-05.json",
       "path": "datasets/oecd-migration-employment-portugal-2026-12-05/raw/oecd_mig_emp_edu_prt.csv",
       "registry_commit": "4cc241bb7dbe0f9bb9ba752faac351393315d189",
       "registry_repository": "DiogoRibeiro7/data",
@@ -625,11 +625,11 @@
       "status": "active"
     },
     {
-      "consumer_commit": "04b6fe03e30bd6e5a0221b8250c54d6b384faa6f",
+      "consumer_commit": "09b8539c094f17ee522f502452b69d1cfb8359b3",
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "portugal-gdp-population-revision-anchors-2026-12-05",
-      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/04b6fe03e30bd6e5a0221b8250c54d6b384faa6f/data_sources/portugal-gdp-population-revision-anchors-2026-12-05.json",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/09b8539c094f17ee522f502452b69d1cfb8359b3/data_sources/portugal-gdp-population-revision-anchors-2026-12-05.json",
       "path": "datasets/portugal-gdp-population-revision-anchors-2026-12-05/raw/declared_remuneration_per_job.csv",
       "registry_commit": "4cc241bb7dbe0f9bb9ba752faac351393315d189",
       "registry_repository": "DiogoRibeiro7/data",
@@ -721,11 +721,11 @@
       "status": "active"
     },
     {
-      "consumer_commit": "04b6fe03e30bd6e5a0221b8250c54d6b384faa6f",
+      "consumer_commit": "09b8539c094f17ee522f502452b69d1cfb8359b3",
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "world-bank-portugal-gdp-history-2026-12-05",
-      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/04b6fe03e30bd6e5a0221b8250c54d6b384faa6f/data_sources/world-bank-portugal-gdp-history-2026-12-05.json",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/09b8539c094f17ee522f502452b69d1cfb8359b3/data_sources/world-bank-portugal-gdp-history-2026-12-05.json",
       "path": "datasets/world-bank-portugal-gdp-history-2026-12-05/raw/NY.GDP.MKTP.CN.json",
       "registry_commit": "4cc241bb7dbe0f9bb9ba752faac351393315d189",
       "registry_repository": "DiogoRibeiro7/data",

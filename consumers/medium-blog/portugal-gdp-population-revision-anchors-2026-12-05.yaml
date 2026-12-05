@@ -8,8 +8,8 @@ registry_repository: DiogoRibeiro7/data
 registry_commit: 4cc241bb7dbe0f9bb9ba752faac351393315d189
 path: datasets/portugal-gdp-population-revision-anchors-2026-12-05/raw/declared_remuneration_per_job.csv
 sha256: 98c08a24135c07207783c863864f5e8417310f07f4aef1659a34d71e97b6ffd4
-consumer_commit: 04b6fe03e30bd6e5a0221b8250c54d6b384faa6f
-evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/04b6fe03e30bd6e5a0221b8250c54d6b384faa6f/data_sources/portugal-gdp-population-revision-anchors-2026-12-05.json
+consumer_commit: 09b8539c094f17ee522f502452b69d1cfb8359b3
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/09b8539c094f17ee522f502452b69d1cfb8359b3/data_sources/portugal-gdp-population-revision-anchors-2026-12-05.json
 notes: 'Folder portugal-gdp-population-revision-precision reads all 3 raw file(s) of the dataset, not only the one
   named here: declared_remuneration_per_job.csv, anchors.csv, rebenchmark_episodes.csv. Medium-Blog records the
   registry commit, URL, size and SHA-256 of each in data_sources/portugal-gdp-population-revision-anchors-2026-12-05.json,
