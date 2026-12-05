@@ -402,6 +402,38 @@
       "title": "IMPIC Portal BASE public housing works contracts and signed documents"
     },
     {
+      "age_days": 0,
+      "blocker_category": "authoritative-source-identity",
+      "blocker_summary": "The bytes are a CSV conversion of the lme4 data object made by Rdatasets, not the data/cbpp.rda file shipped in the lme4 source package; the two were not compared. A Laplace fit to the CSV reproduces lme4's published estimates to the fourth decimal.",
+      "evidence_count": 2,
+      "id": "lme4-cbpp",
+      "last_reviewed": "2026-12-05",
+      "layer": "external",
+      "next_action": "Compare the CSV with data(cbpp) from a pinned lme4 release before any canonical promotion.",
+      "path": "external/lme4-cbpp/metadata.yaml",
+      "redistribution": "allowed",
+      "review_status": "actionable",
+      "structured_evidence": true,
+      "terminal": false,
+      "title": "Contagious bovine pleuropneumonia in 15 Ethiopian herds (Lesnoff et al. 2004): 56 herd-periods of serological incidence, from the R package lme4 via a pinned Rdatasets CSV"
+    },
+    {
+      "age_days": 0,
+      "blocker_category": "authoritative-source-identity",
+      "blocker_summary": "The bytes are a CSV conversion of the lme4 data object made by Rdatasets, not the data/toenail.rda file shipped in the lme4 source package; the two were not compared.",
+      "evidence_count": 2,
+      "id": "lme4-toenail",
+      "last_reviewed": "2026-12-05",
+      "layer": "external",
+      "next_action": "Compare the CSV with data(toenail) from a pinned lme4 release, then decide whether to pin the CRAN mirror of lme4 instead.",
+      "path": "external/lme4-toenail/metadata.yaml",
+      "redistribution": "allowed",
+      "review_status": "actionable",
+      "structured_evidence": true,
+      "terminal": false,
+      "title": "Toenail onychomycosis trial (De Backer et al. 1998): 1,908 visits of 294 patients, binary onycholysis, from the R package lme4 via a pinned Rdatasets CSV"
+    },
+    {
       "age_days": 35,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "The official Kaggle data page says \"Subject to Competition Rules\" and requires users to accept those rules before viewing or downloading files. This is not documented permission for the registry to redistribute the original retail observations. Canonical byte preservation therefore remains out of scope.",
@@ -496,6 +528,22 @@
       "structured_evidence": true,
       "terminal": false,
       "title": "Digitized U.S. state mortality (1900-1936) and municipal public finance (1905-1930) from Miller (2008)"
+    },
+    {
+      "age_days": 0,
+      "blocker_category": "authoritative-source-identity",
+      "blocker_summary": "The bytes are a CSV conversion of the mlmRev data object made by Rdatasets, not the data/Contraception.rda file of the mlmRev source package nor the file of the Centre for Multilevel Modelling; neither comparison was made.",
+      "evidence_count": 2,
+      "id": "mlmrev-contraception",
+      "last_reviewed": "2026-12-05",
+      "layer": "external",
+      "next_action": "Compare the CSV with data(Contraception) from a pinned mlmRev release before any canonical promotion.",
+      "path": "external/mlmrev-contraception/metadata.yaml",
+      "redistribution": "allowed",
+      "review_status": "actionable",
+      "structured_evidence": true,
+      "terminal": false,
+      "title": "Contraceptive use in Bangladesh, 1988 Bangladesh Fertility Survey subsample: 1,934 women in 60 districts, from the R package mlmRev via a pinned Rdatasets CSV"
     },
     {
       "age_days": 26,
@@ -964,20 +1012,20 @@
   ],
   "schema_version": 1,
   "summary": {
-    "actionable_count": 27,
+    "actionable_count": 30,
     "by_blocker_category": {
-      "authoritative-source-identity": 4,
+      "authoritative-source-identity": 7,
       "dataset-vs-repository-licence-scope": 4,
       "exact-snapshot-identity": 4,
       "historical-export-route": 1,
       "redistribution-rights": 42,
       "unstructured": 5
     },
-    "external_count": 58,
+    "external_count": 61,
     "legacy_count": 2,
-    "structured_count": 55,
+    "structured_count": 58,
     "terminal_count": 28,
-    "total_debt": 60,
+    "total_debt": 63,
     "unstructured_count": 5
   }
 }
