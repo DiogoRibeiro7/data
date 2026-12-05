@@ -1182,6 +1182,21 @@
       "title": "ONS Explore Local Statistics: Gross median weekly pay"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "parlgov-2024-v1",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "parlgov-2024-v1",
+      "replacement_chain": [
+        "parlgov-2024-v1"
+      ],
+      "status": "active",
+      "title": "ParlGov 2024 V1: complete SQLite database and codebook"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -1411,8 +1426,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 63,
-    "active_count": 60,
-    "canonical_dataset_count": 60,
+    "active_count": 61,
+    "canonical_dataset_count": 61,
     "current_consumer_relationship_count": 63,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

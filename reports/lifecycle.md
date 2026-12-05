@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **60**
-- Active: **60**
+- Canonical datasets: **61**
+- Active: **61**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -66,6 +66,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `oecd-union-density-life-expectancy-2026-12-02` | active | -- | oecd-union-density-life-expectancy-2026-12-02 | 1 | 0 |
 | `online-retail-ii` | active | -- | online-retail-ii | 1 | 0 |
 | `ons-gross-median-weekly-pay` | active | -- | ons-gross-median-weekly-pay | 1 | 0 |
+| `parlgov-2024-v1` | active | -- | parlgov-2024-v1 | 0 | 0 |
 | `portal-base-contracts-extract-2026-11-29` | active | -- | portal-base-contracts-extract-2026-11-29 | 1 | 0 |
 | `portugal-electronic-music-1990s-2026-12-02` | active | -- | portugal-electronic-music-1990s-2026-12-02 | 1 | 0 |
 | `portugal-gdp-population-revision-anchors-2026-12-05` | active | -- | portugal-gdp-population-revision-anchors-2026-12-05 | 1 | 0 |

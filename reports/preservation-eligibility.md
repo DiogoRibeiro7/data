@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **60**
-- Canonical byte-archive eligible: **60**
+- Canonical datasets: **61**
+- Canonical byte-archive eligible: **61**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **109**
 - Legacy packages (metadata-only): **2**
@@ -62,6 +62,7 @@ the recorded upstream licence/terms.
 | `oecd-union-density-life-expectancy-2026-12-02` | eligible | allowed | OECD Terms and Conditions, section 3 (Data): distribution for any purpose with attribution |
 | `online-retail-ii` | eligible | allowed | CC BY 4.0 |
 | `ons-gross-median-weekly-pay` | eligible | allowed | Open Government Licence v3.0 |
+| `parlgov-2024-v1` | eligible | allowed | CC0 1.0 (exact unrestricted Dataverse release files) |
 | `portal-base-contracts-extract-2026-11-29` | eligible | allowed | Public domain (dados.gov.pt licence "Outra (Domínio Público)", other-pd) |
 | `portugal-electronic-music-1990s-2026-12-02` | eligible | allowed | CC BY 4.0 |
 | `portugal-gdp-population-revision-anchors-2026-12-05` | eligible | allowed | Facts from official statistics with attribution to each source; compilation under CC BY 4.0 |

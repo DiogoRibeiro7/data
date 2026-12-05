@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "parlgov-2024-v1",
+  "title": "ParlGov 2024 V1: complete SQLite database and codebook",
+  "description": "Unmodified public CC0 release 2024 V1 experimental SQLite database and release codebook. Observed: 845 national parliamentary elections, 183 European Parliament elections, 1,621 cabinets and 1,707 parties across 37 countries, with electoral records through June 2023. Experimental historical coverage and analytical eligibility require review.",
+  "domain": [
+    "political-science",
+    "elections",
+    "governments",
+    "democracy"
+  ],
+  "source": {
+    "publisher": "Holger Döring and Philip Manow (Harvard Dataverse)",
+    "url": "https://doi.org/10.7910/DVN/2VZ5ZC",
+    "retrieved_at": "2026-12-03",
+    "snapshot": "ParlGov release 2024, Dataverse V1 (1.0); original capture receipt SHA-256 9c05c1d5cbc9d09baa6d17663d16d1d473a3f7614641f4daa3e9bef8de19e9ab; recovered artifact audit SHA-256 7f7ff29bea335e45573d441c4ffa44ced862135c6b58e98081b84756278ca21f"
+  },
+  "license": {
+    "name": "CC0 1.0 (exact unrestricted Dataverse release files)",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "redistribution": "allowed"
+  },
+  "citation": {
+    "text": "Döring, Holger and Philip Manow (2024). Parliaments and Governments Database (ParlGov): Release 2024. Harvard Dataverse, V1. doi:10.7910/DVN/2VZ5ZC.",
+    "url": "https://doi.org/10.7910/DVN/2VZ5ZC"
+  },
+  "files": [
+    {
+      "path": "raw/codebook.pdf",
+      "role": "raw",
+      "format": "pdf",
+      "sha256": "a445af6a4e9e8b396c1dc777c070ae491c44963f2cae6f42903f9545dc29199d",
+      "notes": "Unmodified original file; 248194 bytes; captured 2026-12-03T11:51:46.041147+00:00; https://dataverse.harvard.edu/api/access/datafile/10437091?format=original"
+    },
+    {
+      "path": "raw/parlgov-experimental.db",
+      "role": "raw",
+      "format": "sqlite",
+      "sha256": "e7ed3de0d22f31085b09edb1b08de3e74b25b1e0b473706630c6ff4066a2877f",
+      "notes": "Unmodified original file; 7307264 bytes; captured 2026-12-03T11:51:46.388262+00:00; https://dataverse.harvard.edu/api/access/datafile/10437084?format=original"
+    }
+  ],
+  "lineage": []
+}
