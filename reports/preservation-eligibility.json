@@ -1142,6 +1142,18 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "snap-cit-hepph",
+      "metadata_path": "external/snap-cit-hepph/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "snap-cit-hepth",
+      "metadata_path": "external/snap-cit-hepth/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "sp-corelogic-case-shiller-datahub",
       "metadata_path": "external/sp-corelogic-case-shiller-datahub/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1263,8 +1275,8 @@
     "canonical_byte_archive_eligible_count": 61,
     "canonical_dataset_count": 61,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 109,
-    "external_source_count": 109,
+    "external_metadata_only_count": 111,
+    "external_source_count": 111,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }
