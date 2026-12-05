@@ -1,0 +1,42 @@
+schema_version: 1
+id: oecd-migration-employment-portugal-2026-12-05
+title: 'OECD International Migration Database: employment by place of birth and education, Portugal, from 2005, retrieved
+  5 December 2026'
+description: 'One OECD SDMX-CSV response (DSD_MIG@DF_MIG_EMP_EDU, Portugal, all dimensions, from 2005): employment rates
+  of the foreign-born and native-born population aged 15-64 by sex and education level. Used for the employment rate
+  of the residents the national accounts had not counted.'
+domain:
+- migration
+- labour-market
+- portugal
+source:
+  publisher: Organisation for Economic Co-operation and Development (OECD)
+  url: https://sdmx.oecd.org/public/rest/data
+  retrieved_at: '2026-12-05'
+  snapshot: API responses retrieved 2026-12-05 with scripts/acquire_portugal_population_revision_inputs.py; manifest
+    SHA-256 8fd2a99d1360ef96de0bcfebb1281a356c245c9320fceabca225a79066929e59
+license:
+  name: Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024)
+  url: https://www.oecd.org/en/about/terms-conditions.html
+  redistribution: allowed
+citation:
+  text: OECD, International Migration Database, employment by place of birth and education (DSD_MIG@DF_MIG_EMP_EDU),
+    Portugal, retrieved 5 December 2026.
+  url: https://www.oecd.org/en/data/datasets/international-migration-database.html
+files:
+- path: raw/oecd_mig_emp_edu_prt.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: 4863dff3d0f1696d9db03521be5cc57cf9764dafc203ceb6197709823deb426c
+  notes: 'Exact API response, 33192 bytes. URL: https://sdmx.oecd.org/public/rest/data/OECD.ELS.IMD,DSD_MIG@DF_MIG_EMP_EDU,/PRT.......?startPeriod=2005&format=csvfilewithlabels&dimensionAtObservation=AllDimensions'
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 8fd2a99d1360ef96de0bcfebb1281a356c245c9320fceabca225a79066929e59
+  notes: 'Acquisition manifest written by scripts/acquire_portugal_population_revision_inputs.py: URL, size, SHA-256
+    and retrieval time of every file.'
+lineage: []
