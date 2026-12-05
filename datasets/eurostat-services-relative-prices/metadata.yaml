@@ -42,6 +42,7 @@ files:
     encoding: utf-8
     compression: null
     sha256: "11ee27e6a719fc8a255c7b48ddae42c3301e0632578191e5e7545c0b2602a8c4"
+    source_updated: '2026-11-20T11:00:00+0100'
     notes: >-
       Gross value added (B1G) at current prices and chain-linked volumes (2020), and
       compensation of employees (D1), operating surplus and mixed income net (B2A3N), other
@@ -57,6 +58,7 @@ files:
     encoding: utf-8
     compression: null
     sha256: "c0c90f441e21612bec574d7cf0df0ea6852b313e3e6a0e2530dfe16138139bc9"
+    source_updated: '2026-11-20T11:00:00+0100'
     notes: >-
       Hours worked by total employment (EMP_DC) and by employees (SAL_DC), domestic concept,
       thousand hours, same industries and geographies, 1995 onward. Eurostat JSON-stat 2.0
@@ -69,6 +71,7 @@ files:
     encoding: utf-8
     compression: null
     sha256: "7b27b52c329f77c998adce5edd687d76cb836b0fc278e196a2e1dc6603f5fc85"
+    source_updated: '2026-02-06T23:00:00+0100'
     notes: >-
       HICP annual average indices (2015=100) for all items, goods, services, special aggregates
       (energy, food, non-energy industrial goods, service groups, education-health-social
@@ -83,6 +86,7 @@ files:
     encoding: utf-8
     compression: null
     sha256: "1ccdb645e1416f0352be40ee0680ed1d02bacf67157feb252f3825e180f07e46"
+    source_updated: '2025-08-20T11:00:00+0200'
     notes: >-
       HICP item weights (per mille of the all-items index) for the same COICOP codes, EU27
       (2020), euro area (EA20) and Portugal, every year Eurostat publishes. Eurostat JSON-stat
@@ -95,6 +99,7 @@ files:
     encoding: utf-8
     compression: null
     sha256: "7d4c9b4fff197bfb7eb295ff66383eedb6b5922f73abafd0a1020da212614e77"
+    source_updated: '2025-07-10T11:00:00+0200'
     notes: >-
       Price level indices (EU27 2020 = 100) and per-capita volume indices of real expenditure
       (PPS, EU27 2020 = 100) for GDP, actual individual consumption, total and consumer goods,

@@ -1,16 +1,22 @@
 schema_version: 1
 status: active
+
 consumer_id: medium-blog
 consumer_repository: DiogoRibeiro7/Medium-Blog
+
 dataset_id: european-football-club-control-2026-27
+
 registry_layer: canonical
 registry_repository: DiogoRibeiro7/data
-registry_commit: 34be2dd6c3b4417707b4738b4d4195bc4955ca79
+registry_commit: "34be2dd6c3b4417707b4738b4d4195bc4955ca79"
+
 path: datasets/european-football-club-control-2026-27/raw/clubs.csv
-sha256: 16bb039d4d02f3f4c6902d50427f8661600020cb5d5cdd91cfb07869ba0f50d8
-consumer_commit: 3d0609500812cd23b142c7fece8a3ff5f4bf36af
+sha256: "16bb039d4d02f3f4c6902d50427f8661600020cb5d5cdd91cfb07869ba0f50d8"
+
+consumer_commit: "3d0609500812cd23b142c7fece8a3ff5f4bf36af"
 evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/3d0609500812cd23b142c7fece8a3ff5f4bf36af/data_sources/european-football-club-control-2026-27.json
-notes: The football-owner-of-last-resort companion downloads the canonical panel at the pinned registry
-  commit and checks its size and SHA-256 before the analysis runs; its workflow reruns the analysis and
-  compares the output with the committed output.txt. Consumer commit on branch
-  football-owner-of-last-resort of Medium-Blog (not yet merged).
+
+notes: >-
+  The football-owner-of-last-resort companion downloads the canonical panel at the
+  pinned registry commit and checks its size and SHA-256 before the analysis runs; its
+  workflow reruns the analysis and compares the output with the committed output.txt.

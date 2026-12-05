@@ -25,5 +25,6 @@ files:
   encoding: utf-8
   compression: null
   sha256: e276499211acb7d0f790d4fd5084bbf3f0ed03f568dffbd3672c835eed1d4fd8
+  source_updated: '2026-10-30T23:00:00+0100'
   notes: 'Exact API response, 3746 bytes; Eurostat updated 2026-10-30T23:00:00+0100. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfst_r_lfe2emp?format=JSON&lang=EN&geo=PT&geo=PT1A&geo=PT1B&sex=T&age=Y15-74&sinceTimePeriod=2019'
 lineage: []

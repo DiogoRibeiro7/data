@@ -27,6 +27,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 6323af5b59523db10684bc946193eb250043642ad69b7373293ce24903a0a3e4
+  source_updated: '2026-11-10T11:00:00+0100'
   notes: 'Exact response, Eurostat JSON-stat, gov_rrf_fa, RRF financial flows: funds received (of which advance payments), net position, currency and deposits, loans and other accounts, grants and loans, transactions and stocks, in million euro, % of GDP and % of allocation, every member state and EU27; 133483 bytes; 10126 non-null cells; retrieved 2026-12-01T23:25:13.639715+00:00; updated 2026-11-10T11:00:00+0100.
     URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_rrf_fa?lang=EN'
 - path: raw/gov_rrf_use.json
@@ -35,6 +36,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: c5153d448e3ae41059e6ad015124fcab5be5b77e1fe5d608ff9c22f7a73c3e39
+  source_updated: '2026-11-10T11:00:00+0100'
   notes: 'Exact response, Eurostat JSON-stat, gov_rrf_use, RRF uses: government expenditure financed by the RRF, total, capital (gross fixed capital formation, capital transfers, other) and current, grants and loans, in million euro, % of GDP and % of allocation, every member state and EU27; 82004 bytes; 6847 non-null cells; retrieved 2026-12-01T23:25:14.352557+00:00; updated 2026-11-10T11:00:00+0100.
     URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_rrf_use?lang=EN'
 - path: raw/manifest.json

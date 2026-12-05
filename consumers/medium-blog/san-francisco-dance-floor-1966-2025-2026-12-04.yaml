@@ -1,18 +1,24 @@
 schema_version: 1
 status: active
+
 consumer_id: medium-blog
 consumer_repository: DiogoRibeiro7/Medium-Blog
+
 dataset_id: san-francisco-dance-floor-1966-2025-2026-12-04
+
 registry_layer: canonical
 registry_repository: DiogoRibeiro7/data
-registry_commit: d0b18df8f643aa6e95cd330d8f0ea77656564106
+registry_commit: "d0b18df8f643aa6e95cd330d8f0ea77656564106"
+
 path: datasets/san-francisco-dance-floor-1966-2025-2026-12-04/raw/venues.csv
-sha256: 2f24ed976eb7c701e043da777e5ddb39e53ee179be84a80e72bbd991b2cdd634
-consumer_commit: e64a73352ec4230b01b144349af7a32e278277db
+sha256: "2f24ed976eb7c701e043da777e5ddb39e53ee179be84a80e72bbd991b2cdd634"
+
+consumer_commit: "e64a73352ec4230b01b144349af7a32e278277db"
 evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/e64a73352ec4230b01b144349af7a32e278277db/data_sources/san-francisco-dance-floor-1966-2025-2026-12-04.json
-notes: >
-  Folder san-francisco-dance-floor reads all four raw files of the dataset, not only the one named here:
-  venues.csv, events.csv, burning_man_population.csv and reported_figures.csv. Medium-Blog records the
-  registry commit, URL, size and SHA-256 of each in
-  data_sources/san-francisco-dance-floor-1966-2025-2026-12-04.json, and fetch.py stops if any byte differs.
-  Consumer commit on branch san-francisco-dance-floor of Medium-Blog (not yet merged).
+
+notes: >-
+  Folder san-francisco-dance-floor reads all four raw files of the dataset, not only the
+  one named here: venues.csv, events.csv, burning_man_population.csv and
+  reported_figures.csv. Medium-Blog records the registry commit, URL, size and SHA-256
+  of each in data_sources/san-francisco-dance-floor-1966-2025-2026-12-04.json, and
+  fetch.py stops if any byte differs.

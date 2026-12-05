@@ -25,6 +25,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 53d488ccb020160d67fa972c49860fcfa810e6bc0253dde31ad303e7dfdcd089
+  source_updated: '2026-11-12T23:00:00+0100'
   notes: 'Exact API response, 326061 bytes; Eurostat updated 2026-11-12T23:00:00+0100. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/urb_cpop1?format=JSON&lang=EN&indic_ur=DE1001V'
 - path: raw/eu_pop_fua.json
   role: raw
@@ -32,6 +33,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 6950454ca45dde3c0bbe5fd9d6929af922c7d0e3be87c18633541be956c12b7c
+  source_updated: '2026-11-12T23:00:00+0100'
   notes: 'Exact API response, 217226 bytes; Eurostat updated 2026-11-12T23:00:00+0100. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/urb_lpop1?format=JSON&lang=EN&indic_ur=DE1001V'
 - path: raw/eu_jobs_city.json
   role: raw
@@ -39,6 +41,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: ca3d3a38173b441cdc5012946a1a0a856db815984fd084a8cdd222c75c35c41c
+  source_updated: '2026-11-12T23:00:00+0100'
   notes: 'Exact API response, 299781 bytes; Eurostat updated 2026-11-12T23:00:00+0100. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/urb_clma?format=JSON&lang=EN&indic_ur=EC2020V'
 - path: raw/eu_jobs_fua.json
   role: raw
@@ -46,6 +49,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 24740c0f4bad8eb980a55cd85d6fd9fda8222e77e2a71ca2ea15ceb853624d81
+  source_updated: '2026-11-12T23:00:00+0100'
   notes: 'Exact API response, 203695 bytes; Eurostat updated 2026-11-12T23:00:00+0100. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/urb_llma?format=JSON&lang=EN&indic_ur=EC2020V'
 - path: raw/eu_dwellings_city.json
   role: raw
@@ -53,6 +57,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 633d19ad53bcce937f0240c8d48c49f4305c543cf19d7c4fa5aa4f493a42020b
+  source_updated: '2026-11-12T23:00:00+0100'
   notes: 'Exact API response, 263472 bytes; Eurostat updated 2026-11-12T23:00:00+0100. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/urb_clivcon?format=JSON&lang=EN&indic_ur=SA1001V'
 - path: raw/eu_dwellings_fua.json
   role: raw
@@ -60,6 +65,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: c28d5bcb3db1d957dc76431f0b1f105198b00470cb77374439ce97d9ffbcbeb8
+  source_updated: '2026-11-12T23:00:00+0100'
   notes: 'Exact API response, 182162 bytes; Eurostat updated 2026-11-12T23:00:00+0100. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/urb_llivcon?format=JSON&lang=EN&indic_ur=SA1001V'
 - path: raw/eu_employment_national.json
   role: raw
@@ -67,5 +73,6 @@ files:
   encoding: utf-8
   compression: null
   sha256: 9035f4dfee8f80de5f3aa6789608a672d3f92b6be2ce517fb85f1f85a523a17d
+  source_updated: '2026-11-30T23:00:00+0100'
   notes: 'Exact API response, 26105 bytes; Eurostat updated 2026-11-30T23:00:00+0100. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pe?format=JSON&lang=EN&na_item=EMP_DC&unit=THS_PER'
 lineage: []
