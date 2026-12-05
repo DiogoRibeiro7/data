@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **56**
-- Canonical files: **350**
-- Files with verified SHA-256: **350**
-- Canonical datasets with complete licence metadata: **56**
+- Canonical datasets: **57**
+- Canonical files: **352**
+- Files with verified SHA-256: **352**
+- Canonical datasets with complete licence metadata: **57**
 
 ## External sources
 
@@ -69,8 +69,8 @@ External source usage annotations:
 - Pinned contracts: **59 / 59**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **55**
-- Canonical datasets with zero active consumers: **1**
-- Canonical dataset adoption coverage: **98%**
+- Canonical datasets with zero active consumers: **2**
+- Canonical dataset adoption coverage: **96%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -85,10 +85,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **56**
-- Added since baseline: **54**
+- Current canonical datasets: **57**
+- Added since baseline: **55**
 - Added with active consumers: **53**
-- Added with exemptions: **1**
+- Added with exemptions: **2**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -135,6 +135,7 @@ Datasets added since baseline:
 - `oecd-trade-union-density-eu12-2026-12-02`
 - `oecd-union-density-life-expectancy-2026-12-02`
 - `ons-gross-median-weekly-pay`
+- `parlgov-2024-v1`
 - `portal-base-contracts-extract-2026-11-29`
 - `portugal-electronic-music-1990s-2026-12-02`
 - `san-francisco-dance-floor-1966-2025-2026-12-04`
@@ -151,6 +152,7 @@ Datasets added since baseline:
 Adoption exemptions:
 
 - `ine-portugal-new-lease-rents`: Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.
+- `parlgov-2024-v1`: Reviewed source registration precedes the source-specific Medium-Blog/electoral-fatigue-analysis adapter (merged panel contract PR #856). Remove this exemption when the implemented consumer registers exact canonical paths, SHA-256 values and the merged registry/consumer commits.
 
 ## Legacy quarantine
 

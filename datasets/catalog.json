@@ -951,6 +951,28 @@
       "path": "datasets/ons-gross-median-weekly-pay"
     },
     {
+      "id": "parlgov-2024-v1",
+      "title": "ParlGov 2024 V1: complete SQLite database and codebook",
+      "description": "Unmodified public CC0 release 2024 V1 experimental SQLite database and release codebook. Observed: 845 national parliamentary elections, 183 European Parliament elections, 1,621 cabinets and 1,707 parties across 37 countries, with electoral records through June 2023. Experimental historical coverage and analytical eligibility require review.",
+      "domain": [
+        "political-science",
+        "elections",
+        "governments",
+        "democracy"
+      ],
+      "snapshot": "ParlGov release 2024, Dataverse V1 (1.0); original capture receipt SHA-256 9c05c1d5cbc9d09baa6d17663d16d1d473a3f7614641f4daa3e9bef8de19e9ab; recovered artifact audit SHA-256 7f7ff29bea335e45573d441c4ffa44ced862135c6b58e98081b84756278ca21f",
+      "source": {
+        "publisher": "Holger Döring and Philip Manow (Harvard Dataverse)",
+        "url": "https://doi.org/10.7910/DVN/2VZ5ZC"
+      },
+      "license": {
+        "name": "CC0 1.0 (exact unrestricted Dataverse release files)",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/parlgov-2024-v1"
+    },
+    {
       "id": "portal-base-contracts-extract-2026-11-29",
       "title": "Portal BASE (IMPIC): Portuguese public contracts 2012–2026, pseudonymised extract of the 29 November 2026 files",
       "description": "Every contract in the fifteen yearly files that IMPIC publishes on dados.gov.pt (contracts signed 2012 to 29 November 2026; 2,305,354 rows), reduced to 42 columns: procedure, legal basis, regime, contract type, buyer, CPV code, place of execution, dates, contract, base, estimated and effective prices, numbers of bidders, proposals, lots and invited firms. Suppliers appear only as integer codes (95,572), with their kind (company, person, public body, foreign), country, SME flag and, for firms, NUTS region. No supplier, bidder or invited-firm name and no free text is kept. The raw files (16–77 MB each, replaced every two weeks) are not stored; each is identified by URL, size, SHA-1 and SHA-256.",
