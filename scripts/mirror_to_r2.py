@@ -4,8 +4,9 @@
 Git holds the files today, R2 is a second copy outside git. Each file listed in
 ``datasets/*/metadata.yaml`` is stored once under ``sha256/<hash>``, so the key is the identity: a file
 already in the bucket is skipped, the same bytes used by two datasets are stored once, and an object
-can be checked by hashing it. Every run also writes ``manifests/<commit>.json`` and
+can be checked by hashing it. Only a successful mirror run publishes ``manifests/<commit>.json`` and
 ``manifests/latest.json``, which map dataset, path and SHA-256 to the key.
+A size-only reuse check is not a full checksum audit.
 
 Runs in GitHub Actions (``.github/workflows/r2-mirror.yml``) with the secrets R2_ACCOUNT_ID,
 R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY and R2_BUCKET (optional R2_ENDPOINT, for a bucket in a
@@ -13,6 +14,7 @@ jurisdiction such as https://<account>.eu.r2.cloudflarestorage.com).
 
     python scripts/mirror_to_r2.py                # upload what is missing, check each new upload
     python scripts/mirror_to_r2.py --verify-all   # also download every object and hash it
+    python scripts/mirror_to_r2.py --audit-only   # hash existing objects; never write objects or manifests
     python scripts/mirror_to_r2.py --dry-run      # list what would be uploaded, no credentials needed
 """
 
@@ -74,36 +76,71 @@ def _remote_size(client: Any, bucket: str, key: str) -> int | None:
 
 
 def _remote_sha256(client: Any, bucket: str, key: str) -> str:
-    body = client.get_object(Bucket=bucket, Key=key)["Body"].read()
-    return hashlib.sha256(body).hexdigest()
+    """Hash the object in bounded chunks and always release the response stream."""
+    body = client.get_object(Bucket=bucket, Key=key)["Body"]
+    digest = hashlib.sha256()
+    try:
+        while chunk := body.read(1024 * 1024):
+            digest.update(chunk)
+    finally:
+        body.close()
+    return digest.hexdigest()
 
 
-def mirror(client: Any, bucket: str, items: list[dict[str, Any]], root: Path = ROOT, verify_all: bool = False) -> dict[str, Any]:
-    """Upload missing objects, check new ones (or all) by hashing them back."""
+def mirror(
+    client: Any,
+    bucket: str,
+    items: list[dict[str, Any]],
+    root: Path = ROOT,
+    verify_all: bool = False,
+    *,
+    audit_only: bool = False,
+) -> dict[str, Any]:
+    """Mirror and verify objects, or independently audit the bucket without writing.
+
+    The default checks existing object sizes; a full audit hashes every existing
+    object. A failed checksum must prevent publication of either manifest.
+    """
     unique: dict[str, dict[str, Any]] = {}
     for item in items:
         unique.setdefault(item["sha256"], item)
     uploaded, present, replaced, failed = [], [], [], []
+    verified = 0
     for sha, item in unique.items():
         key = key_for(sha)
         size = _remote_size(client, bucket, key)
         if size == item["bytes"]:
             present.append(sha)
+        elif audit_only:
+            reason = "missing" if size is None else "size mismatch"
+            failed.append(f"{key} ({item['path']}): {reason}")
+            continue
         else:
             if size is not None:
                 replaced.append(f"{key}: {size} bytes in R2, {item['bytes']} expected")
+            # Verify the exact bytes that will be uploaded, not an earlier read.
+            payload = (root / item["path"]).read_bytes()
+            if len(payload) != item["bytes"] or hashlib.sha256(payload).hexdigest() != sha:
+                failed.append(f"{key} ({item['path']}): local input changed")
+                continue
             client.put_object(
                 Bucket=bucket,
                 Key=key,
-                Body=(root / item["path"]).read_bytes(),
+                Body=payload,
                 ContentType="application/octet-stream",
                 Metadata={"sha256": sha, "first-path": item["path"]},
             )
             uploaded.append(sha)
-        if (sha in uploaded or verify_all) and _remote_sha256(client, bucket, key) != sha:
-            failed.append(f"{key} ({item['path']})")
-    return {"files": len(items), "objects": len(unique), "uploaded": uploaded, "present": present,
-            "replaced": replaced, "failed": failed, "verified": len(unique) if verify_all else len(uploaded)}
+        if sha in uploaded or verify_all or audit_only:
+            if _remote_sha256(client, bucket, key) != sha:
+                failed.append(f"{key} ({item['path']}): checksum mismatch")
+            else:
+                verified += 1
+    return {
+        "files": len(items), "objects": len(unique), "uploaded": uploaded, "present": present,
+        "replaced": replaced, "failed": failed, "verified": verified,
+        "verification_mode": "full" if verify_all or audit_only else "new-objects",
+    }
 
 
 def manifest(items: list[dict[str, Any]], commit: str) -> dict[str, Any]:
@@ -129,7 +166,8 @@ def report(result: dict[str, Any], bucket: str) -> str:
         "",
         f"- {result['files']} registry files, {result['objects']} distinct objects",
         f"- uploaded {len(result['uploaded'])}, already present {len(result['present'])}",
-        f"- hashed back from R2: {result['verified']}, mismatches {len(result['failed'])}",
+        f"- verification mode: {result['verification_mode']}",
+        f"- checksum verified from R2: {result['verified']}, failures {len(result['failed'])}",
     ]
     lines += [f"- replaced (wrong size in R2): {r}" for r in result["replaced"]]
     lines += [f"- MISMATCH: {f}" for f in result["failed"]]
@@ -158,19 +196,29 @@ def client_from_env() -> tuple[Any, str]:
     return client, env["R2_BUCKET"]
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--verify-all", action="store_true", help="download every object and check its SHA-256")
+    parser.add_argument("--audit-only", action="store_true", help="verify the mirror without any writes")
     parser.add_argument("--dry-run", action="store_true", help="only list the files that would be mirrored")
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
+    if args.dry_run and args.audit_only:
+        parser.error("--dry-run and --audit-only are mutually exclusive")
     items = inventory()
     if args.dry_run:
         print(f"{len(items)} files, {len({i['sha256'] for i in items})} objects, {sum(i['bytes'] for i in items):,} bytes")
         return 0
     client, bucket = client_from_env()
-    result = mirror(client, bucket, items, verify_all=args.verify_all)
-    keys = publish_manifest(client, bucket, manifest(items, os.environ.get("GITHUB_SHA", "local")))
-    text = report(result, bucket) + f"- manifest: {', '.join(keys)}\n"
+    result = mirror(client, bucket, items, verify_all=args.verify_all, audit_only=args.audit_only)
+    text = report(result, bucket)
+    # Never advertise a failed or incomplete mirror as accepted.
+    if result["failed"]:
+        text += "- manifest: not published (verification failed); investigate and retry with --verify-all\n"
+    elif args.audit_only:
+        text += "- manifest: unchanged (read-only audit)\n"
+    else:
+        keys = publish_manifest(client, bucket, manifest(items, os.environ.get("GITHUB_SHA", "local")))
+        text += f"- manifest: {', '.join(keys)}\n"
     print(text)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as handle:
