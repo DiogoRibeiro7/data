@@ -8,8 +8,8 @@ registry_repository: DiogoRibeiro7/data
 registry_commit: 4cc241bb7dbe0f9bb9ba752faac351393315d189
 path: datasets/world-bank-portugal-gdp-history-2026-12-05/raw/NY.GDP.MKTP.CN.json
 sha256: a1518d9d3ac3435334e43e98a7398a91a69860b566f791769caacddd50775629
-consumer_commit: 4b823e9696b4dfe312a99e0290b0e8b84ba3fc95
-evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/4b823e9696b4dfe312a99e0290b0e8b84ba3fc95/data_sources/world-bank-portugal-gdp-history-2026-12-05.json
+consumer_commit: 04b6fe03e30bd6e5a0221b8250c54d6b384faa6f
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/04b6fe03e30bd6e5a0221b8250c54d6b384faa6f/data_sources/world-bank-portugal-gdp-history-2026-12-05.json
 notes: 'Folder portugal-gdp-population-revision-precision reads all 8 raw file(s) of the dataset, not only the one
   named here: SP.POP.TOTL.json, NY.GDP.MKTP.CN.json, NY.GDP.MKTP.CD.json, NY.GDP.MKTP.KD.ZG.json, NY.GDP.DEFL.KD.ZG.json,
   SL.UEM.TOTL.ZS.json, SL.TLF.TOTL.IN.json, SP.POP.1564.TO.ZS.json. Medium-Blog records the registry commit, URL,
