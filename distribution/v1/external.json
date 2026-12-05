@@ -1579,6 +1579,48 @@
       "path": "external/skab-skoltech-anomaly-benchmark-v0-9"
     },
     {
+      "id": "snap-cit-hepph",
+      "title": "SNAP cit-HepPh: arXiv HEP-PH citation network (34,546 papers, 421,578 citations) and submission dates, from pinned GitHub copies",
+      "publisher": "Stanford Network Analysis Project (Jure Leskovec); data from the arXiv, released for the 2003 KDD Cup (Gehrke, Ginsparg and Kleinberg)",
+      "source_url": "https://snap.stanford.edu/data/cit-HepPh.html",
+      "license": {
+        "name": "Unresolved (no licence stated on the SNAP dataset page; citation requested)",
+        "url": "https://snap.stanford.edu/data/cit-HepPh.html"
+      },
+      "redistribution": "unresolved",
+      "storage": "third-party-mirror",
+      "consumers": [
+        "medium-blog/preferential-attachment-citations"
+      ],
+      "path": "external/snap-cit-hepph",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "authoritative-source-identity"
+      }
+    },
+    {
+      "id": "snap-cit-hepth",
+      "title": "SNAP cit-HepTh: arXiv HEP-TH citation network (27,770 papers, 352,807 citations), from pinned GitHub copies",
+      "publisher": "Stanford Network Analysis Project (Jure Leskovec); data from the arXiv, released for the 2003 KDD Cup (Gehrke, Ginsparg and Kleinberg)",
+      "source_url": "https://snap.stanford.edu/data/cit-HepTh.html",
+      "license": {
+        "name": "Unresolved (no licence stated on the SNAP dataset page; citation requested)",
+        "url": "https://snap.stanford.edu/data/cit-HepTh.html"
+      },
+      "redistribution": "unresolved",
+      "storage": "third-party-mirror",
+      "consumers": [
+        "medium-blog/preferential-attachment-citations"
+      ],
+      "path": "external/snap-cit-hepth",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "authoritative-source-identity"
+      }
+    },
+    {
       "id": "sp-corelogic-case-shiller-datahub",
       "title": "S&P CoreLogic Case-Shiller home price indices, national and 20 metropolitan areas, monthly, Datahub mirror",
       "publisher": "S&P Dow Jones Indices and CoreLogic; mirrored by Datahub as datasets/house-prices-us",
