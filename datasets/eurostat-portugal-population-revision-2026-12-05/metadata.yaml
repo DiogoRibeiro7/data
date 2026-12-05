@@ -1,13 +1,15 @@
 schema_version: 1
 id: eurostat-portugal-population-revision-2026-12-05
-title: 'Eurostat: Portugal national accounts, two population bases and LFS employment rates, retrieved 5 December 2026'
-description: 'Seven Eurostat API responses kept byte for byte: the national-accounts population (nama_10_pe, POP_NC),
+title: 'Eurostat: Portugal national accounts, two population bases, price levels and LFS employment rates, retrieved
+  5 December 2026'
+description: 'Eight Eurostat API responses kept byte for byte: the national-accounts population (nama_10_pe, POP_NC),
   the demographic population on 1 January and as an annual average (demo_gind), GDP and wages and salaries (nama_10_gdp,
   B1GQ and D11, current prices), employment and employees (nama_10_a10_e, EMP_DC and SAL_DC), GDP per head in euro and
-  in PPS for Portugal and the EU27 (nama_10_pc), the headline GDP per capita in PPS index (tec00114) and LFS employment
-  rates aged 15-64 for Portugal, Spain, Ireland and the EU27 (lfsi_emp_a). Retrieved after INE revised the 2021-2025
-  resident population (22 June 2026) and before the national accounts were rebenchmarked onto it (scheduled for March
-  2027), so the two population bases differ by 5.6% in 2025. Snapshotted because the API serves only the current vintage.'
+  in PPS for Portugal and the EU27 (nama_10_pc), the headline GDP per capita in PPS index (tec00114), the GDP price level
+  index against the EU27 (prc_ppp_ind) and LFS employment rates aged 15-64 for Portugal, Spain, Ireland and the EU27
+  (lfsi_emp_a). Retrieved after INE revised the 2021-2025 resident population (22 June 2026) and before the national
+  accounts were rebenchmarked onto it (scheduled for March 2027), so the two population bases differ by 5.6% in 2025.
+  Snapshotted because the API serves only the current vintage.'
 domain:
 - national-accounts
 - population
@@ -18,14 +20,14 @@ source:
   url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data
   retrieved_at: '2026-12-05'
   snapshot: API responses retrieved 2026-12-05 with scripts/acquire_portugal_population_revision_inputs.py; manifest
-    SHA-256 8618e27836a763264508becaa68656903674a81f6c990d3575b470dd835ac6c7
+    SHA-256 e388f9b063b726bb0184db538450a6c7c5d998885a0281ae84bd889365110d01
 license:
   name: Eurostat free re-use policy (Commission Decision 2011/833/EU)
   url: https://ec.europa.eu/eurostat/help/copyright-notice
   redistribution: allowed
 citation:
-  text: Eurostat, datasets nama_10_pe, demo_gind, nama_10_gdp, nama_10_a10_e, nama_10_pc, tec00114 and lfsi_emp_a, retrieved
-    5 December 2026.
+  text: Eurostat, datasets nama_10_pe, demo_gind, nama_10_gdp, nama_10_a10_e, nama_10_pc, tec00114, prc_ppp_ind and lfsi_emp_a,
+    retrieved 5 December 2026.
   url: https://ec.europa.eu/eurostat/data/database
 files:
 - path: raw/nama_10_pe_pt.json
@@ -76,6 +78,14 @@ files:
   sha256: 9a0df24995bfb1e1b7e18dbdd73bcb06b83e935edaa00e82395a2813da5210a3
   notes: 'Exact API response, 5415 bytes. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tec00114?format=JSON&lang=EN&geo=PT.
     Upstream update timestamp 2026-07-09T23:00:00+0200.'
+- path: raw/prc_ppp_ind_pt.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 893a8261912706f2d20dcbf4c457184779741cc5439759d867db5551639e2ffa
+  notes: 'Exact API response, 3745 bytes. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_ppp_ind?format=JSON&lang=EN&geo=PT&na_item=PLI_EU27_2020&ppp_cat=GDP.
+    Upstream update timestamp 2025-07-10T11:00:00+0200.'
 - path: raw/lfsi_emp_a_pt_es_ie_eu27.json
   role: raw
   format: json
@@ -89,7 +99,7 @@ files:
   format: json
   encoding: utf-8
   compression: null
-  sha256: 8618e27836a763264508becaa68656903674a81f6c990d3575b470dd835ac6c7
+  sha256: e388f9b063b726bb0184db538450a6c7c5d998885a0281ae84bd889365110d01
   notes: 'Acquisition manifest written by scripts/acquire_portugal_population_revision_inputs.py: URL, size, SHA-256
     and retrieval time of every file.'
 lineage: []

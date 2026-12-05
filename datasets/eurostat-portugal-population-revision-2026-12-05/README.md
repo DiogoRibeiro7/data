@@ -1,6 +1,6 @@
 # Eurostat: Portugal national accounts on two population bases, retrieved 5 December 2026
 
-Seven Eurostat API responses (JSON-stat 2.0) retrieved on 5 December 2026 with `scripts/acquire_portugal_population_revision_inputs.py`, byte for byte:
+Eight Eurostat API responses (JSON-stat 2.0) retrieved on 5 December 2026 with `scripts/acquire_portugal_population_revision_inputs.py`, byte for byte:
 
 * `raw/nama_10_pe_pt.json`: total population, national concept (`POP_NC`), thousands. The population inside every published per-capita national-accounts figure.
 * `raw/demo_gind_pt.json`: population on 1 January (`JAN`) and annual average (`AVG`).
@@ -8,6 +8,7 @@ Seven Eurostat API responses (JSON-stat 2.0) retrieved on 5 December 2026 with `
 * `raw/nama_10_a10_e_pt.json`: total employment (`EMP_DC`) and employees (`SAL_DC`), domestic concept, thousand persons.
 * `raw/nama_10_pc_pt_eu27.json`: GDP per head in euro and in PPS (EU27_2020), Portugal and the EU27.
 * `raw/tec00114_pt.json`: GDP per capita in PPS, index EU27_2020 = 100.
+* `raw/prc_ppp_ind_pt.json`: price level index of GDP, EU27_2020 = 100.
 * `raw/lfsi_emp_a_pt_es_ie_eu27.json`: LFS employment rate aged 15 to 64, Portugal, Spain, Ireland and the EU27.
 * `raw/manifest.json`: URLs, sizes, SHA-256, upstream update timestamps and retrieval times.
 

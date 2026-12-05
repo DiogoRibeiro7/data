@@ -46,6 +46,7 @@ EUROSTAT_QUERIES: dict[str, tuple[str, list[tuple[str, str]]]] = {
         [("geo", "PT"), ("geo", "EU27_2020"), ("na_item", "B1GQ"), ("unit", "CP_EUR_HAB"), ("unit", "CP_PPS_EU27_2020_HAB")],
     ),
     "tec00114_pt.json": ("tec00114", [("geo", "PT")]),
+    "prc_ppp_ind_pt.json": ("prc_ppp_ind", [("geo", "PT"), ("na_item", "PLI_EU27_2020"), ("ppp_cat", "GDP")]),
     "lfsi_emp_a_pt_es_ie_eu27.json": (
         "lfsi_emp_a",
         [
@@ -94,7 +95,7 @@ def validate_eurostat(payload: dict[str, Any], dataset: str) -> None:
     if payload.get("class") != "dataset" or not payload.get("value"):
         raise ValueError(f"{dataset}: empty or non-dataset response")
     years = set(payload["dimension"]["time"]["category"]["index"])
-    if "2025" not in years and dataset != "lfsi_emp_a":
+    if "2025" not in years and dataset not in {"lfsi_emp_a", "prc_ppp_ind"}:
         raise ValueError(f"{dataset}: no 2025 observation")
 
 

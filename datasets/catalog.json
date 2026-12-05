@@ -469,15 +469,15 @@
     },
     {
       "id": "eurostat-portugal-population-revision-2026-12-05",
-      "title": "Eurostat: Portugal national accounts, two population bases and LFS employment rates, retrieved 5 December 2026",
-      "description": "Seven Eurostat API responses kept byte for byte: the national-accounts population (nama_10_pe, POP_NC), the demographic population on 1 January and as an annual average (demo_gind), GDP and wages and salaries (nama_10_gdp, B1GQ and D11, current prices), employment and employees (nama_10_a10_e, EMP_DC and SAL_DC), GDP per head in euro and in PPS for Portugal and the EU27 (nama_10_pc), the headline GDP per capita in PPS index (tec00114) and LFS employment rates aged 15-64 for Portugal, Spain, Ireland and the EU27 (lfsi_emp_a). Retrieved after INE revised the 2021-2025 resident population (22 June 2026) and before the national accounts were rebenchmarked onto it (scheduled for March 2027), so the two population bases differ by 5.6% in 2025. Snapshotted because the API serves only the current vintage.",
+      "title": "Eurostat: Portugal national accounts, two population bases, price levels and LFS employment rates, retrieved 5 December 2026",
+      "description": "Eight Eurostat API responses kept byte for byte: the national-accounts population (nama_10_pe, POP_NC), the demographic population on 1 January and as an annual average (demo_gind), GDP and wages and salaries (nama_10_gdp, B1GQ and D11, current prices), employment and employees (nama_10_a10_e, EMP_DC and SAL_DC), GDP per head in euro and in PPS for Portugal and the EU27 (nama_10_pc), the headline GDP per capita in PPS index (tec00114), the GDP price level index against the EU27 (prc_ppp_ind) and LFS employment rates aged 15-64 for Portugal, Spain, Ireland and the EU27 (lfsi_emp_a). Retrieved after INE revised the 2021-2025 resident population (22 June 2026) and before the national accounts were rebenchmarked onto it (scheduled for March 2027), so the two population bases differ by 5.6% in 2025. Snapshotted because the API serves only the current vintage.",
       "domain": [
         "national-accounts",
         "population",
         "labour-market",
         "portugal"
       ],
-      "snapshot": "API responses retrieved 2026-12-05 with scripts/acquire_portugal_population_revision_inputs.py; manifest SHA-256 8618e27836a763264508becaa68656903674a81f6c990d3575b470dd835ac6c7",
+      "snapshot": "API responses retrieved 2026-12-05 with scripts/acquire_portugal_population_revision_inputs.py; manifest SHA-256 e388f9b063b726bb0184db538450a6c7c5d998885a0281ae84bd889365110d01",
       "source": {
         "publisher": "Eurostat (European Commission)",
         "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
