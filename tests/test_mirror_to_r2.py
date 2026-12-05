@@ -6,10 +6,11 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 import yaml
 
-from scripts.mirror_to_r2 import inventory, key_for, manifest, mirror, publish_manifest
+from scripts.mirror_to_r2 import inventory, key_for, main, manifest, mirror, publish_manifest
 
 
 class Missing(Exception):
@@ -100,6 +101,75 @@ class TestMirror(unittest.TestCase):
             stored = json.loads(bucket.objects["manifests/latest.json"])
             self.assertEqual(stored["files"][0]["path"], "datasets/a/raw/x.csv")
             self.assertEqual(stored["files"][0]["key"], key_for(hashlib.sha256(b"1,2\n").hexdigest()))
+
+    def test_failed_mirror_does_not_publish_either_manifest(self) -> None:
+        """A failed checksum result must not replace the last accepted pointers."""
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            make_registry(root, {"a": {"x.csv": b"1,2\n"}})
+            items = inventory(root)
+            bucket = FakeBucket()
+            bucket.objects[key_for(items[0]["sha256"])] = b"1,3\n"
+            bucket.objects["manifests/latest.json"] = b"prior accepted manifest"
+            result = mirror(bucket, "b", items, root=root, verify_all=True)
+            self.assertEqual(len(result["failed"]), 1)
+            self.assertEqual(result["verified"], 0)
+            with (
+                patch("scripts.mirror_to_r2.inventory", return_value=items),
+                patch("scripts.mirror_to_r2.client_from_env", return_value=(bucket, "b")),
+                patch("scripts.mirror_to_r2.mirror", return_value=result),
+                patch("scripts.mirror_to_r2.publish_manifest") as publish,
+                patch.dict("os.environ", {"GITHUB_STEP_SUMMARY": ""}),
+            ):
+                self.assertEqual(main(["--verify-all"]), 1)
+                publish.assert_not_called()
+            self.assertEqual(bucket.objects["manifests/latest.json"], b"prior accepted manifest")
+            self.assertEqual(bucket.puts, 0)
+
+    def test_audit_only_reports_missing_and_corrupt_objects_without_writes(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            make_registry(root, {"a": {"x.csv": b"good", "y.csv": b"missing", "z.csv": b"size"}})
+            items = inventory(root)
+            bucket = FakeBucket()
+            by_path = {Path(item["path"]).name: item for item in items}
+            bucket.objects[key_for(by_path["x.csv"]["sha256"])] = b"evil"
+            bucket.objects[key_for(by_path["z.csv"]["sha256"])] = b"wrong size"
+            before = dict(bucket.objects)
+            result = mirror(bucket, "b", items, root=root, audit_only=True)
+            self.assertEqual(result["verification_mode"], "full")
+            self.assertEqual(len(result["failed"]), 3)
+            self.assertEqual(result["verified"], 0)
+            self.assertEqual(bucket.objects, before)
+            self.assertEqual(bucket.puts, 0)
+
+    def test_successful_audit_does_not_publish_manifests(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            make_registry(root, {"a": {"x.csv": b"good"}})
+            items = inventory(root)
+            bucket = FakeBucket()
+            bucket.objects[key_for(items[0]["sha256"])] = b"good"
+            with (
+                patch("scripts.mirror_to_r2.inventory", return_value=items),
+                patch("scripts.mirror_to_r2.client_from_env", return_value=(bucket, "b")),
+                patch("scripts.mirror_to_r2.publish_manifest") as publish,
+                patch.dict("os.environ", {"GITHUB_STEP_SUMMARY": ""}),
+            ):
+                self.assertEqual(main(["--audit-only"]), 0)
+                publish.assert_not_called()
+            self.assertEqual(bucket.puts, 0)
+
+    def test_changed_local_bytes_are_not_uploaded(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            make_registry(root, {"a": {"x.csv": b"good"}})
+            items = inventory(root)
+            (root / items[0]["path"]).write_bytes(b"evil")
+            bucket = FakeBucket()
+            result = mirror(bucket, "b", items, root=root)
+            self.assertEqual(len(result["failed"]), 1)
+            self.assertEqual(bucket.puts, 0)
 
 
 if __name__ == "__main__":
