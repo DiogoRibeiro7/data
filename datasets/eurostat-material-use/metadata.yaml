@@ -42,6 +42,7 @@ files:
     encoding: utf-8
     compression: null
     sha256: "bf8404fac88be14279c658d508316476b3ff2050a4a267e953f770e761f431db"
+    source_updated: '2026-07-02T11:00:00+0200'
     notes: >-
       Economy-wide material flow accounts: domestic material consumption, domestic extraction,
       imports and exports, in total and for biomass, metal ores, non-metallic minerals, fossil
@@ -55,6 +56,7 @@ files:
     encoding: utf-8
     compression: null
     sha256: "77197e35a2deadcfab40645bc74b6a1b1303cd0d8a5dc78ca3c8046b7776052d"
+    source_updated: '2026-07-21T23:00:00+0200'
     notes: >-
       Material footprints in raw material equivalents: raw material consumption, domestic
       extraction, and imports and exports in raw material equivalents, in total and for the four
@@ -68,6 +70,7 @@ files:
     encoding: utf-8
     compression: null
     sha256: "8371fe7440b236cea684087d06761c2627e452ededf38c747f541d25da94813b"
+    source_updated: '2026-07-21T23:00:00+0200'
     notes: >-
       Material footprint of the EU27 by final use: total, final consumption (households and
       government) and gross capital formation, for all products and for construction (CPA F), in
@@ -80,6 +83,7 @@ files:
     encoding: utf-8
     compression: null
     sha256: "1a59492dd813862dfe279fe850074e71a226828e8acb13066e76bae988e8a579"
+    source_updated: '2025-11-24T23:00:00+0100'
     notes: >-
       Circular material use rate (percent), EU27 (2020) and the 27 member states, every year
       Eurostat publishes. Eurostat JSON-stat 2.0 response, 8,158 bytes, 426 observations,
@@ -91,6 +95,7 @@ files:
     encoding: utf-8
     compression: null
     sha256: "985b1fb43365ee4c430493d7ce4d49d124eed615a61df78871a122a1a7f8369f"
+    source_updated: '2025-11-24T23:00:00+0100'
     notes: >-
       Circular material use rate by material group (percent), EU27 (2020). Eurostat JSON-stat
       2.0 response, 4,084 bytes, 81 observations, upstream dataset updated
@@ -102,6 +107,7 @@ files:
     encoding: utf-8
     compression: null
     sha256: "d3b041c9a803323c4928320ed79d4a26a5a76ef43c3a13e01e11cce2f66f4f5c"
+    source_updated: '2025-11-25T23:00:00+0100'
     notes: >-
       Material flows for the circular economy (Sankey diagram data): processed material,
       material use, material accumulation, emissions, dissipative flows and trade in waste for
@@ -115,6 +121,7 @@ files:
     encoding: utf-8
     compression: null
     sha256: "fc316d295993afe4fd199140cefd5f3d04da15e3aac5e00b5c907ae36c1bbb35"
+    source_updated: '2026-10-28T11:00:00+0100'
     notes: >-
       Treatment of waste by waste category and treatment type (recycling, backfilling, energy
       recovery, incineration, landfill and other disposal), hazardous and non-hazardous, tonnes,
@@ -128,6 +135,7 @@ files:
     encoding: utf-8
     compression: null
     sha256: "8adaef8903d9b0838d2e615e75142e1007ec43eab615dd9aa3e57f95c5fd3956"
+    source_updated: '2026-11-11T23:00:00+0100'
     notes: >-
       Gross domestic product at market prices, chain-linked volumes (2020) and current prices,
       million euro, EU27 (2020) and the 27 member states, 2000 onward. Eurostat JSON-stat 2.0
@@ -140,6 +148,7 @@ files:
     encoding: utf-8
     compression: null
     sha256: "583636ab65823ab8873a58ad10aaa4096431ee8bda16c2bfcdba5e2932045c57"
+    source_updated: '2026-11-11T23:00:00+0100'
     notes: >-
       Gross value added of construction (NACE F) and of all industries, chain-linked volumes
       (2020), million euro, EU27 (2020) and the 27 member states, 2000 onward. Eurostat
@@ -152,6 +161,7 @@ files:
     encoding: utf-8
     compression: null
     sha256: "6c722147372159582cc925a295c4b8c1ac508cd7f5ff11eb5b27824244626490"
+    source_updated: '2026-10-21T23:00:00+0200'
     notes: >-
       Total population, national concept, thousand persons, EU27 (2020) and the 27 member
       states, 2000 onward. Eurostat JSON-stat 2.0 response, 14,821 bytes, 728 observations,

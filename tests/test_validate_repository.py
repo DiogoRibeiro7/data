@@ -262,6 +262,25 @@ class ValidatorTests(unittest.TestCase):
         metadata_path.write_text(yaml.safe_dump(metadata, sort_keys=False), encoding="utf-8")
         self.assertTrue(any("Additional properties are not allowed" in msg for msg in self.errors()))
 
+    def test_source_updated_must_be_a_real_calendar_stamp(self) -> None:
+        self.fixture.add_canonical("stamped")
+        self.fixture.write_catalogs()
+        metadata_path = self.fixture.root / "datasets" / "stamped" / "metadata.yaml"
+        metadata = yaml.safe_load(metadata_path.read_text(encoding="utf-8"))
+        for stamp, valid in (
+            ("2026-11-11", True),
+            ("2026-12-02T23:00:00+0100", True),
+            ("2026-12-02T23:00:00+01:00", True),
+            ("2026-02-30", False),
+            ("2026-13-01", False),
+            ("2026-12-02T24:00:00", False),
+        ):
+            with self.subTest(stamp=stamp):
+                metadata["files"][0]["source_updated"] = stamp
+                metadata_path.write_text(yaml.safe_dump(metadata, sort_keys=False), encoding="utf-8")
+                stamp_errors = [msg for msg in self.errors() if "source_updated" in msg]
+                self.assertEqual(stamp_errors == [], valid, stamp_errors)
+
     def test_canonical_lifecycle_is_optional_and_defaults_to_active(self) -> None:
         self.fixture.add_canonical("implicit-active")
         self.fixture.write_catalogs()

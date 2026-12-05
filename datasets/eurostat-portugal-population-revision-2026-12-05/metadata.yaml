@@ -36,6 +36,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 0aa17deafb53dda9ea7c73f8a8f22b06503b5c0bec9ae9f97c146a98b22a48f9
+  source_updated: '2026-12-02T23:00:00+0100'
   notes: 'Exact API response, 4555 bytes. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pe?format=JSON&lang=EN&geo=PT&unit=THS_PER&na_item=POP_NC.
     Upstream update timestamp 2026-12-02T23:00:00+0100.'
 - path: raw/demo_gind_pt.json
@@ -44,6 +45,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: a4742ba511fcbc141d1d907bcda1ee0b276496eb5745f32b57e7ed87ed6ecbde
+  source_updated: '2026-11-26T11:00:00+0100'
   notes: 'Exact API response, 5996 bytes. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_gind?format=JSON&lang=EN&geo=PT&indic_de=AVG&indic_de=JAN.
     Upstream update timestamp 2026-11-26T11:00:00+0100.'
 - path: raw/nama_10_gdp_pt.json
@@ -52,6 +54,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 79080866bc26c6ed3c79b977e00d409cd58adbf1f65ba863cb287ccf5037c612
+  source_updated: '2026-12-02T23:00:00+0100'
   notes: 'Exact API response, 5084 bytes. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&geo=PT&unit=CP_MEUR&na_item=B1GQ&na_item=D11.
     Upstream update timestamp 2026-12-02T23:00:00+0100.'
 - path: raw/nama_10_a10_e_pt.json
@@ -60,6 +63,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: a0c9e716048ae7a480f7c5fac1012018f48260035613dda36dca980635048264
+  source_updated: '2026-12-02T23:00:00+0100'
   notes: 'Exact API response, 5234 bytes. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a10_e?format=JSON&lang=EN&geo=PT&unit=THS_PER&nace_r2=TOTAL&na_item=EMP_DC&na_item=SAL_DC.
     Upstream update timestamp 2026-12-02T23:00:00+0100.'
 - path: raw/nama_10_pc_pt_eu27.json
@@ -68,6 +72,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 3b8e757b240e43bae56721b34a89139eebc2ab9d09a0652bcd788220e4f864ba
+  source_updated: '2026-12-02T23:00:00+0100'
   notes: 'Exact API response, 5758 bytes. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pc?format=JSON&lang=EN&geo=PT&geo=EU27_2020&na_item=B1GQ&unit=CP_EUR_HAB&unit=CP_PPS_EU27_2020_HAB.
     Upstream update timestamp 2026-12-02T23:00:00+0100.'
 - path: raw/tec00114_pt.json
@@ -76,6 +81,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 9a0df24995bfb1e1b7e18dbdd73bcb06b83e935edaa00e82395a2813da5210a3
+  source_updated: '2026-07-09T23:00:00+0200'
   notes: 'Exact API response, 5415 bytes. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tec00114?format=JSON&lang=EN&geo=PT.
     Upstream update timestamp 2026-07-09T23:00:00+0200.'
 - path: raw/prc_ppp_ind_pt.json
@@ -84,6 +90,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 893a8261912706f2d20dcbf4c457184779741cc5439759d867db5551639e2ffa
+  source_updated: '2025-07-10T11:00:00+0200'
   notes: 'Exact API response, 3745 bytes. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_ppp_ind?format=JSON&lang=EN&geo=PT&na_item=PLI_EU27_2020&ppp_cat=GDP.
     Upstream update timestamp 2025-07-10T11:00:00+0200.'
 - path: raw/lfsi_emp_a_pt_es_ie_eu27.json
@@ -92,6 +99,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: eab4b43bb4eac3b30940de106e73fc72b6b69ccff4b4590362425bc1b728d34b
+  source_updated: '2026-11-06T23:00:00+0100'
   notes: 'Exact API response, 4884 bytes. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_emp_a?format=JSON&lang=EN&geo=PT&geo=ES&geo=IE&geo=EU27_2020&sex=T&age=Y15-64&unit=PC_POP&indic_em=EMP_LFS.
     Upstream update timestamp 2026-11-06T23:00:00+0100.'
 - path: raw/manifest.json

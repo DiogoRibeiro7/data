@@ -78,15 +78,8 @@ jobs:
       - name: Regenerate catalogs and reports
         if: steps.acquire.outputs.changed == 'true'
         run: |
-          for pass in 1 2; do
-            python scripts/validate_repository.py --write-catalog
-            for script in generate_external_catalog generate_consumer_catalog generate_provenance_debt \
-                          generate_preservation_eligibility registry_quality generate_lifecycle_report \
-                          generate_registry_changelog generate_static_distribution; do
-              python "scripts/$script.py" --write
-            done
-          done
-          python scripts/validate_repository.py
+          python scripts/source_vintage.py --write
+          python scripts/regenerate_all.py
 
       - name: Commit the snapshot to this branch
         if: steps.acquire.outputs.changed == 'true'

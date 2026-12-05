@@ -60,6 +60,29 @@ jobs:
           python -m pip install -r requirements-dev.txt
           python -m pip install -e .
 
+      # Pull requests carry inputs only. Generate the derived catalogues and reports in the
+      # workspace first, so every check below validates what main will hold after the
+      # "Regenerate registry artifacts" workflow commits them.
+      - name: Regenerate catalogues and reports in the workspace
+        run: python scripts/regenerate_all.py
+
+      - name: Check provider release stamps are recorded
+        run: python scripts/source_vintage.py --check
+
+      - name: Check Medium-Blog consumer records against its contracts
+        if: github.event_name == 'push'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        # Exit 1 is expected drift (the daily sync fixes it); any other failure is an error.
+        run: |
+          status=0
+          python scripts/sync_medium_blog_consumers.py --check || status=$?
+          if [ "$status" -eq 1 ]; then
+            echo "::warning::consumer records differ from Medium-Blog contracts; the daily sync will update them"
+          elif [ "$status" -ne 0 ]; then
+            exit "$status"
+          fi
+
       - name: Run validator tests
         run: python -m unittest discover -s tests -v
 
@@ -72,10 +95,10 @@ jobs:
       - name: Validate consumer catalog
         run: python scripts/generate_consumer_catalog.py
 
+      # Check mode compares against the workspace regenerated above, not against HEAD,
+      # because pull requests no longer commit the generated reports.
       - name: Validate registry quality report
-        run: |
-          python scripts/registry_quality.py --write
-          git diff --exit-code -- reports/registry-quality.json reports/registry-quality.md
+        run: python scripts/registry_quality.py
 
       - name: Validate provenance debt report
         run: python scripts/generate_provenance_debt.py
