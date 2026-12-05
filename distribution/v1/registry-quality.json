@@ -245,15 +245,15 @@
     "uncovered_datasets_without_consumers": []
   },
   "external": {
-    "pinned_immutable_identity_sources": 16,
+    "pinned_immutable_identity_sources": 21,
     "redistribution": {
-      "resolved": 55,
-      "unresolved": 54
+      "resolved": 58,
+      "unresolved": 56
     },
-    "source_count": 109,
+    "source_count": 114,
     "source_usage": {
-      "consumer_count": 39,
-      "consumer_references": 99,
+      "consumer_count": 41,
+      "consumer_references": 104,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -266,6 +266,7 @@
         "medium-blog/decoding-loops",
         "medium-blog/estado-novo-legacy",
         "medium-blog/europe-industrial-regions",
+        "medium-blog/glmm-laplace-vs-quadrature",
         "medium-blog/growth-finite-world",
         "medium-blog/letter-loops",
         "medium-blog/llm-spending-centre",
@@ -276,6 +277,7 @@
         "medium-blog/pca-monitoring-pumps",
         "medium-blog/portugal-realtime-output-gap",
         "medium-blog/post-cutoff-forecasting",
+        "medium-blog/preferential-attachment-citations",
         "medium-blog/ranking-extremes",
         "medium-blog/rent-or-buy-us",
         "medium-blog/social-contract-break-dates",
@@ -307,23 +309,23 @@
   },
   "provenance_debt": {
     "by_blocker_category": {
-      "authoritative-source-identity": 2,
+      "authoritative-source-identity": 7,
       "dataset-vs-repository-licence-scope": 4,
       "exact-snapshot-identity": 4,
       "historical-export-route": 1,
       "redistribution-rights": 42
     },
     "external": {
-      "actionable": 25,
+      "actionable": 30,
       "terminal": 26
     },
     "legacy": {
       "actionable": 0,
       "terminal": 2
     },
-    "oldest_age_days": 58,
+    "oldest_age_days": 61,
     "oldest_review_date": "2026-10-05",
-    "total_count": 58
+    "total_count": 63
   },
   "schema_version": 1,
   "snapshots": {

@@ -1,0 +1,51 @@
+schema_version: 1
+status: external-reference
+id: lme4-toenail
+title: "Toenail onychomycosis trial (De Backer et al. 1998): 1,908 visits of 294 patients, binary onycholysis, from the R package lme4 via a pinned Rdatasets CSV"
+publisher: "Data from De Backer, De Vroey, Lesaffre, Scheys and De Keyser (1998); distributed in the R packages HSAUR3 and lme4 (Bates, Maechler, Bolker, Walker and others); CSV conversion by Rdatasets (Vincent Arel-Bundock)"
+source_url: "https://github.com/lme4/lme4/"
+source_commit: "1dcc2bf5f955cc1224a3e1307256e1fe86b68dae"
+source_path: "csv/lme4/toenail.csv"
+license:
+  name: "GPL-2 | GPL-3 (R package lme4, GPL (>= 2))"
+  url: "https://cran.r-project.org/package=lme4"
+redistribution: allowed
+storage: third-party-mirror
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: allowed
+  attribution_required: true
+  note: >-
+    Columns rownames, patientID, outcome ("none or mild", "moderate or severe"), treatment
+    ("itraconazole", "terbinafine"), time (months since baseline) and visit (1-7). 294 patients,
+    1,908 rows, 408 rows with moderate or severe onycholysis; not every patient attended all seven
+    planned visits. lme4 copied the data from HSAUR3. The consumer reads the Rdatasets CSV conversion
+    pinned to commit 1dcc2bf5f955cc1224a3e1307256e1fe86b68dae, checks the SHA-256 below and rebuilds every
+    table at each run. Cite De Backer et al. (1998), Journal of the American Academy of Dermatology 38(5,
+    Suppl. 2), S57-S63, doi:10.1016/S0190-9622(98)70486-4, and Lesaffre and Spiessens (2001), Journal of
+    the Royal Statistical Society Series C 50(3), 325-335, doi:10.1111/1467-9876.00237. No bytes are
+    mirrored here.
+consumers:
+  - medium-blog/glmm-laplace-vs-quadrature
+resolution:
+  review_status: actionable
+  last_reviewed: 2026-12-05
+  blocker_category: authoritative-source-identity
+  blocker_summary: >-
+    The bytes are a CSV conversion of the lme4 data object made by Rdatasets, not the data/toenail.rda
+    file shipped in the lme4 source package; the two were not compared.
+  evidence:
+    - "https://github.com/vincentarelbundock/Rdatasets/blob/1dcc2bf5f955cc1224a3e1307256e1fe86b68dae/csv/lme4/toenail.csv"
+    - "https://github.com/vincentarelbundock/Rdatasets/blob/1dcc2bf5f955cc1224a3e1307256e1fe86b68dae/doc/lme4/toenail.html"
+  next_action: >-
+    Compare the CSV with data(toenail) from a pinned lme4 release, then decide whether to pin the CRAN
+    mirror of lme4 instead.
+  terminal: false
+medium_blog:
+  folder: glmm-laplace-vs-quadrature
+  retrieved: "2026-12-05"
+  files:
+    - path: "raw/toenail.csv"
+      url: "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/1dcc2bf5f955cc1224a3e1307256e1fe86b68dae/csv/lme4/toenail.csv"
+      bytes: 80725
+      sha256: "2d147344995318ae5fd4de6d7eb05765b095084eb20f6821e1850a216b022564"
