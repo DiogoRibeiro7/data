@@ -30,6 +30,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 301aebe5e45d5f4581e3571ec543bce18af9907f4b413517fdfec19495626df2
+  source_updated: '2026-11-11'
   notes: 'Exact API response, 13066 bytes. URL: https://api.worldbank.org/v2/country/PRT/indicator/SP.POP.TOTL?format=json&per_page=20000.
     Indicator last updated 2026-11-11.'
 - path: raw/NY.GDP.MKTP.CN.json
@@ -38,6 +39,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: a1518d9d3ac3435334e43e98a7398a91a69860b566f791769caacddd50775629
+  source_updated: '2026-11-11'
   notes: 'Exact API response, 13557 bytes. URL: https://api.worldbank.org/v2/country/PRT/indicator/NY.GDP.MKTP.CN?format=json&per_page=20000.
     Indicator last updated 2026-11-11.'
 - path: raw/NY.GDP.MKTP.CD.json
@@ -46,6 +48,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 48898638ee9bf4e10d9d2015521d5d2e4f4b658ddcbb0b596a95def0a15b235a
+  source_updated: '2026-11-11'
   notes: 'Exact API response, 13820 bytes. URL: https://api.worldbank.org/v2/country/PRT/indicator/NY.GDP.MKTP.CD?format=json&per_page=20000.
     Indicator last updated 2026-11-11.'
 - path: raw/NY.GDP.MKTP.KD.ZG.json
@@ -54,6 +57,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 9f27388398a9fedcde53919632c572b660c042194c2a5f22d024186ec2e2eef8
+  source_updated: '2026-11-11'
   notes: 'Exact API response, 14288 bytes. URL: https://api.worldbank.org/v2/country/PRT/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=20000.
     Indicator last updated 2026-11-11.'
 - path: raw/NY.GDP.DEFL.KD.ZG.json
@@ -62,6 +66,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: f5c07ed129eab59084e65d453513528fb88a74d487e2064f1324af4994881b9e
+  source_updated: '2026-11-11'
   notes: 'Exact API response, 15133 bytes. URL: https://api.worldbank.org/v2/country/PRT/indicator/NY.GDP.DEFL.KD.ZG?format=json&per_page=20000.
     Indicator last updated 2026-11-11.'
 - path: raw/SL.UEM.TOTL.ZS.json
@@ -70,6 +75,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 890be2a05de6db12b08d5e6bae884ccf3c39800b8adb3a808c4ebd4a39002061
+  source_updated: '2026-11-11'
   notes: 'Exact API response, 16367 bytes. URL: https://api.worldbank.org/v2/country/PRT/indicator/SL.UEM.TOTL.ZS?format=json&per_page=20000.
     Indicator last updated 2026-11-11.'
 - path: raw/SL.TLF.TOTL.IN.json
@@ -78,6 +84,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 3aba0b67f11dc68c3ce07e3d0ef1d05bd059545f7cfeaca178de56b3660a7217
+  source_updated: '2026-11-11'
   notes: 'Exact API response, 13204 bytes. URL: https://api.worldbank.org/v2/country/PRT/indicator/SL.TLF.TOTL.IN?format=json&per_page=20000.
     Indicator last updated 2026-11-11.'
 - path: raw/SP.POP.1564.TO.ZS.json
@@ -86,6 +93,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 0bde11972e0bf017e4e87223f73fca2462917b72ffb5faaecbcbe7886e28d285
+  source_updated: '2026-11-11'
   notes: 'Exact API response, 15862 bytes. URL: https://api.worldbank.org/v2/country/PRT/indicator/SP.POP.1564.TO.ZS?format=json&per_page=20000.
     Indicator last updated 2026-11-11.'
 - path: raw/manifest.json

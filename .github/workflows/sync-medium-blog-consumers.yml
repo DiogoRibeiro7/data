@@ -1,0 +1,77 @@
+name: Sync Medium-Blog consumer records
+
+# Medium-Blog pins this registry through its data_sources/*.json contracts. This job reads them on
+# Medium-Blog's main branch and writes the matching consumers/medium-blog records, so the registry
+# never pins a Medium-Blog commit by hand. A record changes only when a contract changes, never when
+# an article's code does. New datasets can be merged with their consumer record already in place but
+# no consumer_commit; this job fills it in once the article's contract reaches Medium-Blog main.
+# Details in scripts/sync_medium_blog_consumers.py.
+
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: registry-generated-writes
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+
+      - name: Install registry package and dependencies
+        run: |
+          python -m pip install -r requirements-dev.txt
+          python -m pip install -e .
+
+      - name: Derive consumer records from Medium-Blog contracts
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/sync_medium_blog_consumers.py --write --summary sync-summary.json
+
+      - name: Add the sync summary to the run
+        shell: bash
+        run: |
+          {
+            echo '### Medium-Blog consumer sync'
+            echo '```json'
+            cat sync-summary.json
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          rm sync-summary.json
+
+      - name: Regenerate catalogues and reports
+        run: python scripts/regenerate_all.py
+
+      - name: Run validator tests
+        run: python -m unittest discover -s tests
+
+      - name: Commit changed records to main
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Consumer records already match Medium-Blog."
+            exit 0
+          fi
+          git config user.name "Diogo Ribeiro"
+          git config user.email "diogo_dj@hotmail.com"
+          git add -A
+          git commit -m "Sync Medium-Blog consumer records from its contracts"
+          git push origin HEAD:main

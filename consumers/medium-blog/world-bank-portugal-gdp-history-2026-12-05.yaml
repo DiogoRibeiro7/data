@@ -1,18 +1,26 @@
 schema_version: 1
 status: active
+
 consumer_id: medium-blog
 consumer_repository: DiogoRibeiro7/Medium-Blog
+
 dataset_id: world-bank-portugal-gdp-history-2026-12-05
+
 registry_layer: canonical
 registry_repository: DiogoRibeiro7/data
-registry_commit: 4cc241bb7dbe0f9bb9ba752faac351393315d189
+registry_commit: "4cc241bb7dbe0f9bb9ba752faac351393315d189"
+
 path: datasets/world-bank-portugal-gdp-history-2026-12-05/raw/NY.GDP.MKTP.CN.json
-sha256: a1518d9d3ac3435334e43e98a7398a91a69860b566f791769caacddd50775629
-consumer_commit: 09b8539c094f17ee522f502452b69d1cfb8359b3
+sha256: "a1518d9d3ac3435334e43e98a7398a91a69860b566f791769caacddd50775629"
+
+consumer_commit: "09b8539c094f17ee522f502452b69d1cfb8359b3"
 evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/09b8539c094f17ee522f502452b69d1cfb8359b3/data_sources/world-bank-portugal-gdp-history-2026-12-05.json
-notes: 'Folder portugal-gdp-population-revision-precision reads all 8 raw file(s) of the dataset, not only the one
-  named here: SP.POP.TOTL.json, NY.GDP.MKTP.CN.json, NY.GDP.MKTP.CD.json, NY.GDP.MKTP.KD.ZG.json, NY.GDP.DEFL.KD.ZG.json,
-  SL.UEM.TOTL.ZS.json, SL.TLF.TOTL.IN.json, SP.POP.1564.TO.ZS.json. Medium-Blog records the registry commit, URL,
-  size and SHA-256 of each in data_sources/world-bank-portugal-gdp-history-2026-12-05.json, and fetch.py stops if
-  any byte differs. Consumer commit on branch portugal-gdp-population-revision-precision of Medium-Blog (not yet
-  merged).'
+
+notes: >-
+  Folder portugal-gdp-population-revision-precision reads all 8 raw file(s) of the
+  dataset, not only the one named here: SP.POP.TOTL.json, NY.GDP.MKTP.CN.json,
+  NY.GDP.MKTP.CD.json, NY.GDP.MKTP.KD.ZG.json, NY.GDP.DEFL.KD.ZG.json,
+  SL.UEM.TOTL.ZS.json, SL.TLF.TOTL.IN.json, SP.POP.1564.TO.ZS.json. Medium-Blog records
+  the registry commit, URL, size and SHA-256 of each in
+  data_sources/world-bank-portugal-gdp-history-2026-12-05.json, and fetch.py stops if
+  any byte differs.

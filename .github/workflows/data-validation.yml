@@ -60,6 +60,21 @@ jobs:
           python -m pip install -r requirements-dev.txt
           python -m pip install -e .
 
+      # Pull requests carry inputs only. Generate the derived catalogues and reports in the
+      # workspace first, so every check below validates what main will hold after the
+      # "Regenerate registry artifacts" workflow commits them.
+      - name: Regenerate catalogues and reports in the workspace
+        run: python scripts/regenerate_all.py
+
+      - name: Check provider release stamps are recorded
+        run: python scripts/source_vintage.py --check
+
+      - name: Check Medium-Blog consumer records against its contracts
+        if: github.event_name == 'push'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/sync_medium_blog_consumers.py --check || echo "::warning::consumer records differ from Medium-Blog contracts; the daily sync will update them"
+
       - name: Run validator tests
         run: python -m unittest discover -s tests -v
 

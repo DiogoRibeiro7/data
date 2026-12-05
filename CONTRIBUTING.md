@@ -128,16 +128,30 @@ Do not introduce Git LFS automatically. Decide storage deliberately for each lar
 
 Canonical metadata is the source of truth.
 
-After adding or changing a canonical dataset:
+Pull requests change inputs only: dataset folders, consumer records, policies and scripts.
+After a merge, the **Regenerate registry artifacts** workflow rebuilds `datasets/CATALOG.md`,
+`datasets/catalog.json`, the consumer catalogue and every report, and commits them to `main`.
+Data validation runs the same generators on each pull request, so a change that would break
+generation still fails before merge. To see the generated files locally:
 
 ```bash
-python scripts/validate_repository.py --write-catalog
+python scripts/regenerate_all.py
 ```
 
-Commit both generated files:
+Committing the regenerated files in a pull request is allowed but not required.
 
-- `datasets/CATALOG.md`
-- `datasets/catalog.json`
+## Release stamps
+
+`retrieved` records when a file was downloaded, not which statistical release it belongs to.
+For responses that carry the provider's stamp (JSON-stat `updated`, World Bank `lastupdated`),
+record it as `source_updated` on the file entry:
+
+```bash
+python scripts/source_vintage.py --write --dataset <dataset-id>
+```
+
+Data validation fails when a stamped response has no matching `source_updated`. Consumers
+should not combine values with different stamps from the same series family in one comparison.
 
 ## Validation
 

@@ -41,6 +41,7 @@ files:
     encoding: utf-8
     compression: null
     sha256: "6a100cf6bbe75ca4d0e88203bc12a35088c740bc48491b037cca0b4f2816a652"
+    source_updated: '2026-11-11T23:00:00+0100'
     notes: >-
       Gross value added (B1G) by NACE Rev.2 A*10 industry, chain-linked volumes (2020) and current
       prices, million euro, all geographies, 1995 onward. Eurostat JSON-stat 2.0 response, 506,067
@@ -52,6 +53,7 @@ files:
     encoding: utf-8
     compression: null
     sha256: "6dc6ddbdcd9054101f4df1f7fe86044b6786f2feda6beeabc5ea5d0c49bce425"
+    source_updated: '2026-10-21T23:00:00+0200'
     notes: >-
       Total employment, domestic concept (EMP_DC), by NACE Rev.2 A*10 industry, thousand hours
       worked and thousand persons, all geographies, 1995 onward. Eurostat JSON-stat 2.0 response,
@@ -63,6 +65,7 @@ files:
     encoding: utf-8
     compression: null
     sha256: "fc2249d35669f7f4f65bc4aa7608b53c4096ccf3e2bae9713e98115b7073b2ac"
+    source_updated: '2026-08-27T11:00:00+0200'
     notes: >-
       Complete energy balances: final energy consumption in total and by industry, transport,
       households and commercial and public services (energy use), all products and electricity,
@@ -75,6 +78,7 @@ files:
     encoding: utf-8
     compression: null
     sha256: "fddd5c9b429426f63ad2aea85fdaca53d8e2eb6077b7385bd961f8bb3b723805"
+    source_updated: '2024-03-22T11:00:00+0100'
     notes: >-
       Harmonised European Time Use Surveys (HETUS) 2000 and 2010 waves: time spent per day in the
       main activity, all persons and ages, 56 activity codes, 22 countries; durations are hh:mm
@@ -87,6 +91,7 @@ files:
     encoding: utf-8
     compression: null
     sha256: "03811a0d57751b88dd24005689e98e29776d949121011dc711369d51cdba25f8"
+    source_updated: '2026-11-11T23:00:00+0100'
     notes: >-
       Per-capita GDP, household and NPISH consumption and actual individual consumption, in PPS
       (EU27 2020) at current prices and chain-linked volumes (2020), all geographies, 1995 onward.
@@ -99,6 +104,7 @@ files:
     encoding: utf-8
     compression: null
     sha256: "72f9cb832d04789ea347d057d49b6dd41fd1405e883fc6c50df09f1a1d1429dc"
+    source_updated: '2026-10-21T23:00:00+0200'
     notes: >-
       Total population, national concept (POP_NC), thousand persons, all geographies, 1995 onward.
       Eurostat JSON-stat 2.0 response, 25,614 bytes, 1,308 observations, upstream dataset updated
@@ -110,6 +116,7 @@ files:
     encoding: utf-8
     compression: null
     sha256: "9d8b275f4149b15365f3412f35c086f5762136ef624887a63717aef60914b7eb"
+    source_updated: '2026-02-06T23:00:00+0100'
     notes: >-
       HICP annual average indices for services (SERV) and all items (CP00), EU27 (2020) and euro
       area. GOODS was requested and is not returned by the API. Eurostat JSON-stat 2.0 response,

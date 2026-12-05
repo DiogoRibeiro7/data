@@ -1,0 +1,71 @@
+name: Regenerate registry artifacts
+
+# Pull requests change inputs only (datasets, consumer records, policies, scripts). After each merge
+# this job regenerates datasets/catalog.json, CATALOG.md and every report, and commits them to main
+# when they changed. Data validation runs the same generators on pull requests, so a merge cannot
+# break generation; it just does not need to carry the regenerated files.
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "datasets/**"
+      - "consumers/**"
+      - "external/**"
+      - "archive/**"
+      - "legacy/**"
+      - "preservation/**"
+      - "schemas/**"
+      - "scripts/**"
+      - "src/data_registry/**"
+      - "reports/canonical-adoption-policy.json"
+      - ".github/workflows/regenerate-artifacts.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: registry-generated-writes
+  cancel-in-progress: false
+
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+
+      - name: Install registry package and dependencies
+        run: |
+          python -m pip install -r requirements-dev.txt
+          python -m pip install -e .
+
+      - name: Regenerate catalogues and reports
+        run: python scripts/regenerate_all.py
+
+      - name: Commit regenerated artifacts
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Generated artifacts are current."
+            exit 0
+          fi
+          git config user.name "Diogo Ribeiro"
+          git config user.email "diogo_dj@hotmail.com"
+          git add -A
+          git commit -m "Regenerate registry catalogues and reports"
+          git push origin HEAD:main

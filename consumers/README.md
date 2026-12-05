@@ -28,6 +28,24 @@ A consumer record is metadata only. It does not copy downstream code or data.
 The repository validator performs these checks offline against committed
 canonical metadata.
 
+## Medium-Blog records are derived from its contracts
+
+Medium-Blog pins this registry through `data_sources/*.json` contracts. The **Sync Medium-Blog
+consumer records** workflow (daily, or by hand) reads them on Medium-Blog `main` and writes
+`consumers/medium-blog/<dataset-id>.yaml` with `scripts/sync_medium_blog_consumers.py`:
+
+- `consumer_commit` is the last Medium-Blog commit that changed the dataset's contract, and
+  `evidence_url` points to the contract at that commit. Changes to an article's code leave the
+  record alone, so the registry never pins a companion commit by hand.
+- A record whose pins agree with a contract and whose commit is already on Medium-Blog `main`
+  is left untouched, hand-written notes included.
+- Contracts with pins that no longer match the canonical metadata are reported as warnings.
+
+For a new dataset, add its record in the dataset pull request with `evidence_url` pointing to
+the contract on the article's branch and no `consumer_commit`. The adoption invariant is
+satisfied at once, and the sync pins the commit after the article's pull request merges.
+The order is registry first, then Medium-Blog, then the manuscript.
+
 ## Status
 
 Use:
