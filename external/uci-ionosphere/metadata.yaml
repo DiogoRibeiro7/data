@@ -1,0 +1,48 @@
+schema_version: 1
+status: external-reference
+id: uci-ionosphere
+title: "UCI Ionosphere, PMLB copy"
+publisher: "UCI Machine Learning Repository; V. Sigillito, S. Wing, L. Hutton and K. Baker (Johns Hopkins University Applied Physics Laboratory); tab-separated copy by the PMLB project"
+source_url: "https://archive.ics.uci.edu/dataset/52/ionosphere"
+doi: "10.24432/C5W01B"
+source_commit: "7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68"
+source_path: "datasets/ionosphere/ionosphere.tsv.gz"
+license:
+  name: "CC BY 4.0"
+  url: "https://creativecommons.org/licenses/by/4.0/"
+redistribution: permitted-with-attribution
+storage: third-party-mirror
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: permitted-with-attribution
+  attribution_required: true
+  note: >-
+    351 radar returns, 34 attributes (one of them constant), target coded 0/1 by PMLB. Read from the
+    PMLB repository at commit 7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68 through GitHub's Git LFS media
+    endpoint; the SHA-256 below equals the LFS object id. Cite Sigillito, V., Wing, S., Hutton, L. and
+    Baker, K. (1989), UCI Machine Learning Repository, doi:10.24432/C5W01B, and Romano et al. (2021),
+    PMLB v1.0. No bytes are mirrored here.
+consumers:
+  - medium-blog/simulated-annealing-feature-selection
+resolution:
+  review_status: actionable
+  last_reviewed: 2026-12-05
+  blocker_category: derived-lineage
+  blocker_summary: >-
+    PMLB converted the UCI file to a tab-separated table and recoded the g/b class as 1/0; the
+    conversion was not re-derived from the UCI file here.
+  evidence:
+    - "https://github.com/EpistasisLab/pmlb/tree/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/ionosphere"
+    - "https://archive.ics.uci.edu/dataset/52/ionosphere"
+  next_action: >-
+    Re-derive the table from ionosphere.data on UCI and confirm the class coding before any canonical
+    promotion.
+  terminal: false
+medium_blog:
+  folder: simulated-annealing-feature-selection
+  retrieved: "2026-12-05"
+  files:
+    - path: "raw/ionosphere.tsv.gz"
+      url: "https://media.githubusercontent.com/media/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/ionosphere/ionosphere.tsv.gz"
+      bytes: 31351
+      sha256: "adb6fc877404f2b55f6d59fc7322265c733f5cf0ae6d7c2e52c3468733630023"

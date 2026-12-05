@@ -1,8 +1,8 @@
 {
-  "age_reference_date": "2026-12-02",
+  "age_reference_date": "2026-12-05",
   "items": [
     {
-      "age_days": 32,
+      "age_days": 35,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "AIMA publishes these administrative statistics and source PDF reports, but source-specific terms authorizing central republication of the reports or transcribed annexes were not established.",
       "evidence_count": 3,
@@ -18,7 +18,7 @@
       "title": "AIMA migration and asylum reports, original and revised resident-stock vintages"
     },
     {
-      "age_days": 33,
+      "age_days": 36,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "AMT publishes the dashboards and statutory reports publicly, but the source pages examined do not state dataset-specific terms authorizing republication of the manually transcribed tables as a dataset.",
       "evidence_count": 3,
@@ -34,7 +34,7 @@
       "title": "AMT Metro do Porto demand, service and section flows (2019–2024)"
     },
     {
-      "age_days": 4,
+      "age_days": 7,
       "blocker_category": "authoritative-source-identity",
       "blocker_summary": "The bytes come from a third-party R package rather than from ANES, whose download needs a registration; the package's copy matches the 2016 release in size and variables but was not compared byte for byte with an ANES download.",
       "evidence_count": 2,
@@ -50,7 +50,7 @@
       "title": "ANES Time Series Cumulative Data File, 1948-2016 release, as packaged in the R package anesr (data/timeseries_cum.rda)"
     },
     {
-      "age_days": 7,
+      "age_days": 10,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "The repository's MIT licence file and the site's \"All rights reserved\" footer disagree, so it is not clear that the data files may be mirrored.",
       "evidence_count": 2,
@@ -66,7 +66,7 @@
       "title": "Barro-Lee educational attainment: version 3 (1950-2015) and the long-run series of Education Matters (1870-2010), adults aged 25-64"
     },
     {
-      "age_days": 32,
+      "age_days": 35,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "CFP publicly provides the underlying XLSX annexes, but no source-specific licence authorizing central republication of these workbooks or the normalized extraction has been established.",
       "evidence_count": 2,
@@ -82,7 +82,7 @@
       "title": "CFP Social Security execution and FEFSS transfer annexes (2023–2025)"
     },
     {
-      "age_days": 32,
+      "age_days": 35,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "Ministry of Finance CGE tables are publicly downloadable, but no source-specific terms authorizing republication of the thirteen Excel workbooks as canonical dataset bytes have been established.",
       "evidence_count": 2,
@@ -98,7 +98,7 @@
       "title": "Conta Geral do Estado annual Social Security execution tables, 2013–2025 editions"
     },
     {
-      "age_days": 1,
+      "age_days": 4,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "The official download and required citation were confirmed, but explicit redistribution terms for the specific trend CSV were not established.",
       "evidence_count": 3,
@@ -114,7 +114,7 @@
       "title": "Chapel Hill Expert Survey Europe trend file, 1999–2024 (CSV V2)"
     },
     {
-      "age_days": 10,
+      "age_days": 13,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "The data page offers the workbook for free use with citation but states no redistribution terms, and the live file changes every January.",
       "evidence_count": 2,
@@ -130,7 +130,7 @@
       "title": "Aswath Damodaran, historical returns on stocks, bonds and bills, 1928-2025 (January 2026 update), Wayback Machine capture"
     },
     {
-      "age_days": 4,
+      "age_days": 7,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "No explicit redistribution permission established for this source. Metadata only.",
       "evidence_count": 1,
@@ -146,7 +146,7 @@
       "title": "de Ruyter et al. (2012): beverage substitution and body weight in children"
     },
     {
-      "age_days": 32,
+      "age_days": 35,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "DGO publishes the State Budget report and separate open-budget datasets, but licence terms for rehosting this specific report or a standalone transcribed table have not been established.",
       "evidence_count": 2,
@@ -162,7 +162,7 @@
       "title": "DGO State Budget 2026 Social Security balance and financial projections"
     },
     {
-      "age_days": 58,
+      "age_days": 61,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "DGS publicly disseminates SICO mortality information, but its current legal notice protects site contents and no dataset-specific redistribution grant covering the historical InfoClique/SICO CSV exports was recovered.",
       "evidence_count": 2,
@@ -178,7 +178,7 @@
       "title": "DGS InfoClique mortality platform"
     },
     {
-      "age_days": 25,
+      "age_days": 28,
       "blocker_category": "authoritative-source-identity",
       "blocker_summary": "The consumer downloads DWA/* without selecting a country, statistic, frequency or series-key identity. Its normalizer expects numeric years and semantic series aliases that do not match the quarterly DWA SDMX period/series-key contract. The declared top-1% outcome is not substantiated by the DWA indicators checked here; no dated response hash exists.",
       "evidence_count": 6,
@@ -194,7 +194,7 @@
       "title": "ECB Distributional Wealth Accounts (quarterly household net wealth)"
     },
     {
-      "age_days": 22,
+      "age_days": 25,
       "blocker_category": "exact-snapshot-identity",
       "blocker_summary": "No raw response files, SHA-256 checksums or extraction timestamps have been pinned for these cross-country Eurostat consumer requests. Eurostat's API publishes current datasets, not immutable historical API versions.",
       "evidence_count": 8,
@@ -210,7 +210,7 @@
       "title": "Eurostat cross-country housing-cost, tenure and tax-account covariates"
     },
     {
-      "age_days": 10,
+      "age_days": 13,
       "blocker_category": "exact-snapshot-identity",
       "blocker_summary": "The upstream page is a live recomputation with no versioned export, so the 22 November 2026 values exist only as the consumer's transcription and its digest. The site's terms on reuse of research pages were not reviewed, so redistribution of the transcribed values is unresolved.",
       "evidence_count": 3,
@@ -226,7 +226,7 @@
       "title": "Euro Top Tech, Happiness and taxes in Europe: country table of engineers' happiness and satisfaction with tax-paid services"
     },
     {
-      "age_days": 4,
+      "age_days": 7,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "No explicit redistribution permission established for this source. Metadata only.",
       "evidence_count": 1,
@@ -242,7 +242,7 @@
       "title": "Farsad-Naeimi et al. (2020): sugar and ADHD observational evidence"
     },
     {
-      "age_days": 26,
+      "age_days": 29,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "GPP permits partial reproduction of public information under conditions, but its published legal notice does not explicitly establish permission to mirror an entire SIMA wholesale-market CSV export in this registry.",
       "evidence_count": 4,
@@ -258,7 +258,7 @@
       "title": "Portuguese SIMA orange quotations from wholesale markets (2025–2026)"
     },
     {
-      "age_days": 32,
+      "age_days": 35,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "Kevin Hillstrom publicly invited download and analysis of the 2008 competition CSV, but an explicit grant to redistribute its full underlying data from a central public repository was not located. A Kaggle uploader's description or licence cannot independently prove that the original dataset owner granted downstream sublicensing rights.",
       "evidence_count": 3,
@@ -274,7 +274,7 @@
       "title": "MineThatData 2008 Hillstrom randomized email marketing experiment"
     },
     {
-      "age_days": 4,
+      "age_days": 7,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "No explicit redistribution permission established for this source. Metadata only.",
       "evidence_count": 1,
@@ -290,7 +290,7 @@
       "title": "Hoover and Milich (1994): sugar-expectancy experiment"
     },
     {
-      "age_days": 58,
+      "age_days": 61,
       "blocker_category": "dataset-vs-repository-licence-scope",
       "blocker_summary": "The pinned IBM repository is Apache-2.0 licensed as a code pattern, but the README explicitly separates third-party objects and no dataset-specific redistribution licence for Telco-Customer-Churn.csv was established.",
       "evidence_count": 3,
@@ -306,7 +306,7 @@
       "title": "IBM Telco Customer Churn sample"
     },
     {
-      "age_days": 32,
+      "age_days": 35,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "The official IGFCSS FEFSS annual report is available as a public PDF; permission to redistribute the report or its transcribed financial tables as canonical registry data has not been established.",
       "evidence_count": 1,
@@ -322,7 +322,7 @@
       "title": "IGFCSS FEFSS annual accounts, asset values and transfers (2024 report)"
     },
     {
-      "age_days": 32,
+      "age_days": 35,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "The official Social Security accounts PDF is publicly obtainable, but explicit reuse terms for mirroring the report or transcribed tables as dataset files were not established.",
       "evidence_count": 2,
@@ -338,7 +338,7 @@
       "title": "IGFSS Conta da Segurança Social 2023, historical revenue and expenditure"
     },
     {
-      "age_days": 32,
+      "age_days": 35,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "IHRU publicly publishes its 2024 Report and Accounts, but a specific permission for mirroring the PDF or extracting a canonical financial dataset has not been identified.",
       "evidence_count": 2,
@@ -354,7 +354,7 @@
       "title": "IHRU 2024 annual accounts and public housing rental operations"
     },
     {
-      "age_days": 32,
+      "age_days": 35,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "IHRU publicly listed the rehousing-needs report, but the originally pinned PDF now relies on an archival capture and no applicable grant for mirroring the report or municipality-level transcription is verified.",
       "evidence_count": 2,
@@ -370,7 +370,7 @@
       "title": "IHRU national survey of rehousing needs (2018)"
     },
     {
-      "age_days": 32,
+      "age_days": 35,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "The official programme execution report is public, but no report-specific permission to republish the PDF or transcribed benchmark tables as a canonical registry dataset has been verified.",
       "evidence_count": 1,
@@ -386,7 +386,7 @@
       "title": "IHRU 1.º Direito programme execution and housing cost benchmarks (2020)"
     },
     {
-      "age_days": 32,
+      "age_days": 35,
       "blocker_category": "dataset-vs-repository-licence-scope",
       "blocker_summary": "IMPIC's public-domain label applies to its published bulk contracts dataset, while the research project pins individual Portal BASE detail records and signed contract PDFs. Cross-scope rights and exact data identity have not been established for all downstream files.",
       "evidence_count": 3,
@@ -402,7 +402,7 @@
       "title": "IMPIC Portal BASE public housing works contracts and signed documents"
     },
     {
-      "age_days": 32,
+      "age_days": 35,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "The official Kaggle data page says \"Subject to Competition Rules\" and requires users to accept those rules before viewing or downloading files. This is not documented permission for the registry to redistribute the original retail observations. Canonical byte preservation therefore remains out of scope.",
       "evidence_count": 4,
@@ -418,7 +418,7 @@
       "title": "M5 Forecasting Accuracy: Walmart daily item-store sales, prices, and calendar"
     },
     {
-      "age_days": 58,
+      "age_days": 61,
       "blocker_category": "dataset-vs-repository-licence-scope",
       "blocker_summary": "The pinned repository has a root MIT licence and explicitly includes maize_bipolaris.csv as data, but the licence text covers software and associated documentation and no authoritative statement was recovered that explicitly applies MIT redistribution rights to the dataset bytes.",
       "evidence_count": 3,
@@ -434,7 +434,7 @@
       "title": "Maize Bipolaris disease-progress data"
     },
     {
-      "age_days": 49,
+      "age_days": 52,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "The Hugging Face card declares CC BY-SA 3.0, but the corpus contains scraped third-party Medium article bodies and no authoritative evidence establishes Crawlfeeds' right to relicense all embedded article text. Under the registry's conservative policy, redistribution remains unresolved and the record is terminal external-only.",
       "evidence_count": 5,
@@ -450,7 +450,7 @@
       "title": "Crawlfeeds Medium Articles Corpus"
     },
     {
-      "age_days": 52,
+      "age_days": 55,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "The Hugging Face dataset declares MIT and exposes revision 979af3bcd84565e3f47b9eca752d8ec112824953, but full-text files reproduce third-party Medium article bodies and no evidence establishes the publisher's authority to relicense that content. Redistribution remains unresolved and the record is terminal external-only.",
       "evidence_count": 4,
@@ -466,7 +466,7 @@
       "title": "Fabio Chiu Medium articles corpus (candidate)"
     },
     {
-      "age_days": 52,
+      "age_days": 55,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "The pinned research repository documents collection of roughly 1.4 million Medium stories and says the dataset was published for public use on Kaggle, but the actual dataset is off-repository, the GitHub repository has no LICENSE, and no authoritative dataset-specific redistribution licence for the exact Kaggle object was recovered. The record is terminal external-only.",
       "evidence_count": 4,
@@ -482,7 +482,7 @@
       "title": "Historical Medium article study (Jansma)"
     },
     {
-      "age_days": 10,
+      "age_days": 13,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "The author publishes the files openly on his university page for replication, but neither the page nor the online appendix states a licence or redistribution terms.",
       "evidence_count": 2,
@@ -498,7 +498,7 @@
       "title": "Digitized U.S. state mortality (1900-1936) and municipal public finance (1905-1930) from Miller (2008)"
     },
     {
-      "age_days": 23,
+      "age_days": 26,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "OECD's general terms allow data reuse with attribution unless additional source-specific or third-party restrictions apply. Country-measure source ownership is not verified for this consumer. Its open SDMX measure/unit selector and first-value pivot also need an exact-series, uniqueness and unit check before a response can support empirical results.",
       "evidence_count": 5,
@@ -530,7 +530,7 @@
       "title": "OECD Global Pension Statistics: asset-backed pension investment and private-equity allocation"
     },
     {
-      "age_days": 23,
+      "age_days": 26,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "The OECD general reuse policy is permissive, but country-series third- party ownership remains unchecked. The consumer also discards duplicate year rows without validating remaining SDMX dimensions or unique source identity, and its nominally year-on-year growth can span missing years.",
       "evidence_count": 4,
@@ -562,7 +562,7 @@
       "title": "OECD Government at a Glance 2025: satisfaction with public services (healthcare, education, administrative services)"
     },
     {
-      "age_days": 4,
+      "age_days": 7,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "The OECD general terms permit reuse with attribution, but source ownership of the individual series (national health accounts, national mortality statistics, national accounts) has not been checked, so redistribution of the bytes is unresolved. The dataflows are mutable and the consumers do not yet verify the recorded hashes.",
       "evidence_count": 2,
@@ -626,7 +626,7 @@
       "title": "OECD venture capital investments (market statistics), by stage"
     },
     {
-      "age_days": 4,
+      "age_days": 7,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "Our World in Data releases its own work under CC BY 4.0 but states that third-party data keep their original licences; WID.world and NORC terms for mirroring these extracts were not reviewed, so the bytes stay with the upstream repository.",
       "evidence_count": 3,
@@ -642,7 +642,7 @@
       "title": "Our World in Data datasets repository at one commit: WID pre-tax income distribution, World Wealth and Income Database top income shares (2018) and GSS interpersonal trust"
     },
     {
-      "age_days": 32,
+      "age_days": 35,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "The underlying official INE statistics can be attributed and used, but no PORDATA/FFMS terms permitting verbatim redistribution of its complete portal export or repackaged table were established for this source.",
       "evidence_count": 3,
@@ -658,7 +658,7 @@
       "title": "INE/PORDATA Portugal infant mortality rate, annual historical series"
     },
     {
-      "age_days": 58,
+      "age_days": 61,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "INE permits rediffusion of official statistical information with source attribution, but the historical workbook was a PORDATA-generated Excel export and no authoritative term was recovered that clearly permits mirroring that secondary-source artifact.",
       "evidence_count": 3,
@@ -674,7 +674,7 @@
       "title": "Portugal resident population estimates by age group"
     },
     {
-      "age_days": 33,
+      "age_days": 36,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "A historical Porto open-data catalog tagged this dataset CC0, but the current migrated listing did not expose a clearly linked licence for the exact 7 September 2026 ZIP; carryover of the old licence is unverified.",
       "evidence_count": 2,
@@ -690,7 +690,7 @@
       "title": "Metro do Porto GTFS schedule archive (7 September 2026)"
     },
     {
-      "age_days": 33,
+      "age_days": 36,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "The infographic attributes the original counts to Metro do Porto and is published by PÚBLICO, but no source-specific licence for republishing its chart or a dataset derived from its transcription has been identified.",
       "evidence_count": 1,
@@ -706,7 +706,7 @@
       "title": "Line B station mean monthly card validations in 2015"
     },
     {
-      "age_days": 33,
+      "age_days": 36,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "The operator's public sustainability report contains the rounded figures, but no explicit permission for redistributing the transcribed series as canonical dataset bytes has been established for this report.",
       "evidence_count": 1,
@@ -722,7 +722,7 @@
       "title": "Metro do Porto whole-network validations (2022–2024)"
     },
     {
-      "age_days": 0,
+      "age_days": 3,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "The REPDEM release page establishes version, scope and citation, but explicit redistribution permission for the selected data files and documentation has not been verified.",
       "evidence_count": 3,
@@ -738,7 +738,7 @@
       "title": "REPDEM Basic and Election datasets, version 2026.10"
     },
     {
-      "age_days": 10,
+      "age_days": 13,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "The data-set page asks users to cite the database but states no licence or redistribution terms, and the host answers automated requests with HTTP 403, so neither a mirror nor a run-time download is available.",
       "evidence_count": 2,
@@ -754,7 +754,7 @@
       "title": "Rosés-Wolf database on regional GDP, version 7 (2025), with regional boundaries"
     },
     {
-      "age_days": 1,
+      "age_days": 4,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "The corrected Zenodo file was verified by checksum, but the dataset-specific licence was not confirmed from the release metadata.",
       "evidence_count": 3,
@@ -770,7 +770,7 @@
       "title": "Rozado political preferences of LLMs, corrected aggregate scores (2026 v2)"
     },
     {
-      "age_days": 1,
+      "age_days": 4,
       "blocker_category": "dataset-vs-repository-licence-scope",
       "blocker_summary": "The repository is MIT-licensed software, but its replication CSVs incorporate survey material and the upstream GlobalOpinionQA card specifies non-commercial share-alike terms.",
       "evidence_count": 3,
@@ -786,7 +786,7 @@
       "title": "Ryan, Held and Yang: published GlobalOpinionQA model-country similarities (eight checkpoints)"
     },
     {
-      "age_days": 3,
+      "age_days": 6,
       "blocker_category": "exact-snapshot-identity",
       "blocker_summary": "The SEC files are public and immutable, but the run has no frozen input snapshot: the S&P 500 ticker list is current membership only, and the full-universe results exist only as outputs of one workflow run (GitHub Actions run 46267531806).",
       "evidence_count": 4,
@@ -802,7 +802,7 @@
       "title": "SEC EDGAR 8-K filings (buyback authorizations) and Form 4 open-market insider sales, S&P 500 constituents, 2010-2026"
     },
     {
-      "age_days": 32,
+      "age_days": 35,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "SEF annual reports are publicly available through official/archival copies, but an explicit licence authorizing republication of the PDF files or machine-readable annex transcriptions is not established.",
       "evidence_count": 3,
@@ -818,7 +818,7 @@
       "title": "SEF RIFA original foreign-resident nationality and sex tables (2017–2022)"
     },
     {
-      "age_days": 4,
+      "age_days": 7,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "The figures were transcribed from web pages whose reuse terms have not been checked (S&P DJI press releases, EPI data page). They are small aggregates, but there is no upstream file, revision identifier or checksum to pin.",
       "evidence_count": 3,
@@ -834,7 +834,71 @@
       "title": "S&P 500 annual buybacks (S&P Dow Jones Indices), EPI CEO-to-worker pay ratios and S&P 500 annual price returns, transcribed from web pages"
     },
     {
-      "age_days": 4,
+      "age_days": 0,
+      "blocker_category": "derived-lineage",
+      "blocker_summary": "PMLB converted the UCI file to a tab-separated table and recoded the g/b class as 1/0; the conversion was not re-derived from the UCI file here.",
+      "evidence_count": 2,
+      "id": "uci-ionosphere",
+      "last_reviewed": "2026-12-05",
+      "layer": "external",
+      "next_action": "Re-derive the table from ionosphere.data on UCI and confirm the class coding before any canonical promotion.",
+      "path": "external/uci-ionosphere/metadata.yaml",
+      "redistribution": "permitted-with-attribution",
+      "review_status": "actionable",
+      "structured_evidence": true,
+      "terminal": false,
+      "title": "UCI Ionosphere, PMLB copy"
+    },
+    {
+      "age_days": 0,
+      "blocker_category": "authoritative-source-identity",
+      "blocker_summary": "The bytes come from pinned third-party GitHub copies; they were not compared byte for byte with a download from the UCI repository, which the retrieval environment could not reach.",
+      "evidence_count": 2,
+      "id": "uci-secom",
+      "last_reviewed": "2026-12-05",
+      "layer": "external",
+      "next_action": "Compare both files with the UCI download (secom.zip) and record the publisher bytes or a match.",
+      "path": "external/uci-secom/metadata.yaml",
+      "redistribution": "permitted-with-attribution",
+      "review_status": "actionable",
+      "structured_evidence": true,
+      "terminal": false,
+      "title": "UCI SECOM semiconductor manufacturing data (1,567 runs, 590 sensors, pass/fail), from pinned GitHub mirrors"
+    },
+    {
+      "age_days": 0,
+      "blocker_category": "derived-lineage",
+      "blocker_summary": "PMLB converted the UCI files to one tab-separated table with a numeric target; the conversion was not re-derived from the UCI files here.",
+      "evidence_count": 2,
+      "id": "uci-sonar-mines-rocks",
+      "last_reviewed": "2026-12-05",
+      "layer": "external",
+      "next_action": "Re-derive the table from the UCI files and confirm the target coding before any canonical promotion.",
+      "path": "external/uci-sonar-mines-rocks/metadata.yaml",
+      "redistribution": "permitted-with-attribution",
+      "review_status": "actionable",
+      "structured_evidence": true,
+      "terminal": false,
+      "title": "UCI Connectionist Bench (Sonar, Mines vs. Rocks), PMLB copy"
+    },
+    {
+      "age_days": 0,
+      "blocker_category": "derived-lineage",
+      "blocker_summary": "PMLB converted the UCI file to a tab-separated table with a header; the conversion was not re- derived from the UCI file here.",
+      "evidence_count": 2,
+      "id": "uci-spambase",
+      "last_reviewed": "2026-12-05",
+      "layer": "external",
+      "next_action": "Re-derive the table from spambase.data on UCI before any canonical promotion.",
+      "path": "external/uci-spambase/metadata.yaml",
+      "redistribution": "permitted-with-attribution",
+      "review_status": "actionable",
+      "structured_evidence": true,
+      "terminal": false,
+      "title": "UCI Spambase, PMLB copy"
+    },
+    {
+      "age_days": 7,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "No explicit redistribution permission established for this source. Metadata only.",
       "evidence_count": 1,
@@ -850,7 +914,7 @@
       "title": "WHO (2015): sugars intake for adults and children"
     },
     {
-      "age_days": 4,
+      "age_days": 7,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "No explicit redistribution permission established for this source. Metadata only.",
       "evidence_count": 1,
@@ -866,7 +930,7 @@
       "title": "Wolraich et al. (1994): sucrose and comparison diets in children"
     },
     {
-      "age_days": 4,
+      "age_days": 7,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "No explicit redistribution permission established for this source. Metadata only.",
       "evidence_count": 1,
@@ -882,7 +946,7 @@
       "title": "Wolraich et al. (1995): controlled sugar challenges and children's behaviour/cognition"
     },
     {
-      "age_days": 20,
+      "age_days": 23,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "WID.world advertises open access and documents bulk downloads, but the official data and documentation pages reviewed do not explicitly state terms permitting a separate repository to mirror its entire database ZIP.",
       "evidence_count": 6,
@@ -898,7 +962,7 @@
       "title": "WID.world distribution of net personal wealth by percentile"
     },
     {
-      "age_days": 58,
+      "age_days": 61,
       "blocker_category": "exact-snapshot-identity",
       "blocker_summary": "The retained age/sex files are strongly attributable to UN World Population Prospects 2019, whose publications are CC BY 3.0 IGO, but the exact download/export route and the lineage of the Portugal CSV/XLSX variants cannot be reconstructed sufficiently to claim file-level provenance for these historical artifacts.",
       "evidence_count": 2,
@@ -914,7 +978,7 @@
       "title": "Country age/sex population snapshots (2019)"
     },
     {
-      "age_days": 58,
+      "age_days": 61,
       "blocker_category": "historical-export-route",
       "blocker_summary": "The retained workbook is attributable to the GEP/MTSSS Indicadores COVID-19 monitoring series and dated 27 May 2020, but the exact historical workbook URL, immutable upstream identity and dataset-specific redistribution terms were not recovered.",
       "evidence_count": 2,
@@ -932,20 +996,21 @@
   ],
   "schema_version": 1,
   "summary": {
-    "actionable_count": 25,
+    "actionable_count": 29,
     "by_blocker_category": {
-      "authoritative-source-identity": 2,
+      "authoritative-source-identity": 3,
       "dataset-vs-repository-licence-scope": 4,
+      "derived-lineage": 3,
       "exact-snapshot-identity": 4,
       "historical-export-route": 1,
       "redistribution-rights": 42,
       "unstructured": 5
     },
-    "external_count": 56,
+    "external_count": 60,
     "legacy_count": 2,
-    "structured_count": 53,
+    "structured_count": 57,
     "terminal_count": 28,
-    "total_debt": 58,
+    "total_debt": 62,
     "unstructured_count": 5
   }
 }

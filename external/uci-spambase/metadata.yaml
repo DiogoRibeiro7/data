@@ -1,0 +1,47 @@
+schema_version: 1
+status: external-reference
+id: uci-spambase
+title: "UCI Spambase, PMLB copy"
+publisher: "UCI Machine Learning Repository; Mark Hopkins, Erik Reeber, George Forman and Jaap Suermondt (Hewlett-Packard Labs); tab-separated copy by the PMLB project"
+source_url: "https://archive.ics.uci.edu/dataset/94/spambase"
+doi: "10.24432/C53G6X"
+source_commit: "7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68"
+source_path: "datasets/spambase/spambase.tsv.gz"
+license:
+  name: "CC BY 4.0"
+  url: "https://creativecommons.org/licenses/by/4.0/"
+redistribution: permitted-with-attribution
+storage: third-party-mirror
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: permitted-with-attribution
+  attribution_required: true
+  note: >-
+    4,601 e-mails, 57 word, character and capital-run frequencies, target 1 for spam. Read from the PMLB
+    repository at commit 7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68 through GitHub's Git LFS media
+    endpoint; the SHA-256 below equals the LFS object id. Cite Hopkins, M., Reeber, E., Forman, G. and
+    Suermondt, J. (1999), UCI Machine Learning Repository, doi:10.24432/C53G6X, and Romano et al.
+    (2021), PMLB v1.0. No bytes are mirrored here.
+consumers:
+  - medium-blog/simulated-annealing-feature-selection
+resolution:
+  review_status: actionable
+  last_reviewed: 2026-12-05
+  blocker_category: derived-lineage
+  blocker_summary: >-
+    PMLB converted the UCI file to a tab-separated table with a header; the conversion was not re-
+    derived from the UCI file here.
+  evidence:
+    - "https://github.com/EpistasisLab/pmlb/tree/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/spambase"
+    - "https://archive.ics.uci.edu/dataset/94/spambase"
+  next_action: >-
+    Re-derive the table from spambase.data on UCI before any canonical promotion.
+  terminal: false
+medium_blog:
+  folder: simulated-annealing-feature-selection
+  retrieved: "2026-12-05"
+  files:
+    - path: "raw/spambase.tsv.gz"
+      url: "https://media.githubusercontent.com/media/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/spambase/spambase.tsv.gz"
+      bytes: 132367
+      sha256: "735e8d43f7ee78ac54ca17404510e95f4c8b364a721e4d9532a1b3221ed70961"

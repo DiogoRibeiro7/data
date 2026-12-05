@@ -1157,8 +1157,32 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "uci-ionosphere",
+      "metadata_path": "external/uci-ionosphere/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "uci-online-news-popularity",
       "metadata_path": "external/uci-online-news-popularity/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "uci-secom",
+      "metadata_path": "external/uci-secom/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "uci-sonar-mines-rocks",
+      "metadata_path": "external/uci-sonar-mines-rocks/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "uci-spambase",
+      "metadata_path": "external/uci-spambase/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -1254,8 +1278,8 @@
     "canonical_byte_archive_eligible_count": 60,
     "canonical_dataset_count": 60,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 109,
-    "external_source_count": 109,
+    "external_metadata_only_count": 113,
+    "external_source_count": 113,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }
