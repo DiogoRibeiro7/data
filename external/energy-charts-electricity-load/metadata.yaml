@@ -1,7 +1,7 @@
 schema_version: 1
 status: external-reference
 id: energy-charts-electricity-load
-title: "Energy-Charts electricity load and day-ahead load forecasts by European country"
+title: "Energy-Charts electricity load, generation, day-ahead prices and operators' day-ahead forecasts by European country"
 publisher: "Fraunhofer Institute for Solar Energy Systems ISE (Energy-Charts)"
 source_url: "https://api.energy-charts.info"
 license:
@@ -23,12 +23,25 @@ usage:
     records every request and the SHA-256 of every cached file. The public
     API allows about 2 requests per minute. Recent values can be revised, so
     two downloads of the same period are not guaranteed to be identical.
-    Attribution: energy-charts.info.
+    Attribution: energy-charts.info. Two later consumers also use the German
+    series: day-ahead prices from `/price` (bidding zones DE-AT-LU and
+    DE-LU; source Bundesnetzagentur | SMARD.de, CC BY 4.0 per the response),
+    generation by type from `/public_power`, and the operators' day-ahead
+    forecasts of onshore wind, offshore wind, solar and load from
+    `/public_power_forecast`. Those consumers pin each yearly response by size
+    and SHA-256 in their contracts.
 consumers:
   - medium-blog/model-swap-tails
   - medium-blog/post-cutoff-forecasting
+  - medium-blog/merit-order-effect
+  - medium-blog/battery-predict-then-optimise
 medium_blog:
   related_paths:
     - "model-swap-tails/src/swaptails/data.py"
     - "post-cutoff-forecasting/src/postcutoff/data.py"
+    - "merit-order-effect/fetch.py"
+    - "battery-predict-then-optimise/fetch.py"
+  contracts:
+    - "data_sources/merit-order-effect.json"
+    - "data_sources/battery-predict-then-optimise.json"
   exact_snapshot_lineage: per-run manifest in the consumer
