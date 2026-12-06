@@ -475,6 +475,14 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "tennessee-project-star",
+      "preferred_dataset_id": "tennessee-project-star",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "world-bank-cwon-2024-gdp-resilience-2026-11-26",
       "preferred_dataset_id": "world-bank-cwon-2024-gdp-resilience-2026-11-26",
       "rationale": null,
@@ -1336,6 +1344,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "tennessee-project-star",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "tennessee-project-star",
+      "replacement_chain": [
+        "tennessee-project-star"
+      ],
+      "status": "active",
+      "title": "Project STAR: the Tennessee class-size experiment, 1985-1989 (student-level public-access file as shipped in the R package AER)"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "ucdp-ged-25-1",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -1425,10 +1448,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 63,
-    "active_count": 61,
-    "canonical_dataset_count": 61,
-    "current_consumer_relationship_count": 63,
+    "active_consumer_relationship_count": 64,
+    "active_count": 62,
+    "canonical_dataset_count": 62,
+    "current_consumer_relationship_count": 64,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,

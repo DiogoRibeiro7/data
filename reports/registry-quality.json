@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 61,
-    "dataset_count": 61,
-    "file_count": 375,
-    "verified_checksum_files": 375
+    "complete_license_datasets": 62,
+    "dataset_count": 62,
+    "file_count": 376,
+    "verified_checksum_files": 376
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -63,6 +63,7 @@
       "shi-2026-ssb-adhd-study-estimates",
       "sports-franchise-relocation-1950-2025",
       "structural-break-ar1-benchmark-2026",
+      "tennessee-project-star",
       "unhcr-refugee-population-2024",
       "world-bank-cwon-2024-gdp-resilience-2026-11-26",
       "world-bank-portugal-gdp-history-2026-12-05",
@@ -71,7 +72,7 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 61,
+    "current_dataset_count": 62,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -127,6 +128,7 @@
       "shi-2026-ssb-adhd-study-estimates",
       "sports-franchise-relocation-1950-2025",
       "structural-break-ar1-benchmark-2026",
+      "tennessee-project-star",
       "unhcr-refugee-population-2024",
       "world-bank-cwon-2024-gdp-resilience-2026-11-26",
       "world-bank-portugal-gdp-history-2026-12-05",
@@ -159,9 +161,9 @@
       "displacement-risk-lab-dynamodb",
       "medium-blog"
     ],
-    "active_relationship_count": 63,
-    "canonical_dataset_adoption_coverage": 0.9672131147540983,
-    "canonical_datasets_with_consumers": 59,
+    "active_relationship_count": 64,
+    "canonical_dataset_adoption_coverage": 0.967741935483871,
+    "canonical_datasets_with_consumers": 60,
     "canonical_datasets_without_consumers": 2,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
@@ -217,6 +219,7 @@
       "shi-2026-ssb-adhd-study-estimates",
       "sports-franchise-relocation-1950-2025",
       "structural-break-ar1-benchmark-2026",
+      "tennessee-project-star",
       "ucdp-ged-25-1",
       "unhcr-refugee-population-2024",
       "world-bank-cwon-2024-gdp-resilience-2026-11-26",
@@ -240,7 +243,7 @@
     "migration_planned_count": 0,
     "migration_required_count": 0,
     "migration_retained_count": 0,
-    "pinned_contract_count": 63,
+    "pinned_contract_count": 64,
     "pinned_contract_coverage": 1.0,
     "uncovered_datasets_without_consumers": []
   },

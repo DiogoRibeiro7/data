@@ -1218,6 +1218,28 @@
       "path": "datasets/structural-break-ar1-benchmark-2026"
     },
     {
+      "id": "tennessee-project-star",
+      "title": "Project STAR: the Tennessee class-size experiment, 1985-1989 (student-level public-access file as shipped in the R package AER)",
+      "description": "Student-level public-access data of Project STAR (Student/Teacher Achievement Ratio), the experiment in which students entering 79 Tennessee schools were randomly assigned within school to small classes (13 to 17 students), regular classes (22 to 25) or regular classes with a full-time aide, from kindergarten (1985-86) to third grade (1988-89). One row per student (11,598), wide format, 47 variables - class type, Stanford Achievement Test scaled scores in reading and mathematics, free-lunch status, school type, school and system identifiers, and the degree, career-ladder level, experience and ethnicity of the student's teacher - for each of the four grades, plus gender, ethnicity and birth quarter. Stored for studies of randomised experiments, subgroup analysis, multiple comparisons and clustered data.",
+      "domain": [
+        "education",
+        "randomized-experiments",
+        "class-size",
+        "social-science"
+      ],
+      "snapshot": "Rdatasets commit 1dcc2bf5f955cc1224a3e1307256e1fe86b68dae, csv/AER/STAR.csv",
+      "source": {
+        "publisher": "Project STAR research team (Achilles, Bain, Bellott, Boyd-Zaharias, Finn, Folger, Johnston and Word), Tennessee State Department of Education; public-access file as distributed with Stock and Watson (2007) and in the R package AER (Kleiber and Zeileis); CSV conversion by Rdatasets (Vincent Arel-Bundock)",
+        "url": "https://github.com/vincentarelbundock/Rdatasets/blob/1dcc2bf5f955cc1224a3e1307256e1fe86b68dae/csv/AER/STAR.csv"
+      },
+      "license": {
+        "name": "GPL-2 | GPL-3 (R package AER, GPL (>= 2))",
+        "url": "https://cran.r-project.org/package=AER",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/tennessee-project-star"
+    },
+    {
       "id": "ucdp-ged-25-1",
       "title": "UCDP Georeferenced Event Dataset (GED) 25.1",
       "description": "Version 25.1 of the Uppsala Conflict Data Program Georeferenced Event Dataset, containing geocoded events of organized violence from 1989 through 2024.\n",

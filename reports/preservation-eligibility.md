@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **61**
-- Canonical byte-archive eligible: **61**
+- Canonical datasets: **62**
+- Canonical byte-archive eligible: **62**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **114**
 - Legacy packages (metadata-only): **2**
@@ -72,6 +72,7 @@ the recorded upstream licence/terms.
 | `shi-2026-ssb-adhd-study-estimates` | eligible | allowed | CC BY 4.0 (article and attributed table transcription) |
 | `sports-franchise-relocation-1950-2025` | eligible | allowed | CC BY 4.0 |
 | `structural-break-ar1-benchmark-2026` | eligible | allowed | CC BY 4.0 |
+| `tennessee-project-star` | eligible | allowed | GPL-2 | GPL-3 (R package AER, GPL (>= 2)) |
 | `ucdp-ged-25-1` | eligible | allowed | CC BY 4.0 |
 | `unhcr-refugee-population-2024` | eligible | allowed | CC BY 4.0 |
 | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, including attribution and provider exceptions) |

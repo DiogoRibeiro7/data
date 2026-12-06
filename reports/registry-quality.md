@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **61**
-- Canonical files: **375**
-- Files with verified SHA-256: **375**
-- Canonical datasets with complete licence metadata: **61**
+- Canonical datasets: **62**
+- Canonical files: **376**
+- Files with verified SHA-256: **376**
+- Canonical datasets with complete licence metadata: **62**
 
 ## External sources
 
@@ -66,11 +66,11 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **4**
-- Active canonical relationships: **63**
+- Active canonical relationships: **64**
 - Deprecated relationships: **0**
-- Pinned contracts: **63 / 63**
+- Pinned contracts: **64 / 64**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **59**
+- Canonical datasets with >=1 active consumer: **60**
 - Canonical datasets with zero active consumers: **2**
 - Canonical dataset adoption coverage: **97%**
 - Lifecycle migration coverage: **100%** (0 / 0)
@@ -87,9 +87,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **61**
-- Added since baseline: **59**
-- Added with active consumers: **57**
+- Current canonical datasets: **62**
+- Added since baseline: **60**
+- Added with active consumers: **58**
 - Added with exemptions: **2**
 - Uncovered canonical datasets: **0**
 
@@ -149,6 +149,7 @@ Datasets added since baseline:
 - `shi-2026-ssb-adhd-study-estimates`
 - `sports-franchise-relocation-1950-2025`
 - `structural-break-ar1-benchmark-2026`
+- `tennessee-project-star`
 - `unhcr-refugee-population-2024`
 - `world-bank-cwon-2024-gdp-resilience-2026-11-26`
 - `world-bank-portugal-gdp-history-2026-12-05`
