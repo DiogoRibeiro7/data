@@ -1769,6 +1769,22 @@
       }
     },
     {
+      "id": "thirty-agents-stored-results",
+      "title": "thirty-agents (Fareed Khan, 2026): stored per-item results of thirty AI agent architectures, each run beside its simplest design on 5 to 30 items of public data",
+      "publisher": "Fareed Khan, FareedKhan-dev/thirty-agents on GitHub",
+      "source_url": "https://github.com/FareedKhan-dev/thirty-agents",
+      "license": {
+        "name": "MIT (code and results); each chapter's sample keeps its own licence (for example CC BY 4.0 for HelpSteer3 and Aegis 2.0)",
+        "url": "https://github.com/FareedKhan-dev/thirty-agents/blob/8e681bacb117101d347eee69de1596be0e5c2b76/LICENSE"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/agent-equivalence-tests"
+      ],
+      "path": "external/thirty-agents-stored-results"
+    },
+    {
       "id": "turing-change-point-dataset",
       "title": "Turing Change Point Dataset",
       "publisher": "The Alan Turing Institute",
