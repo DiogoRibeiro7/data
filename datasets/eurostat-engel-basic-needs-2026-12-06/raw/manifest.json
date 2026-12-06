@@ -1,0 +1,176 @@
+{
+  "files": [
+    {
+      "bytes": 180469,
+      "dataset": "hbs_str_t223",
+      "non_null_observations": 15180,
+      "path": "hbs_str_t223.json",
+      "retrieved_utc": "2026-12-06T19:07:59.334385+00:00",
+      "sha256": "e46657c8f9d0f4a43d367819cbb8b5656561a4fb504f1f116191292ba927e881",
+      "source_updated": "2025-10-22T23:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hbs_str_t223?format=JSON&lang=EN&unit=PM&coicop=CP01&coicop=CP011&coicop=CP012&coicop=CP02&coicop=CP03&coicop=CP04&coicop=CP041&coicop=CP042&coicop=CP043&coicop=CP044&coicop=CP045&coicop=CP05&coicop=CP06&coicop=CP07&coicop=CP071&coicop=CP072&coicop=CP073&coicop=CP08&coicop=CP09&coicop=CP10&coicop=CP11&coicop=CP12&quant_inc=QU1&quant_inc=QU2&quant_inc=QU3&quant_inc=QU4&quant_inc=QU5&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE"
+    },
+    {
+      "bytes": 14443,
+      "dataset": "hbs_exp_t133",
+      "non_null_observations": 848,
+      "path": "hbs_exp_t133.json",
+      "retrieved_utc": "2026-12-06T19:07:59.730127+00:00",
+      "sha256": "56a608e6aaadbb7e06a70ee146ba271304106f6354ec7bddeb0bc676e92ed1e0",
+      "source_updated": "2025-10-22T23:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hbs_exp_t133?format=JSON&lang=EN&unit=PPS_AE&quant_inc=QU1&quant_inc=QU2&quant_inc=QU3&quant_inc=QU4&quant_inc=QU5&quant_inc=TOTAL&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE"
+    },
+    {
+      "bytes": 48345,
+      "dataset": "prc_hicp_aind",
+      "non_null_observations": 3292,
+      "path": "prc_hicp_aind.json",
+      "retrieved_utc": "2026-12-06T19:08:00.229067+00:00",
+      "sha256": "ab064e149b79f18fe52d59b84d7126da2eb7aa90cd76837774e7b74bd25a78de",
+      "source_updated": "2026-02-06T23:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_aind?format=JSON&lang=EN&unit=INX_A_AVG&coicop=CP00&coicop=CP01&coicop=CP041&coicop=CP045&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=1996"
+    },
+    {
+      "bytes": 20252,
+      "dataset": "prc_hicp_inw",
+      "non_null_observations": 1232,
+      "path": "prc_hicp_inw.json",
+      "retrieved_utc": "2026-12-06T19:08:00.604419+00:00",
+      "sha256": "9d6b9e5df723d0fb0dec7e7d1515d625714b3608d8b2fe71e2086a1e443a5139",
+      "source_updated": "2025-08-20T11:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_inw?format=JSON&lang=EN&coicop=CP01&coicop=CP04&coicop=CP041&coicop=CP042&coicop=CP045&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=2015"
+    },
+    {
+      "bytes": 21598,
+      "dataset": "ilc_li02",
+      "non_null_observations": 1372,
+      "path": "ilc_li02.json",
+      "retrieved_utc": "2026-12-06T19:08:00.995082+00:00",
+      "sha256": "5c5c57ad0343cbd8846730ca61ceed9844c08dc31d6aac148c266fa0c2a68308",
+      "source_updated": "2026-10-20T11:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_li02?format=JSON&lang=EN&unit=PC&rskpovth=B_60&age=TOTAL&sex=T&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE"
+    },
+    {
+      "bytes": 11173,
+      "dataset": "ilc_li45",
+      "non_null_observations": 587,
+      "path": "ilc_li45.json",
+      "retrieved_utc": "2026-12-06T19:08:01.403616+00:00",
+      "sha256": "6dc91f933f380a783335a7f983fc51ff13675265ac0219c65077d587084c970b",
+      "source_updated": "2026-10-20T23:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_li45?format=JSON&lang=EN&unit=PC&age=TOTAL&sex=T&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE"
+    },
+    {
+      "bytes": 26011,
+      "dataset": "ilc_mded01",
+      "non_null_observations": 1764,
+      "path": "ilc_mded01.json",
+      "retrieved_utc": "2026-12-06T19:08:01.790974+00:00",
+      "sha256": "60e613bec24cd3757fcef8188ef3361ae624db0aad222e516a95e9d15f7ab771",
+      "source_updated": "2026-10-20T23:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mded01?format=JSON&lang=EN&unit=PC&hhcomp=TOTAL&rskpovth=TOTAL&rskpovth=A_60&rskpovth=B_60&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE"
+    },
+    {
+      "bytes": 24912,
+      "dataset": "ilc_lvho07a",
+      "non_null_observations": 1746,
+      "path": "ilc_lvho07a.json",
+      "retrieved_utc": "2026-12-06T19:08:02.186034+00:00",
+      "sha256": "a0f354578768dff1018edbd8deecc2cf92ea0093925ad4cb74e64d06045682ef",
+      "source_updated": "2026-10-29T23:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho07a?format=JSON&lang=EN&unit=PC&age=TOTAL&sex=T&rskpovth=TOTAL&rskpovth=A_60&rskpovth=B_60&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE"
+    },
+    {
+      "bytes": 158638,
+      "dataset": "ilc_lvho02",
+      "non_null_observations": 11928,
+      "path": "ilc_lvho02.json",
+      "retrieved_utc": "2026-12-06T19:08:03.507249+00:00",
+      "sha256": "edf84f4dff4763d3b5909628d9557e6733e1ffc0e4005f5aa61dc8111bfc3653",
+      "source_updated": "2026-10-20T23:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho02?format=JSON&lang=EN&unit=PC&hhcomp=TOTAL&rskpovth=TOTAL&rskpovth=A_60&rskpovth=B_60&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE"
+    },
+    {
+      "bytes": 25039,
+      "dataset": "ilc_mdes01",
+      "non_null_observations": 1785,
+      "path": "ilc_mdes01.json",
+      "retrieved_utc": "2026-12-06T19:08:04.003062+00:00",
+      "sha256": "67e6c532e0be9c4c54c3cc2b25d31c2119f3aad7e863fb7a6a60990790aab455",
+      "source_updated": "2026-10-20T23:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mdes01?format=JSON&lang=EN&unit=PC&hhcomp=TOTAL&rskpovth=TOTAL&rskpovth=A_60&rskpovth=B_60&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE"
+    },
+    {
+      "bytes": 25062,
+      "dataset": "ilc_mdes03",
+      "non_null_observations": 1785,
+      "path": "ilc_mdes03.json",
+      "retrieved_utc": "2026-12-06T19:08:04.384656+00:00",
+      "sha256": "6507ae98eac49138c654ee989cc16f20a35e2ee4bd2264c285beca7d1f724a6c",
+      "source_updated": "2026-10-20T23:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mdes03?format=JSON&lang=EN&unit=PC&hhcomp=TOTAL&rskpovth=TOTAL&rskpovth=A_60&rskpovth=B_60&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE"
+    },
+    {
+      "bytes": 26027,
+      "dataset": "ilc_mdes04",
+      "non_null_observations": 1785,
+      "path": "ilc_mdes04.json",
+      "retrieved_utc": "2026-12-06T19:08:04.965621+00:00",
+      "sha256": "34583e85dd49fde37a488d59744bba704a715c82171c5641f141933f5701ef1e",
+      "source_updated": "2026-10-20T23:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mdes04?format=JSON&lang=EN&unit=PC&hhcomp=TOTAL&rskpovth=TOTAL&rskpovth=A_60&rskpovth=B_60&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE"
+    },
+    {
+      "bytes": 24525,
+      "dataset": "ilc_mdes06",
+      "non_null_observations": 1785,
+      "path": "ilc_mdes06.json",
+      "retrieved_utc": "2026-12-06T19:08:05.364044+00:00",
+      "sha256": "2c9b62c667e66634e81bed0965aaadaae250c86d37a320b614bf1ab254442163",
+      "source_updated": "2026-10-20T23:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mdes06?format=JSON&lang=EN&unit=PC&hhcomp=TOTAL&rskpovth=TOTAL&rskpovth=A_60&rskpovth=B_60&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE"
+    },
+    {
+      "bytes": 25048,
+      "dataset": "ilc_mdes07",
+      "non_null_observations": 1785,
+      "path": "ilc_mdes07.json",
+      "retrieved_utc": "2026-12-06T19:08:05.746262+00:00",
+      "sha256": "df7238d9a913b4f0015cda79a995667c494b3277fbaa6f32a25e66917f28b01a",
+      "source_updated": "2026-10-20T23:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mdes07?format=JSON&lang=EN&unit=PC&hhcomp=TOTAL&rskpovth=TOTAL&rskpovth=A_60&rskpovth=B_60&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE"
+    },
+    {
+      "bytes": 15595,
+      "dataset": "ilc_mddu06a",
+      "non_null_observations": 1008,
+      "path": "ilc_mddu06a.json",
+      "retrieved_utc": "2026-12-06T19:08:06.127214+00:00",
+      "sha256": "d5ceef52131ad681ce73da4b7bbfd0fc06eabc0b4bf4679b250d4cf632fcc5ae",
+      "source_updated": "2026-10-20T23:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mddu06a?format=JSON&lang=EN&unit=PC&age=Y_GE16&sex=T&rskpovth=TOTAL&rskpovth=A_60&rskpovth=B_60&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE"
+    },
+    {
+      "bytes": 15260,
+      "dataset": "ilc_mddu07a",
+      "non_null_observations": 1008,
+      "path": "ilc_mddu07a.json",
+      "retrieved_utc": "2026-12-06T19:08:06.502118+00:00",
+      "sha256": "d80073b09dfdbe9e74bbfb1ff8ea0bb4bf50c46371c52a81f1474ae5993a1fc6",
+      "source_updated": "2026-10-20T23:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mddu07a?format=JSON&lang=EN&unit=PC&age=Y_GE16&sex=T&rskpovth=TOTAL&rskpovth=A_60&rskpovth=B_60&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE"
+    },
+    {
+      "bytes": 15649,
+      "dataset": "ilc_mdes10a",
+      "non_null_observations": 1008,
+      "path": "ilc_mdes10a.json",
+      "retrieved_utc": "2026-12-06T19:08:06.899646+00:00",
+      "sha256": "f989cbbda350635fa73c13e5febc5fd276bdada93bc0efede9079ff1cf48638f",
+      "source_updated": "2026-10-20T23:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mdes10a?format=JSON&lang=EN&unit=PC&age=Y_GE16&sex=T&rskpovth=TOTAL&rskpovth=A_60&rskpovth=B_60&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE"
+    }
+  ],
+  "reuse_policy": "https://ec.europa.eu/eurostat/help/copyright-notice",
+  "source": "Eurostat"
+}
