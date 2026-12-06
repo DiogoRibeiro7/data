@@ -1,0 +1,52 @@
+schema_version: 1
+id: tennessee-project-star
+title: 'Project STAR: the Tennessee class-size experiment, 1985-1989 (student-level public-access file as shipped in the R package AER)'
+description: Student-level public-access data of Project STAR (Student/Teacher Achievement Ratio), the
+  experiment in which students entering 79 Tennessee schools were randomly assigned within school to small
+  classes (13 to 17 students), regular classes (22 to 25) or regular classes with a full-time aide, from
+  kindergarten (1985-86) to third grade (1988-89). One row per student (11,598), wide format, 47 variables
+  - class type, Stanford Achievement Test scaled scores in reading and mathematics, free-lunch status,
+  school type, school and system identifiers, and the degree, career-ladder level, experience and
+  ethnicity of the student's teacher - for each of the four grades, plus gender, ethnicity and birth
+  quarter. Stored for studies of randomised experiments, subgroup analysis, multiple comparisons and
+  clustered data.
+domain:
+- education
+- randomized-experiments
+- class-size
+- social-science
+source:
+  publisher: Project STAR research team (Achilles, Bain, Bellott, Boyd-Zaharias, Finn, Folger, Johnston and
+    Word), Tennessee State Department of Education; public-access file as distributed with Stock and
+    Watson (2007) and in the R package AER (Kleiber and Zeileis); CSV conversion by Rdatasets (Vincent
+    Arel-Bundock)
+  url: https://github.com/vincentarelbundock/Rdatasets/blob/1dcc2bf5f955cc1224a3e1307256e1fe86b68dae/csv/AER/STAR.csv
+  retrieved_at: '2026-12-05'
+  snapshot: Rdatasets commit 1dcc2bf5f955cc1224a3e1307256e1fe86b68dae, csv/AER/STAR.csv
+license:
+  name: GPL-2 | GPL-3 (R package AER, GPL (>= 2))
+  url: https://cran.r-project.org/package=AER
+  redistribution: allowed
+citation:
+  text: 'Achilles, C. M., Bain, H. P., Bellott, F., Boyd-Zaharias, J., Finn, J., Folger, J., Johnston, J.
+    and Word, E. (2008). Tennessee''s Student Teacher Achievement Ratio (STAR) project. Harvard Dataverse,
+    doi:10.7910/DVN/SIWH9F. Public-access version as in Stock, J. H. and Watson, M. W. (2007),
+    Introduction to Econometrics, 2nd ed., and Kleiber, C. and Zeileis, A. (2008), Applied Econometrics
+    with R (package AER).'
+  url: https://doi.org/10.7910/DVN/SIWH9F
+files:
+- path: raw/STAR.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 0e8b179ea3d883730b25008ca1293c4c8f886aa8d5d299c03ab6ff05d0123ae6
+  row_count: 11598
+  column_count: 48
+  notes: 'Exact bytes of the Rdatasets CSV (2,124,167 bytes). Column rownames is the student row name of
+    the AER data frame. The suffixes k, 1, 2 and 3 mark kindergarten and grades 1 to 3, and every
+    per-grade column is empty in the grades the student was not in a STAR class (5,273 students have no
+    kindergarten record because they joined later). Class types are small, regular and regular+aide.
+    Scores are scaled scores, not percentiles. ethnicity has 145 empty values. Teacher degree, ladder and
+    ethnicity levels differ slightly between kindergarten and later grades (see the AER documentation).
+    There is no class or teacher identifier.'
+lineage: []

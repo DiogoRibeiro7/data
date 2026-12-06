@@ -1,0 +1,22 @@
+schema_version: 1
+status: active
+
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+
+dataset_id: tennessee-project-star
+
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: "f9d02f389d194c2d55c3e76723cf947608e2382a"
+
+path: datasets/tennessee-project-star/raw/STAR.csv
+sha256: "0e8b179ea3d883730b25008ca1293c4c8f886aa8d5d299c03ab6ff05d0123ae6"
+
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/star-subgroup-multiplicity/data_sources/tennessee-project-star.json
+
+notes: >-
+  Folder star-subgroup-multiplicity reads the file through its contract
+  data_sources/tennessee-project-star.json; fetch checks the size and SHA-256 before the
+  analysis runs, and the workflow reruns the analysis and compares it with the committed
+  output.txt.
