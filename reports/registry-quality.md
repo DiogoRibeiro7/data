@@ -12,14 +12,14 @@ It makes no live network requests.
 
 ## External sources
 
-- External source records: **118**
-- Redistribution resolved / unresolved: **61 / 57**
+- External source records: **120**
+- Redistribution resolved / unresolved: **63 / 57**
 - Sources pinned to an immutable Git commit: **22**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **43**
-- Source usage references: **108**
+- Referenced consumer repositories: **45**
+- Source usage references: **114**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -29,6 +29,7 @@ External source usage annotations:
 - `empirical-analysis-r`
 - `medium-blog/agent-equivalence-tests`
 - `medium-blog/airline-operations-optimization`
+- `medium-blog/battery-predict-then-optimise`
 - `medium-blog/curvature-prior`
 - `medium-blog/decoding-loops`
 - `medium-blog/estado-novo-legacy`
@@ -38,6 +39,7 @@ External source usage annotations:
 - `medium-blog/letter-loops`
 - `medium-blog/llm-spending-centre`
 - `medium-blog/long-horizon-stock-risk`
+- `medium-blog/merit-order-effect`
 - `medium-blog/model-swap-tails`
 - `medium-blog/oecd-health-austerity`
 - `medium-blog/oecd-health-spending-outcomes`

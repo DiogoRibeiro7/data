@@ -746,6 +746,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "ercot-public-reports",
+      "metadata_path": "external/ercot-public-reports/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "eurostat-inward-fats-ict",
       "metadata_path": "external/eurostat-inward-fats-ict/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1058,6 +1064,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "open-meteo-era5-archive",
+      "metadata_path": "external/open-meteo-era5-archive/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "open-meteo-previous-runs-forecasts",
       "metadata_path": "external/open-meteo-previous-runs-forecasts/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1335,8 +1347,8 @@
     "canonical_byte_archive_eligible_count": 63,
     "canonical_dataset_count": 63,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 118,
-    "external_source_count": 118,
+    "external_metadata_only_count": 120,
+    "external_source_count": 120,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

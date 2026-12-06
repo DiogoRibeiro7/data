@@ -397,7 +397,7 @@
     },
     {
       "id": "energy-charts-electricity-load",
-      "title": "Energy-Charts electricity load and day-ahead load forecasts by European country",
+      "title": "Energy-Charts electricity load, generation, day-ahead prices and operators' day-ahead forecasts by European country",
       "publisher": "Fraunhofer Institute for Solar Energy Systems ISE (Energy-Charts)",
       "source_url": "https://api.energy-charts.info",
       "license": {
@@ -407,10 +407,29 @@
       "redistribution": "allowed-with-attribution",
       "storage": "authoritative-upstream",
       "consumers": [
+        "medium-blog/battery-predict-then-optimise",
+        "medium-blog/merit-order-effect",
         "medium-blog/model-swap-tails",
         "medium-blog/post-cutoff-forecasting"
       ],
       "path": "external/energy-charts-electricity-load"
+    },
+    {
+      "id": "ercot-public-reports",
+      "title": "ERCOT public reports: historical day-ahead hub and load-zone prices, native load and fuel mix",
+      "publisher": "Electric Reliability Council of Texas (ERCOT)",
+      "source_url": "https://www.ercot.com/mp/data-products/data-product-details?id=NP4-180-ER",
+      "license": {
+        "name": "ERCOT website Terms of Use: raw data in public portions of the website may be used, reproduced and redistributed in compilations, charts and analyses",
+        "url": "https://www.ercot.com/help/terms"
+      },
+      "redistribution": "allowed-with-attribution",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/battery-predict-then-optimise",
+        "medium-blog/merit-order-effect"
+      ],
+      "path": "external/ercot-public-reports"
     },
     {
       "id": "eurostat-inward-fats-ict",
@@ -1295,6 +1314,23 @@
         "medium-blog/uk-innovation-ownership"
       ],
       "path": "external/oecd-venture-capital-investments"
+    },
+    {
+      "id": "open-meteo-era5-archive",
+      "title": "ERA5 hourly reanalysis at single grid cells, served by the Open-Meteo historical weather API",
+      "publisher": "Open-Meteo (data: Copernicus Climate Change Service, ECMWF ERA5)",
+      "source_url": "https://open-meteo.com/en/docs/historical-weather-api",
+      "license": {
+        "name": "CC BY 4.0 (Open-Meteo data); ERA5 is Copernicus Climate Change Service information and is credited as such",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "redistribution": "allowed-with-attribution",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/battery-predict-then-optimise",
+        "medium-blog/merit-order-effect"
+      ],
+      "path": "external/open-meteo-era5-archive"
     },
     {
       "id": "open-meteo-previous-runs-forecasts",
