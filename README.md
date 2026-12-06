@@ -130,6 +130,21 @@ copy in the same bucket only, under `restricted/`, so the owner can still
 reproduce an article if an upstream file disappears. See
 [`private-backups/`](private-backups/README.md).
 
+Credentials are bucket-scoped R2 tokens held as repository secrets
+([`.env.r2.example`](.env.r2.example) lists the names). They are used only on
+`main`, never by pull requests:
+
+| Role | Secrets | Token |
+| --- | --- | --- |
+| Mirror writer (`r2-mirror.yml`) | `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY` | Object Read & Write on the bucket |
+| Restricted preservation (`r2-restricted-backup.yml`) | `R2_RESTRICTED_ACCESS_KEY_ID`, `R2_RESTRICTED_SECRET_ACCESS_KEY` if both are set, otherwise the mirror pair | Object Read & Write on the bucket |
+| Readers ([data-platform-lab](https://github.com/DiogoRibeiro7/data-platform-lab)) | held in the consumer repository, never here | Object Read on the bucket |
+
+R2 tokens cannot be limited to a key prefix. A dedicated restricted token can
+be rotated or revoked on its own, but it can still reach `sha256/`, and the
+mirror token can reach `restricted/`. Only a separate bucket would isolate the
+two. Both workflows check that their secrets are present before doing any work.
+
 ## External sources
 
 [`external/`](external/) records authoritative upstream sources that are useful
