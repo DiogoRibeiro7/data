@@ -1,0 +1,40 @@
+schema_version: 1
+status: external-reference
+id: pnnl-tgw-wind-solar-plant-profiles
+title: Hourly wind and solar generation profiles for every EIA 2020 plant in the CONUS, historical weather (TGW), v1.2.0
+publisher: Pacific Northwest National Laboratory (PNNL)
+source_url: https://zenodo.org/records/16414713
+doi: 10.5281/zenodo.16414713
+license:
+  name: CC0 1.0
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+redistribution: allowed
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: allowed
+  attribution_required: false
+  note: 'One archive, tgw-gen-historical.zip (3.1 GB), with hourly capacity factors for 1,395 wind plants and 4,026 solar
+    plants in EIA-860 2020, from WRF simulations driven by ERA5, 1980 to 2019. Hours are stamped as hour ending in UTC and
+    each year has 8,760 hours. The archive is too large to mirror, so consumers download it, check the pinned size and
+    SHA-256 and build their tables at each run. Described in Campbell, Bracken, Underwood and Voisin (2024), Scientific
+    Data 11, doi:10.1038/s41597-024-03894-w.'
+consumers:
+- medium-blog/wind-solar-droughts
+- medium-blog/wind-solar-elcc
+medium_blog:
+  contracts:
+  - folder: wind-solar-droughts
+    contract: data_sources/wind-solar-droughts.json
+    uses: capacity-weighted wind and solar capacity factors of the EIA-930 regions, 1980 to 2019
+  - folder: wind-solar-elcc
+    contract: data_sources/wind-solar-elcc.json
+    branch: wind-solar-elcc
+    uses: capacity-weighted wind and solar capacity factors of the ERCOT balancing authority, 1980 to 2019, the same
+      archive as wind-solar-droughts
+  retrieved: '2026-12-05'
+  files:
+  - path: pnnl_tgw-gen-historical_v1.2.0.zip
+    url: https://zenodo.org/api/records/16414713/files/tgw-gen-historical.zip/content
+    bytes: 3103649963
+    sha256: 14057df192ead2fc8b07a4a62108ce1d79889b9a3716ea8dee7b7abb9a3291cf

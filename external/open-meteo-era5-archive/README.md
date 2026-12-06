@@ -24,6 +24,9 @@ Open-Meteo.com, and Hersbach et al. (2020), ERA5 hourly data on single levels, C
   in Texas), 2015 to 2025, used as weather instruments for wind and solar output.
 - `Medium-Blog/battery-predict-then-optimise`: the eight Texas cells, 2019 to 2025, used as a perfect weather
   forecast, an upper bound on what weather information could add to a price forecast.
+- `Medium-Blog/wind-solar-elcc`: three Texas cells (Dallas-Fort Worth, Houston, San Antonio), 2015 to 2025 from the
+  merit-order-effect files and `temperature_2m` alone for 1980 to 2014, to turn the weather years 1980 to 2019 into
+  hourly ERCOT demand for a reliability model.
 
 Each file is pinned by URL, size and SHA-256 in the consumer's contract.
 

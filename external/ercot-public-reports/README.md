@@ -20,6 +20,8 @@ used, reproduced and redistributed in compilations, charts and analyses. Consume
 - `Medium-Blog/merit-order-effect`: day-ahead prices, native load and fuel mix, 2015 to 2025.
 - `Medium-Blog/battery-predict-then-optimise`: day-ahead hub prices 2019 to 2025, the same seven yearly files, pinned
   in `metadata.yaml`.
+- `Medium-Blog/wind-solar-elcc`: native load 2015 to 2025, the same files as merit-order-effect, to fit hourly demand
+  on temperature and the calendar.
 
 ## Why the bytes are not mirrored
 

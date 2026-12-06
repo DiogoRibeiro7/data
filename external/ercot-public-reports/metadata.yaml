@@ -22,6 +22,7 @@ usage:
 consumers:
 - medium-blog/merit-order-effect
 - medium-blog/battery-predict-then-optimise
+- medium-blog/wind-solar-elcc
 medium_blog:
   contracts:
   - folder: merit-order-effect
@@ -31,6 +32,10 @@ medium_blog:
     contract: data_sources/battery-predict-then-optimise.json
     branch: battery-predict-then-optimise
     uses: NP4-180-ER 2019 to 2025, the same files as merit-order-effect
+  - folder: wind-solar-elcc
+    contract: data_sources/wind-solar-elcc.json
+    branch: wind-solar-elcc
+    uses: native load 2015 to 2025, the same files as merit-order-effect, to fit a model of hourly demand on temperature
   retrieved: '2026-12-05'
   files:
   - path: ercot_dam_2019.zip
