@@ -193,6 +193,17 @@
       "status": "active"
     },
     {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "eurostat-engel-basic-needs-2026-12-06",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/engel-curves-basic-needs/data_sources/eurostat-engel-basic-needs-2026-12-06.json",
+      "path": "datasets/eurostat-engel-basic-needs-2026-12-06/raw/hbs_str_t223.json",
+      "registry_commit": "469118dc7c0ed1b288244ee39e2f37a83e41933f",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "e46657c8f9d0f4a43d367819cbb8b5656561a4fb504f1f116191292ba927e881",
+      "status": "active"
+    },
+    {
       "consumer_commit": "4bdd3152128b44c01a28e2662a04022c3ac76fe3",
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",

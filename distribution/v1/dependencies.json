@@ -130,6 +130,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "eurostat-engel-basic-needs-2026-12-06",
+          "path": "datasets/eurostat-engel-basic-needs-2026-12-06/raw/hbs_str_t223.json",
+          "registry_commit": "469118dc7c0ed1b288244ee39e2f37a83e41933f",
+          "sha256": "e46657c8f9d0f4a43d367819cbb8b5656561a4fb504f1f116191292ba927e881",
+          "status": "active"
+        },
+        {
           "dataset_id": "eurostat-eu-convergence-education",
           "path": "datasets/eurostat-eu-convergence-education/raw/nama_10_pc.json",
           "registry_commit": "c5efef4299c409cfd9881317f4166e24ffa40084",
@@ -574,6 +581,18 @@
           "path": "datasets/eurostat-debt-adjustment-incidence-2026-12-01/raw/ilc_di01.json",
           "registry_commit": "4a19b859e6626be0557fe7013897c4f983b3a101",
           "sha256": "667734ac7b4484ed8a97b70c2054fa0e7b2c0222a2e2a7abadd403872562c1c1",
+          "status": "active"
+        }
+      ]
+    },
+    "eurostat-engel-basic-needs-2026-12-06": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/eurostat-engel-basic-needs-2026-12-06/raw/hbs_str_t223.json",
+          "registry_commit": "469118dc7c0ed1b288244ee39e2f37a83e41933f",
+          "sha256": "e46657c8f9d0f4a43d367819cbb8b5656561a4fb504f1f116191292ba927e881",
           "status": "active"
         }
       ]
