@@ -1,0 +1,38 @@
+schema_version: 1
+status: external-reference
+id: bnetza-onshore-wind-tenders
+title: 'Bundesnetzagentur onshore wind tenders under the EEG: round statistics and results, May 2017 onward'
+publisher: Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen
+source_url: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Wind_Onshore/start.html
+license:
+  name: Datenlizenz Deutschland – Namensnennung – Version 2.0 for the .xlsx statistics; the results page is © Bundesnetzagentur
+  url: https://www.govdata.de/dl-de/by-2-0
+redistribution: dataset-specific
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: dataset-specific
+  attribution_required: true
+  note: 'The consumer downloads the statistics workbook Statistik_Onshore.xlsx (sheets Übersicht and Übersicht_Bietertyp:
+    one row per bidding date with tendered volume, ceiling, bid and award volumes, counts, lowest, highest and volume-weighted
+    mean bid values, deadlines) and the page of completed tenders (realisation rates of the 2017 to 2021 rounds
+    and the latest round). Both are replaced in place after every round, so a later download will not match the
+    pinned SHA-256. The legal notice of the Bundesnetzagentur licenses its .xls, .xlsx and .csv data under dl-de/by-2-0
+    unless otherwise indicated; the HTML page is not covered. Attribution: Bundesnetzagentur.'
+consumers:
+- medium-blog/wind-auctions-winners-curse
+medium_blog:
+  folder: wind-auctions-winners-curse
+  contract: data_sources/wind-auctions-winners-curse.json
+  branch: wind-auctions-winners-curse
+  retrieved: '2026-12-06'
+  files:
+  - path: bnetza_statistik_onshore.xlsx
+    url: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/_DL/Statistiken/Statistik_Onshore.xlsx?__blob=publicationFile&v=18
+    bytes: 1145494
+    sha256: 3ab578704e6a5676eb5a693ad4d82a5a709755897893373c2248fbed108085e3
+    source_updated: '2026-09-14'
+  - path: bnetza_results.html
+    url: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Wind_Onshore/BeendeteAusschreibungen/start.html
+    bytes: 128235
+    sha256: f9d6266a94a2c2d540161fae89b784578af814ca2328ad52fa39a042d2a78e8a
