@@ -258,8 +258,8 @@
     },
     "source_count": 120,
     "source_usage": {
-      "consumer_count": 45,
-      "consumer_references": 114,
+      "consumer_count": 46,
+      "consumer_references": 115,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -297,6 +297,7 @@
         "medium-blog/sugar-rush-evidence-audit",
         "medium-blog/uk-innovation-ownership",
         "medium-blog/us-germany-gdp-gap",
+        "medium-blog/wild-bootstrap-few-treated",
         "medium-blog/wind-auctions-winners-curse",
         "medium-statistical-dynamics",
         "perishable-inventory-decision-lab",
