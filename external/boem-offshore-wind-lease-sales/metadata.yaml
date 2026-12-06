@@ -1,0 +1,62 @@
+schema_version: 1
+status: external-reference
+id: boem-offshore-wind-lease-sales
+title: BOEM offshore wind competitive lease sales, round-by-round results and lease status
+publisher: Bureau of Ocean Energy Management (U.S. Department of the Interior)
+source_url: https://www.boem.gov/renewable-energy/lease-and-grant-information
+license:
+  name: U.S. federal government work (generally public domain)
+  url: https://www.boem.gov/copyright
+redistribution: public-domain-federal-work
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: public-domain-federal-work
+  attribution_required: false
+  note: The consumer downloads BOEM's table of every competitive offshore wind lease sale since 2013 (Swiler table,
+    updated 3 April 2025), the lease and grant page with the status of every lease (updated 30 September 2026) and
+    the round-by-round results of ATLW-4A, ATLW-8, ATLW-9, PACW-1, GOMW-1 and ATLW-10. The sale table and the lease
+    page are revised in place; the round-by-round PDFs do not change. fetch.py checks that every winning bid in
+    the sale table appears among the bids read from the round-by-round PDFs.
+consumers:
+- medium-blog/wind-auctions-winners-curse
+medium_blog:
+  folder: wind-auctions-winners-curse
+  contract: data_sources/wind-auctions-winners-curse.json
+  branch: wind-auctions-winners-curse
+  retrieved: '2026-12-06'
+  files:
+  - path: boem_swiler.pdf
+    url: https://www.boem.gov/sites/default/files/documents/oil-gas-energy/leasing/Swiler%20Table%20-%20Offshore%20Wind%20Competitive%20Lease%20Sales_0.pdf
+    bytes: 422093
+    sha256: 0b6f98417b5da5e7ecf05e5c8c89429d746911f6e261cd9c17396f439ab9b8c0
+    source_updated: '2025-04-03'
+  - path: boem_leases.html
+    url: https://www.boem.gov/renewable-energy/lease-and-grant-information
+    bytes: 81650
+    sha256: d2a6dca4cb00ee47d33b2f994780d49821ff5986b317eda2101e5338846e3172
+    source_updated: '2026-09-30'
+  - path: boem_atlw4a.pdf
+    url: https://www.boem.gov/sites/default/files/renewable-energy-program/State-Activities/MA/Bids-Received-Lease-Sale-ATLW-4-A.pdf
+    bytes: 199677
+    sha256: fe22826341def2dc15944adb1817e330f63e02c93ddd5c74b18cb6c53a0e0248
+  - path: boem_atlw8.pdf
+    url: https://www.boem.gov/sites/default/files/documents/renewable-energy/state-activities/Results%20Round%20by%20Round%20v2.pdf
+    bytes: 556878
+    sha256: 5e78b5f477ea701b14909f4673c2d03687701e13408dde104d8ce70ebcf2cfd2
+  - path: boem_atlw9.pdf
+    url: https://www.boem.gov/sites/default/files/documents/renewable-energy/state-activities/Round%20by%20Round%20ATLW-9%20Carolina%20Long%20Bay%20.pdf
+    bytes: 238501
+    sha256: 04b87fcb4631a899c6d07189a557e41e4eb4cc1ac7b3bc8b230711eef1890aec
+  - path: boem_pacw1.pdf
+    url: https://www.boem.gov/sites/default/files/documents/renewable-energy/state-activities/PACW-1-Round-by-Round-Results.pdf
+    bytes: 303292
+    sha256: e3c6e37dfdf7b851178ee6884185fd3114e246e53f94208bf7f7b39b3504dc94
+  - path: boem_gomw1.pdf
+    url: https://www.boem.gov/sites/default/files/documents/renewable-energy/state-activities/GOMW-1-Round-by-Round-Results_0.pdf
+    bytes: 124537
+    sha256: 86e43934bab7703999c8cf3e0b2e6513b1f364ef633856acaf2a4a0452d69310
+  - path: boem_atlw10.pdf
+    url: https://www.boem.gov/sites/default/files/documents/renewable-energy/state-activities/Round%20by%20Round%20Results%20ATLW-10%202.pdf
+    bytes: 90191
+    sha256: 54ef470690cf4eef90af9361667bb68441a86ab5939d218a33062e669242c300
