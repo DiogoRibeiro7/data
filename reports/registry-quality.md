@@ -12,14 +12,14 @@ It makes no live network requests.
 
 ## External sources
 
-- External source records: **114**
-- Redistribution resolved / unresolved: **58 / 56**
+- External source records: **117**
+- Redistribution resolved / unresolved: **60 / 57**
 - Sources pinned to an immutable Git commit: **21**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **41**
-- Source usage references: **104**
+- Referenced consumer repositories: **42**
+- Source usage references: **107**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -54,6 +54,7 @@ External source usage annotations:
 - `medium-blog/sugar-rush-evidence-audit`
 - `medium-blog/uk-innovation-ownership`
 - `medium-blog/us-germany-gdp-gap`
+- `medium-blog/wind-auctions-winners-curse`
 - `medium-statistical-dynamics`
 - `perishable-inventory-decision-lab`
 - `porto-metro-demand-analysis`
@@ -168,7 +169,7 @@ Adoption exemptions:
 
 ## Provenance and licensing debt
 
-- Total debt items: **63**
+- Total debt items: **64**
 - External actionable / terminal: **30 / 26**
 - Legacy actionable / terminal: **0 / 2**
 - Oldest review date: **2026-10-05**

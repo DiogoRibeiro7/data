@@ -3,11 +3,11 @@
 This file is generated deterministically from committed external and legacy metadata.
 Do not edit it by hand.
 
-- Total debt items: **63**
-- External records: **61**
+- Total debt items: **64**
+- External records: **62**
 - Legacy packages: **2**
 - Structured evidence: **58**
-- Unstructured debt: **5**
+- Unstructured debt: **6**
 - Actionable: **30**
 - Terminal: **28**
 - Age reference date: **2026-12-05**
@@ -19,7 +19,7 @@ Do not edit it by hand.
 - `exact-snapshot-identity`: **4**
 - `historical-export-route`: **1**
 - `redistribution-rights`: **42**
-- `unstructured`: **5**
+- `unstructured`: **6**
 
 ## Queue
 
@@ -59,6 +59,7 @@ Do not edit it by hand.
 | external | `medium-jansma-historical` | terminal | The pinned research repository documents collection of roughly 1.4 million Medium stories and says the dataset was published for public use on Kaggle, but the actual dataset is off-repository, the GitHub repository has no LICENSE, and no authoritative dataset-specific redistribution licence for the exact Kaggle object was recovered. The record is terminal external-only. | 2026-10-11 | 55 | 4 | unresolved | Reopen only if the exact Kaggle object/version and authoritative dataset-specific redistribution terms are recovered. |
 | external | `miller-2008-suffrage-mortality-finance` | actionable | The author publishes the files openly on his university page for replication, but neither the page nor the online appendix states a licence or redistribution terms. | 2026-11-22 | 13 | 2 | unresolved | Keep the files consumer-downloaded and checksum-verified. Ask the author for terms before any mirror or canonical promotion. |
 | external | `mlmrev-contraception` | actionable | The bytes are a CSV conversion of the mlmRev data object made by Rdatasets, not the data/Contraception.rda file of the mlmRev source package nor the file of the Centre for Multilevel Modelling; neither comparison was made. | 2026-12-05 | 0 | 2 | allowed | Compare the CSV with data(Contraception) from a pinned mlmRev release before any canonical promotion. |
+| external | `nyserda-large-scale-renewables` | — | Structured resolution evidence not yet recorded. | — | — | 0 | unresolved | Backfill structured resolution evidence. |
 | external | `oecd-analytical-house-price-indicators` | actionable | OECD's general terms allow data reuse with attribution unless additional source-specific or third-party restrictions apply. Country-measure source ownership is not verified for this consumer. Its open SDMX measure/unit selector and first-value pivot also need an exact-series, uniqueness and unit check before a response can support empirical results. | 2026-11-09 | 26 | 5 | unresolved | In the consumer, select and validate exact country, annual-frequency, measure, unit and seasonal-adjustment dimensions; reject duplicate observations per country/year/measure. Inspect OECD Data Explorer source metadata for PRT, ESP, FRA, ITA, IRL and NLD and each selected measure; confirm third-party permissions. Pin exact query, dated SDMX response, raw SHA-256 and transformation revision before canonical consideration. |
 | external | `oecd-asset-backed-pensions` | — | Structured resolution evidence not yet recorded. | — | — | 0 | unresolved | Backfill structured resolution evidence. |
 | external | `oecd-average-annual-wages` | actionable | The OECD general reuse policy is permissive, but country-series third- party ownership remains unchecked. The consumer also discards duplicate year rows without validating remaining SDMX dimensions or unique source identity, and its nominally year-on-year growth can span missing years. | 2026-11-09 | 26 | 4 | unresolved | In the consumer, validate exact REF_AREA, WG, USD_PPP, price base Q and other returned SDMX dimensions; reject conflicting duplicate year rows; compute wage_growth only for consecutive years and report gaps. Verify source ownership in OECD Data Explorer for all six areas; preserve the response URL, access timestamp, byte SHA-256, PPP reference year and transformation revision before proposing a canonical snapshot. |

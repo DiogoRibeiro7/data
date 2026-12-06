@@ -126,6 +126,22 @@
       "path": "external/bis-portugal-residential-property-indices"
     },
     {
+      "id": "bnetza-onshore-wind-tenders",
+      "title": "Bundesnetzagentur onshore wind tenders under the EEG: round statistics and results, May 2017 onward",
+      "publisher": "Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen",
+      "source_url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Wind_Onshore/start.html",
+      "license": {
+        "name": "Datenlizenz Deutschland – Namensnennung – Version 2.0 for the .xlsx statistics; the results page is © Bundesnetzagentur",
+        "url": "https://www.govdata.de/dl-de/by-2-0"
+      },
+      "redistribution": "dataset-specific",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/wind-auctions-winners-curse"
+      ],
+      "path": "external/bnetza-onshore-wind-tenders"
+    },
+    {
       "id": "boem-gulf-of-mexico-lease-sale-bids",
       "title": "BOEM Gulf of America (Gulf of Mexico) oil and gas lease sale bids, sales 231 to BBG3",
       "publisher": "Bureau of Ocean Energy Management (U.S. Department of the Interior)",
@@ -138,6 +154,22 @@
       "storage": "authoritative-upstream",
       "consumers": [],
       "path": "external/boem-gulf-of-mexico-lease-sale-bids"
+    },
+    {
+      "id": "boem-offshore-wind-lease-sales",
+      "title": "BOEM offshore wind competitive lease sales, round-by-round results and lease status",
+      "publisher": "Bureau of Ocean Energy Management (U.S. Department of the Interior)",
+      "source_url": "https://www.boem.gov/renewable-energy/lease-and-grant-information",
+      "license": {
+        "name": "U.S. federal government work (generally public domain)",
+        "url": "https://www.boem.gov/copyright"
+      },
+      "redistribution": "public-domain-federal-work",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/wind-auctions-winners-curse"
+      ],
+      "path": "external/boem-offshore-wind-lease-sales"
     },
     {
       "id": "cfp-social-security-execution-2023-2025",
@@ -1075,6 +1107,22 @@
         "medium-blog/decoding-loops"
       ],
       "path": "external/nltk-gutenberg-selections"
+    },
+    {
+      "id": "nyserda-large-scale-renewables",
+      "title": "Large-scale Renewable Projects Reported by NYSERDA: Beginning 2004",
+      "publisher": "New York State Energy Research and Development Authority (NYSERDA), on data.ny.gov",
+      "source_url": "https://data.ny.gov/d/dprp-55ye",
+      "license": {
+        "name": "Open NY terms of use (no dataset licence stated)",
+        "url": "https://data.ny.gov/"
+      },
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/wind-auctions-winners-curse"
+      ],
+      "path": "external/nyserda-large-scale-renewables"
     },
     {
       "id": "oecd-analytical-house-price-indicators",

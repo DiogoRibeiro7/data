@@ -635,8 +635,20 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "bnetza-onshore-wind-tenders",
+      "metadata_path": "external/bnetza-onshore-wind-tenders/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "boem-gulf-of-mexico-lease-sale-bids",
       "metadata_path": "external/boem-gulf-of-mexico-lease-sale-bids/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "boem-offshore-wind-lease-sales",
+      "metadata_path": "external/boem-offshore-wind-lease-sales/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -967,6 +979,12 @@
       "byte_archive_eligibility": "metadata-only",
       "id": "nltk-gutenberg-selections",
       "metadata_path": "external/nltk-gutenberg-selections/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nyserda-large-scale-renewables",
+      "metadata_path": "external/nyserda-large-scale-renewables/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -1302,8 +1320,8 @@
     "canonical_byte_archive_eligible_count": 62,
     "canonical_dataset_count": 62,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 114,
-    "external_source_count": 114,
+    "external_metadata_only_count": 117,
+    "external_source_count": 117,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }
