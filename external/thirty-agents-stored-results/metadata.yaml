@@ -1,0 +1,33 @@
+schema_version: 1
+status: external-reference
+id: thirty-agents-stored-results
+title: "thirty-agents (Fareed Khan, 2026): stored per-item results of thirty AI agent architectures, each run beside its simplest design on 5 to 30 items of public data"
+publisher: "Fareed Khan, FareedKhan-dev/thirty-agents on GitHub"
+source_url: "https://github.com/FareedKhan-dev/thirty-agents"
+source_commit: "8e681bacb117101d347eee69de1596be0e5c2b76"
+source_path: "runs/results/, runs/ch05/summary.json, data/samples/"
+license:
+  name: "MIT (code and results); each chapter's sample keeps its own licence (for example CC BY 4.0 for HelpSteer3 and Aegis 2.0)"
+  url: "https://github.com/FareedKhan-dev/thirty-agents/blob/8e681bacb117101d347eee69de1596be0e5c2b76/LICENSE"
+redistribution: allowed
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: allowed
+  attribution_required: true
+  note: >-
+    The course repository stores every model answer in a cache and the per-item outcomes of each chapter as
+    JSON. The consumer reads 34 files at commit 8e681bacb117101d347eee69de1596be0e5c2b76: runs/results/chNN.json
+    for chapters 1 to 29 except 5, runs/ch05/summary.json, and the sample files data/samples/ch04/pairs.json
+    (HelpSteer3, CC BY 4.0), ch14/human_check.json (boltons, BSD-3-Clause), ch15/suite_check.json (bottle,
+    MIT), ch28/sample.json and ch28/train.json (Aegis 2.0, CC BY 4.0). Each file is checked against a SHA-256
+    and size, and the per-item tables are rebuilt at each run. No bytes are mirrored here. Credit Fareed Khan,
+    30 AI Agents Every AI Engineer Must Build, Level Up Coding, December 2026, and the providers of each
+    chapter's sample as listed in the source repository's THIRD_PARTY_NOTICES.md.
+consumers:
+  - medium-blog/agent-equivalence-tests
+medium_blog:
+  folder: agent-equivalence-tests
+  retrieved: "2026-12-06"
+  digests: "agent-equivalence-tests/digests.txt (path, SHA-256 and bytes of each of the 34 files)"
+  sha256_runs_results_ch01: "1db596e7380701c3bae51fc434344ab4aa5866a6a908166737f09fe391a96724"
