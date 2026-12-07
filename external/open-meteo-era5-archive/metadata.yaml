@@ -23,6 +23,7 @@ usage:
 consumers:
 - medium-blog/merit-order-effect
 - medium-blog/battery-predict-then-optimise
+- medium-blog/wind-solar-elcc
 medium_blog:
   contracts:
   - folder: merit-order-effect
@@ -32,4 +33,10 @@ medium_blog:
     contract: data_sources/battery-predict-then-optimise.json
     branch: battery-predict-then-optimise
     uses: the eight Texas cells, 2019 to 2025, the same files as merit-order-effect
+  - folder: wind-solar-elcc
+    contract: data_sources/wind-solar-elcc.json
+    branch: wind-solar-elcc
+    uses: 'three Texas cells (Dallas-Fort Worth, Houston, San Antonio): 2015 to 2025 from merit-order-effect, and
+      temperature_2m alone for 1980 to 2014, new files, so that the weather years of the reliability model reach back
+      to 1980'
   retrieved: '2026-12-05'
