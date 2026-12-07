@@ -994,6 +994,22 @@
       "title": "S&P 500 annual buybacks (S&P Dow Jones Indices), EPI CEO-to-worker pay ratios and S&P 500 annual price returns, transcribed from web pages"
     },
     {
+      "age_days": 1,
+      "blocker_category": "redistribution-rights",
+      "blocker_summary": "Licences are set series by series. Ten of the 42 series are not in the repository and are built from their providers by build_tcpd.py because they cannot be redistributed. The 27 real-world series pinned for Medium-Blog are files the TCPD repository distributes itself, each with its licence statement in its own README at the pinned commit. No bytes are mirrored here.",
+      "evidence_count": 3,
+      "id": "turing-change-point-dataset",
+      "last_reviewed": "2026-12-06",
+      "layer": "external",
+      "next_action": "Record the licence of each pinned series from its README before mirroring any file; until then consumers download from the pinned commit and verify the SHA-256.",
+      "path": "external/turing-change-point-dataset/metadata.yaml",
+      "redistribution": "dataset-specific",
+      "review_status": "actionable",
+      "structured_evidence": true,
+      "terminal": false,
+      "title": "Turing Change Point Dataset"
+    },
+    {
       "age_days": 9,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "No explicit redistribution permission established for this source. Metadata only.",
@@ -1092,20 +1108,20 @@
   ],
   "schema_version": 1,
   "summary": {
-    "actionable_count": 31,
+    "actionable_count": 32,
     "by_blocker_category": {
       "authoritative-source-identity": 7,
       "dataset-vs-repository-licence-scope": 4,
       "exact-snapshot-identity": 4,
       "historical-export-route": 1,
-      "redistribution-rights": 43,
+      "redistribution-rights": 44,
       "unstructured": 9
     },
-    "external_count": 66,
+    "external_count": 67,
     "legacy_count": 2,
-    "structured_count": 59,
+    "structured_count": 60,
     "terminal_count": 28,
-    "total_debt": 68,
+    "total_debt": 69,
     "unstructured_count": 9
   }
 }

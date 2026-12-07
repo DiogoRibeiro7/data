@@ -280,15 +280,15 @@
     "uncovered_datasets_without_consumers": []
   },
   "external": {
-    "pinned_immutable_identity_sources": 23,
+    "pinned_immutable_identity_sources": 24,
     "redistribution": {
       "resolved": 70,
       "unresolved": 61
     },
     "source_count": 131,
     "source_usage": {
-      "consumer_count": 54,
-      "consumer_references": 134,
+      "consumer_count": 55,
+      "consumer_references": 135,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -299,6 +299,7 @@
         "medium-blog/agent-equivalence-tests",
         "medium-blog/airline-operations-optimization",
         "medium-blog/battery-predict-then-optimise",
+        "medium-blog/changepoint-penalty-tcpd",
         "medium-blog/curvature-prior",
         "medium-blog/decoding-loops",
         "medium-blog/estado-novo-legacy",
@@ -361,10 +362,10 @@
       "dataset-vs-repository-licence-scope": 4,
       "exact-snapshot-identity": 4,
       "historical-export-route": 1,
-      "redistribution-rights": 43
+      "redistribution-rights": 44
     },
     "external": {
-      "actionable": 31,
+      "actionable": 32,
       "terminal": 26
     },
     "legacy": {
@@ -373,7 +374,7 @@
     },
     "oldest_age_days": 63,
     "oldest_review_date": "2026-10-05",
-    "total_count": 68
+    "total_count": 69
   },
   "schema_version": 1,
   "snapshots": {
