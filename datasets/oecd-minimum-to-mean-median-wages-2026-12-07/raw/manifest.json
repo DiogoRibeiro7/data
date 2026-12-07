@@ -1,0 +1,25 @@
+{
+  "dataset": "oecd-minimum-to-mean-median-wages-2026-12-07",
+  "files": [
+    {
+      "bytes": 964256,
+      "checks": {
+        "countries": 33,
+        "first_year": 1960,
+        "last_year": 2025,
+        "observations": 2627,
+        "zero_values": [
+          "ISR/MEAN/2000",
+          "ISR/MEDIAN/2000"
+        ]
+      },
+      "content_type": "application/vnd.sdmx.data+csv; version=2; charset=utf-8; labels=name",
+      "http_last_modified": "2023-11-14",
+      "path": "raw/min2ave.csv",
+      "retrieved_utc": "2026-12-07T20:22:17.992083+00:00",
+      "sha256": "e015af4392a5dd2393e666cf2b0deec3a96fb6583b2cca0185c46d39c9e0724e",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_EARNINGS@MIN2AVE,1.0/all?startPeriod=1960&format=csvfilewithlabels&dimensionAtObservation=AllDimensions"
+    }
+  ],
+  "script": "scripts/acquire_pay_gap_inputs.py"
+}

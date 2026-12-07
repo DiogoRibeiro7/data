@@ -1,0 +1,76 @@
+{
+  "dataset": "world-bank-wdi-deflators-cpi-productivity-2026-12-07",
+  "files": [
+    {
+      "bytes": 2246262,
+      "checks": {
+        "lastupdated": "2026-11-11",
+        "observed": 7329,
+        "records": 9576
+      },
+      "content_type": "application/json;charset=utf-8",
+      "http_last_modified": "Mon, 07 Dec 2026 20:22:30 GMT",
+      "path": "raw/NY.GDP.DEFL.ZS.json",
+      "retrieved_utc": "2026-12-07T20:22:30.642748+00:00",
+      "sha256": "86609ab78fc4da256737e78e362da5021d50cd71ff7be794e850e96f6cca9b0b",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.DEFL.ZS?format=json&source=2&date=1990:2025&per_page=20000"
+    },
+    {
+      "bytes": 2427746,
+      "checks": {
+        "lastupdated": "2026-11-11",
+        "observed": 5905,
+        "records": 9576
+      },
+      "content_type": "application/json;charset=utf-8",
+      "http_last_modified": "Mon, 07 Dec 2026 20:22:34 GMT",
+      "path": "raw/NE.CON.PRVT.CN.json",
+      "retrieved_utc": "2026-12-07T20:22:35.152921+00:00",
+      "sha256": "4d192fa475a24b34251903cb1832615c8df95beb2caa8aae0ef0e6aa4e8c72d3",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/NE.CON.PRVT.CN?format=json&source=2&date=1990:2025&per_page=20000"
+    },
+    {
+      "bytes": 2435100,
+      "checks": {
+        "lastupdated": "2026-11-11",
+        "observed": 5334,
+        "records": 9576
+      },
+      "content_type": "application/json;charset=utf-8",
+      "http_last_modified": "Mon, 07 Dec 2026 20:22:36 GMT",
+      "path": "raw/NE.CON.PRVT.KN.json",
+      "retrieved_utc": "2026-12-07T20:22:36.236106+00:00",
+      "sha256": "282071f66e533ba15ea324f4a02f3dc3625e4d027ef3fa9304598cbaf35d299c",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/NE.CON.PRVT.KN?format=json&source=2&date=1990:2025&per_page=20000"
+    },
+    {
+      "bytes": 2118797,
+      "checks": {
+        "lastupdated": "2026-11-11",
+        "observed": 6252,
+        "records": 9576
+      },
+      "content_type": "application/json;charset=utf-8",
+      "http_last_modified": "Mon, 07 Dec 2026 20:22:37 GMT",
+      "path": "raw/FP.CPI.TOTL.json",
+      "retrieved_utc": "2026-12-07T20:22:37.524565+00:00",
+      "sha256": "8ca73924d01e6494431820e27eb62b16a452606437aa1e204c92dbc7a4242d3a",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/FP.CPI.TOTL?format=json&source=2&date=1990:2025&per_page=20000"
+    },
+    {
+      "bytes": 2311126,
+      "checks": {
+        "lastupdated": "2026-11-11",
+        "observed": 7799,
+        "records": 9576
+      },
+      "content_type": "application/json;charset=utf-8",
+      "http_last_modified": "Mon, 07 Dec 2026 20:22:38 GMT",
+      "path": "raw/SL.GDP.PCAP.EM.KD.json",
+      "retrieved_utc": "2026-12-07T20:22:38.384493+00:00",
+      "sha256": "2e367a1a99a38437084edb6a399afb49100b6a2d071c18b118420bdfd9600d1c",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/SL.GDP.PCAP.EM.KD?format=json&source=2&date=1990:2025&per_page=20000"
+    }
+  ],
+  "script": "scripts/acquire_pay_gap_inputs.py"
+}
