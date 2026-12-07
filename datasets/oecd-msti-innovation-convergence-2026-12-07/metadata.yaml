@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "oecd-msti-innovation-convergence-2026-12-07",
+  "title": "OECD MSTI: gross domestic and business enterprise R&D expenditure (% of GDP), seven convergence economies, 1995–2024",
+  "description": "One labelled SDMX-CSV response for GERD and BERD, seven countries and 30 annual observations per measure and country (420 observed cells; no absent keys or explicit nulls). Retains all original SDMX observation flags, labels and CRLF line endings. BERD refers to business-performed research, not business-financed research.",
+  "domain": [
+    "economics",
+    "innovation",
+    "research-and-development",
+    "economic-growth"
+  ],
+  "source": {
+    "publisher": "Organisation for Economic Co-operation and Development (OECD), joint OECD/Eurostat R&D statistics collection",
+    "url": "https://www.oecd.org/en/data/datasets/main-science-and-technology-indicators.html",
+    "retrieved_at": "2026-12-07",
+    "snapshot": "SDMX dataflow DSD_MSTI@DF_MSTI version 1.3, retrieved 2026-12-07T13:59:33.882734+00:00; acquisition run 47836558991, artifact 16065863357; manifest SHA-256 4c482eba1979afee39aac4f70571cff9267b6ac10396c86893fb893784afe5dd. HTTP Last-Modified recorded verbatim in manifest; not interpreted as the statistical release date."
+  },
+  "license": {
+    "name": "OECD Terms and Conditions, section 3 (Data): reuse and redistribution with attribution, subject to source-specific restrictions",
+    "url": "https://www.oecd.org/en/about/terms-conditions.html",
+    "redistribution": "allowed"
+  },
+  "citation": {
+    "text": "OECD, Main Science and Technology Indicators (MSTI), GERD and BERD as a percentage of GDP, SDMX dataflow version 1.3, retrieved 7 December 2026. Data collected jointly by OECD and Eurostat.",
+    "url": "https://www.oecd.org/en/data/datasets/main-science-and-technology-indicators.html"
+  },
+  "files": [
+    {
+      "path": "raw/msti_gerd_berd_pct_gdp.csv",
+      "role": "raw",
+      "format": "csv",
+      "encoding": "utf-8",
+      "compression": null,
+      "sha256": "5b0fd010270ce198b8ab3159426cc5694371b864aba11250d58172b44d85cb07",
+      "notes": "Original SDMX-CSV bytes; 118354 bytes; 420 observations. URL: https://sdmx.oecd.org/public/rest/data/OECD.STI.STP,DSD_MSTI@DF_MSTI,1.3/CZE+DEU+ESP+JPN+POL+PRT+USA.A.B+G.PT_B1GQ..?startPeriod=1995&endPeriod=2024&format=csvfilewithlabels&dimensionAtObservation=AllDimensions . CRLF preserved using dataset-specific .gitattributes -text. All three observation status columns and other SDMX attributes retained."
+    },
+    {
+      "path": "raw/manifest.json",
+      "role": "raw",
+      "format": "json",
+      "encoding": "utf-8",
+      "compression": null,
+      "sha256": "4c482eba1979afee39aac4f70571cff9267b6ac10396c86893fb893784afe5dd",
+      "notes": "Original acquisition manifest; 5387 bytes. Candidate status is historical evidence; canonical review is documented in README and metadata."
+    }
+  ],
+  "lineage": []
+}
