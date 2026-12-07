@@ -797,6 +797,26 @@
       "path": "datasets/ine-portugal-new-lease-rents"
     },
     {
+      "id": "neso-tec-register-2026-12-04",
+      "title": "Transmission Entry Capacity (TEC) register, Great Britain (snapshot 2026-12-07)",
+      "description": "Exact upstream files behind the external reference neso-tec-register, downloaded on 2026-12-07 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
+      "domain": [
+        "energy",
+        "electricity"
+      ],
+      "snapshot": "1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/47dbadc0a0c9952d4cf6093b387238ccd2e7c851/data_sources/neso-tec-register.json",
+      "source": {
+        "publisher": "National Energy System Operator (NESO)",
+        "url": "https://www.neso.energy/data-portal/transmission-entry-capacity-tec-register"
+      },
+      "license": {
+        "name": "NESO Open Data Licence",
+        "url": "https://www.neso.energy/data-portal/neso-open-licence",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/neso-tec-register-2026-12-04"
+    },
+    {
       "id": "new-york-dance-clubs-1977-2018-2026-12-03",
       "title": "New York dance clubs, 1977-2018: venues and parties, policing and real estate events, and reported figures",
       "description": "Three small tables compiled by hand from public sources for an essay on New York dance club culture from the late 1980s to 2001. Sixteen venues and parties with their opening and closing years and the primary and secondary cause of each closing, twenty-two dated events on licensing, policing, galleries and rezoning, and seventeen reported figures with their basis. Every row carries the URL of the source used.",

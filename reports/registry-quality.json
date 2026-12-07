@@ -1,13 +1,14 @@
 {
   "canonical": {
-    "complete_license_datasets": 63,
-    "dataset_count": 63,
-    "file_count": 394,
-    "verified_checksum_files": 394
+    "complete_license_datasets": 64,
+    "dataset_count": 64,
+    "file_count": 395,
+    "verified_checksum_files": 395
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
       "ine-portugal-new-lease-rents",
+      "neso-tec-register-2026-12-04",
       "parlgov-2024-v1"
     ],
     "added_datasets_with_consumers": [
@@ -73,7 +74,7 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 63,
+    "current_dataset_count": 64,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -111,6 +112,7 @@
       "ine-portugal-municipal-infrastructure-2026-12-01",
       "ine-portugal-municipal-population-2023",
       "ine-portugal-new-lease-rents",
+      "neso-tec-register-2026-12-04",
       "new-york-dance-clubs-1977-2018-2026-12-03",
       "nypd-murders-1939-2017-2026-12-03",
       "oecd-household-balance-sheets-usa-deu-2026-12-04",
@@ -140,6 +142,7 @@
     "datasets_removed_since_baseline": [],
     "exemptions": {
       "ine-portugal-new-lease-rents": "Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.",
+      "neso-tec-register-2026-12-04": "Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/47dbadc0a0c9952d4cf6093b387238ccd2e7c851/data_sources/neso-tec-register.json. medium-blog/queue-competing-risks switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "parlgov-2024-v1": "Reviewed source registration precedes the source-specific Medium-Blog/electoral-fatigue-analysis adapter (merged panel contract PR #856). Remove this exemption when the implemented consumer registers exact canonical paths, SHA-256 values and the merged registry/consumer commits."
     },
     "uncovered_datasets": []
@@ -164,9 +167,9 @@
       "medium-blog"
     ],
     "active_relationship_count": 65,
-    "canonical_dataset_adoption_coverage": 0.9682539682539683,
+    "canonical_dataset_adoption_coverage": 0.953125,
     "canonical_datasets_with_consumers": 61,
-    "canonical_datasets_without_consumers": 2,
+    "canonical_datasets_without_consumers": 3,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -232,11 +235,13 @@
     ],
     "datasets_without_consumers": [
       "ine-portugal-new-lease-rents",
+      "neso-tec-register-2026-12-04",
       "parlgov-2024-v1"
     ],
     "deprecated_relationship_count": 0,
     "exempted_datasets_without_consumers": [
       "ine-portugal-new-lease-rents",
+      "neso-tec-register-2026-12-04",
       "parlgov-2024-v1"
     ],
     "migration_applicable_relationship_count": 0,
@@ -253,13 +258,13 @@
   "external": {
     "pinned_immutable_identity_sources": 22,
     "redistribution": {
-      "resolved": 64,
+      "resolved": 67,
       "unresolved": 58
     },
-    "source_count": 122,
+    "source_count": 125,
     "source_usage": {
-      "consumer_count": 48,
-      "consumer_references": 121,
+      "consumer_count": 49,
+      "consumer_references": 124,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -287,6 +292,7 @@
         "medium-blog/portugal-realtime-output-gap",
         "medium-blog/post-cutoff-forecasting",
         "medium-blog/preferential-attachment-citations",
+        "medium-blog/queue-competing-risks",
         "medium-blog/ranking-extremes",
         "medium-blog/rent-or-buy-us",
         "medium-blog/social-contract-break-dates",

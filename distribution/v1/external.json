@@ -278,6 +278,22 @@
       }
     },
     {
+      "id": "desnz-renewable-energy-planning-database",
+      "title": "Renewable Energy Planning Database (REPD), quarterly extract, October 2026 (third quarter)",
+      "publisher": "Department for Energy Security and Net Zero (DESNZ), data managed by Barbour ABI",
+      "source_url": "https://www.gov.uk/government/publications/renewable-energy-planning-database-quarterly-extract",
+      "license": {
+        "name": "Open Government Licence v3.0",
+        "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/queue-competing-risks"
+      ],
+      "path": "external/desnz-renewable-energy-planning-database"
+    },
+    {
       "id": "dgo-2026-social-security-budget",
       "title": "DGO State Budget 2026 Social Security balance and financial projections",
       "publisher": "Direção-Geral do Orçamento (DGO); Ministério das Finanças",
@@ -891,6 +907,22 @@
       "path": "external/jhu-csse-covid19"
     },
     {
+      "id": "lbnl-queued-up-interconnection-queues",
+      "title": "Queued Up: US generator interconnection queue data file, project level, through 2025 (2026 edition)",
+      "publisher": "Lawrence Berkeley National Laboratory and GridTracker (interconnection.fyi)",
+      "source_url": "https://emp.lbl.gov/queues",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/queue-competing-risks"
+      ],
+      "path": "external/lbnl-queued-up-interconnection-queues"
+    },
+    {
       "id": "lme4-cbpp",
       "title": "Contagious bovine pleuropneumonia in 15 Ethiopian herds (Lesnoff et al. 2004): 56 herd-periods of serological incidence, from the R package lme4 via a pinned Rdatasets CSV",
       "publisher": "Data from Lesnoff, Laval, Bonnet, Abdicho, Workalemahu, Kifle, Peyraud, Lancelot and Thiaucourt (2004); R package lme4 (Bates, Maechler, Bolker, Walker and others); CSV conversion by Rdatasets (Vincent Arel-Bundock)",
@@ -1111,6 +1143,22 @@
         "terminal": false,
         "blocker_category": "authoritative-source-identity"
       }
+    },
+    {
+      "id": "neso-tec-register",
+      "title": "Transmission Entry Capacity (TEC) register, Great Britain",
+      "publisher": "National Energy System Operator (NESO)",
+      "source_url": "https://www.neso.energy/data-portal/transmission-entry-capacity-tec-register",
+      "license": {
+        "name": "NESO Open Data Licence",
+        "url": "https://www.neso.energy/data-portal/neso-open-licence"
+      },
+      "redistribution": "allowed",
+      "storage": "canonical-snapshot",
+      "consumers": [
+        "medium-blog/queue-competing-risks"
+      ],
+      "path": "external/neso-tec-register"
     },
     {
       "id": "nltk-gutenberg-selections",

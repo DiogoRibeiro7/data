@@ -357,6 +357,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "neso-tec-register-2026-12-04",
+      "license_name": "NESO Open Data Licence",
+      "metadata_path": "datasets/neso-tec-register-2026-12-04/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Transmission Entry Capacity (TEC) register, Great Britain (snapshot 2026-12-07)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "new-york-dance-clubs-1977-2018-2026-12-03",
       "license_name": "CC BY 4.0",
       "metadata_path": "datasets/new-york-dance-clubs-1977-2018-2026-12-03/metadata.yaml",
@@ -698,6 +707,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "desnz-renewable-energy-planning-database",
+      "metadata_path": "external/desnz-renewable-energy-planning-database/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "dgo-2026-social-security-budget",
       "metadata_path": "external/dgo-2026-social-security-budget/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -920,6 +935,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "lbnl-queued-up-interconnection-queues",
+      "metadata_path": "external/lbnl-queued-up-interconnection-queues/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "lme4-cbpp",
       "metadata_path": "external/lme4-cbpp/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -988,6 +1009,12 @@
       "byte_archive_eligibility": "metadata-only",
       "id": "mlmrev-contraception",
       "metadata_path": "external/mlmrev-contraception/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "neso-tec-register",
+      "metadata_path": "external/neso-tec-register/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -1356,11 +1383,11 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 63,
-    "canonical_dataset_count": 63,
+    "canonical_byte_archive_eligible_count": 64,
+    "canonical_dataset_count": 64,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 122,
-    "external_source_count": 122,
+    "external_metadata_only_count": 125,
+    "external_source_count": 125,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }
