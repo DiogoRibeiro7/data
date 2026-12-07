@@ -27,6 +27,8 @@ Open-Meteo.com, and Hersbach et al. (2020), ERA5 hourly data on single levels, C
 - `Medium-Blog/wind-solar-elcc`: three Texas cells (Dallas-Fort Worth, Houston, San Antonio), 2015 to 2025 from the
   merit-order-effect files and `temperature_2m` alone for 1980 to 2014, to turn the weather years 1980 to 2019 into
   hourly ERCOT demand for a reliability model.
+- `Medium-Blog/peak-demand-temperature`: thirty cells at the largest cities of four European countries and five US
+  grids, 2016 to 2025, `temperature_2m`, weighted by population to give each system's daily temperature.
 
 Each file is pinned by URL, size and SHA-256 in the consumer's contract.
 

@@ -1,0 +1,10 @@
+{
+  "dataset_id": "geonames-cities15000-2026-12-07",
+  "external_record": "geonames-cities",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/346d606647741ec3fb46b3c2bd0eb029161a5412/data_sources/geonames-cities15000.json",
+  "domain": [
+    "geography",
+    "population"
+  ],
+  "allow_revised": true
+}

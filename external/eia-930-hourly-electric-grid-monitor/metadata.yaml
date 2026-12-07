@@ -1,0 +1,113 @@
+schema_version: 1
+status: external-reference
+id: eia-930-hourly-electric-grid-monitor
+title: 'Form EIA-930 hourly electric grid monitor: demand, forecast, net generation and interchange of every US balancing
+  authority, six-month balance files'
+publisher: U.S. Energy Information Administration
+source_url: https://www.eia.gov/electricity/gridmonitor/
+license:
+  name: U.S. federal government work (public domain)
+  url: https://www.eia.gov/about/copyrights_reuse.php
+redistribution: public-domain-federal-work
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: public-domain-federal-work
+  attribution_required: false
+  note: One CSV per half year, EIA930_BALANCE_<year>_<Jan_Jun|Jul_Dec>.csv (31 to 48 MB), from https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/.
+    One row per balancing authority and hour, with the local and the UTC time at the end of the hour, the day-ahead demand
+    forecast, reported demand, net generation and total interchange, the same with EIA's imputed and adjusted values (the
+    adjusted demand replaces missing and anomalous reported values), and net generation by fuel. Numbers may carry thousands
+    separators in older files. EIA rebuilds every file when it publishes new data (all carried a Last-Modified of 6 December
+    2026 when they were pinned), and balancing authorities can revise past hours, so a pin holds only until the next revision;
+    consumers check the bytes and reduce the files to the authorities they use.
+consumers:
+- medium-blog/peak-demand-temperature
+medium_blog:
+  contracts:
+  - folder: peak-demand-temperature
+    contract: data_sources/peak-demand-temperature.json
+    branch: peak-demand-temperature
+    uses: hourly demand (adjusted where EIA gives it) of ERCOT, PJM, CAISO, NYISO and ISO-NE, 2016 to 2025
+  retrieved: '2026-12-07'
+  files:
+  - path: eia930/EIA930_BALANCE_2016_Jan_Jun.csv
+    url: https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2016_Jan_Jun.csv
+    bytes: 30566131
+    sha256: 19e19e0becf86e9d3984d2e4199e8a77a33671a9cc27967562d383473a85cd10
+  - path: eia930/EIA930_BALANCE_2016_Jul_Dec.csv
+    url: https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2016_Jul_Dec.csv
+    bytes: 30992986
+    sha256: 9c5f376580ac794450d117e371e2694fbe6d53f75eacdf67e8ebe943b2003e5a
+  - path: eia930/EIA930_BALANCE_2017_Jan_Jun.csv
+    url: https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2017_Jan_Jun.csv
+    bytes: 30416510
+    sha256: 68abe29cd6196bc3c73d1b28531b8a77464615ecbff7e79282c32e52ddb5d981
+  - path: eia930/EIA930_BALANCE_2017_Jul_Dec.csv
+    url: https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2017_Jul_Dec.csv
+    bytes: 31018149
+    sha256: 2097bc2737ffc4e1689f6ed3c5a5f16814187cfafead3e7e672f8342b793d163
+  - path: eia930/EIA930_BALANCE_2018_Jan_Jun.csv
+    url: https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2018_Jan_Jun.csv
+    bytes: 30287937
+    sha256: d8435a41ee74b7fa234014e3c749eb278fca86fc8dfcc3348a8f0a1607fda296
+  - path: eia930/EIA930_BALANCE_2018_Jul_Dec.csv
+    url: https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2018_Jul_Dec.csv
+    bytes: 44213835
+    sha256: fadc93f9b574c2460594bc98e7c39014c942233eb1447455cb62c9b0a1a63fc1
+  - path: eia930/EIA930_BALANCE_2019_Jan_Jun.csv
+    url: https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2019_Jan_Jun.csv
+    bytes: 43369791
+    sha256: 02548d6bc49f3cffba1e66eb83a42e1d40194b1301f0f872baf2945e615af1b0
+  - path: eia930/EIA930_BALANCE_2019_Jul_Dec.csv
+    url: https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2019_Jul_Dec.csv
+    bytes: 44134576
+    sha256: 5ec5c85be997c6c56bdcf42be3443a4bb6eb0851d704065c11c02eac0d3c48d1
+  - path: eia930/EIA930_BALANCE_2020_Jan_Jun.csv
+    url: https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2020_Jan_Jun.csv
+    bytes: 42970027
+    sha256: fff83ed20365e69933bdd6ebde06afaa8083930c613363c438844b0fd52034cf
+  - path: eia930/EIA930_BALANCE_2020_Jul_Dec.csv
+    url: https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2020_Jul_Dec.csv
+    bytes: 43635740
+    sha256: 47788a718c26eae5a2453e3471c2b9e7d1a11062a0de70e2dca803163de5a754
+  - path: eia930/EIA930_BALANCE_2021_Jan_Jun.csv
+    url: https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2021_Jan_Jun.csv
+    bytes: 43073764
+    sha256: 40b183f333e0f3edc1b9a2ed48b792eff00fd477915dae79ce5784e862380f7f
+  - path: eia930/EIA930_BALANCE_2021_Jul_Dec.csv
+    url: https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2021_Jul_Dec.csv
+    bytes: 43438192
+    sha256: 66afadcab6865f74cebd6db82e363a66976846241c040cba66baf240afcd669b
+  - path: eia930/EIA930_BALANCE_2022_Jan_Jun.csv
+    url: https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2022_Jan_Jun.csv
+    bytes: 42567904
+    sha256: d3d315a0c29d9527a1c64cf6ddcdcc5c0b7281fddd99199bd70f06d242e503d5
+  - path: eia930/EIA930_BALANCE_2022_Jul_Dec.csv
+    url: https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2022_Jul_Dec.csv
+    bytes: 42909865
+    sha256: 267575c29ef40f386bcf3bc3993013b9ce13a3a154b89b702559a75dd742976d
+  - path: eia930/EIA930_BALANCE_2023_Jan_Jun.csv
+    url: https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2023_Jan_Jun.csv
+    bytes: 41981693
+    sha256: a0e14e9c07ab4cc1de3e384c7be890b0c61d9de3fe04ad3ae5ec739f1f35ec1b
+  - path: eia930/EIA930_BALANCE_2023_Jul_Dec.csv
+    url: https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2023_Jul_Dec.csv
+    bytes: 42574041
+    sha256: c719fc1b513eec8982ce209b6e3173fc64b2d0d243f83d3bf0d8d1adf6222de2
+  - path: eia930/EIA930_BALANCE_2024_Jan_Jun.csv
+    url: https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2024_Jan_Jun.csv
+    bytes: 41742812
+    sha256: 26768c495c3ba987e29d79df2e40d4e741f9dbcff086f53c12ff774465756a10
+  - path: eia930/EIA930_BALANCE_2024_Jul_Dec.csv
+    url: https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2024_Jul_Dec.csv
+    bytes: 47928993
+    sha256: a602a8e577cfdd2fa3083413eaa4dd8ba7f0d2b26a2986f8f6d22917465ea49f
+  - path: eia930/EIA930_BALANCE_2025_Jan_Jun.csv
+    url: https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2025_Jan_Jun.csv
+    bytes: 47565054
+    sha256: fac4bb991dfa1dab3b4b35300ccab54ac99be13a40ce91954db8ddafb2816242
+  - path: eia930/EIA930_BALANCE_2025_Jul_Dec.csv
+    url: https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2025_Jul_Dec.csv
+    bytes: 48256021
+    sha256: 1146158b972439db7c7f4cc7d0491e07644ddbf244d03b8ecb44cb2c833d10f1

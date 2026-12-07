@@ -39,3 +39,6 @@ Consumers:
   and SHA-256 in `data_sources/merit-order-effect.json`.
 - `Medium-Blog/battery-predict-then-optimise`: German DE-LU prices and the four operator day-ahead forecasts,
   2019 to September 2025, the same files as merit-order-effect.
+- `Medium-Blog/peak-demand-temperature`: the `Load` series of France, Spain, Italy and Germany, 2016 to 2025, one
+  `/public_power` response a year pinned by size and SHA-256 in `data_sources/peak-demand-temperature.json` (the
+  German responses for 2016 to 2024 are those of merit-order-effect).

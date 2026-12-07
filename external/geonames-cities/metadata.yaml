@@ -1,0 +1,36 @@
+schema_version: 1
+status: external-reference
+id: geonames-cities
+title: 'GeoNames cities15000: populated places of 15,000 people or more, with coordinates, country, first-level division and
+  population'
+publisher: GeoNames
+source_url: https://download.geonames.org/export/dump/
+license:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+redistribution: allowed
+storage: canonical-snapshot
+usage:
+  storage: registry-snapshot
+  redistribution: allowed
+  attribution_required: true
+  note: 'cities15000.zip holds one tab-separated file, one row per populated place of 15,000 people or more (about 34,000
+    rows): GeoNames id, name, coordinates, feature class and code (PPL, PPLA, PPLC, PPLX for sections of a city, and others),
+    country code, first-level administrative code (the state for the United States) and population. GeoNames rebuilds the
+    file every day under the same URL, so consumers read a stored copy; the copy of 7 December 2026 is stored as geonames-cities15000-2026-12-07.
+    Some cities appear together with their parts (sections, arrondissements, boroughs), whose population the city already
+    counts. Attribution: GeoNames, geonames.org, CC BY 4.0.'
+consumers:
+- medium-blog/peak-demand-temperature
+medium_blog:
+  contracts:
+  - folder: peak-demand-temperature
+    contract: data_sources/geonames-cities15000.json
+    branch: peak-demand-temperature
+    uses: populations of places near the weather cells of nine electricity systems, to weight the cells
+  retrieved: '2026-12-07'
+  files:
+  - path: geonames/cities15000-2026-12-07.zip
+    url: https://download.geonames.org/export/dump/cities15000.zip
+    bytes: 3370550
+    sha256: d483f21b7dc62e24ff6b8688652c83eb4f3027b601813dba41ed012356ff7fff

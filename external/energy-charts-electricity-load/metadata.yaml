@@ -29,19 +29,26 @@ usage:
     generation by type from `/public_power`, and the operators' day-ahead
     forecasts of onshore wind, offshore wind, solar and load from
     `/public_power_forecast`. Those consumers pin each yearly response by size
-    and SHA-256 in their contracts.
+    and SHA-256 in their contracts. The peak-demand consumer reads the `Load`
+    series of France, Spain, Italy and Germany from one `/public_power`
+    response a year, 2016 to 2025 (the German responses for 2016 to 2024 are
+    the merit-order consumer's, same requests and bytes), pinned by size and
+    SHA-256.
 consumers:
   - medium-blog/model-swap-tails
   - medium-blog/post-cutoff-forecasting
   - medium-blog/merit-order-effect
   - medium-blog/battery-predict-then-optimise
+  - medium-blog/peak-demand-temperature
 medium_blog:
   related_paths:
     - "model-swap-tails/src/swaptails/data.py"
     - "post-cutoff-forecasting/src/postcutoff/data.py"
     - "merit-order-effect/fetch.py"
     - "battery-predict-then-optimise/fetch.py"
+    - "peak-demand-temperature/fetch.py"
   contracts:
     - "data_sources/merit-order-effect.json"
     - "data_sources/battery-predict-then-optimise.json"
+    - "data_sources/peak-demand-temperature.json"
   exact_snapshot_lineage: per-run manifest in the consumer
