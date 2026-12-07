@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **65**
-- Active: **65**
+- Canonical datasets: **66**
+- Active: **66**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -63,6 +63,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `oecd-household-balance-sheets-usa-deu-2026-12-04` | active | -- | oecd-household-balance-sheets-usa-deu-2026-12-04 | 1 | 0 |
 | `oecd-household-distribution-sector-debt-2026-12-01` | active | -- | oecd-household-distribution-sector-debt-2026-12-01 | 1 | 0 |
 | `oecd-migration-employment-portugal-2026-12-05` | active | -- | oecd-migration-employment-portugal-2026-12-05 | 1 | 0 |
+| `oecd-msti-innovation-convergence-2026-12-07` | active | -- | oecd-msti-innovation-convergence-2026-12-07 | 0 | 0 |
 | `oecd-share-prices-bond-yields-cpi` | active | -- | oecd-share-prices-bond-yields-cpi | 1 | 0 |
 | `oecd-trade-union-density-eu12-2026-12-02` | active | -- | oecd-trade-union-density-eu12-2026-12-02 | 1 | 0 |
 | `oecd-union-density-life-expectancy-2026-12-02` | active | -- | oecd-union-density-life-expectancy-2026-12-02 | 1 | 0 |

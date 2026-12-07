@@ -1,14 +1,15 @@
 {
   "canonical": {
-    "complete_license_datasets": 65,
-    "dataset_count": 65,
-    "file_count": 404,
-    "verified_checksum_files": 404
+    "complete_license_datasets": 66,
+    "dataset_count": 66,
+    "file_count": 406,
+    "verified_checksum_files": 406
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
       "ine-portugal-new-lease-rents",
       "neso-tec-register-2026-12-04",
+      "oecd-msti-innovation-convergence-2026-12-07",
       "parlgov-2024-v1",
       "world-bank-wdi-innovation-convergence-2026-12-07"
     ],
@@ -75,7 +76,7 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 65,
+    "current_dataset_count": 66,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -119,6 +120,7 @@
       "oecd-household-balance-sheets-usa-deu-2026-12-04",
       "oecd-household-distribution-sector-debt-2026-12-01",
       "oecd-migration-employment-portugal-2026-12-05",
+      "oecd-msti-innovation-convergence-2026-12-07",
       "oecd-share-prices-bond-yields-cpi",
       "oecd-trade-union-density-eu12-2026-12-02",
       "oecd-union-density-life-expectancy-2026-12-02",
@@ -145,6 +147,7 @@
     "exemptions": {
       "ine-portugal-new-lease-rents": "Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.",
       "neso-tec-register-2026-12-04": "Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/47dbadc0a0c9952d4cf6093b387238ccd2e7c851/data_sources/neso-tec-register.json. medium-blog/queue-competing-risks switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
+      "oecd-msti-innovation-convergence-2026-12-07": "Verified OECD MSTI innovation snapshot (proposal #366, run 47836558991, artifact 16065863357) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values.",
       "parlgov-2024-v1": "Reviewed source registration precedes the source-specific Medium-Blog/electoral-fatigue-analysis adapter (merged panel contract PR #856). Remove this exemption when the implemented consumer registers exact canonical paths, SHA-256 values and the merged registry/consumer commits.",
       "world-bank-wdi-innovation-convergence-2026-12-07": "Verified WDI innovation snapshot (proposal #366, run 47799793355, artifact 16051126469) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values."
     },
@@ -170,9 +173,9 @@
       "medium-blog"
     ],
     "active_relationship_count": 65,
-    "canonical_dataset_adoption_coverage": 0.9384615384615385,
+    "canonical_dataset_adoption_coverage": 0.9242424242424242,
     "canonical_datasets_with_consumers": 61,
-    "canonical_datasets_without_consumers": 4,
+    "canonical_datasets_without_consumers": 5,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -239,6 +242,7 @@
     "datasets_without_consumers": [
       "ine-portugal-new-lease-rents",
       "neso-tec-register-2026-12-04",
+      "oecd-msti-innovation-convergence-2026-12-07",
       "parlgov-2024-v1",
       "world-bank-wdi-innovation-convergence-2026-12-07"
     ],
@@ -246,6 +250,7 @@
     "exempted_datasets_without_consumers": [
       "ine-portugal-new-lease-rents",
       "neso-tec-register-2026-12-04",
+      "oecd-msti-innovation-convergence-2026-12-07",
       "parlgov-2024-v1",
       "world-bank-wdi-innovation-convergence-2026-12-07"
     ],

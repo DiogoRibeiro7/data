@@ -929,6 +929,28 @@
       "path": "datasets/oecd-migration-employment-portugal-2026-12-05"
     },
     {
+      "id": "oecd-msti-innovation-convergence-2026-12-07",
+      "title": "OECD MSTI: gross domestic and business enterprise R&D expenditure (% of GDP), seven convergence economies, 1995–2024",
+      "description": "One labelled SDMX-CSV response for GERD and BERD, seven countries and 30 annual observations per measure and country (420 observed cells; no absent keys or explicit nulls). Retains all original SDMX observation flags, labels and CRLF line endings. BERD refers to business-performed research, not business-financed research.",
+      "domain": [
+        "economics",
+        "innovation",
+        "research-and-development",
+        "economic-growth"
+      ],
+      "snapshot": "SDMX dataflow DSD_MSTI@DF_MSTI version 1.3, retrieved 2026-12-07T13:59:33.882734+00:00; acquisition run 47836558991, artifact 16065863357; manifest SHA-256 4c482eba1979afee39aac4f70571cff9267b6ac10396c86893fb893784afe5dd. HTTP Last-Modified recorded verbatim in manifest; not interpreted as the statistical release date.",
+      "source": {
+        "publisher": "Organisation for Economic Co-operation and Development (OECD), joint OECD/Eurostat R&D statistics collection",
+        "url": "https://www.oecd.org/en/data/datasets/main-science-and-technology-indicators.html"
+      },
+      "license": {
+        "name": "OECD Terms and Conditions, section 3 (Data): reuse and redistribution with attribution, subject to source-specific restrictions",
+        "url": "https://www.oecd.org/en/about/terms-conditions.html",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/oecd-msti-innovation-convergence-2026-12-07"
+    },
+    {
       "id": "oecd-share-prices-bond-yields-cpi",
       "title": "OECD: share price indices, long-term government bond yields and consumer prices, 23 markets, 1914-2025",
       "description": "Three OECD SDMX responses, kept byte for byte, for the 23 OECD members of 1973 without Turkey: monthly share price indices and long-term (10-year) government bond yields from the financial market statistics, and the consumer price index (all items) at monthly, quarterly and annual frequency. Together they give real share price returns and approximate real bond returns from the 1950s to 2025. The share price indices leave out dividends. Snapshotted because the OECD API serves only the current vintage of each dataflow.\n",
