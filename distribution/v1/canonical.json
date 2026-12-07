@@ -625,24 +625,28 @@
       "path": "datasets/eurostat-urban-audit-cities-fuas-2026-12-01"
     },
     {
-      "id": "geonames-cities15000-2026-12-07",
-      "title": "GeoNames cities15000: populated places of 15,000 people or more, with coordinates, country, first-level division and population (snapshot 2026-12-07)",
-      "description": "Exact upstream files behind the external reference geonames-cities, downloaded on 2026-12-07 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
+      "id": "eurostat-wages-house-prices-2026-12-07",
+      "title": "Eurostat: net earnings at low and average wages, statutory minimum wages and the house price index for the EU27 and member states, retrieved 7 December 2026",
+      "description": "Three Eurostat API responses kept byte for byte, to set wages against the prices of basic needs: annual net earnings of a single worker without children at 50%, 67% and 100% of the average wage (2000 onward, with a break in 2024 when the compiler changed from the OECD to the JRC), statutory monthly minimum wages (half-yearly, 1999 onward) and the annual house price index for all dwellings (2005 onward). Snapshotted because the API serves only the current vintage. The HICP indices used beside them are already in the registry (eurostat-engel-basic-needs-2026-12-06) and were not downloaded again.",
       "domain": [
-        "geography",
-        "population"
+        "economics",
+        "labour",
+        "wages",
+        "prices",
+        "housing",
+        "eu"
       ],
-      "snapshot": "1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/346d606647741ec3fb46b3c2bd0eb029161a5412/data_sources/geonames-cities15000.json",
+      "snapshot": "API responses retrieved 2026-12-07 with scripts/acquire_eurostat_wages_house_prices.py; manifest SHA-256 f15a7ac396eb01f60f0ebc7965e3dbc209201496104a1b827d18c973984e0d73",
       "source": {
-        "publisher": "GeoNames",
-        "url": "https://download.geonames.org/export/dump/"
+        "publisher": "Eurostat (European Commission)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
       },
       "license": {
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
         "redistribution": "allowed"
       },
-      "path": "datasets/geonames-cities15000-2026-12-07"
+      "path": "datasets/eurostat-wages-house-prices-2026-12-07"
     },
     {
       "id": "house-techno-origins-and-earnings-2026-12-01",

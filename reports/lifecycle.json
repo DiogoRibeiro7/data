@@ -283,6 +283,14 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "eurostat-wages-house-prices-2026-12-07",
+      "preferred_dataset_id": "eurostat-wages-house-prices-2026-12-07",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "house-techno-origins-and-earnings-2026-12-01",
       "preferred_dataset_id": "house-techno-origins-and-earnings-2026-12-01",
       "rationale": null,
@@ -379,6 +387,14 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "oecd-msti-innovation-convergence-2026-12-07",
+      "preferred_dataset_id": "oecd-msti-innovation-convergence-2026-12-07",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "oecd-share-prices-bond-yields-cpi",
       "preferred_dataset_id": "oecd-share-prices-bond-yields-cpi",
       "rationale": null,
@@ -405,6 +421,14 @@
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "online-retail-ii",
       "preferred_dataset_id": "online-retail-ii",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "parlgov-2024-v1",
+      "preferred_dataset_id": "parlgov-2024-v1",
       "rationale": null,
       "status": "current"
     },
@@ -509,6 +533,14 @@
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "world-bank-wdi-gdp-resilience-2026-11-26",
       "preferred_dataset_id": "world-bank-wdi-gdp-resilience-2026-11-26",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "world-bank-wdi-innovation-convergence-2026-12-07",
+      "preferred_dataset_id": "world-bank-wdi-innovation-convergence-2026-12-07",
       "rationale": null,
       "status": "current"
     },
@@ -943,19 +975,19 @@
       "title": "Eurostat city statistics (Urban Audit) for cities and functional urban areas, with national-accounts employment (snapshot 2026-12-01)"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
-      "id": "geonames-cities15000-2026-12-07",
+      "id": "eurostat-wages-house-prices-2026-12-07",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
-      "preferred_dataset_id": "geonames-cities15000-2026-12-07",
+      "preferred_dataset_id": "eurostat-wages-house-prices-2026-12-07",
       "replacement_chain": [
-        "geonames-cities15000-2026-12-07"
+        "eurostat-wages-house-prices-2026-12-07"
       ],
       "status": "active",
-      "title": "GeoNames cities15000: populated places of 15,000 people or more, with coordinates, country, first-level division and population (snapshot 2026-12-07)"
+      "title": "Eurostat: net earnings at low and average wages, statutory minimum wages and the house price index for the EU27 and member states, retrieved 7 December 2026"
     },
     {
       "active_consumer_count": 1,
@@ -1168,7 +1200,7 @@
       "title": "OECD International Migration Database: employment by place of birth and education, Portugal, from 2005, retrieved 5 December 2026"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -1258,7 +1290,7 @@
       "title": "ONS Explore Local Statistics: Gross median weekly pay"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -1498,7 +1530,7 @@
       "title": "World Bank WDI: GDP, population and sectoral value added, 33 countries, 1995–2025"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -1531,10 +1563,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 65,
+    "active_consumer_relationship_count": 69,
     "active_count": 67,
     "canonical_dataset_count": 67,
-    "current_consumer_relationship_count": 65,
+    "current_consumer_relationship_count": 69,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,

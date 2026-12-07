@@ -193,10 +193,11 @@
       "status": "active"
     },
     {
+      "consumer_commit": "0ae6c814ff9fe0ccfe08956650a23d40202b34d2",
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "eurostat-engel-basic-needs-2026-12-06",
-      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/engel-curves-basic-needs/data_sources/eurostat-engel-basic-needs-2026-12-06.json",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/0ae6c814ff9fe0ccfe08956650a23d40202b34d2/data_sources/eurostat-engel-basic-needs-2026-12-06.json",
       "path": "datasets/eurostat-engel-basic-needs-2026-12-06/raw/hbs_str_t223.json",
       "registry_commit": "469118dc7c0ed1b288244ee39e2f37a83e41933f",
       "registry_repository": "DiogoRibeiro7/data",
@@ -420,6 +421,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "ce57ee378dc776261bbfc1d5d750beb5e8e43be6",
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "eurostat-wages-house-prices-2026-12-07",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/ce57ee378dc776261bbfc1d5d750beb5e8e43be6/data_sources/eurostat-wages-house-prices-2026-12-07.json",
+      "path": "datasets/eurostat-wages-house-prices-2026-12-07/raw/earn_nt_net.json",
+      "registry_commit": "3daecd518a6e9e8bfdefeb4ce2a32504ba5178d5",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "5ed8b96aa30aa556995f52166c1ffe4b64fdf9cd77123ca289a06f1d45543f0f",
+      "status": "active"
+    },
+    {
       "consumer_commit": "bb57bba714377a7a172f89f6f99e47e513b397f4",
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
@@ -564,6 +577,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "c5a3159aefc096aec5ae794e27332f5ce3976a97",
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "oecd-msti-innovation-convergence-2026-12-07",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/c5a3159aefc096aec5ae794e27332f5ce3976a97/data_sources/oecd-msti-innovation-convergence-2026-12-07.json",
+      "path": "datasets/oecd-msti-innovation-convergence-2026-12-07/raw/msti_gerd_berd_pct_gdp.csv",
+      "registry_commit": "8db7e22791524c8fc4fb698bee87438ed250ae06",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "5b0fd010270ce198b8ab3159426cc5694371b864aba11250d58172b44d85cb07",
+      "status": "active"
+    },
+    {
       "consumer_commit": "29ce33635bbc2e5050fb70ee9b2930c00e6f448b",
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
@@ -609,6 +634,18 @@
       "registry_commit": "e90eed21a474c0a54ab9bf658c01dbd778bf58f1",
       "registry_repository": "DiogoRibeiro7/data",
       "sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "fe839f389fa8e8dea0d0791723f9088c6aef21bb",
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "parlgov-2024-v1",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/fe839f389fa8e8dea0d0791723f9088c6aef21bb/data_sources/parlgov-2024-v1-electoral-fatigue.json",
+      "path": "datasets/parlgov-2024-v1/raw/parlgov-experimental.db",
+      "registry_commit": "b05ff640b1cd94121822be4b7b1b8b0322ca3fb0",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "e7ed3de0d22f31085b09edb1b08de3e74b25b1e0b473706630c6ff4066a2877f",
       "status": "active"
     },
     {
@@ -764,6 +801,18 @@
       "registry_commit": "ce3cc0995411c124534408e2086772275ee2c7c8",
       "registry_repository": "DiogoRibeiro7/data",
       "sha256": "78a7321e45521c73b724f5f96afc2e8463cb07aa7ee42c53c4ce6b095b02423d",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "3f57e343f3ed71e1c09c16ce7a7fb3399574392f",
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "world-bank-wdi-innovation-convergence-2026-12-07",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/3f57e343f3ed71e1c09c16ce7a7fb3399574392f/data_sources/world-bank-wdi-innovation-convergence-2026-12-07.json",
+      "path": "datasets/world-bank-wdi-innovation-convergence-2026-12-07/raw/GB.XPD.RSDV.GD.ZS.metadata.json",
+      "registry_commit": "25915b033bc0b90e7c98df1abc5c22a7d80e18f5",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "8b86f8208807c1ba1fa83a27f753bc5e59e7fbec115a22aabf574d2449fe22ae",
       "status": "active"
     },
     {

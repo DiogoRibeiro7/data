@@ -13,10 +13,11 @@ registry_commit: "469118dc7c0ed1b288244ee39e2f37a83e41933f"
 path: datasets/eurostat-engel-basic-needs-2026-12-06/raw/hbs_str_t223.json
 sha256: "e46657c8f9d0f4a43d367819cbb8b5656561a4fb504f1f116191292ba927e881"
 
-evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/engel-curves-basic-needs/data_sources/eurostat-engel-basic-needs-2026-12-06.json
+consumer_commit: "0ae6c814ff9fe0ccfe08956650a23d40202b34d2"
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/0ae6c814ff9fe0ccfe08956650a23d40202b34d2/data_sources/eurostat-engel-basic-needs-2026-12-06.json
 
 notes: >-
-  Folder engel-curves-basic-needs reads all 17 Eurostat files of the dataset, not only the
-  one named here. Medium-Blog records the registry commit, URL, size and SHA-256 of each in
-  data_sources/eurostat-engel-basic-needs-2026-12-06.json, and fetch.py stops if any byte
-  differs.
+  Folder engel-curves-basic-needs reads all 17 Eurostat files of the dataset, not only
+  the one named here. Medium-Blog records the registry commit, URL, size and SHA-256 of
+  each in data_sources/eurostat-engel-basic-needs-2026-12-06.json, and fetch.py stops if
+  any byte differs.

@@ -8,8 +8,8 @@ and the committed consumer catalog. Do not edit it by hand.
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **65**
-- Current consumer relationships: **65**
+- Active consumer relationships: **69**
+- Current consumer relationships: **69**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -49,7 +49,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-services-energy-time` | active | -- | eurostat-services-energy-time | 2 | 0 |
 | `eurostat-services-relative-prices` | active | -- | eurostat-services-relative-prices | 2 | 0 |
 | `eurostat-urban-audit-cities-fuas-2026-12-01` | active | -- | eurostat-urban-audit-cities-fuas-2026-12-01 | 1 | 0 |
-| `geonames-cities15000-2026-12-07` | active | -- | geonames-cities15000-2026-12-07 | 0 | 0 |
+| `eurostat-wages-house-prices-2026-12-07` | active | -- | eurostat-wages-house-prices-2026-12-07 | 1 | 0 |
 | `house-techno-origins-and-earnings-2026-12-01` | active | -- | house-techno-origins-and-earnings-2026-12-01 | 1 | 0 |
 | `ibiza-tourism-clubs-history-2026-12-02` | active | -- | ibiza-tourism-clubs-history-2026-12-02 | 1 | 0 |
 | `imhof-wallimann-bid-rigging-tenders-2026-12-02` | active | -- | imhof-wallimann-bid-rigging-tenders-2026-12-02 | 1 | 0 |
@@ -64,13 +64,13 @@ and the committed consumer catalog. Do not edit it by hand.
 | `oecd-household-balance-sheets-usa-deu-2026-12-04` | active | -- | oecd-household-balance-sheets-usa-deu-2026-12-04 | 1 | 0 |
 | `oecd-household-distribution-sector-debt-2026-12-01` | active | -- | oecd-household-distribution-sector-debt-2026-12-01 | 1 | 0 |
 | `oecd-migration-employment-portugal-2026-12-05` | active | -- | oecd-migration-employment-portugal-2026-12-05 | 1 | 0 |
-| `oecd-msti-innovation-convergence-2026-12-07` | active | -- | oecd-msti-innovation-convergence-2026-12-07 | 0 | 0 |
+| `oecd-msti-innovation-convergence-2026-12-07` | active | -- | oecd-msti-innovation-convergence-2026-12-07 | 1 | 0 |
 | `oecd-share-prices-bond-yields-cpi` | active | -- | oecd-share-prices-bond-yields-cpi | 1 | 0 |
 | `oecd-trade-union-density-eu12-2026-12-02` | active | -- | oecd-trade-union-density-eu12-2026-12-02 | 1 | 0 |
 | `oecd-union-density-life-expectancy-2026-12-02` | active | -- | oecd-union-density-life-expectancy-2026-12-02 | 1 | 0 |
 | `online-retail-ii` | active | -- | online-retail-ii | 1 | 0 |
 | `ons-gross-median-weekly-pay` | active | -- | ons-gross-median-weekly-pay | 1 | 0 |
-| `parlgov-2024-v1` | active | -- | parlgov-2024-v1 | 0 | 0 |
+| `parlgov-2024-v1` | active | -- | parlgov-2024-v1 | 1 | 0 |
 | `portal-base-contracts-extract-2026-11-29` | active | -- | portal-base-contracts-extract-2026-11-29 | 1 | 0 |
 | `portugal-electronic-music-1990s-2026-12-02` | active | -- | portugal-electronic-music-1990s-2026-12-02 | 1 | 0 |
 | `portugal-gdp-population-revision-anchors-2026-12-05` | active | -- | portugal-gdp-population-revision-anchors-2026-12-05 | 1 | 0 |
@@ -86,7 +86,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | active | -- | world-bank-cwon-2024-gdp-resilience-2026-11-26 | 2 | 0 |
 | `world-bank-portugal-gdp-history-2026-12-05` | active | -- | world-bank-portugal-gdp-history-2026-12-05 | 1 | 0 |
 | `world-bank-wdi-gdp-resilience-2026-11-26` | active | -- | world-bank-wdi-gdp-resilience-2026-11-26 | 2 | 0 |
-| `world-bank-wdi-innovation-convergence-2026-12-07` | active | -- | world-bank-wdi-innovation-convergence-2026-12-07 | 0 | 0 |
+| `world-bank-wdi-innovation-convergence-2026-12-07` | active | -- | world-bank-wdi-innovation-convergence-2026-12-07 | 1 | 0 |
 | `world-bank-wgi-2026-12-01` | active | -- | world-bank-wgi-2026-12-01 | 1 | 0 |
 
 ## Replacement chains
@@ -132,6 +132,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `eurostat-services-energy-time` | current | `eurostat-services-energy-time` | -- |
 | `medium-blog` | `eurostat-services-relative-prices` | current | `eurostat-services-relative-prices` | -- |
 | `medium-blog` | `eurostat-urban-audit-cities-fuas-2026-12-01` | current | `eurostat-urban-audit-cities-fuas-2026-12-01` | -- |
+| `medium-blog` | `eurostat-wages-house-prices-2026-12-07` | current | `eurostat-wages-house-prices-2026-12-07` | -- |
 | `medium-blog` | `house-techno-origins-and-earnings-2026-12-01` | current | `house-techno-origins-and-earnings-2026-12-01` | -- |
 | `medium-blog` | `ibiza-tourism-clubs-history-2026-12-02` | current | `ibiza-tourism-clubs-history-2026-12-02` | -- |
 | `medium-blog` | `imhof-wallimann-bid-rigging-tenders-2026-12-02` | current | `imhof-wallimann-bid-rigging-tenders-2026-12-02` | -- |
@@ -144,10 +145,12 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `oecd-household-balance-sheets-usa-deu-2026-12-04` | current | `oecd-household-balance-sheets-usa-deu-2026-12-04` | -- |
 | `medium-blog` | `oecd-household-distribution-sector-debt-2026-12-01` | current | `oecd-household-distribution-sector-debt-2026-12-01` | -- |
 | `medium-blog` | `oecd-migration-employment-portugal-2026-12-05` | current | `oecd-migration-employment-portugal-2026-12-05` | -- |
+| `medium-blog` | `oecd-msti-innovation-convergence-2026-12-07` | current | `oecd-msti-innovation-convergence-2026-12-07` | -- |
 | `medium-blog` | `oecd-share-prices-bond-yields-cpi` | current | `oecd-share-prices-bond-yields-cpi` | -- |
 | `medium-blog` | `oecd-trade-union-density-eu12-2026-12-02` | current | `oecd-trade-union-density-eu12-2026-12-02` | -- |
 | `medium-blog` | `oecd-union-density-life-expectancy-2026-12-02` | current | `oecd-union-density-life-expectancy-2026-12-02` | -- |
 | `medium-blog` | `online-retail-ii` | current | `online-retail-ii` | -- |
+| `medium-blog` | `parlgov-2024-v1` | current | `parlgov-2024-v1` | -- |
 | `medium-blog` | `portal-base-contracts-extract-2026-11-29` | current | `portal-base-contracts-extract-2026-11-29` | -- |
 | `medium-blog` | `portugal-electronic-music-1990s-2026-12-02` | current | `portugal-electronic-music-1990s-2026-12-02` | -- |
 | `medium-blog` | `portugal-gdp-population-revision-anchors-2026-12-05` | current | `portugal-gdp-population-revision-anchors-2026-12-05` | -- |
@@ -161,6 +164,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | current | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | -- |
 | `medium-blog` | `world-bank-portugal-gdp-history-2026-12-05` | current | `world-bank-portugal-gdp-history-2026-12-05` | -- |
 | `medium-blog` | `world-bank-wdi-gdp-resilience-2026-11-26` | current | `world-bank-wdi-gdp-resilience-2026-11-26` | -- |
+| `medium-blog` | `world-bank-wdi-innovation-convergence-2026-12-07` | current | `world-bank-wdi-innovation-convergence-2026-12-07` | -- |
 | `medium-blog` | `world-bank-wgi-2026-12-01` | current | `world-bank-wgi-2026-12-01` | -- |
 
 ## Semantics

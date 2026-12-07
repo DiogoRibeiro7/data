@@ -10,7 +10,7 @@ the recorded upstream licence/terms.
 - Canonical datasets: **67**
 - Canonical byte-archive eligible: **67**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **127**
+- External sources (metadata-only): **129**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -45,7 +45,7 @@ the recorded upstream licence/terms.
 | `eurostat-services-energy-time` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-services-relative-prices` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-urban-audit-cities-fuas-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
-| `geonames-cities15000-2026-12-07` | eligible | allowed | CC BY 4.0 |
+| `eurostat-wages-house-prices-2026-12-07` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `house-techno-origins-and-earnings-2026-12-01` | eligible | allowed | CC BY 4.0 |
 | `ibiza-tourism-clubs-history-2026-12-02` | eligible | allowed | CC BY 4.0 |
 | `imhof-wallimann-bid-rigging-tenders-2026-12-02` | eligible | allowed | CC BY 4.0 |

@@ -2,12 +2,11 @@
   "canonical": {
     "complete_license_datasets": 67,
     "dataset_count": 67,
-    "file_count": 407,
-    "verified_checksum_files": 407
+    "file_count": 410,
+    "verified_checksum_files": 410
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
-      "geonames-cities15000-2026-12-07",
       "ine-portugal-new-lease-rents",
       "neso-tec-register-2026-12-04",
       "oecd-msti-innovation-convergence-2026-12-07",
@@ -43,6 +42,7 @@
       "eurostat-services-energy-time",
       "eurostat-services-relative-prices",
       "eurostat-urban-audit-cities-fuas-2026-12-01",
+      "eurostat-wages-house-prices-2026-12-07",
       "house-techno-origins-and-earnings-2026-12-01",
       "ibiza-tourism-clubs-history-2026-12-02",
       "imhof-wallimann-bid-rigging-tenders-2026-12-02",
@@ -55,10 +55,12 @@
       "oecd-household-balance-sheets-usa-deu-2026-12-04",
       "oecd-household-distribution-sector-debt-2026-12-01",
       "oecd-migration-employment-portugal-2026-12-05",
+      "oecd-msti-innovation-convergence-2026-12-07",
       "oecd-share-prices-bond-yields-cpi",
       "oecd-trade-union-density-eu12-2026-12-02",
       "oecd-union-density-life-expectancy-2026-12-02",
       "ons-gross-median-weekly-pay",
+      "parlgov-2024-v1",
       "portal-base-contracts-extract-2026-11-29",
       "portugal-electronic-music-1990s-2026-12-02",
       "portugal-gdp-population-revision-anchors-2026-12-05",
@@ -73,6 +75,7 @@
       "world-bank-cwon-2024-gdp-resilience-2026-11-26",
       "world-bank-portugal-gdp-history-2026-12-05",
       "world-bank-wdi-gdp-resilience-2026-11-26",
+      "world-bank-wdi-innovation-convergence-2026-12-07",
       "world-bank-wgi-2026-12-01"
     ],
     "baseline_dataset_count": 2,
@@ -107,7 +110,7 @@
       "eurostat-services-energy-time",
       "eurostat-services-relative-prices",
       "eurostat-urban-audit-cities-fuas-2026-12-01",
-      "geonames-cities15000-2026-12-07",
+      "eurostat-wages-house-prices-2026-12-07",
       "house-techno-origins-and-earnings-2026-12-01",
       "ibiza-tourism-clubs-history-2026-12-02",
       "imhof-wallimann-bid-rigging-tenders-2026-12-02",
@@ -147,7 +150,6 @@
     ],
     "datasets_removed_since_baseline": [],
     "exemptions": {
-      "geonames-cities15000-2026-12-07": "Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/346d606647741ec3fb46b3c2bd0eb029161a5412/data_sources/geonames-cities15000.json. medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "ine-portugal-new-lease-rents": "Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.",
       "neso-tec-register-2026-12-04": "Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/47dbadc0a0c9952d4cf6093b387238ccd2e7c851/data_sources/neso-tec-register.json. medium-blog/queue-competing-risks switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "oecd-msti-innovation-convergence-2026-12-07": "Verified OECD MSTI innovation snapshot (proposal #366, run 47836558991, artifact 16065863357) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values.",
@@ -175,10 +177,10 @@
       "displacement-risk-lab-dynamodb",
       "medium-blog"
     ],
-    "active_relationship_count": 65,
-    "canonical_dataset_adoption_coverage": 0.9104477611940298,
-    "canonical_datasets_with_consumers": 61,
-    "canonical_datasets_without_consumers": 6,
+    "active_relationship_count": 69,
+    "canonical_dataset_adoption_coverage": 0.9701492537313433,
+    "canonical_datasets_with_consumers": 65,
+    "canonical_datasets_without_consumers": 2,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -208,6 +210,7 @@
       "eurostat-services-energy-time",
       "eurostat-services-relative-prices",
       "eurostat-urban-audit-cities-fuas-2026-12-01",
+      "eurostat-wages-house-prices-2026-12-07",
       "house-techno-origins-and-earnings-2026-12-01",
       "ibiza-tourism-clubs-history-2026-12-02",
       "imhof-wallimann-bid-rigging-tenders-2026-12-02",
@@ -220,11 +223,13 @@
       "oecd-household-balance-sheets-usa-deu-2026-12-04",
       "oecd-household-distribution-sector-debt-2026-12-01",
       "oecd-migration-employment-portugal-2026-12-05",
+      "oecd-msti-innovation-convergence-2026-12-07",
       "oecd-share-prices-bond-yields-cpi",
       "oecd-trade-union-density-eu12-2026-12-02",
       "oecd-union-density-life-expectancy-2026-12-02",
       "online-retail-ii",
       "ons-gross-median-weekly-pay",
+      "parlgov-2024-v1",
       "portal-base-contracts-extract-2026-11-29",
       "portugal-electronic-music-1990s-2026-12-02",
       "portugal-gdp-population-revision-anchors-2026-12-05",
@@ -240,24 +245,17 @@
       "world-bank-cwon-2024-gdp-resilience-2026-11-26",
       "world-bank-portugal-gdp-history-2026-12-05",
       "world-bank-wdi-gdp-resilience-2026-11-26",
+      "world-bank-wdi-innovation-convergence-2026-12-07",
       "world-bank-wgi-2026-12-01"
     ],
     "datasets_without_consumers": [
-      "geonames-cities15000-2026-12-07",
       "ine-portugal-new-lease-rents",
-      "neso-tec-register-2026-12-04",
-      "oecd-msti-innovation-convergence-2026-12-07",
-      "parlgov-2024-v1",
-      "world-bank-wdi-innovation-convergence-2026-12-07"
+      "neso-tec-register-2026-12-04"
     ],
     "deprecated_relationship_count": 0,
     "exempted_datasets_without_consumers": [
-      "geonames-cities15000-2026-12-07",
       "ine-portugal-new-lease-rents",
-      "neso-tec-register-2026-12-04",
-      "oecd-msti-innovation-convergence-2026-12-07",
-      "parlgov-2024-v1",
-      "world-bank-wdi-innovation-convergence-2026-12-07"
+      "neso-tec-register-2026-12-04"
     ],
     "migration_applicable_relationship_count": 0,
     "migration_coverage": 1.0,
@@ -266,20 +264,20 @@
     "migration_planned_count": 0,
     "migration_required_count": 0,
     "migration_retained_count": 0,
-    "pinned_contract_count": 65,
+    "pinned_contract_count": 69,
     "pinned_contract_coverage": 1.0,
     "uncovered_datasets_without_consumers": []
   },
   "external": {
-    "pinned_immutable_identity_sources": 22,
+    "pinned_immutable_identity_sources": 23,
     "redistribution": {
-      "resolved": 69,
-      "unresolved": 58
+      "resolved": 68,
+      "unresolved": 61
     },
-    "source_count": 127,
+    "source_count": 129,
     "source_usage": {
-      "consumer_count": 50,
-      "consumer_references": 128,
+      "consumer_count": 52,
+      "consumer_references": 129,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -303,14 +301,16 @@
         "medium-blog/model-swap-tails",
         "medium-blog/oecd-health-austerity",
         "medium-blog/oecd-health-spending-outcomes",
+        "medium-blog/outage-extreme-days",
         "medium-blog/pca-monitoring-pumps",
-        "medium-blog/peak-demand-temperature",
         "medium-blog/portugal-realtime-output-gap",
         "medium-blog/post-cutoff-forecasting",
         "medium-blog/preferential-attachment-citations",
+        "medium-blog/psd-name-outlived-party",
         "medium-blog/queue-competing-risks",
         "medium-blog/ranking-extremes",
         "medium-blog/rent-or-buy-us",
+        "medium-blog/retrieval-stage-eval",
         "medium-blog/social-contract-break-dates",
         "medium-blog/spending-line-multipliers",
         "medium-blog/stock-buybacks-ceo-wealth",
@@ -348,19 +348,19 @@
       "dataset-vs-repository-licence-scope": 4,
       "exact-snapshot-identity": 4,
       "historical-export-route": 1,
-      "redistribution-rights": 42
+      "redistribution-rights": 43
     },
     "external": {
-      "actionable": 30,
+      "actionable": 31,
       "terminal": 26
     },
     "legacy": {
       "actionable": 0,
       "terminal": 2
     },
-    "oldest_age_days": 61,
+    "oldest_age_days": 63,
     "oldest_review_date": "2026-10-05",
-    "total_count": 65
+    "total_count": 68
   },
   "schema_version": 1,
   "snapshots": {
