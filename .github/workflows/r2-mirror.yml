@@ -45,6 +45,24 @@ jobs:
     timeout-minutes: 60
 
     steps:
+      # Fails before any work, naming missing settings only (values are never printed).
+      - name: Check the R2 configuration
+        env:
+          HAS_ACCOUNT: ${{ secrets.R2_ACCOUNT_ID != '' }}
+          HAS_BUCKET: ${{ secrets.R2_BUCKET != '' }}
+          HAS_KEY: ${{ secrets.R2_ACCESS_KEY_ID != '' }}
+          HAS_SECRET: ${{ secrets.R2_SECRET_ACCESS_KEY != '' }}
+        run: |
+          missing=""
+          [ "$HAS_ACCOUNT" = true ] || missing="$missing R2_ACCOUNT_ID"
+          [ "$HAS_BUCKET" = true ] || missing="$missing R2_BUCKET"
+          [ "$HAS_KEY" = true ] || missing="$missing R2_ACCESS_KEY_ID"
+          [ "$HAS_SECRET" = true ] || missing="$missing R2_SECRET_ACCESS_KEY"
+          if [ -n "$missing" ]; then
+            echo "::error::Repository secrets not set:$missing"
+            exit 1
+          fi
+
       - name: Check out the repository
         uses: actions/checkout@v7
 
