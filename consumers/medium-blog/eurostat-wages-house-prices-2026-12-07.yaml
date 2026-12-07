@@ -1,0 +1,23 @@
+schema_version: 1
+status: active
+
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+
+dataset_id: eurostat-wages-house-prices-2026-12-07
+
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: "3daecd518a6e9e8bfdefeb4ce2a32504ba5178d5"
+
+path: datasets/eurostat-wages-house-prices-2026-12-07/raw/earn_nt_net.json
+sha256: "5ed8b96aa30aa556995f52166c1ffe4b64fdf9cd77123ca289a06f1d45543f0f"
+
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/engel-curves-basic-needs-wages/data_sources/eurostat-wages-house-prices-2026-12-07.json
+
+notes: >-
+  Folder engel-curves-basic-needs reads all 3 Eurostat files of the dataset (net earnings,
+  minimum wages, house prices), not only the one named here, to set wages against the prices
+  of food, rent, energy and housing. Medium-Blog records the registry commit, URL, size and
+  SHA-256 of each in data_sources/eurostat-wages-house-prices-2026-12-07.json, and fetch.py
+  stops if any byte differs.
