@@ -18,8 +18,8 @@ usage:
     stage takes effect, project status, agreement type, transmission owner, plant type and, since 21 November 2025, the
     Gate 1 or Gate 2 classification of connections reform. NESO replaces the file twice a week under one resource and
     keeps no history, and projects that leave the queue leave the file, so it cannot show withdrawals or application
-    dates. The copy of 4 December 2026 is stored in this registry as neso-tec-register-2026-12-04. NESO's
-    attribution statement: Supported by National Energy SO Open Data.'
+    dates. The copy of 4 December 2026 is stored in this registry as neso-tec-register-2026-12-04. The
+    attribution statement NESO asks for: Supported by National Energy SO Open Data.'
 consumers:
 - medium-blog/queue-competing-risks
 medium_blog:
