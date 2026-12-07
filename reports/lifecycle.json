@@ -1006,6 +1006,21 @@
       "title": "Eurostat: net earnings at low and average wages, statutory minimum wages and the house price index for the EU27 and member states, retrieved 7 December 2026"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "geonames-cities15000-2026-12-07",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "geonames-cities15000-2026-12-07",
+      "replacement_chain": [
+        "geonames-cities15000-2026-12-07"
+      ],
+      "status": "active",
+      "title": "GeoNames cities15000: populated places of 15,000 people or more, with coordinates, country, first-level division and population (snapshot 2026-12-07)"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -1610,8 +1625,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 71,
-    "active_count": 69,
-    "canonical_dataset_count": 69,
+    "active_count": 70,
+    "canonical_dataset_count": 70,
     "current_consumer_relationship_count": 71,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

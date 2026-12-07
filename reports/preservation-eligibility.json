@@ -294,6 +294,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "geonames-cities15000-2026-12-07",
+      "license_name": "CC BY 4.0",
+      "metadata_path": "datasets/geonames-cities15000-2026-12-07/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "GeoNames cities15000: populated places of 15,000 people or more, with coordinates, country, first-level division and population (snapshot 2026-12-07)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "house-techno-origins-and-earnings-2026-12-01",
       "license_name": "CC BY 4.0",
       "metadata_path": "datasets/house-techno-origins-and-earnings-2026-12-01/metadata.yaml",
@@ -824,6 +833,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "eia-930-hourly-electric-grid-monitor",
+      "metadata_path": "external/eia-930-hourly-electric-grid-monitor/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "energy-charts-electricity-load",
       "metadata_path": "external/energy-charts-electricity-load/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -898,6 +913,12 @@
       "byte_archive_eligibility": "metadata-only",
       "id": "freddie-mac-pmms-fred",
       "metadata_path": "external/freddie-mac-pmms-fred/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "geonames-cities",
+      "metadata_path": "external/geonames-cities/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -1452,11 +1473,11 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 69,
-    "canonical_dataset_count": 69,
+    "canonical_byte_archive_eligible_count": 70,
+    "canonical_dataset_count": 70,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 129,
-    "external_source_count": 129,
+    "external_metadata_only_count": 131,
+    "external_source_count": 131,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **69**
-- Active: **69**
+- Canonical datasets: **70**
+- Active: **70**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -50,6 +50,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-services-relative-prices` | active | -- | eurostat-services-relative-prices | 2 | 0 |
 | `eurostat-urban-audit-cities-fuas-2026-12-01` | active | -- | eurostat-urban-audit-cities-fuas-2026-12-01 | 1 | 0 |
 | `eurostat-wages-house-prices-2026-12-07` | active | -- | eurostat-wages-house-prices-2026-12-07 | 1 | 0 |
+| `geonames-cities15000-2026-12-07` | active | -- | geonames-cities15000-2026-12-07 | 0 | 0 |
 | `house-techno-origins-and-earnings-2026-12-01` | active | -- | house-techno-origins-and-earnings-2026-12-01 | 1 | 0 |
 | `ibiza-tourism-clubs-history-2026-12-02` | active | -- | ibiza-tourism-clubs-history-2026-12-02 | 1 | 0 |
 | `imhof-wallimann-bid-rigging-tenders-2026-12-02` | active | -- | imhof-wallimann-bid-rigging-tenders-2026-12-02 | 1 | 0 |

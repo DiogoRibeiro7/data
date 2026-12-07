@@ -1,12 +1,13 @@
 {
   "canonical": {
-    "complete_license_datasets": 69,
-    "dataset_count": 69,
-    "file_count": 418,
-    "verified_checksum_files": 418
+    "complete_license_datasets": 70,
+    "dataset_count": 70,
+    "file_count": 419,
+    "verified_checksum_files": 419
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
+      "geonames-cities15000-2026-12-07",
       "ine-portugal-new-lease-rents",
       "neso-tec-register-2026-12-04",
       "oecd-msti-innovation-convergence-2026-12-07",
@@ -82,7 +83,7 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 69,
+    "current_dataset_count": 70,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -113,6 +114,7 @@
       "eurostat-services-relative-prices",
       "eurostat-urban-audit-cities-fuas-2026-12-01",
       "eurostat-wages-house-prices-2026-12-07",
+      "geonames-cities15000-2026-12-07",
       "house-techno-origins-and-earnings-2026-12-01",
       "ibiza-tourism-clubs-history-2026-12-02",
       "imhof-wallimann-bid-rigging-tenders-2026-12-02",
@@ -154,6 +156,7 @@
     ],
     "datasets_removed_since_baseline": [],
     "exemptions": {
+      "geonames-cities15000-2026-12-07": "Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/346d606647741ec3fb46b3c2bd0eb029161a5412/data_sources/geonames-cities15000.json. medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "ine-portugal-new-lease-rents": "Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.",
       "neso-tec-register-2026-12-04": "Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/47dbadc0a0c9952d4cf6093b387238ccd2e7c851/data_sources/neso-tec-register.json. medium-blog/queue-competing-risks switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "oecd-msti-innovation-convergence-2026-12-07": "Verified OECD MSTI innovation snapshot (proposal #366, run 47836558991, artifact 16065863357) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values.",
@@ -182,9 +185,9 @@
       "medium-blog"
     ],
     "active_relationship_count": 71,
-    "canonical_dataset_adoption_coverage": 0.9710144927536232,
+    "canonical_dataset_adoption_coverage": 0.9571428571428572,
     "canonical_datasets_with_consumers": 67,
-    "canonical_datasets_without_consumers": 2,
+    "canonical_datasets_without_consumers": 3,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -255,11 +258,13 @@
       "world-bank-wgi-2026-12-01"
     ],
     "datasets_without_consumers": [
+      "geonames-cities15000-2026-12-07",
       "ine-portugal-new-lease-rents",
       "neso-tec-register-2026-12-04"
     ],
     "deprecated_relationship_count": 0,
     "exempted_datasets_without_consumers": [
+      "geonames-cities15000-2026-12-07",
       "ine-portugal-new-lease-rents",
       "neso-tec-register-2026-12-04"
     ],
@@ -277,13 +282,13 @@
   "external": {
     "pinned_immutable_identity_sources": 23,
     "redistribution": {
-      "resolved": 68,
+      "resolved": 70,
       "unresolved": 61
     },
-    "source_count": 129,
+    "source_count": 131,
     "source_usage": {
-      "consumer_count": 53,
-      "consumer_references": 130,
+      "consumer_count": 54,
+      "consumer_references": 134,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -310,6 +315,7 @@
         "medium-blog/outage-extreme-days",
         "medium-blog/pay-gap-decomposition",
         "medium-blog/pca-monitoring-pumps",
+        "medium-blog/peak-demand-temperature",
         "medium-blog/portugal-realtime-output-gap",
         "medium-blog/post-cutoff-forecasting",
         "medium-blog/preferential-attachment-citations",

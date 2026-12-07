@@ -479,6 +479,22 @@
       "path": "external/eia-861-annual-electric-power-industry-report"
     },
     {
+      "id": "eia-930-hourly-electric-grid-monitor",
+      "title": "Form EIA-930 hourly electric grid monitor: demand, forecast, net generation and interchange of every US balancing authority, six-month balance files",
+      "publisher": "U.S. Energy Information Administration",
+      "source_url": "https://www.eia.gov/electricity/gridmonitor/",
+      "license": {
+        "name": "U.S. federal government work (public domain)",
+        "url": "https://www.eia.gov/about/copyrights_reuse.php"
+      },
+      "redistribution": "public-domain-federal-work",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/peak-demand-temperature"
+      ],
+      "path": "external/eia-930-hourly-electric-grid-monitor"
+    },
+    {
       "id": "energy-charts-electricity-load",
       "title": "Energy-Charts electricity load, generation, day-ahead prices and operators' day-ahead forecasts by European country",
       "publisher": "Fraunhofer Institute for Solar Energy Systems ISE (Energy-Charts)",
@@ -493,6 +509,7 @@
         "medium-blog/battery-predict-then-optimise",
         "medium-blog/merit-order-effect",
         "medium-blog/model-swap-tails",
+        "medium-blog/peak-demand-temperature",
         "medium-blog/post-cutoff-forecasting"
       ],
       "path": "external/energy-charts-electricity-load"
@@ -692,6 +709,22 @@
         "medium-blog/rent-or-buy-us"
       ],
       "path": "external/freddie-mac-pmms-fred"
+    },
+    {
+      "id": "geonames-cities",
+      "title": "GeoNames cities15000: populated places of 15,000 people or more, with coordinates, country, first-level division and population",
+      "publisher": "GeoNames",
+      "source_url": "https://download.geonames.org/export/dump/",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "redistribution": "allowed",
+      "storage": "canonical-snapshot",
+      "consumers": [
+        "medium-blog/peak-demand-temperature"
+      ],
+      "path": "external/geonames-cities"
     },
     {
       "id": "globalopinionqa-2023",
@@ -1445,6 +1478,7 @@
       "consumers": [
         "medium-blog/battery-predict-then-optimise",
         "medium-blog/merit-order-effect",
+        "medium-blog/peak-demand-temperature",
         "medium-blog/wind-solar-elcc"
       ],
       "path": "external/open-meteo-era5-archive"
