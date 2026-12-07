@@ -1,0 +1,48 @@
+name: Acquire innovation convergence candidates
+
+# Merging the acquisition recipe authorises a one-off candidate review.
+# PR validation uses offline fixtures; no data are acquired or promoted on PRs.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/acquire_innovation_convergence.py'
+      - '.github/workflows/acquire-innovation-convergence.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: innovation-convergence-candidate
+  cancel-in-progress: false
+
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        provider: [wdi, oecd]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Validate acquisition logic offline
+        run: python -m unittest discover -s tests -p test_acquire_innovation_convergence.py -v
+      - name: Retrieve and validate exact source responses
+        env:
+          PROVIDER: ${{ matrix.provider }}
+        run: |
+          python scripts/acquire_innovation_convergence.py --provider "$PROVIDER" --output "$RUNNER_TEMP/innovation/$PROVIDER"
+          cat "$RUNNER_TEMP/innovation/$PROVIDER/manifest.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: innovation-convergence-${{ matrix.provider }}-candidate
+          path: ${{ runner.temp }}/innovation/${{ matrix.provider }}/
+          if-no-files-found: error
+          retention-days: 7
