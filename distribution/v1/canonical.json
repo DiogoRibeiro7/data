@@ -1394,6 +1394,29 @@
       "path": "datasets/world-bank-wdi-gdp-resilience-2026-11-26"
     },
     {
+      "id": "world-bank-wdi-innovation-convergence-2026-12-07",
+      "title": "World Bank WDI: innovation, R&D and patent activity in seven convergence economies, 1995–2024",
+      "description": "Four original WDI source-2 observation responses and their indicator metadata, covering seven countries and 30 requested years, with 811 observed of 840 cells, 29 explicit nulls, and no absent keys. R&D expenditure and research personnel are reported by UNESCO UIS; resident and nonresident patent applications by WIPO. All observations share the WDI release stamp 2026-11-11.",
+      "domain": [
+        "economics",
+        "innovation",
+        "research-and-development",
+        "patents",
+        "economic-growth"
+      ],
+      "snapshot": "Source 2, lastupdated 2026-11-11; retrieved 2026-12-07T10:24:28.789655+00:00 through 2026-12-07T10:24:37.156332+00:00, acquisition workflow 47799793355 artifact 16051126469; manifest SHA-256 3092d2b21d5486ec19d0da34cabbf4463952931c40513dee559b6dc285f92cd1",
+      "source": {
+        "publisher": "World Bank (UNESCO Institute for Statistics; World Intellectual Property Organization)",
+        "url": "https://databank.worldbank.org/source/world-development-indicators"
+      },
+      "license": {
+        "name": "CC BY 4.0 (WDI indicator-specific terms, original provider attribution required)",
+        "url": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/world-bank-wdi-innovation-convergence-2026-12-07"
+    },
+    {
       "id": "world-bank-wgi-2026-12-01",
       "title": "World Bank Worldwide Governance Indicators: government effectiveness (estimate and standard error), regulatory quality, rule of law, control of corruption",
       "description": "Five exact World Bank API responses from the Worldwide Governance Indicators (source 3), every country, territory and aggregate, 1996-2025 (biennial to 2002, annual after). Estimates are on a standard normal scale (about -2.5 to 2.5); the standard error of government effectiveness is kept to show measurement precision. No transformation.",

@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **64**
-- Active: **64**
+- Canonical datasets: **65**
+- Active: **65**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -84,6 +84,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | active | -- | world-bank-cwon-2024-gdp-resilience-2026-11-26 | 2 | 0 |
 | `world-bank-portugal-gdp-history-2026-12-05` | active | -- | world-bank-portugal-gdp-history-2026-12-05 | 1 | 0 |
 | `world-bank-wdi-gdp-resilience-2026-11-26` | active | -- | world-bank-wdi-gdp-resilience-2026-11-26 | 2 | 0 |
+| `world-bank-wdi-innovation-convergence-2026-12-07` | active | -- | world-bank-wdi-innovation-convergence-2026-12-07 | 0 | 0 |
 | `world-bank-wgi-2026-12-01` | active | -- | world-bank-wgi-2026-12-01 | 1 | 0 |
 
 ## Replacement chains

@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **64**
-- Canonical files: **395**
-- Files with verified SHA-256: **395**
-- Canonical datasets with complete licence metadata: **64**
+- Canonical datasets: **65**
+- Canonical files: **404**
+- Files with verified SHA-256: **404**
+- Canonical datasets with complete licence metadata: **65**
 
 ## External sources
 
@@ -79,8 +79,8 @@ External source usage annotations:
 - Pinned contracts: **65 / 65**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **61**
-- Canonical datasets with zero active consumers: **3**
-- Canonical dataset adoption coverage: **95%**
+- Canonical datasets with zero active consumers: **4**
+- Canonical dataset adoption coverage: **94%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -95,10 +95,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **64**
-- Added since baseline: **62**
+- Current canonical datasets: **65**
+- Added since baseline: **63**
 - Added with active consumers: **59**
-- Added with exemptions: **3**
+- Added with exemptions: **4**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -164,6 +164,7 @@ Datasets added since baseline:
 - `world-bank-cwon-2024-gdp-resilience-2026-11-26`
 - `world-bank-portugal-gdp-history-2026-12-05`
 - `world-bank-wdi-gdp-resilience-2026-11-26`
+- `world-bank-wdi-innovation-convergence-2026-12-07`
 - `world-bank-wgi-2026-12-01`
 
 Adoption exemptions:
@@ -171,6 +172,7 @@ Adoption exemptions:
 - `ine-portugal-new-lease-rents`: Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.
 - `neso-tec-register-2026-12-04`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/47dbadc0a0c9952d4cf6093b387238ccd2e7c851/data_sources/neso-tec-register.json. medium-blog/queue-competing-risks switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `parlgov-2024-v1`: Reviewed source registration precedes the source-specific Medium-Blog/electoral-fatigue-analysis adapter (merged panel contract PR #856). Remove this exemption when the implemented consumer registers exact canonical paths, SHA-256 values and the merged registry/consumer commits.
+- `world-bank-wdi-innovation-convergence-2026-12-07`: Verified WDI innovation snapshot (proposal #366, run 47799793355, artifact 16051126469) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values.
 
 ## Legacy quarantine
 
