@@ -1,0 +1,1823 @@
+schema_version: 1
+id: open-meteo-era5-city-cells-2016-2025-2026-12-07
+title: ERA5 hourly reanalysis at single grid cells, served by the Open-Meteo historical weather API (snapshot
+  2026-12-07)
+description: Exact upstream files behind the external reference open-meteo-era5-archive, downloaded on
+  2026-12-07 in GitHub Actions and checked against the consumer contract, so consumers read immutable
+  bytes instead of the live host. 300 files.
+domain:
+- climate
+- weather
+- energy
+source:
+  publisher: 'Open-Meteo (data: Copernicus Climate Change Service, ECMWF ERA5)'
+  url: https://open-meteo.com/en/docs/historical-weather-api
+  retrieved_at: '2026-12-07'
+  snapshot: 300 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json
+license:
+  name: CC BY 4.0 (Open-Meteo data); ERA5 is Copernicus Climate Change Service information and is credited
+    as such
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistribution: allowed
+files:
+- path: raw/om/om_fr_par_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: c3354ad3e0b82aedba52a5e965586a3d9f25686c503797afd65e08e5192bd5a5
+  notes: 'Exact upstream file, 189,527 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=48.75&longitude=2.25&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_lyo_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 4499f70e49c997945d33c6285d336eb6daddfb8082cfc92512408842c1ac77d2
+  notes: 'Exact upstream file, 190,078 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.75&longitude=4.75&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_mrs_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: f4573c6957c34af6bcbb576d0f4cbe88f829d8e35c8b45f67262fd1ffd98500f
+  notes: 'Exact upstream file, 191,079 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=43.5&longitude=5.25&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_lil_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: b00af8212f09f8ec991ac46399110b5c3164d1e5e7a98815b4a5cbc153e6a4f5
+  notes: 'Exact upstream file, 189,576 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=50.75&longitude=3.0&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_mad_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 6d3c205ebede860180878ef050c24b34b6c4c01f15b0c66f3ccf0ef816554218
+  notes: 'Exact upstream file, 190,518 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.5&longitude=-3.75&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_bcn_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: b85578e116e29021868d812bff09961bd12fb30b043a21f8d1c301583ada4cbc
+  notes: 'Exact upstream file, 191,567 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.5&longitude=2.0&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_vlc_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 134eca8d9edf094f1b573cb6b5f29b8e9feb01c5f8532ee6d62a86af7f7d8d83
+  notes: 'Exact upstream file, 192,760 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=39.5&longitude=-0.5&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_svq_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 6aaa2090f05926e5b5d571e686a959d3fc75c0480e2b1cbbb0ef3773bcce5287
+  notes: 'Exact upstream file, 192,465 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=37.5&longitude=-6.0&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_mil_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: c72c81dbae4debc1fa094f1f9757a1f9796e1cce96a8bae230782841ae94556b
+  notes: 'Exact upstream file, 190,581 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.5&longitude=9.25&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_rom_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: f091ba0725c68294d4d245924088d903aa11b6f8cd78c045d32d648ff8cd82c6
+  notes: 'Exact upstream file, 191,871 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=42.0&longitude=12.5&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_nap_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 04fd03b7863f13c88748f7a94ac1bc6f8a52ecaf9684d1c192c433b3ccdbd2c9
+  notes: 'Exact upstream file, 192,355 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.0&longitude=14.25&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_tor_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 4aa684091de78fff4da7db13b5ea85c67b05cae4654720bbcedeef1e41e3c286
+  notes: 'Exact upstream file, 190,457 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.0&longitude=7.75&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_ber_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: c851442f2b59fdc9db727455b4f65c38d63df727d33dd0bb956f3908be371ab3
+  notes: 'Exact upstream file, 189,604 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=52.5&longitude=13.5&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_ham_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 8ecbb55ea0ac63aaf272fe3d44e2c65bb9e3dffc2e3b501f2881c2b7dfde66f4
+  notes: 'Exact upstream file, 189,469 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=53.5&longitude=10.0&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_rhr_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 2cc1098ea52e0561154d4b06fc099c1881540122eb093e3d44ff96165aa4bfa1
+  notes: 'Exact upstream file, 189,366 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=51.25&longitude=7.0&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_by_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 66acd3a0b3ceaf5bd784d6f047f63c2e8a797a2f554e27a9f7521ef18937ba44
+  notes: 'Exact upstream file, 276,335 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=48.5&longitude=11.5&start_date=2016-01-01&end_date=2016-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_dfw_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 7b8e4c1e5b50a36920fa5809e6e5f4b62f018890a9a48228858c708f365486c3
+  notes: 'Exact upstream file, 280,056 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=32.75&longitude=-97.0&start_date=2016-01-01&end_date=2016-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_hou_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 2f1a810713d8ebce2f3c17f35ba67e58f571e252c92ea55cdf756cd4374e6119
+  notes: 'Exact upstream file, 279,981 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=29.75&longitude=-95.25&start_date=2016-01-01&end_date=2016-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_sa_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: cfdadeb7cb9d150f0cf5f51dcefbc9952026031efe7fdcc8a5e5ea941b34cc50
+  notes: 'Exact upstream file, 279,880 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=29.5&longitude=-98.5&start_date=2016-01-01&end_date=2016-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_phl_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 2241b6baf5df561c6c5bce76f38479758c7ca2148942c974aa2357d9c6d926c8
+  notes: 'Exact upstream file, 190,910 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.0&longitude=-75.25&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_dca_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 25f21e07325bd8521b4b4ed65997729a18e059c4840daaf16fea7ef509a54b11
+  notes: 'Exact upstream file, 191,137 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=39.0&longitude=-77.0&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_chi_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: a90e97adf14d3724e0e45d9b721e7b7f16b1c2e4478c64ecf7078fe2abf65e1a
+  notes: 'Exact upstream file, 191,102 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.75&longitude=-87.75&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_pit_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 28706cae64107ef9344e3b2f10ec9d9c928531431036a1847a08c471faf9f979
+  notes: 'Exact upstream file, 191,333 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.5&longitude=-80.0&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_lax_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 988e8252ed21cfcb1a741301100c692349f634d378c25aeb2cf0cf619d867e01
+  notes: 'Exact upstream file, 192,968 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=34.0&longitude=-118.25&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_bay_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 18eb20bb1f9658d2573dc26fb6f4109e6cc671eb2d7c6e3f25c980213efeaf35
+  notes: 'Exact upstream file, 191,722 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=37.75&longitude=-122.0&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_san_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 3629ba924fb031e36455c5465d00c65c6f94d695ff807d504648cf7ada039b94
+  notes: 'Exact upstream file, 193,092 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=32.75&longitude=-117.0&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ny_nyc_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: d1863e579fec1a66e1f7cb98e5028c13465b035a58dffa431ae50f8e9941bf3a
+  notes: 'Exact upstream file, 190,745 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.75&longitude=-74.0&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ny_buf_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 8eddd1287e640353bceb6ccfec78795816de4b806f23b159e154758ae4899306
+  notes: 'Exact upstream file, 190,871 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=43.0&longitude=-78.75&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ne_bos_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: b32829563174bccc578858bb78c0f7a1e6f02bf1572cfd5a8767c3886a8d74bc
+  notes: 'Exact upstream file, 190,398 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=42.25&longitude=-71.0&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ne_hfd_2016.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: bb2997b2c4795b4eb4b85ec1c0503574c92b4f9650a1ea570e28d66d7f6ed223
+  notes: 'Exact upstream file, 190,749 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.75&longitude=-72.75&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_par_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 3662b5dd6231022448f18fbbc3c936fbb38e726c4820191a93e0ed7a1c492807
+  notes: 'Exact upstream file, 189,496 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=48.75&longitude=2.25&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_lyo_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 4b3ad8fe178c5787bcee5b702a8b3b8e5b84e67b1b126f8caeb9615982f50f0e
+  notes: 'Exact upstream file, 189,832 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.75&longitude=4.75&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_mrs_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: ce0a174a0949c2bc0f30a1312173712b977bf9d5165c7b7fd1a1795e34fcbbe7
+  notes: 'Exact upstream file, 190,570 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=43.5&longitude=5.25&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_lil_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 886873a7f0e8046f69a990661cce25f866ec19baf959b38455661894d9c96fd7
+  notes: 'Exact upstream file, 189,560 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=50.75&longitude=3.0&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_mad_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 14fd88773dfbdac454ee3b5e606af0c4f6fe870de618e2a428ca9d9edf3ad309
+  notes: 'Exact upstream file, 190,393 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.5&longitude=-3.75&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_bcn_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: df30ca28580f3448f856716f6519c0956abcc51b4d6e4ef647d8e285cec1f44b
+  notes: 'Exact upstream file, 190,757 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.5&longitude=2.0&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_vlc_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 680eaa4d88b94c11d8fc105a9c006890f5349b211c143272ee36f795e4b2c691
+  notes: 'Exact upstream file, 191,892 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=39.5&longitude=-0.5&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_svq_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 8200f9853fb2e18af4b595139309d935da8fe6c6a40149d12ccb585afd781bf4
+  notes: 'Exact upstream file, 191,802 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=37.5&longitude=-6.0&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_mil_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 68192fed6cbd381d99c991c2d804432937d23670337ca807c774d24167ebc888
+  notes: 'Exact upstream file, 190,337 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.5&longitude=9.25&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_rom_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 10249b6d9b98044e87739e1eaf13099e801db40e2a58c6d32deb849c4d5a98cd
+  notes: 'Exact upstream file, 191,107 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=42.0&longitude=12.5&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_nap_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 136a6a8292209f884d4e36207b397b78b4794f5db4969d8561547367bf759da6
+  notes: 'Exact upstream file, 191,454 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.0&longitude=14.25&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_tor_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 59bc4706eb2cb04136a5cab53124f1727b149159d4c82dedaa219960fc6a4e62
+  notes: 'Exact upstream file, 190,197 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.0&longitude=7.75&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_ber_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 3b343c132da825ca05b94cd5c1088e9dab07adc29114894c6a671a3457e85ab6
+  notes: 'Exact upstream file, 189,324 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=52.5&longitude=13.5&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_ham_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 45a89e5b65219920844adf23638afa93930327b06943704641828c33f142cc6f
+  notes: 'Exact upstream file, 188,973 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=53.5&longitude=10.0&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_rhr_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 4e910a0cda30c34cd341026b7e0d63cffe50f753bba42e0d864c93b4e14013aa
+  notes: 'Exact upstream file, 189,155 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=51.25&longitude=7.0&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_by_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 6f0c84167770a9c462ab15730ca8043dc8da99ccd45c5ec5bd254442f02dd8de
+  notes: 'Exact upstream file, 276,226 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=48.5&longitude=11.5&start_date=2017-01-01&end_date=2017-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_dfw_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 77b1202dd6883f79ee577492b28840ddec90a387eecfbf6edb4691d2c563932c
+  notes: 'Exact upstream file, 279,385 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=32.75&longitude=-97.0&start_date=2017-01-01&end_date=2017-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_hou_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 7bd22cd4cf1000fc75e46656bb46d5b59f6327e10bacc75681634738a3528047
+  notes: 'Exact upstream file, 279,430 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=29.75&longitude=-95.25&start_date=2017-01-01&end_date=2017-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_sa_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 3345a32469c7fa6663be0ccbee5a33f6afcceefa4876d4714643709ca3e436b0
+  notes: 'Exact upstream file, 279,165 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=29.5&longitude=-98.5&start_date=2017-01-01&end_date=2017-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_phl_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 74f3e3069219016529544ed5a9d336f516616cf49cac267703ae05bef16aab13
+  notes: 'Exact upstream file, 190,557 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.0&longitude=-75.25&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_dca_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 6b8c237e0ea2e3076a52589b279bdeaf6c276d14c2942dd8d7cc71ee2b710016
+  notes: 'Exact upstream file, 190,602 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=39.0&longitude=-77.0&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_chi_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: d13bb2f668727f2b79940f4b889dcf495408bfd200ffc57bc77268e4f9e053c2
+  notes: 'Exact upstream file, 190,338 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.75&longitude=-87.75&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_pit_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 47b4e295d354795a863dff4f8b234fd7f0c8cd734358a71b9bfabce276ce5451
+  notes: 'Exact upstream file, 190,793 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.5&longitude=-80.0&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_lax_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: e3788e36c701662a63b7bf013da66c91ae2de7971eb66109cab92e541d61100c
+  notes: 'Exact upstream file, 192,483 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=34.0&longitude=-118.25&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_bay_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: af143bd1db10ce19e44712c0dd0d1ff3d13ec50600897fe44fa5f778336c8f67
+  notes: 'Exact upstream file, 190,980 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=37.75&longitude=-122.0&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_san_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 08a4b56cb0e87490f7cddb9289bc629e7d02224c2368ddab72ac50033d573f78
+  notes: 'Exact upstream file, 192,637 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=32.75&longitude=-117.0&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ny_nyc_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 2703227264963614474ad1048fddabf4c1ad26a219739959e137d80f40b73998
+  notes: 'Exact upstream file, 190,335 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.75&longitude=-74.0&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ny_buf_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 4486d20903c20744e6f15dd78b086b35f7b7141d7305210588eea197a1e9e974
+  notes: 'Exact upstream file, 190,589 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=43.0&longitude=-78.75&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ne_bos_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 7922fe7b2bb3dfd9013d1fd7e1c1bbc1a1e8e05269b24da139e85971717b595c
+  notes: 'Exact upstream file, 190,195 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=42.25&longitude=-71.0&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ne_hfd_2017.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 15030daa61724f5fd3262ac7c25ce4eab56abefa5c4606946b74ee9a5484ed6b
+  notes: 'Exact upstream file, 190,552 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.75&longitude=-72.75&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_par_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 15ded03a1abe3c88439fab949922ae72d4cf6f04bbdc4a5995d0880c309147a0
+  notes: 'Exact upstream file, 189,603 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=48.75&longitude=2.25&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_lyo_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: fc482adf7cd64c01779cf58210de8270bf2a87102cd8cdeed389ee7769e67c5b
+  notes: 'Exact upstream file, 190,053 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.75&longitude=4.75&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_mrs_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: dc0bd7c63e95f72ab79cd10e7184a21b28bbc8918e46bd8385d7a02af6c7eae6
+  notes: 'Exact upstream file, 190,801 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=43.5&longitude=5.25&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_lil_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 68b14cc1a54577cbdd38ac7f737cce8ff090cd40f0c5a0d385b09e988a377f6d
+  notes: 'Exact upstream file, 189,514 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=50.75&longitude=3.0&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_mad_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 6b243fdfaf3146d74654d8e0418734e6aa7f686018c0635d33320ee35ad9f8a6
+  notes: 'Exact upstream file, 189,932 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.5&longitude=-3.75&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_bcn_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 6147de74f0cb62787958fa1fad53a954dcc70bc7abcc1713e66b5715abd45b95
+  notes: 'Exact upstream file, 190,780 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.5&longitude=2.0&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_vlc_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 00d212c0aa2dd9eb9ef7b6d61ec098e5f306cfca8951892a4013ab7257f63a87
+  notes: 'Exact upstream file, 192,039 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=39.5&longitude=-0.5&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_svq_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 3781fd6b90352e38c807ebf7cfa852588188f1af0b71a192c21181444255bf53
+  notes: 'Exact upstream file, 191,663 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=37.5&longitude=-6.0&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_mil_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: d28f12497c2f9f00110587926b2fae31850454609dcb3d4fffff5a95d1889721
+  notes: 'Exact upstream file, 190,092 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.5&longitude=9.25&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_rom_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 4432b6204b1544583a9b16bad96192bae75fa128136ce209dd1e931135ebd1da
+  notes: 'Exact upstream file, 191,270 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=42.0&longitude=12.5&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_nap_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 64f49926b9e990bda5c45fd334772b339a4749dc5553d27f3998bc204bd039dd
+  notes: 'Exact upstream file, 191,745 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.0&longitude=14.25&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_tor_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: c237d6378a79e891bc08549d041d3d4d7ff1806adcf9db1e35f872e1455ebf93
+  notes: 'Exact upstream file, 189,957 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.0&longitude=7.75&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_ber_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 8b2d815491d8db863160cc7474044ced761e3afac4e434a5c48a65500754d1e3
+  notes: 'Exact upstream file, 189,675 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=52.5&longitude=13.5&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_ham_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 31a4bff28be72221bc92dea6680d31237991bc9b123f024c1dcea887d0756347
+  notes: 'Exact upstream file, 189,426 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=53.5&longitude=10.0&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_rhr_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 98e2ee55c17970435c25a4fc14278fb20ce1c36908d33dc8dde3e057d55400a1
+  notes: 'Exact upstream file, 189,480 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=51.25&longitude=7.0&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_by_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 075abc443cbc0f6fb48c8907eb8588a8575922d5042588576684e70e229044e3
+  notes: 'Exact upstream file, 276,591 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=48.5&longitude=11.5&start_date=2018-01-01&end_date=2018-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_dfw_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 218ff820709de2e5539cc0fb9e9624ad8ea3f974ab779ea0ae4d53b6e7ee9334
+  notes: 'Exact upstream file, 279,021 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=32.75&longitude=-97.0&start_date=2018-01-01&end_date=2018-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_hou_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 32136ea38e30c6dc54ce654df49fef220aa4d6197e0d8677a213104ddc558812
+  notes: 'Exact upstream file, 278,884 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=29.75&longitude=-95.25&start_date=2018-01-01&end_date=2018-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_sa_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 4fd1cb5b29471ab554f7fc4ef30ae2c43430fd1da66051320f5f6b6d314801d0
+  notes: 'Exact upstream file, 278,752 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=29.5&longitude=-98.5&start_date=2018-01-01&end_date=2018-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_phl_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: d73ff93f85d282691611a16d61c0314760d761ee42336a21b53a0e8044f46dd4
+  notes: 'Exact upstream file, 190,116 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.0&longitude=-75.25&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_dca_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: a5051edca0bf9a98caecd9b238d8f051fdaf20991234bad7a6a5b21869b576ef
+  notes: 'Exact upstream file, 190,327 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=39.0&longitude=-77.0&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_chi_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 3f9b70c04cb14d3edae8c109e3d78db9b0eba99daa22ce67255e199fdade9d78
+  notes: 'Exact upstream file, 190,336 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.75&longitude=-87.75&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_pit_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 1805ed5d8b88f763a706a91e5eb9aad30f3ea2d1aa92febcbe0b84757cc4a035
+  notes: 'Exact upstream file, 190,618 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.5&longitude=-80.0&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_lax_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: f9cae7af0af2d3cf2e931d889c9fd71bd199c8d04dfddbf5307f7846b09717a0
+  notes: 'Exact upstream file, 192,484 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=34.0&longitude=-118.25&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_bay_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 6f7c5fb07ab44865a4a732473f5b130869efeae2470b89b1e2b281f455e752aa
+  notes: 'Exact upstream file, 190,832 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=37.75&longitude=-122.0&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_san_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 90505ce8805bbc3eecb89e34c8146b4407c5ee76d7172f42da1e183b09082d6a
+  notes: 'Exact upstream file, 192,614 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=32.75&longitude=-117.0&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ny_nyc_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 81b4bbfb8c28ce287c40f7b2ad91537ec65b4c4ee37207371828a5ad360b2c1d
+  notes: 'Exact upstream file, 189,911 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.75&longitude=-74.0&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ny_buf_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: b4aa646cdd356b11aaff3962107f47748302e52cad274ac54835de1fbc29f19a
+  notes: 'Exact upstream file, 190,452 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=43.0&longitude=-78.75&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ne_bos_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: e0003708e743cb62e43bbcc282e4d378172271decdd256d1d4e6a68538100173
+  notes: 'Exact upstream file, 189,931 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=42.25&longitude=-71.0&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ne_hfd_2018.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 188db1a17b33f7429b713ec3da8e9c734541ac3a788a76dce86d2e1842a65c6f
+  notes: 'Exact upstream file, 190,165 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.75&longitude=-72.75&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_par_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: e0741934734be1aedfd8e88ec2644296e00df3f50ce2fc1423ee99b3af4072f5
+  notes: 'Exact upstream file, 189,379 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=48.75&longitude=2.25&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_lyo_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 73d5d2cff9598ac5bff86f9177f2fbe795e9370c69c8a6067e728f4f69663110
+  notes: 'Exact upstream file, 189,973 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.75&longitude=4.75&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_mrs_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: d3a6509d6fa28b2d1235beb821772b84c6a882caf5efde61337e4337b7318638
+  notes: 'Exact upstream file, 190,616 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=43.5&longitude=5.25&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_lil_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: fb29bb2d28faf877d4d2c5b8b94df73063c34be83b18b8150ad02fb6d0c557a8
+  notes: 'Exact upstream file, 189,247 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=50.75&longitude=3.0&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_mad_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 9723071d3f8db19cf2c99b88c37fbc6ae3e7cc38b1a47627b7ad5063450f96e3
+  notes: 'Exact upstream file, 190,379 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.5&longitude=-3.75&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_bcn_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 71f97028fc61aabd485b1c6273910123f53d4ceb2ec7bebab3f875a1e140d1bc
+  notes: 'Exact upstream file, 190,754 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.5&longitude=2.0&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_vlc_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 7afed20651b6798f63abd6e84601fbf740700e6e32168c6a988195a1881432a5
+  notes: 'Exact upstream file, 191,975 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=39.5&longitude=-0.5&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_svq_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 8bdc3659b2d9ae8f21b558887d4d30e6a8f1b3e2138568054631fcfed220c614
+  notes: 'Exact upstream file, 191,928 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=37.5&longitude=-6.0&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_mil_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 74f72755e432a7aad17ade2f1f744c58a5a798d90172c4cf1727c543319bd826
+  notes: 'Exact upstream file, 190,432 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.5&longitude=9.25&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_rom_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: a7a82cf5e4169bdc04f0be9ac4228060ebe2fd3c04e677e2252f4dd032dc9b62
+  notes: 'Exact upstream file, 191,203 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=42.0&longitude=12.5&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_nap_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 25ea1e03e3fbc60f2b9a705521f8305404c777e8b7867dd7ce116debab64f7cb
+  notes: 'Exact upstream file, 191,563 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.0&longitude=14.25&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_tor_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: b8d8b5e49703eb5921a3b47a3d7561f1e4daac81d0f3974efdaa7fd2ce6718ec
+  notes: 'Exact upstream file, 190,061 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.0&longitude=7.75&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_ber_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 94d66d4eba702b0b9b46a7aa9f449857aadd6ab2be689b92bd22cfc76278dbbe
+  notes: 'Exact upstream file, 189,027 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=52.5&longitude=13.5&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_ham_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 87fb90ac1eeec57b1d0dad1e05f89931ef66482d1255374201983ea0e64c47d4
+  notes: 'Exact upstream file, 188,875 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=53.5&longitude=10.0&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_rhr_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 12df5edb4939b7000e5caf090733ae6c43dd4b3e6f8e10eedf7bb12328253934
+  notes: 'Exact upstream file, 188,960 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=51.25&longitude=7.0&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_by_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 413a5404e8dfc24c9d41e8d0d84659ef9dfeedbe097ec48c5297769fbcb98eae
+  notes: 'Exact upstream file, 276,137 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=48.5&longitude=11.5&start_date=2019-01-01&end_date=2019-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_dfw_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: ac355b7afb93fd5b1dbec59b9e1af3bad16a0bf6572053b535412e575f438919
+  notes: 'Exact upstream file, 278,717 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=32.75&longitude=-97.0&start_date=2019-01-01&end_date=2019-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_hou_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: c7ac8ed0fe0ecc6cec90ff3224a9be618a4f40697a645af21ee8474b759f362e
+  notes: 'Exact upstream file, 278,926 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=29.75&longitude=-95.25&start_date=2019-01-01&end_date=2019-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_sa_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: bcb30ad4f59aecae6169236f9fe85e76bf0a8d90962ae80ed3a9bf29f5419c10
+  notes: 'Exact upstream file, 278,757 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=29.5&longitude=-98.5&start_date=2019-01-01&end_date=2019-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_phl_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: aa41aa50f9ed10913b7ddd68db40fc1ff92b8dac109b11c06a9829fef87387cb
+  notes: 'Exact upstream file, 190,368 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.0&longitude=-75.25&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_dca_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 11942b0c0e1f9b330b65f298fdf2f41847216286fc4638a2ed51244753c44612
+  notes: 'Exact upstream file, 190,422 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=39.0&longitude=-77.0&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_chi_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 92840f6a6178f85091fb9d4ef715a35cd9474e3858430476bd809b991d9cef34
+  notes: 'Exact upstream file, 190,455 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.75&longitude=-87.75&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_pit_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: be9d1d0542c5853862ecb5f8aa9a35bfb536077bdb40e37bc46ba5854fddc4e8
+  notes: 'Exact upstream file, 190,682 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.5&longitude=-80.0&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_lax_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 5662dc4a58afcc8750b46f508a7caaf5f31ea92e0e44e0b073fff7f5b46eb598
+  notes: 'Exact upstream file, 192,280 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=34.0&longitude=-118.25&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_bay_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: affb767318214750c63c498e0e158a2ee5e9120424e04f55a888624a75590647
+  notes: 'Exact upstream file, 190,846 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=37.75&longitude=-122.0&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_san_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 9f449023eb37c2fbd7406e564941b4372666e8bf40236a927f319de74517c050
+  notes: 'Exact upstream file, 192,451 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=32.75&longitude=-117.0&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ny_nyc_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: a66fc302c9db540786ee97691784187d757f9bd03938ef1f8192ebffd3b61ea4
+  notes: 'Exact upstream file, 190,240 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.75&longitude=-74.0&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ny_buf_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: ae85e739fdc15c34d1efe7f082609b31c31d727dba35c6d77a54a0624b4b86ec
+  notes: 'Exact upstream file, 190,631 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=43.0&longitude=-78.75&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ne_bos_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 54988bf8152440f39248c87a4e4d519f2e1368ea301cc66a071873127135e42e
+  notes: 'Exact upstream file, 190,170 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=42.25&longitude=-71.0&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ne_hfd_2019.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 3b420df9a8dd5af184d823c0add4eb3c635bbd2d88d571a6e64add4fdc678dee
+  notes: 'Exact upstream file, 190,528 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.75&longitude=-72.75&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_par_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 6c05360def0686712a2a1d2d6fa70d0268ba7e7cc80c12d3bb889efebfdb83f9
+  notes: 'Exact upstream file, 190,064 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=48.75&longitude=2.25&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_lyo_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: b74446d464103043a61e74bed2db556804d961337aa41c89b77e5148bae019f3
+  notes: 'Exact upstream file, 190,601 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.75&longitude=4.75&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_mrs_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 761a465957f091de871a25d347bfc12023a0592f0ee66c8c26ddf5ae8ad2a060
+  notes: 'Exact upstream file, 191,326 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=43.5&longitude=5.25&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_lil_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 8a6332674c3dfd1fee67b27b543b0b981054197e628237ddf0f7598f20d25da9
+  notes: 'Exact upstream file, 189,997 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=50.75&longitude=3.0&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_mad_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 63d614a35a6e8c3854dfc15fe5fcc9ad1a60ed3ca5a6eedb8cfed3e1c65104bc
+  notes: 'Exact upstream file, 190,728 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.5&longitude=-3.75&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_bcn_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: cf41944cd8c1418a64d9de2f1e474bcf1ad8758850faed29d1f4c9b2890b9738
+  notes: 'Exact upstream file, 191,500 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.5&longitude=2.0&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_vlc_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: d059e47c715fd06c6c816c6bae1a5facf2072c3d90908d9c5eff587462d39d70
+  notes: 'Exact upstream file, 192,572 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=39.5&longitude=-0.5&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_svq_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: c69a8bf862db6f5f36a4266f9300584dd49f0a3cd3278d557fcb70edd3aeabf5
+  notes: 'Exact upstream file, 192,667 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=37.5&longitude=-6.0&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_mil_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 8006b780ee733da0c210a794b6217cf767a1455fd443b4e700e9fa3f97028f1d
+  notes: 'Exact upstream file, 190,600 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.5&longitude=9.25&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_rom_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 95eaedb664b959666a8f83cf2c09d858b3f3285508dc1caebb54704132178c94
+  notes: 'Exact upstream file, 191,721 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=42.0&longitude=12.5&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_nap_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 05f618e543f3bf6f95a0d252c868852c8a4c8c6ce96cb90fd4d18e3712ec8009
+  notes: 'Exact upstream file, 192,195 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.0&longitude=14.25&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_tor_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: c93ffb318cbfe575f12c83c159a1b5224e7098c81df31706df13897823fdde1e
+  notes: 'Exact upstream file, 190,472 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.0&longitude=7.75&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_ber_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 1936105d09b49951827aa359fba9536c52d3cf384fcdb19e85bb49cf8e3bb629
+  notes: 'Exact upstream file, 189,410 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=52.5&longitude=13.5&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_ham_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: f26ea9ae981a750eb28d79702c64654b8d0df3aabf06aa4d485ada1255ee00ed
+  notes: 'Exact upstream file, 189,267 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=53.5&longitude=10.0&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_rhr_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 1c8afc42273fc0386f78f7dcb266a921dc38f1ab8a3eb606097f92b57c7f0093
+  notes: 'Exact upstream file, 189,668 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=51.25&longitude=7.0&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_by_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: c19f41f1672b6991b28b3fab4b44be527b3c677fafbacf7f5a7bc8ba7716d49a
+  notes: 'Exact upstream file, 276,768 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=48.5&longitude=11.5&start_date=2020-01-01&end_date=2020-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_dfw_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 647a0ac285275684c9efcd86cddfe4b226f25356df6c8462746458fe508d6b7c
+  notes: 'Exact upstream file, 279,705 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=32.75&longitude=-97.0&start_date=2020-01-01&end_date=2020-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_hou_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: f140f805b8e94b66fb7255958a088bbac667bc7de9abb8abe78e37abd0e9ea51
+  notes: 'Exact upstream file, 279,892 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=29.75&longitude=-95.25&start_date=2020-01-01&end_date=2020-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_sa_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 43a66976252823c14d6061d1fe15eaaa060ffc290f30960fd25e1381d350e3c7
+  notes: 'Exact upstream file, 279,792 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=29.5&longitude=-98.5&start_date=2020-01-01&end_date=2020-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_phl_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: fb877b475c3bc61facb1cdefd1428b61e4032c6a0ae81c796ffabe995f042ca5
+  notes: 'Exact upstream file, 190,598 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.0&longitude=-75.25&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_dca_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 784d6e77e3a3430efeba68457950d1aa0bdc597de2664fe8f63afeb6b0e45b4b
+  notes: 'Exact upstream file, 190,859 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=39.0&longitude=-77.0&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_chi_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 77b6a123250b6900b0214d771989513b7643bec87b37c2f6ba4a2e06dfcff345
+  notes: 'Exact upstream file, 190,221 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.75&longitude=-87.75&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_pit_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 5a215c3cce809726f4a1e7f5023ee46e87b1d1e2351642ac7dc8110dd0c059a2
+  notes: 'Exact upstream file, 190,344 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.5&longitude=-80.0&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_lax_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 27e776382da6f8a1e4c70904eada859463404c88986d50758d8e79d8bc9098e9
+  notes: 'Exact upstream file, 192,854 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=34.0&longitude=-118.25&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_bay_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: f3a16586f26a0d215d90704146530f2a3ff62888c64e2d1fa8b2724d92bbad5e
+  notes: 'Exact upstream file, 191,287 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=37.75&longitude=-122.0&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_san_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: bcc7bf8fd7cf000165928a96052cf6acd4114e64ee445aa1922c33876b50f819
+  notes: 'Exact upstream file, 193,033 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=32.75&longitude=-117.0&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ny_nyc_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 4e2d160dd126b2e659c5c04bf56b090effe97227faf1069beebcfed57eef73cc
+  notes: 'Exact upstream file, 190,302 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.75&longitude=-74.0&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ny_buf_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 3505cd9ede81a9b0b654971e6d303a7a1f8bbe9f4e34bd5cf49c5c93f1640bca
+  notes: 'Exact upstream file, 190,103 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=43.0&longitude=-78.75&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ne_bos_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 41a17eb35fed40f723124915a6a301dcc04985254a8d6098b6ad0c484db2002b
+  notes: 'Exact upstream file, 190,069 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=42.25&longitude=-71.0&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ne_hfd_2020.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: f1a6219683aff299ca6a1ec12580006b1078f7dc055d6291457a19fa8303d4b1
+  notes: 'Exact upstream file, 190,293 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.75&longitude=-72.75&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_par_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 33d8c9b1368e4934964cee18fc84827f6ff8f720f9dbb5807b965b236d184d5d
+  notes: 'Exact upstream file, 189,100 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=48.75&longitude=2.25&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_lyo_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 74e20e3d9b3cdbf0c092c287d8f825c9329d51cebe76c8987d07b469eccd0c4b
+  notes: 'Exact upstream file, 189,596 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.75&longitude=4.75&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_mrs_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: f2bd091518d659892ae86cebe13f913a47ac2dabc6e2072c1b1cc34631e16c0a
+  notes: 'Exact upstream file, 190,429 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=43.5&longitude=5.25&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_lil_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 5b984a73fab353a459fe2f00d16016a6dbc8fbb533a1ae2d000b1663e51f9bd8
+  notes: 'Exact upstream file, 189,138 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=50.75&longitude=3.0&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_mad_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: be5ea358e401e8723787a3c5794eca5eb3858f1bb3cf3cd1b6c423a3120a7bb0
+  notes: 'Exact upstream file, 190,194 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.5&longitude=-3.75&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_bcn_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 88cae9af3fe3417249062d7b76ff412d29bd7ab9396d1e8821305de3a31c9e3c
+  notes: 'Exact upstream file, 190,818 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.5&longitude=2.0&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_vlc_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: c8b6bdb009a4a6e64919d17420dc49788e409eb140ea3edb8bf90473bef24c74
+  notes: 'Exact upstream file, 192,024 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=39.5&longitude=-0.5&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_svq_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: c49123c05fc4b8736ef6198d3da9e41debfe4203a7576663321e429880171bee
+  notes: 'Exact upstream file, 191,921 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=37.5&longitude=-6.0&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_mil_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 98c75af1171e83505c51bd0497b17db24be1b2a7fd73256c049fec35d000cb25
+  notes: 'Exact upstream file, 189,864 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.5&longitude=9.25&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_rom_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 6289a03e7218d275e6d6927fd21140f25ad52b8cb0a833509becdaf08badec2d
+  notes: 'Exact upstream file, 191,083 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=42.0&longitude=12.5&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_nap_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: a392dd9a02ff25d654ef170ce0e2c7d004ef80f88dedbb333d9c3a91cfb06091
+  notes: 'Exact upstream file, 191,459 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.0&longitude=14.25&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_tor_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 53def64735b418286b7b14174ed6437b8b6a1be32fe897a955dbed9963afdcac
+  notes: 'Exact upstream file, 189,910 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.0&longitude=7.75&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_ber_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 31dfd1635162749287fe0582d249cab5058945181fb168ce7774f51e3f94dc00
+  notes: 'Exact upstream file, 189,279 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=52.5&longitude=13.5&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_ham_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: f2f7becc88b1b5a22b2de78ed6e0d61167a0f9bc166860ea20f3134d14f0f46c
+  notes: 'Exact upstream file, 189,059 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=53.5&longitude=10.0&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_rhr_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: e96d76a1870a44b4c4ab44e73230149fd118ce665ed3a30c4779839e890c6cf9
+  notes: 'Exact upstream file, 188,867 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=51.25&longitude=7.0&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_by_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 1f2842af82120ea0eeafd4430d2c8090ccab3809bbaf1f71ee2fb912f776d8a8
+  notes: 'Exact upstream file, 275,776 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=48.5&longitude=11.5&start_date=2021-01-01&end_date=2021-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_dfw_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 58c284cb46cf034d2de6c76787857d79705080461ed2ef8384cca2410dd71c37
+  notes: 'Exact upstream file, 279,464 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=32.75&longitude=-97.0&start_date=2021-01-01&end_date=2021-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_hou_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 4c98e85f7afe9788a6adb39f893acbff665efc5b58c622f81c1118e8705eb696
+  notes: 'Exact upstream file, 279,103 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=29.75&longitude=-95.25&start_date=2021-01-01&end_date=2021-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_sa_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 08d49e294fc8fda4d786fdd467cf57020f0e716a44e9cbcbd680e6c373d861bc
+  notes: 'Exact upstream file, 279,189 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=29.5&longitude=-98.5&start_date=2021-01-01&end_date=2021-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_phl_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 4f7f178df17aff9f4b6c90d9e9c07a1add84d1ae53f71d6a39b99c06a3813200
+  notes: 'Exact upstream file, 190,262 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.0&longitude=-75.25&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_dca_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: a63f72208959998346083b5ecde62129b0eeec4c8e96eea10ddc594a583c032b
+  notes: 'Exact upstream file, 190,329 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=39.0&longitude=-77.0&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_chi_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: bb9928b73023134988eed26009b301d12bd87cc72df1cd29de81e24ffe16e185
+  notes: 'Exact upstream file, 190,425 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.75&longitude=-87.75&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_pit_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: fc8d999de046ce100a54869cd26294dc6f7cb17d9fa8ee90a6ca1b78015a200a
+  notes: 'Exact upstream file, 190,475 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.5&longitude=-80.0&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_lax_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 9891493c98805cdcec26a2c0db7a0e3967ceeb58f8b9251fc53161ecf4e2910d
+  notes: 'Exact upstream file, 192,303 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=34.0&longitude=-118.25&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_bay_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 69ed504403c826c9b3ff049e0382af5fff444c5f5dae3522dda587744ec31399
+  notes: 'Exact upstream file, 190,538 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=37.75&longitude=-122.0&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_san_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: a001185d29ba395af8fb2a356c0d9a4ebc5b6ed70dbf05052f71fdc6a4545ebe
+  notes: 'Exact upstream file, 192,415 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=32.75&longitude=-117.0&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ny_nyc_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: ea080ba6221396a2baa6d64b4f528d86ad419cc9d680671bf5039fe93e4fe475
+  notes: 'Exact upstream file, 190,198 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.75&longitude=-74.0&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ny_buf_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: a839efe4e6819f5af8884f53ed7846585ef832095b8323d549e9b4405c916aef
+  notes: 'Exact upstream file, 190,321 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=43.0&longitude=-78.75&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ne_bos_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: c1422590466e729b72b6f8a25cb5e7bbb89d8bb4c1adb7e909427f4a404030ae
+  notes: 'Exact upstream file, 190,076 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=42.25&longitude=-71.0&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ne_hfd_2021.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 0f0000bdf6da2c445bf20bdce258af4ba27c8048fd4d7a46891e826aa867cd09
+  notes: 'Exact upstream file, 190,437 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.75&longitude=-72.75&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_par_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 0af25988c60972415e07f48966cc8e8ba9d3c364256d017d081bb85548be5f58
+  notes: 'Exact upstream file, 189,798 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=48.75&longitude=2.25&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_lyo_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 3bfe9393ca135b53df2ab387975a07be93cb2cef4a96940d9f4daa116aa92c6c
+  notes: 'Exact upstream file, 190,387 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.75&longitude=4.75&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_mrs_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 6cdb49d4c39bef28c024f916d61094f0e5c7b6fe67db77aed469b848345033ce
+  notes: 'Exact upstream file, 190,914 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=43.5&longitude=5.25&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_lil_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 6fe75accc5d322b30900b08fda5ab19177800a561e039be9b09688d8a733ba3b
+  notes: 'Exact upstream file, 189,759 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=50.75&longitude=3.0&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_mad_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 5a821096644b7ba256a19b770c1fb16560eb600716a6c956cda3a0f5c512a672
+  notes: 'Exact upstream file, 190,473 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.5&longitude=-3.75&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_bcn_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 1de129383e0aa4747daf40e0ac9250ef784eb7c3e290cc21b03e6a8b8ef689f9
+  notes: 'Exact upstream file, 191,181 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.5&longitude=2.0&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_vlc_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 295644a155029d25200e523e54654f6a96af9305d9fe19542e2b693a69f89b11
+  notes: 'Exact upstream file, 192,096 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=39.5&longitude=-0.5&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_svq_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 544b9bd4b028c49633ad254a9105053110915250f85dca3f921f5ff7551e9ab6
+  notes: 'Exact upstream file, 192,114 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=37.5&longitude=-6.0&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_mil_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 9d78a15904fade66cd2f56057582eef0291476123921b65296c8acbefc95ecc9
+  notes: 'Exact upstream file, 190,224 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.5&longitude=9.25&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_rom_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 322267bb5ef169058818d2464f79d41e1c5a18dcd1386d6719d1d22a5480ee0c
+  notes: 'Exact upstream file, 191,254 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=42.0&longitude=12.5&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_nap_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 751cdab02f94bad246005d668f403d98eadb4d47c6281b84604caf1d5b3f8c90
+  notes: 'Exact upstream file, 191,635 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.0&longitude=14.25&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_tor_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 25180ef4b8fbe053d1a3e604200fa0a64d14829cf706a7c5c480e799465a0a35
+  notes: 'Exact upstream file, 190,137 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.0&longitude=7.75&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_ber_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 21f9287928ee92cad681f603be7137101f5986fb4ec10b442b4f1a60793f298b
+  notes: 'Exact upstream file, 189,370 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=52.5&longitude=13.5&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_ham_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 057eb8dca306d5c30af9a5635431b70b0bc6b0fbdd05119a723b48db956511b2
+  notes: 'Exact upstream file, 189,158 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=53.5&longitude=10.0&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_rhr_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 8783aa9be660fc34ffa3b571345c07bc80c1604e5e0b542108ed1aff24de332a
+  notes: 'Exact upstream file, 189,318 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=51.25&longitude=7.0&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_by_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 52e0e6adb3d97c2d606c039036efdf466c4f85df84b0bc1fdd8df8333e245f81
+  notes: 'Exact upstream file, 276,446 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=48.5&longitude=11.5&start_date=2022-01-01&end_date=2022-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_dfw_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: d8675e4d722a03c184a864a392c700af93b7bc18097b03f8144017c9ff1656ff
+  notes: 'Exact upstream file, 279,602 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=32.75&longitude=-97.0&start_date=2022-01-01&end_date=2022-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_hou_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: f6b0611d87bfac604b00f69ef0f8cbe3725a579e8eecb31a3418d50776cd4b2a
+  notes: 'Exact upstream file, 278,933 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=29.75&longitude=-95.25&start_date=2022-01-01&end_date=2022-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_sa_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: a113904bf46c71d39a21c43211eba795b0ae49e7dadda62b493f1eeb83d03dc4
+  notes: 'Exact upstream file, 278,873 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=29.5&longitude=-98.5&start_date=2022-01-01&end_date=2022-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_phl_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 706d3d2179da139e01ac72027a3606aa6ab6b20d18ff629ea5b43307b74e3a7a
+  notes: 'Exact upstream file, 190,668 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.0&longitude=-75.25&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_dca_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 1dbafc4bcf03ad7f63324319640d373df50fd6434ad26dc05b64b7cb59567779
+  notes: 'Exact upstream file, 190,676 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=39.0&longitude=-77.0&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_chi_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: af521fc6f6a2a45fb83018e3ae74b142e6b3baff8777ca3f938bd0d769bd8a54
+  notes: 'Exact upstream file, 190,785 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.75&longitude=-87.75&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_pit_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 349fd22fb3b5c24922cf0748315b1d3fd071e708d884ee8bf1810144c15a0e2f
+  notes: 'Exact upstream file, 190,846 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.5&longitude=-80.0&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_lax_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: ce3327dcab4d03a6da058d2a3eaa4e5418de616b86b3bb54a75cfda11f81b68b
+  notes: 'Exact upstream file, 192,212 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=34.0&longitude=-118.25&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_bay_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: f778d0c7c6f6414b0a1e44727af279c1d20eececf0bbde70c88268abd989d972
+  notes: 'Exact upstream file, 190,499 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=37.75&longitude=-122.0&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_san_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 832b9f9e7d92a44df35f433eb4f8e47c25c3fbfd8b62e8515ae3f2a942b954c9
+  notes: 'Exact upstream file, 192,294 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=32.75&longitude=-117.0&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ny_nyc_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: ce3cb8cfb3b49c49555612803724c798075c4dd6fc5be727b86e2724914713fe
+  notes: 'Exact upstream file, 190,550 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.75&longitude=-74.0&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ny_buf_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 30d28e7a84738294d962c362e66d1e889ac237ec869cfc203e2e9b4e6c8f9877
+  notes: 'Exact upstream file, 190,694 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=43.0&longitude=-78.75&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ne_bos_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: d2cc849c353768b9777afd027009d9b755276240fa9e125003ef74f09719e5b5
+  notes: 'Exact upstream file, 190,444 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=42.25&longitude=-71.0&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ne_hfd_2022.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: d30bb6945151ea39d3f709d480d8296a11fbcf549f4331e15934c21ebc4146bd
+  notes: 'Exact upstream file, 190,747 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.75&longitude=-72.75&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_par_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: f2a222fd37515cc764bcf40fa851b90f938de548f23b98d46d1be3dd21705ca1
+  notes: 'Exact upstream file, 189,706 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=48.75&longitude=2.25&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_lyo_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 1eda85d48407756c216004f83fa659db8e9414a4b1a635cdd9c52d342f5aa227
+  notes: 'Exact upstream file, 190,178 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.75&longitude=4.75&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_mrs_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 8a11eaf176664a3373cca28fc8295f6801622c0ef0862820c0064762425b5247
+  notes: 'Exact upstream file, 190,811 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=43.5&longitude=5.25&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_lil_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 420a18cabcaeac2f9213ab1f1a86060cb0d8d420449ab519c1d09794c4793018
+  notes: 'Exact upstream file, 189,710 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=50.75&longitude=3.0&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_mad_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: acfecc78a8bff82b962292cab5d1d7462b13a4cca27ca597418643834fa636c1
+  notes: 'Exact upstream file, 190,540 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.5&longitude=-3.75&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_bcn_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: bfb4ac718745f8a738cb968684579167c70d8bab5870895d9ca4662bf0c4eec9
+  notes: 'Exact upstream file, 191,092 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.5&longitude=2.0&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_vlc_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: a0645dc1babfc36b495ada5b788f871ae3d0869df40759c1ceaaf6649154e5bf
+  notes: 'Exact upstream file, 191,778 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=39.5&longitude=-0.5&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_svq_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 81242c8224583847b816ea95beaf3b3c1666b7faa2a07c9b089ab94ecbc1764d
+  notes: 'Exact upstream file, 191,863 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=37.5&longitude=-6.0&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_mil_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: c7bc0b4f420751c5fc4ad5f37b2965ad0884da8d800ab19332b37e377f801976
+  notes: 'Exact upstream file, 190,346 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.5&longitude=9.25&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_rom_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: f01912600e7f156e64d985614cb69cbdcf2ebe5c924c0df57ac506299cccd780
+  notes: 'Exact upstream file, 191,455 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=42.0&longitude=12.5&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_nap_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 326b9112d709f223dfa1658b381666029f3e97531af00d7bf59d3d1ed394fe7a
+  notes: 'Exact upstream file, 191,780 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.0&longitude=14.25&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_tor_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: bc5b2530c9ead26eeeca5dbc708d5fd98a29180d5eee19b5a45a8f3eb691a93c
+  notes: 'Exact upstream file, 190,303 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.0&longitude=7.75&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_ber_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 9d7c07905d48aafa7a627e4b484a0140623ad5e3ab659404ad3275f66dbbd861
+  notes: 'Exact upstream file, 189,341 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=52.5&longitude=13.5&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_ham_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: c7a1c9eced0c383c520f6a479cc9abc1e5af76b2c160a57f3683b9b51f2b2e3d
+  notes: 'Exact upstream file, 189,098 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=53.5&longitude=10.0&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_rhr_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 9c1a372d91f1ffa9d614d664082e32e84cdfaaeef7bf399b61c29103fdea1a68
+  notes: 'Exact upstream file, 189,318 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=51.25&longitude=7.0&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_by_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: d0d44de73c7d3b4f6cee45cf13015e3cbc6299ab0229d02335e6501bd7c1d2f8
+  notes: 'Exact upstream file, 276,513 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=48.5&longitude=11.5&start_date=2023-01-01&end_date=2023-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_dfw_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: d764904c3638efa31d2b7d8db0242014c58dd2427a7aaa898247ed715092a3f3
+  notes: 'Exact upstream file, 279,208 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=32.75&longitude=-97.0&start_date=2023-01-01&end_date=2023-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_hou_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 437bef30aa81fff69fb97a38099a09e5921e38bb0aec03d4229062991166e0fd
+  notes: 'Exact upstream file, 279,179 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=29.75&longitude=-95.25&start_date=2023-01-01&end_date=2023-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_sa_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: d258cf7e2c7b61bf3f03b13bc2ad5bae6c3a02af1a1e523ebaba3476e14f5bc1
+  notes: 'Exact upstream file, 279,100 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=29.5&longitude=-98.5&start_date=2023-01-01&end_date=2023-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_phl_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 9953d966aabffeac36a3d8da363e45a65167c4e989613cb8d2da8e23e6e1ad51
+  notes: 'Exact upstream file, 190,066 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.0&longitude=-75.25&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_dca_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 6fffe0bb4cbbf931e9e07ddedf8904a90a6a07981e23a7323b3e5643d60a2b42
+  notes: 'Exact upstream file, 190,300 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=39.0&longitude=-77.0&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_chi_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 612eb15ae8d7643a7ce74557fadd39b80d497489a2a11ae87b08bbb48a6e8aee
+  notes: 'Exact upstream file, 189,770 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.75&longitude=-87.75&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_pit_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 26c481f348110ca6d9ee0ee797991e0cd286bb7be1000fc4ea533d323f163126
+  notes: 'Exact upstream file, 189,953 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.5&longitude=-80.0&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_lax_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 33234b02c01bdffc09b6c86eab2ebca0764bb45dd7943922ce8162c57069b7c2
+  notes: 'Exact upstream file, 192,167 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=34.0&longitude=-118.25&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_bay_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: c13227c8bcca4c1f7fb0090b91dcbc1ff293c21f163903ce19ce2aafed17fbbf
+  notes: 'Exact upstream file, 190,557 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=37.75&longitude=-122.0&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_san_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: ffadcc8790bee68fc50fefaefdc43c3353bcc235b55121535505e7959f8d0305
+  notes: 'Exact upstream file, 192,231 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=32.75&longitude=-117.0&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ny_nyc_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 2757382240f4734e4f395029523a633598405d252ca446d940ab14637a3e0e13
+  notes: 'Exact upstream file, 189,753 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.75&longitude=-74.0&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ny_buf_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: b2cbb9c3062c2298a8ac333bb0d43468aabd21dae6ca33f8eb6afaab21520355
+  notes: 'Exact upstream file, 189,609 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=43.0&longitude=-78.75&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ne_bos_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 899c1a92a78d7db2e989b9dc516c0f7e08a6be3e7e61686ed4f9411b832c34ee
+  notes: 'Exact upstream file, 189,539 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=42.25&longitude=-71.0&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ne_hfd_2023.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: a9a1feadc2acb71b19bda3df1e34cb46d4ac70f9adf12ade18550067be6bab20
+  notes: 'Exact upstream file, 189,707 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.75&longitude=-72.75&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_par_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 0be169a6ebf88f3f810ff1b1caf683bf522f9b7b534089f4c2f44bab916310a3
+  notes: 'Exact upstream file, 190,206 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=48.75&longitude=2.25&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_lyo_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 1810d0df7b302f51996cf27e355efb7daf872c28f8de8e38c718c142942b5a35
+  notes: 'Exact upstream file, 190,653 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.75&longitude=4.75&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_mrs_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: adca07fb8737f0693113cee8e20c48486ccdde622293a99d7b644ed9ac170fb8
+  notes: 'Exact upstream file, 191,327 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=43.5&longitude=5.25&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_lil_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 825933918abf0c3a99653944fd4f785b0bbc2e1ec5f3f69b1988822ddb840019
+  notes: 'Exact upstream file, 190,214 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=50.75&longitude=3.0&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_mad_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 99e14fd3607a22e0c139742ce88a519b6971d494e558a34aeb681e26627aed94
+  notes: 'Exact upstream file, 190,887 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.5&longitude=-3.75&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_bcn_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 60a5cb319ee5e2f8631c0852608d7f8bc8ceff6c71afdca038d27495d9fc0633
+  notes: 'Exact upstream file, 191,996 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.5&longitude=2.0&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_vlc_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: bbeb245170891ee582855667d05fe8754bd066d8fa525696b81adc1c291a675d
+  notes: 'Exact upstream file, 192,832 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=39.5&longitude=-0.5&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_svq_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: b6c9838c4c887f7d87a9dd573a095878f8d085b6bc09b02f76b910243c2eb154
+  notes: 'Exact upstream file, 192,588 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=37.5&longitude=-6.0&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_mil_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 9b9b029623c16decad28616d28559d966444f6732dff10992deeaea1d88bf50b
+  notes: 'Exact upstream file, 190,613 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.5&longitude=9.25&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_rom_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 76825c7e8d8a010ad8ee45ec639ebff03187d5591a660b5fe8773eba3ef2d254
+  notes: 'Exact upstream file, 192,105 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=42.0&longitude=12.5&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_nap_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: ee44e933ca7169407e80b34f9701c771bc4ff27d8e2d8908c5f53b49319b0c6d
+  notes: 'Exact upstream file, 192,607 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.0&longitude=14.25&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_tor_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 6b6405247634120719430970bdd73ad1efc02dbd634784063643c50977a95fb1
+  notes: 'Exact upstream file, 190,341 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.0&longitude=7.75&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_ber_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 1b60f031c13ed1941af83b0ed2218468e763a754796b6bb8ae0c23acb79fbf9e
+  notes: 'Exact upstream file, 189,927 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=52.5&longitude=13.5&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_ham_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: bf4c009648d4347effa07d3b666f5c41ce60fc04cdd9b01077fbb3491dc26cec
+  notes: 'Exact upstream file, 189,665 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=53.5&longitude=10.0&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_rhr_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 227ff2708ce00ebae9084c81e742810db8261e5faaeacae9c4aee0c83deab643
+  notes: 'Exact upstream file, 189,915 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=51.25&longitude=7.0&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_by_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: d6d841e4ff6a139b2fd0302663eea3840889a492cc56ffff7184634cbccc868e
+  notes: 'Exact upstream file, 276,974 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=48.5&longitude=11.5&start_date=2024-01-01&end_date=2024-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_dfw_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: a6212128c3bd0876c278e88d3bf5048a1247f09152a2170aa583dec6d9c54833
+  notes: 'Exact upstream file, 280,168 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=32.75&longitude=-97.0&start_date=2024-01-01&end_date=2024-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_hou_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: f34e7b46748f3cb43f8cd8b0c3c0a45e1e3076b6f25bdc081a55c2fde0a43594
+  notes: 'Exact upstream file, 280,163 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=29.75&longitude=-95.25&start_date=2024-01-01&end_date=2024-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_tx_sa_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: a1c145974b3b4ac7e6de228d92433ab369d5effa44b318cd81d83e9332a1df67
+  notes: 'Exact upstream file, 279,997 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=29.5&longitude=-98.5&start_date=2024-01-01&end_date=2024-12-31&hourly=wind_speed_100m,shortwave_radiation,temperature_2m&models=era5&wind_speed_unit=ms&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_phl_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 6aa39149bcb34aa5f36d288ec1e3ee4c0f18ce694ab0f8354ef7a776702ab969
+  notes: 'Exact upstream file, 190,791 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.0&longitude=-75.25&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_dca_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 79b4ad86e0f37c86432660b6836cd2065538458cc76ee03073fc4951f4ba49ec
+  notes: 'Exact upstream file, 191,006 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=39.0&longitude=-77.0&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_chi_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 08bfe806728b0a9938a6e2a3a3fba11c336d024a4e8c60fb07af04b190f5eadb
+  notes: 'Exact upstream file, 190,895 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.75&longitude=-87.75&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_pit_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: ca0196502f4462546c12f60e6e4f915c48c6518318e7a1c3206afe773b45957a
+  notes: 'Exact upstream file, 190,887 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.5&longitude=-80.0&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_lax_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 6e4d49887c03736cc56d8c1819fda1211d0828421711230a4fba3ef8e440759d
+  notes: 'Exact upstream file, 192,728 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=34.0&longitude=-118.25&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_bay_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: cdac6ea04001e349c803c896b68ddec17ac29d45332db5e88d4a28f01e393c44
+  notes: 'Exact upstream file, 191,427 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=37.75&longitude=-122.0&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_san_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 08109af60ddbf537450ebebea2b28fa5462c5b3360fa2cb6ac53b172b2cc4fa4
+  notes: 'Exact upstream file, 192,950 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=32.75&longitude=-117.0&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ny_nyc_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: b77b166d0dc9fb8fd960953111cb8973a20a90b6b2e7c81a2d26d0b032df9f2a
+  notes: 'Exact upstream file, 190,556 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.75&longitude=-74.0&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ny_buf_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: ec7a315d3a8b0caeb0797faa56d6154dd649b5e2c89abec2581b409490d63f8f
+  notes: 'Exact upstream file, 190,746 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=43.0&longitude=-78.75&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ne_bos_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 98a5640a831a479a877e1b800e07d9514624b2712ca09da43bae3d4d9316f0bc
+  notes: 'Exact upstream file, 190,328 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=42.25&longitude=-71.0&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ne_hfd_2024.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: fcbc214ff97cc650f584a7bcb80de0b9a653add8fddac576f41cbb59b2d06afe
+  notes: 'Exact upstream file, 190,695 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.75&longitude=-72.75&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_par_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 3e8129d3ae00595f878fb92e44c1ecc686630c64c8f85b998bf72c47a57e9ee5
+  notes: 'Exact upstream file, 189,763 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=48.75&longitude=2.25&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_lyo_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: b29c78eeec73dcd3889f8776ce3412466f6cf715ff103473c3ae70a4be70fc6f
+  notes: 'Exact upstream file, 190,268 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.75&longitude=4.75&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_mrs_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: d17e7c31c25bea7cbee9ada32b9fb95bf97a96b3d7862426c780093a35ca9c9a
+  notes: 'Exact upstream file, 190,891 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=43.5&longitude=5.25&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_fr_lil_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 9fbf73ec01453f7a66e685f5c4dc7adf9696509cb6680b2e7401cbb2b7a25a86
+  notes: 'Exact upstream file, 189,882 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=50.75&longitude=3.0&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_mad_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: cd6f80273f003583a4f57a60e6a7db150d841b9d8de6e7ab7502666c2eaef114
+  notes: 'Exact upstream file, 190,104 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.5&longitude=-3.75&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_bcn_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: e97443afd8dcd75a141ae122386502766a3d1f372a03be871422eaf049967e86
+  notes: 'Exact upstream file, 191,203 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.5&longitude=2.0&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_vlc_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 76aa114b81da1a0c52489115b9e43f4e25e46bf03b00082f7ca495a1d17da60d
+  notes: 'Exact upstream file, 192,150 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=39.5&longitude=-0.5&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_es_svq_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 777cc87ffb33cc13b323b6fcd2a43d925232256435cba8001ce78091a616739b
+  notes: 'Exact upstream file, 191,897 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=37.5&longitude=-6.0&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_mil_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 2f6714004a371d59365a6c8fd3679f279bbdcc7d2443f0a6bcab305e55c20f93
+  notes: 'Exact upstream file, 190,041 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.5&longitude=9.25&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_rom_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: a4fdb75b6596a5db20fea4306e91e124e21c9681666fc2cd37a478b15dd267f6
+  notes: 'Exact upstream file, 191,574 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=42.0&longitude=12.5&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_nap_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 0fa97d4f6010d5d2c45ba4aa81cf257ea1df5197beeefc91296363d6784e2b23
+  notes: 'Exact upstream file, 191,981 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.0&longitude=14.25&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_it_tor_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: c3658a91b728e0306b2d41e5bf482d19054ebaeb7671fadad56633868317e860
+  notes: 'Exact upstream file, 189,744 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=45.0&longitude=7.75&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_ber_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 12d798d3971e200e2768e4c393f2b8502ead8b0eac469f211fa7c605e242f662
+  notes: 'Exact upstream file, 189,506 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=52.5&longitude=13.5&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_ham_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: b4934294607b99fad4c77141a7a33e49c723622e3c8b835132c79ece913f5966
+  notes: 'Exact upstream file, 189,369 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=53.5&longitude=10.0&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_rhr_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: a046b98fb556cd4f36bd62ae6e5bf94c7a7284b9f0cc59eb0d9feba7b1242dc2
+  notes: 'Exact upstream file, 189,595 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=51.25&longitude=7.0&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_de_by_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 2cd794f41d096c84103419e3513a8975775b7018fc7a9b91458eff349172dc3f
+  notes: 'Exact upstream file, 189,528 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=48.5&longitude=11.5&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_tx_dfw_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: ea6c74ccff2284a40325e12be4af8ed04e6fff16cc4ed8c7a82ea3f0abbf7d54
+  notes: 'Exact upstream file, 191,653 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=32.75&longitude=-97.0&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_tx_hou_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 205e3ecae1f38b9545971e2d5c14ad54ca80e9820534b20054b3dd276092c5a0
+  notes: 'Exact upstream file, 192,023 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=29.75&longitude=-95.25&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_tx_sa_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 2a2abdc42b1efa19d452f61cd548e5cb036b7b813d263963f804c4c32dc59c1a
+  notes: 'Exact upstream file, 191,956 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=29.5&longitude=-98.5&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_phl_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 065d2f5c74db7fc19df71778fd295fcb952147ef63f6586420e90fe61cb9b63c
+  notes: 'Exact upstream file, 190,605 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.0&longitude=-75.25&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_dca_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 116c417027103ae4a87b00926fe82335f4537ad579bcee011df711e32919c20d
+  notes: 'Exact upstream file, 190,720 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=39.0&longitude=-77.0&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_chi_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 25a95c32b5437ac8b76ab7f8b54f6f012c84a76493c5384f15b39e912a9ca000
+  notes: 'Exact upstream file, 190,862 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.75&longitude=-87.75&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_pjm_pit_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 1b07c59fb155e60789467edda71a06bbb6a3fbc5f83efd014b9707b3b09cc275
+  notes: 'Exact upstream file, 190,849 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.5&longitude=-80.0&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_lax_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 385d1b4ba6f861531adffedf140420cd0ec849eea7fb179fe3adca552bfae93c
+  notes: 'Exact upstream file, 192,368 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=34.0&longitude=-118.25&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_bay_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 63cb752f93ede3e66e844014f98e9ad1a0cbb10d317243f01d8fd9ba8878b8a9
+  notes: 'Exact upstream file, 190,753 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=37.75&longitude=-122.0&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ca_san_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 55e3472a8c561ad7da3dfcfb8085afa901a9cc08c2d6329b0638a707bd59de66
+  notes: 'Exact upstream file, 192,522 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=32.75&longitude=-117.0&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ny_nyc_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 66859954fbc79e6e33d33ed323fc50be8d49436790317bc8ea0993a0b1c13445
+  notes: 'Exact upstream file, 190,453 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=40.75&longitude=-74.0&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ny_buf_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 240ce9e24f1577b85c7c7499d21f56eae926d45697b6f13c7dd73716a79b7122
+  notes: 'Exact upstream file, 190,637 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=43.0&longitude=-78.75&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ne_bos_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: f00162722fc2e9dc13ef271f0d3f1a568609fa097e032440d27852e8f48e5dfe
+  notes: 'Exact upstream file, 190,320 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=42.25&longitude=-71.0&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+- path: raw/om/om_ne_hfd_2025.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: d947df79bbd89c9c6a198306175b796f036bf244f8eac0a665f10333390fd523
+  notes: 'Exact upstream file, 190,532 bytes. URL: https://archive-api.open-meteo.com/v1/archive?latitude=41.75&longitude=-72.75&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m&models=era5&timezone=GMT&format=csv'
+lineage: []
