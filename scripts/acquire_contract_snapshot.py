@@ -14,6 +14,10 @@ lists every file with its URL and SHA-256:
       "allow_revised": false
     }
 
+An optional ``"paths"`` list keeps only the contract files whose path starts with one of its prefixes,
+so a consumer contract that mixes several sources can be stored one source per dataset (each prefix
+must match at least one file).
+
 Every file is downloaded and checked against the contract. If any file differs and
 ``allow_revised`` is false, nothing is written and the script stops, listing what changed. Otherwise
 the files go to ``datasets/<dataset_id>/raw/`` with a schema-valid ``metadata.yaml`` and a README,
@@ -42,7 +46,13 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64) DiogoRibeiro7-data-registry/1.0 (dfr@esmad.ipp.pt)"
-ALLOWED = {"allowed", "public-domain", "public-domain-federal-work", "permitted-with-attribution"}
+ALLOWED = {
+    "allowed",
+    "allowed-with-attribution",
+    "public-domain",
+    "public-domain-federal-work",
+    "permitted-with-attribution",
+}
 
 
 def download(url: str, attempts: int = 6) -> bytes:
@@ -72,6 +82,16 @@ def file_format(name: str) -> str:
     return suffix or "bin"
 
 
+def select(items: list[dict], prefixes: list[str] | None) -> list[dict]:
+    """The contract files whose path starts with one of ``prefixes`` (all files when there are none)."""
+    if not prefixes:
+        return list(items)
+    unmatched = [p for p in prefixes if not any(item["path"].startswith(p) for item in items)]
+    if unmatched:
+        raise SystemExit(f"no contract file starts with {', '.join(unmatched)}")
+    return [item for item in items if item["path"].startswith(tuple(prefixes))]
+
+
 def acquire(request: dict, root: Path = ROOT, fetch: Callable[[str], bytes] = download, today: str | None = None) -> dict:
     today = today or dt.date.today().isoformat()
     dataset_id = request["dataset_id"]
@@ -85,8 +105,9 @@ def acquire(request: dict, root: Path = ROOT, fetch: Callable[[str], bytes] = do
         raise SystemExit(f"{request['external_record']}: redistribution is '{rights}', not storable")
 
     contract = json.loads(fetch(request["contract_url"]).decode("utf-8"))
+    items = select(contract["files"], request.get("paths"))
     results, revised = [], []
-    for item in contract["files"]:
+    for item in items:
         body = fetch(item["url"])
         digest = hashlib.sha256(body).hexdigest()
         row = {"item": item, "body": body, "sha256": digest, "matches": digest == item.get("sha256")}

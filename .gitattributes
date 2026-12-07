@@ -56,3 +56,5 @@ datasets/neso-tec-register-2026-12-04/raw/** -text
 datasets/oecd-msti-innovation-convergence-2026-12-07/raw/** -text
 datasets/geonames-cities15000-2026-12-07/raw/** -text
 datasets/oecd-minimum-to-mean-median-wages-2026-12-07/raw/** -text
+datasets/energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07/raw/** -text
+datasets/open-meteo-era5-city-cells-2016-2025-2026-12-07/raw/** -text

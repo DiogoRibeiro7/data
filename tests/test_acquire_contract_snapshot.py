@@ -8,7 +8,7 @@ from pathlib import Path
 
 import yaml
 
-from scripts.acquire_contract_snapshot import acquire, stored_name, undo
+from scripts.acquire_contract_snapshot import acquire, select, stored_name, undo
 
 FILES = {"https://host/a.zip": b"zip-bytes", "https://host/b.csv": b"x,y\n1,2\n"}
 OTHER = {"dataset_id": "other-dataset", "rationale": "Kept."}
@@ -103,6 +103,30 @@ class TestAcquireSnapshot(unittest.TestCase):
             changed = dict(FILES, **{"https://host/b.csv": b"x,y\n1,3\n"})
             result = acquire(s["request"], root=root, fetch=fetcher(s["contract"], changed), today="2026-12-02")
             self.assertEqual(len(result["revised"]), 1)
+
+    def test_path_prefixes_keep_one_source(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            s = setup(root)
+            s["request"]["paths"] = ["data/"]
+            acquire(s["request"], root=root, fetch=fetcher(s["contract"], FILES), today="2026-12-02")
+            meta = yaml.safe_load((root / "datasets" / "demo-source-2026-12-02" / "metadata.yaml").read_text())
+            self.assertEqual([f["path"] for f in meta["files"]], ["raw/b.csv"])
+            self.assertIn("1 files", meta["description"])
+
+    def test_unmatched_prefix_is_refused(self) -> None:
+        items = [{"path": "ec/a.json"}, {"path": "om/b.csv"}]
+        self.assertEqual(select(items, None), items)
+        self.assertEqual(select(items, ["om/"]), [{"path": "om/b.csv"}])
+        with self.assertRaises(SystemExit):
+            select(items, ["eia930/"])
+
+    def test_allowed_with_attribution_is_storable(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            s = setup(root, redistribution="allowed-with-attribution")
+            acquire(s["request"], root=root, fetch=fetcher(s["contract"], FILES), today="2026-12-02")
+            self.assertTrue((root / "datasets" / "demo-source-2026-12-02" / "raw" / "b.csv").exists())
 
     def test_restricted_source_is_refused(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
