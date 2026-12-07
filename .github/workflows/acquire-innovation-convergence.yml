@@ -1,7 +1,7 @@
 name: Acquire innovation convergence candidates
 
-# Merging the acquisition recipe authorises a one-off candidate review.
-# PR validation uses offline fixtures; no data are acquired or promoted on PRs.
+# WDI was successfully acquired in run 47799793355 and is pinned in the
+# registry. Only the failed OECD provider is retried automatically on merge.
 on:
   push:
     branches: [main]
@@ -9,6 +9,13 @@ on:
       - 'scripts/acquire_innovation_convergence.py'
       - '.github/workflows/acquire-innovation-convergence.yml'
   workflow_dispatch:
+    inputs:
+      provider:
+        description: Explicit provider for a deliberate new candidate acquisition
+        type: choice
+        options: [oecd, wdi]
+        default: oecd
+        required: true
 
 permissions:
   contents: read
@@ -21,10 +28,8 @@ jobs:
   acquire:
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    strategy:
-      fail-fast: false
-      matrix:
-        provider: [wdi, oecd]
+    env:
+      PROVIDER: ${{ inputs.provider || 'oecd' }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -35,14 +40,12 @@ jobs:
       - name: Validate acquisition logic offline
         run: python -m unittest discover -s tests -p test_acquire_innovation_convergence.py -v
       - name: Retrieve and validate exact source responses
-        env:
-          PROVIDER: ${{ matrix.provider }}
         run: |
           python scripts/acquire_innovation_convergence.py --provider "$PROVIDER" --output "$RUNNER_TEMP/innovation/$PROVIDER"
           cat "$RUNNER_TEMP/innovation/$PROVIDER/manifest.json"
       - uses: actions/upload-artifact@v4
         with:
-          name: innovation-convergence-${{ matrix.provider }}-candidate
-          path: ${{ runner.temp }}/innovation/${{ matrix.provider }}/
+          name: innovation-convergence-${{ env.PROVIDER }}-candidate
+          path: ${{ runner.temp }}/innovation/${{ env.PROVIDER }}/
           if-no-files-found: error
           retention-days: 7
