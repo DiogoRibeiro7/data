@@ -1,0 +1,48 @@
+schema_version: 1
+status: external-reference
+id: mlmrev-contraception
+title: "Contraceptive use in Bangladesh, 1988 Bangladesh Fertility Survey subsample: 1,934 women in 60 districts, from the R package mlmRev via a pinned Rdatasets CSV"
+publisher: "Bangladesh Fertility Survey (Huq and Cleland 1990, National Institute of Population Research and Training, Dhaka); data set from the Centre for Multilevel Modelling software reviews; R package mlmRev (Bates, Maechler, Bolker); CSV conversion by Rdatasets (Vincent Arel-Bundock)"
+source_url: "https://www.bristol.ac.uk/cmm/learning/mmsoftware/data-rev.html"
+source_commit: "1dcc2bf5f955cc1224a3e1307256e1fe86b68dae"
+source_path: "csv/mlmRev/Contraception.csv"
+license:
+  name: "GPL-2 | GPL-3 (R package mlmRev, GPL (>= 2))"
+  url: "https://cran.r-project.org/package=mlmRev"
+redistribution: allowed
+storage: third-party-mirror
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: allowed
+  attribution_required: true
+  note: >-
+    Columns rownames, woman, district (60 districts), use (Y/N contraceptive use at the time of the
+    survey), livch (living children 0, 1, 2, 3+), age (years, centred at the mean) and urban (Y/N).
+    1,934 rows, 759 users; districts hold 2 to 118 women. The consumer reads the Rdatasets CSV
+    conversion pinned to commit 1dcc2bf5f955cc1224a3e1307256e1fe86b68dae, checks the SHA-256 below and
+    rebuilds every table at each run. Cite Huq and Cleland (1990), Bangladesh Fertility Survey 1989
+    (Main Report), and the mlmRev package. No bytes are mirrored here.
+consumers:
+  - medium-blog/glmm-laplace-vs-quadrature
+resolution:
+  review_status: actionable
+  last_reviewed: 2026-12-05
+  blocker_category: authoritative-source-identity
+  blocker_summary: >-
+    The bytes are a CSV conversion of the mlmRev data object made by Rdatasets, not the
+    data/Contraception.rda file of the mlmRev source package nor the file of the Centre for Multilevel
+    Modelling; neither comparison was made.
+  evidence:
+    - "https://github.com/vincentarelbundock/Rdatasets/blob/1dcc2bf5f955cc1224a3e1307256e1fe86b68dae/csv/mlmRev/Contraception.csv"
+    - "https://github.com/vincentarelbundock/Rdatasets/blob/1dcc2bf5f955cc1224a3e1307256e1fe86b68dae/doc/mlmRev/Contraception.html"
+  next_action: >-
+    Compare the CSV with data(Contraception) from a pinned mlmRev release before any canonical promotion.
+  terminal: false
+medium_blog:
+  folder: glmm-laplace-vs-quadrature
+  retrieved: "2026-12-05"
+  files:
+    - path: "raw/Contraception.csv"
+      url: "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/1dcc2bf5f955cc1224a3e1307256e1fe86b68dae/csv/mlmRev/Contraception.csv"
+      bytes: 47945
+      sha256: "dd76de5f4f1fb57081b01ef0f81581cd928ad545d13feb8bf7d337d71e690034"

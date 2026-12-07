@@ -1,0 +1,56 @@
+schema_version: 1
+
+id: eurostat-portugal-births-age-groups-2026-12-02
+title: "Eurostat: live births and population by five-year age group, Portugal, 1960-2025"
+description: >
+  Two Eurostat API responses, kept byte for byte: live births in Portugal by
+  year (demo_gind, indicator LBIRTH) and the population on 1 January by
+  five-year age group from 15 to 64 and in total (demo_pjangroup), both
+  sexes, 1960-2025. Snapshotted because Eurostat's API serves only the
+  current vintage of each dataset.
+
+domain:
+  - demography
+  - population
+  - portugal
+
+source:
+  publisher: "Eurostat (European Commission)"
+  url: "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
+  retrieved_at: 2026-12-02
+  snapshot: "Eurostat dissemination API, JSON-stat 2.0, two queries retrieved 2026-12-02 around 19:15 UTC; both files record the upstream update timestamp 2026-11-26T11:00:00+0100"
+
+license:
+  name: "Eurostat free re-use policy (Commission Decision 2011/833/EU)"
+  url: "https://ec.europa.eu/eurostat/help/copyright-notice"
+  redistribution: allowed
+
+citation:
+  text: "Eurostat, datasets demo_pjangroup and demo_gind, Portugal, retrieved 2 December 2026."
+  url: "https://ec.europa.eu/eurostat/data/database"
+
+files:
+  - path: raw/demo_pjangroup_pt.json
+    role: raw
+    format: json
+    encoding: utf-8
+    compression: null
+    sha256: "91736b997663a543ba305ddb40f2ff34a7109c426ecb973aa0e219641353ebc3"
+    source_updated: '2026-11-26T11:00:00+0100'
+    notes: >-
+      Exact API response, 14316 bytes. Population on 1 January, persons, both
+      sexes, Portugal, age groups TOTAL and Y15-19 to Y60-64 in five-year bands,
+      1960-2025. Every series carries the flag b (break in time series) in 2022.
+      URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjangroup?format=JSON&lang=EN&geo=PT&sex=T&age=Y15-19&age=Y20-24&age=Y25-29&age=Y30-34&age=Y35-39&age=Y40-44&age=Y45-49&age=Y50-54&age=Y55-59&age=Y60-64&age=TOTAL
+  - path: raw/demo_gind_pt.json
+    role: raw
+    format: json
+    encoding: utf-8
+    compression: null
+    sha256: "c8ad7422d26f9446b4721dff0de8a37d6347a02390b2c1830b0d065272e36796"
+    source_updated: '2026-11-26T11:00:00+0100'
+    notes: >-
+      Exact API response, 4811 bytes. Live births, Portugal, 1960 onward, no
+      status flags. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_gind?format=JSON&lang=EN&geo=PT&indic_de=LBIRTH
+
+lineage: []

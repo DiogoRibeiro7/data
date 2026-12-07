@@ -1,0 +1,75 @@
+schema_version: 1
+status: external-reference
+id: ercot-public-reports
+title: 'ERCOT public reports: historical day-ahead hub and load-zone prices, native load and fuel mix'
+publisher: Electric Reliability Council of Texas (ERCOT)
+source_url: https://www.ercot.com/mp/data-products/data-product-details?id=NP4-180-ER
+license:
+  name: 'ERCOT website Terms of Use: raw data in public portions of the website may be used, reproduced and redistributed
+    in compilations, charts and analyses'
+  url: https://www.ercot.com/help/terms
+redistribution: allowed-with-attribution
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: allowed-with-attribution
+  attribution_required: true
+  note: 'Yearly files downloaded from ercot.com and checked against pinned sizes and SHA-256: the Historical DAM Load Zone
+    and Hub Prices (NP4-180-ER, one zipped workbook a year, one sheet a month, hourly settlement point prices by hour ending
+    in Central prevailing time with a repeated-hour flag), the hourly Native Load archives and the Fuel Mix Report (15-minute
+    generation by fuel). The archive of earlier fuel-mix years is replaced each year with one more year in it, so consumers
+    pin the workbooks inside it. Tables are rebuilt on every run and not committed. Attribution: ERCOT.'
+consumers:
+- medium-blog/merit-order-effect
+- medium-blog/battery-predict-then-optimise
+- medium-blog/wind-solar-elcc
+medium_blog:
+  contracts:
+  - folder: merit-order-effect
+    contract: data_sources/merit-order-effect.json
+    uses: NP4-180-ER 2015 to 2025, native load 2015 to 2025, fuel mix 2015 to 2025
+  - folder: battery-predict-then-optimise
+    contract: data_sources/battery-predict-then-optimise.json
+    branch: battery-predict-then-optimise
+    uses: NP4-180-ER 2019 to 2025, the same files as merit-order-effect
+  - folder: wind-solar-elcc
+    contract: data_sources/wind-solar-elcc.json
+    branch: wind-solar-elcc
+    uses: native load 2015 to 2025, the same files as merit-order-effect, to fit a model of hourly demand on temperature
+  retrieved: '2026-12-05'
+  files:
+  - path: ercot_dam_2019.zip
+    url: https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=694281912
+    bytes: 2013424
+    sha256: 736f7f933d5a59f8ccd3814cd124722b5f45651934e9084b2e0bb46ff84cf2d4
+    source_updated: '2020-01-01'
+  - path: ercot_dam_2020.zip
+    url: https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=751351545
+    bytes: 2021142
+    sha256: 0d07c345750ef48322002badff0497136ffee6fc8bb2c27919c3c795eba06844
+    source_updated: '2021-01-01'
+  - path: ercot_dam_2021.zip
+    url: https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=814918746
+    bytes: 1997884
+    sha256: c9e8b92fbbb3b82232d578cb8679751511600fc895eca760cf993835f079d435
+    source_updated: '2022-01-01'
+  - path: ercot_dam_2022.zip
+    url: https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=886627599
+    bytes: 2106454
+    sha256: c71656e45a865bdec7166defa1cde1ac875219655be20425a08265e34fd641b8
+    source_updated: '2023-01-01'
+  - path: ercot_dam_2023.zip
+    url: https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=969803138
+    bytes: 2081453
+    sha256: dd704eeeb794ba1d1ebfc52acdec55836a0409283ff8357e3561b555f0d94d79
+    source_updated: '2024-01-01'
+  - path: ercot_dam_2024.zip
+    url: https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1065468714
+    bytes: 2110124
+    sha256: b9fd0b9aa9ec83376c6385c91416174857ca6ba556c6df08e942a2f98b89af65
+    source_updated: '2025-01-01'
+  - path: ercot_dam_2025.zip
+    url: https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1177667469
+    bytes: 2050483
+    sha256: 30df71ebb306bbe8c6cc075598d2e5bd47079b8ab9e0442979f3331353618320
+    source_updated: '2026-01-01'

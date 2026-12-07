@@ -1,0 +1,26 @@
+schema_version: 1
+id: neso-tec-register-2026-12-04
+title: Transmission Entry Capacity (TEC) register, Great Britain (snapshot 2026-12-07)
+description: Exact upstream files behind the external reference neso-tec-register, downloaded on 2026-12-07
+  in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead
+  of the live host. 1 files.
+domain:
+- energy
+- electricity
+source:
+  publisher: National Energy System Operator (NESO)
+  url: https://www.neso.energy/data-portal/transmission-entry-capacity-tec-register
+  retrieved_at: '2026-12-07'
+  snapshot: 1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/47dbadc0a0c9952d4cf6093b387238ccd2e7c851/data_sources/neso-tec-register.json
+license:
+  name: NESO Open Data Licence
+  url: https://www.neso.energy/data-portal/neso-open-licence
+  redistribution: allowed
+files:
+- path: raw/neso/tec-register-2026-12-04.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 92d521246b5b678f9c71e7ae6d3a423b42c107597f665f6390c007fc2254e247
+  notes: 'Exact upstream file, 418,630 bytes. URL: https://api.neso.energy/dataset/cbd45e54-e6e2-4a38-99f1-8de6fd96d7c1/resource/17becbab-e3e8-473f-b303-3806f43a6a10/download/tec-register-04-december-2026.csv'
+lineage: []

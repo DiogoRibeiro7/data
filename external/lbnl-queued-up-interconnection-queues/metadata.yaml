@@ -1,0 +1,37 @@
+schema_version: 1
+status: external-reference
+id: lbnl-queued-up-interconnection-queues
+title: 'Queued Up: US generator interconnection queue data file, project level, through 2025 (2026 edition)'
+publisher: Lawrence Berkeley National Laboratory and GridTracker (interconnection.fyi)
+source_url: https://emp.lbl.gov/queues
+license:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+redistribution: allowed
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: allowed
+  attribution_required: true
+  note: 'One Excel workbook, lbnl_ix_queue_data_file_thru2025.xlsx (15.6 MB), published in May 2026. The sheet "03. Complete
+    Queue Data" holds 38,201 interconnection requests from the seven ISO/RTOs and 50 non-ISO utilities, entered from
+    1995 to 2025, with status (active, withdrawn, suspended, operational), request date, withdrawal date, operational
+    date, interconnection agreement date, region, state, resource type and capacity. "04. Data Codebook" defines the
+    fields. Event dates are incomplete in some regions (operational dates are missing for ISO-NE and most of the West,
+    withdrawal dates for about half of ERCOT and NYISO). Attribute to Lawrence Berkeley National Laboratory and
+    GridTracker: Rand, J. et al. (2026), Queued Up: 2026 Edition.'
+consumers:
+- medium-blog/queue-competing-risks
+medium_blog:
+  contracts:
+  - folder: queue-competing-risks
+    contract: data_sources/queue-competing-risks.json
+    branch: queue-competing-risks
+    uses: every request with its request, withdrawal and operational dates, for competing-risks models of time to operation
+      and time to withdrawal
+  retrieved: '2026-12-07'
+  files:
+  - path: lbnl/lbnl_ix_queue_data_file_thru2025.xlsx
+    url: https://eta-publications.lbl.gov/sites/default/files/2026-05/lbnl_ix_queue_data_file_thru2025.xlsx
+    bytes: 15571236
+    sha256: 794582d3281c6a305e9615fcfec3fae9dc85be2165216d33760b677e976a08b6

@@ -1,0 +1,37 @@
+schema_version: 1
+status: external-reference
+id: neso-tec-register
+title: Transmission Entry Capacity (TEC) register, Great Britain
+publisher: National Energy System Operator (NESO)
+source_url: https://www.neso.energy/data-portal/transmission-entry-capacity-tec-register
+license:
+  name: NESO Open Data Licence
+  url: https://www.neso.energy/data-portal/neso-open-licence
+redistribution: allowed
+storage: canonical-snapshot
+usage:
+  storage: registry-snapshot
+  redistribution: allowed
+  attribution_required: true
+  note: 'The list of projects holding transmission entry capacity contracts with NESO: existing and future
+    transmission-connected and large embedded projects, with connection site, staged capacity (MW), the date each
+    stage takes effect, project status, agreement type, transmission owner, plant type and, since 21 November 2025, the
+    Gate 1 or Gate 2 classification of connections reform. NESO replaces the file twice a week under one resource and
+    keeps no history, and projects that leave the queue leave the file, so it cannot show withdrawals or application
+    dates. The copy of 4 December 2026 is stored in this registry as neso-tec-register-2026-12-04. The
+    attribution statement NESO asks for: Supported by National Energy SO Open Data.'
+consumers:
+- medium-blog/queue-competing-risks
+medium_blog:
+  contracts:
+  - folder: queue-competing-risks
+    contract: data_sources/neso-tec-register.json
+    branch: queue-competing-risks
+    uses: the GB transmission queue on 4 December 2026 (capacity by status, plant type and Gate), as context for the
+      planning pipeline
+  retrieved: '2026-12-07'
+  files:
+  - path: neso/tec-register-2026-12-04.csv
+    url: https://api.neso.energy/dataset/cbd45e54-e6e2-4a38-99f1-8de6fd96d7c1/resource/17becbab-e3e8-473f-b303-3806f43a6a10/download/tec-register-04-december-2026.csv
+    bytes: 418630
+    sha256: 92d521246b5b678f9c71e7ae6d3a423b42c107597f665f6390c007fc2254e247

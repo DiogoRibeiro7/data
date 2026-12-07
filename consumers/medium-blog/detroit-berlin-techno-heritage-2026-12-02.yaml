@@ -1,21 +1,27 @@
 schema_version: 1
 status: active
+
 consumer_id: medium-blog
 consumer_repository: DiogoRibeiro7/Medium-Blog
+
 dataset_id: detroit-berlin-techno-heritage-2026-12-02
+
 registry_layer: canonical
 registry_repository: DiogoRibeiro7/data
-registry_commit: 2dc3af847235479b9f2a2e06a689bb5c46103ca9
+registry_commit: "2dc3af847235479b9f2a2e06a689bb5c46103ca9"
+
 path: datasets/detroit-berlin-techno-heritage-2026-12-02/raw/recognition_timeline.csv
-sha256: 9879d9314426bdaac748534d4c63a509f126914d03be0d6c9a45bcb71989a866
-consumer_commit: 49107f9ec18d0dcaeb86d238bf273692e237834b
+sha256: "9879d9314426bdaac748534d4c63a509f126914d03be0d6c9a45bcb71989a866"
+
+consumer_commit: "49107f9ec18d0dcaeb86d238bf273692e237834b"
 evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/49107f9ec18d0dcaeb86d238bf273692e237834b/data_sources/detroit-berlin-techno-heritage-2026-12-02.json
-notes: >
-  Folder detroit-berlin-techno-heritage reads all five raw files of the dataset, not only the one named
-  here: Berlin tourism, the club-culture study figures, Love Parade attendance, the Movement figures and
-  the recognition timeline. It also reuses Detroit's census population from
-  house-techno-origins-and-earnings-2026-12-01 at registry commit 7efa169 (contract
-  data_sources/house-techno-origins-and-earnings-2026-12-01-detroit-population.json). fetch.py checks the
-  size and SHA-256 of every file before the analysis runs; the workflow reruns the analysis and compares
-  it with the committed output.txt. Consumer commit on branch detroit-berlin-techno-heritage of Medium-Blog
-  (not yet merged).
+
+notes: >-
+  Folder detroit-berlin-techno-heritage reads all five raw files of the dataset, not
+  only the one named here: Berlin tourism, the club-culture study figures, Love Parade
+  attendance, the Movement figures and the recognition timeline. It also reuses
+  Detroit's census population from house-techno-origins-and-earnings-2026-12-01 at
+  registry commit 7efa169 (contract
+  data_sources/house-techno-origins-and-earnings-2026-12-01-detroit-population.json).
+  fetch.py checks the size and SHA-256 of every file before the analysis runs; the
+  workflow reruns the analysis and compares it with the committed output.txt.

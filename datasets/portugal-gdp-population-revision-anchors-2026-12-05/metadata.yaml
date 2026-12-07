@@ -1,0 +1,63 @@
+schema_version: 1
+id: portugal-gdp-population-revision-anchors-2026-12-05
+title: 'Portugal GDP per capita and the 2026 population revision: declared remuneration per job, official anchors and
+  rebenchmarking episodes'
+description: Three small tables compiled by hand from INE releases, Banco de Portugal, statistics offices and press coverage
+  of them, for a study of how much of the output of the residents added by INE's June 2026 population revision the national
+  accounts already record. Every row carries its source. The tables are also the curated inputs of the public repository
+  DiogoRibeiro7/portugal-gdp-bayesian-revision (data/admin_remuneration.csv, data/known_observations.csv and data/revision_episodes.csv
+  at commit aa85afce3b60145b1c2aecd2ad3743bb3a9236a5), byte for byte.
+domain:
+- national-accounts
+- population
+- labour-market
+- portugal
+source:
+  publisher: Statistics Portugal (INE), Banco de Portugal and others as cited per row, compiled by Diogo Ribeiro
+  url: https://github.com/DiogoRibeiro7/portugal-gdp-bayesian-revision/tree/aa85afce3b60145b1c2aecd2ad3743bb3a9236a5/data
+  retrieved_at: '2026-12-05'
+  snapshot: Tables as committed in DiogoRibeiro7/portugal-gdp-bayesian-revision at aa85afce3b60145b1c2aecd2ad3743bb3a9236a5
+    (merged 2026-12-05)
+license:
+  name: Facts from official statistics with attribution to each source; compilation under CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistribution: allowed
+citation:
+  text: 'Ribeiro, D. (2026). Portugal GDP per capita and the 2026 population revision: anchor tables. DiogoRibeiro7/data,
+    dataset portugal-gdp-population-revision-anchors-2026-12-05. Sources per row.'
+  url: https://github.com/DiogoRibeiro7/portugal-gdp-bayesian-revision
+files:
+- path: raw/declared_remuneration_per_job.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 98c08a24135c07207783c863864f5e8417310f07f4aef1659a34d71e97b6ffd4
+  row_count: 9
+  column_count: 9
+  notes: Mean monthly gross total remuneration per job declared to Social Security and the CGA (INE administrative series),
+    2015 and 2018-2025, with the published annual growth rate and a source URL per row. 2015 and 2018 are derived from
+    published growth rates (relative_to_year, relative_change_pct) because their levels are not in the release text.
+    Values are the first release of each year; 2022 carries the growth as revised in the 2023 release.
+- path: raw/anchors.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 3d24355c080f90947f10cbf3cc9e81283c917d8d62aa819b85a47621e46e4c85
+  row_count: 13
+  column_count: 7
+  notes: 'Official anchors and the figures of the corrected-index claim, one row per value with its source: INE resident
+    population at 31 December 2025 and the 2021 start of the revised series, foreign residents and their working-age
+    share, real GDP growth in 2025, the preliminary index of 81.3 and its 1.056 correction to 77.0, migrant activity
+    rate, relative productivity (a stated assumption, not data) and the growth of employees registered with Social Security
+    2019-2023 (Banco de Portugal).'
+- path: raw/rebenchmark_episodes.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 7b1a1de019d5aba8873f63a813fb954e1b8ac23d7d086dcd8957c5d1effbb485
+  row_count: 5
+  column_count: 9
+  notes: Five episodes in which national accounts were moved onto a revised population (Spain 2024, Germany 2014, Portugal
+    Base 2021, United Kingdom 2024-2025, Portugal March 2027 pending), with what each source states about the effect
+    on GDP and whether the population effect is published separately (none is).
+lineage: []

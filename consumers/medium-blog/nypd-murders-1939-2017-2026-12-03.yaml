@@ -1,0 +1,22 @@
+schema_version: 1
+status: active
+
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+
+dataset_id: nypd-murders-1939-2017-2026-12-03
+
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: "83ac6af93292f7520abaeb4c4d637ae31295fad3"
+
+path: datasets/nypd-murders-1939-2017-2026-12-03/raw/nypd_murders_1939_2017.csv
+sha256: "0a7dd7a4435f521a4df866d621f362d28f700f1aa93065faf75c27697200007d"
+
+consumer_commit: "7f653495425d05ade075a01edd9d78d46c2523dc"
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/7f653495425d05ade075a01edd9d78d46c2523dc/data_sources/nypd-murders-1939-2017-2026-12-03.json
+
+notes: >-
+  Folder new-york-dance-clubs reads the transcribed NYPD murder table and uses the
+  counts for 1980-2017, not the printed rates. fetch.py checks the size and SHA-256
+  before the analysis runs, and the tests check the printed rates against the counts.

@@ -1,0 +1,221 @@
+schema_version: 1
+id: eurostat-engel-basic-needs-2026-12-06
+title: 'Eurostat: household budgets by income fifth in every survey wave 1988-2020, HICP prices and weights for food, rent
+  and energy, and EU-SILC housing costs, tenure and deprivation by poverty status, retrieved 6 December 2026'
+description: 'Seventeen Eurostat API responses kept byte for byte, for Engel curves of basic needs across the EU: the share
+  of each income fifth''s consumption spent on food, actual and imputed rent, household energy, transport and communications
+  in all seven household budget survey waves (1988 to 2020), consumption per adult equivalent in PPS by income fifth, HICP
+  annual indices and item weights for food, rent and energy, and EU-SILC indicators by poverty status (poverty before and
+  after housing costs, housing cost share and overburden, tenure, arrears on rent, mortgage and utility bills, and six items
+  people say they cannot afford). Snapshotted because the API serves only the current vintage, and because the earlier registry
+  snapshot of hbs_str_t223 (eurostat-food-vat-incidence) covers only the 2010, 2015 and 2020 waves and no breakdown of rent,
+  energy and transport.'
+domain:
+- economics
+- household-budgets
+- prices
+- poverty
+- housing
+- eu
+source:
+  publisher: Eurostat (European Commission)
+  url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data
+  retrieved_at: '2026-12-06'
+  snapshot: API responses retrieved 2026-12-06 with scripts/acquire_eurostat_engel_basic_needs.py; manifest SHA-256 05ff1a80b75c455a5b55d4c43fdfb1a88ecfa85acb357ac15d9da4bddb33f415
+license:
+  name: Eurostat free re-use policy (Commission Decision 2011/833/EU)
+  url: https://ec.europa.eu/eurostat/help/copyright-notice
+  redistribution: allowed
+citation:
+  text: Eurostat, datasets hbs_exp_t133, hbs_str_t223, ilc_li02, ilc_li45, ilc_lvho02, ilc_lvho07a, ilc_mddu06a, ilc_mddu07a,
+    ilc_mded01, ilc_mdes01, ilc_mdes03, ilc_mdes04, ilc_mdes06, ilc_mdes07, ilc_mdes10a, prc_hicp_aind, prc_hicp_inw, retrieved
+    6 December 2026.
+  url: https://ec.europa.eu/eurostat/data/database
+files:
+- path: raw/hbs_str_t223.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: e46657c8f9d0f4a43d367819cbb8b5656561a4fb504f1f116191292ba927e881
+  source_updated: 2025-10-22T23:00:00+0200
+  notes: 'Structure of consumption expenditure by income fifth (QU1 to QU5) and COICOP purpose, per mille of total consumption
+    expenditure (imputed rent included in the total): the twelve divisions and the groups CP011, CP012, CP041 (actual rentals),
+    CP042 (imputed rentals), CP043, CP044, CP045 (electricity, gas and other fuels), CP071, CP072 and CP073; EU27 and the
+    27 member states; every budget-survey wave (1988, 1994, 1999, 2005, 2010, 2015, 2020). Italy has no breakdown by income
+    fifth after 2005; for 2020, Cyprus, France and Malta are their 2015 surveys repriced by Eurostat, and Portugal publishes
+    divisions only. Exact Eurostat JSON-stat 2.0 response, 180469 bytes, 15180 observations, upstream dataset updated 2025-10-22T23:00:00+0200,
+    retrieved 2026-12-06T19:07:59Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hbs_str_t223?format=JSON&lang=EN&unit=PM&coicop=CP01&coicop=CP011&coicop=CP012&coicop=CP02&coicop=CP03&coicop=CP04&coicop=CP041&coicop=CP042&coicop=CP043&coicop=CP044&coicop=CP045&coicop=CP05&coicop=CP06&coicop=CP07&coicop=CP071&coicop=CP072&coicop=CP073&coicop=CP08&coicop=CP09&coicop=CP10&coicop=CP11&coicop=CP12&quant_inc=QU1&quant_inc=QU2&quant_inc=QU3&quant_inc=QU4&quant_inc=QU5&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE'
+- path: raw/hbs_exp_t133.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 56a608e6aaadbb7e06a70ee146ba271304106f6354ec7bddeb0bc676e92ed1e0
+  source_updated: 2025-10-22T23:00:00+0200
+  notes: 'Mean consumption expenditure per adult equivalent in PPS, by income fifth and in total, same geographies and waves.
+    Exact Eurostat JSON-stat 2.0 response, 14443 bytes, 848 observations, upstream dataset updated 2025-10-22T23:00:00+0200,
+    retrieved 2026-12-06T19:07:59Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hbs_exp_t133?format=JSON&lang=EN&unit=PPS_AE&quant_inc=QU1&quant_inc=QU2&quant_inc=QU3&quant_inc=QU4&quant_inc=QU5&quant_inc=TOTAL&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE'
+- path: raw/prc_hicp_aind.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: ab064e149b79f18fe52d59b84d7126da2eb7aa90cd76837774e7b74bd25a78de
+  source_updated: 2026-02-06T23:00:00+0100
+  notes: 'HICP annual average indices (2015 = 100): all items (CP00), food and non-alcoholic beverages (CP01), actual rentals
+    for housing (CP041) and electricity, gas and other fuels (CP045), 1996 onward (EU27 aggregate from 2000). Exact Eurostat
+    JSON-stat 2.0 response, 48345 bytes, 3292 observations, upstream dataset updated 2026-02-06T23:00:00+0100, retrieved 2026-12-06T19:08:00Z.
+    URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_aind?format=JSON&lang=EN&unit=INX_A_AVG&coicop=CP00&coicop=CP01&coicop=CP041&coicop=CP045&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=1996'
+- path: raw/prc_hicp_inw.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 9d6b9e5df723d0fb0dec7e7d1515d625714b3608d8b2fe71e2086a1e443a5139
+  source_updated: 2025-08-20T11:00:00+0200
+  notes: 'HICP item weights (per mille of the national basket) for food and non-alcoholic beverages (CP01), housing, water,
+    electricity, gas and other fuels (CP04), actual rentals (CP041) and electricity, gas and other fuels (CP045), 2015 onward.
+    Imputed rentals (CP042) are outside the HICP and return no values. Exact Eurostat JSON-stat 2.0 response, 20252 bytes,
+    1232 observations, upstream dataset updated 2025-08-20T11:00:00+0200, retrieved 2026-12-06T19:08:00Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_inw?format=JSON&lang=EN&coicop=CP01&coicop=CP04&coicop=CP041&coicop=CP042&coicop=CP045&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=2015'
+- path: raw/ilc_li02.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 5c5c57ad0343cbd8846730ca61ceed9844c08dc31d6aac148c266fa0c2a68308
+  source_updated: 2026-10-20T11:00:00+0200
+  notes: 'EU-SILC at-risk-of-poverty rate, threshold 60% of the national median (statinfo MED_EI) and 60% of the mean (MEAN_EI),
+    whole population, 1995 onward. Exact Eurostat JSON-stat 2.0 response, 21598 bytes, 1372 observations, upstream dataset
+    updated 2026-10-20T11:00:00+0200, retrieved 2026-12-06T19:08:00Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_li02?format=JSON&lang=EN&unit=PC&rskpovth=B_60&age=TOTAL&sex=T&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE'
+- path: raw/ilc_li45.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 6dc91f933f380a783335a7f983fc51ff13675265ac0219c65077d587084c970b
+  source_updated: 2026-10-20T23:00:00+0200
+  notes: 'EU-SILC at-risk-of-poverty rate after deducting housing costs, whole population: equivalised disposable income minus
+    total housing costs, compared with the standard threshold (60% of the median equivalised disposable income before housing
+    costs), 2003 onward. Exact Eurostat JSON-stat 2.0 response, 11173 bytes, 587 observations, upstream dataset updated 2026-10-20T23:00:00+0200,
+    retrieved 2026-12-06T19:08:01Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_li45?format=JSON&lang=EN&unit=PC&age=TOTAL&sex=T&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE'
+- path: raw/ilc_mded01.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 60e613bec24cd3757fcef8188ef3361ae624db0aad222e516a95e9d15f7ab771
+  source_updated: 2026-10-20T23:00:00+0200
+  notes: 'EU-SILC share of housing costs in disposable household income, all households, by poverty status (TOTAL, above and
+    below 60% of the median), 2003 onward. Exact Eurostat JSON-stat 2.0 response, 26011 bytes, 1764 observations, upstream
+    dataset updated 2026-10-20T23:00:00+0200, retrieved 2026-12-06T19:08:01Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mded01?format=JSON&lang=EN&unit=PC&hhcomp=TOTAL&rskpovth=TOTAL&rskpovth=A_60&rskpovth=B_60&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE'
+- path: raw/ilc_lvho07a.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: a0f354578768dff1018edbd8deecc2cf92ea0093925ad4cb74e64d06045682ef
+  source_updated: 2026-10-29T23:00:00+0100
+  notes: 'EU-SILC housing cost overburden rate (housing costs above 40% of disposable income), whole population, by poverty
+    status, 2003 onward. Exact Eurostat JSON-stat 2.0 response, 24912 bytes, 1746 observations, upstream dataset updated 2026-10-29T23:00:00+0100,
+    retrieved 2026-12-06T19:08:02Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho07a?format=JSON&lang=EN&unit=PC&age=TOTAL&sex=T&rskpovth=TOTAL&rskpovth=A_60&rskpovth=B_60&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE'
+- path: raw/ilc_lvho02.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: edf84f4dff4763d3b5909628d9557e6733e1ffc0e4005f5aa61dc8111bfc3653
+  source_updated: 2026-10-20T23:00:00+0200
+  notes: 'EU-SILC distribution of the population by tenure status (owners with and without a mortgage, tenants at market price,
+    tenants at reduced price or free), all households, by poverty status, 2003 onward. The tenure classification has national
+    breaks (for example the Netherlands in 2025). Exact Eurostat JSON-stat 2.0 response, 158638 bytes, 11928 observations,
+    upstream dataset updated 2026-10-20T23:00:00+0200, retrieved 2026-12-06T19:08:03Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho02?format=JSON&lang=EN&unit=PC&hhcomp=TOTAL&rskpovth=TOTAL&rskpovth=A_60&rskpovth=B_60&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE'
+- path: raw/ilc_mdes01.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 67e6c532e0be9c4c54c3cc2b25d31c2119f3aad7e863fb7a6a60990790aab455
+  source_updated: 2026-10-20T23:00:00+0200
+  notes: 'EU-SILC inability to keep home adequately warm, by poverty status, all households, 2003 onward. Exact Eurostat JSON-stat
+    2.0 response, 25039 bytes, 1785 observations, upstream dataset updated 2026-10-20T23:00:00+0200, retrieved 2026-12-06T19:08:04Z.
+    URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mdes01?format=JSON&lang=EN&unit=PC&hhcomp=TOTAL&rskpovth=TOTAL&rskpovth=A_60&rskpovth=B_60&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE'
+- path: raw/ilc_mdes03.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 6507ae98eac49138c654ee989cc16f20a35e2ee4bd2264c285beca7d1f724a6c
+  source_updated: 2026-10-20T23:00:00+0200
+  notes: 'EU-SILC inability to afford a meal with meat, chicken, fish (or vegetarian equivalent) every second day, by poverty
+    status, all households, 2003 onward. Exact Eurostat JSON-stat 2.0 response, 25062 bytes, 1785 observations, upstream dataset
+    updated 2026-10-20T23:00:00+0200, retrieved 2026-12-06T19:08:04Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mdes03?format=JSON&lang=EN&unit=PC&hhcomp=TOTAL&rskpovth=TOTAL&rskpovth=A_60&rskpovth=B_60&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE'
+- path: raw/ilc_mdes04.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 34583e85dd49fde37a488d59744bba704a715c82171c5641f141933f5701ef1e
+  source_updated: 2026-10-20T23:00:00+0200
+  notes: 'EU-SILC inability to face unexpected financial expenses, by poverty status, all households, 2003 onward. Exact Eurostat
+    JSON-stat 2.0 response, 26027 bytes, 1785 observations, upstream dataset updated 2026-10-20T23:00:00+0200, retrieved 2026-12-06T19:08:04Z.
+    URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mdes04?format=JSON&lang=EN&unit=PC&hhcomp=TOTAL&rskpovth=TOTAL&rskpovth=A_60&rskpovth=B_60&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE'
+- path: raw/ilc_mdes06.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 2c9b62c667e66634e81bed0965aaadaae250c86d37a320b614bf1ab254442163
+  source_updated: 2026-10-20T23:00:00+0200
+  notes: 'EU-SILC arrears on mortgage or rent payments, by poverty status, all households, 2003 onward. Exact Eurostat JSON-stat
+    2.0 response, 24525 bytes, 1785 observations, upstream dataset updated 2026-10-20T23:00:00+0200, retrieved 2026-12-06T19:08:05Z.
+    URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mdes06?format=JSON&lang=EN&unit=PC&hhcomp=TOTAL&rskpovth=TOTAL&rskpovth=A_60&rskpovth=B_60&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE'
+- path: raw/ilc_mdes07.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: df7238d9a913b4f0015cda79a995667c494b3277fbaa6f32a25e66917f28b01a
+  source_updated: 2026-10-20T23:00:00+0200
+  notes: 'EU-SILC arrears on utility bills, by poverty status, all households, 2003 onward. Exact Eurostat JSON-stat 2.0 response,
+    25048 bytes, 1785 observations, upstream dataset updated 2026-10-20T23:00:00+0200, retrieved 2026-12-06T19:08:05Z. URL:
+    https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mdes07?format=JSON&lang=EN&unit=PC&hhcomp=TOTAL&rskpovth=TOTAL&rskpovth=A_60&rskpovth=B_60&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE'
+- path: raw/ilc_mddu06a.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: d5ceef52131ad681ce73da4b7bbfd0fc06eabc0b4bf4679b250d4cf632fcc5ae
+  source_updated: 2026-10-20T23:00:00+0200
+  notes: 'EU-SILC persons aged 16 or over who cannot afford to replace worn-out clothes by new ones, by poverty status, 2014
+    onward. Exact Eurostat JSON-stat 2.0 response, 15595 bytes, 1008 observations, upstream dataset updated 2026-10-20T23:00:00+0200,
+    retrieved 2026-12-06T19:08:06Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mddu06a?format=JSON&lang=EN&unit=PC&age=Y_GE16&sex=T&rskpovth=TOTAL&rskpovth=A_60&rskpovth=B_60&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE'
+- path: raw/ilc_mddu07a.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: d80073b09dfdbe9e74bbfb1ff8ea0bb4bf50c46371c52a81f1474ae5993a1fc6
+  source_updated: 2026-10-20T23:00:00+0200
+  notes: 'EU-SILC persons aged 16 or over who cannot afford an internet connection for personal use at home, by poverty status,
+    2014 onward. Exact Eurostat JSON-stat 2.0 response, 15260 bytes, 1008 observations, upstream dataset updated 2026-10-20T23:00:00+0200,
+    retrieved 2026-12-06T19:08:06Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mddu07a?format=JSON&lang=EN&unit=PC&age=Y_GE16&sex=T&rskpovth=TOTAL&rskpovth=A_60&rskpovth=B_60&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE'
+- path: raw/ilc_mdes10a.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: f989cbbda350635fa73c13e5febc5fd276bdada93bc0efede9079ff1cf48638f
+  source_updated: 2026-10-20T23:00:00+0200
+  notes: 'EU-SILC persons aged 16 or over who cannot afford to get together with friends or family for a drink or meal at
+    least once a month, by poverty status, 2014 onward. Exact Eurostat JSON-stat 2.0 response, 15649 bytes, 1008 observations,
+    upstream dataset updated 2026-10-20T23:00:00+0200, retrieved 2026-12-06T19:08:06Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mdes10a?format=JSON&lang=EN&unit=PC&age=Y_GE16&sex=T&rskpovth=TOTAL&rskpovth=A_60&rskpovth=B_60&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE'
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 05ff1a80b75c455a5b55d4c43fdfb1a88ecfa85acb357ac15d9da4bddb33f415
+  notes: 'Acquisition manifest written by scripts/acquire_eurostat_engel_basic_needs.py: URL, size, SHA-256, upstream update
+    stamp and retrieval time of every file.'
+lineage: []

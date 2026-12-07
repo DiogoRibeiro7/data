@@ -1,0 +1,41 @@
+schema_version: 1
+status: external-reference
+id: reading-era5-country-energy-1979-2019
+title: ERA5 derived time series of European country-aggregate electricity demand, wind power generation and solar power
+  generation, hourly, 1979-2019
+publisher: University of Reading (Bloomfield, Brayshaw and Charlton-Perez)
+source_url: https://researchdata.reading.ac.uk/272/
+doi: 10.17864/1947.272
+license:
+  name: 'Open data in the University of Reading Research Data Archive; the record names the University of Reading as
+    rights holder and states no licence'
+  url: https://researchdata.reading.ac.uk/272/
+redistribution: unresolved
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: unresolved
+  attribution_required: true
+  note: 'One archive, ERA5_energy_hourly.zip (573 MB), with hourly country aggregates for 28 European countries from ERA5:
+    demand from a regression on temperature and calendar, and wind and solar capacity factors with the fleets of 2017.
+    Timestamps are UTC. Consumers download the archive, check it against the pinned size and SHA-256 and read the tables
+    they need; nothing is committed. Cite Bloomfield, H., Brayshaw, D. and Charlton-Perez, A. (2020), University of
+    Reading, doi:10.17864/1947.272.'
+consumers:
+- medium-blog/wind-solar-droughts
+- medium-blog/wind-solar-elcc
+medium_blog:
+  contracts:
+  - folder: wind-solar-droughts
+    contract: data_sources/wind-solar-droughts.json
+    uses: wind and solar capacity factors of 28 countries, 1979 to 2019
+  - folder: wind-solar-elcc
+    contract: data_sources/wind-solar-elcc.json
+    branch: wind-solar-elcc
+    uses: United Kingdom demand, wind and solar capacity factors, 1980 to 2019, the same archive as wind-solar-droughts
+  retrieved: '2026-12-05'
+  files:
+  - path: reading_ERA5_energy_hourly.zip
+    url: https://researchdata.reading.ac.uk/272/1/ERA5_energy_hourly.zip
+    bytes: 573085772
+    sha256: dc4732fd79d127f3b7511e0239b6d96adabf42ebb16a7bd6ffa361d3f381dbdf

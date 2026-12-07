@@ -97,6 +97,37 @@ class TestRestrictedBackup(unittest.TestCase):
             self.assertEqual(len(result["differs"]), 1)
             self.assertNotIn(key_for(hashlib.sha256(b"revised").hexdigest()), bucket.objects)
 
+    def test_unreachable_host_is_reported_and_other_files_continue(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            s = setup(root)
+            bucket = FakeBucket()
+            inner = fetcher(s["contract"], FILES)
+
+            def fetch(url: str) -> bytes:
+                if url == "https://host/a.xlsx":
+                    raise RuntimeError("HTTP Error 403: Forbidden")
+                return inner(url)
+
+            result = back_up(bucket, "b", s["request"], root=root, fetch=fetch)
+            self.assertEqual(result["stored"], ["raw/b.dta"])
+            self.assertEqual(len(result["unreachable"]), 1)
+            self.assertIn("403", result["unreachable"][0])
+            manifest = json.loads(bucket.objects[manifest_key("demo-source")])
+            self.assertEqual([f["path"] for f in manifest["files"]], ["raw/b.dta"])
+
+    def test_file_uploaded_by_hand_is_found_and_listed(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            s = setup(root)
+            bucket = FakeBucket()
+            for body in FILES.values():
+                bucket.objects[key_for(hashlib.sha256(body).hexdigest())] = body
+            calls: list = []
+            result = back_up(bucket, "b", s["request"], root=root, fetch=fetcher(s["contract"], FILES, calls), verify_all=True)
+            self.assertEqual((len(result["present"]), result["failed"], calls), (2, [], [CONTRACT_URL]))
+            self.assertEqual(len(json.loads(bucket.objects[manifest_key("demo-source")])["files"]), 2)
+
     def test_restore_writes_contract_paths_and_checks_hashes(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

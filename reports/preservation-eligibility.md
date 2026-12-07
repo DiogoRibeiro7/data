@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **48**
-- Canonical byte-archive eligible: **48**
+- Canonical datasets: **67**
+- Canonical byte-archive eligible: **67**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **107**
+- External sources (metadata-only): **129**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -26,6 +26,7 @@ the recorded upstream licence/terms.
 | `ecb-distributional-wealth-accounts-2026-12-01` | eligible | allowed | ECB statistics reuse policy (attribution required) |
 | `european-football-club-control-2026-27` | eligible | allowed | CC BY 4.0 |
 | `eurostat-debt-adjustment-incidence-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
+| `eurostat-engel-basic-needs-2026-12-06` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-eu-convergence-education` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-europe-quality-of-life-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-food-vat-incidence` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
@@ -36,12 +37,15 @@ the recorded upstream licence/terms.
 | `eurostat-government-subsector-accounts-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-income-consumption-wealth-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-material-use` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
+| `eurostat-portugal-births-age-groups-2026-12-02` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-portugal-government-finance-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
+| `eurostat-portugal-population-revision-2026-12-05` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-regional-employment-pt-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-rrf-government-flows-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-services-energy-time` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-services-relative-prices` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-urban-audit-cities-fuas-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
+| `eurostat-wages-house-prices-2026-12-07` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `house-techno-origins-and-earnings-2026-12-01` | eligible | allowed | CC BY 4.0 |
 | `ibiza-tourism-clubs-history-2026-12-02` | eligible | allowed | CC BY 4.0 |
 | `imhof-wallimann-bid-rigging-tenders-2026-12-02` | eligible | allowed | CC BY 4.0 |
@@ -50,20 +54,35 @@ the recorded upstream licence/terms.
 | `ine-portugal-municipal-infrastructure-2026-12-01` | eligible | allowed | CC BY 4.0 (INE statistical information) |
 | `ine-portugal-municipal-population-2023` | eligible | allowed | CC BY 4.0 (INE statistical information) |
 | `ine-portugal-new-lease-rents` | eligible | allowed | CC BY 4.0 (INE statistical information) |
+| `neso-tec-register-2026-12-04` | eligible | allowed | NESO Open Data Licence |
+| `new-york-dance-clubs-1977-2018-2026-12-03` | eligible | allowed | CC BY 4.0 |
+| `nypd-murders-1939-2017-2026-12-03` | eligible | allowed | Public record of the City of New York (facts), transcription under CC BY 4.0 |
+| `oecd-household-balance-sheets-usa-deu-2026-12-04` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
 | `oecd-household-distribution-sector-debt-2026-12-01` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
+| `oecd-migration-employment-portugal-2026-12-05` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
+| `oecd-msti-innovation-convergence-2026-12-07` | eligible | allowed | OECD Terms and Conditions, section 3 (Data): reuse and redistribution with attribution, subject to source-specific restrictions |
 | `oecd-share-prices-bond-yields-cpi` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
 | `oecd-trade-union-density-eu12-2026-12-02` | eligible | allowed | OECD Terms and Conditions, section 3 (Data): distribution for any purpose with attribution |
 | `oecd-union-density-life-expectancy-2026-12-02` | eligible | allowed | OECD Terms and Conditions, section 3 (Data): distribution for any purpose with attribution |
 | `online-retail-ii` | eligible | allowed | CC BY 4.0 |
 | `ons-gross-median-weekly-pay` | eligible | allowed | Open Government Licence v3.0 |
+| `parlgov-2024-v1` | eligible | allowed | CC0 1.0 (exact unrestricted Dataverse release files) |
 | `portal-base-contracts-extract-2026-11-29` | eligible | allowed | Public domain (dados.gov.pt licence "Outra (Domínio Público)", other-pd) |
+| `portugal-electronic-music-1990s-2026-12-02` | eligible | allowed | CC BY 4.0 |
+| `portugal-gdp-population-revision-anchors-2026-12-05` | eligible | allowed | Facts from official statistics with attribution to each source; compilation under CC BY 4.0 |
+| `san-francisco-dance-floor-1966-2025-2026-12-04` | eligible | allowed | CC BY 4.0 |
+| `sf-rent-board-ellis-notices-1997-2026-2026-12-04` | eligible | allowed | Public records of the City and County of San Francisco (facts), compilation under CC BY 4.0 |
+| `sfdph-aids-cases-deaths-1980-2025-2026-12-04` | eligible | allowed | Public record of the City and County of San Francisco (facts), transcription under CC BY 4.0 |
 | `shi-2026-ssb-adhd-study-estimates` | eligible | allowed | CC BY 4.0 (article and attributed table transcription) |
 | `sports-franchise-relocation-1950-2025` | eligible | allowed | CC BY 4.0 |
 | `structural-break-ar1-benchmark-2026` | eligible | allowed | CC BY 4.0 |
+| `tennessee-project-star` | eligible | allowed | GPL-2 | GPL-3 (R package AER, GPL (>= 2)) |
 | `ucdp-ged-25-1` | eligible | allowed | CC BY 4.0 |
 | `unhcr-refugee-population-2024` | eligible | allowed | CC BY 4.0 |
 | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, including attribution and provider exceptions) |
+| `world-bank-portugal-gdp-history-2026-12-05` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, attribution required) |
 | `world-bank-wdi-gdp-resilience-2026-11-26` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, including attribution and provider exceptions) |
+| `world-bank-wdi-innovation-convergence-2026-12-07` | eligible | allowed | CC BY 4.0 (WDI indicator-specific terms, original provider attribution required) |
 | `world-bank-wgi-2026-12-01` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, attribution required) |
 
 ## External sources

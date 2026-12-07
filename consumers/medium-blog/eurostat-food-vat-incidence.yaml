@@ -14,7 +14,7 @@ path: datasets/eurostat-food-vat-incidence/raw/hbs_str_t223.json
 sha256: "1d11c464d4f090bc478d7f8cd20b83c56eb08eea5870bafd53f238f3e3f76356"
 
 consumer_commit: "382b5589d17f81c71eef16dfaf5e8dbb8eaaa980"
-evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/tree/food-vat-shares/food-vat-shares
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/tree/382b5589d17f81c71eef16dfaf5e8dbb8eaaa980/food-vat-shares
 
 notes: >
   Folder food-vat-shares reads all seven raw files of the dataset, not only

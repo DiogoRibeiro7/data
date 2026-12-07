@@ -96,6 +96,24 @@
       "path": "external/bdp-economic-bulletin-october-2026"
     },
     {
+      "id": "beir-benchmark-subsets",
+      "title": "BEIR benchmark zips for SciFact, NFCorpus, ArguAna, SCIDOCS and FiQA-2018",
+      "publisher": "BEIR (Thakur et al., NeurIPS 2021 Datasets and Benchmarks), zips served by UKP Lab, TU Darmstadt",
+      "source_url": "https://github.com/beir-cellar/beir",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/retrieval-stage-eval"
+      ],
+      "path": "external/beir-benchmark-subsets",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
       "id": "berkeley-earth-temperature",
       "title": "Berkeley Earth temperature data",
       "publisher": "Berkeley Earth",
@@ -126,6 +144,22 @@
       "path": "external/bis-portugal-residential-property-indices"
     },
     {
+      "id": "bnetza-onshore-wind-tenders",
+      "title": "Bundesnetzagentur onshore wind tenders under the EEG: round statistics and results, May 2017 onward",
+      "publisher": "Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen",
+      "source_url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Wind_Onshore/start.html",
+      "license": {
+        "name": "Datenlizenz Deutschland – Namensnennung – Version 2.0 for the .xlsx statistics; the results page is © Bundesnetzagentur",
+        "url": "https://www.govdata.de/dl-de/by-2-0"
+      },
+      "redistribution": "dataset-specific",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/wind-auctions-winners-curse"
+      ],
+      "path": "external/bnetza-onshore-wind-tenders"
+    },
+    {
       "id": "boem-gulf-of-mexico-lease-sale-bids",
       "title": "BOEM Gulf of America (Gulf of Mexico) oil and gas lease sale bids, sales 231 to BBG3",
       "publisher": "Bureau of Ocean Energy Management (U.S. Department of the Interior)",
@@ -138,6 +172,38 @@
       "storage": "authoritative-upstream",
       "consumers": [],
       "path": "external/boem-gulf-of-mexico-lease-sale-bids"
+    },
+    {
+      "id": "boem-offshore-wind-lease-sales",
+      "title": "BOEM offshore wind competitive lease sales, round-by-round results and lease status",
+      "publisher": "Bureau of Ocean Energy Management (U.S. Department of the Interior)",
+      "source_url": "https://www.boem.gov/renewable-energy/lease-and-grant-information",
+      "license": {
+        "name": "U.S. federal government work (generally public domain)",
+        "url": "https://www.boem.gov/copyright"
+      },
+      "redistribution": "public-domain-federal-work",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/wind-auctions-winners-curse"
+      ],
+      "path": "external/boem-offshore-wind-lease-sales"
+    },
+    {
+      "id": "ceer-benchmarking-quality-of-supply",
+      "title": "CEER benchmarking reports on the quality of electricity supply: national unplanned SAIDI with and without exceptional events",
+      "publisher": "Council of European Energy Regulators (CEER), with the Energy Community Regulatory Board for the 7th report",
+      "source_url": "https://www.ceer.eu/publication/7th-ceer-ecrb-benchmarking-report-on-the-quality-of-electricity-and-gas-supply/",
+      "license": {
+        "name": "CEER publication, no open licence stated",
+        "url": "https://www.ceer.eu/"
+      },
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/outage-extreme-days"
+      ],
+      "path": "external/ceer-benchmarking-quality-of-supply"
     },
     {
       "id": "cfp-social-security-execution-2023-2025",
@@ -247,6 +313,22 @@
       }
     },
     {
+      "id": "desnz-renewable-energy-planning-database",
+      "title": "Renewable Energy Planning Database (REPD), quarterly extract, October 2026 (third quarter)",
+      "publisher": "Department for Energy Security and Net Zero (DESNZ), data managed by Barbour ABI",
+      "source_url": "https://www.gov.uk/government/publications/renewable-energy-planning-database-quarterly-extract",
+      "license": {
+        "name": "Open Government Licence v3.0",
+        "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/queue-competing-risks"
+      ],
+      "path": "external/desnz-renewable-energy-planning-database"
+    },
+    {
       "id": "dgo-2026-social-security-budget",
       "title": "DGO State Budget 2026 Social Security balance and financial projections",
       "publisher": "Direção-Geral do Orçamento (DGO); Ministério das Finanças",
@@ -295,6 +377,22 @@
         "empirical-analysis-r"
       ],
       "path": "external/dgt-caop-2025-municipal-register"
+    },
+    {
+      "id": "eaglei-recorded-electricity-outages",
+      "title": "EAGLE-I recorded electricity outages by US county, every 15 minutes, 2014-2025",
+      "publisher": "Oak Ridge National Laboratory, EAGLE-I program (U.S. Department of Energy, CESER)",
+      "source_url": "https://doi.org/10.6084/m9.figshare.24237376",
+      "license": {
+        "name": "Not stated on the figshare record; the data descriptor (Brelsford et al. 2024, Scientific Data) is CC BY 4.0",
+        "url": "https://doi.org/10.1038/s41597-024-03095-5"
+      },
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/outage-extreme-days"
+      ],
+      "path": "external/eaglei-recorded-electricity-outages"
     },
     {
       "id": "ec-ameco-autumn-2026",
@@ -365,8 +463,24 @@
       "path": "external/ecb-portugal-mortgage-borrowing-cost"
     },
     {
+      "id": "eia-861-annual-electric-power-industry-report",
+      "title": "Form EIA-861 annual electric power industry report, detailed data files 2013-2025 (reliability)",
+      "publisher": "U.S. Energy Information Administration",
+      "source_url": "https://www.eia.gov/electricity/data/eia861/",
+      "license": {
+        "name": "U.S. federal government work (public domain)",
+        "url": "https://www.eia.gov/about/copyrights_reuse.php"
+      },
+      "redistribution": "public-domain-federal-work",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/outage-extreme-days"
+      ],
+      "path": "external/eia-861-annual-electric-power-industry-report"
+    },
+    {
       "id": "energy-charts-electricity-load",
-      "title": "Energy-Charts electricity load and day-ahead load forecasts by European country",
+      "title": "Energy-Charts electricity load, generation, day-ahead prices and operators' day-ahead forecasts by European country",
       "publisher": "Fraunhofer Institute for Solar Energy Systems ISE (Energy-Charts)",
       "source_url": "https://api.energy-charts.info",
       "license": {
@@ -376,10 +490,30 @@
       "redistribution": "allowed-with-attribution",
       "storage": "authoritative-upstream",
       "consumers": [
+        "medium-blog/battery-predict-then-optimise",
+        "medium-blog/merit-order-effect",
         "medium-blog/model-swap-tails",
         "medium-blog/post-cutoff-forecasting"
       ],
       "path": "external/energy-charts-electricity-load"
+    },
+    {
+      "id": "ercot-public-reports",
+      "title": "ERCOT public reports: historical day-ahead hub and load-zone prices, native load and fuel mix",
+      "publisher": "Electric Reliability Council of Texas (ERCOT)",
+      "source_url": "https://www.ercot.com/mp/data-products/data-product-details?id=NP4-180-ER",
+      "license": {
+        "name": "ERCOT website Terms of Use: raw data in public portions of the website may be used, reproduced and redistributed in compilations, charts and analyses",
+        "url": "https://www.ercot.com/help/terms"
+      },
+      "redistribution": "allowed-with-attribution",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/battery-predict-then-optimise",
+        "medium-blog/merit-order-effect",
+        "medium-blog/wind-solar-elcc"
+      ],
+      "path": "external/ercot-public-reports"
     },
     {
       "id": "eurostat-inward-fats-ict",
@@ -840,6 +974,64 @@
       "path": "external/jhu-csse-covid19"
     },
     {
+      "id": "lbnl-queued-up-interconnection-queues",
+      "title": "Queued Up: US generator interconnection queue data file, project level, through 2025 (2026 edition)",
+      "publisher": "Lawrence Berkeley National Laboratory and GridTracker (interconnection.fyi)",
+      "source_url": "https://emp.lbl.gov/queues",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/queue-competing-risks"
+      ],
+      "path": "external/lbnl-queued-up-interconnection-queues"
+    },
+    {
+      "id": "lme4-cbpp",
+      "title": "Contagious bovine pleuropneumonia in 15 Ethiopian herds (Lesnoff et al. 2004): 56 herd-periods of serological incidence, from the R package lme4 via a pinned Rdatasets CSV",
+      "publisher": "Data from Lesnoff, Laval, Bonnet, Abdicho, Workalemahu, Kifle, Peyraud, Lancelot and Thiaucourt (2004); R package lme4 (Bates, Maechler, Bolker, Walker and others); CSV conversion by Rdatasets (Vincent Arel-Bundock)",
+      "source_url": "https://github.com/lme4/lme4/",
+      "license": {
+        "name": "GPL-2 | GPL-3 (R package lme4, GPL (>= 2))",
+        "url": "https://cran.r-project.org/package=lme4"
+      },
+      "redistribution": "allowed",
+      "storage": "third-party-mirror",
+      "consumers": [
+        "medium-blog/glmm-laplace-vs-quadrature"
+      ],
+      "path": "external/lme4-cbpp",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "authoritative-source-identity"
+      }
+    },
+    {
+      "id": "lme4-toenail",
+      "title": "Toenail onychomycosis trial (De Backer et al. 1998): 1,908 visits of 294 patients, binary onycholysis, from the R package lme4 via a pinned Rdatasets CSV",
+      "publisher": "Data from De Backer, De Vroey, Lesaffre, Scheys and De Keyser (1998); distributed in the R packages HSAUR3 and lme4 (Bates, Maechler, Bolker, Walker and others); CSV conversion by Rdatasets (Vincent Arel-Bundock)",
+      "source_url": "https://github.com/lme4/lme4/",
+      "license": {
+        "name": "GPL-2 | GPL-3 (R package lme4, GPL (>= 2))",
+        "url": "https://cran.r-project.org/package=lme4"
+      },
+      "redistribution": "allowed",
+      "storage": "third-party-mirror",
+      "consumers": [
+        "medium-blog/glmm-laplace-vs-quadrature"
+      ],
+      "path": "external/lme4-toenail",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "authoritative-source-identity"
+      }
+    },
+    {
       "id": "lnec-controlled-housing-cost-study-2024",
       "title": "LNEC 2024 study of controlled-cost housing regulation and cost ceilings",
       "publisher": "João Branco Pedro; Laboratório Nacional de Engenharia Civil (LNEC); 5.º CIHEL",
@@ -999,6 +1191,43 @@
       }
     },
     {
+      "id": "mlmrev-contraception",
+      "title": "Contraceptive use in Bangladesh, 1988 Bangladesh Fertility Survey subsample: 1,934 women in 60 districts, from the R package mlmRev via a pinned Rdatasets CSV",
+      "publisher": "Bangladesh Fertility Survey (Huq and Cleland 1990, National Institute of Population Research and Training, Dhaka); data set from the Centre for Multilevel Modelling software reviews; R package mlmRev (Bates, Maechler, Bolker); CSV conversion by Rdatasets (Vincent Arel-Bundock)",
+      "source_url": "https://www.bristol.ac.uk/cmm/learning/mmsoftware/data-rev.html",
+      "license": {
+        "name": "GPL-2 | GPL-3 (R package mlmRev, GPL (>= 2))",
+        "url": "https://cran.r-project.org/package=mlmRev"
+      },
+      "redistribution": "allowed",
+      "storage": "third-party-mirror",
+      "consumers": [
+        "medium-blog/glmm-laplace-vs-quadrature"
+      ],
+      "path": "external/mlmrev-contraception",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "authoritative-source-identity"
+      }
+    },
+    {
+      "id": "neso-tec-register",
+      "title": "Transmission Entry Capacity (TEC) register, Great Britain",
+      "publisher": "National Energy System Operator (NESO)",
+      "source_url": "https://www.neso.energy/data-portal/transmission-entry-capacity-tec-register",
+      "license": {
+        "name": "NESO Open Data Licence",
+        "url": "https://www.neso.energy/data-portal/neso-open-licence"
+      },
+      "redistribution": "allowed",
+      "storage": "canonical-snapshot",
+      "consumers": [
+        "medium-blog/queue-competing-risks"
+      ],
+      "path": "external/neso-tec-register"
+    },
+    {
       "id": "nltk-gutenberg-selections",
       "title": "Project Gutenberg Selections (NLTK corpus gutenberg): 18 public-domain books",
       "publisher": "NLTK Project (nltk_data), texts from Project Gutenberg",
@@ -1013,6 +1242,22 @@
         "medium-blog/decoding-loops"
       ],
       "path": "external/nltk-gutenberg-selections"
+    },
+    {
+      "id": "nyserda-large-scale-renewables",
+      "title": "Large-scale Renewable Projects Reported by NYSERDA: Beginning 2004",
+      "publisher": "New York State Energy Research and Development Authority (NYSERDA), on data.ny.gov",
+      "source_url": "https://data.ny.gov/d/dprp-55ye",
+      "license": {
+        "name": "Open NY terms of use (no dataset licence stated)",
+        "url": "https://data.ny.gov/"
+      },
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/wind-auctions-winners-curse"
+      ],
+      "path": "external/nyserda-large-scale-renewables"
     },
     {
       "id": "oecd-analytical-house-price-indicators",
@@ -1187,6 +1432,24 @@
       "path": "external/oecd-venture-capital-investments"
     },
     {
+      "id": "open-meteo-era5-archive",
+      "title": "ERA5 hourly reanalysis at single grid cells, served by the Open-Meteo historical weather API",
+      "publisher": "Open-Meteo (data: Copernicus Climate Change Service, ECMWF ERA5)",
+      "source_url": "https://open-meteo.com/en/docs/historical-weather-api",
+      "license": {
+        "name": "CC BY 4.0 (Open-Meteo data); ERA5 is Copernicus Climate Change Service information and is credited as such",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "redistribution": "allowed-with-attribution",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/battery-predict-then-optimise",
+        "medium-blog/merit-order-effect",
+        "medium-blog/wind-solar-elcc"
+      ],
+      "path": "external/open-meteo-era5-archive"
+    },
+    {
       "id": "open-meteo-previous-runs-forecasts",
       "title": "Open-Meteo Previous Runs API: archived weather forecasts at fixed lead times",
       "publisher": "Open-Meteo",
@@ -1286,6 +1549,20 @@
       "path": "external/owid-energy-data"
     },
     {
+      "id": "parlgov-2024",
+      "title": "Parliaments and Governments Database (ParlGov): release 2024, V1",
+      "publisher": "Holger Döring and Philip Manow (ParlGov; Harvard Dataverse)",
+      "source_url": "https://doi.org/10.7910/DVN/2VZ5ZC",
+      "license": {
+        "name": "CC0 1.0 (ParlGov Dataverse data)",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/parlgov-2024"
+    },
+    {
       "id": "penn-world-table-10-01",
       "title": "Penn World Table 10.01 (Feenstra, Inklaar and Timmer), as shipped in the CRAN package pwt10 10.01-0",
       "publisher": "Groningen Growth and Development Centre, University of Groningen; R packaging by Achim Zeileis (CRAN, mirrored at github.com/cran/pwt10)",
@@ -1297,9 +1574,27 @@
       "redistribution": "allowed",
       "storage": "authoritative-upstream",
       "consumers": [
-        "medium-blog/estado-novo-legacy"
+        "medium-blog/estado-novo-legacy",
+        "medium-blog/wild-bootstrap-few-treated"
       ],
       "path": "external/penn-world-table-10-01"
+    },
+    {
+      "id": "pnnl-tgw-wind-solar-plant-profiles",
+      "title": "Hourly wind and solar generation profiles for every EIA 2020 plant in the CONUS, historical weather (TGW), v1.2.0",
+      "publisher": "Pacific Northwest National Laboratory (PNNL)",
+      "source_url": "https://zenodo.org/records/16414713",
+      "license": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/wind-solar-droughts",
+        "medium-blog/wind-solar-elcc"
+      ],
+      "path": "external/pnnl-tgw-wind-solar-plant-profiles"
     },
     {
       "id": "pordata-ine-portugal-infant-mortality",
@@ -1420,6 +1715,39 @@
       "path": "external/r-base-example-datasets"
     },
     {
+      "id": "reading-era5-country-energy-1979-2019",
+      "title": "ERA5 derived time series of European country-aggregate electricity demand, wind power generation and solar power generation, hourly, 1979-2019",
+      "publisher": "University of Reading (Bloomfield, Brayshaw and Charlton-Perez)",
+      "source_url": "https://researchdata.reading.ac.uk/272/",
+      "license": {
+        "name": "Open data in the University of Reading Research Data Archive; the record names the University of Reading as rights holder and states no licence",
+        "url": "https://researchdata.reading.ac.uk/272/"
+      },
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/wind-solar-droughts",
+        "medium-blog/wind-solar-elcc"
+      ],
+      "path": "external/reading-era5-country-energy-1979-2019"
+    },
+    {
+      "id": "repdem-basic-election-2026-10",
+      "title": "REPDEM Basic and Election datasets, version 2026.10",
+      "publisher": "Johan Hellström, Jonas Lindahl and Elsa Karlsson Gustafsson (REPDEM; DEMSCORE)",
+      "source_url": "https://repdem.org/index.php/current-dataset/",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/repdem-basic-election-2026-10",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
       "id": "roses-wolf-regional-gdp-v7",
       "title": "Rosés-Wolf database on regional GDP, version 7 (2025), with regional boundaries",
       "publisher": "Joan R. Rosés and Nikolaus Wolf, hosted by CEPR",
@@ -1528,7 +1856,8 @@
       "storage": "authoritative-upstream",
       "consumers": [
         "medium-blog/growth-finite-world",
-        "medium-blog/long-horizon-stock-risk"
+        "medium-blog/long-horizon-stock-risk",
+        "medium-blog/us-germany-gdp-gap"
       ],
       "path": "external/shiller-sp-composite-monthly"
     },
@@ -1547,6 +1876,48 @@
         "medium-blog/pca-monitoring-pumps"
       ],
       "path": "external/skab-skoltech-anomaly-benchmark-v0-9"
+    },
+    {
+      "id": "snap-cit-hepph",
+      "title": "SNAP cit-HepPh: arXiv HEP-PH citation network (34,546 papers, 421,578 citations) and submission dates, from pinned GitHub copies",
+      "publisher": "Stanford Network Analysis Project (Jure Leskovec); data from the arXiv, released for the 2003 KDD Cup (Gehrke, Ginsparg and Kleinberg)",
+      "source_url": "https://snap.stanford.edu/data/cit-HepPh.html",
+      "license": {
+        "name": "Unresolved (no licence stated on the SNAP dataset page; citation requested)",
+        "url": "https://snap.stanford.edu/data/cit-HepPh.html"
+      },
+      "redistribution": "unresolved",
+      "storage": "third-party-mirror",
+      "consumers": [
+        "medium-blog/preferential-attachment-citations"
+      ],
+      "path": "external/snap-cit-hepph",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "authoritative-source-identity"
+      }
+    },
+    {
+      "id": "snap-cit-hepth",
+      "title": "SNAP cit-HepTh: arXiv HEP-TH citation network (27,770 papers, 352,807 citations), from pinned GitHub copies",
+      "publisher": "Stanford Network Analysis Project (Jure Leskovec); data from the arXiv, released for the 2003 KDD Cup (Gehrke, Ginsparg and Kleinberg)",
+      "source_url": "https://snap.stanford.edu/data/cit-HepTh.html",
+      "license": {
+        "name": "Unresolved (no licence stated on the SNAP dataset page; citation requested)",
+        "url": "https://snap.stanford.edu/data/cit-HepTh.html"
+      },
+      "redistribution": "unresolved",
+      "storage": "third-party-mirror",
+      "consumers": [
+        "medium-blog/preferential-attachment-citations"
+      ],
+      "path": "external/snap-cit-hepth",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "authoritative-source-identity"
+      }
     },
     {
       "id": "sp-corelogic-case-shiller-datahub",
@@ -1584,6 +1955,22 @@
         "terminal": false,
         "blocker_category": "redistribution-rights"
       }
+    },
+    {
+      "id": "thirty-agents-stored-results",
+      "title": "thirty-agents (Fareed Khan, 2026): stored per-item results of thirty AI agent architectures, each run beside its simplest design on 5 to 30 items of public data",
+      "publisher": "Fareed Khan, FareedKhan-dev/thirty-agents on GitHub",
+      "source_url": "https://github.com/FareedKhan-dev/thirty-agents",
+      "license": {
+        "name": "MIT (code and results); each chapter's sample keeps its own licence (for example CC BY 4.0 for HelpSteer3 and Aegis 2.0)",
+        "url": "https://github.com/FareedKhan-dev/thirty-agents/blob/8e681bacb117101d347eee69de1596be0e5c2b76/LICENSE"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/agent-equivalence-tests"
+      ],
+      "path": "external/thirty-agents-stored-results"
     },
     {
       "id": "turing-change-point-dataset",

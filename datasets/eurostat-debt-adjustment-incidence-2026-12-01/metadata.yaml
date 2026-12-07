@@ -31,6 +31,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 667734ac7b4484ed8a97b70c2054fa0e7b2c0222a2e2a7abadd403872562c1c1
+  source_updated: '2026-10-23T23:00:00+0200'
   notes: 'Exact response, Eurostat JSON-stat, ilc_di01, distribution of equivalised disposable income by quantile (top cut-off points and shares), all quantiles, EUR, national currency and PPS, every reporting country; 1862689 bytes; 129150 non-null cells; retrieved 2026-12-01T20:21:04.256131+00:00; updated 2026-10-23T23:00:00+0200;
     URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_di01?lang=EN&sinceTimePeriod=2003'
 - path: raw/ilc_di03.json
@@ -39,6 +40,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 551f3de167e36c43f7b00ffb54898b203d709fb1962343dccbbaa30c9e097e34
+  source_updated: '2026-10-20T11:00:00+0200'
   notes: 'Exact response, Eurostat JSON-stat, ilc_di03, mean and median equivalised net income, total population, EUR, national currency and PPS, every reporting country; 68192 bytes; 4634 non-null cells; retrieved 2026-12-01T20:21:04.886303+00:00; updated 2026-10-20T11:00:00+0200;
     URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_di03?lang=EN&age=TOTAL&sex=T&sinceTimePeriod=2003'
 - path: raw/ilc_di12.json
@@ -47,6 +49,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 979c65cd95dd191f73a26d9c9cfe1bf455f5b8da2496291fc695239bc92ec123
+  source_updated: '2026-11-12T23:00:00+0100'
   notes: 'Exact response, Eurostat JSON-stat, ilc_di12, Gini coefficient of equivalised disposable income, total population, every reporting country; 13960 bytes; 790 non-null cells; retrieved 2026-12-01T20:21:05.396120+00:00; updated 2026-11-12T23:00:00+0100;
     URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_di12?lang=EN&age=TOTAL&sinceTimePeriod=2003'
 - path: raw/ilc_li22b.json
@@ -55,6 +58,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 57e01640e54b46ae9e9454744583145065a1c1edbbe470f985351551965e2f49
+  source_updated: '2026-10-05T23:00:00+0200'
   notes: 'Exact response, Eurostat JSON-stat, ilc_li22b, at-risk-of-poverty rate anchored at a fixed moment in time (2008), by age, every reporting country; 34479 bytes; 2372 non-null cells; retrieved 2026-12-01T20:21:05.809401+00:00; updated 2026-10-05T23:00:00+0200;
     URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_li22b?lang=EN&sex=T'
 - path: raw/ilc_mddd11.json
@@ -63,6 +67,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: cd8f8369346bba86557b19ec20838569f7996c83e23761f070588c4667fc1fdc
+  source_updated: '2025-10-28T23:00:00+0100'
   notes: 'Exact response, Eurostat JSON-stat, ilc_mddd11, severe material deprivation rate (%), by age, every reporting country; 36182 bytes; 2612 non-null cells; retrieved 2026-12-01T20:21:06.318446+00:00; updated 2025-10-28T23:00:00+0100;
     URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mddd11?lang=EN&unit=PC&age=TOTAL&age=Y_LT18&age=Y18-64&age=Y_GE65&sex=T&sinceTimePeriod=2003'
 - path: raw/lfsa_urgaed.json
@@ -71,6 +76,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 65fb00701818c3385b02c5ca898d1007744aed45eef621229134540120bfe2f3
+  source_updated: '2026-10-30T23:00:00+0100'
   notes: 'Exact response, Eurostat JSON-stat, lfsa_urgaed, unemployment rate (%) by educational attainment (ISCED 2011), ages 15-24, 25-64, 15-74 and 20-64, every reporting country; 275003 bytes; 16741 non-null cells; retrieved 2026-12-01T20:21:07.085158+00:00; updated 2026-10-30T23:00:00+0100;
     URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_urgaed?lang=EN&sex=T&age=Y15-24&age=Y25-64&age=Y15-74&age=Y20-64&sinceTimePeriod=2000'
 - path: raw/lfsa_ugad.json
@@ -79,6 +85,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 74ede0c3166a8c0ef1cf718236e2055dda0cc3620a65cce64ae4f24763c68320
+  source_updated: '2026-10-30T23:00:00+0100'
   notes: 'Exact response, Eurostat JSON-stat, lfsa_ugad, unemployed persons (thousands) by duration of unemployment, ages 15-74, every reporting country; 131174 bytes; 8246 non-null cells; retrieved 2026-12-01T20:21:08.408063+00:00; updated 2026-10-30T23:00:00+0100;
     URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_ugad?lang=EN&sex=T&age=Y15-74&sinceTimePeriod=2000'
 - path: raw/migr_emi1ctz.json
@@ -87,6 +94,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 2d1509e77dbcf1507ba48f446a9fcbc158b8e3dee5c47be03a6e103ab081b9a9
+  source_updated: '2026-11-28T23:00:00+0100'
   notes: 'Exact response, Eurostat JSON-stat, migr_emi1ctz, emigration (persons) by citizenship (nationals and total), total and ages 20-24, 25-29, 30-34, every reporting country; 56892 bytes; 3922 non-null cells; retrieved 2026-12-01T20:21:08.806987+00:00; updated 2026-11-28T23:00:00+0100;
     URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_emi1ctz?lang=EN&citizen=NAT&citizen=TOTAL&age=TOTAL&age=Y20-24&age=Y25-29&age=Y30-34&agedef=COMPLET&sex=T&unit=NR&sinceTimePeriod=2000'
 - path: raw/prc_hicp_aind.json
@@ -95,6 +103,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: bdb9ceab6bff24d7dd4d8095926228d2d1f3d633804497cd6e99a631df3aed98
+  source_updated: '2026-02-06T23:00:00+0100'
   notes: 'Exact response, Eurostat JSON-stat, prc_hicp_aind, HICP all items (CP00), annual average index (2015=100) and annual average rate of change, every reporting country; 37794 bytes; 2436 non-null cells; retrieved 2026-12-01T20:21:09.209606+00:00; updated 2026-02-06T23:00:00+0100;
     URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_aind?lang=EN&coicop=CP00&unit=INX_A_AVG&unit=RCH_A_AVG&sinceTimePeriod=1996'
 - path: raw/manifest.json

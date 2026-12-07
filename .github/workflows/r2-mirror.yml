@@ -3,8 +3,8 @@ name: Mirror registry files to R2
 # Copies every file listed in datasets/*/metadata.yaml to the Cloudflare R2 bucket, keyed by its
 # SHA-256 (sha256/<hash>), so the bytes have a second home outside git. Files already in the bucket
 # are skipped and each new upload is hashed back from R2. Once a month every object is downloaded
-# and hashed, and a mismatch opens an issue. Each run writes manifests/<commit>.json and
-# manifests/latest.json. Details in scripts/mirror_to_r2.py.
+# and hashed, and a mismatch opens an issue. Only successful runs write manifests/<commit>.json and
+# manifests/latest.json. Manual audit-only runs never modify the bucket. Details in scripts/mirror_to_r2.py.
 #
 # The repository is public, so the secrets are used only on pushes to main, the schedule and
 # manual runs, never on pull requests. The token can only read and write objects in this one bucket.
@@ -25,6 +25,10 @@ on:
         description: "Download every object and check its SHA-256"
         type: boolean
         default: false
+      audit_only:
+        description: "Verify all current objects without modifying the bucket or manifests"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -36,10 +40,29 @@ concurrency:
 
 jobs:
   mirror:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 60
 
     steps:
+      # Fails before any work, naming missing settings only (values are never printed).
+      - name: Check the R2 configuration
+        env:
+          HAS_ACCOUNT: ${{ secrets.R2_ACCOUNT_ID != '' }}
+          HAS_BUCKET: ${{ secrets.R2_BUCKET != '' }}
+          HAS_KEY: ${{ secrets.R2_ACCESS_KEY_ID != '' }}
+          HAS_SECRET: ${{ secrets.R2_SECRET_ACCESS_KEY != '' }}
+        run: |
+          missing=""
+          [ "$HAS_ACCOUNT" = true ] || missing="$missing R2_ACCOUNT_ID"
+          [ "$HAS_BUCKET" = true ] || missing="$missing R2_BUCKET"
+          [ "$HAS_KEY" = true ] || missing="$missing R2_ACCESS_KEY_ID"
+          [ "$HAS_SECRET" = true ] || missing="$missing R2_SECRET_ACCESS_KEY"
+          if [ -n "$missing" ]; then
+            echo "::error::Repository secrets not set:$missing"
+            exit 1
+          fi
+
       - name: Check out the repository
         uses: actions/checkout@v7
 
@@ -64,8 +87,11 @@ jobs:
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
           R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
           VERIFY_ALL: ${{ github.event_name == 'schedule' || inputs.verify_all == true }}
+          AUDIT_ONLY: ${{ inputs.audit_only == true }}
         run: |
-          if [ "$VERIFY_ALL" = "true" ]; then
+          if [ "$AUDIT_ONLY" = "true" ]; then
+            python scripts/mirror_to_r2.py --audit-only
+          elif [ "$VERIFY_ALL" = "true" ]; then
             python scripts/mirror_to_r2.py --verify-all
           else
             python scripts/mirror_to_r2.py

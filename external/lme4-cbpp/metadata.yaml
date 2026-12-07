@@ -1,0 +1,49 @@
+schema_version: 1
+status: external-reference
+id: lme4-cbpp
+title: "Contagious bovine pleuropneumonia in 15 Ethiopian herds (Lesnoff et al. 2004): 56 herd-periods of serological incidence, from the R package lme4 via a pinned Rdatasets CSV"
+publisher: "Data from Lesnoff, Laval, Bonnet, Abdicho, Workalemahu, Kifle, Peyraud, Lancelot and Thiaucourt (2004); R package lme4 (Bates, Maechler, Bolker, Walker and others); CSV conversion by Rdatasets (Vincent Arel-Bundock)"
+source_url: "https://github.com/lme4/lme4/"
+source_commit: "1dcc2bf5f955cc1224a3e1307256e1fe86b68dae"
+source_path: "csv/lme4/cbpp.csv"
+license:
+  name: "GPL-2 | GPL-3 (R package lme4, GPL (>= 2))"
+  url: "https://cran.r-project.org/package=lme4"
+redistribution: allowed
+storage: third-party-mirror
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: allowed
+  attribution_required: true
+  note: >-
+    Columns rownames, herd (1-15), incidence (new serological cases in the period), size (herd size at
+    the start of the period) and period (1-4). 56 rows, 99 cases in 842 animal-periods. This is the
+    cbpp file of the lme4 examples, not the extended cbpp2 that matches Table 1 of Lesnoff et al. The
+    consumer reads the Rdatasets CSV conversion pinned to commit
+    1dcc2bf5f955cc1224a3e1307256e1fe86b68dae, checks the SHA-256 below and rebuilds every table at each
+    run. Cite Lesnoff et al. (2004), Within-herd spread of contagious bovine pleuropneumonia in Ethiopian
+    highlands, Preventive Veterinary Medicine 64(1), 27-40. No bytes are mirrored here.
+consumers:
+  - medium-blog/glmm-laplace-vs-quadrature
+resolution:
+  review_status: actionable
+  last_reviewed: 2026-12-05
+  blocker_category: authoritative-source-identity
+  blocker_summary: >-
+    The bytes are a CSV conversion of the lme4 data object made by Rdatasets, not the data/cbpp.rda file
+    shipped in the lme4 source package; the two were not compared. A Laplace fit to the CSV reproduces
+    lme4's published estimates to the fourth decimal.
+  evidence:
+    - "https://github.com/vincentarelbundock/Rdatasets/blob/1dcc2bf5f955cc1224a3e1307256e1fe86b68dae/csv/lme4/cbpp.csv"
+    - "https://github.com/vincentarelbundock/Rdatasets/blob/1dcc2bf5f955cc1224a3e1307256e1fe86b68dae/doc/lme4/cbpp.html"
+  next_action: >-
+    Compare the CSV with data(cbpp) from a pinned lme4 release before any canonical promotion.
+  terminal: false
+medium_blog:
+  folder: glmm-laplace-vs-quadrature
+  retrieved: "2026-12-05"
+  files:
+    - path: "raw/cbpp.csv"
+      url: "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/1dcc2bf5f955cc1224a3e1307256e1fe86b68dae/csv/lme4/cbpp.csv"
+      bytes: 708
+      sha256: "8919ad586aabfa75fa3b3ece7ad7b398c7b31bf17467f17c304cbec86afa910a"

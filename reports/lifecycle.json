@@ -131,6 +131,14 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "eurostat-engel-basic-needs-2026-12-06",
+      "preferred_dataset_id": "eurostat-engel-basic-needs-2026-12-06",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "eurostat-eu-convergence-education",
       "preferred_dataset_id": "eurostat-eu-convergence-education",
       "rationale": null,
@@ -211,8 +219,24 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "eurostat-portugal-births-age-groups-2026-12-02",
+      "preferred_dataset_id": "eurostat-portugal-births-age-groups-2026-12-02",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "eurostat-portugal-government-finance-2026-12-01",
       "preferred_dataset_id": "eurostat-portugal-government-finance-2026-12-01",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "eurostat-portugal-population-revision-2026-12-05",
+      "preferred_dataset_id": "eurostat-portugal-population-revision-2026-12-05",
       "rationale": null,
       "status": "current"
     },
@@ -253,6 +277,14 @@
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "eurostat-urban-audit-cities-fuas-2026-12-01",
       "preferred_dataset_id": "eurostat-urban-audit-cities-fuas-2026-12-01",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "eurostat-wages-house-prices-2026-12-07",
+      "preferred_dataset_id": "eurostat-wages-house-prices-2026-12-07",
       "rationale": null,
       "status": "current"
     },
@@ -315,8 +347,40 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "new-york-dance-clubs-1977-2018-2026-12-03",
+      "preferred_dataset_id": "new-york-dance-clubs-1977-2018-2026-12-03",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "nypd-murders-1939-2017-2026-12-03",
+      "preferred_dataset_id": "nypd-murders-1939-2017-2026-12-03",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "oecd-household-balance-sheets-usa-deu-2026-12-04",
+      "preferred_dataset_id": "oecd-household-balance-sheets-usa-deu-2026-12-04",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "oecd-household-distribution-sector-debt-2026-12-01",
       "preferred_dataset_id": "oecd-household-distribution-sector-debt-2026-12-01",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "oecd-migration-employment-portugal-2026-12-05",
+      "preferred_dataset_id": "oecd-migration-employment-portugal-2026-12-05",
       "rationale": null,
       "status": "current"
     },
@@ -363,6 +427,46 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "portugal-electronic-music-1990s-2026-12-02",
+      "preferred_dataset_id": "portugal-electronic-music-1990s-2026-12-02",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "portugal-gdp-population-revision-anchors-2026-12-05",
+      "preferred_dataset_id": "portugal-gdp-population-revision-anchors-2026-12-05",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "san-francisco-dance-floor-1966-2025-2026-12-04",
+      "preferred_dataset_id": "san-francisco-dance-floor-1966-2025-2026-12-04",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "sf-rent-board-ellis-notices-1997-2026-2026-12-04",
+      "preferred_dataset_id": "sf-rent-board-ellis-notices-1997-2026-2026-12-04",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "sfdph-aids-cases-deaths-1980-2025-2026-12-04",
+      "preferred_dataset_id": "sfdph-aids-cases-deaths-1980-2025-2026-12-04",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "shi-2026-ssb-adhd-study-estimates",
       "preferred_dataset_id": "shi-2026-ssb-adhd-study-estimates",
       "rationale": null,
@@ -387,8 +491,24 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "tennessee-project-star",
+      "preferred_dataset_id": "tennessee-project-star",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "world-bank-cwon-2024-gdp-resilience-2026-11-26",
       "preferred_dataset_id": "world-bank-cwon-2024-gdp-resilience-2026-11-26",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "world-bank-portugal-gdp-history-2026-12-05",
+      "preferred_dataset_id": "world-bank-portugal-gdp-history-2026-12-05",
       "rationale": null,
       "status": "current"
     },
@@ -550,6 +670,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "eurostat-engel-basic-needs-2026-12-06",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-engel-basic-needs-2026-12-06",
+      "replacement_chain": [
+        "eurostat-engel-basic-needs-2026-12-06"
+      ],
+      "status": "active",
+      "title": "Eurostat: household budgets by income fifth in every survey wave 1988-2020, HICP prices and weights for food, rent and energy, and EU-SILC housing costs, tenure and deprivation by poverty status, retrieved 6 December 2026"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "eurostat-eu-convergence-education",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -700,6 +835,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "eurostat-portugal-births-age-groups-2026-12-02",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-portugal-births-age-groups-2026-12-02",
+      "replacement_chain": [
+        "eurostat-portugal-births-age-groups-2026-12-02"
+      ],
+      "status": "active",
+      "title": "Eurostat: live births and population by five-year age group, Portugal, 1960-2025"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "eurostat-portugal-government-finance-2026-12-01",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -709,6 +859,21 @@
       ],
       "status": "active",
       "title": "Eurostat Portugal general government debt, deficit, interest, GDP and bond yields (snapshot 2026-12-01)"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eurostat-portugal-population-revision-2026-12-05",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-portugal-population-revision-2026-12-05",
+      "replacement_chain": [
+        "eurostat-portugal-population-revision-2026-12-05"
+      ],
+      "status": "active",
+      "title": "Eurostat: Portugal national accounts, two population bases, price levels and LFS employment rates, retrieved 5 December 2026"
     },
     {
       "active_consumer_count": 1,
@@ -784,6 +949,21 @@
       ],
       "status": "active",
       "title": "Eurostat city statistics (Urban Audit) for cities and functional urban areas, with national-accounts employment (snapshot 2026-12-01)"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eurostat-wages-house-prices-2026-12-07",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-wages-house-prices-2026-12-07",
+      "replacement_chain": [
+        "eurostat-wages-house-prices-2026-12-07"
+      ],
+      "status": "active",
+      "title": "Eurostat: net earnings at low and average wages, statutory minimum wages and the house price index for the EU27 and member states, retrieved 7 December 2026"
     },
     {
       "active_consumer_count": 1,
@@ -906,6 +1086,66 @@
       "title": "INE Portugal: median new-lease rents, 2025"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "neso-tec-register-2026-12-04",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "neso-tec-register-2026-12-04",
+      "replacement_chain": [
+        "neso-tec-register-2026-12-04"
+      ],
+      "status": "active",
+      "title": "Transmission Entry Capacity (TEC) register, Great Britain (snapshot 2026-12-07)"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "new-york-dance-clubs-1977-2018-2026-12-03",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "new-york-dance-clubs-1977-2018-2026-12-03",
+      "replacement_chain": [
+        "new-york-dance-clubs-1977-2018-2026-12-03"
+      ],
+      "status": "active",
+      "title": "New York dance clubs, 1977-2018: venues and parties, policing and real estate events, and reported figures"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "nypd-murders-1939-2017-2026-12-03",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "nypd-murders-1939-2017-2026-12-03",
+      "replacement_chain": [
+        "nypd-murders-1939-2017-2026-12-03"
+      ],
+      "status": "active",
+      "title": "New York City murders, 1939-2017: the NYPD historical murder count table"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "oecd-household-balance-sheets-usa-deu-2026-12-04",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "oecd-household-balance-sheets-usa-deu-2026-12-04",
+      "replacement_chain": [
+        "oecd-household-balance-sheets-usa-deu-2026-12-04"
+      ],
+      "status": "active",
+      "title": "OECD financial dashboard, every measure, United States and Germany: household balance sheets and the composition of household financial assets"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -919,6 +1159,36 @@
       ],
       "status": "active",
       "title": "OECD: debt and net lending by sector, distributional household accounts by income quintile, and wealth distribution, euro area members and the United States"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "oecd-migration-employment-portugal-2026-12-05",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "oecd-migration-employment-portugal-2026-12-05",
+      "replacement_chain": [
+        "oecd-migration-employment-portugal-2026-12-05"
+      ],
+      "status": "active",
+      "title": "OECD International Migration Database: employment by place of birth and education, Portugal, from 2005, retrieved 5 December 2026"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "oecd-msti-innovation-convergence-2026-12-07",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "oecd-msti-innovation-convergence-2026-12-07",
+      "replacement_chain": [
+        "oecd-msti-innovation-convergence-2026-12-07"
+      ],
+      "status": "active",
+      "title": "OECD MSTI: gross domestic and business enterprise R&D expenditure (% of GDP), seven convergence economies, 1995–2024"
     },
     {
       "active_consumer_count": 1,
@@ -996,6 +1266,21 @@
       "title": "ONS Explore Local Statistics: Gross median weekly pay"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "parlgov-2024-v1",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "parlgov-2024-v1",
+      "replacement_chain": [
+        "parlgov-2024-v1"
+      ],
+      "status": "active",
+      "title": "ParlGov 2024 V1: complete SQLite database and codebook"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -1009,6 +1294,81 @@
       ],
       "status": "active",
       "title": "Portal BASE (IMPIC): Portuguese public contracts 2012–2026, pseudonymised extract of the 29 November 2026 files"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "portugal-electronic-music-1990s-2026-12-02",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "portugal-electronic-music-1990s-2026-12-02",
+      "replacement_chain": [
+        "portugal-electronic-music-1990s-2026-12-02"
+      ],
+      "status": "active",
+      "title": "Portuguese electronic dance music, 1982-2026: a dated timeline, reported figures and Kaos Records catalogue milestones"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "portugal-gdp-population-revision-anchors-2026-12-05",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "portugal-gdp-population-revision-anchors-2026-12-05",
+      "replacement_chain": [
+        "portugal-gdp-population-revision-anchors-2026-12-05"
+      ],
+      "status": "active",
+      "title": "Portugal GDP per capita and the 2026 population revision: declared remuneration per job, official anchors and rebenchmarking episodes"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "san-francisco-dance-floor-1966-2025-2026-12-04",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "san-francisco-dance-floor-1966-2025-2026-12-04",
+      "replacement_chain": [
+        "san-francisco-dance-floor-1966-2025-2026-12-04"
+      ],
+      "status": "active",
+      "title": "San Francisco dance floors, 1966-2025: venues and parties, dated events, Burning Man population and reported figures"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "sf-rent-board-ellis-notices-1997-2026-2026-12-04",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "sf-rent-board-ellis-notices-1997-2026-2026-12-04",
+      "replacement_chain": [
+        "sf-rent-board-ellis-notices-1997-2026-2026-12-04"
+      ],
+      "status": "active",
+      "title": "San Francisco Ellis Act eviction notices filed with the Rent Board, 1997-98 to 2025-26"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "sfdph-aids-cases-deaths-1980-2025-2026-12-04",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "sfdph-aids-cases-deaths-1980-2025-2026-12-04",
+      "replacement_chain": [
+        "sfdph-aids-cases-deaths-1980-2025-2026-12-04"
+      ],
+      "status": "active",
+      "title": "San Francisco AIDS diagnoses, deaths and persons living with AIDS, 1980-2025 (SFDPH Table 10)"
     },
     {
       "active_consumer_count": 1,
@@ -1060,6 +1420,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "tennessee-project-star",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "tennessee-project-star",
+      "replacement_chain": [
+        "tennessee-project-star"
+      ],
+      "status": "active",
+      "title": "Project STAR: the Tennessee class-size experiment, 1985-1989 (student-level public-access file as shipped in the R package AER)"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "ucdp-ged-25-1",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -1101,6 +1476,21 @@
       "title": "World Bank CWON 2024: real wealth per capita and components, 33 requested countries, 1995–2020"
     },
     {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "world-bank-portugal-gdp-history-2026-12-05",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "world-bank-portugal-gdp-history-2026-12-05",
+      "replacement_chain": [
+        "world-bank-portugal-gdp-history-2026-12-05"
+      ],
+      "status": "active",
+      "title": "World Bank WDI: eight Portugal indicators, full history (GDP, deflator, population, labour force), retrieved 5 December 2026"
+    },
+    {
       "active_consumer_count": 2,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -1114,6 +1504,21 @@
       ],
       "status": "active",
       "title": "World Bank WDI: GDP, population and sectoral value added, 33 countries, 1995–2025"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "world-bank-wdi-innovation-convergence-2026-12-07",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "world-bank-wdi-innovation-convergence-2026-12-07",
+      "replacement_chain": [
+        "world-bank-wdi-innovation-convergence-2026-12-07"
+      ],
+      "status": "active",
+      "title": "World Bank WDI: innovation, R&D and patent activity in seven convergence economies, 1995–2024"
     },
     {
       "active_consumer_count": 1,
@@ -1134,10 +1539,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 51,
-    "active_count": 48,
-    "canonical_dataset_count": 48,
-    "current_consumer_relationship_count": 51,
+    "active_consumer_relationship_count": 66,
+    "active_count": 67,
+    "canonical_dataset_count": 67,
+    "current_consumer_relationship_count": 66,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,

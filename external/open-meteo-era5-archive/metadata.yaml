@@ -1,0 +1,42 @@
+schema_version: 1
+status: external-reference
+id: open-meteo-era5-archive
+title: ERA5 hourly reanalysis at single grid cells, served by the Open-Meteo historical weather API
+publisher: 'Open-Meteo (data: Copernicus Climate Change Service, ECMWF ERA5)'
+source_url: https://open-meteo.com/en/docs/historical-weather-api
+doi: 10.24381/cds.adbb2d47
+license:
+  name: CC BY 4.0 (Open-Meteo data); ERA5 is Copernicus Climate Change Service information and is credited as such
+  url: https://creativecommons.org/licenses/by/4.0/
+redistribution: allowed-with-attribution
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: allowed-with-attribution
+  attribution_required: true
+  note: 'One CSV per grid cell and calendar year from https://archive-api.open-meteo.com/v1/archive with models=era5, timezone=GMT
+    and hourly wind_speed_100m (m/s, instantaneous), shortwave_radiation (W/m2, mean of the preceding hour) and temperature_2m
+    (degrees C, instantaneous). Responses for closed periods are identical on repeated requests and are pinned by size and
+    SHA-256; a reprocessing upstream would stop them matching. The free API limits requests per minute, hour and day, so a
+    full download of a consumer takes up to an hour on a runner and is cached. Attribution: Weather data by Open-Meteo.com;
+    Hersbach et al. (2020), ERA5 hourly data on single levels, Copernicus Climate Change Service.'
+consumers:
+- medium-blog/merit-order-effect
+- medium-blog/battery-predict-then-optimise
+- medium-blog/wind-solar-elcc
+medium_blog:
+  contracts:
+  - folder: merit-order-effect
+    contract: data_sources/merit-order-effect.json
+    uses: eighteen cells (eight in Germany, one each in Denmark and the Netherlands, eight in Texas), 2015 to 2025
+  - folder: battery-predict-then-optimise
+    contract: data_sources/battery-predict-then-optimise.json
+    branch: battery-predict-then-optimise
+    uses: the eight Texas cells, 2019 to 2025, the same files as merit-order-effect
+  - folder: wind-solar-elcc
+    contract: data_sources/wind-solar-elcc.json
+    branch: wind-solar-elcc
+    uses: 'three Texas cells (Dallas-Fort Worth, Houston, San Antonio): 2015 to 2025 from merit-order-effect, and
+      temperature_2m alone for 1980 to 2014, new files, so that the weather years of the reliability model reach back
+      to 1980'
+  retrieved: '2026-12-05'

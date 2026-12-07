@@ -8,7 +8,14 @@ name: Private R2 backups of restricted sources
 # never printed. Details in scripts/backup_restricted_to_r2.py.
 #
 # The repository is public, so the secrets are used only on pushes to main, the schedule and manual
-# runs, never on pull requests.
+# runs from main, never on pull requests or other branches.
+#
+# Credentials: R2_ACCOUNT_ID, R2_BUCKET and optional R2_ENDPOINT as for r2-mirror.yml. The key pair is
+# R2_RESTRICTED_ACCESS_KEY_ID / R2_RESTRICTED_SECRET_ACCESS_KEY when both are set (a token used only
+# for this workflow, so it can be rotated or revoked on its own), otherwise R2_ACCESS_KEY_ID /
+# R2_SECRET_ACCESS_KEY. Setting only one of the restricted pair fails the run. R2 tokens are scoped to
+# whole buckets, so either token can also reach the public mirror's objects in the same bucket; only a
+# separate bucket would isolate restricted/ from sha256/.
 
 on:
   push:
@@ -37,10 +44,40 @@ concurrency:
 
 jobs:
   backup:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 30
 
     steps:
+      # Fails before any work, naming missing settings only (values are never printed).
+      - name: Check the R2 configuration
+        env:
+          HAS_ACCOUNT: ${{ secrets.R2_ACCOUNT_ID != '' }}
+          HAS_BUCKET: ${{ secrets.R2_BUCKET != '' }}
+          HAS_KEY: ${{ secrets.R2_ACCESS_KEY_ID != '' }}
+          HAS_SECRET: ${{ secrets.R2_SECRET_ACCESS_KEY != '' }}
+          HAS_RESTRICTED_KEY: ${{ secrets.R2_RESTRICTED_ACCESS_KEY_ID != '' }}
+          HAS_RESTRICTED_SECRET: ${{ secrets.R2_RESTRICTED_SECRET_ACCESS_KEY != '' }}
+        run: |
+          missing=""
+          [ "$HAS_ACCOUNT" = true ] || missing="$missing R2_ACCOUNT_ID"
+          [ "$HAS_BUCKET" = true ] || missing="$missing R2_BUCKET"
+          if [ "$HAS_RESTRICTED_KEY" != "$HAS_RESTRICTED_SECRET" ]; then
+            echo "::error::Set both R2_RESTRICTED_ACCESS_KEY_ID and R2_RESTRICTED_SECRET_ACCESS_KEY, or neither."
+            exit 1
+          fi
+          if [ "$HAS_RESTRICTED_KEY" = true ]; then
+            echo "Key pair: R2_RESTRICTED_* (dedicated token)" >> "$GITHUB_STEP_SUMMARY"
+          else
+            [ "$HAS_KEY" = true ] || missing="$missing R2_ACCESS_KEY_ID"
+            [ "$HAS_SECRET" = true ] || missing="$missing R2_SECRET_ACCESS_KEY"
+            echo "Key pair: R2_* (shared with r2-mirror.yml)" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          if [ -n "$missing" ]; then
+            echo "::error::Repository secrets not set:$missing"
+            exit 1
+          fi
+
       - name: Check out the repository
         uses: actions/checkout@v7
 
@@ -60,8 +97,8 @@ jobs:
       - name: Back up restricted sources
         env:
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
-          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
-          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_RESTRICTED_ACCESS_KEY_ID || secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_RESTRICTED_SECRET_ACCESS_KEY || secrets.R2_SECRET_ACCESS_KEY }}
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
           R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
           VERIFY_ALL: ${{ github.event_name == 'schedule' || inputs.verify_all == true }}

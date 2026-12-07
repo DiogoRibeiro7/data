@@ -1,0 +1,57 @@
+schema_version: 1
+status: external-reference
+id: snap-cit-hepth
+title: "SNAP cit-HepTh: arXiv HEP-TH citation network (27,770 papers, 352,807 citations), from pinned GitHub copies"
+publisher: "Stanford Network Analysis Project (Jure Leskovec); data from the arXiv, released for the 2003 KDD Cup (Gehrke, Ginsparg and Kleinberg)"
+source_url: "https://snap.stanford.edu/data/cit-HepTh.html"
+source_commit: "094ff65bfdf1f51637755f57934114cd0f17d3be"
+source_path: "cit-HepTh.txt"
+license:
+  name: "Unresolved (no licence stated on the SNAP dataset page; citation requested)"
+  url: "https://snap.stanford.edu/data/cit-HepTh.html"
+redistribution: unresolved
+storage: third-party-mirror
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: unresolved
+  attribution_required: true
+  note: >-
+    The SNAP edge list (citing paper, cited paper; old-style arXiv identifiers stored as integers),
+    read from the third-party GitHub copy MridulS/euroscipy-networkx pinned to commit
+    094ff65bfdf1f51637755f57934114cd0f17d3be, with Azzaare/multiplex-carbonara at
+    c911bd08aa4120a3ebf099b03eb1fa1670a3a255 as a mirror whose file differs only in its comment header
+    (same 352,807 edges, its own SHA-256 below). No HEP-TH dates file is used: the files named
+    cit-HepTh-dates.txt in both copies are the HEP-PH dates file (see snap-cit-hepph), so the consumer
+    takes each paper's month from its identifier. Consumers verify the SHA-256 and rebuild every table at
+    each run. Cite Leskovec, Kleinberg and Faloutsos (2005), Graphs over time, KDD 2005, and Gehrke,
+    Ginsparg and Kleinberg (2003), Overview of the 2003 KDD Cup, SIGKDD Explorations 5(2), 149-151. No
+    bytes are mirrored here.
+consumers:
+  - medium-blog/preferential-attachment-citations
+resolution:
+  review_status: actionable
+  last_reviewed: 2026-12-05
+  blocker_category: authoritative-source-identity
+  blocker_summary: >-
+    The bytes come from pinned third-party GitHub copies; they were not compared with cit-HepTh.txt.gz on
+    snap.stanford.edu, which the retrieval environment could not reach. Both copies carry SNAP's 352,807
+    edges.
+  evidence:
+    - "https://snap.stanford.edu/data/cit-HepTh.html"
+    - "https://github.com/MridulS/euroscipy-networkx/tree/094ff65bfdf1f51637755f57934114cd0f17d3be"
+  next_action: >-
+    Compare the edge list with cit-HepTh.txt.gz from SNAP, obtain the HEP-TH dates file from SNAP itself,
+    and confirm the terms of reuse before any canonical promotion.
+  terminal: false
+medium_blog:
+  folder: preferential-attachment-citations
+  retrieved: "2026-12-05"
+  files:
+    - path: "raw/cit-HepTh.txt"
+      url: "https://raw.githubusercontent.com/MridulS/euroscipy-networkx/094ff65bfdf1f51637755f57934114cd0f17d3be/cit-HepTh.txt"
+      bytes: 5576648
+      sha256: "202f2e347722bb39882e1f9ad575440eadb7b7aefc4f6e35f948a428d7bb11ff"
+    - path: "raw/cit-HepTh-mirror.txt"
+      url: "https://raw.githubusercontent.com/Azzaare/multiplex-carbonara/c911bd08aa4120a3ebf099b03eb1fa1670a3a255/Cit-HepTh.txt"
+      bytes: 5576851
+      sha256: "556bd671a7a0e15bd6921d22d9599a17b53b41c6a46b766fbaf768f1d39643b2"

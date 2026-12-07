@@ -1,0 +1,51 @@
+name: Acquire innovation convergence candidates
+
+# WDI was successfully acquired in run 47799793355 and is pinned in the
+# registry. Only the failed OECD provider is retried automatically on merge.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/acquire_innovation_convergence.py'
+      - '.github/workflows/acquire-innovation-convergence.yml'
+  workflow_dispatch:
+    inputs:
+      provider:
+        description: Explicit provider for a deliberate new candidate acquisition
+        type: choice
+        options: [oecd, wdi]
+        default: oecd
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: innovation-convergence-candidate
+  cancel-in-progress: false
+
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PROVIDER: ${{ inputs.provider || 'oecd' }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Validate acquisition logic offline
+        run: python -m unittest discover -s tests -p test_acquire_innovation_convergence.py -v
+      - name: Retrieve and validate exact source responses
+        run: |
+          python scripts/acquire_innovation_convergence.py --provider "$PROVIDER" --output "$RUNNER_TEMP/innovation/$PROVIDER"
+          cat "$RUNNER_TEMP/innovation/$PROVIDER/manifest.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: innovation-convergence-${{ env.PROVIDER }}-candidate
+          path: ${{ runner.temp }}/innovation/${{ env.PROVIDER }}/
+          if-no-files-found: error
+          retention-days: 7

@@ -1,0 +1,195 @@
+{
+  "countries": [
+    "CZE",
+    "DEU",
+    "ESP",
+    "JPN",
+    "POL",
+    "PRT",
+    "USA"
+  ],
+  "end": 2024,
+  "files": [
+    {
+      "bytes": 118354,
+      "content_type": "application/vnd.sdmx.data+csv; labels=name; version=2; charset=utf-8",
+      "coverage": {
+        "B": {
+          "CZE": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "DEU": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "ESP": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "JPN": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "POL": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "PRT": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "USA": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          }
+        },
+        "G": {
+          "CZE": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "DEU": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "ESP": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "JPN": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "POL": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "PRT": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "USA": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          }
+        }
+      },
+      "dataset": "DSD_MSTI@DF_MSTI",
+      "http_etag": null,
+      "http_last_modified": "2023-11-14",
+      "measure_labels": {
+        "B": [
+          "Business Enterprise Expenditure on R&D (BERD)"
+        ],
+        "G": [
+          "Gross Domestic Expenditure on R&D (GERD)"
+        ]
+      },
+      "observation_status_counts": {
+        "(blank)": 312,
+        "B": 26,
+        "D": 44,
+        "E": 22,
+        "P": 16
+      },
+      "path": "msti_gerd_berd_pct_gdp.csv",
+      "price_base_transformation": {
+        "B": [
+          [
+            "_Z",
+            "_Z"
+          ]
+        ],
+        "G": [
+          [
+            "_Z",
+            "_Z"
+          ]
+        ]
+      },
+      "response_url": "https://sdmx.oecd.org/public/rest/data/OECD.STI.STP,DSD_MSTI@DF_MSTI,1.3/CZE+DEU+ESP+JPN+POL+PRT+USA.A.B+G.PT_B1GQ..?startPeriod=1995&endPeriod=2024&format=csvfilewithlabels&dimensionAtObservation=AllDimensions",
+      "retrieved_utc": "2026-12-07T13:59:33.882734+00:00",
+      "sha256": "5b0fd010270ce198b8ab3159426cc5694371b864aba11250d58172b44d85cb07",
+      "structure_id": "OECD.STI.STP:DSD_MSTI@DF_MSTI(1.3)",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.STI.STP,DSD_MSTI@DF_MSTI,1.3/CZE+DEU+ESP+JPN+POL+PRT+USA.A.B+G.PT_B1GQ..?startPeriod=1995&endPeriod=2024&format=csvfilewithlabels&dimensionAtObservation=AllDimensions"
+    }
+  ],
+  "proposal": "https://github.com/DiogoRibeiro7/data/issues/366",
+  "publisher": "OECD",
+  "reuse_policy": "https://www.oecd.org/en/about/terms-conditions.html",
+  "review_required": true,
+  "schema_version": 1,
+  "start": 1995,
+  "status": "candidate-not-canonical"
+}

@@ -1,0 +1,51 @@
+schema_version: 1
+id: new-york-dance-clubs-1977-2018-2026-12-03
+title: 'New York dance clubs, 1977-2018: venues and parties, policing and real estate events, and reported figures'
+description: Three small tables compiled by hand from public sources for an essay on New York dance club culture from
+  the late 1980s to 2001. Sixteen venues and parties with their opening and closing years and the primary and secondary
+  cause of each closing, twenty-two dated events on licensing, policing, galleries and rezoning, and seventeen reported
+  figures with their basis. Every row carries the URL of the source used.
+domain:
+- music
+- culture
+- nightlife
+- united-states
+- urban-history
+source:
+  publisher: Diogo Ribeiro (compilation of public sources listed per row)
+  url: https://github.com/DiogoRibeiro7/data/tree/main/datasets/new-york-dance-clubs-1977-2018-2026-12-03
+  retrieved_at: '2026-12-03'
+  snapshot: Author compilation from sources retrieved on 3 December 2026
+license:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistribution: allowed
+citation:
+  text: 'Ribeiro, D. (2026). New York dance clubs, 1977-2018: venues and parties, policing and real estate events, and
+    reported figures. DiogoRibeiro7/data, dataset new-york-dance-clubs-1977-2018-2026-12-03. CC BY 4.0.'
+files:
+- path: raw/venues.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 8f78b9926ca4fa80d38e3cc992cb177dd5c93dc849e89e7f0573b4d089f66dfb
+  row_count: 16
+  column_count: 14
+  notes: 'Sixteen venues and parties named in the essay, one row per venue run (the Limelight has two). kind is megaclub, dj_club or party. cause_primary and cause_secondary are policing_licensing, real_estate, business_other or running, coded from the cited source, with business_other used where the source gives no reason. last_documented holds the last year a running or periodic party is documented. A selection, not a census of New York clubs.'
+- path: raw/events.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: e3de87de5dae7aab5b1c10a31401320ccb53d2a41a5a834961f73163cafc7d78
+  row_count: 22
+  column_count: 8
+  notes: 'Twenty-two dated events from 1926 to 2023: the Cabaret Law and its repeal, policing and licensing actions, the Giuliani terms, gallery openings in West Chelsea, the 2005 rezoning, the High Line and conversions of former club buildings. date is ISO where the source gives a day or month.'
+- path: raw/reported_figures.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 0d27562caf526624fda5d8f0ca252eeebb0071ececcb829dceb43bf7f85da4e3
+  row_count: 17
+  column_count: 8
+  notes: 'Long format, one reported figure per row, with the basis of each: capacities, crowd sizes, prices, sound power, an industry association''s figures for the nightclub economy, cabaret licence counts and gallery and club counts in West Chelsea. None is audited.'
+lineage: []

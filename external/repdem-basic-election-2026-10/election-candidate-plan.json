@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "profile": "repdem-election-2026-10",
+  "release": "2026.10",
+  "registry_commit": "db57753126df738ab60347a8c6791aec9084c387",
+  "storage": "local-only",
+  "local_research_access_reviewed": false,
+  "review_note": "Review local research rights and document the election codebook's 2026.09/34-country/July cutoff versus the 2026.10 page's 33-country/September cutoff before changing this gate. This is a candidate plan, not an accepted snapshot.",
+  "files": [
+    {
+      "role": "elections",
+      "filename": "repdem-election-dataset-oct-2026.csv",
+      "format": "csv",
+      "url": "https://repdem.org/index.php/download/128/election-dataset/5563/repdem-election-dataset-oct-2026.csv"
+    },
+    {
+      "role": "alliances",
+      "filename": "repdem-election-dataset-alliances-oct-2026.csv",
+      "format": "csv",
+      "url": "https://repdem.org/index.php/download/128/election-dataset/5575/repdem-election-dataset-alliances-oct-2026.csv"
+    },
+    {
+      "role": "election_codebook",
+      "filename": "repdem-election-dataset-codebook-oct-2026.pdf",
+      "format": "pdf",
+      "url": "https://repdem.org/index.php/download/128/election-dataset/5566/repdem-election-dataset-codebook-oct-2026.pdf"
+    },
+    {
+      "role": "party_codebook",
+      "filename": "repdem-party-codebook-oct-2026.pdf",
+      "format": "pdf",
+      "url": "https://repdem.org/index.php/download/128/election-dataset/5567/repdem-party-codebook-oct-2026.pdf"
+    }
+  ]
+}

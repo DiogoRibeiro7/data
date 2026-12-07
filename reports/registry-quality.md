@@ -5,21 +5,21 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **48**
-- Canonical files: **333**
-- Files with verified SHA-256: **333**
-- Canonical datasets with complete licence metadata: **48**
+- Canonical datasets: **67**
+- Canonical files: **410**
+- Files with verified SHA-256: **410**
+- Canonical datasets with complete licence metadata: **67**
 
 ## External sources
 
-- External source records: **107**
-- Redistribution resolved / unresolved: **54 / 53**
-- Sources pinned to an immutable Git commit: **16**
+- External source records: **129**
+- Redistribution resolved / unresolved: **68 / 61**
+- Sources pinned to an immutable Git commit: **23**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **39**
-- Source usage references: **99**
+- Referenced consumer repositories: **52**
+- Source usage references: **129**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -27,24 +27,32 @@ External source usage annotations:
 - `displacement-risk-lab-dynamodb`
 - `ds-projects-portfolio`
 - `empirical-analysis-r`
+- `medium-blog/agent-equivalence-tests`
 - `medium-blog/airline-operations-optimization`
+- `medium-blog/battery-predict-then-optimise`
 - `medium-blog/curvature-prior`
 - `medium-blog/decoding-loops`
 - `medium-blog/estado-novo-legacy`
 - `medium-blog/europe-industrial-regions`
+- `medium-blog/glmm-laplace-vs-quadrature`
 - `medium-blog/growth-finite-world`
 - `medium-blog/letter-loops`
 - `medium-blog/llm-spending-centre`
 - `medium-blog/long-horizon-stock-risk`
+- `medium-blog/merit-order-effect`
 - `medium-blog/model-swap-tails`
 - `medium-blog/oecd-health-austerity`
 - `medium-blog/oecd-health-spending-outcomes`
+- `medium-blog/outage-extreme-days`
 - `medium-blog/pca-monitoring-pumps`
 - `medium-blog/portugal-realtime-output-gap`
 - `medium-blog/post-cutoff-forecasting`
+- `medium-blog/preferential-attachment-citations`
 - `medium-blog/psd-name-outlived-party`
+- `medium-blog/queue-competing-risks`
 - `medium-blog/ranking-extremes`
 - `medium-blog/rent-or-buy-us`
+- `medium-blog/retrieval-stage-eval`
 - `medium-blog/social-contract-break-dates`
 - `medium-blog/spending-line-multipliers`
 - `medium-blog/stock-buybacks-ceo-wealth`
@@ -52,6 +60,11 @@ External source usage annotations:
 - `medium-blog/suffrage-public-health`
 - `medium-blog/sugar-rush-evidence-audit`
 - `medium-blog/uk-innovation-ownership`
+- `medium-blog/us-germany-gdp-gap`
+- `medium-blog/wild-bootstrap-few-treated`
+- `medium-blog/wind-auctions-winners-curse`
+- `medium-blog/wind-solar-droughts`
+- `medium-blog/wind-solar-elcc`
 - `medium-statistical-dynamics`
 - `perishable-inventory-decision-lab`
 - `porto-metro-demand-analysis`
@@ -64,13 +77,13 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **4**
-- Active canonical relationships: **51**
+- Active canonical relationships: **66**
 - Deprecated relationships: **0**
-- Pinned contracts: **51 / 51**
+- Pinned contracts: **66 / 66**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **47**
-- Canonical datasets with zero active consumers: **1**
-- Canonical dataset adoption coverage: **98%**
+- Canonical datasets with >=1 active consumer: **62**
+- Canonical datasets with zero active consumers: **5**
+- Canonical dataset adoption coverage: **93%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -85,10 +98,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **48**
-- Added since baseline: **46**
-- Added with active consumers: **45**
-- Added with exemptions: **1**
+- Current canonical datasets: **67**
+- Added since baseline: **65**
+- Added with active consumers: **60**
+- Added with exemptions: **5**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -102,6 +115,7 @@ Datasets added since baseline:
 - `ecb-distributional-wealth-accounts-2026-12-01`
 - `european-football-club-control-2026-27`
 - `eurostat-debt-adjustment-incidence-2026-12-01`
+- `eurostat-engel-basic-needs-2026-12-06`
 - `eurostat-eu-convergence-education`
 - `eurostat-europe-quality-of-life-2026-12-01`
 - `eurostat-food-vat-incidence`
@@ -112,12 +126,15 @@ Datasets added since baseline:
 - `eurostat-government-subsector-accounts-2026-12-01`
 - `eurostat-income-consumption-wealth-2026-12-01`
 - `eurostat-material-use`
+- `eurostat-portugal-births-age-groups-2026-12-02`
 - `eurostat-portugal-government-finance-2026-12-01`
+- `eurostat-portugal-population-revision-2026-12-05`
 - `eurostat-regional-employment-pt-2026-12-01`
 - `eurostat-rrf-government-flows-2026-12-01`
 - `eurostat-services-energy-time`
 - `eurostat-services-relative-prices`
 - `eurostat-urban-audit-cities-fuas-2026-12-01`
+- `eurostat-wages-house-prices-2026-12-07`
 - `house-techno-origins-and-earnings-2026-12-01`
 - `ibiza-tourism-clubs-history-2026-12-02`
 - `imhof-wallimann-bid-rigging-tenders-2026-12-02`
@@ -126,23 +143,42 @@ Datasets added since baseline:
 - `ine-portugal-municipal-infrastructure-2026-12-01`
 - `ine-portugal-municipal-population-2023`
 - `ine-portugal-new-lease-rents`
+- `neso-tec-register-2026-12-04`
+- `new-york-dance-clubs-1977-2018-2026-12-03`
+- `nypd-murders-1939-2017-2026-12-03`
+- `oecd-household-balance-sheets-usa-deu-2026-12-04`
 - `oecd-household-distribution-sector-debt-2026-12-01`
+- `oecd-migration-employment-portugal-2026-12-05`
+- `oecd-msti-innovation-convergence-2026-12-07`
 - `oecd-share-prices-bond-yields-cpi`
 - `oecd-trade-union-density-eu12-2026-12-02`
 - `oecd-union-density-life-expectancy-2026-12-02`
 - `ons-gross-median-weekly-pay`
+- `parlgov-2024-v1`
 - `portal-base-contracts-extract-2026-11-29`
+- `portugal-electronic-music-1990s-2026-12-02`
+- `portugal-gdp-population-revision-anchors-2026-12-05`
+- `san-francisco-dance-floor-1966-2025-2026-12-04`
+- `sf-rent-board-ellis-notices-1997-2026-2026-12-04`
+- `sfdph-aids-cases-deaths-1980-2025-2026-12-04`
 - `shi-2026-ssb-adhd-study-estimates`
 - `sports-franchise-relocation-1950-2025`
 - `structural-break-ar1-benchmark-2026`
+- `tennessee-project-star`
 - `unhcr-refugee-population-2024`
 - `world-bank-cwon-2024-gdp-resilience-2026-11-26`
+- `world-bank-portugal-gdp-history-2026-12-05`
 - `world-bank-wdi-gdp-resilience-2026-11-26`
+- `world-bank-wdi-innovation-convergence-2026-12-07`
 - `world-bank-wgi-2026-12-01`
 
 Adoption exemptions:
 
 - `ine-portugal-new-lease-rents`: Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.
+- `neso-tec-register-2026-12-04`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/47dbadc0a0c9952d4cf6093b387238ccd2e7c851/data_sources/neso-tec-register.json. medium-blog/queue-competing-risks switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `oecd-msti-innovation-convergence-2026-12-07`: Verified OECD MSTI innovation snapshot (proposal #366, run 47836558991, artifact 16065863357) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values.
+- `parlgov-2024-v1`: Reviewed source registration precedes the source-specific Medium-Blog/electoral-fatigue-analysis adapter (merged panel contract PR #856). Remove this exemption when the implemented consumer registers exact canonical paths, SHA-256 values and the merged registry/consumer commits.
+- `world-bank-wdi-innovation-convergence-2026-12-07`: Verified WDI innovation snapshot (proposal #366, run 47799793355, artifact 16051126469) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values.
 
 ## Legacy quarantine
 
@@ -151,19 +187,19 @@ Adoption exemptions:
 
 ## Provenance and licensing debt
 
-- Total debt items: **57**
-- External actionable / terminal: **24 / 26**
+- Total debt items: **68**
+- External actionable / terminal: **31 / 26**
 - Legacy actionable / terminal: **0 / 2**
 - Oldest review date: **2026-10-05**
-- Oldest deterministic debt age (days): **57**
+- Oldest deterministic debt age (days): **63**
 
 Debt by blocker category:
 
-- `authoritative-source-identity`: **2**
+- `authoritative-source-identity`: **7**
 - `dataset-vs-repository-licence-scope`: **4**
 - `exact-snapshot-identity`: **4**
 - `historical-export-route`: **1**
-- `redistribution-rights`: **41**
+- `redistribution-rights`: **43**
 
 ## Generated catalog freshness
 

@@ -14,7 +14,7 @@ path: datasets/eurostat-material-use/raw/env_ac_mfa.json
 sha256: "bf8404fac88be14279c658d508316476b3ff2050a4a267e953f770e761f431db"
 
 consumer_commit: "94c9b6486ae71d0f86e87ae3a3bfcbecc0520050"
-evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/tree/eu-material-use/eu-material-use
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/tree/94c9b6486ae71d0f86e87ae3a3bfcbecc0520050/eu-material-use
 
 notes: >
   Folder eu-material-use reads all ten raw files of the dataset, not only the

@@ -28,6 +28,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 3eeef728a8eb6f4f3df5a9a8f1ad8a8c9916f050a0ac90803cf11a1d199ba22d
+  source_updated: '2026-02-02T23:00:00+0100'
   notes: 'Exact Eurostat JSON-stat response; 57717 bytes; retrieved 2026-12-01T17:23:12.948864+00:00; updated 2026-02-02T23:00:00+0100;
     URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_cl_ppp?lang=EN&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=DK&geo=EE&geo=FI&geo=FR&geo=DE&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=SE'
 - path: raw/manifest.json

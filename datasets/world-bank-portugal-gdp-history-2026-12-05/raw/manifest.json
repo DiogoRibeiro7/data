@@ -1,0 +1,79 @@
+{
+  "files": [
+    {
+      "bytes": 13066,
+      "indicator": "SP.POP.TOTL",
+      "last_updated": "2026-11-11",
+      "path": "SP.POP.TOTL.json",
+      "retrieved_utc": "2026-12-05T06:59:47.191893+00:00",
+      "sha256": "301aebe5e45d5f4581e3571ec543bce18af9907f4b413517fdfec19495626df2",
+      "url": "https://api.worldbank.org/v2/country/PRT/indicator/SP.POP.TOTL?format=json&per_page=20000"
+    },
+    {
+      "bytes": 13557,
+      "indicator": "NY.GDP.MKTP.CN",
+      "last_updated": "2026-11-11",
+      "path": "NY.GDP.MKTP.CN.json",
+      "retrieved_utc": "2026-12-05T06:59:47.270009+00:00",
+      "sha256": "a1518d9d3ac3435334e43e98a7398a91a69860b566f791769caacddd50775629",
+      "url": "https://api.worldbank.org/v2/country/PRT/indicator/NY.GDP.MKTP.CN?format=json&per_page=20000"
+    },
+    {
+      "bytes": 13820,
+      "indicator": "NY.GDP.MKTP.CD",
+      "last_updated": "2026-11-11",
+      "path": "NY.GDP.MKTP.CD.json",
+      "retrieved_utc": "2026-12-05T06:59:47.366158+00:00",
+      "sha256": "48898638ee9bf4e10d9d2015521d5d2e4f4b658ddcbb0b596a95def0a15b235a",
+      "url": "https://api.worldbank.org/v2/country/PRT/indicator/NY.GDP.MKTP.CD?format=json&per_page=20000"
+    },
+    {
+      "bytes": 14288,
+      "indicator": "NY.GDP.MKTP.KD.ZG",
+      "last_updated": "2026-11-11",
+      "path": "NY.GDP.MKTP.KD.ZG.json",
+      "retrieved_utc": "2026-12-05T06:59:47.447355+00:00",
+      "sha256": "9f27388398a9fedcde53919632c572b660c042194c2a5f22d024186ec2e2eef8",
+      "url": "https://api.worldbank.org/v2/country/PRT/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=20000"
+    },
+    {
+      "bytes": 15133,
+      "indicator": "NY.GDP.DEFL.KD.ZG",
+      "last_updated": "2026-11-11",
+      "path": "NY.GDP.DEFL.KD.ZG.json",
+      "retrieved_utc": "2026-12-05T06:59:47.550631+00:00",
+      "sha256": "f5c07ed129eab59084e65d453513528fb88a74d487e2064f1324af4994881b9e",
+      "url": "https://api.worldbank.org/v2/country/PRT/indicator/NY.GDP.DEFL.KD.ZG?format=json&per_page=20000"
+    },
+    {
+      "bytes": 16367,
+      "indicator": "SL.UEM.TOTL.ZS",
+      "last_updated": "2026-11-11",
+      "path": "SL.UEM.TOTL.ZS.json",
+      "retrieved_utc": "2026-12-05T06:59:47.627913+00:00",
+      "sha256": "890be2a05de6db12b08d5e6bae884ccf3c39800b8adb3a808c4ebd4a39002061",
+      "url": "https://api.worldbank.org/v2/country/PRT/indicator/SL.UEM.TOTL.ZS?format=json&per_page=20000"
+    },
+    {
+      "bytes": 13204,
+      "indicator": "SL.TLF.TOTL.IN",
+      "last_updated": "2026-11-11",
+      "path": "SL.TLF.TOTL.IN.json",
+      "retrieved_utc": "2026-12-05T06:59:47.706662+00:00",
+      "sha256": "3aba0b67f11dc68c3ce07e3d0ef1d05bd059545f7cfeaca178de56b3660a7217",
+      "url": "https://api.worldbank.org/v2/country/PRT/indicator/SL.TLF.TOTL.IN?format=json&per_page=20000"
+    },
+    {
+      "bytes": 15862,
+      "indicator": "SP.POP.1564.TO.ZS",
+      "last_updated": "2026-11-11",
+      "path": "SP.POP.1564.TO.ZS.json",
+      "retrieved_utc": "2026-12-05T06:59:47.808240+00:00",
+      "sha256": "0bde11972e0bf017e4e87223f73fca2462917b72ffb5faaecbcbe7886e28d285",
+      "url": "https://api.worldbank.org/v2/country/PRT/indicator/SP.POP.1564.TO.ZS?format=json&per_page=20000"
+    }
+  ],
+  "reuse_policy": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets",
+  "source": "World Bank",
+  "status": "candidate-not-canonical"
+}

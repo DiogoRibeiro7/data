@@ -1,0 +1,45 @@
+name: Electoral source acquisition - ParlGov
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - scripts/acquire_electoral_sources.py
+      - tests/test_acquire_electoral_sources.py
+      - .github/workflows/electoral-source-acquisition.yml
+
+permissions:
+  contents: read
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Test offline acquisition contract
+        run: python -m unittest discover -s tests -p test_acquire_electoral_sources.py -v
+      - name: Discover and stage the exact public ParlGov release
+        env:
+          WORK: ${{ runner.temp }}/electoral-capture
+        run: |
+          python scripts/acquire_electoral_sources.py discover-parlgov \
+            --output "$WORK/discovery" \
+            --review-note "CC0 public source research capture; no canonical promotion"
+          python scripts/acquire_electoral_sources.py stage \
+            --plan "$WORK/discovery/plan.json" \
+            --output "$WORK/parlgov"
+      - name: Upload only source plan and integrity receipt
+        uses: actions/upload-artifact@v4
+        with:
+          name: parlgov-v1-capture-evidence
+          path: |
+            ${{ runner.temp }}/electoral-capture/parlgov/plan.json
+            ${{ runner.temp }}/electoral-capture/parlgov/receipt.json
+          if-no-files-found: error
+          retention-days: 7

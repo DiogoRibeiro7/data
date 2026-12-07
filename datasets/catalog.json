@@ -201,6 +201,30 @@
       "path": "datasets/eurostat-debt-adjustment-incidence-2026-12-01"
     },
     {
+      "id": "eurostat-engel-basic-needs-2026-12-06",
+      "title": "Eurostat: household budgets by income fifth in every survey wave 1988-2020, HICP prices and weights for food, rent and energy, and EU-SILC housing costs, tenure and deprivation by poverty status, retrieved 6 December 2026",
+      "description": "Seventeen Eurostat API responses kept byte for byte, for Engel curves of basic needs across the EU: the share of each income fifth's consumption spent on food, actual and imputed rent, household energy, transport and communications in all seven household budget survey waves (1988 to 2020), consumption per adult equivalent in PPS by income fifth, HICP annual indices and item weights for food, rent and energy, and EU-SILC indicators by poverty status (poverty before and after housing costs, housing cost share and overburden, tenure, arrears on rent, mortgage and utility bills, and six items people say they cannot afford). Snapshotted because the API serves only the current vintage, and because the earlier registry snapshot of hbs_str_t223 (eurostat-food-vat-incidence) covers only the 2010, 2015 and 2020 waves and no breakdown of rent, energy and transport.",
+      "domain": [
+        "economics",
+        "household-budgets",
+        "prices",
+        "poverty",
+        "housing",
+        "eu"
+      ],
+      "snapshot": "API responses retrieved 2026-12-06 with scripts/acquire_eurostat_engel_basic_needs.py; manifest SHA-256 05ff1a80b75c455a5b55d4c43fdfb1a88ecfa85acb357ac15d9da4bddb33f415",
+      "source": {
+        "publisher": "Eurostat (European Commission)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-engel-basic-needs-2026-12-06"
+    },
+    {
       "id": "eurostat-eu-convergence-education",
       "title": "Eurostat: GDP per head, labour productivity and adult educational attainment in the EU member states, 1975-2025",
       "description": "Four Eurostat API responses, kept byte for byte, that place each EU member state on GDP and consumption per head and on labour productivity in purchasing power standards relative to the EU average, and that show how much of its adult population, by ten-year age band, and of its managers has at most lower secondary education. Together they let a reader follow income convergence since 1995 and the age profile of educational attainment in the same countries. Snapshotted because Eurostat's API serves only the current vintage of each dataset.\n",
@@ -427,6 +451,27 @@
       "path": "datasets/eurostat-material-use"
     },
     {
+      "id": "eurostat-portugal-births-age-groups-2026-12-02",
+      "title": "Eurostat: live births and population by five-year age group, Portugal, 1960-2025",
+      "description": "Two Eurostat API responses, kept byte for byte: live births in Portugal by year (demo_gind, indicator LBIRTH) and the population on 1 January by five-year age group from 15 to 64 and in total (demo_pjangroup), both sexes, 1960-2025. Snapshotted because Eurostat's API serves only the current vintage of each dataset.\n",
+      "domain": [
+        "demography",
+        "population",
+        "portugal"
+      ],
+      "snapshot": "Eurostat dissemination API, JSON-stat 2.0, two queries retrieved 2026-12-02 around 19:15 UTC; both files record the upstream update timestamp 2026-11-26T11:00:00+0100",
+      "source": {
+        "publisher": "Eurostat (European Commission)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-portugal-births-age-groups-2026-12-02"
+    },
+    {
       "id": "eurostat-portugal-government-finance-2026-12-01",
       "title": "Eurostat Portugal general government debt, deficit, interest, GDP and bond yields (snapshot 2026-12-01)",
       "description": "Exact API responses behind the external reference eurostat-portugal-government-finance, as downloaded on 2026-12-01 by the Medium-Blog folder(s) that use them, stored so that consumers read immutable bytes instead of the live API. 4 JSON files.",
@@ -445,6 +490,28 @@
         "redistribution": "allowed"
       },
       "path": "datasets/eurostat-portugal-government-finance-2026-12-01"
+    },
+    {
+      "id": "eurostat-portugal-population-revision-2026-12-05",
+      "title": "Eurostat: Portugal national accounts, two population bases, price levels and LFS employment rates, retrieved 5 December 2026",
+      "description": "Eight Eurostat API responses kept byte for byte: the national-accounts population (nama_10_pe, POP_NC), the demographic population on 1 January and as an annual average (demo_gind), GDP and wages and salaries (nama_10_gdp, B1GQ and D11, current prices), employment and employees (nama_10_a10_e, EMP_DC and SAL_DC), GDP per head in euro and in PPS for Portugal and the EU27 (nama_10_pc), the headline GDP per capita in PPS index (tec00114), the GDP price level index against the EU27 (prc_ppp_ind) and LFS employment rates aged 15-64 for Portugal, Spain, Ireland and the EU27 (lfsi_emp_a). Retrieved after INE revised the 2021-2025 resident population (22 June 2026) and before the national accounts were rebenchmarked onto it (scheduled for March 2027), so the two population bases differ by 5.6% in 2025. Snapshotted because the API serves only the current vintage.",
+      "domain": [
+        "national-accounts",
+        "population",
+        "labour-market",
+        "portugal"
+      ],
+      "snapshot": "API responses retrieved 2026-12-05 with scripts/acquire_portugal_population_revision_inputs.py; manifest SHA-256 e388f9b063b726bb0184db538450a6c7c5d998885a0281ae84bd889365110d01",
+      "source": {
+        "publisher": "Eurostat (European Commission)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-portugal-population-revision-2026-12-05"
     },
     {
       "id": "eurostat-regional-employment-pt-2026-12-01",
@@ -556,6 +623,30 @@
         "redistribution": "allowed"
       },
       "path": "datasets/eurostat-urban-audit-cities-fuas-2026-12-01"
+    },
+    {
+      "id": "eurostat-wages-house-prices-2026-12-07",
+      "title": "Eurostat: net earnings at low and average wages, statutory minimum wages and the house price index for the EU27 and member states, retrieved 7 December 2026",
+      "description": "Three Eurostat API responses kept byte for byte, to set wages against the prices of basic needs: annual net earnings of a single worker without children at 50%, 67% and 100% of the average wage (2000 onward, with a break in 2024 when the compiler changed from the OECD to the JRC), statutory monthly minimum wages (half-yearly, 1999 onward) and the annual house price index for all dwellings (2005 onward). Snapshotted because the API serves only the current vintage. The HICP indices used beside them are already in the registry (eurostat-engel-basic-needs-2026-12-06) and were not downloaded again.",
+      "domain": [
+        "economics",
+        "labour",
+        "wages",
+        "prices",
+        "housing",
+        "eu"
+      ],
+      "snapshot": "API responses retrieved 2026-12-07 with scripts/acquire_eurostat_wages_house_prices.py; manifest SHA-256 f15a7ac396eb01f60f0ebc7965e3dbc209201496104a1b827d18c973984e0d73",
+      "source": {
+        "publisher": "Eurostat (European Commission)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-wages-house-prices-2026-12-07"
     },
     {
       "id": "house-techno-origins-and-earnings-2026-12-01",
@@ -730,6 +821,94 @@
       "path": "datasets/ine-portugal-new-lease-rents"
     },
     {
+      "id": "neso-tec-register-2026-12-04",
+      "title": "Transmission Entry Capacity (TEC) register, Great Britain (snapshot 2026-12-07)",
+      "description": "Exact upstream files behind the external reference neso-tec-register, downloaded on 2026-12-07 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
+      "domain": [
+        "energy",
+        "electricity"
+      ],
+      "snapshot": "1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/47dbadc0a0c9952d4cf6093b387238ccd2e7c851/data_sources/neso-tec-register.json",
+      "source": {
+        "publisher": "National Energy System Operator (NESO)",
+        "url": "https://www.neso.energy/data-portal/transmission-entry-capacity-tec-register"
+      },
+      "license": {
+        "name": "NESO Open Data Licence",
+        "url": "https://www.neso.energy/data-portal/neso-open-licence",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/neso-tec-register-2026-12-04"
+    },
+    {
+      "id": "new-york-dance-clubs-1977-2018-2026-12-03",
+      "title": "New York dance clubs, 1977-2018: venues and parties, policing and real estate events, and reported figures",
+      "description": "Three small tables compiled by hand from public sources for an essay on New York dance club culture from the late 1980s to 2001. Sixteen venues and parties with their opening and closing years and the primary and secondary cause of each closing, twenty-two dated events on licensing, policing, galleries and rezoning, and seventeen reported figures with their basis. Every row carries the URL of the source used.",
+      "domain": [
+        "music",
+        "culture",
+        "nightlife",
+        "united-states",
+        "urban-history"
+      ],
+      "snapshot": "Author compilation from sources retrieved on 3 December 2026",
+      "source": {
+        "publisher": "Diogo Ribeiro (compilation of public sources listed per row)",
+        "url": "https://github.com/DiogoRibeiro7/data/tree/main/datasets/new-york-dance-clubs-1977-2018-2026-12-03"
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/new-york-dance-clubs-1977-2018-2026-12-03"
+    },
+    {
+      "id": "nypd-murders-1939-2017-2026-12-03",
+      "title": "New York City murders, 1939-2017: the NYPD historical murder count table",
+      "description": "The table of annual murder counts, rates per 100,000 and population basis printed in the NYPD press release of 5 January 2018 on the fewest annual murders in the modern era. Transcribed by hand because the publication portal could not be reached from the compiling environment. The NYPD notes that the statistics are preliminary and subject to revision.",
+      "domain": [
+        "crime",
+        "public-safety",
+        "united-states",
+        "new-york-city"
+      ],
+      "snapshot": "Press release dated 5 January 2018 on the NYC Government Publications Portal, read on 3 December 2026",
+      "source": {
+        "publisher": "New York City Police Department (press release), transcribed by Diogo Ribeiro",
+        "url": "https://a860-gpp.nyc.gov/downloads/k3569494s?locale=en"
+      },
+      "license": {
+        "name": "Public record of the City of New York (facts), transcription under CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/nypd-murders-1939-2017-2026-12-03"
+    },
+    {
+      "id": "oecd-household-balance-sheets-usa-deu-2026-12-04",
+      "title": "OECD financial dashboard, every measure, United States and Germany: household balance sheets and the composition of household financial assets",
+      "description": "One OECD SDMX-CSV response, kept byte for byte. The OECD financial dashboard (DSD_FIN_DASH@DF_FIN_DASH) for the United States and Germany, annual, 1995 to 2025, with all 55 measure and unit combinations the OECD publishes for the two areas. It adds what the earlier dashboard snapshot oecd-household-distribution-sector-debt-2026-12-01 does not hold - the shares of currency and deposits, debt securities, equity, investment fund shares, pension entitlements and life insurance in household financial assets, and household financial assets relative to gross and net disposable income - together with household net worth, net financial worth and debt. Snapshotted because the OECD API serves only the current vintage.",
+      "domain": [
+        "economics",
+        "national-accounts",
+        "household-finance",
+        "financial-accounts",
+        "oecd"
+      ],
+      "snapshot": "OECD SDMX REST API, SDMX-CSV with labels, one query retrieved 2026-12-04T08:05Z; manifest SHA-256 3d4662b8ddb4382734428668c20abf336b4471a750ad97e67739f0e5d4d5c663",
+      "source": {
+        "publisher": "Organisation for Economic Co-operation and Development (OECD)",
+        "url": "https://sdmx.oecd.org/public/rest/data"
+      },
+      "license": {
+        "name": "Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024)",
+        "url": "https://www.oecd.org/en/about/terms-conditions.html",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/oecd-household-balance-sheets-usa-deu-2026-12-04"
+    },
+    {
       "id": "oecd-household-distribution-sector-debt-2026-12-01",
       "title": "OECD: debt and net lending by sector, distributional household accounts by income quintile, and wealth distribution, euro area members and the United States",
       "description": "Three OECD SDMX-CSV responses, kept byte for byte. The financial dashboard gives debt of households, non-financial corporations and general government and net financial transactions by sector for the 17 OECD members that use the euro and the United States, annual to 2025. The distributional household accounts (Expert Group on Disparities in National Accounts) split household disposable income, saving, wages and property income by income quintile. The Wealth Distribution Database gives survey-based wealth shares (top 10%, top 5%, top 1%, bottom 40%) and debt indicators. Snapshotted because the OECD API serves only the current vintage.",
@@ -751,6 +930,49 @@
         "redistribution": "allowed"
       },
       "path": "datasets/oecd-household-distribution-sector-debt-2026-12-01"
+    },
+    {
+      "id": "oecd-migration-employment-portugal-2026-12-05",
+      "title": "OECD International Migration Database: employment by place of birth and education, Portugal, from 2005, retrieved 5 December 2026",
+      "description": "One OECD SDMX-CSV response (DSD_MIG@DF_MIG_EMP_EDU, Portugal, all dimensions, from 2005): employment rates of the foreign-born and native-born population aged 15-64 by sex and education level. Used for the employment rate of the residents the national accounts had not counted.",
+      "domain": [
+        "migration",
+        "labour-market",
+        "portugal"
+      ],
+      "snapshot": "API responses retrieved 2026-12-05 with scripts/acquire_portugal_population_revision_inputs.py; manifest SHA-256 8fd2a99d1360ef96de0bcfebb1281a356c245c9320fceabca225a79066929e59",
+      "source": {
+        "publisher": "Organisation for Economic Co-operation and Development (OECD)",
+        "url": "https://sdmx.oecd.org/public/rest/data"
+      },
+      "license": {
+        "name": "Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024)",
+        "url": "https://www.oecd.org/en/about/terms-conditions.html",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/oecd-migration-employment-portugal-2026-12-05"
+    },
+    {
+      "id": "oecd-msti-innovation-convergence-2026-12-07",
+      "title": "OECD MSTI: gross domestic and business enterprise R&D expenditure (% of GDP), seven convergence economies, 1995–2024",
+      "description": "One labelled SDMX-CSV response for GERD and BERD, seven countries and 30 annual observations per measure and country (420 observed cells; no absent keys or explicit nulls). Retains all original SDMX observation flags, labels and CRLF line endings. BERD refers to business-performed research, not business-financed research.",
+      "domain": [
+        "economics",
+        "innovation",
+        "research-and-development",
+        "economic-growth"
+      ],
+      "snapshot": "SDMX dataflow DSD_MSTI@DF_MSTI version 1.3, retrieved 2026-12-07T13:59:33.882734+00:00; acquisition run 47836558991, artifact 16065863357; manifest SHA-256 4c482eba1979afee39aac4f70571cff9267b6ac10396c86893fb893784afe5dd. HTTP Last-Modified recorded verbatim in manifest; not interpreted as the statistical release date.",
+      "source": {
+        "publisher": "Organisation for Economic Co-operation and Development (OECD), joint OECD/Eurostat R&D statistics collection",
+        "url": "https://www.oecd.org/en/data/datasets/main-science-and-technology-indicators.html"
+      },
+      "license": {
+        "name": "OECD Terms and Conditions, section 3 (Data): reuse and redistribution with attribution, subject to source-specific restrictions",
+        "url": "https://www.oecd.org/en/about/terms-conditions.html",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/oecd-msti-innovation-convergence-2026-12-07"
     },
     {
       "id": "oecd-share-prices-bond-yields-cpi",
@@ -862,6 +1084,28 @@
       "path": "datasets/ons-gross-median-weekly-pay"
     },
     {
+      "id": "parlgov-2024-v1",
+      "title": "ParlGov 2024 V1: complete SQLite database and codebook",
+      "description": "Unmodified public CC0 release 2024 V1 experimental SQLite database and release codebook. Observed: 845 national parliamentary elections, 183 European Parliament elections, 1,621 cabinets and 1,707 parties across 37 countries, with electoral records through June 2023. Experimental historical coverage and analytical eligibility require review.",
+      "domain": [
+        "political-science",
+        "elections",
+        "governments",
+        "democracy"
+      ],
+      "snapshot": "ParlGov release 2024, Dataverse V1 (1.0); original capture receipt SHA-256 9c05c1d5cbc9d09baa6d17663d16d1d473a3f7614641f4daa3e9bef8de19e9ab; recovered artifact audit SHA-256 7f7ff29bea335e45573d441c4ffa44ced862135c6b58e98081b84756278ca21f",
+      "source": {
+        "publisher": "Holger Döring and Philip Manow (Harvard Dataverse)",
+        "url": "https://doi.org/10.7910/DVN/2VZ5ZC"
+      },
+      "license": {
+        "name": "CC0 1.0 (exact unrestricted Dataverse release files)",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/parlgov-2024-v1"
+    },
+    {
       "id": "portal-base-contracts-extract-2026-11-29",
       "title": "Portal BASE (IMPIC): Portuguese public contracts 2012–2026, pseudonymised extract of the 29 November 2026 files",
       "description": "Every contract in the fifteen yearly files that IMPIC publishes on dados.gov.pt (contracts signed 2012 to 29 November 2026; 2,305,354 rows), reduced to 42 columns: procedure, legal basis, regime, contract type, buyer, CPV code, place of execution, dates, contract, base, estimated and effective prices, numbers of bidders, proposals, lots and invited firms. Suppliers appear only as integer codes (95,572), with their kind (company, person, public body, foreign), country, SME flag and, for firms, NUTS region. No supplier, bidder or invited-firm name and no free text is kept. The raw files (16–77 MB each, replaced every two weeks) are not stored; each is identified by URL, size, SHA-1 and SHA-256.",
@@ -882,6 +1126,118 @@
         "redistribution": "allowed"
       },
       "path": "datasets/portal-base-contracts-extract-2026-11-29"
+    },
+    {
+      "id": "portugal-electronic-music-1990s-2026-12-02",
+      "title": "Portuguese electronic dance music, 1982-2026: a dated timeline, reported figures and Kaos Records catalogue milestones",
+      "description": "Three small tables compiled by hand from public sources for an essay on Portugal's rave decade, Kaos Records and the phrase \"underground house music from a paradise called Portugal\". A dated timeline of clubs, raves, records, press and the 2016-2026 revival, a long table of reported figures with their basis, and seven Kaos Records catalogue milestones. Every row carries the URL of the source used.",
+      "domain": [
+        "music",
+        "culture",
+        "nightlife",
+        "portugal",
+        "cultural-history"
+      ],
+      "snapshot": "Author compilation from sources retrieved on 2 December 2026",
+      "source": {
+        "publisher": "Diogo Ribeiro (compilation of public sources listed per row)",
+        "url": "https://github.com/DiogoRibeiro7/data/tree/main/datasets/portugal-electronic-music-1990s-2026-12-02"
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/portugal-electronic-music-1990s-2026-12-02"
+    },
+    {
+      "id": "portugal-gdp-population-revision-anchors-2026-12-05",
+      "title": "Portugal GDP per capita and the 2026 population revision: declared remuneration per job, official anchors and rebenchmarking episodes",
+      "description": "Three small tables compiled by hand from INE releases, Banco de Portugal, statistics offices and press coverage of them, for a study of how much of the output of the residents added by INE's June 2026 population revision the national accounts already record. Every row carries its source. The tables are also the curated inputs of the public repository DiogoRibeiro7/portugal-gdp-bayesian-revision (data/admin_remuneration.csv, data/known_observations.csv and data/revision_episodes.csv at commit aa85afce3b60145b1c2aecd2ad3743bb3a9236a5), byte for byte.",
+      "domain": [
+        "national-accounts",
+        "population",
+        "labour-market",
+        "portugal"
+      ],
+      "snapshot": "Tables as committed in DiogoRibeiro7/portugal-gdp-bayesian-revision at aa85afce3b60145b1c2aecd2ad3743bb3a9236a5 (merged 2026-12-05)",
+      "source": {
+        "publisher": "Statistics Portugal (INE), Banco de Portugal and others as cited per row, compiled by Diogo Ribeiro",
+        "url": "https://github.com/DiogoRibeiro7/portugal-gdp-bayesian-revision/tree/aa85afce3b60145b1c2aecd2ad3743bb3a9236a5/data"
+      },
+      "license": {
+        "name": "Facts from official statistics with attribution to each source; compilation under CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/portugal-gdp-population-revision-anchors-2026-12-05"
+    },
+    {
+      "id": "san-francisco-dance-floor-1966-2025-2026-12-04",
+      "title": "San Francisco dance floors, 1966-2025: venues and parties, dated events, Burning Man population and reported figures",
+      "description": "Four small tables compiled by hand from public sources for an essay on San Francisco dance culture from Hi-NRG to the raves and the technology booms. Twelve venues and parties with opening and closing years and the coded cause of each closing, thirty-nine dated events on music, health, policing, real estate and archives, the yearly population of Burning Man from 1986 to 2025, and thirteen reported figures with their basis. Every row carries the URL of the source used.",
+      "domain": [
+        "music",
+        "culture",
+        "nightlife",
+        "united-states",
+        "urban-history"
+      ],
+      "snapshot": "Author compilation from sources retrieved on 4 December 2026",
+      "source": {
+        "publisher": "Diogo Ribeiro (compilation of public sources listed per row)",
+        "url": "https://github.com/DiogoRibeiro7/data/tree/main/datasets/san-francisco-dance-floor-1966-2025-2026-12-04"
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/san-francisco-dance-floor-1966-2025-2026-12-04"
+    },
+    {
+      "id": "sf-rent-board-ellis-notices-1997-2026-2026-12-04",
+      "title": "San Francisco Ellis Act eviction notices filed with the Rent Board, 1997-98 to 2025-26",
+      "description": "Ellis Act (withdrawal of units from the rental market) eviction notices filed with the San Francisco Residential Rent Stabilization and Arbitration Board by Rent Board year, which runs from March to February. For 1997-98 to 2012-13 the row also carries owner move-in, no-fault and total notices from Exhibit 4 of a Budget and Legislative Analyst memo. Later years carry the Ellis count only, from the Rent Board annual reports or from news reports citing them. Two years are missing and are left blank.",
+      "domain": [
+        "housing",
+        "tenancy",
+        "united-states",
+        "san-francisco"
+      ],
+      "snapshot": "Rent Board annual eviction reports and the BLA memo of 30 October 2013, read on 4 December 2026",
+      "source": {
+        "publisher": "San Francisco Rent Board and Budget and Legislative Analyst, compiled by Diogo Ribeiro (source per row)",
+        "url": "https://www.sf.gov/information/rent-board-annual-eviction-reports"
+      },
+      "license": {
+        "name": "Public records of the City and County of San Francisco (facts), compilation under CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/sf-rent-board-ellis-notices-1997-2026-2026-12-04"
+    },
+    {
+      "id": "sfdph-aids-cases-deaths-1980-2025-2026-12-04",
+      "title": "San Francisco AIDS diagnoses, deaths and persons living with AIDS, 1980-2025 (SFDPH Table 10)",
+      "description": "Table 10 of the San Francisco Department of Public Health preliminary HIV surveillance annual report for 2025, transcribed by hand because the PDF could not be downloaded from the compiling environment. One row per year with the number of persons diagnosed with HIV infection stage 3 (AIDS), the number of deaths among persons ever diagnosed with AIDS (all causes) and the number of persons living with AIDS at the end of the year. Counts refer to residents of San Francisco at diagnosis.",
+      "domain": [
+        "health",
+        "epidemiology",
+        "united-states",
+        "san-francisco"
+      ],
+      "snapshot": "Preliminary HIV Surveillance Annual Report 2025, Table 10, read on 4 December 2026",
+      "source": {
+        "publisher": "San Francisco Department of Public Health, Population Health Division, HIV Epidemiology (ARCHES), transcribed by Diogo Ribeiro",
+        "url": "https://media.api.sf.gov/documents/Preliminary_HIV_Surveillance_Annual_Report_2025_post.pdf"
+      },
+      "license": {
+        "name": "Public record of the City and County of San Francisco (facts), transcription under CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/sfdph-aids-cases-deaths-1980-2025-2026-12-04"
     },
     {
       "id": "shi-2026-ssb-adhd-study-estimates",
@@ -952,6 +1308,28 @@
       "path": "datasets/structural-break-ar1-benchmark-2026"
     },
     {
+      "id": "tennessee-project-star",
+      "title": "Project STAR: the Tennessee class-size experiment, 1985-1989 (student-level public-access file as shipped in the R package AER)",
+      "description": "Student-level public-access data of Project STAR (Student/Teacher Achievement Ratio), the experiment in which students entering 79 Tennessee schools were randomly assigned within school to small classes (13 to 17 students), regular classes (22 to 25) or regular classes with a full-time aide, from kindergarten (1985-86) to third grade (1988-89). One row per student (11,598), wide format, 47 variables - class type, Stanford Achievement Test scaled scores in reading and mathematics, free-lunch status, school type, school and system identifiers, and the degree, career-ladder level, experience and ethnicity of the student's teacher - for each of the four grades, plus gender, ethnicity and birth quarter. Stored for studies of randomised experiments, subgroup analysis, multiple comparisons and clustered data.",
+      "domain": [
+        "education",
+        "randomized-experiments",
+        "class-size",
+        "social-science"
+      ],
+      "snapshot": "Rdatasets commit 1dcc2bf5f955cc1224a3e1307256e1fe86b68dae, csv/AER/STAR.csv",
+      "source": {
+        "publisher": "Project STAR research team (Achilles, Bain, Bellott, Boyd-Zaharias, Finn, Folger, Johnston and Word), Tennessee State Department of Education; public-access file as distributed with Stock and Watson (2007) and in the R package AER (Kleiber and Zeileis); CSV conversion by Rdatasets (Vincent Arel-Bundock)",
+        "url": "https://github.com/vincentarelbundock/Rdatasets/blob/1dcc2bf5f955cc1224a3e1307256e1fe86b68dae/csv/AER/STAR.csv"
+      },
+      "license": {
+        "name": "GPL-2 | GPL-3 (R package AER, GPL (>= 2))",
+        "url": "https://cran.r-project.org/package=AER",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/tennessee-project-star"
+    },
+    {
       "id": "ucdp-ged-25-1",
       "title": "UCDP Georeferenced Event Dataset (GED) 25.1",
       "description": "Version 25.1 of the Uppsala Conflict Data Program Georeferenced Event Dataset, containing geocoded events of organized violence from 1989 through 2024.\n",
@@ -1019,6 +1397,27 @@
       "path": "datasets/world-bank-cwon-2024-gdp-resilience-2026-11-26"
     },
     {
+      "id": "world-bank-portugal-gdp-history-2026-12-05",
+      "title": "World Bank WDI: eight Portugal indicators, full history (GDP, deflator, population, labour force), retrieved 5 December 2026",
+      "description": "Eight World Development Indicators API responses for Portugal, 1960 onward: population, GDP in current local currency and in current dollars, real GDP growth, GDP deflator growth, unemployment, labour force and the working-age share. The long GDP and deflator history behind a Bayesian GDP nowcast and its back-test. The population series follows the national-accounts basis, not the revised demographic one.",
+      "domain": [
+        "national-accounts",
+        "macroeconomics",
+        "portugal"
+      ],
+      "snapshot": "API responses retrieved 2026-12-05 with scripts/acquire_portugal_population_revision_inputs.py; manifest SHA-256 c826eb1bc7b4a3594767e04a57ca54371bfd9cc1c4b5a3a221ba176f2ccbcda2",
+      "source": {
+        "publisher": "World Bank",
+        "url": "https://api.worldbank.org/v2"
+      },
+      "license": {
+        "name": "CC BY 4.0 (World Bank dataset terms, attribution required)",
+        "url": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/world-bank-portugal-gdp-history-2026-12-05"
+    },
+    {
       "id": "world-bank-wdi-gdp-resilience-2026-11-26",
       "title": "World Bank WDI: GDP, population and sectoral value added, 33 countries, 1995–2025",
       "description": "8,116 non-null of 8,184 requested cells; 68 explicit nulls. GDP and population complete. Broad sectors balanced through 2021 (1995–1996 also incomplete); manufacturing missing for Bulgaria. Manufacturing is nested within industry. Original API responses and manifest.",
@@ -1039,6 +1438,29 @@
         "redistribution": "allowed"
       },
       "path": "datasets/world-bank-wdi-gdp-resilience-2026-11-26"
+    },
+    {
+      "id": "world-bank-wdi-innovation-convergence-2026-12-07",
+      "title": "World Bank WDI: innovation, R&D and patent activity in seven convergence economies, 1995–2024",
+      "description": "Four original WDI source-2 observation responses and their indicator metadata, covering seven countries and 30 requested years, with 811 observed of 840 cells, 29 explicit nulls, and no absent keys. R&D expenditure and research personnel are reported by UNESCO UIS; resident and nonresident patent applications by WIPO. All observations share the WDI release stamp 2026-11-11.",
+      "domain": [
+        "economics",
+        "innovation",
+        "research-and-development",
+        "patents",
+        "economic-growth"
+      ],
+      "snapshot": "Source 2, lastupdated 2026-11-11; retrieved 2026-12-07T10:24:28.789655+00:00 through 2026-12-07T10:24:37.156332+00:00, acquisition workflow 47799793355 artifact 16051126469; manifest SHA-256 3092d2b21d5486ec19d0da34cabbf4463952931c40513dee559b6dc285f92cd1",
+      "source": {
+        "publisher": "World Bank (UNESCO Institute for Statistics; World Intellectual Property Organization)",
+        "url": "https://databank.worldbank.org/source/world-development-indicators"
+      },
+      "license": {
+        "name": "CC BY 4.0 (WDI indicator-specific terms, original provider attribution required)",
+        "url": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/world-bank-wdi-innovation-convergence-2026-12-07"
     },
     {
       "id": "world-bank-wgi-2026-12-01",
