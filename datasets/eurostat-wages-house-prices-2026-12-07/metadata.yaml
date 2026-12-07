@@ -1,0 +1,72 @@
+schema_version: 1
+id: eurostat-wages-house-prices-2026-12-07
+title: 'Eurostat: net earnings at low and average wages, statutory minimum wages and the house price index for the EU27 and
+  member states, retrieved 7 December 2026'
+description: 'Three Eurostat API responses kept byte for byte, to set wages against the prices of basic needs: annual net
+  earnings of a single worker without children at 50%, 67% and 100% of the average wage (2000 onward, with a break in 2024
+  when the compiler changed from the OECD to the JRC), statutory monthly minimum wages (half-yearly, 1999 onward) and the
+  annual house price index for all dwellings (2005 onward). Snapshotted because the API serves only the current vintage. The
+  HICP indices used beside them are already in the registry (eurostat-engel-basic-needs-2026-12-06) and were not downloaded
+  again.'
+domain:
+- economics
+- labour
+- wages
+- prices
+- housing
+- eu
+source:
+  publisher: Eurostat (European Commission)
+  url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data
+  retrieved_at: '2026-12-07'
+  snapshot: API responses retrieved 2026-12-07 with scripts/acquire_eurostat_wages_house_prices.py; manifest SHA-256 f15a7ac396eb01f60f0ebc7965e3dbc209201496104a1b827d18c973984e0d73
+license:
+  name: Eurostat free re-use policy (Commission Decision 2011/833/EU)
+  url: https://ec.europa.eu/eurostat/help/copyright-notice
+  redistribution: allowed
+citation:
+  text: Eurostat, datasets earn_nt_net, earn_mw_cur and prc_hpi_a, retrieved 7 December 2026.
+  url: https://ec.europa.eu/eurostat/data/database
+files:
+- path: raw/earn_nt_net.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 5ed8b96aa30aa556995f52166c1ffe4b64fdf9cd77123ca289a06f1d45543f0f
+  source_updated: 2026-11-10T11:00:00+0100
+  notes: 'Annual net earnings of a single person without children earning 50%, 67% and 100% of the average wage (estruct NET,
+    ecase P1_NCH_AW50, P1_NCH_AW67, P1_NCH_AW100), in euro, PPS and national currency (euro-fixed for euro-area members),
+    2000 onward. Estimated with the OECD tax-benefit model up to 2023 and by the JRC (EUROMOD) from 2024; every 2024 value
+    carries the break flag b. Exact Eurostat JSON-stat 2.0 response, 99677 bytes, 5973 observations, upstream dataset updated
+    2026-11-10T11:00:00+0100, retrieved 2026-12-07T08:29:54Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/earn_nt_net?format=JSON&lang=EN&estruct=NET&ecase=P1_NCH_AW50&ecase=P1_NCH_AW67&ecase=P1_NCH_AW100&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE'
+- path: raw/earn_mw_cur.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 8e6c490ed80e00194b4aa968208aa29e4688e1147a035343bcac78bcd8710e5e
+  source_updated: 2026-07-31T11:00:00+0200
+  notes: 'Statutory monthly minimum wages, half-yearly (S1 January, S2 July), in euro, PPS and national currency (euro-fixed
+    for euro-area members), 1999 onward. No statutory minimum wage in Denmark, Italy, Austria, Finland and Sweden; Germany
+    from 2015, Croatia from 2008, Cyprus from 2023. Exact Eurostat JSON-stat 2.0 response, 55524 bytes, 3390 observations,
+    upstream dataset updated 2026-07-31T11:00:00+0200, retrieved 2026-12-07T08:29:54Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/earn_mw_cur?format=JSON&lang=EN&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE'
+- path: raw/prc_hpi_a.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: b0456e7758856ef725ddb56e44e79e76a3cf6f0d002ecb9c0ea3c11a0ab059c1
+  source_updated: 2026-10-01T11:00:00+0200
+  notes: 'House price index, all dwellings (purchase TOTAL), annual average, 2015 = 100 (I15_A_AVG), 2005 onward (Austria,
+    Italy and Poland from 2010). Exact Eurostat JSON-stat 2.0 response, 11218 bytes, 529 observations, upstream dataset updated
+    2026-10-01T11:00:00+0200, retrieved 2026-12-07T08:29:54Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hpi_a?format=JSON&lang=EN&purchase=TOTAL&unit=I15_A_AVG&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE'
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: f15a7ac396eb01f60f0ebc7965e3dbc209201496104a1b827d18c973984e0d73
+  notes: 'Acquisition manifest written by scripts/acquire_eurostat_wages_house_prices.py: URL, size, SHA-256, upstream update
+    stamp and retrieval time of every file.'
+lineage: []
