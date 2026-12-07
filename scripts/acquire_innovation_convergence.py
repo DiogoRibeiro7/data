@@ -33,7 +33,7 @@ WDI = {
 WB_BASE = "https://api.worldbank.org/v2"
 WB_TERMS = "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets"
 OECD_BASE = "https://sdmx.oecd.org/public/rest"
-OECD_FLOW = "OECD.STI.STP,DSD_MSTI@DF_MSTI,"
+OECD_FLOW = "OECD.STI.STP,DSD_MSTI@DF_MSTI,1.3"
 OECD_TERMS = "https://www.oecd.org/en/about/terms-conditions.html"
 OECD_MEASURES = {"B": "BERD", "G": "GERD"}
 MAX_BYTES = 16 * 1024 * 1024
@@ -160,18 +160,20 @@ def validate_oecd(raw: bytes) -> dict[str, Any]:
         measure: {} for measure in OECD_MEASURES
     }
     structures: set[str] = set()
+    dimension_pairs: dict[str, set[tuple[str, str]]] = {m: set() for m in OECD_MEASURES}
     flags: dict[str, int] = {}
     labels: dict[str, set[str]] = {measure: set() for measure in OECD_MEASURES}
     for row in reader:
         country, measure, year = row["REF_AREA"], row["MEASURE"], int(row["TIME_PERIOD"])
         if (country not in COUNTRIES or measure not in OECD_MEASURES or year not in YEARS
                 or row["FREQ"] != "A" or row["UNIT_MEASURE"] != "PT_B1GQ"
-                or row["PRICE_BASE"] != "V" or row["TRANSFORMATION"] != "_Z"):
+                or row["PRICE_BASE"] not in ("V", "_Z") or row["TRANSFORMATION"] != "_Z"):
             raise ValueError(f"Unexpected MSTI cell: {country}/{measure}/{year}")
         structure = row["STRUCTURE_ID"]
-        if "DF_MSTI" not in structure:
+        if "DF_MSTI(1.3)" not in structure:
             raise ValueError(f"Unexpected MSTI dataflow: {structure}")
         structures.add(structure)
+        dimension_pairs[measure].add((row["PRICE_BASE"], row["TRANSFORMATION"]))
         label = row.get("Measure", "")
         if label:
             labels[measure].add(label)
@@ -190,6 +192,8 @@ def validate_oecd(raw: bytes) -> dict[str, Any]:
         flags[flag] = flags.get(flag, 0) + 1
     if len(structures) != 1:
         raise ValueError("Empty or mixed-version MSTI response")
+    if any(len(pairs) != 1 for pairs in dimension_pairs.values()):
+        raise ValueError("Mixed price or transformation dimensions within an MSTI measure")
     counts = {measure: coverage(values) for measure, values in by_measure.items()}
     for measure, countries in counts.items():
         if any(countries[c]["observed"] == 0 for c in ("PRT", "POL")):
@@ -197,6 +201,7 @@ def validate_oecd(raw: bytes) -> dict[str, Any]:
     return {
         "structure_id": next(iter(structures)),
         "measure_labels": {k: sorted(v) for k, v in labels.items()},
+        "price_base_transformation": {k: sorted(v) for k, v in dimension_pairs.items()},
         "coverage": counts,
         "observation_status_counts": flags,
     }
@@ -241,7 +246,10 @@ def acquire_wdi(folder: Path) -> list[dict[str, Any]]:
 
 def acquire_oecd(folder: Path) -> list[dict[str, Any]]:
     """Acquire the OECD GERD/BERD percent-GDP slice in one response."""
-    key = "+".join(COUNTRIES) + ".A.B+G.PT_B1GQ.V._Z"
+    # Match the version 1.3 Data Explorer GDP-percentage query. The two
+    # trailing dimensions are left unfiltered; validation rejects mixed or
+    # unsupported dimensions, rather than silently selecting a series.
+    key = "+".join(COUNTRIES) + ".A.B+G.PT_B1GQ.."
     query = urlencode({"startPeriod": START, "endPeriod": END,
                        "format": "csvfilewithlabels",
                        "dimensionAtObservation": "AllDimensions"})
