@@ -1,0 +1,42 @@
+schema_version: 1
+status: external-reference
+id: ceer-benchmarking-quality-of-supply
+title: 'CEER benchmarking reports on the quality of electricity supply: national unplanned SAIDI with and without exceptional
+  events'
+publisher: Council of European Energy Regulators (CEER), with the Energy Community Regulatory Board for the 7th report
+source_url: https://www.ceer.eu/publication/7th-ceer-ecrb-benchmarking-report-on-the-quality-of-electricity-and-gas-supply/
+license:
+  name: CEER publication, no open licence stated
+  url: https://www.ceer.eu/
+redistribution: unresolved
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: unresolved
+  attribution_required: true
+  note: 'Two PDF reports. The 6th CEER Benchmarking Report (2016, ref. C16-EQS-72-03), annexes, as published by NVE, the
+    Norwegian regulator: tables A.1 (unplanned SAIDI excluding exceptional events) and A.9 (all events), 2002-2014, 30 countries.
+    The 7th CEER-ECRB Benchmarking Report (2022, ref. C22-EQS-103-03): tables A 2 (all events) and A 3 (excluding exceptional
+    events), 2010-2018, 35 countries. Values are revised between reports and some countries changed year conventions (Great
+    Britain''s 7th-report series is shifted by one year against the 6th), so consumers should not mix the two releases.
+    The 6th report uses decimal commas, the 7th decimal points and thousands commas. Definitions of exceptional events are
+    national.'
+consumers:
+- medium-blog/outage-extreme-days
+medium_blog:
+  contracts:
+  - folder: outage-extreme-days
+    contract: data_sources/outage-extreme-days.json
+    branch: outage-extreme-days
+    uses: national unplanned SAIDI with all events and without exceptional events, 6th report (2002-2014) and 7th report
+      (2010-2018), kept apart
+  retrieved: '2026-12-07'
+  files:
+  - path: ceer/7th-Benchmarking-Report-2022.pdf
+    url: https://ceer.eu/wp-content/uploads/2024/04/7th-Benchmarking-Report-2022.pdf
+    bytes: 34210323
+    sha256: 73dbb21d007dd2aab35e9c4625a5fde9fa907922ae207494bb9ab7383e6c868a
+  - path: ceer/c16-eqs-72-03_ceer-6thbr_annexes.pdf
+    url: https://www.nve.no/Media/4865/4-c16-eqs-72-03_ceer-6thbr_annexes-lists.pdf
+    bytes: 701913
+    sha256: 1fd2465c5e35d9b690d45a03a6be04ab7d874364108df4b319720f8c0b75517b

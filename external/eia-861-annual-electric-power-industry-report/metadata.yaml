@@ -1,0 +1,82 @@
+schema_version: 1
+status: external-reference
+id: eia-861-annual-electric-power-industry-report
+title: Form EIA-861 annual electric power industry report, detailed data files 2013-2025 (reliability)
+publisher: U.S. Energy Information Administration
+source_url: https://www.eia.gov/electricity/data/eia861/
+license:
+  name: U.S. federal government work (public domain)
+  url: https://www.eia.gov/about/copyrights_reuse.php
+redistribution: public-domain-federal-work
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: public-domain-federal-work
+  attribution_required: false
+  note: One zip per year (f8612013.zip to f8612025.zip). Years up to 2023 are under /archive/zip/; the current-year URL
+    for those years returns an HTML page, so consumers must check the zip signature. Reliability_YYYY.xlsx holds, per utility,
+    SAIDI, SAIFI and CAIDI with and without major event days under the IEEE 1366 standard and under other standards, and
+    the number of customers. The 2019 file has an extra Short Form column before the IEEE block, and from 2021 the headers
+    take three rows. Files for recent years may be revised in place.
+consumers:
+- medium-blog/outage-extreme-days
+medium_blog:
+  contracts:
+  - folder: outage-extreme-days
+    contract: data_sources/outage-extreme-days.json
+    branch: outage-extreme-days
+    uses: utility SAIDI with and without major event days under the IEEE 1366 standard, 2013-2025
+  retrieved: '2026-12-07'
+  files:
+  - path: eia/f8612013.zip
+    url: https://www.eia.gov/electricity/data/eia861/archive/zip/f8612013.zip
+    bytes: 3245855
+    sha256: 10263d78531c426a28dc36281ca45fcdbfc0b8e69e8dfd74463985c11d533c9b
+  - path: eia/f8612014.zip
+    url: https://www.eia.gov/electricity/data/eia861/archive/zip/f8612014.zip
+    bytes: 3411489
+    sha256: 7b53e6f1ef401c71fd99d4351b3d8529636efbea7fab93b61dc1fff7b4c065bd
+  - path: eia/f8612015.zip
+    url: https://www.eia.gov/electricity/data/eia861/archive/zip/f8612015.zip
+    bytes: 4391160
+    sha256: a8ab1ac504f9d62ed83acf7bcce8000aefb360c0a9d1b66e8c97761557e49ef1
+  - path: eia/f8612016.zip
+    url: https://www.eia.gov/electricity/data/eia861/archive/zip/f8612016.zip
+    bytes: 4930673
+    sha256: 8cbcd008780c2861ca10e4dfc3e44fddc4d3db3cb4cbd34f40eccbd673485515
+  - path: eia/f8612017.zip
+    url: https://www.eia.gov/electricity/data/eia861/archive/zip/f8612017.zip
+    bytes: 5981558
+    sha256: 474d391ce1814af24334aec2c94a6421295f00d262fb8cfc153a5dea197dcc14
+  - path: eia/f8612018.zip
+    url: https://www.eia.gov/electricity/data/eia861/archive/zip/f8612018.zip
+    bytes: 6030180
+    sha256: 90f1d9e34665d91347d476ade7ff88261896a158eda640b7ec7002b8027eb8f8
+  - path: eia/f8612019.zip
+    url: https://www.eia.gov/electricity/data/eia861/archive/zip/f8612019.zip
+    bytes: 5348318
+    sha256: 25043e6baa8f6bf28892b22b06877b9efef2a22b19dd32e0f3b0c9b720e222e9
+  - path: eia/f8612020.zip
+    url: https://www.eia.gov/electricity/data/eia861/archive/zip/f8612020.zip
+    bytes: 4453359
+    sha256: abed9f678bd7f7d97dced210205eb9c894d0536ee5ec0041a45e3c329d41e616
+  - path: eia/f8612021.zip
+    url: https://www.eia.gov/electricity/data/eia861/archive/zip/f8612021.zip
+    bytes: 4427163
+    sha256: 6008618e91bc0e70d841ebbc19283b96b66d7ac95e20b3ad553bd31a20cd7bd4
+  - path: eia/f8612022.zip
+    url: https://www.eia.gov/electricity/data/eia861/archive/zip/f8612022.zip
+    bytes: 4387531
+    sha256: fe2530295d931c3bc2340918a389745c378e0e6dc960db7c6269b52a616247e0
+  - path: eia/f8612023.zip
+    url: https://www.eia.gov/electricity/data/eia861/archive/zip/f8612023.zip
+    bytes: 4604583
+    sha256: 0acd67ab84cdaef09fd47b4449f2c944f8731c2b3c695ec3a97bb6c0690a4d61
+  - path: eia/f8612024.zip
+    url: https://www.eia.gov/electricity/data/eia861/zip/f8612024.zip
+    bytes: 4568208
+    sha256: 77ce49c60ac5a6bad50c442fc401aad5404a21da875dc5cbaba353af5ede54de
+  - path: eia/f8612025.zip
+    url: https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip
+    bytes: 4756816
+    sha256: f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396

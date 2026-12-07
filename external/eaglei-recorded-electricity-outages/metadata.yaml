@@ -1,0 +1,86 @@
+schema_version: 1
+status: external-reference
+id: eaglei-recorded-electricity-outages
+title: EAGLE-I recorded electricity outages by US county, every 15 minutes, 2014-2025
+publisher: Oak Ridge National Laboratory, EAGLE-I program (U.S. Department of Energy, CESER)
+source_url: https://doi.org/10.6084/m9.figshare.24237376
+license:
+  name: Not stated on the figshare record; the data descriptor (Brelsford et al. 2024, Scientific Data) is CC BY 4.0
+  url: https://doi.org/10.1038/s41597-024-03095-5
+redistribution: unresolved
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: unresolved
+  attribution_required: true
+  note: Twelve yearly CSV files (eaglei_outages_2014.csv to eaglei_outages_2025.csv, 11.7 GB, figshare version 4 of 25 February
+    2026) with the number of customers without power in each county at the start of every 15-minute collection run, in UTC,
+    gathered from utilities' public outage maps. Counties with no customers out are not recorded, so a missing record means
+    either no outage or no data. Outages shorter than 15 minutes are not reliably captured. Coverage grows from 2,152 counties
+    in 2014 to about 3,050 from 2021. The 2023 file names the count column sum, the 2024 file adds total_customers. MCC.csv
+    gives modelled customers per county (2022) and ends with a Grand Total row. The records hold short spikes (a state total
+    that jumps by millions for under two hours and returns), so consumers that use peaks should smooth them. Cite Brelsford,
+    C. et al. (2024), A dataset of recorded electricity outages by United States county 2014-2022, Scientific Data 11, 271.
+consumers:
+- medium-blog/outage-extreme-days
+medium_blog:
+  contracts:
+  - folder: outage-extreme-days
+    contract: data_sources/outage-extreme-days.json
+    branch: outage-extreme-days
+    uses: customers out every 15 minutes, reduced to daily state SAIDI in local time and national outage events, for extreme
+      value theory and the IEEE 1366 major-event-day rule
+  retrieved: '2026-12-07'
+  files:
+  - path: eaglei/eaglei_MCC.csv
+    url: https://ndownloader.figshare.com/files/42547708
+    bytes: 40584
+    sha256: d7fbe0d60ea71273f68bd744408059491fbc7f85b6254882d17783d7762bf65e
+  - path: eaglei/eaglei_outages_2014.csv
+    url: https://ndownloader.figshare.com/files/42547717
+    bytes: 78056250
+    sha256: f292a9f99066ac686df69767c535b218e70b4d4e748840ec620eda3340f914c9
+  - path: eaglei/eaglei_outages_2015.csv
+    url: https://ndownloader.figshare.com/files/42547822
+    bytes: 598963737
+    sha256: 49de89b3427d564efbd9c80183caf4e9777966f7e319d4b30d682c1c0d064505
+  - path: eaglei/eaglei_outages_2016.csv
+    url: https://ndownloader.figshare.com/files/42547825
+    bytes: 619779314
+    sha256: 2c1b364a3b06aee56326174c4644750ea86ba9be4585c5e40eeb7835431bfc9c
+  - path: eaglei/eaglei_outages_2017.csv
+    url: https://ndownloader.figshare.com/files/42547828
+    bytes: 698796929
+    sha256: 47479c4fd645ec69685447f90baa51f08a85e776cedf612279b3e41c13147c8d
+  - path: eaglei/eaglei_outages_2018.csv
+    url: https://ndownloader.figshare.com/files/42547879
+    bytes: 999210542
+    sha256: 85e0a864aa272e75892e181f1da4754ed78f7bf0bef75a279d8ab381baa7db70
+  - path: eaglei/eaglei_outages_2019.csv
+    url: https://ndownloader.figshare.com/files/42547885
+    bytes: 1102778792
+    sha256: 4cc277a138b326bd0e1f203558539a9422b40dacdf439e3d5b58ee71d7462d27
+  - path: eaglei/eaglei_outages_2020.csv
+    url: https://ndownloader.figshare.com/files/42547894
+    bytes: 1170699724
+    sha256: 2a20b62e5245b1b9d4fcedc1bdbaf691bb1e17f75094975c8c6cb854f52e721a
+  - path: eaglei/eaglei_outages_2021.csv
+    url: https://ndownloader.figshare.com/files/42547891
+    bytes: 1141058232
+    sha256: e3e7ac40a40d92d92488501881ab381b8931833e486941424ac55ea20ffde319
+  - path: eaglei/eaglei_outages_2022.csv
+    url: https://ndownloader.figshare.com/files/42547897
+    bytes: 1187596176
+    sha256: ff8b58ae30fcbaf290f820bcd4f1420e536994bc9f0a87bb80991130478461b0
+  - path: eaglei/eaglei_outages_2023.csv
+    url: https://ndownloader.figshare.com/files/44574907
+    bytes: 1199752423
+    sha256: c028f42dae8522ecfb787ad0b6461cfc809bb04856eef20cb389e486d5657f7e
+  - path: eaglei/eaglei_outages_2024.csv
+    url: https://ndownloader.figshare.com/files/53581661
+    bytes: 1444846424
+    sha256: d5d75ea4ef3943446aaf0623e9b451cb4e7796d20cc379de9cf497106ebab2e6
+  - path: eaglei/eaglei_outages_2025.csv
+    url: https://ndownloader.figshare.com/files/62164877
+    bytes: 1402347695
+    sha256: 4148a4a3b26e58024403cef98ccb324d1656f476613d6afff4451e33faf468c9
