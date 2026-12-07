@@ -1,0 +1,24 @@
+schema_version: 1
+status: active
+
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+
+dataset_id: oecd-minimum-to-mean-median-wages-2026-12-07
+
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: "a9e1048824d7bc2b135329f8ac2cbd8fbb21175c"
+
+path: datasets/oecd-minimum-to-mean-median-wages-2026-12-07/raw/min2ave.csv
+sha256: "e015af4392a5dd2393e666cf2b0deec3a96fb6583b2cca0185c46d39c9e0724e"
+
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/pay-gap-decomposition/data_sources/oecd-minimum-to-mean-median-wages-2026-12-07.json
+
+notes: >-
+  Folder pay-gap-decomposition reads the MIN2AVE response to form the median-to-mean
+  earnings ratio of full-time employees (MEAN / MEDIAN of the two minimum-wage
+  percentages), the dispersion term of its productivity-pay gap decomposition.
+  Medium-Blog records the registry commit, URL, size and SHA-256 in
+  data_sources/oecd-minimum-to-mean-median-wages-2026-12-07.json, and fetch.py stops if
+  any byte differs.
