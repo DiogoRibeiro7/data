@@ -1,0 +1,401 @@
+{
+  "countries": [
+    "CZE",
+    "DEU",
+    "ESP",
+    "JPN",
+    "POL",
+    "PRT",
+    "USA"
+  ],
+  "end": 2024,
+  "files": [
+    {
+      "bytes": 873,
+      "content_type": "application/json;charset=utf-8",
+      "http_etag": null,
+      "http_last_modified": "Sun, 06 Dec 2026 13:28:15 GMT",
+      "indicator": "GB.XPD.RSDV.GD.ZS",
+      "name": "Research and development expenditure (% of GDP)",
+      "path": "GB.XPD.RSDV.GD.ZS.metadata.json",
+      "response_url": "https://api.worldbank.org/v2/indicator/GB.XPD.RSDV.GD.ZS?format=json&source=2",
+      "retrieved_utc": "2026-12-07T10:24:28.789655+00:00",
+      "sha256": "8b86f8208807c1ba1fa83a27f753bc5e59e7fbec115a22aabf574d2449fe22ae",
+      "source_organization": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources/bulk, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02",
+      "url": "https://api.worldbank.org/v2/indicator/GB.XPD.RSDV.GD.ZS?format=json&source=2"
+    },
+    {
+      "bytes": 48592,
+      "content_type": "application/json;charset=utf-8",
+      "coverage": {
+        "CZE": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "DEU": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "ESP": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "JPN": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "POL": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "PRT": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "USA": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        }
+      },
+      "http_etag": null,
+      "http_last_modified": "Mon, 07 Dec 2026 10:24:32 GMT",
+      "indicator": "GB.XPD.RSDV.GD.ZS",
+      "measure": "GERD (% of GDP)",
+      "name": "Research and development expenditure (% of GDP)",
+      "path": "GB.XPD.RSDV.GD.ZS.json",
+      "response_url": "https://api.worldbank.org/v2/country/CZE;DEU;ESP;JPN;POL;PRT;USA/indicator/GB.XPD.RSDV.GD.ZS?format=json&source=2&date=1995%3A2024&per_page=1000&page=1",
+      "retrieved_utc": "2026-12-07T10:24:32.787844+00:00",
+      "sha256": "68e3e259f5b17f82c62feb4ed87e063e6e0931bc1f45b89844000a44c6349044",
+      "source_organization": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources/bulk, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02",
+      "source_updated": "2026-11-11",
+      "url": "https://api.worldbank.org/v2/country/CZE;DEU;ESP;JPN;POL;PRT;USA/indicator/GB.XPD.RSDV.GD.ZS?format=json&source=2&date=1995%3A2024&per_page=1000&page=1"
+    },
+    {
+      "bytes": 874,
+      "content_type": "application/json;charset=utf-8",
+      "http_etag": null,
+      "http_last_modified": "Mon, 07 Dec 2026 10:24:33 GMT",
+      "indicator": "SP.POP.SCIE.RD.P6",
+      "name": "Researchers in R&D (per million people)",
+      "path": "SP.POP.SCIE.RD.P6.metadata.json",
+      "response_url": "https://api.worldbank.org/v2/indicator/SP.POP.SCIE.RD.P6?format=json&source=2",
+      "retrieved_utc": "2026-12-07T10:24:33.130379+00:00",
+      "sha256": "08eb4cad05cde99e4cfe51d15023abd82e6f096c8f5b70eb8c141d6c59ea3f25",
+      "source_organization": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources/bulk, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02",
+      "url": "https://api.worldbank.org/v2/indicator/SP.POP.SCIE.RD.P6?format=json&source=2"
+    },
+    {
+      "bytes": 47494,
+      "content_type": "application/json;charset=utf-8",
+      "coverage": {
+        "CZE": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "DEU": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "ESP": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "JPN": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "POL": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "PRT": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "USA": {
+          "absent": 0,
+          "explicit_nulls": 3,
+          "first_observed": 1996,
+          "last_observed": 2022,
+          "observed": 27,
+          "records": 30,
+          "requested": 30
+        }
+      },
+      "http_etag": null,
+      "http_last_modified": "Mon, 07 Dec 2026 10:24:35 GMT",
+      "indicator": "SP.POP.SCIE.RD.P6",
+      "measure": "Researchers (FTE per million people)",
+      "name": "Researchers in R&D (per million people)",
+      "path": "SP.POP.SCIE.RD.P6.json",
+      "response_url": "https://api.worldbank.org/v2/country/CZE;DEU;ESP;JPN;POL;PRT;USA/indicator/SP.POP.SCIE.RD.P6?format=json&source=2&date=1995%3A2024&per_page=1000&page=1",
+      "retrieved_utc": "2026-12-07T10:24:35.255485+00:00",
+      "sha256": "db8feedd47c7d7719f133e1408746985002251d03018df58037ef60b79598160",
+      "source_organization": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources/bulk, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02",
+      "source_updated": "2026-11-11",
+      "url": "https://api.worldbank.org/v2/country/CZE;DEU;ESP;JPN;POL;PRT;USA/indicator/SP.POP.SCIE.RD.P6?format=json&source=2&date=1995%3A2024&per_page=1000&page=1"
+    },
+    {
+      "bytes": 907,
+      "content_type": "application/json;charset=utf-8",
+      "http_etag": null,
+      "http_last_modified": "Sun, 06 Dec 2026 13:28:15 GMT",
+      "indicator": "IP.PAT.RESD",
+      "name": "Patent applications, residents",
+      "path": "IP.PAT.RESD.metadata.json",
+      "response_url": "https://api.worldbank.org/v2/indicator/IP.PAT.RESD?format=json&source=2",
+      "retrieved_utc": "2026-12-07T10:24:35.380029+00:00",
+      "sha256": "9232b94c638bd64284deaa06e543bec5b9624045b47a9cbc9e396a02ae9c94e0",
+      "source_organization": "WIPO Patent Report: Statistics on Worldwide Patent Activity, World Intellectual Property Organization (WIPO), note: The International Bureau of WIPO assumes no responsibility with respect to the transformation of these data.",
+      "url": "https://api.worldbank.org/v2/indicator/IP.PAT.RESD?format=json&source=2"
+    },
+    {
+      "bytes": 43288,
+      "content_type": "application/json;charset=utf-8",
+      "coverage": {
+        "CZE": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "DEU": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "ESP": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "JPN": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "POL": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "PRT": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "USA": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        }
+      },
+      "http_etag": null,
+      "http_last_modified": "Mon, 07 Dec 2026 10:24:36 GMT",
+      "indicator": "IP.PAT.RESD",
+      "measure": "Resident patent applications",
+      "name": "Patent applications, residents",
+      "path": "IP.PAT.RESD.json",
+      "response_url": "https://api.worldbank.org/v2/country/CZE;DEU;ESP;JPN;POL;PRT;USA/indicator/IP.PAT.RESD?format=json&source=2&date=1995%3A2024&per_page=1000&page=1",
+      "retrieved_utc": "2026-12-07T10:24:36.466363+00:00",
+      "sha256": "d27952919503c0ab065b6fb9418ddb734796c92b323cdb6cbb9008918f4cdc31",
+      "source_organization": "WIPO Patent Report: Statistics on Worldwide Patent Activity, World Intellectual Property Organization (WIPO), note: The International Bureau of WIPO assumes no responsibility with respect to the transformation of these data.",
+      "source_updated": "2026-11-11",
+      "url": "https://api.worldbank.org/v2/country/CZE;DEU;ESP;JPN;POL;PRT;USA/indicator/IP.PAT.RESD?format=json&source=2&date=1995%3A2024&per_page=1000&page=1"
+    },
+    {
+      "bytes": 910,
+      "content_type": "application/json;charset=utf-8",
+      "http_etag": null,
+      "http_last_modified": "Mon, 07 Dec 2026 10:24:36 GMT",
+      "indicator": "IP.PAT.NRES",
+      "name": "Patent applications, nonresidents",
+      "path": "IP.PAT.NRES.metadata.json",
+      "response_url": "https://api.worldbank.org/v2/indicator/IP.PAT.NRES?format=json&source=2",
+      "retrieved_utc": "2026-12-07T10:24:36.746006+00:00",
+      "sha256": "70a5e692468f10f31f831d5ec50bcccd2340d5d6fc189217d4ff3ed2021763d9",
+      "source_organization": "WIPO Patent Report: Statistics on Worldwide Patent Activity, World Intellectual Property Organization (WIPO), note: The International Bureau of WIPO assumes no responsibility with respect to the transformation of these data.",
+      "url": "https://api.worldbank.org/v2/indicator/IP.PAT.NRES?format=json&source=2"
+    },
+    {
+      "bytes": 43809,
+      "content_type": "application/json;charset=utf-8",
+      "coverage": {
+        "CZE": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "DEU": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "ESP": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "JPN": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "POL": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "PRT": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "USA": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        }
+      },
+      "http_etag": null,
+      "http_last_modified": "Mon, 07 Dec 2026 10:24:37 GMT",
+      "indicator": "IP.PAT.NRES",
+      "measure": "Nonresident patent applications",
+      "name": "Patent applications, nonresidents",
+      "path": "IP.PAT.NRES.json",
+      "response_url": "https://api.worldbank.org/v2/country/CZE;DEU;ESP;JPN;POL;PRT;USA/indicator/IP.PAT.NRES?format=json&source=2&date=1995%3A2024&per_page=1000&page=1",
+      "retrieved_utc": "2026-12-07T10:24:37.156332+00:00",
+      "sha256": "9960bca04ca8706cac3c1ecd1550b7ec006eaeba791f41ee8dc40ce2af28c29c",
+      "source_organization": "WIPO Patent Report: Statistics on Worldwide Patent Activity, World Intellectual Property Organization (WIPO), note: The International Bureau of WIPO assumes no responsibility with respect to the transformation of these data.",
+      "source_updated": "2026-11-11",
+      "url": "https://api.worldbank.org/v2/country/CZE;DEU;ESP;JPN;POL;PRT;USA/indicator/IP.PAT.NRES?format=json&source=2&date=1995%3A2024&per_page=1000&page=1"
+    }
+  ],
+  "proposal": "https://github.com/DiogoRibeiro7/data/issues/366",
+  "publisher": "World Bank",
+  "reuse_policy": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets",
+  "review_required": true,
+  "schema_version": 1,
+  "start": 1995,
+  "status": "candidate-not-canonical"
+}

@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "id": "world-bank-wdi-innovation-convergence-2026-12-07",
+  "title": "World Bank WDI: innovation, R&D and patent activity in seven convergence economies, 1995–2024",
+  "description": "Four original WDI source-2 observation responses and their indicator metadata, covering seven countries and 30 requested years, with 811 observed of 840 cells, 29 explicit nulls, and no absent keys. R&D expenditure and research personnel are reported by UNESCO UIS; resident and nonresident patent applications by WIPO. All observations share the WDI release stamp 2026-11-11.",
+  "domain": [
+    "economics",
+    "innovation",
+    "research-and-development",
+    "patents",
+    "economic-growth"
+  ],
+  "source": {
+    "publisher": "World Bank (UNESCO Institute for Statistics; World Intellectual Property Organization)",
+    "url": "https://databank.worldbank.org/source/world-development-indicators",
+    "retrieved_at": "2026-12-07",
+    "snapshot": "Source 2, lastupdated 2026-11-11; retrieved 2026-12-07T10:24:28.789655+00:00 through 2026-12-07T10:24:37.156332+00:00, acquisition workflow 47799793355 artifact 16051126469; manifest SHA-256 3092d2b21d5486ec19d0da34cabbf4463952931c40513dee559b6dc285f92cd1"
+  },
+  "license": {
+    "name": "CC BY 4.0 (WDI indicator-specific terms, original provider attribution required)",
+    "url": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets",
+    "redistribution": "allowed"
+  },
+  "citation": {
+    "text": "World Bank, World Development Indicators, sourced from UNESCO Institute for Statistics (R&D expenditure and researchers) and WIPO Patent Report: Statistics on Worldwide Patent Activity (patent applications). Retrieved 7 December 2026; WDI last updated 11 November 2026.",
+    "url": "https://databank.worldbank.org/source/world-development-indicators"
+  },
+  "files": [
+    {
+      "path": "raw/GB.XPD.RSDV.GD.ZS.metadata.json",
+      "role": "raw",
+      "format": "json",
+      "encoding": "utf-8",
+      "compression": null,
+      "sha256": "8b86f8208807c1ba1fa83a27f753bc5e59e7fbec115a22aabf574d2449fe22ae",
+      "notes": "Original API bytes; 873 bytes; retrieved 2026-12-07T10:24:28.789655+00:00; URL: https://api.worldbank.org/v2/indicator/GB.XPD.RSDV.GD.ZS?format=json&source=2"
+    },
+    {
+      "path": "raw/GB.XPD.RSDV.GD.ZS.json",
+      "role": "raw",
+      "format": "json",
+      "encoding": "utf-8",
+      "compression": null,
+      "sha256": "68e3e259f5b17f82c62feb4ed87e063e6e0931bc1f45b89844000a44c6349044",
+      "source_updated": "2026-11-11",
+      "notes": "Original API bytes; 48592 bytes; retrieved 2026-12-07T10:24:32.787844+00:00; URL: https://api.worldbank.org/v2/country/CZE;DEU;ESP;JPN;POL;PRT;USA/indicator/GB.XPD.RSDV.GD.ZS?format=json&source=2&date=1995%3A2024&per_page=1000&page=1"
+    },
+    {
+      "path": "raw/SP.POP.SCIE.RD.P6.metadata.json",
+      "role": "raw",
+      "format": "json",
+      "encoding": "utf-8",
+      "compression": null,
+      "sha256": "08eb4cad05cde99e4cfe51d15023abd82e6f096c8f5b70eb8c141d6c59ea3f25",
+      "notes": "Original API bytes; 874 bytes; retrieved 2026-12-07T10:24:33.130379+00:00; URL: https://api.worldbank.org/v2/indicator/SP.POP.SCIE.RD.P6?format=json&source=2"
+    },
+    {
+      "path": "raw/SP.POP.SCIE.RD.P6.json",
+      "role": "raw",
+      "format": "json",
+      "encoding": "utf-8",
+      "compression": null,
+      "sha256": "db8feedd47c7d7719f133e1408746985002251d03018df58037ef60b79598160",
+      "source_updated": "2026-11-11",
+      "notes": "Original API bytes; 47494 bytes; retrieved 2026-12-07T10:24:35.255485+00:00; URL: https://api.worldbank.org/v2/country/CZE;DEU;ESP;JPN;POL;PRT;USA/indicator/SP.POP.SCIE.RD.P6?format=json&source=2&date=1995%3A2024&per_page=1000&page=1"
+    },
+    {
+      "path": "raw/IP.PAT.RESD.metadata.json",
+      "role": "raw",
+      "format": "json",
+      "encoding": "utf-8",
+      "compression": null,
+      "sha256": "9232b94c638bd64284deaa06e543bec5b9624045b47a9cbc9e396a02ae9c94e0",
+      "notes": "Original API bytes; 907 bytes; retrieved 2026-12-07T10:24:35.380029+00:00; URL: https://api.worldbank.org/v2/indicator/IP.PAT.RESD?format=json&source=2"
+    },
+    {
+      "path": "raw/IP.PAT.RESD.json",
+      "role": "raw",
+      "format": "json",
+      "encoding": "utf-8",
+      "compression": null,
+      "sha256": "d27952919503c0ab065b6fb9418ddb734796c92b323cdb6cbb9008918f4cdc31",
+      "source_updated": "2026-11-11",
+      "notes": "Original API bytes; 43288 bytes; retrieved 2026-12-07T10:24:36.466363+00:00; URL: https://api.worldbank.org/v2/country/CZE;DEU;ESP;JPN;POL;PRT;USA/indicator/IP.PAT.RESD?format=json&source=2&date=1995%3A2024&per_page=1000&page=1"
+    },
+    {
+      "path": "raw/IP.PAT.NRES.metadata.json",
+      "role": "raw",
+      "format": "json",
+      "encoding": "utf-8",
+      "compression": null,
+      "sha256": "70a5e692468f10f31f831d5ec50bcccd2340d5d6fc189217d4ff3ed2021763d9",
+      "notes": "Original API bytes; 910 bytes; retrieved 2026-12-07T10:24:36.746006+00:00; URL: https://api.worldbank.org/v2/indicator/IP.PAT.NRES?format=json&source=2"
+    },
+    {
+      "path": "raw/IP.PAT.NRES.json",
+      "role": "raw",
+      "format": "json",
+      "encoding": "utf-8",
+      "compression": null,
+      "sha256": "9960bca04ca8706cac3c1ecd1550b7ec006eaeba791f41ee8dc40ce2af28c29c",
+      "source_updated": "2026-11-11",
+      "notes": "Original API bytes; 43809 bytes; retrieved 2026-12-07T10:24:37.156332+00:00; URL: https://api.worldbank.org/v2/country/CZE;DEU;ESP;JPN;POL;PRT;USA/indicator/IP.PAT.NRES?format=json&source=2&date=1995%3A2024&per_page=1000&page=1"
+    },
+    {
+      "path": "raw/manifest.json",
+      "role": "raw",
+      "format": "json",
+      "encoding": "utf-8",
+      "compression": null,
+      "sha256": "3092d2b21d5486ec19d0da34cabbf4463952931c40513dee559b6dc285f92cd1",
+      "notes": "Original acquisition manifest; 15110 bytes. Retains review-only status at time of collection; canonical decision is recorded separately in this metadata and README."
+    }
+  ],
+  "lineage": []
+}

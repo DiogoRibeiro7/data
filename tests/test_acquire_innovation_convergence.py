@@ -32,7 +32,7 @@ def oecd(extra: str = "") -> bytes:
     header = ("STRUCTURE_ID,REF_AREA,FREQ,MEASURE,UNIT_MEASURE,PRICE_BASE,"
               "TRANSFORMATION,TIME_PERIOD,OBS_VALUE,OBS_STATUS,Measure\n")
     rows = [
-        f"OECD.STI.STP:DSD_MSTI@DF_MSTI(1.0),{c},A,{m},PT_B1GQ,V,_Z,2020,1.2,P,{label}"
+        f"OECD.STI.STP:DSD_MSTI@DF_MSTI(1.3),{c},A,{m},PT_B1GQ,V,_Z,2020,1.2,P,{label}"
         for c in ("PRT", "POL")
         for m, label in (("B", "Business Enterprise Expenditure on R&D (BERD)"),
                          ("G", "Gross Domestic Expenditure on R&D (GERD)"))
@@ -65,6 +65,26 @@ class InnovationTests(unittest.TestCase):
         self.assertEqual(result["observation_status_counts"], {"P": 4})
         with self.assertRaises(ValueError):
             acq.validate_oecd(oecd().replace(b"PT_B1GQ", b"USD_PPP"))
+
+    def test_oecd_ratio_dimensions_and_version(self) -> None:
+        data = oecd().replace(b"PT_B1GQ,V,_Z", b"PT_B1GQ,_Z,_Z")
+        result = acq.validate_oecd(data)
+        self.assertEqual(result["price_base_transformation"]["B"], [("_Z", "_Z")])
+        with self.assertRaises(ValueError):
+            acq.validate_oecd(data.replace(b"DF_MSTI(1.3)", b"DF_MSTI(1.0)"))
+        # A unique country-year key alone is insufficient if units change
+        # across observations in the same measure.
+        mixed = oecd().replace(b"PT_B1GQ,V,_Z", b"PT_B1GQ,_Z,_Z", 1)
+        with self.assertRaisesRegex(ValueError, "Mixed price"):
+            acq.validate_oecd(mixed)
+
+    def test_oecd_retry_url(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            with patch.object(acq, "fetch", return_value=(oecd(), {})) as fetch:
+                acq.acquire_oecd(Path(tmp))
+            url = fetch.call_args.args[0]
+            self.assertIn("DSD_MSTI@DF_MSTI,1.3/", url)
+            self.assertIn(".A.B+G.PT_B1GQ..?", url)
 
     def test_oecd_duplicate_rejected(self) -> None:
         row = oecd().decode().splitlines()[1]
