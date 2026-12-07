@@ -676,6 +676,21 @@
       "title": "ECB Distributional Wealth Accounts: household net wealth, assets and liabilities by wealth group, euro area and countries, 2009-Q1 to 2026-Q2"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07",
+      "replacement_chain": [
+        "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07"
+      ],
+      "status": "active",
+      "title": "Energy-Charts electricity load, generation, day-ahead prices and operators' day-ahead forecasts by European country (snapshot 2026-12-07)"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -1336,6 +1351,21 @@
       "title": "ONS Explore Local Statistics: Gross median weekly pay"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "open-meteo-era5-city-cells-2016-2025-2026-12-07",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "open-meteo-era5-city-cells-2016-2025-2026-12-07",
+      "replacement_chain": [
+        "open-meteo-era5-city-cells-2016-2025-2026-12-07"
+      ],
+      "status": "active",
+      "title": "ERA5 hourly reanalysis at single grid cells, served by the Open-Meteo historical weather API (snapshot 2026-12-07)"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -1625,8 +1655,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 71,
-    "active_count": 70,
-    "canonical_dataset_count": 70,
+    "active_count": 72,
+    "canonical_dataset_count": 72,
     "current_consumer_relationship_count": 71,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

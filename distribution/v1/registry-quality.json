@@ -1,16 +1,18 @@
 {
   "canonical": {
-    "complete_license_datasets": 70,
-    "dataset_count": 70,
-    "file_count": 419,
-    "verified_checksum_files": 419
+    "complete_license_datasets": 72,
+    "dataset_count": 72,
+    "file_count": 759,
+    "verified_checksum_files": 759
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
+      "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07",
       "geonames-cities15000-2026-12-07",
       "ine-portugal-new-lease-rents",
       "neso-tec-register-2026-12-04",
       "oecd-msti-innovation-convergence-2026-12-07",
+      "open-meteo-era5-city-cells-2016-2025-2026-12-07",
       "parlgov-2024-v1",
       "world-bank-wdi-innovation-convergence-2026-12-07"
     ],
@@ -83,7 +85,7 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 70,
+    "current_dataset_count": 72,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -92,6 +94,7 @@
       "ec-ameco-autumn-2026-2026-11-27",
       "ec-cohesion-absorption-2026-12-01",
       "ecb-distributional-wealth-accounts-2026-12-01",
+      "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07",
       "european-football-club-control-2026-27",
       "eurostat-debt-adjustment-incidence-2026-12-01",
       "eurostat-engel-basic-needs-2026-12-06",
@@ -135,6 +138,7 @@
       "oecd-trade-union-density-eu12-2026-12-02",
       "oecd-union-density-life-expectancy-2026-12-02",
       "ons-gross-median-weekly-pay",
+      "open-meteo-era5-city-cells-2016-2025-2026-12-07",
       "parlgov-2024-v1",
       "portal-base-contracts-extract-2026-11-29",
       "portugal-electronic-music-1990s-2026-12-02",
@@ -156,10 +160,12 @@
     ],
     "datasets_removed_since_baseline": [],
     "exemptions": {
+      "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07": "Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/model-swap-tails, medium-blog/post-cutoff-forecasting, medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "geonames-cities15000-2026-12-07": "Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/346d606647741ec3fb46b3c2bd0eb029161a5412/data_sources/geonames-cities15000.json. medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "ine-portugal-new-lease-rents": "Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.",
       "neso-tec-register-2026-12-04": "Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/47dbadc0a0c9952d4cf6093b387238ccd2e7c851/data_sources/neso-tec-register.json. medium-blog/queue-competing-risks switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "oecd-msti-innovation-convergence-2026-12-07": "Verified OECD MSTI innovation snapshot (proposal #366, run 47836558991, artifact 16065863357) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values.",
+      "open-meteo-era5-city-cells-2016-2025-2026-12-07": "Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/wind-solar-elcc, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "parlgov-2024-v1": "Reviewed source registration precedes the source-specific Medium-Blog/electoral-fatigue-analysis adapter (merged panel contract PR #856). Remove this exemption when the implemented consumer registers exact canonical paths, SHA-256 values and the merged registry/consumer commits.",
       "world-bank-wdi-innovation-convergence-2026-12-07": "Verified WDI innovation snapshot (proposal #366, run 47799793355, artifact 16051126469) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values."
     },
@@ -185,9 +191,9 @@
       "medium-blog"
     ],
     "active_relationship_count": 71,
-    "canonical_dataset_adoption_coverage": 0.9571428571428572,
+    "canonical_dataset_adoption_coverage": 0.9305555555555556,
     "canonical_datasets_with_consumers": 67,
-    "canonical_datasets_without_consumers": 3,
+    "canonical_datasets_without_consumers": 5,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -258,15 +264,19 @@
       "world-bank-wgi-2026-12-01"
     ],
     "datasets_without_consumers": [
+      "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07",
       "geonames-cities15000-2026-12-07",
       "ine-portugal-new-lease-rents",
-      "neso-tec-register-2026-12-04"
+      "neso-tec-register-2026-12-04",
+      "open-meteo-era5-city-cells-2016-2025-2026-12-07"
     ],
     "deprecated_relationship_count": 0,
     "exempted_datasets_without_consumers": [
+      "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07",
       "geonames-cities15000-2026-12-07",
       "ine-portugal-new-lease-rents",
-      "neso-tec-register-2026-12-04"
+      "neso-tec-register-2026-12-04",
+      "open-meteo-era5-city-cells-2016-2025-2026-12-07"
     ],
     "migration_applicable_relationship_count": 0,
     "migration_coverage": 1.0,

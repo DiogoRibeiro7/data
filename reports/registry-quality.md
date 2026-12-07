@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **70**
-- Canonical files: **419**
-- Files with verified SHA-256: **419**
-- Canonical datasets with complete licence metadata: **70**
+- Canonical datasets: **72**
+- Canonical files: **759**
+- Files with verified SHA-256: **759**
+- Canonical datasets with complete licence metadata: **72**
 
 ## External sources
 
@@ -85,8 +85,8 @@ External source usage annotations:
 - Pinned contracts: **71 / 71**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **67**
-- Canonical datasets with zero active consumers: **3**
-- Canonical dataset adoption coverage: **96%**
+- Canonical datasets with zero active consumers: **5**
+- Canonical dataset adoption coverage: **93%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -101,10 +101,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **70**
-- Added since baseline: **68**
+- Current canonical datasets: **72**
+- Added since baseline: **70**
 - Added with active consumers: **65**
-- Added with exemptions: **6**
+- Added with exemptions: **8**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -116,6 +116,7 @@ Datasets added since baseline:
 - `ec-ameco-autumn-2026-2026-11-27`
 - `ec-cohesion-absorption-2026-12-01`
 - `ecb-distributional-wealth-accounts-2026-12-01`
+- `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07`
 - `european-football-club-control-2026-27`
 - `eurostat-debt-adjustment-incidence-2026-12-01`
 - `eurostat-engel-basic-needs-2026-12-06`
@@ -159,6 +160,7 @@ Datasets added since baseline:
 - `oecd-trade-union-density-eu12-2026-12-02`
 - `oecd-union-density-life-expectancy-2026-12-02`
 - `ons-gross-median-weekly-pay`
+- `open-meteo-era5-city-cells-2016-2025-2026-12-07`
 - `parlgov-2024-v1`
 - `portal-base-contracts-extract-2026-11-29`
 - `portugal-electronic-music-1990s-2026-12-02`
@@ -180,10 +182,12 @@ Datasets added since baseline:
 
 Adoption exemptions:
 
+- `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/model-swap-tails, medium-blog/post-cutoff-forecasting, medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `geonames-cities15000-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/346d606647741ec3fb46b3c2bd0eb029161a5412/data_sources/geonames-cities15000.json. medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `ine-portugal-new-lease-rents`: Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.
 - `neso-tec-register-2026-12-04`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/47dbadc0a0c9952d4cf6093b387238ccd2e7c851/data_sources/neso-tec-register.json. medium-blog/queue-competing-risks switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `oecd-msti-innovation-convergence-2026-12-07`: Verified OECD MSTI innovation snapshot (proposal #366, run 47836558991, artifact 16065863357) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values.
+- `open-meteo-era5-city-cells-2016-2025-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/wind-solar-elcc, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `parlgov-2024-v1`: Reviewed source registration precedes the source-specific Medium-Blog/electoral-fatigue-analysis adapter (merged panel contract PR #856). Remove this exemption when the implemented consumer registers exact canonical paths, SHA-256 values and the merged registry/consumer commits.
 - `world-bank-wdi-innovation-convergence-2026-12-07`: Verified WDI innovation snapshot (proposal #366, run 47799793355, artifact 16051126469) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values.
 

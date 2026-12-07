@@ -157,6 +157,27 @@
       "path": "datasets/ecb-distributional-wealth-accounts-2026-12-01"
     },
     {
+      "id": "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07",
+      "title": "Energy-Charts electricity load, generation, day-ahead prices and operators' day-ahead forecasts by European country (snapshot 2026-12-07)",
+      "description": "Exact upstream files behind the external reference energy-charts-electricity-load, downloaded on 2026-12-07 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 40 files.",
+      "domain": [
+        "energy",
+        "electricity",
+        "europe"
+      ],
+      "snapshot": "40 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json",
+      "source": {
+        "publisher": "Fraunhofer Institute for Solar Energy Systems ISE (Energy-Charts)",
+        "url": "https://api.energy-charts.info"
+      },
+      "license": {
+        "name": "CC BY 4.0 (Energy-Charts API default; per-response licence field governs)",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07"
+    },
+    {
       "id": "european-football-club-control-2026-27",
       "title": "Who controls Europe's first-division football clubs, 2026/27: big five leagues and Liga Portugal",
       "description": "One row per club for the 114 first-division clubs of 2026/27 in England, Spain, Italy, Germany, France and Portugal. Controlling party, kind of controller, nationality, year control was taken, the route by which it was taken, multi-club links and the source of each row. Hand-compiled from public filings, federation transparency reports, club statements and press reports.",
@@ -1125,6 +1146,27 @@
         "redistribution": "allowed"
       },
       "path": "datasets/ons-gross-median-weekly-pay"
+    },
+    {
+      "id": "open-meteo-era5-city-cells-2016-2025-2026-12-07",
+      "title": "ERA5 hourly reanalysis at single grid cells, served by the Open-Meteo historical weather API (snapshot 2026-12-07)",
+      "description": "Exact upstream files behind the external reference open-meteo-era5-archive, downloaded on 2026-12-07 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 300 files.",
+      "domain": [
+        "climate",
+        "weather",
+        "energy"
+      ],
+      "snapshot": "300 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json",
+      "source": {
+        "publisher": "Open-Meteo (data: Copernicus Climate Change Service, ECMWF ERA5)",
+        "url": "https://open-meteo.com/en/docs/historical-weather-api"
+      },
+      "license": {
+        "name": "CC BY 4.0 (Open-Meteo data); ERA5 is Copernicus Climate Change Service information and is credited as such",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/open-meteo-era5-city-cells-2016-2025-2026-12-07"
     },
     {
       "id": "parlgov-2024-v1",

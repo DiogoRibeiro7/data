@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **70**
-- Canonical byte-archive eligible: **70**
+- Canonical datasets: **72**
+- Canonical byte-archive eligible: **72**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **131**
 - Legacy packages (metadata-only): **2**
@@ -24,6 +24,7 @@ the recorded upstream licence/terms.
 | `ec-ameco-autumn-2026-2026-11-27` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU) |
 | `ec-cohesion-absorption-2026-12-01` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU) |
 | `ecb-distributional-wealth-accounts-2026-12-01` | eligible | allowed | ECB statistics reuse policy (attribution required) |
+| `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07` | eligible | allowed | CC BY 4.0 (Energy-Charts API default; per-response licence field governs) |
 | `european-football-club-control-2026-27` | eligible | allowed | CC BY 4.0 |
 | `eurostat-debt-adjustment-incidence-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-engel-basic-needs-2026-12-06` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
@@ -68,6 +69,7 @@ the recorded upstream licence/terms.
 | `oecd-union-density-life-expectancy-2026-12-02` | eligible | allowed | OECD Terms and Conditions, section 3 (Data): distribution for any purpose with attribution |
 | `online-retail-ii` | eligible | allowed | CC BY 4.0 |
 | `ons-gross-median-weekly-pay` | eligible | allowed | Open Government Licence v3.0 |
+| `open-meteo-era5-city-cells-2016-2025-2026-12-07` | eligible | allowed | CC BY 4.0 (Open-Meteo data); ERA5 is Copernicus Climate Change Service information and is credited as such |
 | `parlgov-2024-v1` | eligible | allowed | CC0 1.0 (exact unrestricted Dataverse release files) |
 | `portal-base-contracts-extract-2026-11-29` | eligible | allowed | Public domain (dados.gov.pt licence "Outra (Domínio Público)", other-pd) |
 | `portugal-electronic-music-1990s-2026-12-02` | eligible | allowed | CC BY 4.0 |

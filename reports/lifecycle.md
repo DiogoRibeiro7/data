@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **70**
-- Active: **70**
+- Canonical datasets: **72**
+- Active: **72**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -28,6 +28,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `ec-ameco-autumn-2026-2026-11-27` | active | -- | ec-ameco-autumn-2026-2026-11-27 | 1 | 0 |
 | `ec-cohesion-absorption-2026-12-01` | active | -- | ec-cohesion-absorption-2026-12-01 | 1 | 0 |
 | `ecb-distributional-wealth-accounts-2026-12-01` | active | -- | ecb-distributional-wealth-accounts-2026-12-01 | 1 | 0 |
+| `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07` | active | -- | energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07 | 0 | 0 |
 | `european-football-club-control-2026-27` | active | -- | european-football-club-control-2026-27 | 1 | 0 |
 | `eurostat-debt-adjustment-incidence-2026-12-01` | active | -- | eurostat-debt-adjustment-incidence-2026-12-01 | 1 | 0 |
 | `eurostat-engel-basic-needs-2026-12-06` | active | -- | eurostat-engel-basic-needs-2026-12-06 | 1 | 0 |
@@ -72,6 +73,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `oecd-union-density-life-expectancy-2026-12-02` | active | -- | oecd-union-density-life-expectancy-2026-12-02 | 1 | 0 |
 | `online-retail-ii` | active | -- | online-retail-ii | 1 | 0 |
 | `ons-gross-median-weekly-pay` | active | -- | ons-gross-median-weekly-pay | 1 | 0 |
+| `open-meteo-era5-city-cells-2016-2025-2026-12-07` | active | -- | open-meteo-era5-city-cells-2016-2025-2026-12-07 | 0 | 0 |
 | `parlgov-2024-v1` | active | -- | parlgov-2024-v1 | 1 | 0 |
 | `portal-base-contracts-extract-2026-11-29` | active | -- | portal-base-contracts-extract-2026-11-29 | 1 | 0 |
 | `portugal-electronic-music-1990s-2026-12-02` | active | -- | portugal-electronic-music-1990s-2026-12-02 | 1 | 0 |
