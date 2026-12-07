@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **65**
-- Canonical byte-archive eligible: **65**
+- Canonical datasets: **67**
+- Canonical byte-archive eligible: **67**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **125**
+- External sources (metadata-only): **127**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -45,6 +45,7 @@ the recorded upstream licence/terms.
 | `eurostat-services-energy-time` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-services-relative-prices` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-urban-audit-cities-fuas-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
+| `geonames-cities15000-2026-12-07` | eligible | allowed | CC BY 4.0 |
 | `house-techno-origins-and-earnings-2026-12-01` | eligible | allowed | CC BY 4.0 |
 | `ibiza-tourism-clubs-history-2026-12-02` | eligible | allowed | CC BY 4.0 |
 | `imhof-wallimann-bid-rigging-tenders-2026-12-02` | eligible | allowed | CC BY 4.0 |
@@ -59,6 +60,7 @@ the recorded upstream licence/terms.
 | `oecd-household-balance-sheets-usa-deu-2026-12-04` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
 | `oecd-household-distribution-sector-debt-2026-12-01` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
 | `oecd-migration-employment-portugal-2026-12-05` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
+| `oecd-msti-innovation-convergence-2026-12-07` | eligible | allowed | OECD Terms and Conditions, section 3 (Data): reuse and redistribution with attribution, subject to source-specific restrictions |
 | `oecd-share-prices-bond-yields-cpi` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
 | `oecd-trade-union-density-eu12-2026-12-02` | eligible | allowed | OECD Terms and Conditions, section 3 (Data): distribution for any purpose with attribution |
 | `oecd-union-density-life-expectancy-2026-12-02` | eligible | allowed | OECD Terms and Conditions, section 3 (Data): distribution for any purpose with attribution |
