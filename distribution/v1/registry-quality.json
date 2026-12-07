@@ -55,10 +55,12 @@
       "oecd-household-balance-sheets-usa-deu-2026-12-04",
       "oecd-household-distribution-sector-debt-2026-12-01",
       "oecd-migration-employment-portugal-2026-12-05",
+      "oecd-msti-innovation-convergence-2026-12-07",
       "oecd-share-prices-bond-yields-cpi",
       "oecd-trade-union-density-eu12-2026-12-02",
       "oecd-union-density-life-expectancy-2026-12-02",
       "ons-gross-median-weekly-pay",
+      "parlgov-2024-v1",
       "portal-base-contracts-extract-2026-11-29",
       "portugal-electronic-music-1990s-2026-12-02",
       "portugal-gdp-population-revision-anchors-2026-12-05",
@@ -73,6 +75,7 @@
       "world-bank-cwon-2024-gdp-resilience-2026-11-26",
       "world-bank-portugal-gdp-history-2026-12-05",
       "world-bank-wdi-gdp-resilience-2026-11-26",
+      "world-bank-wdi-innovation-convergence-2026-12-07",
       "world-bank-wgi-2026-12-01"
     ],
     "baseline_dataset_count": 2,
@@ -174,10 +177,10 @@
       "displacement-risk-lab-dynamodb",
       "medium-blog"
     ],
-    "active_relationship_count": 66,
-    "canonical_dataset_adoption_coverage": 0.9253731343283582,
-    "canonical_datasets_with_consumers": 62,
-    "canonical_datasets_without_consumers": 5,
+    "active_relationship_count": 69,
+    "canonical_dataset_adoption_coverage": 0.9701492537313433,
+    "canonical_datasets_with_consumers": 65,
+    "canonical_datasets_without_consumers": 2,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -220,11 +223,13 @@
       "oecd-household-balance-sheets-usa-deu-2026-12-04",
       "oecd-household-distribution-sector-debt-2026-12-01",
       "oecd-migration-employment-portugal-2026-12-05",
+      "oecd-msti-innovation-convergence-2026-12-07",
       "oecd-share-prices-bond-yields-cpi",
       "oecd-trade-union-density-eu12-2026-12-02",
       "oecd-union-density-life-expectancy-2026-12-02",
       "online-retail-ii",
       "ons-gross-median-weekly-pay",
+      "parlgov-2024-v1",
       "portal-base-contracts-extract-2026-11-29",
       "portugal-electronic-music-1990s-2026-12-02",
       "portugal-gdp-population-revision-anchors-2026-12-05",
@@ -240,22 +245,17 @@
       "world-bank-cwon-2024-gdp-resilience-2026-11-26",
       "world-bank-portugal-gdp-history-2026-12-05",
       "world-bank-wdi-gdp-resilience-2026-11-26",
+      "world-bank-wdi-innovation-convergence-2026-12-07",
       "world-bank-wgi-2026-12-01"
     ],
     "datasets_without_consumers": [
       "ine-portugal-new-lease-rents",
-      "neso-tec-register-2026-12-04",
-      "oecd-msti-innovation-convergence-2026-12-07",
-      "parlgov-2024-v1",
-      "world-bank-wdi-innovation-convergence-2026-12-07"
+      "neso-tec-register-2026-12-04"
     ],
     "deprecated_relationship_count": 0,
     "exempted_datasets_without_consumers": [
       "ine-portugal-new-lease-rents",
-      "neso-tec-register-2026-12-04",
-      "oecd-msti-innovation-convergence-2026-12-07",
-      "parlgov-2024-v1",
-      "world-bank-wdi-innovation-convergence-2026-12-07"
+      "neso-tec-register-2026-12-04"
     ],
     "migration_applicable_relationship_count": 0,
     "migration_coverage": 1.0,
@@ -264,7 +264,7 @@
     "migration_planned_count": 0,
     "migration_required_count": 0,
     "migration_retained_count": 0,
-    "pinned_contract_count": 66,
+    "pinned_contract_count": 69,
     "pinned_contract_coverage": 1.0,
     "uncovered_datasets_without_consumers": []
   },

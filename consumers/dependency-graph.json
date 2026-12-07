@@ -354,6 +354,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "oecd-msti-innovation-convergence-2026-12-07",
+          "path": "datasets/oecd-msti-innovation-convergence-2026-12-07/raw/msti_gerd_berd_pct_gdp.csv",
+          "registry_commit": "8db7e22791524c8fc4fb698bee87438ed250ae06",
+          "sha256": "5b0fd010270ce198b8ab3159426cc5694371b864aba11250d58172b44d85cb07",
+          "status": "active"
+        },
+        {
           "dataset_id": "oecd-share-prices-bond-yields-cpi",
           "path": "datasets/oecd-share-prices-bond-yields-cpi/raw/finmark_share.csv",
           "registry_commit": "4a7bae8f116aea0831bd8f58e5fe993d74b667ce",
@@ -379,6 +386,13 @@
           "path": "datasets/online-retail-ii/raw/online_retail_II.xlsx",
           "registry_commit": "e90eed21a474c0a54ab9bf658c01dbd778bf58f1",
           "sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+          "status": "active"
+        },
+        {
+          "dataset_id": "parlgov-2024-v1",
+          "path": "datasets/parlgov-2024-v1/raw/parlgov-experimental.db",
+          "registry_commit": "b05ff640b1cd94121822be4b7b1b8b0322ca3fb0",
+          "sha256": "e7ed3de0d22f31085b09edb1b08de3e74b25b1e0b473706630c6ff4066a2877f",
           "status": "active"
         },
         {
@@ -470,6 +484,13 @@
           "path": "datasets/world-bank-wdi-gdp-resilience-2026-11-26/raw/NY.GDP.MKTP.KD.page-1.json",
           "registry_commit": "ce3cc0995411c124534408e2086772275ee2c7c8",
           "sha256": "78a7321e45521c73b724f5f96afc2e8463cb07aa7ee42c53c4ce6b095b02423d",
+          "status": "active"
+        },
+        {
+          "dataset_id": "world-bank-wdi-innovation-convergence-2026-12-07",
+          "path": "datasets/world-bank-wdi-innovation-convergence-2026-12-07/raw/GB.XPD.RSDV.GD.ZS.metadata.json",
+          "registry_commit": "25915b033bc0b90e7c98df1abc5c22a7d80e18f5",
+          "sha256": "8b86f8208807c1ba1fa83a27f753bc5e59e7fbec115a22aabf574d2449fe22ae",
           "status": "active"
         },
         {
@@ -992,6 +1013,18 @@
         }
       ]
     },
+    "oecd-msti-innovation-convergence-2026-12-07": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/oecd-msti-innovation-convergence-2026-12-07/raw/msti_gerd_berd_pct_gdp.csv",
+          "registry_commit": "8db7e22791524c8fc4fb698bee87438ed250ae06",
+          "sha256": "5b0fd010270ce198b8ab3159426cc5694371b864aba11250d58172b44d85cb07",
+          "status": "active"
+        }
+      ]
+    },
     "oecd-share-prices-bond-yields-cpi": {
       "consumers": [
         {
@@ -1048,6 +1081,18 @@
           "path": "datasets/ons-gross-median-weekly-pay/raw/gross-median-weekly-pay.csv",
           "registry_commit": "886278edfd3948494378e4d4b1aead42f66b92d6",
           "sha256": "285a76982afdfd38e9366535b43bf3e68c878ada7b819d722d2ec188c38eff17",
+          "status": "active"
+        }
+      ]
+    },
+    "parlgov-2024-v1": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/parlgov-2024-v1/raw/parlgov-experimental.db",
+          "registry_commit": "b05ff640b1cd94121822be4b7b1b8b0322ca3fb0",
+          "sha256": "e7ed3de0d22f31085b09edb1b08de3e74b25b1e0b473706630c6ff4066a2877f",
           "status": "active"
         }
       ]
@@ -1244,6 +1289,18 @@
           "path": "datasets/world-bank-wdi-gdp-resilience-2026-11-26/raw/NY.GDP.MKTP.KD.page-1.json",
           "registry_commit": "ce3cc0995411c124534408e2086772275ee2c7c8",
           "sha256": "78a7321e45521c73b724f5f96afc2e8463cb07aa7ee42c53c4ce6b095b02423d",
+          "status": "active"
+        }
+      ]
+    },
+    "world-bank-wdi-innovation-convergence-2026-12-07": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/world-bank-wdi-innovation-convergence-2026-12-07/raw/GB.XPD.RSDV.GD.ZS.metadata.json",
+          "registry_commit": "25915b033bc0b90e7c98df1abc5c22a7d80e18f5",
+          "sha256": "8b86f8208807c1ba1fa83a27f753bc5e59e7fbec115a22aabf574d2449fe22ae",
           "status": "active"
         }
       ]

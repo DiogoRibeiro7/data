@@ -387,6 +387,14 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "oecd-msti-innovation-convergence-2026-12-07",
+      "preferred_dataset_id": "oecd-msti-innovation-convergence-2026-12-07",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "oecd-share-prices-bond-yields-cpi",
       "preferred_dataset_id": "oecd-share-prices-bond-yields-cpi",
       "rationale": null,
@@ -413,6 +421,14 @@
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "online-retail-ii",
       "preferred_dataset_id": "online-retail-ii",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "parlgov-2024-v1",
+      "preferred_dataset_id": "parlgov-2024-v1",
       "rationale": null,
       "status": "current"
     },
@@ -517,6 +533,14 @@
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "world-bank-wdi-gdp-resilience-2026-11-26",
       "preferred_dataset_id": "world-bank-wdi-gdp-resilience-2026-11-26",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "world-bank-wdi-innovation-convergence-2026-12-07",
+      "preferred_dataset_id": "world-bank-wdi-innovation-convergence-2026-12-07",
       "rationale": null,
       "status": "current"
     },
@@ -1176,7 +1200,7 @@
       "title": "OECD International Migration Database: employment by place of birth and education, Portugal, from 2005, retrieved 5 December 2026"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -1266,7 +1290,7 @@
       "title": "ONS Explore Local Statistics: Gross median weekly pay"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -1506,7 +1530,7 @@
       "title": "World Bank WDI: GDP, population and sectoral value added, 33 countries, 1995–2025"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -1539,10 +1563,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 66,
+    "active_consumer_relationship_count": 69,
     "active_count": 67,
     "canonical_dataset_count": 67,
-    "current_consumer_relationship_count": 66,
+    "current_consumer_relationship_count": 69,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,
