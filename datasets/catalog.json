@@ -953,6 +953,29 @@
       "path": "datasets/oecd-migration-employment-portugal-2026-12-05"
     },
     {
+      "id": "oecd-minimum-to-mean-median-wages-2026-12-07",
+      "title": "OECD: statutory minimum wage relative to the mean and the median earnings of full-time employees, all reporting countries, 1960–2025, retrieved 7 December 2026",
+      "description": "One OECD SDMX-CSV response (labelled variant) of the earnings dataflow DSD_EARNINGS@MIN2AVE, kept byte for byte: the statutory minimum wage as a percentage of the mean (MEAN) and of the median (MEDIAN) earnings of full-time employees, for the 33 countries with a statutory minimum wage that the OECD reports, 1960 to 2025. The ratio MEAN / MEDIAN of the two percentages equals the median-to-mean earnings ratio of full-time employees, the dispersion term of a productivity-pay gap decomposition. Snapshotted because the OECD API serves only the current vintage.",
+      "domain": [
+        "economics",
+        "labour",
+        "wages",
+        "earnings-distribution",
+        "minimum-wage"
+      ],
+      "snapshot": "SDMX-CSV response retrieved 2026-12-07 with scripts/acquire_pay_gap_inputs.py; manifest SHA-256 95bc58880ce8501dba283cef81fa1a84a4beacb256863de37b52000f298634aa",
+      "source": {
+        "publisher": "OECD (Directorate for Employment, Labour and Social Affairs)",
+        "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_EARNINGS@MIN2AVE,1.0/all"
+      },
+      "license": {
+        "name": "OECD terms and conditions (re-use with attribution)",
+        "url": "https://www.oecd.org/en/about/terms-conditions.html",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/oecd-minimum-to-mean-median-wages-2026-12-07"
+    },
+    {
       "id": "oecd-msti-innovation-convergence-2026-12-07",
       "title": "OECD MSTI: gross domestic and business enterprise R&D expenditure (% of GDP), seven convergence economies, 1995–2024",
       "description": "One labelled SDMX-CSV response for GERD and BERD, seven countries and 30 annual observations per measure and country (420 observed cells; no absent keys or explicit nulls). Retains all original SDMX observation flags, labels and CRLF line endings. BERD refers to business-performed research, not business-financed research.",
@@ -1416,6 +1439,29 @@
         "redistribution": "allowed"
       },
       "path": "datasets/world-bank-portugal-gdp-history-2026-12-05"
+    },
+    {
+      "id": "world-bank-wdi-deflators-cpi-productivity-2026-12-07",
+      "title": "World Bank WDI: GDP deflator, household consumption at current and constant prices, consumer prices and GDP per person employed, all economies, 1990–2025, retrieved 7 December 2026",
+      "description": "Five WDI (source 2) API responses for every economy and aggregate, 1990 to 2025, kept byte for byte. Together they give, for each country, the GDP deflator, the implicit deflator of household consumption, the consumer price index and output per worker, the price terms of a productivity-pay gap decomposition outside the AMECO countries (China among them). All five share the WDI release stamp 2026-11-11.",
+      "domain": [
+        "economics",
+        "prices",
+        "national-accounts",
+        "productivity",
+        "labour"
+      ],
+      "snapshot": "Source 2, lastupdated 2026-11-11; API responses retrieved 2026-12-07 with scripts/acquire_pay_gap_inputs.py; manifest SHA-256 c984f99dcc8da236fd72e74b679d3295815af096648e745270dbbbf66ce08f86",
+      "source": {
+        "publisher": "World Bank (World Development Indicators; national accounts, IMF and ILO underlying sources)",
+        "url": "https://databank.worldbank.org/source/world-development-indicators"
+      },
+      "license": {
+        "name": "CC BY 4.0 (WDI indicator-specific terms, original provider attribution required)",
+        "url": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/world-bank-wdi-deflators-cpi-productivity-2026-12-07"
     },
     {
       "id": "world-bank-wdi-gdp-resilience-2026-11-26",

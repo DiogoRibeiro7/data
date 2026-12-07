@@ -1575,6 +1575,7 @@
       "storage": "authoritative-upstream",
       "consumers": [
         "medium-blog/estado-novo-legacy",
+        "medium-blog/pay-gap-decomposition",
         "medium-blog/wild-bootstrap-few-treated"
       ],
       "path": "external/penn-world-table-10-01"

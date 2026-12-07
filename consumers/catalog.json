@@ -577,6 +577,17 @@
       "status": "active"
     },
     {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "oecd-minimum-to-mean-median-wages-2026-12-07",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/pay-gap-decomposition/data_sources/oecd-minimum-to-mean-median-wages-2026-12-07.json",
+      "path": "datasets/oecd-minimum-to-mean-median-wages-2026-12-07/raw/min2ave.csv",
+      "registry_commit": "a9e1048824d7bc2b135329f8ac2cbd8fbb21175c",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "e015af4392a5dd2393e666cf2b0deec3a96fb6583b2cca0185c46d39c9e0724e",
+      "status": "active"
+    },
+    {
       "consumer_commit": "c5a3159aefc096aec5ae794e27332f5ce3976a97",
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
@@ -789,6 +800,17 @@
       "registry_commit": "4cc241bb7dbe0f9bb9ba752faac351393315d189",
       "registry_repository": "DiogoRibeiro7/data",
       "sha256": "a1518d9d3ac3435334e43e98a7398a91a69860b566f791769caacddd50775629",
+      "status": "active"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "world-bank-wdi-deflators-cpi-productivity-2026-12-07",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/pay-gap-decomposition/data_sources/world-bank-wdi-deflators-cpi-productivity-2026-12-07.json",
+      "path": "datasets/world-bank-wdi-deflators-cpi-productivity-2026-12-07/raw/NY.GDP.DEFL.ZS.json",
+      "registry_commit": "a9e1048824d7bc2b135329f8ac2cbd8fbb21175c",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "86609ab78fc4da256737e78e362da5021d50cd71ff7be794e850e96f6cca9b0b",
       "status": "active"
     },
     {

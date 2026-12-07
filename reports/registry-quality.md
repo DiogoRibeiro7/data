@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **67**
-- Canonical files: **410**
-- Files with verified SHA-256: **410**
-- Canonical datasets with complete licence metadata: **67**
+- Canonical datasets: **69**
+- Canonical files: **418**
+- Files with verified SHA-256: **418**
+- Canonical datasets with complete licence metadata: **69**
 
 ## External sources
 
@@ -18,8 +18,8 @@ It makes no live network requests.
 
 External source usage annotations:
 
-- Referenced consumer repositories: **52**
-- Source usage references: **129**
+- Referenced consumer repositories: **53**
+- Source usage references: **130**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -44,6 +44,7 @@ External source usage annotations:
 - `medium-blog/oecd-health-austerity`
 - `medium-blog/oecd-health-spending-outcomes`
 - `medium-blog/outage-extreme-days`
+- `medium-blog/pay-gap-decomposition`
 - `medium-blog/pca-monitoring-pumps`
 - `medium-blog/portugal-realtime-output-gap`
 - `medium-blog/post-cutoff-forecasting`
@@ -77,11 +78,11 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **4**
-- Active canonical relationships: **69**
+- Active canonical relationships: **71**
 - Deprecated relationships: **0**
-- Pinned contracts: **69 / 69**
+- Pinned contracts: **71 / 71**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **65**
+- Canonical datasets with >=1 active consumer: **67**
 - Canonical datasets with zero active consumers: **2**
 - Canonical dataset adoption coverage: **97%**
 - Lifecycle migration coverage: **100%** (0 / 0)
@@ -98,9 +99,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **67**
-- Added since baseline: **65**
-- Added with active consumers: **63**
+- Current canonical datasets: **69**
+- Added since baseline: **67**
+- Added with active consumers: **65**
 - Added with exemptions: **5**
 - Uncovered canonical datasets: **0**
 
@@ -149,6 +150,7 @@ Datasets added since baseline:
 - `oecd-household-balance-sheets-usa-deu-2026-12-04`
 - `oecd-household-distribution-sector-debt-2026-12-01`
 - `oecd-migration-employment-portugal-2026-12-05`
+- `oecd-minimum-to-mean-median-wages-2026-12-07`
 - `oecd-msti-innovation-convergence-2026-12-07`
 - `oecd-share-prices-bond-yields-cpi`
 - `oecd-trade-union-density-eu12-2026-12-02`
@@ -168,6 +170,7 @@ Datasets added since baseline:
 - `unhcr-refugee-population-2024`
 - `world-bank-cwon-2024-gdp-resilience-2026-11-26`
 - `world-bank-portugal-gdp-history-2026-12-05`
+- `world-bank-wdi-deflators-cpi-productivity-2026-12-07`
 - `world-bank-wdi-gdp-resilience-2026-11-26`
 - `world-bank-wdi-innovation-convergence-2026-12-07`
 - `world-bank-wgi-2026-12-01`

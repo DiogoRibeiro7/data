@@ -387,6 +387,14 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "oecd-minimum-to-mean-median-wages-2026-12-07",
+      "preferred_dataset_id": "oecd-minimum-to-mean-median-wages-2026-12-07",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "oecd-msti-innovation-convergence-2026-12-07",
       "preferred_dataset_id": "oecd-msti-innovation-convergence-2026-12-07",
       "rationale": null,
@@ -525,6 +533,14 @@
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "world-bank-portugal-gdp-history-2026-12-05",
       "preferred_dataset_id": "world-bank-portugal-gdp-history-2026-12-05",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "world-bank-wdi-deflators-cpi-productivity-2026-12-07",
+      "preferred_dataset_id": "world-bank-wdi-deflators-cpi-productivity-2026-12-07",
       "rationale": null,
       "status": "current"
     },
@@ -1204,6 +1220,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "oecd-minimum-to-mean-median-wages-2026-12-07",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "oecd-minimum-to-mean-median-wages-2026-12-07",
+      "replacement_chain": [
+        "oecd-minimum-to-mean-median-wages-2026-12-07"
+      ],
+      "status": "active",
+      "title": "OECD: statutory minimum wage relative to the mean and the median earnings of full-time employees, all reporting countries, 1960–2025, retrieved 7 December 2026"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "oecd-msti-innovation-convergence-2026-12-07",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -1515,6 +1546,21 @@
       "title": "World Bank WDI: eight Portugal indicators, full history (GDP, deflator, population, labour force), retrieved 5 December 2026"
     },
     {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "world-bank-wdi-deflators-cpi-productivity-2026-12-07",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "world-bank-wdi-deflators-cpi-productivity-2026-12-07",
+      "replacement_chain": [
+        "world-bank-wdi-deflators-cpi-productivity-2026-12-07"
+      ],
+      "status": "active",
+      "title": "World Bank WDI: GDP deflator, household consumption at current and constant prices, consumer prices and GDP per person employed, all economies, 1990–2025, retrieved 7 December 2026"
+    },
+    {
       "active_consumer_count": 2,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -1563,10 +1609,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 69,
-    "active_count": 67,
-    "canonical_dataset_count": 67,
-    "current_consumer_relationship_count": 69,
+    "active_consumer_relationship_count": 71,
+    "active_count": 69,
+    "canonical_dataset_count": 69,
+    "current_consumer_relationship_count": 71,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,
