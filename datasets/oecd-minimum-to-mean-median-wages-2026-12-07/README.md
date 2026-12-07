@@ -15,6 +15,7 @@ The two percentages share the same numerator, so their ratio `MEAN / MEDIAN` is 
 * **Mean and median start in different years** for some countries. For the United States the median relation starts in 1960 and the mean in 1973, so the ratio starts in 1973.
 * **Israel 2000 is published as 0** for both aggregations. A zero percentage is not a ratio: read it as missing.
 * **Earnings are of full-time employees**, from national earnings sources (for the United States the Current Population Survey). The ratio inherits their breaks, for example the 1994 redesign of the Current Population Survey.
+* **Line endings are CRLF**, as served. A dataset-specific `.gitattributes` rule keeps them, so the stored bytes match the SHA-256.
 * The HTTP `Last-Modified` header reads 2023-11-14, which is not a release date (the response holds 2025 values), so no `source_updated` stamp is recorded.
 
 Re-use under the [OECD terms and conditions](https://www.oecd.org/en/about/terms-conditions.html) with attribution; cite the OECD.
