@@ -1,0 +1,96 @@
+"""Offline known-answer checks for the innovation acquisition contract."""
+
+from __future__ import annotations
+
+import importlib.util
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+SPEC = importlib.util.spec_from_file_location(
+    "innovation_candidate",
+    Path(__file__).resolve().parents[1] / "scripts" / "acquire_innovation_convergence.py",
+)
+assert SPEC is not None and SPEC.loader is not None
+acq = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(acq)
+
+
+def wdi(rows: list[tuple[str, int, float | None]]) -> bytes:
+    indicator = "GB.XPD.RSDV.GD.ZS"
+    return json.dumps([
+        {"sourceid": "2", "page": 1, "pages": 1, "total": len(rows),
+         "lastupdated": "2026-11-11"},
+        [{"countryiso3code": c, "date": str(t), "indicator": {"id": indicator},
+          "value": v} for c, t, v in rows],
+    ]).encode()
+
+
+def oecd(extra: str = "") -> bytes:
+    header = ("STRUCTURE_ID,REF_AREA,FREQ,MEASURE,UNIT_MEASURE,PRICE_BASE,"
+              "TRANSFORMATION,TIME_PERIOD,OBS_VALUE,OBS_STATUS,Measure\n")
+    rows = [
+        f"OECD.STI.STP:DSD_MSTI@DF_MSTI(1.0),{c},A,{m},PT_B1GQ,V,_Z,2020,1.2,P,{label}"
+        for c in ("PRT", "POL")
+        for m, label in (("B", "Business Enterprise Expenditure on R&D (BERD)"),
+                         ("G", "Gross Domestic Expenditure on R&D (GERD)"))
+    ]
+    return (header + "\n".join(rows) + "\n" + extra).encode()
+
+
+class InnovationTests(unittest.TestCase):
+    def test_wdi_missing_distinctions(self) -> None:
+        raw = wdi([("PRT", 2020, 0.0), ("PRT", 2021, None), ("POL", 2020, 2.0)])
+        stamp, counts = acq.validate_wdi(raw, "GB.XPD.RSDV.GD.ZS")
+        self.assertEqual(stamp, "2026-11-11")
+        self.assertEqual(counts["PRT"]["observed"], 1)
+        self.assertEqual(counts["PRT"]["explicit_nulls"], 1)
+        self.assertEqual(counts["PRT"]["absent"], 28)
+        self.assertEqual(counts["JPN"]["observed"], 0)
+
+    def test_wdi_duplicate_and_bad_value(self) -> None:
+        for rows in [
+            [("PRT", 2020, 1.0), ("PRT", 2020, 2.0), ("POL", 2020, 1.0)],
+            [("PRT", 2020, -1.0), ("POL", 2020, 1.0)],
+        ]:
+            with self.assertRaises(ValueError):
+                acq.validate_wdi(wdi(rows), "GB.XPD.RSDV.GD.ZS")
+
+    def test_oecd_scope_and_flags(self) -> None:
+        result = acq.validate_oecd(oecd())
+        self.assertEqual(result["coverage"]["B"]["PRT"]["observed"], 1)
+        self.assertEqual(result["coverage"]["G"]["POL"]["absent"], 29)
+        self.assertEqual(result["observation_status_counts"], {"P": 4})
+        with self.assertRaises(ValueError):
+            acq.validate_oecd(oecd().replace(b"PT_B1GQ", b"USD_PPP"))
+
+    def test_oecd_duplicate_rejected(self) -> None:
+        row = oecd().decode().splitlines()[1]
+        with self.assertRaisesRegex(ValueError, "Duplicate"):
+            acq.validate_oecd(oecd(row + "\n"))
+
+    def test_atomic_candidate_and_no_overwrite(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            output = Path(tmp) / "snapshot"
+
+            def fixture(folder: Path) -> list[dict]:
+                return [acq.save(folder, "test.json", b"{}", {}, source_updated="2026-11-11")]
+
+            with patch.object(acq, "acquire_wdi", side_effect=ValueError("broken")):
+                with self.assertRaises(ValueError):
+                    acq.acquire("wdi", output)
+                self.assertFalse(output.exists())
+            with patch.object(acq, "acquire_wdi", side_effect=fixture):
+                acq.acquire("wdi", output)
+                manifest = json.loads((output / "manifest.json").read_text())
+                self.assertEqual(manifest["status"], "candidate-not-canonical")
+                self.assertTrue(manifest["review_required"])
+                self.assertEqual((output / "test.json").read_bytes(), b"{}")
+                with self.assertRaises(FileExistsError):
+                    acq.acquire("wdi", output)
+
+
+if __name__ == "__main__":
+    unittest.main()
