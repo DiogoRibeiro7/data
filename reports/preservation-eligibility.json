@@ -420,6 +420,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "oecd-minimum-to-mean-median-wages-2026-12-07",
+      "license_name": "OECD terms and conditions (re-use with attribution)",
+      "metadata_path": "datasets/oecd-minimum-to-mean-median-wages-2026-12-07/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "OECD: statutory minimum wage relative to the mean and the median earnings of full-time employees, all reporting countries, 1960–2025, retrieved 7 December 2026"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "oecd-msti-innovation-convergence-2026-12-07",
       "license_name": "OECD Terms and Conditions, section 3 (Data): reuse and redistribution with attribution, subject to source-specific restrictions",
       "metadata_path": "datasets/oecd-msti-innovation-convergence-2026-12-07/metadata.yaml",
@@ -606,6 +615,15 @@
       "reason": "canonical metadata explicitly permits redistribution",
       "redistribution": "allowed",
       "title": "World Bank WDI: eight Portugal indicators, full history (GDP, deflator, population, labour force), retrieved 5 December 2026"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "world-bank-wdi-deflators-cpi-productivity-2026-12-07",
+      "license_name": "CC BY 4.0 (WDI indicator-specific terms, original provider attribution required)",
+      "metadata_path": "datasets/world-bank-wdi-deflators-cpi-productivity-2026-12-07/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "World Bank WDI: GDP deflator, household consumption at current and constant prices, consumer prices and GDP per person employed, all economies, 1990–2025, retrieved 7 December 2026"
     },
     {
       "byte_archive_eligibility": "eligible",
@@ -1434,8 +1452,8 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 67,
-    "canonical_dataset_count": 67,
+    "canonical_byte_archive_eligible_count": 69,
+    "canonical_dataset_count": 69,
     "canonical_metadata_only_count": 0,
     "external_metadata_only_count": 129,
     "external_source_count": 129,

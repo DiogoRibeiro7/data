@@ -21,4 +21,5 @@ notes: Five folders read this snapshot through two contracts, data_sources/ec-am
   eu-funds-absorption, through the same contract (Medium-Blog commit 49b1c8c), and a ninth,
   spending-line-multipliers, through the same contract (Medium-Blog commit 3df9ce4), and a tenth,
   us-germany-gdp-gap, through the same contract (Medium-Blog commit a3448f2), and an eleventh,
-  engel-curves-basic-needs, through the same contract (Medium-Blog branch engel-curves-basic-needs).
+  engel-curves-basic-needs, through the same contract (Medium-Blog branch engel-curves-basic-needs), and a
+  twelfth, pay-gap-decomposition, through the same contract (Medium-Blog branch pay-gap-decomposition).

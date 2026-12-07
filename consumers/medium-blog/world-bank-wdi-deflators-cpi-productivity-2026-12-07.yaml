@@ -1,0 +1,25 @@
+schema_version: 1
+status: active
+
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+
+dataset_id: world-bank-wdi-deflators-cpi-productivity-2026-12-07
+
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: "a9e1048824d7bc2b135329f8ac2cbd8fbb21175c"
+
+path: datasets/world-bank-wdi-deflators-cpi-productivity-2026-12-07/raw/NY.GDP.DEFL.ZS.json
+sha256: "86609ab78fc4da256737e78e362da5021d50cd71ff7be794e850e96f6cca9b0b"
+
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/pay-gap-decomposition/data_sources/world-bank-wdi-deflators-cpi-productivity-2026-12-07.json
+
+notes: >-
+  Folder pay-gap-decomposition reads all five WDI responses of the dataset (GDP deflator,
+  household consumption at current and constant prices, CPI, GDP per person employed),
+  not only the one named here, for the price terms of its productivity-pay gap
+  decomposition outside the AMECO countries, China among them. Medium-Blog records the
+  registry commit, URL, size and SHA-256 of each in
+  data_sources/world-bank-wdi-deflators-cpi-productivity-2026-12-07.json, and fetch.py
+  stops if any byte differs.

@@ -1,0 +1,86 @@
+schema_version: 1
+id: world-bank-wdi-deflators-cpi-productivity-2026-12-07
+title: 'World Bank WDI: GDP deflator, household consumption at current and constant prices, consumer prices and GDP per person
+  employed, all economies, 1990–2025, retrieved 7 December 2026'
+description: Five WDI (source 2) API responses for every economy and aggregate, 1990 to 2025, kept byte for byte. Together
+  they give, for each country, the GDP deflator, the implicit deflator of household consumption, the consumer price index
+  and output per worker, the price terms of a productivity-pay gap decomposition outside the AMECO countries (China among
+  them). All five share the WDI release stamp 2026-11-11.
+domain:
+- economics
+- prices
+- national-accounts
+- productivity
+- labour
+source:
+  publisher: World Bank (World Development Indicators; national accounts, IMF and ILO underlying sources)
+  url: https://databank.worldbank.org/source/world-development-indicators
+  retrieved_at: '2026-12-07'
+  snapshot: Source 2, lastupdated 2026-11-11; API responses retrieved 2026-12-07 with scripts/acquire_pay_gap_inputs.py; manifest
+    SHA-256 c984f99dcc8da236fd72e74b679d3295815af096648e745270dbbbf66ce08f86
+license:
+  name: CC BY 4.0 (WDI indicator-specific terms, original provider attribution required)
+  url: https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets
+  redistribution: allowed
+citation:
+  text: 'World Bank, World Development Indicators: NY.GDP.DEFL.ZS, NE.CON.PRVT.CN, NE.CON.PRVT.KN, FP.CPI.TOTL and SL.GDP.PCAP.EM.KD.
+    Retrieved 7 December 2026; WDI last updated 11 November 2026.'
+  url: https://databank.worldbank.org/source/world-development-indicators
+files:
+- path: raw/NY.GDP.DEFL.ZS.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 86609ab78fc4da256737e78e362da5021d50cd71ff7be794e850e96f6cca9b0b
+  source_updated: '2026-11-11'
+  notes: 'GDP deflator, base year varies by country (NY.GDP.DEFL.ZS). All 266 economies and aggregates of WDI source 2, 1990
+    to 2025, one complete API page (9576 records). Exact response, 2246262 bytes, retrieved 2026-12-07T20:22:30Z. URL: https://api.worldbank.org/v2/country/all/indicator/NY.GDP.DEFL.ZS?format=json&source=2&date=1990:2025&per_page=20000'
+- path: raw/NE.CON.PRVT.CN.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 4d192fa475a24b34251903cb1832615c8df95beb2caa8aae0ef0e6aa4e8c72d3
+  source_updated: '2026-11-11'
+  notes: 'Households and NPISHs final consumption expenditure, current local currency (NE.CON.PRVT.CN). All 266 economies
+    and aggregates of WDI source 2, 1990 to 2025, one complete API page (9576 records). Exact response, 2427746 bytes, retrieved
+    2026-12-07T20:22:35Z. URL: https://api.worldbank.org/v2/country/all/indicator/NE.CON.PRVT.CN?format=json&source=2&date=1990:2025&per_page=20000'
+- path: raw/NE.CON.PRVT.KN.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 282071f66e533ba15ea324f4a02f3dc3625e4d027ef3fa9304598cbaf35d299c
+  source_updated: '2026-11-11'
+  notes: 'Households and NPISHs final consumption expenditure, constant local currency (NE.CON.PRVT.KN). With NE.CON.PRVT.CN
+    it gives the implicit consumption deflator. All 266 economies and aggregates of WDI source 2, 1990 to 2025, one complete
+    API page (9576 records). Exact response, 2435100 bytes, retrieved 2026-12-07T20:22:36Z. URL: https://api.worldbank.org/v2/country/all/indicator/NE.CON.PRVT.KN?format=json&source=2&date=1990:2025&per_page=20000'
+- path: raw/FP.CPI.TOTL.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 8ca73924d01e6494431820e27eb62b16a452606437aa1e204c92dbc7a4242d3a
+  source_updated: '2026-11-11'
+  notes: 'Consumer price index, 2010 = 100 (FP.CPI.TOTL). All 266 economies and aggregates of WDI source 2, 1990 to 2025,
+    one complete API page (9576 records). Exact response, 2118797 bytes, retrieved 2026-12-07T20:22:37Z. URL: https://api.worldbank.org/v2/country/all/indicator/FP.CPI.TOTL?format=json&source=2&date=1990:2025&per_page=20000'
+- path: raw/SL.GDP.PCAP.EM.KD.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 2e367a1a99a38437084edb6a399afb49100b6a2d071c18b118420bdfd9600d1c
+  source_updated: '2026-11-11'
+  notes: 'GDP per person employed, constant 2021 PPP dollars (SL.GDP.PCAP.EM.KD); employment from ILO modelled estimates.
+    All 266 economies and aggregates of WDI source 2, 1990 to 2025, one complete API page (9576 records). Exact response,
+    2311126 bytes, retrieved 2026-12-07T20:22:38Z. URL: https://api.worldbank.org/v2/country/all/indicator/SL.GDP.PCAP.EM.KD?format=json&source=2&date=1990:2025&per_page=20000'
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: c984f99dcc8da236fd72e74b679d3295815af096648e745270dbbbf66ce08f86
+  notes: 'Acquisition manifest written by scripts/acquire_pay_gap_inputs.py: URL, size, SHA-256, retrieval time, HTTP Last-Modified
+    and validation counts of every file.'
+lineage: []

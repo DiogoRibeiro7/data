@@ -3,13 +3,13 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **67**
-- Active: **67**
+- Canonical datasets: **69**
+- Active: **69**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **69**
-- Current consumer relationships: **69**
+- Active consumer relationships: **71**
+- Current consumer relationships: **71**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -64,6 +64,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `oecd-household-balance-sheets-usa-deu-2026-12-04` | active | -- | oecd-household-balance-sheets-usa-deu-2026-12-04 | 1 | 0 |
 | `oecd-household-distribution-sector-debt-2026-12-01` | active | -- | oecd-household-distribution-sector-debt-2026-12-01 | 1 | 0 |
 | `oecd-migration-employment-portugal-2026-12-05` | active | -- | oecd-migration-employment-portugal-2026-12-05 | 1 | 0 |
+| `oecd-minimum-to-mean-median-wages-2026-12-07` | active | -- | oecd-minimum-to-mean-median-wages-2026-12-07 | 1 | 0 |
 | `oecd-msti-innovation-convergence-2026-12-07` | active | -- | oecd-msti-innovation-convergence-2026-12-07 | 1 | 0 |
 | `oecd-share-prices-bond-yields-cpi` | active | -- | oecd-share-prices-bond-yields-cpi | 1 | 0 |
 | `oecd-trade-union-density-eu12-2026-12-02` | active | -- | oecd-trade-union-density-eu12-2026-12-02 | 1 | 0 |
@@ -85,6 +86,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `unhcr-refugee-population-2024` | active | -- | unhcr-refugee-population-2024 | 1 | 0 |
 | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | active | -- | world-bank-cwon-2024-gdp-resilience-2026-11-26 | 2 | 0 |
 | `world-bank-portugal-gdp-history-2026-12-05` | active | -- | world-bank-portugal-gdp-history-2026-12-05 | 1 | 0 |
+| `world-bank-wdi-deflators-cpi-productivity-2026-12-07` | active | -- | world-bank-wdi-deflators-cpi-productivity-2026-12-07 | 1 | 0 |
 | `world-bank-wdi-gdp-resilience-2026-11-26` | active | -- | world-bank-wdi-gdp-resilience-2026-11-26 | 2 | 0 |
 | `world-bank-wdi-innovation-convergence-2026-12-07` | active | -- | world-bank-wdi-innovation-convergence-2026-12-07 | 1 | 0 |
 | `world-bank-wgi-2026-12-01` | active | -- | world-bank-wgi-2026-12-01 | 1 | 0 |
@@ -145,6 +147,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `oecd-household-balance-sheets-usa-deu-2026-12-04` | current | `oecd-household-balance-sheets-usa-deu-2026-12-04` | -- |
 | `medium-blog` | `oecd-household-distribution-sector-debt-2026-12-01` | current | `oecd-household-distribution-sector-debt-2026-12-01` | -- |
 | `medium-blog` | `oecd-migration-employment-portugal-2026-12-05` | current | `oecd-migration-employment-portugal-2026-12-05` | -- |
+| `medium-blog` | `oecd-minimum-to-mean-median-wages-2026-12-07` | current | `oecd-minimum-to-mean-median-wages-2026-12-07` | -- |
 | `medium-blog` | `oecd-msti-innovation-convergence-2026-12-07` | current | `oecd-msti-innovation-convergence-2026-12-07` | -- |
 | `medium-blog` | `oecd-share-prices-bond-yields-cpi` | current | `oecd-share-prices-bond-yields-cpi` | -- |
 | `medium-blog` | `oecd-trade-union-density-eu12-2026-12-02` | current | `oecd-trade-union-density-eu12-2026-12-02` | -- |
@@ -163,6 +166,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `tennessee-project-star` | current | `tennessee-project-star` | -- |
 | `medium-blog` | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | current | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | -- |
 | `medium-blog` | `world-bank-portugal-gdp-history-2026-12-05` | current | `world-bank-portugal-gdp-history-2026-12-05` | -- |
+| `medium-blog` | `world-bank-wdi-deflators-cpi-productivity-2026-12-07` | current | `world-bank-wdi-deflators-cpi-productivity-2026-12-07` | -- |
 | `medium-blog` | `world-bank-wdi-gdp-resilience-2026-11-26` | current | `world-bank-wdi-gdp-resilience-2026-11-26` | -- |
 | `medium-blog` | `world-bank-wdi-innovation-convergence-2026-12-07` | current | `world-bank-wdi-innovation-convergence-2026-12-07` | -- |
 | `medium-blog` | `world-bank-wgi-2026-12-01` | current | `world-bank-wgi-2026-12-01` | -- |
