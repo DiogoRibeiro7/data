@@ -22,6 +22,10 @@
     {
       "dataset_id": "world-bank-wdi-innovation-convergence-2026-12-07",
       "rationale": "Verified WDI innovation snapshot (proposal #366, run 47799793355, artifact 16051126469) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values."
+    },
+    {
+      "dataset_id": "oecd-msti-innovation-convergence-2026-12-07",
+      "rationale": "Verified OECD MSTI innovation snapshot (proposal #366, run 47836558991, artifact 16065863357) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values."
     }
   ]
 }
