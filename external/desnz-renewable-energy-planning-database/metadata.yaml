@@ -1,0 +1,37 @@
+schema_version: 1
+status: external-reference
+id: desnz-renewable-energy-planning-database
+title: Renewable Energy Planning Database (REPD), quarterly extract, October 2026 (third quarter)
+publisher: Department for Energy Security and Net Zero (DESNZ), data managed by Barbour ABI
+source_url: https://www.gov.uk/government/publications/renewable-energy-planning-database-quarterly-extract
+license:
+  name: Open Government Licence v3.0
+  url: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+redistribution: allowed
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: allowed
+  attribution_required: true
+  note: 'One CSV (Latin-1), REPD_Publication_Q3_2026.csv (5.2 MB), published on 13 November 2026: 14,968 UK renewable
+    electricity and storage projects tracked through planning, with the date of each stage (application submitted,
+    withdrawn, refused, appeal lodged, withdrawn, refused or granted, permission granted, under construction,
+    operational) and the scheduled expiry of the permission. Abandonment carries no date. The size threshold was 1 MW
+    until the end of 2020 and 150 kW since, so consumers comparing years should apply the 1 MW threshold. Each
+    quarterly file replaces the earlier ones on GOV.UK. Contains public sector information licensed under the Open
+    Government Licence v3.0.'
+consumers:
+- medium-blog/queue-competing-risks
+medium_blog:
+  contracts:
+  - folder: queue-competing-risks
+    contract: data_sources/queue-competing-risks.json
+    branch: queue-competing-risks
+    uses: projects of 1 MW or more with their planning and construction dates, for competing-risks models from
+      application to operation
+  retrieved: '2026-12-07'
+  files:
+  - path: desnz/REPD_Publication_Q3_2026.csv
+    url: https://assets.publishing.service.gov.uk/media/6af42ff0a4004bdbe54e54a5/REPD_Publication_Q3_2026.csv
+    bytes: 5219160
+    sha256: 48e76c49f33a1090e78108d1ea9bfe689b35963ea3be1bb4f6516d038a5ff862

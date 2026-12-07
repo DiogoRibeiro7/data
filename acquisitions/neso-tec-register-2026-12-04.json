@@ -1,0 +1,10 @@
+{
+  "dataset_id": "neso-tec-register-2026-12-04",
+  "external_record": "neso-tec-register",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/47dbadc0a0c9952d4cf6093b387238ccd2e7c851/data_sources/neso-tec-register.json",
+  "domain": [
+    "energy",
+    "electricity"
+  ],
+  "allow_revised": false
+}

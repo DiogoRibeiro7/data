@@ -5,21 +5,21 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **63**
-- Canonical files: **394**
-- Files with verified SHA-256: **394**
-- Canonical datasets with complete licence metadata: **63**
+- Canonical datasets: **64**
+- Canonical files: **395**
+- Files with verified SHA-256: **395**
+- Canonical datasets with complete licence metadata: **64**
 
 ## External sources
 
-- External source records: **122**
-- Redistribution resolved / unresolved: **64 / 58**
+- External source records: **125**
+- Redistribution resolved / unresolved: **67 / 58**
 - Sources pinned to an immutable Git commit: **22**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **48**
-- Source usage references: **121**
+- Referenced consumer repositories: **49**
+- Source usage references: **124**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -47,6 +47,7 @@ External source usage annotations:
 - `medium-blog/portugal-realtime-output-gap`
 - `medium-blog/post-cutoff-forecasting`
 - `medium-blog/preferential-attachment-citations`
+- `medium-blog/queue-competing-risks`
 - `medium-blog/ranking-extremes`
 - `medium-blog/rent-or-buy-us`
 - `medium-blog/social-contract-break-dates`
@@ -78,8 +79,8 @@ External source usage annotations:
 - Pinned contracts: **65 / 65**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **61**
-- Canonical datasets with zero active consumers: **2**
-- Canonical dataset adoption coverage: **97%**
+- Canonical datasets with zero active consumers: **3**
+- Canonical dataset adoption coverage: **95%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -94,10 +95,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **63**
-- Added since baseline: **61**
+- Current canonical datasets: **64**
+- Added since baseline: **62**
 - Added with active consumers: **59**
-- Added with exemptions: **2**
+- Added with exemptions: **3**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -138,6 +139,7 @@ Datasets added since baseline:
 - `ine-portugal-municipal-infrastructure-2026-12-01`
 - `ine-portugal-municipal-population-2023`
 - `ine-portugal-new-lease-rents`
+- `neso-tec-register-2026-12-04`
 - `new-york-dance-clubs-1977-2018-2026-12-03`
 - `nypd-murders-1939-2017-2026-12-03`
 - `oecd-household-balance-sheets-usa-deu-2026-12-04`
@@ -167,6 +169,7 @@ Datasets added since baseline:
 Adoption exemptions:
 
 - `ine-portugal-new-lease-rents`: Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.
+- `neso-tec-register-2026-12-04`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/47dbadc0a0c9952d4cf6093b387238ccd2e7c851/data_sources/neso-tec-register.json. medium-blog/queue-competing-risks switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `parlgov-2024-v1`: Reviewed source registration precedes the source-specific Medium-Blog/electoral-fatigue-analysis adapter (merged panel contract PR #856). Remove this exemption when the implemented consumer registers exact canonical paths, SHA-256 values and the merged registry/consumer commits.
 
 ## Legacy quarantine

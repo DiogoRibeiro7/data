@@ -1063,6 +1063,21 @@
       "title": "INE Portugal: median new-lease rents, 2025"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "neso-tec-register-2026-12-04",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "neso-tec-register-2026-12-04",
+      "replacement_chain": [
+        "neso-tec-register-2026-12-04"
+      ],
+      "status": "active",
+      "title": "Transmission Entry Capacity (TEC) register, Great Britain (snapshot 2026-12-07)"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -1472,8 +1487,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 65,
-    "active_count": 63,
-    "canonical_dataset_count": 63,
+    "active_count": 64,
+    "canonical_dataset_count": 64,
     "current_consumer_relationship_count": 65,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
