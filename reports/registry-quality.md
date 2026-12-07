@@ -18,8 +18,8 @@ It makes no live network requests.
 
 External source usage annotations:
 
-- Referenced consumer repositories: **51**
-- Source usage references: **128**
+- Referenced consumer repositories: **52**
+- Source usage references: **129**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -48,6 +48,7 @@ External source usage annotations:
 - `medium-blog/portugal-realtime-output-gap`
 - `medium-blog/post-cutoff-forecasting`
 - `medium-blog/preferential-attachment-citations`
+- `medium-blog/psd-name-outlived-party`
 - `medium-blog/queue-competing-risks`
 - `medium-blog/ranking-extremes`
 - `medium-blog/rent-or-buy-us`
