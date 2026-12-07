@@ -1,0 +1,71 @@
+schema_version: 1
+status: external-reference
+id: beir-benchmark-subsets
+title: "BEIR benchmark zips for SciFact, NFCorpus, ArguAna, SCIDOCS and FiQA-2018"
+publisher: "BEIR (Thakur et al., NeurIPS 2021 Datasets and Benchmarks), zips served by UKP Lab, TU Darmstadt"
+source_url: "https://github.com/beir-cellar/beir"
+source_commit: "ef83d29307061c65d04b035b4f4e7c18bd8374af"
+source_path: "README.md"
+redistribution: unresolved
+storage: authoritative-upstream
+usage:
+  storage: authoritative-upstream
+  redistribution: unresolved
+  attribution_required: true
+  note: >-
+    BEIR repackages public retrieval datasets and states that it grants no licence to them. The
+    originals carry different terms: SciFact claims CC BY 4.0 with S2ORC abstracts under ODC-By
+    1.0; NFCorpus free for academic purposes; SCIDOCS CC BY 4.0 on its repository; ArguAna and
+    FiQA-2018 state no licence that could be found. No bytes are kept here. The consumer
+    downloads each zip from UKP Lab, checks the MD5 published in the BEIR README at the pinned
+    commit and the size and SHA-256 recorded below, and commits only per-query scores and query
+    ids. Cite BEIR and the original paper of each dataset.
+consumers:
+  - medium-blog/retrieval-stage-eval
+medium_blog:
+  folder: retrieval-stage-eval
+  contract: data_sources/beir-benchmark-subsets.json
+  retrieved: "2026-12-07"
+  files:
+    - path: "external/scifact.zip"
+      url: "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/scifact.zip"
+      bytes: 2816079
+      md5: "5f7d1de60b170fc8027bb7898e2efca1"
+      sha256: "536e14446a0ba56ed1398ab1055f39fe852686ecad24a6306c80c490fa8e0165"
+    - path: "external/nfcorpus.zip"
+      url: "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/nfcorpus.zip"
+      bytes: 2448432
+      md5: "a89dba18a62ef92f7d323ec890a0d38d"
+      sha256: "efe5be03f8c5b86a5870102d0599d227c8c6e2484328e68c6522560385671b0b"
+    - path: "external/arguana.zip"
+      url: "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/arguana.zip"
+      bytes: 3773617
+      md5: "8ad3e3c2a5867cdced806d6503f29b99"
+      sha256: "cfdf79adce27a401b3cd3ea267903134dbfab2c6afeb95d7fe5724a00bf7557b"
+    - path: "external/scidocs.zip"
+      url: "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/scidocs.zip"
+      bytes: 142471588
+      md5: "38121350fc3a4d2f48850f6aff52e4a9"
+      sha256: "96640201687767c9b1fcc5af7a80b90fb325b37fa25329c2586c25edcfa17ef1"
+    - path: "external/fiqa.zip"
+      url: "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/fiqa.zip"
+      bytes: 17948027
+      md5: "17918ed23cd04fb15047f73e6c3bd9d9"
+      sha256: "32c7df99ed21252fdfb2cf3f5673502a8d245ee0c44c4a133570d92ce2b3ad02"
+resolution:
+  review_status: actionable
+  last_reviewed: 2026-12-07
+  blocker_category: redistribution-rights
+  blocker_summary: >-
+    BEIR disclaims any licence to the datasets it packages, NFCorpus is restricted to academic
+    use, and ArguAna and FiQA-2018 state no licence, so the zips are not mirrored.
+  evidence:
+    - "https://raw.githubusercontent.com/beir-cellar/beir/ef83d29307061c65d04b035b4f4e7c18bd8374af/README.md"
+    - "https://raw.githubusercontent.com/allenai/scifact/68b98a56d93e0f9da0d2aab4e6c3294699a0f72e/LICENSE.md"
+    - "https://raw.githubusercontent.com/allenai/scidocs/ebf239d30d70062b4111f9e3a8efe2b3d3f3d303/LICENSE"
+    - "https://www.cl.uni-heidelberg.de/statnlpgroup/nfcorpus/"
+    - "http://argumentation.bplaced.net/arguana/data"
+  next_action: >-
+    Keep consumers pinned to the UKP zips with MD5 and SHA-256 checks; mirror nothing unless the
+    original publishers of ArguAna and FiQA-2018 state terms that allow it.
+  terminal: false
