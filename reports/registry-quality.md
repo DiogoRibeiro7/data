@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **66**
-- Canonical files: **406**
-- Files with verified SHA-256: **406**
-- Canonical datasets with complete licence metadata: **66**
+- Canonical datasets: **67**
+- Canonical files: **410**
+- Files with verified SHA-256: **410**
+- Canonical datasets with complete licence metadata: **67**
 
 ## External sources
 
@@ -76,13 +76,13 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **4**
-- Active canonical relationships: **65**
+- Active canonical relationships: **66**
 - Deprecated relationships: **0**
-- Pinned contracts: **65 / 65**
+- Pinned contracts: **66 / 66**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **61**
+- Canonical datasets with >=1 active consumer: **62**
 - Canonical datasets with zero active consumers: **5**
-- Canonical dataset adoption coverage: **92%**
+- Canonical dataset adoption coverage: **93%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -97,9 +97,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **66**
-- Added since baseline: **64**
-- Added with active consumers: **59**
+- Current canonical datasets: **67**
+- Added since baseline: **65**
+- Added with active consumers: **60**
 - Added with exemptions: **5**
 - Uncovered canonical datasets: **0**
 
@@ -133,6 +133,7 @@ Datasets added since baseline:
 - `eurostat-services-energy-time`
 - `eurostat-services-relative-prices`
 - `eurostat-urban-audit-cities-fuas-2026-12-01`
+- `eurostat-wages-house-prices-2026-12-07`
 - `house-techno-origins-and-earnings-2026-12-01`
 - `ibiza-tourism-clubs-history-2026-12-02`
 - `imhof-wallimann-bid-rigging-tenders-2026-12-02`

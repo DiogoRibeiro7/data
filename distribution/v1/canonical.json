@@ -625,6 +625,30 @@
       "path": "datasets/eurostat-urban-audit-cities-fuas-2026-12-01"
     },
     {
+      "id": "eurostat-wages-house-prices-2026-12-07",
+      "title": "Eurostat: net earnings at low and average wages, statutory minimum wages and the house price index for the EU27 and member states, retrieved 7 December 2026",
+      "description": "Three Eurostat API responses kept byte for byte, to set wages against the prices of basic needs: annual net earnings of a single worker without children at 50%, 67% and 100% of the average wage (2000 onward, with a break in 2024 when the compiler changed from the OECD to the JRC), statutory monthly minimum wages (half-yearly, 1999 onward) and the annual house price index for all dwellings (2005 onward). Snapshotted because the API serves only the current vintage. The HICP indices used beside them are already in the registry (eurostat-engel-basic-needs-2026-12-06) and were not downloaded again.",
+      "domain": [
+        "economics",
+        "labour",
+        "wages",
+        "prices",
+        "housing",
+        "eu"
+      ],
+      "snapshot": "API responses retrieved 2026-12-07 with scripts/acquire_eurostat_wages_house_prices.py; manifest SHA-256 f15a7ac396eb01f60f0ebc7965e3dbc209201496104a1b827d18c973984e0d73",
+      "source": {
+        "publisher": "Eurostat (European Commission)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-wages-house-prices-2026-12-07"
+    },
+    {
       "id": "house-techno-origins-and-earnings-2026-12-01",
       "title": "House and techno: the cities, the machines and who earns now (Detroit, Chicago, Roland, Forbes, DJ Mag)",
       "description": "Six small tables compiled by hand from public sources for an essay on the origins of house and techno. Census population of Detroit and Chicago 1950-2020; production years, list prices and units of the Roland TR-808, TB-303 and TR-909 and three TB-303 price points; Forbes' top ten highest-paid DJs 2012-2019; the DJ Mag Top 100 number one 1997-2026 with country; and the reference list of founding-generation DJs and producers. Every row carries the URL of the source used. The rows hold facts (counts, years, prices, names, ranks, roles) and a few short attributed phrases, not copies of the upstream pages, which keep their own terms (see README, Sources and terms).",

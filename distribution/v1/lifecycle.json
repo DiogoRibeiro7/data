@@ -283,6 +283,14 @@
     {
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "eurostat-wages-house-prices-2026-12-07",
+      "preferred_dataset_id": "eurostat-wages-house-prices-2026-12-07",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
       "dataset_id": "house-techno-origins-and-earnings-2026-12-01",
       "preferred_dataset_id": "house-techno-origins-and-earnings-2026-12-01",
       "rationale": null,
@@ -947,6 +955,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "eurostat-wages-house-prices-2026-12-07",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-wages-house-prices-2026-12-07",
+      "replacement_chain": [
+        "eurostat-wages-house-prices-2026-12-07"
+      ],
+      "status": "active",
+      "title": "Eurostat: net earnings at low and average wages, statutory minimum wages and the house price index for the EU27 and member states, retrieved 7 December 2026"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "house-techno-origins-and-earnings-2026-12-01",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -1516,10 +1539,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 65,
-    "active_count": 66,
-    "canonical_dataset_count": 66,
-    "current_consumer_relationship_count": 65,
+    "active_consumer_relationship_count": 66,
+    "active_count": 67,
+    "canonical_dataset_count": 67,
+    "current_consumer_relationship_count": 66,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,

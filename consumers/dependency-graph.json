@@ -263,6 +263,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "eurostat-wages-house-prices-2026-12-07",
+          "path": "datasets/eurostat-wages-house-prices-2026-12-07/raw/earn_nt_net.json",
+          "registry_commit": "3daecd518a6e9e8bfdefeb4ce2a32504ba5178d5",
+          "sha256": "5ed8b96aa30aa556995f52166c1ffe4b64fdf9cd77123ca289a06f1d45543f0f",
+          "status": "active"
+        },
+        {
           "dataset_id": "house-techno-origins-and-earnings-2026-12-01",
           "path": "datasets/house-techno-origins-and-earnings-2026-12-01/raw/forbes_top10_djs_2012_2019.csv",
           "registry_commit": "bccfde59c724b1b75919db0fcb4a8b0555bee2a3",
@@ -825,6 +832,18 @@
           "path": "datasets/eurostat-urban-audit-cities-fuas-2026-12-01/raw/eu_pop_city.json",
           "registry_commit": "bcbbbae5103b10c59f55fbc0549e345aa447dda6",
           "sha256": "53d488ccb020160d67fa972c49860fcfa810e6bc0253dde31ad303e7dfdcd089",
+          "status": "active"
+        }
+      ]
+    },
+    "eurostat-wages-house-prices-2026-12-07": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/eurostat-wages-house-prices-2026-12-07/raw/earn_nt_net.json",
+          "registry_commit": "3daecd518a6e9e8bfdefeb4ce2a32504ba5178d5",
+          "sha256": "5ed8b96aa30aa556995f52166c1ffe4b64fdf9cd77123ca289a06f1d45543f0f",
           "status": "active"
         }
       ]
