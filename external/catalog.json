@@ -96,6 +96,24 @@
       "path": "external/bdp-economic-bulletin-october-2026"
     },
     {
+      "id": "beir-benchmark-subsets",
+      "title": "BEIR benchmark zips for SciFact, NFCorpus, ArguAna, SCIDOCS and FiQA-2018",
+      "publisher": "BEIR (Thakur et al., NeurIPS 2021 Datasets and Benchmarks), zips served by UKP Lab, TU Darmstadt",
+      "source_url": "https://github.com/beir-cellar/beir",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/retrieval-stage-eval"
+      ],
+      "path": "external/beir-benchmark-subsets",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
       "id": "berkeley-earth-temperature",
       "title": "Berkeley Earth temperature data",
       "publisher": "Berkeley Earth",

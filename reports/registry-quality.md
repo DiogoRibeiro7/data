@@ -12,14 +12,14 @@ It makes no live network requests.
 
 ## External sources
 
-- External source records: **128**
-- Redistribution resolved / unresolved: **68 / 60**
-- Sources pinned to an immutable Git commit: **22**
+- External source records: **129**
+- Redistribution resolved / unresolved: **68 / 61**
+- Sources pinned to an immutable Git commit: **23**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **50**
-- Source usage references: **127**
+- Referenced consumer repositories: **51**
+- Source usage references: **128**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -51,6 +51,7 @@ External source usage annotations:
 - `medium-blog/queue-competing-risks`
 - `medium-blog/ranking-extremes`
 - `medium-blog/rent-or-buy-us`
+- `medium-blog/retrieval-stage-eval`
 - `medium-blog/social-contract-break-dates`
 - `medium-blog/spending-line-multipliers`
 - `medium-blog/stock-buybacks-ceo-wealth`
@@ -184,11 +185,11 @@ Adoption exemptions:
 
 ## Provenance and licensing debt
 
-- Total debt items: **67**
-- External actionable / terminal: **30 / 26**
+- Total debt items: **68**
+- External actionable / terminal: **31 / 26**
 - Legacy actionable / terminal: **0 / 2**
 - Oldest review date: **2026-10-05**
-- Oldest deterministic debt age (days): **61**
+- Oldest deterministic debt age (days): **63**
 
 Debt by blocker category:
 
@@ -196,7 +197,7 @@ Debt by blocker category:
 - `dataset-vs-repository-licence-scope`: **4**
 - `exact-snapshot-identity`: **4**
 - `historical-export-route`: **1**
-- `redistribution-rights`: **42**
+- `redistribution-rights`: **43**
 
 ## Generated catalog freshness
 

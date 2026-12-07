@@ -266,15 +266,15 @@
     "uncovered_datasets_without_consumers": []
   },
   "external": {
-    "pinned_immutable_identity_sources": 22,
+    "pinned_immutable_identity_sources": 23,
     "redistribution": {
       "resolved": 68,
-      "unresolved": 60
+      "unresolved": 61
     },
-    "source_count": 128,
+    "source_count": 129,
     "source_usage": {
-      "consumer_count": 50,
-      "consumer_references": 127,
+      "consumer_count": 51,
+      "consumer_references": 128,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -306,6 +306,7 @@
         "medium-blog/queue-competing-risks",
         "medium-blog/ranking-extremes",
         "medium-blog/rent-or-buy-us",
+        "medium-blog/retrieval-stage-eval",
         "medium-blog/social-contract-break-dates",
         "medium-blog/spending-line-multipliers",
         "medium-blog/stock-buybacks-ceo-wealth",
@@ -343,19 +344,19 @@
       "dataset-vs-repository-licence-scope": 4,
       "exact-snapshot-identity": 4,
       "historical-export-route": 1,
-      "redistribution-rights": 42
+      "redistribution-rights": 43
     },
     "external": {
-      "actionable": 30,
+      "actionable": 31,
       "terminal": 26
     },
     "legacy": {
       "actionable": 0,
       "terminal": 2
     },
-    "oldest_age_days": 61,
+    "oldest_age_days": 63,
     "oldest_review_date": "2026-10-05",
-    "total_count": 67
+    "total_count": 68
   },
   "schema_version": 1,
   "snapshots": {
