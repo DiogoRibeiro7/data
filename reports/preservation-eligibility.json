@@ -689,6 +689,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "ceer-benchmarking-quality-of-supply",
+      "metadata_path": "external/ceer-benchmarking-quality-of-supply/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "cfp-social-security-execution-2023-2025",
       "metadata_path": "external/cfp-social-security-execution-2023-2025/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -749,6 +755,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "eaglei-recorded-electricity-outages",
+      "metadata_path": "external/eaglei-recorded-electricity-outages/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "ec-ameco-autumn-2026",
       "metadata_path": "external/ec-ameco-autumn-2026/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -769,6 +781,12 @@
       "byte_archive_eligibility": "metadata-only",
       "id": "ecb-portugal-mortgage-borrowing-cost",
       "metadata_path": "external/ecb-portugal-mortgage-borrowing-cost/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "eia-861-annual-electric-power-industry-report",
+      "metadata_path": "external/eia-861-annual-electric-power-industry-report/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -1404,8 +1422,8 @@
     "canonical_byte_archive_eligible_count": 66,
     "canonical_dataset_count": 66,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 125,
-    "external_source_count": 125,
+    "external_metadata_only_count": 128,
+    "external_source_count": 128,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

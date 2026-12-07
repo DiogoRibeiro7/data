@@ -268,13 +268,13 @@
   "external": {
     "pinned_immutable_identity_sources": 22,
     "redistribution": {
-      "resolved": 67,
-      "unresolved": 58
+      "resolved": 68,
+      "unresolved": 60
     },
-    "source_count": 125,
+    "source_count": 128,
     "source_usage": {
-      "consumer_count": 49,
-      "consumer_references": 124,
+      "consumer_count": 50,
+      "consumer_references": 127,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -298,6 +298,7 @@
         "medium-blog/model-swap-tails",
         "medium-blog/oecd-health-austerity",
         "medium-blog/oecd-health-spending-outcomes",
+        "medium-blog/outage-extreme-days",
         "medium-blog/pca-monitoring-pumps",
         "medium-blog/portugal-realtime-output-gap",
         "medium-blog/post-cutoff-forecasting",
@@ -354,7 +355,7 @@
     },
     "oldest_age_days": 61,
     "oldest_review_date": "2026-10-05",
-    "total_count": 65
+    "total_count": 67
   },
   "schema_version": 1,
   "snapshots": {

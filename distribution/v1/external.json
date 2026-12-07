@@ -172,6 +172,22 @@
       "path": "external/boem-offshore-wind-lease-sales"
     },
     {
+      "id": "ceer-benchmarking-quality-of-supply",
+      "title": "CEER benchmarking reports on the quality of electricity supply: national unplanned SAIDI with and without exceptional events",
+      "publisher": "Council of European Energy Regulators (CEER), with the Energy Community Regulatory Board for the 7th report",
+      "source_url": "https://www.ceer.eu/publication/7th-ceer-ecrb-benchmarking-report-on-the-quality-of-electricity-and-gas-supply/",
+      "license": {
+        "name": "CEER publication, no open licence stated",
+        "url": "https://www.ceer.eu/"
+      },
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/outage-extreme-days"
+      ],
+      "path": "external/ceer-benchmarking-quality-of-supply"
+    },
+    {
       "id": "cfp-social-security-execution-2023-2025",
       "title": "CFP Social Security execution and FEFSS transfer annexes (2023–2025)",
       "publisher": "Conselho das Finanças Públicas (CFP)",
@@ -344,6 +360,22 @@
       "path": "external/dgt-caop-2025-municipal-register"
     },
     {
+      "id": "eaglei-recorded-electricity-outages",
+      "title": "EAGLE-I recorded electricity outages by US county, every 15 minutes, 2014-2025",
+      "publisher": "Oak Ridge National Laboratory, EAGLE-I program (U.S. Department of Energy, CESER)",
+      "source_url": "https://doi.org/10.6084/m9.figshare.24237376",
+      "license": {
+        "name": "Not stated on the figshare record; the data descriptor (Brelsford et al. 2024, Scientific Data) is CC BY 4.0",
+        "url": "https://doi.org/10.1038/s41597-024-03095-5"
+      },
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/outage-extreme-days"
+      ],
+      "path": "external/eaglei-recorded-electricity-outages"
+    },
+    {
       "id": "ec-ameco-autumn-2026",
       "title": "European Commission AMECO database, autumn 2026 release (bulk file ameco0.zip)",
       "publisher": "European Commission, Directorate-General for Economic and Financial Affairs",
@@ -410,6 +442,22 @@
         "portugal-housing-generations"
       ],
       "path": "external/ecb-portugal-mortgage-borrowing-cost"
+    },
+    {
+      "id": "eia-861-annual-electric-power-industry-report",
+      "title": "Form EIA-861 annual electric power industry report, detailed data files 2013-2025 (reliability)",
+      "publisher": "U.S. Energy Information Administration",
+      "source_url": "https://www.eia.gov/electricity/data/eia861/",
+      "license": {
+        "name": "U.S. federal government work (public domain)",
+        "url": "https://www.eia.gov/about/copyrights_reuse.php"
+      },
+      "redistribution": "public-domain-federal-work",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/outage-extreme-days"
+      ],
+      "path": "external/eia-861-annual-electric-power-industry-report"
     },
     {
       "id": "energy-charts-electricity-load",

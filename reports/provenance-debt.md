@@ -3,11 +3,11 @@
 This file is generated deterministically from committed external and legacy metadata.
 Do not edit it by hand.
 
-- Total debt items: **65**
-- External records: **63**
+- Total debt items: **67**
+- External records: **65**
 - Legacy packages: **2**
 - Structured evidence: **58**
-- Unstructured debt: **7**
+- Unstructured debt: **9**
 - Actionable: **30**
 - Terminal: **28**
 - Age reference date: **2026-12-05**
@@ -19,7 +19,7 @@ Do not edit it by hand.
 - `exact-snapshot-identity`: **4**
 - `historical-export-route`: **1**
 - `redistribution-rights`: **42**
-- `unstructured`: **7**
+- `unstructured`: **9**
 
 ## Queue
 
@@ -29,6 +29,7 @@ Do not edit it by hand.
 | external | `amt-porto-metro-demand` | actionable | AMT publishes the dashboards and statutory reports publicly, but the source pages examined do not state dataset-specific terms authorizing republication of the manually transcribed tables as a dataset. | 2026-10-30 | 36 | 3 | unresolved | Check whether AMT publishes applicable data reuse terms or an official downloadable dataset; seek authoritative clarification before proposing any canonical redistribution of the extracted values. |
 | external | `anes-time-series-cumulative-1948-2016` | terminal | The bytes come from a third-party R package rather than from ANES, whose download needs a registration; the package's copy matches the 2016 release in size and variables but was not compared byte for byte with an ANES download. | 2026-11-28 | 7 | 2 | unresolved | Keep the pinned mirror for the consumer; compare it with a registered ANES download before any canonical promotion or a move to a newer release. |
 | external | `barro-lee-educational-attainment` | actionable | The repository's MIT licence file and the site's "All rights reserved" footer disagree, so it is not clear that the data files may be mirrored. | 2026-11-25 | 10 | 2 | unresolved | Keep the consumer pinned to the repository commit with checksums; ask the authors whether the MIT licence covers the data before mirroring bytes. |
+| external | `ceer-benchmarking-quality-of-supply` | — | Structured resolution evidence not yet recorded. | — | — | 0 | unresolved | Backfill structured resolution evidence. |
 | external | `cfp-social-security-execution-2023-2025` | terminal | CFP publicly provides the underlying XLSX annexes, but no source-specific licence authorizing central republication of these workbooks or the normalized extraction has been established. | 2026-10-31 | 35 | 2 | unresolved | Keep this as an external reference unless explicit applicable reuse terms are established for the source annexes and their derived tables. |
 | external | `cge-social-security-accounts-2013-2025` | terminal | Ministry of Finance CGE tables are publicly downloadable, but no source-specific terms authorizing republication of the thirteen Excel workbooks as canonical dataset bytes have been established. | 2026-10-31 | 35 | 2 | unresolved | Retain authoritative upstream links and downstream checksum evidence; reconsider promotion only after explicit reuse and pinned snapshot checks. |
 | external | `ches-europe-trend-1999-2024` | actionable | The official download and required citation were confirmed, but explicit redistribution terms for the specific trend CSV were not established. | 2026-12-01 | 4 | 3 | unresolved | Confirm dataset-specific reuse and republication terms with the publisher before any canonical promotion. |
@@ -36,6 +37,7 @@ Do not edit it by hand.
 | external | `de-ruyter-2012-drink-trial` | actionable | No explicit redistribution permission established for this source. Metadata only. | 2026-11-28 | 7 | 1 | unresolved | Verify source access and article-specific reuse terms before mirroring any bytes. |
 | external | `dgo-2026-social-security-budget` | terminal | DGO publishes the State Budget report and separate open-budget datasets, but licence terms for rehosting this specific report or a standalone transcribed table have not been established. | 2026-10-31 | 35 | 2 | unresolved | Preserve official source attribution and forecast vintage; reconsider canonical archiving only for a specifically licensed official table. |
 | external | `dgs-infoclique-mortality` | terminal | DGS publicly disseminates SICO mortality information, but its current legal notice protects site contents and no dataset-specific redistribution grant covering the historical InfoClique/SICO CSV exports was recovered. | 2026-10-05 | 61 | 2 | unresolved | Reopen only if DGS publishes dataset-specific reuse terms or an authoritative open-data licence covering the historical mortality exports. |
+| external | `eaglei-recorded-electricity-outages` | — | Structured resolution evidence not yet recorded. | — | — | 0 | unresolved | Backfill structured resolution evidence. |
 | external | `ecb-distributional-wealth-accounts` | actionable | The consumer downloads DWA/* without selecting a country, statistic, frequency or series-key identity. Its normalizer expects numeric years and semantic series aliases that do not match the quarterly DWA SDMX period/series-key contract. The declared top-1% outcome is not substantiated by the DWA indicators checked here; no dated response hash exists. | 2026-11-07 | 28 | 6 | unresolved | In the consumer, select and test exact DWA series keys by geography and group, decode quarterly TIME_PERIOD correctly, preserve ECB units and observation flags, and define a documented annual aggregation if needed. Pin full query URLs, API access dates, release vintages and SHA-256 for raw responses. Check permissions before redistributing transformed values. |
 | external | `eurostat-multicountry-housing-tax-covariates` | actionable | No raw response files, SHA-256 checksums or extraction timestamps have been pinned for these cross-country Eurostat consumer requests. Eurostat's API publishes current datasets, not immutable historical API versions. | 2026-11-10 | 25 | 8 | allowed | Capture the exact query, geography, dataset code and DOI, response timestamp, Eurostat update metadata, data/structure dimensions, raw JSON SHA-256, observation status flags, and transformation revision for each selected series. Verify exact response dimensions and unique series keys in downstream regression tests before considering a canonical snapshot. |
 | external | `eurotoptech-happiness-taxes-europe` | actionable | The upstream page is a live recomputation with no versioned export, so the 22 November 2026 values exist only as the consumer's transcription and its digest. The site's terms on reuse of research pages were not reviewed, so redistribution of the transcribed values is unresolved. | 2026-11-22 | 13 | 3 | unresolved | Capture the page in a web archive and record the capture URL, or obtain a dated export from Euro Top Tech; review the terms of service for reuse of the published aggregates. |

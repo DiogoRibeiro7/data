@@ -66,6 +66,22 @@
       "title": "Barro-Lee educational attainment: version 3 (1950-2015) and the long-run series of Education Matters (1870-2010), adults aged 25-64"
     },
     {
+      "age_days": null,
+      "blocker_category": null,
+      "blocker_summary": "Structured resolution evidence not yet recorded.",
+      "evidence_count": 0,
+      "id": "ceer-benchmarking-quality-of-supply",
+      "last_reviewed": null,
+      "layer": "external",
+      "next_action": "Backfill structured resolution evidence.",
+      "path": "external/ceer-benchmarking-quality-of-supply/metadata.yaml",
+      "redistribution": "unresolved",
+      "review_status": null,
+      "structured_evidence": false,
+      "terminal": null,
+      "title": "CEER benchmarking reports on the quality of electricity supply: national unplanned SAIDI with and without exceptional events"
+    },
+    {
       "age_days": 35,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "CFP publicly provides the underlying XLSX annexes, but no source-specific licence authorizing central republication of these workbooks or the normalized extraction has been established.",
@@ -176,6 +192,22 @@
       "structured_evidence": true,
       "terminal": true,
       "title": "DGS InfoClique mortality platform"
+    },
+    {
+      "age_days": null,
+      "blocker_category": null,
+      "blocker_summary": "Structured resolution evidence not yet recorded.",
+      "evidence_count": 0,
+      "id": "eaglei-recorded-electricity-outages",
+      "last_reviewed": null,
+      "layer": "external",
+      "next_action": "Backfill structured resolution evidence.",
+      "path": "external/eaglei-recorded-electricity-outages/metadata.yaml",
+      "redistribution": "unresolved",
+      "review_status": null,
+      "structured_evidence": false,
+      "terminal": null,
+      "title": "EAGLE-I recorded electricity outages by US county, every 15 minutes, 2014-2025"
     },
     {
       "age_days": 28,
@@ -1051,13 +1083,13 @@
       "exact-snapshot-identity": 4,
       "historical-export-route": 1,
       "redistribution-rights": 42,
-      "unstructured": 7
+      "unstructured": 9
     },
-    "external_count": 63,
+    "external_count": 65,
     "legacy_count": 2,
     "structured_count": 58,
     "terminal_count": 28,
-    "total_debt": 65,
-    "unstructured_count": 7
+    "total_debt": 67,
+    "unstructured_count": 9
   }
 }
