@@ -54,4 +54,5 @@ datasets/oecd-union-density-life-expectancy-2026-12-02/raw/** -text
 datasets/oecd-household-balance-sheets-usa-deu-2026-12-04/raw/** -text
 datasets/neso-tec-register-2026-12-04/raw/** -text
 datasets/oecd-msti-innovation-convergence-2026-12-07/raw/** -text
+datasets/geonames-cities15000-2026-12-07/raw/** -text
 datasets/oecd-minimum-to-mean-median-wages-2026-12-07/raw/** -text

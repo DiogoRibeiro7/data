@@ -26,6 +26,10 @@
     {
       "dataset_id": "oecd-msti-innovation-convergence-2026-12-07",
       "rationale": "Verified OECD MSTI innovation snapshot (proposal #366, run 47836558991, artifact 16065863357) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values."
+    },
+    {
+      "dataset_id": "geonames-cities15000-2026-12-07",
+      "rationale": "Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/346d606647741ec3fb46b3c2bd0eb029161a5412/data_sources/geonames-cities15000.json. medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
     }
   ]
 }
