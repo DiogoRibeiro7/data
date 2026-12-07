@@ -253,13 +253,13 @@
   "external": {
     "pinned_immutable_identity_sources": 22,
     "redistribution": {
-      "resolved": 63,
-      "unresolved": 57
+      "resolved": 64,
+      "unresolved": 58
     },
-    "source_count": 120,
+    "source_count": 122,
     "source_usage": {
-      "consumer_count": 46,
-      "consumer_references": 115,
+      "consumer_count": 48,
+      "consumer_references": 121,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -299,6 +299,8 @@
         "medium-blog/us-germany-gdp-gap",
         "medium-blog/wild-bootstrap-few-treated",
         "medium-blog/wind-auctions-winners-curse",
+        "medium-blog/wind-solar-droughts",
+        "medium-blog/wind-solar-elcc",
         "medium-statistical-dynamics",
         "perishable-inventory-decision-lab",
         "porto-metro-demand-analysis",
@@ -336,7 +338,7 @@
     },
     "oldest_age_days": 61,
     "oldest_review_date": "2026-10-05",
-    "total_count": 64
+    "total_count": 65
   },
   "schema_version": 1,
   "snapshots": {

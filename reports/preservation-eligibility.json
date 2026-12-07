@@ -1118,6 +1118,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "pnnl-tgw-wind-solar-plant-profiles",
+      "metadata_path": "external/pnnl-tgw-wind-solar-plant-profiles/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "pordata-ine-portugal-infant-mortality",
       "metadata_path": "external/pordata-ine-portugal-infant-mortality/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1156,6 +1162,12 @@
       "byte_archive_eligibility": "metadata-only",
       "id": "r-base-example-datasets",
       "metadata_path": "external/r-base-example-datasets/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "reading-era5-country-energy-1979-2019",
+      "metadata_path": "external/reading-era5-country-energy-1979-2019/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -1347,8 +1359,8 @@
     "canonical_byte_archive_eligible_count": 63,
     "canonical_dataset_count": 63,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 120,
-    "external_source_count": 120,
+    "external_metadata_only_count": 122,
+    "external_source_count": 122,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

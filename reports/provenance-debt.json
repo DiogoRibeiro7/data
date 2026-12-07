@@ -786,6 +786,22 @@
       "title": "Metro do Porto whole-network validations (2022–2024)"
     },
     {
+      "age_days": null,
+      "blocker_category": null,
+      "blocker_summary": "Structured resolution evidence not yet recorded.",
+      "evidence_count": 0,
+      "id": "reading-era5-country-energy-1979-2019",
+      "last_reviewed": null,
+      "layer": "external",
+      "next_action": "Backfill structured resolution evidence.",
+      "path": "external/reading-era5-country-energy-1979-2019/metadata.yaml",
+      "redistribution": "unresolved",
+      "review_status": null,
+      "structured_evidence": false,
+      "terminal": null,
+      "title": "ERA5 derived time series of European country-aggregate electricity demand, wind power generation and solar power generation, hourly, 1979-2019"
+    },
+    {
       "age_days": 3,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "The REPDEM release page establishes version, scope and citation, but explicit redistribution permission for the selected data files and documentation has not been verified.",
@@ -1035,13 +1051,13 @@
       "exact-snapshot-identity": 4,
       "historical-export-route": 1,
       "redistribution-rights": 42,
-      "unstructured": 6
+      "unstructured": 7
     },
-    "external_count": 62,
+    "external_count": 63,
     "legacy_count": 2,
     "structured_count": 58,
     "terminal_count": 28,
-    "total_debt": 64,
-    "unstructured_count": 6
+    "total_debt": 65,
+    "unstructured_count": 7
   }
 }

@@ -3,11 +3,11 @@
 This file is generated deterministically from committed external and legacy metadata.
 Do not edit it by hand.
 
-- Total debt items: **64**
-- External records: **62**
+- Total debt items: **65**
+- External records: **63**
 - Legacy packages: **2**
 - Structured evidence: **58**
-- Unstructured debt: **6**
+- Unstructured debt: **7**
 - Actionable: **30**
 - Terminal: **28**
 - Age reference date: **2026-12-05**
@@ -19,7 +19,7 @@ Do not edit it by hand.
 - `exact-snapshot-identity`: **4**
 - `historical-export-route`: **1**
 - `redistribution-rights`: **42**
-- `unstructured`: **6**
+- `unstructured`: **7**
 
 ## Queue
 
@@ -74,6 +74,7 @@ Do not edit it by hand.
 | external | `porto-metro-gtfs-2026-09-07` | actionable | A historical Porto open-data catalog tagged this dataset CC0, but the current migrated listing did not expose a clearly linked licence for the exact 7 September 2026 ZIP; carryover of the old licence is unverified. | 2026-10-30 | 36 | 2 | unresolved | Verify the migrated portal's machine-readable licence metadata or obtain publisher confirmation for the dated ZIP before canonical promotion. |
 | external | `porto-metro-line-b-validations-2015` | terminal | The infographic attributes the original counts to Metro do Porto and is published by PÚBLICO, but no source-specific licence for republishing its chart or a dataset derived from its transcription has been identified. | 2026-10-30 | 36 | 1 | unresolved | Retain the metadata-only record unless Metro do Porto or PÚBLICO provides express reuse terms for the exact underlying table or chart. |
 | external | `porto-metro-network-validations-2022-2024` | terminal | The operator's public sustainability report contains the rounded figures, but no explicit permission for redistributing the transcribed series as canonical dataset bytes has been established for this report. | 2026-10-30 | 36 | 1 | unresolved | Maintain metadata-only status unless operator-specific dataset reuse terms covering the figures are established. |
+| external | `reading-era5-country-energy-1979-2019` | — | Structured resolution evidence not yet recorded. | — | — | 0 | unresolved | Backfill structured resolution evidence. |
 | external | `repdem-basic-election-2026-10` | actionable | The REPDEM release page establishes version, scope and citation, but explicit redistribution permission for the selected data files and documentation has not been verified. | 2026-12-02 | 3 | 3 | unresolved | Verify release-specific terms and exact download file identities; retain source metadata only until redistribution is explicitly permitted and snapshot acquisition is reviewed. |
 | external | `roses-wolf-regional-gdp-v7` | actionable | The data-set page asks users to cite the database but states no licence or redistribution terms, and the host answers automated requests with HTTP 403, so neither a mirror nor a run-time download is available. | 2026-11-22 | 13 | 2 | unresolved | Keep the files consumer-supplied and checksum-verified. Ask the authors for redistribution terms; with written permission the files can become a canonical dataset. |
 | external | `rozado-llm-political-preferences-2024-v2` | actionable | The corrected Zenodo file was verified by checksum, but the dataset-specific licence was not confirmed from the release metadata. | 2026-12-01 | 4 | 3 | unresolved | Confirm the licence attached to the exact v2 dataset record before any redistribution or canonical promotion. |

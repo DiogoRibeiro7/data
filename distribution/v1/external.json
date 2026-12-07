@@ -427,7 +427,8 @@
       "storage": "authoritative-upstream",
       "consumers": [
         "medium-blog/battery-predict-then-optimise",
-        "medium-blog/merit-order-effect"
+        "medium-blog/merit-order-effect",
+        "medium-blog/wind-solar-elcc"
       ],
       "path": "external/ercot-public-reports"
     },
@@ -1328,7 +1329,8 @@
       "storage": "authoritative-upstream",
       "consumers": [
         "medium-blog/battery-predict-then-optimise",
-        "medium-blog/merit-order-effect"
+        "medium-blog/merit-order-effect",
+        "medium-blog/wind-solar-elcc"
       ],
       "path": "external/open-meteo-era5-archive"
     },
@@ -1463,6 +1465,23 @@
       "path": "external/penn-world-table-10-01"
     },
     {
+      "id": "pnnl-tgw-wind-solar-plant-profiles",
+      "title": "Hourly wind and solar generation profiles for every EIA 2020 plant in the CONUS, historical weather (TGW), v1.2.0",
+      "publisher": "Pacific Northwest National Laboratory (PNNL)",
+      "source_url": "https://zenodo.org/records/16414713",
+      "license": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/wind-solar-droughts",
+        "medium-blog/wind-solar-elcc"
+      ],
+      "path": "external/pnnl-tgw-wind-solar-plant-profiles"
+    },
+    {
       "id": "pordata-ine-portugal-infant-mortality",
       "title": "INE/PORDATA Portugal infant mortality rate, annual historical series",
       "publisher": "Instituto Nacional de Estatística (INE); distributed by PORDATA / Fundação Francisco Manuel dos Santos",
@@ -1579,6 +1598,23 @@
       "storage": "authoritative-upstream",
       "consumers": [],
       "path": "external/r-base-example-datasets"
+    },
+    {
+      "id": "reading-era5-country-energy-1979-2019",
+      "title": "ERA5 derived time series of European country-aggregate electricity demand, wind power generation and solar power generation, hourly, 1979-2019",
+      "publisher": "University of Reading (Bloomfield, Brayshaw and Charlton-Perez)",
+      "source_url": "https://researchdata.reading.ac.uk/272/",
+      "license": {
+        "name": "Open data in the University of Reading Research Data Archive; the record names the University of Reading as rights holder and states no licence",
+        "url": "https://researchdata.reading.ac.uk/272/"
+      },
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/wind-solar-droughts",
+        "medium-blog/wind-solar-elcc"
+      ],
+      "path": "external/reading-era5-country-energy-1979-2019"
     },
     {
       "id": "repdem-basic-election-2026-10",
