@@ -1,0 +1,36 @@
+{
+  "files": [
+    {
+      "bytes": 1186712,
+      "dataset": "lc_lci_r2_q",
+      "non_null_observations": 72668,
+      "path": "lc_lci_r2_q.json",
+      "retrieved_utc": "2026-12-08T20:56:21.683305+00:00",
+      "sha256": "45ebb92345492917b5f07be84b5d477c3efdb9adfb69a263744dc0783f69d44e",
+      "source_updated": "2026-11-19T11:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_r2_q?format=JSON&lang=EN&unit=I20&s_adj=SCA&lcstruct=D1_D4_MD5&lcstruct=D11&lcstruct=D12_D4_MD5&nace_r2=B-N&nace_r2=B&nace_r2=C&nace_r2=D&nace_r2=E&nace_r2=F&nace_r2=G&nace_r2=H&nace_r2=I&nace_r2=J&nace_r2=K&nace_r2=L&nace_r2=M&nace_r2=N&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=2010-Q1"
+    },
+    {
+      "bytes": 339540,
+      "dataset": "lc_lci_lev",
+      "non_null_observations": 26442,
+      "path": "lc_lci_lev.json",
+      "retrieved_utc": "2026-12-08T20:56:22.750756+00:00",
+      "sha256": "34d4d9d30da484742c4ef406adea28b56560648c5719ff2c309b23a4912fe9ef",
+      "source_updated": "2026-04-23T23:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_lev?format=JSON&lang=EN&unit=EUR&unit=NAC&lcstruct=D1_D4_MD5&lcstruct=D11&lcstruct=D12_D4_MD5&lcstruct=D2-D4_MD5_RAT&nace_r2=B-N&nace_r2=B&nace_r2=C&nace_r2=D&nace_r2=E&nace_r2=F&nace_r2=G&nace_r2=H&nace_r2=I&nace_r2=J&nace_r2=K&nace_r2=L&nace_r2=M&nace_r2=N&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE"
+    },
+    {
+      "bytes": 23994,
+      "dataset": "earn_mw_cur",
+      "non_null_observations": 1424,
+      "path": "earn_mw_cur.json",
+      "retrieved_utc": "2026-12-08T20:56:23.153978+00:00",
+      "sha256": "66dfac601505a80a24b10d7ecf2ff0ea86d658bcbb2e9973a4ee18aaa7764564",
+      "source_updated": "2026-07-31T11:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/earn_mw_cur?format=JSON&lang=EN&currency=NAC&currency=EUR&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=2010-S1"
+    }
+  ],
+  "reuse_policy": "https://ec.europa.eu/eurostat/help/copyright-notice",
+  "source": "Eurostat"
+}

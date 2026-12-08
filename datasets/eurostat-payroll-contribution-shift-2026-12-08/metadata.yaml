@@ -1,0 +1,74 @@
+schema_version: 1
+
+id: eurostat-payroll-contribution-shift-2026-12-08
+title: "Eurostat: quarterly labour cost index by component, annual labour cost levels and non-wage shares, and minimum wages, EU-27 2010-2026, retrieved 8 December 2026"
+description: >
+  Three Eurostat API responses kept byte for byte, for measuring who bore the
+  shifts of social contributions from employers to employees in Romania
+  (January 2018) and Lithuania (January 2019): the quarterly labour cost index
+  split into wages and salaries and other labour costs, by NACE section of the
+  business economy; annual labour cost levels with the share of non-wage costs;
+  and statutory minimum wages. Snapshotted because Eurostat's API serves only
+  the current vintage, and because no registry snapshot holds the labour cost
+  index or labour cost levels.
+
+domain:
+  - economics
+  - labour-costs
+  - taxation
+  - wages
+  - eu
+
+source:
+  publisher: "Eurostat (European Commission)"
+  url: "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
+  retrieved_at: '2026-12-08'
+  snapshot: "API responses retrieved 2026-12-08 with scripts/acquire_eurostat_payroll_contribution_shift.py; manifest SHA-256 17e2119f7487df3bcc2e026fefb6c1f7db0b02970fc548963251acc9b53acd00"
+
+license:
+  name: "Eurostat free re-use policy (Commission Decision 2011/833/EU)"
+  url: "https://ec.europa.eu/eurostat/help/copyright-notice"
+  redistribution: allowed
+
+citation:
+  text: "Eurostat, datasets lc_lci_r2_q, lc_lci_lev and earn_mw_cur, retrieved 8 December 2026."
+  url: "https://ec.europa.eu/eurostat/data/database"
+
+files:
+- path: raw/lc_lci_r2_q.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 45ebb92345492917b5f07be84b5d477c3efdb9adfb69a263744dc0783f69d44e
+  source_updated: '2026-11-19T11:00:00+0100'
+  notes: >-
+    Labour cost index, quarterly, index 2020 = 100, seasonally and calendar adjusted (SCA), for three components: total labour cost for the LCI (D1_D4_MD5), wages and salaries (D11) and labour costs other than wages and salaries (D12_D4_MD5), for the business economy (B-N) and NACE Rev. 2 sections B to N, the 27 member states, 2010-Q1 onward. Eurostat flags a break (b) in the two components, not in the total, for Romania in 2018-Q1 and Lithuania in 2019, the quarters of their contribution reforms. Malta starts in 2010-Q4. Exact Eurostat JSON-stat 2.0 response, 1186712 bytes, 72668 observations, upstream dataset updated 2026-11-19T11:00:00+0100, retrieved 2026-12-08T20:56:21Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_r2_q?format=JSON&lang=EN&unit=I20&s_adj=SCA&lcstruct=D1_D4_MD5&lcstruct=D11&lcstruct=D12_D4_MD5&nace_r2=B-N&nace_r2=B&nace_r2=C&nace_r2=D&nace_r2=E&nace_r2=F&nace_r2=G&nace_r2=H&nace_r2=I&nace_r2=J&nace_r2=K&nace_r2=L&nace_r2=M&nace_r2=N&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=2010-Q1
+- path: raw/lc_lci_lev.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 34d4d9d30da484742c4ef406adea28b56560648c5719ff2c309b23a4912fe9ef
+  source_updated: '2026-04-23T23:00:00+0200'
+  notes: >-
+    Labour cost levels, annual, in euros and national currency per hour, for the same three components and the share of non-wage costs in total labour cost (D2-D4_MD5_RAT, %), business economy and NACE sections B to N, the 27 member states, all available years. Exact Eurostat JSON-stat 2.0 response, 339540 bytes, 26442 observations, upstream dataset updated 2026-04-23T23:00:00+0200, retrieved 2026-12-08T20:56:22Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lc_lci_lev?format=JSON&lang=EN&unit=EUR&unit=NAC&lcstruct=D1_D4_MD5&lcstruct=D11&lcstruct=D12_D4_MD5&lcstruct=D2-D4_MD5_RAT&nace_r2=B-N&nace_r2=B&nace_r2=C&nace_r2=D&nace_r2=E&nace_r2=F&nace_r2=G&nace_r2=H&nace_r2=I&nace_r2=J&nace_r2=K&nace_r2=L&nace_r2=M&nace_r2=N&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE
+- path: raw/earn_mw_cur.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 66dfac601505a80a24b10d7ecf2ff0ea86d658bcbb2e9973a4ee18aaa7764564
+  source_updated: '2026-07-31T11:00:00+0200'
+  notes: >-
+    Monthly statutory minimum wages, half-yearly, in national currency and euros, the 27 member states (member states without a statutory minimum wage are absent), 2010-S1 onward. Exact Eurostat JSON-stat 2.0 response, 23994 bytes, 1424 observations, upstream dataset updated 2026-07-31T11:00:00+0200, retrieved 2026-12-08T20:56:23Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/earn_mw_cur?format=JSON&lang=EN&currency=NAC&currency=EUR&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=2010-S1
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 17e2119f7487df3bcc2e026fefb6c1f7db0b02970fc548963251acc9b53acd00
+  notes: >-
+    Acquisition manifest written by scripts/acquire_eurostat_payroll_contribution_shift.py: URL, size, SHA-256, upstream update stamp and retrieval time of every file.
+
+lineage: []
