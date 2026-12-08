@@ -1,0 +1,56 @@
+schema_version: 1
+status: external-reference
+id: uci-sonar-mines-rocks
+title: "UCI Connectionist Bench (Sonar, Mines vs. Rocks), PMLB copy"
+publisher: "UCI Machine Learning Repository; Terry Sejnowski and R. Paul Gorman; tab-separated copy by the Penn Machine Learning Benchmarks (PMLB) project"
+source_url: "https://archive.ics.uci.edu/dataset/151/connectionist+bench+sonar+mines+vs+rocks"
+doi: "10.24432/C5T01Q"
+source_commit: "7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68"
+source_path: "datasets/sonar/sonar.tsv.gz"
+license:
+  name: "CC BY 4.0"
+  url: "https://creativecommons.org/licenses/by/4.0/"
+redistribution: permitted-with-attribution
+storage: third-party-mirror
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: permitted-with-attribution
+  attribution_required: true
+  note: >-
+    208 sonar returns, 60 band energies in [0, 1], target coded 0/1 by PMLB. Read from the PMLB
+    repository (EpistasisLab/pmlb) at commit 7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68 through GitHub's
+    Git LFS media endpoint; the SHA-256 below equals the LFS object id. Cite Sejnowski, T. and Gorman,
+    R. (1988), UCI Machine Learning Repository, doi:10.24432/C5T01Q, and Romano et al. (2021), PMLB
+    v1.0, Bioinformatics 38(3), 878-880. No bytes are mirrored here.
+consumers:
+  - medium-blog/simulated-annealing-feature-selection
+  - medium-blog/preprocessing-leakage-cv
+resolution:
+  review_status: actionable
+  last_reviewed: 2026-12-05
+  blocker_category: derived-lineage
+  blocker_summary: >-
+    PMLB converted the UCI files to one tab-separated table with a numeric target; the conversion was
+    not re-derived from the UCI files here.
+  evidence:
+    - "https://github.com/EpistasisLab/pmlb/tree/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/sonar"
+    - "https://archive.ics.uci.edu/dataset/151/connectionist+bench+sonar+mines+vs+rocks"
+  next_action: >-
+    Re-derive the table from the UCI files and confirm the target coding before any canonical promotion.
+  terminal: false
+medium_blog:
+  contracts:
+    - folder: simulated-annealing-feature-selection
+      uses: digests pinned in simulated-annealing-feature-selection/analysis.py
+    - folder: preprocessing-leakage-cv
+      contract: data_sources/preprocessing-leakage-cv.json
+      branch: preprocessing-leakage-cv
+      uses: >-
+        all 60 band energies, to compare standardisation, PCA and top-10 selection fitted before and
+        inside cross-validation
+  retrieved: "2026-12-05"
+  files:
+    - path: "raw/sonar.tsv.gz"
+      url: "https://media.githubusercontent.com/media/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/sonar/sonar.tsv.gz"
+      bytes: 28731
+      sha256: "64378cabaecdb50e2e1e644c1d6bc359f0627ebe313870ad09e1e41ed972529b"

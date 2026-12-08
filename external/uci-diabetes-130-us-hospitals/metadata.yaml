@@ -1,0 +1,67 @@
+schema_version: 1
+status: external-reference
+id: uci-diabetes-130-us-hospitals
+title: "UCI Diabetes 130-US Hospitals for Years 1999-2008 (101,766 encounters), from pinned GitHub copies"
+publisher: "UCI Machine Learning Repository; John Clore, Krzysztof Cios, Jon DeShazo and Beata Strack (Virginia Commonwealth University), from the Health Facts database (Cerner Corporation)"
+source_url: "https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008"
+doi: "10.24432/C5230J"
+source_commit: "4d9f7a0cae9f20c3fa72adb68dadf2d651b23de9"
+source_path: "src/data/diabetic_data.csv"
+license:
+  name: "CC BY 4.0"
+  url: "https://creativecommons.org/licenses/by/4.0/"
+redistribution: permitted-with-attribution
+storage: third-party-mirror
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: permitted-with-attribution
+  attribution_required: true
+  note: >-
+    The UCI file diabetic_data.csv: 101,766 inpatient encounters of 71,518 patients with diabetes
+    in 130 US hospitals, 1999 to 2008, with 50 columns (demographics, admission and discharge codes,
+    three ICD-9 diagnosis codes, counts of procedures and visits, 23 medication indicators) and the
+    readmission outcome (NO, >30, <30). Missing values are coded '?'. Read through GitHub's Git LFS
+    media endpoint from two independent repositories pinned to commits:
+    nico-koltermann/IST-data-science-33 at 4d9f7a0cae9f20c3fa72adb68dadf2d651b23de9 and
+    HJoonKwon/machine-learning-engineering-for-production at
+    c757a9cd63f07ef04489dc044b0d072a2993e803; a third, kenny-nguyen/CSI4106 at
+    d11b30d9de31ddc712ded0964149c73daec01b4b, serves the same bytes. The SHA-256 below equals the
+    LFS object id in each. Cite Strack, B. et al. (2014), Impact of HbA1c Measurement on Hospital
+    Readmission Rates: Analysis of 70,000 Clinical Database Patient Records, BioMed Research
+    International 2014, 781670, doi:10.1155/2014/781670, and the UCI record, doi:10.24432/C5230J.
+    The companion file IDs_mapping.csv (code labels) is not read. No bytes are mirrored here.
+consumers:
+  - medium-blog/preprocessing-leakage-cv
+resolution:
+  review_status: actionable
+  last_reviewed: 2026-12-08
+  blocker_category: authoritative-source-identity
+  blocker_summary: >-
+    The bytes come from pinned third-party GitHub copies that agree with each other; they were not
+    compared byte for byte with the UCI download (dataset_diabetes.zip), which the retrieval
+    environment could not reach.
+  evidence:
+    - "https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008"
+    - "https://github.com/nico-koltermann/IST-data-science-33/tree/4d9f7a0cae9f20c3fa72adb68dadf2d651b23de9/src/data"
+    - "https://github.com/HJoonKwon/machine-learning-engineering-for-production/tree/c757a9cd63f07ef04489dc044b0d072a2993e803/course2/week1-programming-assignment/data"
+  next_action: >-
+    Compare diabetic_data.csv with the file in the UCI archive and record the publisher bytes or a
+    match.
+  terminal: false
+medium_blog:
+  contracts:
+    - folder: preprocessing-leakage-cv
+      contract: data_sources/preprocessing-leakage-cv.json
+      branch: preprocessing-leakage-cv
+      uses: >-
+        every encounter except those that ended in death or hospice (discharge codes 11, 13, 14,
+        19, 20, 21), readmission within 30 days as the positive class, patient_nbr as the group,
+        to compare plain and cross-fitted target encoding of the diagnosis and specialty codes,
+        row-wise against patient-grouped folds, and oversampling before and inside the folds
+  retrieved: "2026-12-08"
+  files:
+    - path: "diabetic_data.csv"
+      url: "https://media.githubusercontent.com/media/nico-koltermann/IST-data-science-33/4d9f7a0cae9f20c3fa72adb68dadf2d651b23de9/src/data/diabetic_data.csv"
+      mirror: "https://media.githubusercontent.com/media/HJoonKwon/machine-learning-engineering-for-production/c757a9cd63f07ef04489dc044b0d072a2993e803/course2/week1-programming-assignment/data/diabetic_data.csv"
+      bytes: 19159383
+      sha256: "0689e7ec031237dc63031b938805c48377748761a3b26acab621567afa24df97"
