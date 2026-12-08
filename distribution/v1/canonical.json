@@ -667,6 +667,29 @@
       "path": "datasets/eurostat-material-use"
     },
     {
+      "id": "eurostat-payroll-contribution-shift-2026-12-08",
+      "title": "Eurostat: quarterly labour cost index by component, annual labour cost levels and non-wage shares, and minimum wages, EU-27 2010-2026, retrieved 8 December 2026",
+      "description": "Three Eurostat API responses kept byte for byte, for measuring who bore the shifts of social contributions from employers to employees in Romania (January 2018) and Lithuania (January 2019): the quarterly labour cost index split into wages and salaries and other labour costs, by NACE section of the business economy; annual labour cost levels with the share of non-wage costs; and statutory minimum wages. Snapshotted because Eurostat's API serves only the current vintage, and because no registry snapshot holds the labour cost index or labour cost levels.\n",
+      "domain": [
+        "economics",
+        "labour-costs",
+        "taxation",
+        "wages",
+        "eu"
+      ],
+      "snapshot": "API responses retrieved 2026-12-08 with scripts/acquire_eurostat_payroll_contribution_shift.py; manifest SHA-256 17e2119f7487df3bcc2e026fefb6c1f7db0b02970fc548963251acc9b53acd00",
+      "source": {
+        "publisher": "Eurostat (European Commission)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-payroll-contribution-shift-2026-12-08"
+    },
+    {
       "id": "eurostat-portugal-births-age-groups-2026-12-02",
       "title": "Eurostat: live births and population by five-year age group, Portugal, 1960-2025",
       "description": "Two Eurostat API responses, kept byte for byte: live births in Portugal by year (demo_gind, indicator LBIRTH) and the population on 1 January by five-year age group from 15 to 64 and in total (demo_pjangroup), both sexes, 1960-2025. Snapshotted because Eurostat's API serves only the current vintage of each dataset.\n",

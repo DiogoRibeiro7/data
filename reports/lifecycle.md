@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **87**
-- Active: **87**
+- Canonical datasets: **88**
+- Active: **88**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -51,6 +51,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-government-subsector-accounts-2026-12-01` | active | -- | eurostat-government-subsector-accounts-2026-12-01 | 1 | 0 |
 | `eurostat-income-consumption-wealth-2026-12-01` | active | -- | eurostat-income-consumption-wealth-2026-12-01 | 1 | 0 |
 | `eurostat-material-use` | active | -- | eurostat-material-use | 1 | 0 |
+| `eurostat-payroll-contribution-shift-2026-12-08` | active | -- | eurostat-payroll-contribution-shift-2026-12-08 | 0 | 0 |
 | `eurostat-portugal-births-age-groups-2026-12-02` | active | -- | eurostat-portugal-births-age-groups-2026-12-02 | 1 | 0 |
 | `eurostat-portugal-government-finance-2026-12-01` | active | -- | eurostat-portugal-government-finance-2026-12-01 | 1 | 0 |
 | `eurostat-portugal-population-revision-2026-12-05` | active | -- | eurostat-portugal-population-revision-2026-12-05 | 1 | 0 |

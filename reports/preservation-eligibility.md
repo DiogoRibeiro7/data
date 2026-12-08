@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **87**
-- Canonical byte-archive eligible: **87**
+- Canonical datasets: **88**
+- Canonical byte-archive eligible: **88**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **155**
 - Legacy packages (metadata-only): **2**
@@ -47,6 +47,7 @@ the recorded upstream licence/terms.
 | `eurostat-government-subsector-accounts-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-income-consumption-wealth-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-material-use` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
+| `eurostat-payroll-contribution-shift-2026-12-08` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-portugal-births-age-groups-2026-12-02` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-portugal-government-finance-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-portugal-population-revision-2026-12-05` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
