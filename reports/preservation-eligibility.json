@@ -114,6 +114,24 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "ember-european-wholesale-prices-2026-12-08",
+      "license_name": "CC BY 4.0",
+      "metadata_path": "datasets/ember-european-wholesale-prices-2026-12-08/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Ember European wholesale electricity price data (day-ahead prices by country, daily and monthly, from 2015) (snapshot 2026-12-08)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "ember-monthly-electricity-data-2026-12-08",
+      "license_name": "CC BY 4.0",
+      "metadata_path": "datasets/ember-monthly-electricity-data-2026-12-08/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Ember monthly electricity data, global release (generation, demand, net imports and emissions by country, fuel and month) (snapshot 2026-12-08)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "ember-yearly-electricity-data-2026-12-08",
       "license_name": "CC BY 4.0",
       "metadata_path": "datasets/ember-yearly-electricity-data-2026-12-08/metadata.yaml",
@@ -860,6 +878,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "cnmc-precio-final-energia",
+      "metadata_path": "external/cnmc-precio-final-energia/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "criteo-uplift-prediction-benchmark",
       "metadata_path": "external/criteo-uplift-prediction-benchmark/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -952,6 +976,18 @@
       "byte_archive_eligibility": "metadata-only",
       "id": "eia-state-electricity-data",
       "metadata_path": "external/eia-state-electricity-data/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "ember-european-wholesale-electricity-prices",
+      "metadata_path": "external/ember-european-wholesale-electricity-prices/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "ember-monthly-electricity-data",
+      "metadata_path": "external/ember-monthly-electricity-data/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -1656,11 +1692,11 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 81,
-    "canonical_dataset_count": 81,
+    "canonical_byte_archive_eligible_count": 83,
+    "canonical_dataset_count": 83,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 145,
-    "external_source_count": 145,
+    "external_metadata_only_count": 148,
+    "external_source_count": 148,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

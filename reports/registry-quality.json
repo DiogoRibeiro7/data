@@ -1,14 +1,16 @@
 {
   "canonical": {
-    "complete_license_datasets": 81,
-    "dataset_count": 81,
-    "file_count": 791,
-    "verified_checksum_files": 791
+    "complete_license_datasets": 83,
+    "dataset_count": 83,
+    "file_count": 794,
+    "verified_checksum_files": 794
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
       "desnz-final-uk-ghg-emissions-1990-2024-by-source",
       "eia-state-electricity-data-2026-12-08",
+      "ember-european-wholesale-prices-2026-12-08",
+      "ember-monthly-electricity-data-2026-12-08",
       "ember-yearly-electricity-data-2026-12-08",
       "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07",
       "eurostat-power-sector-co2-crf1a1a-2026-12-08",
@@ -94,7 +96,7 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 81,
+    "current_dataset_count": 83,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -105,6 +107,8 @@
       "ec-cohesion-absorption-2026-12-01",
       "ecb-distributional-wealth-accounts-2026-12-01",
       "eia-state-electricity-data-2026-12-08",
+      "ember-european-wholesale-prices-2026-12-08",
+      "ember-monthly-electricity-data-2026-12-08",
       "ember-yearly-electricity-data-2026-12-08",
       "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07",
       "european-football-club-control-2026-27",
@@ -180,6 +184,8 @@
     "exemptions": {
       "desnz-final-uk-ghg-emissions-1990-2024-by-source": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/desnz-final-uk-ghg-emissions-1990-2024-by-source.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "eia-state-electricity-data-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eia-state-electricity-data-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
+      "ember-european-wholesale-prices-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/7e7962d3caed09b787d1dd7388665b6c0058c607/acquisitions/contracts/ember-european-wholesale-prices-2026-12-08.json. medium-blog/iberian-exception-prices switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
+      "ember-monthly-electricity-data-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/7e7962d3caed09b787d1dd7388665b6c0058c607/acquisitions/contracts/ember-monthly-electricity-data-2026-12-08.json. medium-blog/iberian-exception-prices switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "ember-yearly-electricity-data-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/ember-yearly-electricity-data-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07": "Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/model-swap-tails, medium-blog/post-cutoff-forecasting, medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "eurostat-power-sector-co2-crf1a1a-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eurostat-power-sector-co2-crf1a1a-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
@@ -216,9 +222,9 @@
       "medium-blog"
     ],
     "active_relationship_count": 73,
-    "canonical_dataset_adoption_coverage": 0.8518518518518519,
+    "canonical_dataset_adoption_coverage": 0.8313253012048193,
     "canonical_datasets_with_consumers": 69,
-    "canonical_datasets_without_consumers": 12,
+    "canonical_datasets_without_consumers": 14,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -293,6 +299,8 @@
     "datasets_without_consumers": [
       "desnz-final-uk-ghg-emissions-1990-2024-by-source",
       "eia-state-electricity-data-2026-12-08",
+      "ember-european-wholesale-prices-2026-12-08",
+      "ember-monthly-electricity-data-2026-12-08",
       "ember-yearly-electricity-data-2026-12-08",
       "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07",
       "eurostat-power-sector-co2-crf1a1a-2026-12-08",
@@ -308,6 +316,8 @@
     "exempted_datasets_without_consumers": [
       "desnz-final-uk-ghg-emissions-1990-2024-by-source",
       "eia-state-electricity-data-2026-12-08",
+      "ember-european-wholesale-prices-2026-12-08",
+      "ember-monthly-electricity-data-2026-12-08",
       "ember-yearly-electricity-data-2026-12-08",
       "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07",
       "eurostat-power-sector-co2-crf1a1a-2026-12-08",
@@ -333,13 +343,13 @@
   "external": {
     "pinned_immutable_identity_sources": 31,
     "redistribution": {
-      "resolved": 81,
-      "unresolved": 64
+      "resolved": 83,
+      "unresolved": 65
     },
-    "source_count": 145,
+    "source_count": 148,
     "source_usage": {
-      "consumer_count": 64,
-      "consumer_references": 155,
+      "consumer_count": 65,
+      "consumer_references": 158,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -360,6 +370,7 @@
         "medium-blog/europe-industrial-regions",
         "medium-blog/glmm-laplace-vs-quadrature",
         "medium-blog/growth-finite-world",
+        "medium-blog/iberian-exception-prices",
         "medium-blog/letter-loops",
         "medium-blog/llm-spending-centre",
         "medium-blog/long-horizon-stock-risk",
@@ -435,7 +446,7 @@
     },
     "oldest_age_days": 64,
     "oldest_review_date": "2026-10-05",
-    "total_count": 77
+    "total_count": 78
   },
   "schema_version": 1,
   "snapshots": {

@@ -66,6 +66,14 @@
     {
       "dataset_id": "eurostat-power-sector-co2-crf1a1a-2026-12-08",
       "rationale": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eurostat-power-sector-co2-crf1a1a-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
+    },
+    {
+      "dataset_id": "ember-european-wholesale-prices-2026-12-08",
+      "rationale": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/7e7962d3caed09b787d1dd7388665b6c0058c607/acquisitions/contracts/ember-european-wholesale-prices-2026-12-08.json. medium-blog/iberian-exception-prices switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
+    },
+    {
+      "dataset_id": "ember-monthly-electricity-data-2026-12-08",
+      "rationale": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/7e7962d3caed09b787d1dd7388665b6c0058c607/acquisitions/contracts/ember-monthly-electricity-data-2026-12-08.json. medium-blog/iberian-exception-prices switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
     }
   ]
 }

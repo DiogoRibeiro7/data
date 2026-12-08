@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **81**
-- Active: **81**
+- Canonical datasets: **83**
+- Active: **83**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -30,6 +30,8 @@ and the committed consumer catalog. Do not edit it by hand.
 | `ec-cohesion-absorption-2026-12-01` | active | -- | ec-cohesion-absorption-2026-12-01 | 1 | 0 |
 | `ecb-distributional-wealth-accounts-2026-12-01` | active | -- | ecb-distributional-wealth-accounts-2026-12-01 | 1 | 0 |
 | `eia-state-electricity-data-2026-12-08` | active | -- | eia-state-electricity-data-2026-12-08 | 0 | 0 |
+| `ember-european-wholesale-prices-2026-12-08` | active | -- | ember-european-wholesale-prices-2026-12-08 | 0 | 0 |
+| `ember-monthly-electricity-data-2026-12-08` | active | -- | ember-monthly-electricity-data-2026-12-08 | 0 | 0 |
 | `ember-yearly-electricity-data-2026-12-08` | active | -- | ember-yearly-electricity-data-2026-12-08 | 0 | 0 |
 | `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07` | active | -- | energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07 | 0 | 0 |
 | `european-football-club-control-2026-27` | active | -- | european-football-club-control-2026-27 | 1 | 0 |

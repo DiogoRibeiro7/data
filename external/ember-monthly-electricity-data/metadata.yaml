@@ -1,0 +1,34 @@
+schema_version: 1
+status: external-reference
+id: ember-monthly-electricity-data
+title: Ember monthly electricity data, global release (generation, demand, net imports and emissions by country, fuel and month)
+publisher: Ember
+source_url: https://ember-energy.org/data/monthly-electricity-data/
+license:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+redistribution: allowed-with-attribution
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: allowed-with-attribution
+  attribution_required: true
+  note: One long-format CSV of 30,148,288 bytes and 188,106 rows, one row per area, month and electricity source, with
+    generation (TWh), shares, emissions (MtCO2e) and intensity, and region and membership flags. Electricity sources include
+    the fuels, Demand and Net imports. Ember refreshes the file in place about twice a month (last on 7 December 2026),
+    so the bytes are stored as a dataset snapshot. Emissions are generation times lifecycle factors. Attribution to Ember
+    is required.
+consumers:
+- medium-blog/iberian-exception-prices
+medium_blog:
+  contracts:
+  - folder: iberian-exception-prices
+    contract: data_sources/iberian-exception-prices.json
+    branch: iberian-exception-prices
+    uses: monthly gas generation, demand and net imports of Spain, Portugal and France, 2019-2024
+  retrieved: '2026-12-08'
+  files:
+  - path: ember/release_generation_monthly_global.csv
+    url: https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+    bytes: 30148288
+    sha256: bd3648ef53097f5eb0c0a1e69856826de994c9717ae35d233e24b37ab3115685

@@ -8,6 +8,7 @@ from pathlib import Path
 
 import yaml
 
+import scripts.acquire_contract_snapshot as acs
 from scripts.acquire_contract_snapshot import acquire, select, stored_name, undo
 
 FILES = {"https://host/a.zip": b"zip-bytes", "https://host/b.csv": b"x,y\n1,2\n"}
@@ -138,3 +139,20 @@ class TestAcquireSnapshot(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+    def test_large_file_needs_review_flag(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            s = setup(root)
+            limit = acs.REVIEW_LARGE_FILE_BYTES
+            acs.REVIEW_LARGE_FILE_BYTES = 5
+            try:
+                with self.assertRaises(SystemExit):
+                    acquire(s["request"], root=root, fetch=fetcher(s["contract"], FILES), today="2026-12-02")
+                self.assertFalse((root / "datasets" / "demo-source-2026-12-02").exists())
+                request = dict(s["request"], large_file_reviewed=True)
+                acquire(request, root=root, fetch=fetcher(s["contract"], FILES), today="2026-12-02")
+            finally:
+                acs.REVIEW_LARGE_FILE_BYTES = limit
+            meta = yaml.safe_load((root / "datasets" / "demo-source-2026-12-02" / "metadata.yaml").read_text())
+            self.assertTrue(all(f.get("large_file_reviewed") is True for f in meta["files"]))

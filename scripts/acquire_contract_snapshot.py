@@ -16,7 +16,9 @@ lists every file with its URL and SHA-256:
 
 An optional ``"paths"`` list keeps only the contract files whose path starts with one of its prefixes,
 so a consumer contract that mixes several sources can be stored one source per dataset (each prefix
-must match at least one file).
+must match at least one file). Files of 25 MiB or more need ``"large_file_reviewed": true`` in the
+request, which is copied to their entries in ``metadata.yaml`` (the validator requires it); without
+it nothing is written.
 
 Every file is downloaded and checked against the contract. If any file differs and
 ``allow_revised`` is false, nothing is written and the script stops, listing what changed. Otherwise
@@ -46,6 +48,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64) DiogoRibeiro7-data-registry/1.0 (dfr@esmad.ipp.pt)"
+REVIEW_LARGE_FILE_BYTES = 25 * 1024 * 1024
 ALLOWED = {
     "allowed",
     "allowed-with-attribution",
@@ -116,6 +119,12 @@ def acquire(request: dict, root: Path = ROOT, fetch: Callable[[str], bytes] = do
         results.append(row)
     if revised and not request.get("allow_revised", False):
         raise SystemExit("files differ from the contract; nothing written:\n  " + "\n  ".join(revised))
+    large = [row["item"]["path"] for row in results if len(row["body"]) >= REVIEW_LARGE_FILE_BYTES]
+    if large and request.get("large_file_reviewed") is not True:
+        raise SystemExit(
+            "files of 25 MiB or more need \"large_file_reviewed\": true in the request; nothing written:\n  "
+            + "\n  ".join(large)
+        )
 
     (target / "raw").mkdir(parents=True)
     files = []
@@ -127,16 +136,17 @@ def acquire(request: dict, root: Path = ROOT, fetch: Callable[[str], bytes] = do
         note = f"Exact upstream file, {len(row['body']):,} bytes. URL: {row['item']['url']}"
         if not row["matches"]:
             note += f" Differs from the consumer's earlier pin {row['item'].get('sha256')}."
-        files.append(
-            {
-                "path": f"raw/{name}",
-                "role": "raw",
-                "format": file_format(name),
-                "compression": "zip" if name.endswith(".zip") else None,
-                "sha256": row["sha256"],
-                "notes": note,
-            }
-        )
+        entry = {
+            "path": f"raw/{name}",
+            "role": "raw",
+            "format": file_format(name),
+            "compression": "zip" if name.endswith(".zip") else None,
+            "sha256": row["sha256"],
+            "notes": note,
+        }
+        if len(row["body"]) >= REVIEW_LARGE_FILE_BYTES:
+            entry["large_file_reviewed"] = True
+        files.append(entry)
     licence = record["license"]
     metadata = {
         "schema_version": 1,

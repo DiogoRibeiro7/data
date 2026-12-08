@@ -162,6 +162,22 @@
       "title": "Chapel Hill Expert Survey Europe trend file, 1999–2024 (CSV V2)"
     },
     {
+      "age_days": null,
+      "blocker_category": null,
+      "blocker_summary": "Structured resolution evidence not yet recorded.",
+      "evidence_count": 0,
+      "id": "cnmc-precio-final-energia",
+      "last_reviewed": null,
+      "layer": "external",
+      "next_action": "Backfill structured resolution evidence.",
+      "path": "external/cnmc-precio-final-energia/metadata.yaml",
+      "redistribution": "unresolved",
+      "review_status": null,
+      "structured_evidence": false,
+      "terminal": null,
+      "title": "CNMC, precio final de la energía en el mercado eléctrico español: definitive final prices 2022 and 2023 and the hourly unit cost of the adjustment mechanism of Real Decreto-ley 10/2022 borne by non-exempt demand"
+    },
+    {
       "age_days": 16,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "The data page offers the workbook for free use with citation but states no redistribution terms, and the live file changes every January.",
@@ -1244,13 +1260,13 @@
       "exact-snapshot-identity": 4,
       "historical-export-route": 1,
       "redistribution-rights": 47,
-      "unstructured": 9
+      "unstructured": 10
     },
-    "external_count": 75,
+    "external_count": 76,
     "legacy_count": 2,
     "structured_count": 68,
     "terminal_count": 28,
-    "total_debt": 77,
-    "unstructured_count": 9
+    "total_debt": 78,
+    "unstructured_count": 10
   }
 }

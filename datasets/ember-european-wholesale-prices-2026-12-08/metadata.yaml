@@ -1,0 +1,35 @@
+schema_version: 1
+id: ember-european-wholesale-prices-2026-12-08
+title: Ember European wholesale electricity price data (day-ahead prices by country, daily and monthly,
+  from 2015) (snapshot 2026-12-08)
+description: Exact upstream files behind the external reference ember-european-wholesale-electricity-prices,
+  downloaded on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read
+  immutable bytes instead of the live host. 2 files.
+domain:
+- energy
+- electricity
+- prices
+- europe
+source:
+  publisher: Ember
+  url: https://ember-energy.org/data/european-wholesale-electricity-price-data
+  retrieved_at: '2026-12-08'
+  snapshot: 2 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/7e7962d3caed09b787d1dd7388665b6c0058c607/acquisitions/contracts/ember-european-wholesale-prices-2026-12-08.json
+license:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistribution: allowed
+files:
+- path: raw/european_wholesale_electricity_price_data_daily.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 54db626d1a695e20a8f06f241d4bf0e30f65e9ef615649f5f73673adae43f772
+  notes: 'Exact upstream file, 3,707,566 bytes. URL: https://files.ember-energy.org/public-downloads/price/outputs/european_wholesale_electricity_price_data_daily.csv'
+- path: raw/european_wholesale_electricity_price_data_monthly.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: aa797a5453a04eeeb72ea537fede1b15dc5b07753e0c7a700fc6e2bd10a8d420
+  notes: 'Exact upstream file, 122,795 bytes. URL: https://files.ember-energy.org/public-downloads/price/outputs/european_wholesale_electricity_price_data_monthly.csv'
+lineage: []

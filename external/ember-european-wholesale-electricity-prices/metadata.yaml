@@ -1,0 +1,41 @@
+schema_version: 1
+status: external-reference
+id: ember-european-wholesale-electricity-prices
+title: Ember European wholesale electricity price data (day-ahead prices by country, daily and monthly, from 2015)
+publisher: Ember
+source_url: https://ember-energy.org/data/european-wholesale-electricity-price-data
+license:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+redistribution: allowed-with-attribution
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: allowed-with-attribution
+  attribution_required: true
+  note: Two CSVs with columns Country, ISO3 Code, Date and Price (EUR/MWhe). Day-ahead prices from the ENTSO-E transparency
+    platform (EMR for the UK, SEMOpx for Ireland), cleaned by Ember, with missing hours interpolated and hours weighted
+    by load into daily and monthly country averages. The daily file has 124,985 rows for 34 countries, most from 1 January
+    2015 (Bulgaria from October 2016, Croatia from October 2017, Ireland from October 2018, the UK from 30 June 2016, some
+    Balkan countries from 2023 to 2026) to 7 December 2026. Ember updates the files in place once a month (last on 7 December
+    2026), so the bytes are stored as a dataset snapshot. The hourly zip (43 MB) is not stored. Attribution to Ember is
+    required.
+consumers:
+- medium-blog/iberian-exception-prices
+medium_blog:
+  contracts:
+  - folder: iberian-exception-prices
+    contract: data_sources/iberian-exception-prices.json
+    branch: iberian-exception-prices
+    uses: monthly day-ahead prices of Spain and the European donor countries, 2015-2025, for a synthetic control of the
+      Iberian gas price cap
+  retrieved: '2026-12-08'
+  files:
+  - path: ember/european_wholesale_electricity_price_data_daily.csv
+    url: https://files.ember-energy.org/public-downloads/price/outputs/european_wholesale_electricity_price_data_daily.csv
+    bytes: 3707566
+    sha256: 54db626d1a695e20a8f06f241d4bf0e30f65e9ef615649f5f73673adae43f772
+  - path: ember/european_wholesale_electricity_price_data_monthly.csv
+    url: https://files.ember-energy.org/public-downloads/price/outputs/european_wholesale_electricity_price_data_monthly.csv
+    bytes: 122795
+    sha256: aa797a5453a04eeeb72ea537fede1b15dc5b07753e0c7a700fc6e2bd10a8d420

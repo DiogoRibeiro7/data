@@ -1,0 +1,30 @@
+schema_version: 1
+id: ember-monthly-electricity-data-2026-12-08
+title: Ember monthly electricity data, global release (generation, demand, net imports and emissions by
+  country, fuel and month) (snapshot 2026-12-08)
+description: Exact upstream files behind the external reference ember-monthly-electricity-data, downloaded
+  on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable
+  bytes instead of the live host. 1 files.
+domain:
+- energy
+- electricity
+- emissions
+- global
+source:
+  publisher: Ember
+  url: https://ember-energy.org/data/monthly-electricity-data/
+  retrieved_at: '2026-12-08'
+  snapshot: 1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/7e7962d3caed09b787d1dd7388665b6c0058c607/acquisitions/contracts/ember-monthly-electricity-data-2026-12-08.json
+license:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistribution: allowed
+files:
+- path: raw/release_generation_monthly_global.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: bd3648ef53097f5eb0c0a1e69856826de994c9717ae35d233e24b37ab3115685
+  notes: 'Exact upstream file, 30,148,288 bytes. URL: https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv'
+  large_file_reviewed: true
+lineage: []
