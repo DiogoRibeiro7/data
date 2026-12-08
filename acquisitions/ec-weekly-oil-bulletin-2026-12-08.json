@@ -1,0 +1,12 @@
+{
+  "dataset_id": "ec-weekly-oil-bulletin-2026-12-08",
+  "external_record": "ec-weekly-oil-bulletin",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/data/65be6e4f17f2115e657802d10e4e06d4c3492324/acquisitions/contracts/ec-weekly-oil-bulletin-2026-12-08.json",
+  "domain": [
+    "energy",
+    "prices",
+    "taxation",
+    "europe"
+  ],
+  "allow_revised": true
+}
