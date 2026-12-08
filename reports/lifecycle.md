@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **83**
-- Active: **83**
+- Canonical datasets: **86**
+- Active: **86**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -22,6 +22,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | Dataset | Status | Direct replacement | Preferred dataset | Consumers | Migration needed |
 | --- | --- | --- | --- | ---: | ---: |
 | `bls-cpi-rent-us-metros` | active | -- | bls-cpi-rent-us-metros | 1 | 0 |
+| `bnetza-kraftwerksliste-2026-12-08` | active | -- | bnetza-kraftwerksliste-2026-12-08 | 0 | 0 |
 | `boem-gulf-of-mexico-lease-sale-bids-2026-12-02` | active | -- | boem-gulf-of-mexico-lease-sale-bids-2026-12-02 | 1 | 0 |
 | `census-acs-housing-costs-msa` | active | -- | census-acs-housing-costs-msa | 1 | 0 |
 | `desnz-final-uk-ghg-emissions-1990-2024-by-source` | active | -- | desnz-final-uk-ghg-emissions-1990-2024-by-source | 0 | 0 |
@@ -29,6 +30,8 @@ and the committed consumer catalog. Do not edit it by hand.
 | `ec-ameco-autumn-2026-2026-11-27` | active | -- | ec-ameco-autumn-2026-2026-11-27 | 1 | 0 |
 | `ec-cohesion-absorption-2026-12-01` | active | -- | ec-cohesion-absorption-2026-12-01 | 1 | 0 |
 | `ecb-distributional-wealth-accounts-2026-12-01` | active | -- | ecb-distributional-wealth-accounts-2026-12-01 | 1 | 0 |
+| `eia-860-generators-2025-2026-12-08` | active | -- | eia-860-generators-2025-2026-12-08 | 0 | 0 |
+| `eia-923-generation-2025-2026-12-08` | active | -- | eia-923-generation-2025-2026-12-08 | 0 | 0 |
 | `eia-state-electricity-data-2026-12-08` | active | -- | eia-state-electricity-data-2026-12-08 | 0 | 0 |
 | `ember-european-wholesale-prices-2026-12-08` | active | -- | ember-european-wholesale-prices-2026-12-08 | 0 | 0 |
 | `ember-monthly-electricity-data-2026-12-08` | active | -- | ember-monthly-electricity-data-2026-12-08 | 0 | 0 |

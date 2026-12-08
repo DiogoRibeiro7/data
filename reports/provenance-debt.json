@@ -274,6 +274,22 @@
       "title": "ECB Distributional Wealth Accounts (quarterly household net wealth)"
     },
     {
+      "age_days": null,
+      "blocker_category": null,
+      "blocker_summary": "Structured resolution evidence not yet recorded.",
+      "evidence_count": 0,
+      "id": "ens-stamdataregister-vindkraftanlaeg",
+      "last_reviewed": null,
+      "layer": "external",
+      "next_action": "Backfill structured resolution evidence.",
+      "path": "external/ens-stamdataregister-vindkraftanlaeg/metadata.yaml",
+      "redistribution": "unresolved",
+      "review_status": null,
+      "structured_evidence": false,
+      "terminal": null,
+      "title": "Energistyrelsen (Danish Energy Agency), Stamdataregister for vindkraftanlæg: master data register of wind turbines, current and decommissioned turbines with production"
+    },
+    {
       "age_days": 0,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "The repository has no licence file, and most scores and prices are Artificial Analysis figures whose terms are Artificial Analysis's, so the files are not mirrored.",
@@ -1308,13 +1324,13 @@
       "exact-snapshot-identity": 4,
       "historical-export-route": 1,
       "redistribution-rights": 47,
-      "unstructured": 10
+      "unstructured": 11
     },
-    "external_count": 79,
+    "external_count": 80,
     "legacy_count": 2,
     "structured_count": 71,
     "terminal_count": 28,
-    "total_debt": 81,
-    "unstructured_count": 10
+    "total_debt": 82,
+    "unstructured_count": 11
   }
 }

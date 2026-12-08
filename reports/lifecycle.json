@@ -602,6 +602,21 @@
       "title": "BLS consumer price index: rent of primary residence for the U.S. and 16 metropolitan areas, and all-items CPI-U"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "bnetza-kraftwerksliste-2026-12-08",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "bnetza-kraftwerksliste-2026-12-08",
+      "replacement_chain": [
+        "bnetza-kraftwerksliste-2026-12-08"
+      ],
+      "status": "active",
+      "title": "Bundesnetzagentur, Kraftwerksliste: power plants in Germany with 10 MW or more per site, in operation, in reserve and closed (snapshot 2026-12-08)"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -705,6 +720,36 @@
       ],
       "status": "active",
       "title": "ECB Distributional Wealth Accounts: household net wealth, assets and liabilities by wealth group, euro area and countries, 2009-Q1 to 2026-Q2"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eia-860-generators-2025-2026-12-08",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eia-860-generators-2025-2026-12-08",
+      "replacement_chain": [
+        "eia-860-generators-2025-2026-12-08"
+      ],
+      "status": "active",
+      "title": "EIA-860 Annual Electric Generator Report: operable, proposed and retired generators, annual files 2011-2025 (snapshot 2026-12-08)"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eia-923-generation-2025-2026-12-08",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eia-923-generation-2025-2026-12-08",
+      "replacement_chain": [
+        "eia-923-generation-2025-2026-12-08"
+      ],
+      "status": "active",
+      "title": "EIA-923 (EIA-906/920 before 2008) Power Plant Operations Report: net generation by plant and energy source, annual files 2001-2025 (snapshot 2026-12-08)"
     },
     {
       "active_consumer_count": 0,
@@ -1836,8 +1881,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 73,
-    "active_count": 83,
-    "canonical_dataset_count": 83,
+    "active_count": 86,
+    "canonical_dataset_count": 86,
     "current_consumer_relationship_count": 73,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

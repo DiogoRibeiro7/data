@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **83**
-- Canonical byte-archive eligible: **83**
+- Canonical datasets: **86**
+- Canonical byte-archive eligible: **86**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **151**
+- External sources (metadata-only): **155**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -18,6 +18,7 @@ the recorded upstream licence/terms.
 | Dataset | Eligibility | Redistribution | Licence |
 | --- | --- | --- | --- |
 | `bls-cpi-rent-us-metros` | eligible | allowed | U.S. Government work, public domain (17 U.S.C. 105) |
+| `bnetza-kraftwerksliste-2026-12-08` | eligible | allowed | Datenlizenz Deutschland – Namensnennung – Version 2.0 (the Bundesnetzagentur licenses its .xls, .xlsx and .csv data under it unless otherwise indicated) |
 | `boem-gulf-of-mexico-lease-sale-bids-2026-12-02` | eligible | allowed | U.S. federal government work (generally public domain) |
 | `census-acs-housing-costs-msa` | eligible | allowed | U.S. Government work, public domain (17 U.S.C. 105) |
 | `desnz-final-uk-ghg-emissions-1990-2024-by-source` | eligible | allowed | Open Government Licence v3.0 |
@@ -25,6 +26,8 @@ the recorded upstream licence/terms.
 | `ec-ameco-autumn-2026-2026-11-27` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU) |
 | `ec-cohesion-absorption-2026-12-01` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU) |
 | `ecb-distributional-wealth-accounts-2026-12-01` | eligible | allowed | ECB statistics reuse policy (attribution required) |
+| `eia-860-generators-2025-2026-12-08` | eligible | allowed | U.S. federal government work (public domain) |
+| `eia-923-generation-2025-2026-12-08` | eligible | allowed | U.S. federal government work (public domain) |
 | `eia-state-electricity-data-2026-12-08` | eligible | allowed | U.S. federal government work (public domain) |
 | `ember-european-wholesale-prices-2026-12-08` | eligible | allowed | CC BY 4.0 |
 | `ember-monthly-electricity-data-2026-12-08` | eligible | allowed | CC BY 4.0 |
