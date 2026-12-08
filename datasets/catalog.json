@@ -351,6 +351,28 @@
       "path": "datasets/energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07"
     },
     {
+      "id": "ens-stamdataregister-vindkraftanlaeg-2026-12-08",
+      "title": "Energistyrelsen (Danish Energy Agency), Stamdataregister for vindkraftanlæg: master data register of wind turbines, current and decommissioned turbines with production (snapshot 2026-12-08)",
+      "description": "Exact upstream files behind the external reference ens-stamdataregister-vindkraftanlaeg, downloaded on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 3 files.",
+      "domain": [
+        "energy",
+        "electricity",
+        "wind",
+        "denmark"
+      ],
+      "snapshot": "3 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/12e82b56cc0b195da6d3d5049d02353fb8bf0121/data_sources/wind-farm-ageing.json",
+      "source": {
+        "publisher": "Energistyrelsen (Danish Energy Agency)",
+        "url": "https://ens.dk/en/analyses-and-statistics/overview-energy-sector"
+      },
+      "license": {
+        "name": "Terms of ens.dk: material other than images may be copied free of charge, with Energistyrelsen named as the source and without altering its content",
+        "url": "https://ens.dk/om-os/om-ensdk",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/ens-stamdataregister-vindkraftanlaeg-2026-12-08"
+    },
+    {
       "id": "european-football-club-control-2026-27",
       "title": "Who controls Europe's first-division football clubs, 2026/27: big five leagues and Liga Portugal",
       "description": "One row per club for the 114 first-division clubs of 2026/27 in England, Spain, Italy, Germany, France and Portugal. Controlling party, kind of controller, nationality, year control was taken, the route by which it was taken, multi-club links and the source of each row. Hand-compiled from public filings, federation transparency reports, club statements and press reports.",

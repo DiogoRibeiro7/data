@@ -3,11 +3,11 @@
 This file is generated deterministically from committed external and legacy metadata.
 Do not edit it by hand.
 
-- Total debt items: **82**
-- External records: **80**
+- Total debt items: **81**
+- External records: **79**
 - Legacy packages: **2**
 - Structured evidence: **71**
-- Unstructured debt: **11**
+- Unstructured debt: **10**
 - Actionable: **43**
 - Terminal: **28**
 - Age reference date: **2026-12-08**
@@ -20,7 +20,7 @@ Do not edit it by hand.
 - `exact-snapshot-identity`: **4**
 - `historical-export-route`: **1**
 - `redistribution-rights`: **47**
-- `unstructured`: **11**
+- `unstructured`: **10**
 
 ## Queue
 
@@ -43,7 +43,6 @@ Do not edit it by hand.
 | external | `dgs-infoclique-mortality` | terminal | DGS publicly disseminates SICO mortality information, but its current legal notice protects site contents and no dataset-specific redistribution grant covering the historical InfoClique/SICO CSV exports was recovered. | 2026-10-05 | 64 | 2 | unresolved | Reopen only if DGS publishes dataset-specific reuse terms or an authoritative open-data licence covering the historical mortality exports. |
 | external | `eaglei-recorded-electricity-outages` | — | Structured resolution evidence not yet recorded. | — | — | 0 | unresolved | Backfill structured resolution evidence. |
 | external | `ecb-distributional-wealth-accounts` | actionable | The consumer downloads DWA/* without selecting a country, statistic, frequency or series-key identity. Its normalizer expects numeric years and semantic series aliases that do not match the quarterly DWA SDMX period/series-key contract. The declared top-1% outcome is not substantiated by the DWA indicators checked here; no dated response hash exists. | 2026-11-07 | 31 | 6 | unresolved | In the consumer, select and test exact DWA series keys by geography and group, decode quarterly TIME_PERIOD correctly, preserve ECB units and observation flags, and define a documented annual aggregation if needed. Pin full query URLs, API access dates, release vintages and SHA-256 for raw responses. Check permissions before redistributing transformed values. |
-| external | `ens-stamdataregister-vindkraftanlaeg` | — | Structured resolution evidence not yet recorded. | — | — | 0 | unresolved | Backfill structured resolution evidence. |
 | external | `epoch-llm-benchmark-efficiency` | actionable | The repository has no licence file, and most scores and prices are Artificial Analysis figures whose terms are Artificial Analysis's, so the files are not mirrored. | 2026-12-08 | 0 | 2 | unresolved | Keep consumers pinned to the upstream commit with size and SHA-256 checks; mirror nothing unless Epoch AI adds a licence to the repository. |
 | external | `eurostat-multicountry-housing-tax-covariates` | actionable | No raw response files, SHA-256 checksums or extraction timestamps have been pinned for these cross-country Eurostat consumer requests. Eurostat's API publishes current datasets, not immutable historical API versions. | 2026-11-10 | 28 | 8 | allowed | Capture the exact query, geography, dataset code and DOI, response timestamp, Eurostat update metadata, data/structure dimensions, raw JSON SHA-256, observation status flags, and transformation revision for each selected series. Verify exact response dimensions and unique series keys in downstream regression tests before considering a canonical snapshot. |
 | external | `eurotoptech-happiness-taxes-europe` | actionable | The upstream page is a live recomputation with no versioned export, so the 22 November 2026 values exist only as the consumer's transcription and its digest. The site's terms on reuse of research pages were not reviewed, so redistribution of the transcribed values is unresolved. | 2026-11-22 | 16 | 3 | unresolved | Capture the page in a web archive and record the capture URL, or obtain a dated export from Euro Top Tech; review the terms of service for reuse of the published aggregates. |

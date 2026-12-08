@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **86**
-- Active: **86**
+- Canonical datasets: **87**
+- Active: **87**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -37,6 +37,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `ember-monthly-electricity-data-2026-12-08` | active | -- | ember-monthly-electricity-data-2026-12-08 | 0 | 0 |
 | `ember-yearly-electricity-data-2026-12-08` | active | -- | ember-yearly-electricity-data-2026-12-08 | 0 | 0 |
 | `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07` | active | -- | energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07 | 0 | 0 |
+| `ens-stamdataregister-vindkraftanlaeg-2026-12-08` | active | -- | ens-stamdataregister-vindkraftanlaeg-2026-12-08 | 0 | 0 |
 | `european-football-club-control-2026-27` | active | -- | european-football-club-control-2026-27 | 1 | 0 |
 | `eurostat-debt-adjustment-incidence-2026-12-01` | active | -- | eurostat-debt-adjustment-incidence-2026-12-01 | 1 | 0 |
 | `eurostat-engel-basic-needs-2026-12-06` | active | -- | eurostat-engel-basic-needs-2026-12-06 | 1 | 0 |

@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **86**
-- Canonical byte-archive eligible: **86**
+- Canonical datasets: **87**
+- Canonical byte-archive eligible: **87**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **155**
 - Legacy packages (metadata-only): **2**
@@ -33,6 +33,7 @@ the recorded upstream licence/terms.
 | `ember-monthly-electricity-data-2026-12-08` | eligible | allowed | CC BY 4.0 |
 | `ember-yearly-electricity-data-2026-12-08` | eligible | allowed | CC BY 4.0 |
 | `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07` | eligible | allowed | CC BY 4.0 (Energy-Charts API default; per-response licence field governs) |
+| `ens-stamdataregister-vindkraftanlaeg-2026-12-08` | eligible | allowed | Terms of ens.dk: material other than images may be copied free of charge, with Energistyrelsen named as the source and without altering its content |
 | `european-football-club-control-2026-27` | eligible | allowed | CC BY 4.0 |
 | `eurostat-debt-adjustment-incidence-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-engel-basic-needs-2026-12-06` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |

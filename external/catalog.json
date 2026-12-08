@@ -682,10 +682,10 @@
       "publisher": "Energistyrelsen (Danish Energy Agency)",
       "source_url": "https://ens.dk/en/analyses-and-statistics/overview-energy-sector",
       "license": {
-        "name": "Danish public sector data, for which the Danish Energy Agency states no reuse licence",
-        "url": "https://ens.dk/en/analyses-and-statistics/overview-energy-sector"
+        "name": "Terms of ens.dk: material other than images may be copied free of charge, with Energistyrelsen named as the source and without altering its content",
+        "url": "https://ens.dk/om-os/om-ensdk"
       },
-      "redistribution": "unresolved",
+      "redistribution": "permitted-with-attribution",
       "storage": "authoritative-upstream",
       "consumers": [
         "medium-blog/wind-farm-ageing"

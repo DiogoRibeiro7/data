@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 86,
-    "dataset_count": 86,
-    "file_count": 797,
-    "verified_checksum_files": 797
+    "complete_license_datasets": 87,
+    "dataset_count": 87,
+    "file_count": 800,
+    "verified_checksum_files": 800
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -16,6 +16,7 @@
       "ember-monthly-electricity-data-2026-12-08",
       "ember-yearly-electricity-data-2026-12-08",
       "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07",
+      "ens-stamdataregister-vindkraftanlaeg-2026-12-08",
       "eurostat-power-sector-co2-crf1a1a-2026-12-08",
       "geonames-cities15000-2026-12-07",
       "ine-portugal-new-lease-rents",
@@ -99,7 +100,7 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 86,
+    "current_dataset_count": 87,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "bnetza-kraftwerksliste-2026-12-08",
@@ -117,6 +118,7 @@
       "ember-monthly-electricity-data-2026-12-08",
       "ember-yearly-electricity-data-2026-12-08",
       "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07",
+      "ens-stamdataregister-vindkraftanlaeg-2026-12-08",
       "european-football-club-control-2026-27",
       "eurostat-debt-adjustment-incidence-2026-12-01",
       "eurostat-engel-basic-needs-2026-12-06",
@@ -197,6 +199,7 @@
       "ember-monthly-electricity-data-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/7e7962d3caed09b787d1dd7388665b6c0058c607/acquisitions/contracts/ember-monthly-electricity-data-2026-12-08.json. medium-blog/iberian-exception-prices switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "ember-yearly-electricity-data-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/ember-yearly-electricity-data-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07": "Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/model-swap-tails, medium-blog/post-cutoff-forecasting, medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
+      "ens-stamdataregister-vindkraftanlaeg-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/12e82b56cc0b195da6d3d5049d02353fb8bf0121/data_sources/wind-farm-ageing.json. medium-blog/wind-farm-ageing switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "eurostat-power-sector-co2-crf1a1a-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eurostat-power-sector-co2-crf1a1a-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "geonames-cities15000-2026-12-07": "Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/346d606647741ec3fb46b3c2bd0eb029161a5412/data_sources/geonames-cities15000.json. medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "ine-portugal-new-lease-rents": "Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.",
@@ -231,9 +234,9 @@
       "medium-blog"
     ],
     "active_relationship_count": 73,
-    "canonical_dataset_adoption_coverage": 0.8023255813953488,
+    "canonical_dataset_adoption_coverage": 0.7931034482758621,
     "canonical_datasets_with_consumers": 69,
-    "canonical_datasets_without_consumers": 17,
+    "canonical_datasets_without_consumers": 18,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -315,6 +318,7 @@
       "ember-monthly-electricity-data-2026-12-08",
       "ember-yearly-electricity-data-2026-12-08",
       "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07",
+      "ens-stamdataregister-vindkraftanlaeg-2026-12-08",
       "eurostat-power-sector-co2-crf1a1a-2026-12-08",
       "geonames-cities15000-2026-12-07",
       "ine-portugal-new-lease-rents",
@@ -335,6 +339,7 @@
       "ember-monthly-electricity-data-2026-12-08",
       "ember-yearly-electricity-data-2026-12-08",
       "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07",
+      "ens-stamdataregister-vindkraftanlaeg-2026-12-08",
       "eurostat-power-sector-co2-crf1a1a-2026-12-08",
       "geonames-cities15000-2026-12-07",
       "ine-portugal-new-lease-rents",
@@ -358,8 +363,8 @@
   "external": {
     "pinned_immutable_identity_sources": 34,
     "redistribution": {
-      "resolved": 89,
-      "unresolved": 66
+      "resolved": 90,
+      "unresolved": 65
     },
     "source_count": 155,
     "source_usage": {
@@ -464,7 +469,7 @@
     },
     "oldest_age_days": 64,
     "oldest_review_date": "2026-10-05",
-    "total_count": 82
+    "total_count": 81
   },
   "schema_version": 1,
   "snapshots": {
