@@ -23,9 +23,15 @@ usage:
     bytes of 8 December 2026 are stored as a dataset snapshot. Attribution to Ember is required.
 consumers:
 - medium-blog/carbon-pricing-power-emissions
-retrieved: '2026-12-08'
-files:
-- path: ember/release_generation_yearly_global.csv
-  url: https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv
-  bytes: 16149413
-  sha256: 130295933e12e7918c64a998b71aef07e7c139d470b1c0f520a937a1767b3f81
+medium_blog:
+  contracts:
+  - folder: carbon-pricing-power-emissions
+    contract: data_sources/carbon-pricing-power-emissions.json
+    branch: carbon-pricing-power-emissions
+    uses: generation mix, demand and net imports of the UK and EU countries, 1990-2024, as predictors of the synthetic control and as a check on imports
+  retrieved: '2026-12-08'
+  files:
+  - path: ember/release_generation_yearly_global.csv
+    url: https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv
+    bytes: 16149413
+    sha256: 130295933e12e7918c64a998b71aef07e7c139d470b1c0f520a937a1767b3f81

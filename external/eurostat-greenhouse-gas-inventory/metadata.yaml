@@ -20,9 +20,15 @@ usage:
     vintage, so the response is stored as a dataset snapshot.
 consumers:
 - medium-blog/carbon-pricing-power-emissions
-retrieved: '2026-12-08'
-files:
-- path: eurostat/env_air_gge_crf1a1a_co2.json
-  url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/env_air_gge?format=JSON&lang=en&src_crf=CRF1A1A&airpol=CO2&unit=MIO_T
-  bytes: 20766
-  sha256: eeaeb7cb723f2bc0cc7a15b8d2146c60df500619b4e1f6d7cff14ecb023bd960
+medium_blog:
+  contracts:
+  - folder: carbon-pricing-power-emissions
+    contract: data_sources/carbon-pricing-power-emissions.json
+    branch: carbon-pricing-power-emissions
+    uses: CO2 from public electricity and heat production in EU and EEA countries, 1990-2024, as the donor pool of the synthetic UK
+  retrieved: '2026-12-08'
+  files:
+  - path: eurostat/env_air_gge_crf1a1a_co2.json
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/env_air_gge?format=JSON&lang=en&src_crf=CRF1A1A&airpol=CO2&unit=MIO_T
+    bytes: 20766
+    sha256: eeaeb7cb723f2bc0cc7a15b8d2146c60df500619b4e1f6d7cff14ecb023bd960
