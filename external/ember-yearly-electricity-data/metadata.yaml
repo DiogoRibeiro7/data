@@ -1,0 +1,31 @@
+schema_version: 1
+status: external-reference
+id: ember-yearly-electricity-data
+title: Ember yearly electricity data, global release (generation, capacity, demand, net imports and power-sector emissions
+  by country and source, 1985-2025)
+publisher: Ember
+source_url: https://ember-energy.org/data/yearly-electricity-data/
+license:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+redistribution: allowed-with-attribution
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: allowed-with-attribution
+  attribution_required: true
+  note: One long-format CSV of 16,149,413 bytes and 104,169 rows with columns Area, ISO 3 code, Year, Area type, Electricity
+    source, Is aggregated source, generation (TWh) with year-on-year changes and share, Capacity (GW), Emissions (MtCO2e)
+    with changes, share and intensity (gCO2e/kWh), and region and membership flags. Electricity sources include Coal,
+    Gas, Fossil, Nuclear, Wind, Solar, Hydro, Bioenergy, Demand, Net imports and Total generation. European countries
+    start in 1990 (the EU aggregate, Iceland and Switzerland in 2000). Ember's emissions are generation multiplied by
+    lifecycle emission factors, not inventory emissions. Ember refreshes the file in place about twice a month, so the
+    bytes of 8 December 2026 are stored as a dataset snapshot. Attribution to Ember is required.
+consumers:
+- medium-blog/carbon-pricing-power-emissions
+retrieved: '2026-12-08'
+files:
+- path: ember/release_generation_yearly_global.csv
+  url: https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv
+  bytes: 16149413
+  sha256: 130295933e12e7918c64a998b71aef07e7c139d470b1c0f520a937a1767b3f81

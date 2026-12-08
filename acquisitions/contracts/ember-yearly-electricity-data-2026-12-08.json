@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "dataset": "ember-yearly-electricity-data-2026-12-08",
+  "layer": "external",
+  "source_release": "Ember yearly electricity data, global CSV as served on 8 December 2026",
+  "source_url": "https://ember-energy.org/data/yearly-electricity-data/",
+  "files": [
+    {
+      "path": "raw/release_generation_yearly_global.csv",
+      "url": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv",
+      "bytes": 16149413,
+      "sha256": "130295933e12e7918c64a998b71aef07e7c139d470b1c0f520a937a1767b3f81"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "dataset": "desnz-final-uk-ghg-emissions-1990-2024-by-source",
+  "layer": "external",
+  "source_release": "Final UK greenhouse gas emissions statistics 1990-2024, dataset of emissions by source, edition of 5 February 2026 updated 31 March 2026",
+  "source_url": "https://www.gov.uk/government/statistics/final-uk-greenhouse-gas-emissions-statistics-1990-to-2024",
+  "files": [
+    {
+      "path": "raw/final-greenhouse-gas-emissions-2024-by-source-datasets.xlsx",
+      "url": "https://assets.publishing.service.gov.uk/media/69ca3ef3471d520038d0f819/final-greenhouse-gas-emissions-2024-by-source-datasets.xlsx",
+      "bytes": 17029768,
+      "sha256": "c51c9095fd31d31657e4ce531b5a10cdc89dd78ff6eeaa92bc742d06e63a57b9"
+    }
+  ]
+}

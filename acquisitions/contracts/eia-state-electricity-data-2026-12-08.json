@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "dataset": "eia-state-electricity-data-2026-12-08",
+  "layer": "external",
+  "source_release": "EIA state historical tables as published on 8 December 2026 (emissions 1990-2024, generation 1990-2025, retail sales 1990-2025)",
+  "source_url": "https://www.eia.gov/electricity/data/state/",
+  "files": [
+    {
+      "path": "raw/emission_annual.xlsx",
+      "url": "https://www.eia.gov/electricity/data/state/emission_annual.xlsx",
+      "bytes": 2108776,
+      "sha256": "cc481709f244412561b9bd65b7363ef204c92a91cf091f51f5c08397f9b9cdc1"
+    },
+    {
+      "path": "raw/annual_generation_state.xlsx",
+      "url": "https://www.eia.gov/electricity/data/state/annual_generation_state.xlsx",
+      "bytes": 2681286,
+      "sha256": "678535c21b30c98bb1dc27632ec12db1beb3687f3bb524e4c8850f7d89fe71a1"
+    },
+    {
+      "path": "raw/hs861_1990_2009.xlsx",
+      "url": "https://www.eia.gov/electricity/data/state/xls/861/HS861%201990-2009.xlsx",
+      "bytes": 437938,
+      "sha256": "2452643578e3cead0c227d46d4cd19c78b3d4b3143c12e39e8372c9336638fb6"
+    },
+    {
+      "path": "raw/hs861_2010_2025.xlsx",
+      "url": "https://www.eia.gov/electricity/data/state/xls/861/HS861%202010-.xlsx",
+      "bytes": 487659,
+      "sha256": "e4c74d03f4a6b8c68045e3d2d3392b81bb5230f5d9989edd3c7046611092af16"
+    }
+  ]
+}

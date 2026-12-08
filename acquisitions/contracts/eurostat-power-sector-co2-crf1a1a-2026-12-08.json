@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "dataset": "eurostat-power-sector-co2-crf1a1a-2026-12-08",
+  "layer": "external",
+  "source_release": "Eurostat env_air_gge, CO2 from CRF 1.A.1.a, dataset updated 2026-06-02",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/env_air_gge/default/table",
+  "files": [
+    {
+      "path": "raw/env_air_gge_crf1a1a_co2.json",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/env_air_gge?format=JSON&lang=en&src_crf=CRF1A1A&airpol=CO2&unit=MIO_T",
+      "bytes": 20766,
+      "sha256": "eeaeb7cb723f2bc0cc7a15b8d2146c60df500619b4e1f6d7cff14ecb023bd960"
+    }
+  ]
+}
