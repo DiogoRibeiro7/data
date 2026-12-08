@@ -1,0 +1,14 @@
+{
+  "dataset_id": "bnetza-kraftwerksliste-2026-12-08",
+  "external_record": "bnetza-kraftwerksliste",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/d170b186c1c83e9c8d1292fa46e5d2c48a7a5c40/data_sources/fossil-plant-closures.json",
+  "paths": [
+    "bnetza_"
+  ],
+  "domain": [
+    "energy",
+    "electricity",
+    "germany"
+  ],
+  "allow_revised": false
+}

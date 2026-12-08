@@ -1,0 +1,14 @@
+{
+  "dataset_id": "eia-860-generators-2025-2026-12-08",
+  "external_record": "eia-860-generators",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/d170b186c1c83e9c8d1292fa46e5d2c48a7a5c40/data_sources/fossil-plant-closures.json",
+  "paths": [
+    "eia8602025.zip"
+  ],
+  "domain": [
+    "energy",
+    "electricity",
+    "united-states"
+  ],
+  "allow_revised": false
+}
