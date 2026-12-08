@@ -8,6 +8,8 @@ source_commit: "d5371f5d83a446ad5673cbcca3b814b926491f8a"
 source_path: "data/Telco-Customer-Churn.csv"
 redistribution: unresolved
 storage: authoritative-upstream-pinned-snapshot
+consumers:
+  - medium-blog/churn-expected-maximum-profit
 resolution:
   review_status: terminal
   last_reviewed: 2026-10-05
@@ -20,3 +22,14 @@ resolution:
   reviewer_note: "The dataset is deliberately kept as an external pinned reference and is not mirrored canonically."
   next_action: "Reopen only if IBM publishes dataset-specific terms or an authoritative licence statement covering Telco-Customer-Churn.csv."
   terminal: true
+medium_blog:
+  folder: churn-expected-maximum-profit
+  retrieved: "2026-12-08"
+  note: >-
+    The 7,043-row sample read from IBM's repository at the pinned commit and checked against the
+    size and SHA-256 below. No bytes are mirrored here, because no dataset-specific licence was found.
+  files:
+    - path: "data/Telco-Customer-Churn.csv"
+      url: "https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/d5371f5d83a446ad5673cbcca3b814b926491f8a/data/Telco-Customer-Churn.csv"
+      bytes: 970457
+      sha256: "16320c9c1ec72448db59aa0a26a0b95401046bef5d02fd3aeb906448e3055e91"
