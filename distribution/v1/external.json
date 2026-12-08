@@ -329,6 +329,22 @@
       }
     },
     {
+      "id": "desnz-final-uk-greenhouse-gas-emissions",
+      "title": "Final UK greenhouse gas emissions statistics, 1990 to 2024: dataset of emissions by source (DESNZ, published 5 February 2026, updated 31 March 2026)",
+      "publisher": "Department for Energy Security and Net Zero (DESNZ)",
+      "source_url": "https://www.gov.uk/government/statistics/final-uk-greenhouse-gas-emissions-statistics-1990-to-2024",
+      "license": {
+        "name": "Open Government Licence v3.0",
+        "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      },
+      "redistribution": "allowed-with-attribution",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/carbon-pricing-power-emissions"
+      ],
+      "path": "external/desnz-final-uk-greenhouse-gas-emissions"
+    },
+    {
       "id": "desnz-renewable-energy-planning-database",
       "title": "Renewable Energy Planning Database (REPD), quarterly extract, October 2026 (third quarter)",
       "publisher": "Department for Energy Security and Net Zero (DESNZ), data managed by Barbour ABI",
@@ -512,6 +528,38 @@
       "path": "external/eia-930-hourly-electric-grid-monitor"
     },
     {
+      "id": "eia-state-electricity-data",
+      "title": "EIA state electricity historical tables: power-sector CO2, SO2 and NOx by state 1990-2024, net generation by state and energy source 1990-2025, and retail sales by state 1990-2025",
+      "publisher": "U.S. Energy Information Administration",
+      "source_url": "https://www.eia.gov/electricity/data/state/",
+      "license": {
+        "name": "U.S. federal government work (public domain)",
+        "url": "https://www.eia.gov/about/copyrights_reuse.php"
+      },
+      "redistribution": "public-domain-federal-work",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/carbon-pricing-power-emissions"
+      ],
+      "path": "external/eia-state-electricity-data"
+    },
+    {
+      "id": "ember-yearly-electricity-data",
+      "title": "Ember yearly electricity data, global release (generation, capacity, demand, net imports and power-sector emissions by country and source, 1985-2025)",
+      "publisher": "Ember",
+      "source_url": "https://ember-energy.org/data/yearly-electricity-data/",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "redistribution": "allowed-with-attribution",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/carbon-pricing-power-emissions"
+      ],
+      "path": "external/ember-yearly-electricity-data"
+    },
+    {
       "id": "energy-charts-electricity-load",
       "title": "Energy-Charts electricity load, generation, day-ahead prices and operators' day-ahead forecasts by European country",
       "publisher": "Fraunhofer Institute for Solar Energy Systems ISE (Energy-Charts)",
@@ -566,6 +614,22 @@
         "medium-blog/wind-solar-elcc"
       ],
       "path": "external/ercot-public-reports"
+    },
+    {
+      "id": "eurostat-greenhouse-gas-inventory",
+      "title": "Eurostat greenhouse gas emissions by source sector (env_air_gge): CO2 from public electricity and heat production (CRF 1.A.1.a), 1990-2024",
+      "publisher": "Eurostat (European Commission), from the national inventories submitted to the UNFCCC and the EEA",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/env_air_gge/default/table",
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/carbon-pricing-power-emissions"
+      ],
+      "path": "external/eurostat-greenhouse-gas-inventory"
     },
     {
       "id": "eurostat-inward-fats-ict",

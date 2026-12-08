@@ -62,3 +62,7 @@ datasets/low-carbon-london-dtou-price-schedule-2013-2026-12-07/raw/** -text
 datasets/mastr-solar-units-extract-2026-10-01/raw/** -text
 datasets/frontier-model-price-anchors-2026-12-08/raw/** -text
 datasets/maddison-project-database-2023/raw/** -text
+datasets/desnz-final-uk-ghg-emissions-1990-2024-by-source/raw/** -text
+datasets/eia-state-electricity-data-2026-12-08/raw/** -text
+datasets/ember-yearly-electricity-data-2026-12-08/raw/** -text
+datasets/eurostat-power-sector-co2-crf1a1a-2026-12-08/raw/** -text

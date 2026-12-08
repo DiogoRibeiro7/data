@@ -5,21 +5,21 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **76**
-- Canonical files: **783**
-- Files with verified SHA-256: **783**
-- Canonical datasets with complete licence metadata: **76**
+- Canonical datasets: **80**
+- Canonical files: **790**
+- Files with verified SHA-256: **790**
+- Canonical datasets with complete licence metadata: **80**
 
 ## External sources
 
-- External source records: **140**
-- Redistribution resolved / unresolved: **77 / 63**
+- External source records: **144**
+- Redistribution resolved / unresolved: **81 / 63**
 - Sources pinned to an immutable Git commit: **30**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **62**
-- Source usage references: **150**
+- Referenced consumer repositories: **63**
+- Source usage references: **154**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -30,6 +30,7 @@ External source usage annotations:
 - `medium-blog/agent-equivalence-tests`
 - `medium-blog/airline-operations-optimization`
 - `medium-blog/battery-predict-then-optimise`
+- `medium-blog/carbon-pricing-power-emissions`
 - `medium-blog/changepoint-penalty-tcpd`
 - `medium-blog/churn-expected-maximum-profit`
 - `medium-blog/curvature-prior`
@@ -92,8 +93,8 @@ External source usage annotations:
 - Pinned contracts: **72 / 72**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **68**
-- Canonical datasets with zero active consumers: **8**
-- Canonical dataset adoption coverage: **89%**
+- Canonical datasets with zero active consumers: **12**
+- Canonical dataset adoption coverage: **85%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -108,10 +109,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **76**
-- Added since baseline: **74**
+- Current canonical datasets: **80**
+- Added since baseline: **78**
 - Added with active consumers: **66**
-- Added with exemptions: **11**
+- Added with exemptions: **15**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -119,10 +120,13 @@ Datasets added since baseline:
 - `bls-cpi-rent-us-metros`
 - `boem-gulf-of-mexico-lease-sale-bids-2026-12-02`
 - `census-acs-housing-costs-msa`
+- `desnz-final-uk-ghg-emissions-1990-2024-by-source`
 - `detroit-berlin-techno-heritage-2026-12-02`
 - `ec-ameco-autumn-2026-2026-11-27`
 - `ec-cohesion-absorption-2026-12-01`
 - `ecb-distributional-wealth-accounts-2026-12-01`
+- `eia-state-electricity-data-2026-12-08`
+- `ember-yearly-electricity-data-2026-12-08`
 - `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07`
 - `european-football-club-control-2026-27`
 - `eurostat-debt-adjustment-incidence-2026-12-01`
@@ -140,6 +144,7 @@ Datasets added since baseline:
 - `eurostat-portugal-births-age-groups-2026-12-02`
 - `eurostat-portugal-government-finance-2026-12-01`
 - `eurostat-portugal-population-revision-2026-12-05`
+- `eurostat-power-sector-co2-crf1a1a-2026-12-08`
 - `eurostat-regional-employment-pt-2026-12-01`
 - `eurostat-rrf-government-flows-2026-12-01`
 - `eurostat-services-energy-time`
@@ -193,7 +198,11 @@ Datasets added since baseline:
 
 Adoption exemptions:
 
+- `desnz-final-uk-ghg-emissions-1990-2024-by-source`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/desnz-final-uk-ghg-emissions-1990-2024-by-source.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `eia-state-electricity-data-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eia-state-electricity-data-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `ember-yearly-electricity-data-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/ember-yearly-electricity-data-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/model-swap-tails, medium-blog/post-cutoff-forecasting, medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `eurostat-power-sector-co2-crf1a1a-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eurostat-power-sector-co2-crf1a1a-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `geonames-cities15000-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/346d606647741ec3fb46b3c2bd0eb029161a5412/data_sources/geonames-cities15000.json. medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `ine-portugal-new-lease-rents`: Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.
 - `low-carbon-london-dtou-price-schedule-2013-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/ef0cf54706fda0798ba75d3e076b1127156a05dd/data_sources/dynamic-pricing-london.json. medium-blog/dynamic-pricing-london switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.

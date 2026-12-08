@@ -1,0 +1,29 @@
+schema_version: 1
+id: desnz-final-uk-ghg-emissions-1990-2024-by-source
+title: 'Final UK greenhouse gas emissions statistics, 1990 to 2024: dataset of emissions by source (DESNZ,
+  published 5 February 2026, updated 31 March 2026) (snapshot 2026-12-08)'
+description: Exact upstream files behind the external reference desnz-final-uk-greenhouse-gas-emissions,
+  downloaded on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read
+  immutable bytes instead of the live host. 1 files.
+domain:
+- energy
+- emissions
+- climate
+- united-kingdom
+source:
+  publisher: Department for Energy Security and Net Zero (DESNZ)
+  url: https://www.gov.uk/government/statistics/final-uk-greenhouse-gas-emissions-statistics-1990-to-2024
+  retrieved_at: '2026-12-08'
+  snapshot: 1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/desnz-final-uk-ghg-emissions-1990-2024-by-source.json
+license:
+  name: Open Government Licence v3.0
+  url: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+  redistribution: allowed
+files:
+- path: raw/final-greenhouse-gas-emissions-2024-by-source-datasets.xlsx
+  role: raw
+  format: xlsx
+  compression: null
+  sha256: c51c9095fd31d31657e4ce531b5a10cdc89dd78ff6eeaa92bc742d06e63a57b9
+  notes: 'Exact upstream file, 17,029,768 bytes. URL: https://assets.publishing.service.gov.uk/media/69ca3ef3471d520038d0f819/final-greenhouse-gas-emissions-2024-by-source-datasets.xlsx'
+lineage: []

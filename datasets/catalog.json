@@ -69,6 +69,28 @@
       "path": "datasets/census-acs-housing-costs-msa"
     },
     {
+      "id": "desnz-final-uk-ghg-emissions-1990-2024-by-source",
+      "title": "Final UK greenhouse gas emissions statistics, 1990 to 2024: dataset of emissions by source (DESNZ, published 5 February 2026, updated 31 March 2026) (snapshot 2026-12-08)",
+      "description": "Exact upstream files behind the external reference desnz-final-uk-greenhouse-gas-emissions, downloaded on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
+      "domain": [
+        "energy",
+        "emissions",
+        "climate",
+        "united-kingdom"
+      ],
+      "snapshot": "1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/desnz-final-uk-ghg-emissions-1990-2024-by-source.json",
+      "source": {
+        "publisher": "Department for Energy Security and Net Zero (DESNZ)",
+        "url": "https://www.gov.uk/government/statistics/final-uk-greenhouse-gas-emissions-statistics-1990-to-2024"
+      },
+      "license": {
+        "name": "Open Government Licence v3.0",
+        "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/desnz-final-uk-ghg-emissions-1990-2024-by-source"
+    },
+    {
       "id": "detroit-berlin-techno-heritage-2026-12-02",
       "title": "Techno heritage in Detroit and Berlin: tourism, club economics, the Love Parade, Movement and public recognition",
       "description": "Five small tables compiled by hand from public sources for an essay on how Berlin came to hold the heritage of techno, a music made in Detroit. Berlin guests and overnight stays 1996-2025 as published by the Senate; headline figures of the Club Culture Berlin 2019 and Clubkultur Berlin 2026 studies; Love Parade attendance as listed, 1989-2010; Movement festival attendance and economic figures for Detroit as reported by the press and the organisers; and a dated list of public acts that recognised or funded techno in each place, from tax rulings and funds to mayoral proclamations. Every row carries the URL of the source used.",
@@ -155,6 +177,50 @@
         "redistribution": "allowed"
       },
       "path": "datasets/ecb-distributional-wealth-accounts-2026-12-01"
+    },
+    {
+      "id": "eia-state-electricity-data-2026-12-08",
+      "title": "EIA state electricity historical tables: power-sector CO2, SO2 and NOx by state 1990-2024, net generation by state and energy source 1990-2025, and retail sales by state 1990-2025 (snapshot 2026-12-08)",
+      "description": "Exact upstream files behind the external reference eia-state-electricity-data, downloaded on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 4 files.",
+      "domain": [
+        "energy",
+        "electricity",
+        "emissions",
+        "united-states"
+      ],
+      "snapshot": "4 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eia-state-electricity-data-2026-12-08.json",
+      "source": {
+        "publisher": "U.S. Energy Information Administration",
+        "url": "https://www.eia.gov/electricity/data/state/"
+      },
+      "license": {
+        "name": "U.S. federal government work (public domain)",
+        "url": "https://www.eia.gov/about/copyrights_reuse.php",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eia-state-electricity-data-2026-12-08"
+    },
+    {
+      "id": "ember-yearly-electricity-data-2026-12-08",
+      "title": "Ember yearly electricity data, global release (generation, capacity, demand, net imports and power-sector emissions by country and source, 1985-2025) (snapshot 2026-12-08)",
+      "description": "Exact upstream files behind the external reference ember-yearly-electricity-data, downloaded on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
+      "domain": [
+        "energy",
+        "electricity",
+        "emissions",
+        "global"
+      ],
+      "snapshot": "1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/ember-yearly-electricity-data-2026-12-08.json",
+      "source": {
+        "publisher": "Ember",
+        "url": "https://ember-energy.org/data/yearly-electricity-data/"
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/ember-yearly-electricity-data-2026-12-08"
     },
     {
       "id": "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07",
@@ -533,6 +599,28 @@
         "redistribution": "allowed"
       },
       "path": "datasets/eurostat-portugal-population-revision-2026-12-05"
+    },
+    {
+      "id": "eurostat-power-sector-co2-crf1a1a-2026-12-08",
+      "title": "Eurostat greenhouse gas emissions by source sector (env_air_gge): CO2 from public electricity and heat production (CRF 1.A.1.a), 1990-2024 (snapshot 2026-12-08)",
+      "description": "Exact upstream files behind the external reference eurostat-greenhouse-gas-inventory, downloaded on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
+      "domain": [
+        "energy",
+        "emissions",
+        "climate",
+        "eu"
+      ],
+      "snapshot": "1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eurostat-power-sector-co2-crf1a1a-2026-12-08.json",
+      "source": {
+        "publisher": "Eurostat (European Commission), from the national inventories submitted to the UNFCCC and the EEA",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/env_air_gge/default/table"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-power-sector-co2-crf1a1a-2026-12-08"
     },
     {
       "id": "eurostat-regional-employment-pt-2026-12-01",
