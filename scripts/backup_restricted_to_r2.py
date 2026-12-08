@@ -22,6 +22,9 @@ A request file in ``private-backups/`` names the external record and the contrac
       "reason": "No licence stated, so the bytes cannot be stored in the public registry."
     }
 
+An optional ``"paths": ["<prefix>/", ...]`` keeps only the contract files whose path starts with one of
+the prefixes, for a contract that also lists sources stored elsewhere.
+
     python scripts/backup_restricted_to_r2.py                  # back up what is missing
     python scripts/backup_restricted_to_r2.py --verify-all     # also hash every stored object back
     python scripts/backup_restricted_to_r2.py --restore <external record> --to <folder>
@@ -45,10 +48,10 @@ from typing import Any
 import yaml
 
 try:  # imported as scripts.backup_restricted_to_r2 in tests, run as a script in Actions
-    from scripts.acquire_contract_snapshot import download
+    from scripts.acquire_contract_snapshot import download, select
     from scripts.mirror_to_r2 import _remote_sha256, _remote_size, client_from_env
 except ImportError:  # pragma: no cover - script execution path
-    from acquire_contract_snapshot import download
+    from acquire_contract_snapshot import download, select
     from mirror_to_r2 import _remote_sha256, _remote_size, client_from_env
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -88,7 +91,7 @@ def back_up(
     record = yaml.safe_load((root / "external" / record_id / "metadata.yaml").read_text(encoding="utf-8"))
     contract = json.loads(fetch(request["contract_url"]).decode("utf-8"))
     stored, present, differs, unreachable, failed, files = [], [], [], [], [], []
-    for item in contract["files"]:
+    for item in select(contract["files"], request.get("paths")):
         sha, key = item["sha256"], key_for(item["sha256"])
         size = _remote_size(client, bucket, key)
         if size == item["bytes"]:
