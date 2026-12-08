@@ -1160,6 +1160,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "low-carbon-london-dtou-price-schedule-2013-2026-12-07",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "low-carbon-london-dtou-price-schedule-2013-2026-12-07",
+      "replacement_chain": [
+        "low-carbon-london-dtou-price-schedule-2013-2026-12-07"
+      ],
+      "status": "active",
+      "title": "Low Carbon London smart-meter readings: half-hourly electricity use of 5,566 London households, November 2011 to February 2014, with the 2013 dynamic time-of-use price schedule (snapshot 2026-12-07)"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "neso-tec-register-2026-12-04",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -1655,8 +1670,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 71,
-    "active_count": 72,
-    "canonical_dataset_count": 72,
+    "active_count": 73,
+    "canonical_dataset_count": 73,
     "current_consumer_relationship_count": 71,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

@@ -5,21 +5,21 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **72**
-- Canonical files: **759**
-- Files with verified SHA-256: **759**
-- Canonical datasets with complete licence metadata: **72**
+- Canonical datasets: **73**
+- Canonical files: **760**
+- Files with verified SHA-256: **760**
+- Canonical datasets with complete licence metadata: **73**
 
 ## External sources
 
-- External source records: **131**
-- Redistribution resolved / unresolved: **70 / 61**
+- External source records: **132**
+- Redistribution resolved / unresolved: **71 / 61**
 - Sources pinned to an immutable Git commit: **24**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **55**
-- Source usage references: **135**
+- Referenced consumer repositories: **56**
+- Source usage references: **136**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -33,6 +33,7 @@ External source usage annotations:
 - `medium-blog/changepoint-penalty-tcpd`
 - `medium-blog/curvature-prior`
 - `medium-blog/decoding-loops`
+- `medium-blog/dynamic-pricing-london`
 - `medium-blog/estado-novo-legacy`
 - `medium-blog/europe-industrial-regions`
 - `medium-blog/glmm-laplace-vs-quadrature`
@@ -85,8 +86,8 @@ External source usage annotations:
 - Pinned contracts: **71 / 71**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **67**
-- Canonical datasets with zero active consumers: **5**
-- Canonical dataset adoption coverage: **93%**
+- Canonical datasets with zero active consumers: **6**
+- Canonical dataset adoption coverage: **92%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -101,10 +102,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **72**
-- Added since baseline: **70**
+- Current canonical datasets: **73**
+- Added since baseline: **71**
 - Added with active consumers: **65**
-- Added with exemptions: **8**
+- Added with exemptions: **9**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -148,6 +149,7 @@ Datasets added since baseline:
 - `ine-portugal-municipal-infrastructure-2026-12-01`
 - `ine-portugal-municipal-population-2023`
 - `ine-portugal-new-lease-rents`
+- `low-carbon-london-dtou-price-schedule-2013-2026-12-07`
 - `neso-tec-register-2026-12-04`
 - `new-york-dance-clubs-1977-2018-2026-12-03`
 - `nypd-murders-1939-2017-2026-12-03`
@@ -185,6 +187,7 @@ Adoption exemptions:
 - `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/model-swap-tails, medium-blog/post-cutoff-forecasting, medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `geonames-cities15000-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/346d606647741ec3fb46b3c2bd0eb029161a5412/data_sources/geonames-cities15000.json. medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `ine-portugal-new-lease-rents`: Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.
+- `low-carbon-london-dtou-price-schedule-2013-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/ef0cf54706fda0798ba75d3e076b1127156a05dd/data_sources/dynamic-pricing-london.json. medium-blog/dynamic-pricing-london switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `neso-tec-register-2026-12-04`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/47dbadc0a0c9952d4cf6093b387238ccd2e7c851/data_sources/neso-tec-register.json. medium-blog/queue-competing-risks switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `oecd-msti-innovation-convergence-2026-12-07`: Verified OECD MSTI innovation snapshot (proposal #366, run 47836558991, artifact 16065863357) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values.
 - `open-meteo-era5-city-cells-2016-2025-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/wind-solar-elcc, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.

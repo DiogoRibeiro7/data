@@ -1078,6 +1078,22 @@
       "path": "external/lnec-controlled-housing-cost-study-2024"
     },
     {
+      "id": "low-carbon-london-smart-meters",
+      "title": "Low Carbon London smart-meter readings: half-hourly electricity use of 5,566 London households, November 2011 to February 2014, with the 2013 dynamic time-of-use price schedule",
+      "publisher": "UK Power Networks (Low Carbon London), published by the London Datastore",
+      "source_url": "https://data.london.gov.uk/dataset/smartmeter-energy-use-data-in-london-households",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "redistribution": "allowed-with-attribution",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/dynamic-pricing-london"
+      ],
+      "path": "external/low-carbon-london-smart-meters"
+    },
+    {
       "id": "m5-forecasting-accuracy",
       "title": "M5 Forecasting Accuracy: Walmart daily item-store sales, prices, and calendar",
       "publisher": "M5 Competition / University of Nicosia (Walmart retail data)",

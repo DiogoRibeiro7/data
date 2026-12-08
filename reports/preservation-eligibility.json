@@ -384,6 +384,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "low-carbon-london-dtou-price-schedule-2013-2026-12-07",
+      "license_name": "CC BY 4.0",
+      "metadata_path": "datasets/low-carbon-london-dtou-price-schedule-2013-2026-12-07/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Low Carbon London smart-meter readings: half-hourly electricity use of 5,566 London households, November 2011 to February 2014, with the 2013 dynamic time-of-use price schedule (snapshot 2026-12-07)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "neso-tec-register-2026-12-04",
       "license_name": "NESO Open Data Licence",
       "metadata_path": "datasets/neso-tec-register-2026-12-04/metadata.yaml",
@@ -1067,6 +1076,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "low-carbon-london-smart-meters",
+      "metadata_path": "external/low-carbon-london-smart-meters/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "m5-forecasting-accuracy",
       "metadata_path": "external/m5-forecasting-accuracy/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1491,11 +1506,11 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 72,
-    "canonical_dataset_count": 72,
+    "canonical_byte_archive_eligible_count": 73,
+    "canonical_dataset_count": 73,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 131,
-    "external_source_count": 131,
+    "external_metadata_only_count": 132,
+    "external_source_count": 132,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }
