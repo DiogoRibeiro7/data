@@ -1,0 +1,39 @@
+schema_version: 1
+status: external-reference
+id: desnz-final-uk-greenhouse-gas-emissions
+title: 'Final UK greenhouse gas emissions statistics, 1990 to 2024: dataset of emissions by source (DESNZ, published
+  5 February 2026, updated 31 March 2026)'
+publisher: Department for Energy Security and Net Zero (DESNZ)
+source_url: https://www.gov.uk/government/statistics/final-uk-greenhouse-gas-emissions-statistics-1990-to-2024
+license:
+  name: Open Government Licence v3.0
+  url: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+redistribution: allowed-with-attribution
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: allowed-with-attribution
+  attribution_required: true
+  note: One workbook of 17,029,768 bytes with sheets Cover, Variable_list, UK_by_source (78,021 rows, UK territory plus
+    international aviation and shipping bunkers, flagged by Included in UK territorial total) and UNFCCC_by_source (145,847
+    rows, adding the Crown Dependencies and Overseas Territories). Each row gives gas, CRT category and description,
+    year, Territorial Emissions Statistics sector, subsector and category, source, fuel group, fuel, activity and emissions
+    in MtCO2e (AR5 GWPs). CRT 1A1ai (public electricity generation, source Power stations) and 1A1aiii (public heat
+    plants, source Heat supply) make up category 1.A.1.a, the same inventory category as Eurostat's CRF1A1A for EU
+    countries. DESNZ revises the whole series from 1990 at every edition, so this edition (the UK inventory submitted
+    in 2026) must not be mixed with others; the next edition is due in February 2027. Contains public sector information
+    licensed under the Open Government Licence v3.0.
+consumers:
+- medium-blog/carbon-pricing-power-emissions
+medium_blog:
+  contracts:
+  - folder: carbon-pricing-power-emissions
+    contract: data_sources/carbon-pricing-power-emissions.json
+    branch: carbon-pricing-power-emissions
+    uses: UK CO2 from inventory category 1.A.1.a, 1990-2024, as the treated unit of a synthetic control for the Carbon Price Support
+  retrieved: '2026-12-08'
+  files:
+  - path: desnz/final-greenhouse-gas-emissions-2024-by-source-datasets.xlsx
+    url: https://assets.publishing.service.gov.uk/media/69ca3ef3471d520038d0f819/final-greenhouse-gas-emissions-2024-by-source-datasets.xlsx
+    bytes: 17029768
+    sha256: c51c9095fd31d31657e4ce531b5a10cdc89dd78ff6eeaa92bc742d06e63a57b9

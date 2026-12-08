@@ -1,0 +1,29 @@
+schema_version: 1
+id: ember-yearly-electricity-data-2026-12-08
+title: Ember yearly electricity data, global release (generation, capacity, demand, net imports and power-sector
+  emissions by country and source, 1985-2025) (snapshot 2026-12-08)
+description: Exact upstream files behind the external reference ember-yearly-electricity-data, downloaded
+  on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable
+  bytes instead of the live host. 1 files.
+domain:
+- energy
+- electricity
+- emissions
+- global
+source:
+  publisher: Ember
+  url: https://ember-energy.org/data/yearly-electricity-data/
+  retrieved_at: '2026-12-08'
+  snapshot: 1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/ember-yearly-electricity-data-2026-12-08.json
+license:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistribution: allowed
+files:
+- path: raw/release_generation_yearly_global.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 130295933e12e7918c64a998b71aef07e7c139d470b1c0f520a937a1767b3f81
+  notes: 'Exact upstream file, 16,149,413 bytes. URL: https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv'
+lineage: []

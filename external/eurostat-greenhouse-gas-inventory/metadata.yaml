@@ -1,0 +1,34 @@
+schema_version: 1
+status: external-reference
+id: eurostat-greenhouse-gas-inventory
+title: 'Eurostat greenhouse gas emissions by source sector (env_air_gge): CO2 from public electricity and heat production
+  (CRF 1.A.1.a), 1990-2024'
+publisher: Eurostat (European Commission), from the national inventories submitted to the UNFCCC and the EEA
+source_url: https://ec.europa.eu/eurostat/databrowser/view/env_air_gge/default/table
+license:
+  name: Eurostat free re-use policy (Commission Decision 2011/833/EU)
+  url: https://ec.europa.eu/eurostat/help/copyright-notice
+redistribution: allowed
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: allowed
+  attribution_required: true
+  note: One JSON-stat 2.0 response of 20,766 bytes for src_crf=CRF1A1A, airpol=CO2, unit=MIO_T, every geography and year
+    (dataset updated 2026-06-02T23:00:00+0200, 1990-2024). Geographies are EU27_2020, the 27 member states, Iceland,
+    Norway, Switzerland and Türkiye; the United Kingdom is not in the current release. The API serves only the current
+    vintage, so the response is stored as a dataset snapshot.
+consumers:
+- medium-blog/carbon-pricing-power-emissions
+medium_blog:
+  contracts:
+  - folder: carbon-pricing-power-emissions
+    contract: data_sources/carbon-pricing-power-emissions.json
+    branch: carbon-pricing-power-emissions
+    uses: CO2 from public electricity and heat production in EU and EEA countries, 1990-2024, as the donor pool of the synthetic UK
+  retrieved: '2026-12-08'
+  files:
+  - path: eurostat/env_air_gge_crf1a1a_co2.json
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/env_air_gge?format=JSON&lang=en&src_crf=CRF1A1A&airpol=CO2&unit=MIO_T
+    bytes: 20766
+    sha256: eeaeb7cb723f2bc0cc7a15b8d2146c60df500619b4e1f6d7cff14ecb023bd960

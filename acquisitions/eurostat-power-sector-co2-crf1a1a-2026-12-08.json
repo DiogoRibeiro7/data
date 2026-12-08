@@ -1,0 +1,12 @@
+{
+  "dataset_id": "eurostat-power-sector-co2-crf1a1a-2026-12-08",
+  "external_record": "eurostat-greenhouse-gas-inventory",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eurostat-power-sector-co2-crf1a1a-2026-12-08.json",
+  "domain": [
+    "energy",
+    "emissions",
+    "climate",
+    "eu"
+  ],
+  "allow_revised": false
+}

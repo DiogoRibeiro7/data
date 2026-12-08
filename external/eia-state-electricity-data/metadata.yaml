@@ -1,0 +1,51 @@
+schema_version: 1
+status: external-reference
+id: eia-state-electricity-data
+title: 'EIA state electricity historical tables: power-sector CO2, SO2 and NOx by state 1990-2024, net generation by
+  state and energy source 1990-2025, and retail sales by state 1990-2025'
+publisher: U.S. Energy Information Administration
+source_url: https://www.eia.gov/electricity/data/state/
+license:
+  name: U.S. federal government work (public domain)
+  url: https://www.eia.gov/about/copyrights_reuse.php
+redistribution: public-domain-federal-work
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: public-domain-federal-work
+  attribution_required: false
+  note: Four workbooks from EIA's state historical tables. emission_annual.xlsx (sheet State Emissions) gives EIA's estimated
+    CO2, SO2 and NOx in metric tons by year, state, producer type and energy source, 1990-2024; Total Electric Power
+    Industry with All Sources is the state's power-sector total, and the geographies are the 50 states, DC, Puerto
+    Rico and US-TOTAL. annual_generation_state.xlsx (sheet Net_Generation_1990-2025 Final, header on the second row)
+    gives net generation in MWh by the same dimensions, 1990-2025. The two HS861 workbooks give retail sales, revenue,
+    customers and price by state and sector (three header rows; sheet Total Electric Industry for all providers), 1990-2009
+    and 2010-2025. EIA replaces these files in place when it publishes a new year (generation and sales for 2025 came
+    on 11 September and 7 October 2026; emissions still end in 2024), so the bytes are stored as a dataset snapshot.
+    The earlier annual_generation_state.xls (1990-2024) is not used.
+consumers:
+- medium-blog/carbon-pricing-power-emissions
+medium_blog:
+  contracts:
+  - folder: carbon-pricing-power-emissions
+    contract: data_sources/carbon-pricing-power-emissions.json
+    branch: carbon-pricing-power-emissions
+    uses: power-sector CO2 by state for the RGGI states and the donor states, net generation by energy source and retail sales, 1990-2024
+  retrieved: '2026-12-08'
+  files:
+  - path: eia/emission_annual.xlsx
+    url: https://www.eia.gov/electricity/data/state/emission_annual.xlsx
+    bytes: 2108776
+    sha256: cc481709f244412561b9bd65b7363ef204c92a91cf091f51f5c08397f9b9cdc1
+  - path: eia/annual_generation_state.xlsx
+    url: https://www.eia.gov/electricity/data/state/annual_generation_state.xlsx
+    bytes: 2681286
+    sha256: 678535c21b30c98bb1dc27632ec12db1beb3687f3bb524e4c8850f7d89fe71a1
+  - path: eia/hs861_1990_2009.xlsx
+    url: https://www.eia.gov/electricity/data/state/xls/861/HS861%201990-2009.xlsx
+    bytes: 437938
+    sha256: 2452643578e3cead0c227d46d4cd19c78b3d4b3143c12e39e8372c9336638fb6
+  - path: eia/hs861_2010_2025.xlsx
+    url: https://www.eia.gov/electricity/data/state/xls/861/HS861%202010-.xlsx
+    bytes: 487659
+    sha256: e4c74d03f4a6b8c68045e3d2d3392b81bb5230f5d9989edd3c7046611092af16

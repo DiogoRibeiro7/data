@@ -632,6 +632,21 @@
       "title": "Census ACS 1-year 2022 and 2023: median home value, rents, real estate taxes, rooms and tenure for all geographies"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "desnz-final-uk-ghg-emissions-1990-2024-by-source",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "desnz-final-uk-ghg-emissions-1990-2024-by-source",
+      "replacement_chain": [
+        "desnz-final-uk-ghg-emissions-1990-2024-by-source"
+      ],
+      "status": "active",
+      "title": "Final UK greenhouse gas emissions statistics, 1990 to 2024: dataset of emissions by source (DESNZ, published 5 February 2026, updated 31 March 2026) (snapshot 2026-12-08)"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -690,6 +705,36 @@
       ],
       "status": "active",
       "title": "ECB Distributional Wealth Accounts: household net wealth, assets and liabilities by wealth group, euro area and countries, 2009-Q1 to 2026-Q2"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eia-state-electricity-data-2026-12-08",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eia-state-electricity-data-2026-12-08",
+      "replacement_chain": [
+        "eia-state-electricity-data-2026-12-08"
+      ],
+      "status": "active",
+      "title": "EIA state electricity historical tables: power-sector CO2, SO2 and NOx by state 1990-2024, net generation by state and energy source 1990-2025, and retail sales by state 1990-2025 (snapshot 2026-12-08)"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "ember-yearly-electricity-data-2026-12-08",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "ember-yearly-electricity-data-2026-12-08",
+      "replacement_chain": [
+        "ember-yearly-electricity-data-2026-12-08"
+      ],
+      "status": "active",
+      "title": "Ember yearly electricity data, global release (generation, capacity, demand, net imports and power-sector emissions by country and source, 1985-2025) (snapshot 2026-12-08)"
     },
     {
       "active_consumer_count": 0,
@@ -945,6 +990,21 @@
       ],
       "status": "active",
       "title": "Eurostat: Portugal national accounts, two population bases, price levels and LFS employment rates, retrieved 5 December 2026"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eurostat-power-sector-co2-crf1a1a-2026-12-08",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-power-sector-co2-crf1a1a-2026-12-08",
+      "replacement_chain": [
+        "eurostat-power-sector-co2-crf1a1a-2026-12-08"
+      ],
+      "status": "active",
+      "title": "Eurostat greenhouse gas emissions by source sector (env_air_gge): CO2 from public electricity and heat production (CRF 1.A.1.a), 1990-2024 (snapshot 2026-12-08)"
     },
     {
       "active_consumer_count": 1,
@@ -1746,8 +1806,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 73,
-    "active_count": 77,
-    "canonical_dataset_count": 77,
+    "active_count": 81,
+    "canonical_dataset_count": 81,
     "current_consumer_relationship_count": 73,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **77**
-- Canonical byte-archive eligible: **77**
+- Canonical datasets: **81**
+- Canonical byte-archive eligible: **81**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **141**
+- External sources (metadata-only): **145**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -20,10 +20,13 @@ the recorded upstream licence/terms.
 | `bls-cpi-rent-us-metros` | eligible | allowed | U.S. Government work, public domain (17 U.S.C. 105) |
 | `boem-gulf-of-mexico-lease-sale-bids-2026-12-02` | eligible | allowed | U.S. federal government work (generally public domain) |
 | `census-acs-housing-costs-msa` | eligible | allowed | U.S. Government work, public domain (17 U.S.C. 105) |
+| `desnz-final-uk-ghg-emissions-1990-2024-by-source` | eligible | allowed | Open Government Licence v3.0 |
 | `detroit-berlin-techno-heritage-2026-12-02` | eligible | allowed | CC BY 4.0 |
 | `ec-ameco-autumn-2026-2026-11-27` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU) |
 | `ec-cohesion-absorption-2026-12-01` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU) |
 | `ecb-distributional-wealth-accounts-2026-12-01` | eligible | allowed | ECB statistics reuse policy (attribution required) |
+| `eia-state-electricity-data-2026-12-08` | eligible | allowed | U.S. federal government work (public domain) |
+| `ember-yearly-electricity-data-2026-12-08` | eligible | allowed | CC BY 4.0 |
 | `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07` | eligible | allowed | CC BY 4.0 (Energy-Charts API default; per-response licence field governs) |
 | `european-football-club-control-2026-27` | eligible | allowed | CC BY 4.0 |
 | `eurostat-debt-adjustment-incidence-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
@@ -41,6 +44,7 @@ the recorded upstream licence/terms.
 | `eurostat-portugal-births-age-groups-2026-12-02` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-portugal-government-finance-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-portugal-population-revision-2026-12-05` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
+| `eurostat-power-sector-co2-crf1a1a-2026-12-08` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-regional-employment-pt-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-rrf-government-flows-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-services-energy-time` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |

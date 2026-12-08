@@ -1,0 +1,47 @@
+schema_version: 1
+id: eia-state-electricity-data-2026-12-08
+title: 'EIA state electricity historical tables: power-sector CO2, SO2 and NOx by state 1990-2024, net
+  generation by state and energy source 1990-2025, and retail sales by state 1990-2025 (snapshot 2026-12-08)'
+description: Exact upstream files behind the external reference eia-state-electricity-data, downloaded
+  on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable
+  bytes instead of the live host. 4 files.
+domain:
+- energy
+- electricity
+- emissions
+- united-states
+source:
+  publisher: U.S. Energy Information Administration
+  url: https://www.eia.gov/electricity/data/state/
+  retrieved_at: '2026-12-08'
+  snapshot: 4 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eia-state-electricity-data-2026-12-08.json
+license:
+  name: U.S. federal government work (public domain)
+  url: https://www.eia.gov/about/copyrights_reuse.php
+  redistribution: allowed
+files:
+- path: raw/emission_annual.xlsx
+  role: raw
+  format: xlsx
+  compression: null
+  sha256: cc481709f244412561b9bd65b7363ef204c92a91cf091f51f5c08397f9b9cdc1
+  notes: 'Exact upstream file, 2,108,776 bytes. URL: https://www.eia.gov/electricity/data/state/emission_annual.xlsx'
+- path: raw/annual_generation_state.xlsx
+  role: raw
+  format: xlsx
+  compression: null
+  sha256: 678535c21b30c98bb1dc27632ec12db1beb3687f3bb524e4c8850f7d89fe71a1
+  notes: 'Exact upstream file, 2,681,286 bytes. URL: https://www.eia.gov/electricity/data/state/annual_generation_state.xlsx'
+- path: raw/hs861_1990_2009.xlsx
+  role: raw
+  format: xlsx
+  compression: null
+  sha256: 2452643578e3cead0c227d46d4cd19c78b3d4b3143c12e39e8372c9336638fb6
+  notes: 'Exact upstream file, 437,938 bytes. URL: https://www.eia.gov/electricity/data/state/xls/861/HS861%201990-2009.xlsx'
+- path: raw/hs861_2010_2025.xlsx
+  role: raw
+  format: xlsx
+  compression: null
+  sha256: e4c74d03f4a6b8c68045e3d2d3392b81bb5230f5d9989edd3c7046611092af16
+  notes: 'Exact upstream file, 487,659 bytes. URL: https://www.eia.gov/electricity/data/state/xls/861/HS861%202010-.xlsx'
+lineage: []
