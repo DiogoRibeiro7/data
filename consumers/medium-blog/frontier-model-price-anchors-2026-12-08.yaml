@@ -13,7 +13,8 @@ registry_commit: "2e89661924398d20b3f161d955cebc589f7feda9"
 path: datasets/frontier-model-price-anchors-2026-12-08/raw/model_observations.csv
 sha256: "1a73bc1361f8e4c2967c3ea3ca6c3fc5ffd316b431ba046400fea5462d9f2f8b"
 
-evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/second-mover-cost/data_sources/frontier-model-price-anchors-2026-12-08.json
+consumer_commit: "2bec059d3f6cefc85e21bba94f4baded50222356"
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/2bec059d3f6cefc85e21bba94f4baded50222356/data_sources/frontier-model-price-anchors-2026-12-08.json
 
 notes: >-
   Folder second-mover-cost reads both raw files of the dataset, not only the one named

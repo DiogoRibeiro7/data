@@ -44,3 +44,28 @@ estimates of the evolution of the world economy: A new 2023 update*.
 The terms concern the 2023 database and do not establish licensing for
 every older Maddison release or third-party derivative. This registry
 contains only metadata and authoritative links.
+
+## Uploaded workbook verification
+
+On 8 December 2026 the owner supplied `mpd2023_web.xlsx`: 4,903,804
+bytes, SHA-256
+`ecc5916ca12789b983fc4be437f8a354bbf4291323605324ac3e0aea4c57cbb6`.
+The file passed ZIP CRC checks and its SHA-256 matches the independently
+published [release fingerprint](https://huggingface.co/datasets/yuiseki/maddison-project/blob/d424892d83ebc97431db4d3a43e95c71af2ae4bb/provenance.yaml).
+The official GGDC release page explicitly grants CC BY 4.0 and links
+the Excel file at https://dataverse.nl/api/access/datafile/421302.
+
+The `Full data` sheet has 131,144 grid rows, 169 country codes, year
+range 1–2022, no duplicate country-code/year keys, 21,366 nonempty
+GDP-per-capita values, 17,875 nonempty population values and 15,961
+rows containing both. The Notes sheet identifies real GDP per capita
+in 2011 dollars and midyear population in thousands. Retain the original
+source and notes sheets; original papers must be cited for figures and
+subsets of fewer than twelve countries. All four initial comparison
+countries have both measures at 1870 and 1910.
+
+The acquisition contract is based on the exact supplied workbook.
+The existing registry acquisition workflow must reject any changed
+bytes. No legacy consumer is automatically migrated to this snapshot.
+The registered sources and existing verified R2/cache snapshots should
+be reused; the owner's catalogue search found no Maddison match.
