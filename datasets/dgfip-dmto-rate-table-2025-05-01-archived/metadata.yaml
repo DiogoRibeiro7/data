@@ -1,0 +1,30 @@
+schema_version: 1
+id: dgfip-dmto-rate-table-2025-05-01-archived
+title: DGFiP tables of registration duty and land publicity tax rates on property sales (DMTO) by département,
+  including the temporary 2025 rise to 5% (snapshot 2026-12-08)
+description: Exact upstream files behind the external reference dgfip-dmto-rate-tables, downloaded on
+  2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable
+  bytes instead of the live host. 1 files.
+domain:
+- taxation
+- housing
+- public-finance
+- france
+source:
+  publisher: Direction générale des Finances publiques (DGFiP)
+  url: https://www.impots.gouv.fr/droits-denregistrement
+  retrieved_at: '2026-12-08'
+  snapshot: 1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/8ef07dee6a0604b30a59c149c5e6a49eddec20e7/acquisitions/contracts/dgfip-dmto-rate-table-2025-05-01-archived.json
+license:
+  name: Licence Ouverte / Open Licence 2.0 (Etalab), per the impots.gouv.fr legal notice
+  url: https://www.impots.gouv.fr/mentions-legales
+  redistribution: allowed
+files:
+- path: raw/nid_11316_dmto_2025-05-01.pdf
+  role: raw
+  format: pdf
+  compression: null
+  sha256: 9f13b0a2c76f2646701475bce62348a4b3c14872e44f669c362cdbc051299c6d
+  notes: 'Exact upstream file, 96,105 bytes. URL: https://web.archive.org/web/20250501id_/https://www.impots.gouv.fr/sites/default/files/media/1_metier/3_partenaire/notaires/nid_11316_dmto_2025-05-01.pdf
+    Differs from the consumer''s earlier pin None.'
+lineage: []

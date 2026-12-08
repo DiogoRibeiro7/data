@@ -135,6 +135,94 @@
       "path": "datasets/detroit-berlin-techno-heritage-2026-12-02"
     },
     {
+      "id": "dgfip-dmto-rate-table-2025-04-01-archived",
+      "title": "DGFiP tables of registration duty and land publicity tax rates on property sales (DMTO) by département, including the temporary 2025 rise to 5% (snapshot 2026-12-08)",
+      "description": "Exact upstream files behind the external reference dgfip-dmto-rate-tables, downloaded on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
+      "domain": [
+        "taxation",
+        "housing",
+        "public-finance",
+        "france"
+      ],
+      "snapshot": "1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/8ef07dee6a0604b30a59c149c5e6a49eddec20e7/acquisitions/contracts/dgfip-dmto-rate-table-2025-04-01-archived.json",
+      "source": {
+        "publisher": "Direction générale des Finances publiques (DGFiP)",
+        "url": "https://www.impots.gouv.fr/droits-denregistrement"
+      },
+      "license": {
+        "name": "Licence Ouverte / Open Licence 2.0 (Etalab), per the impots.gouv.fr legal notice",
+        "url": "https://www.impots.gouv.fr/mentions-legales",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/dgfip-dmto-rate-table-2025-04-01-archived"
+    },
+    {
+      "id": "dgfip-dmto-rate-table-2025-05-01-archived",
+      "title": "DGFiP tables of registration duty and land publicity tax rates on property sales (DMTO) by département, including the temporary 2025 rise to 5% (snapshot 2026-12-08)",
+      "description": "Exact upstream files behind the external reference dgfip-dmto-rate-tables, downloaded on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
+      "domain": [
+        "taxation",
+        "housing",
+        "public-finance",
+        "france"
+      ],
+      "snapshot": "1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/8ef07dee6a0604b30a59c149c5e6a49eddec20e7/acquisitions/contracts/dgfip-dmto-rate-table-2025-05-01-archived.json",
+      "source": {
+        "publisher": "Direction générale des Finances publiques (DGFiP)",
+        "url": "https://www.impots.gouv.fr/droits-denregistrement"
+      },
+      "license": {
+        "name": "Licence Ouverte / Open Licence 2.0 (Etalab), per the impots.gouv.fr legal notice",
+        "url": "https://www.impots.gouv.fr/mentions-legales",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/dgfip-dmto-rate-table-2025-05-01-archived"
+    },
+    {
+      "id": "dgfip-dmto-rate-table-2025-06-01-archived",
+      "title": "DGFiP tables of registration duty and land publicity tax rates on property sales (DMTO) by département, including the temporary 2025 rise to 5% (snapshot 2026-12-08)",
+      "description": "Exact upstream files behind the external reference dgfip-dmto-rate-tables, downloaded on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
+      "domain": [
+        "taxation",
+        "housing",
+        "public-finance",
+        "france"
+      ],
+      "snapshot": "1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/8ef07dee6a0604b30a59c149c5e6a49eddec20e7/acquisitions/contracts/dgfip-dmto-rate-table-2025-06-01-archived.json",
+      "source": {
+        "publisher": "Direction générale des Finances publiques (DGFiP)",
+        "url": "https://www.impots.gouv.fr/droits-denregistrement"
+      },
+      "license": {
+        "name": "Licence Ouverte / Open Licence 2.0 (Etalab), per the impots.gouv.fr legal notice",
+        "url": "https://www.impots.gouv.fr/mentions-legales",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/dgfip-dmto-rate-table-2025-06-01-archived"
+    },
+    {
+      "id": "dgfip-dmto-rate-tables-2026-12-08",
+      "title": "DGFiP tables of registration duty and land publicity tax rates on property sales (DMTO) by département, including the temporary 2025 rise to 5% (snapshot 2026-12-08)",
+      "description": "Exact upstream files behind the external reference dgfip-dmto-rate-tables, downloaded on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 2 files.",
+      "domain": [
+        "taxation",
+        "housing",
+        "public-finance",
+        "france"
+      ],
+      "snapshot": "2 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/8ef07dee6a0604b30a59c149c5e6a49eddec20e7/acquisitions/contracts/dgfip-dmto-rate-tables-2026-12-08.json",
+      "source": {
+        "publisher": "Direction générale des Finances publiques (DGFiP)",
+        "url": "https://www.impots.gouv.fr/droits-denregistrement"
+      },
+      "license": {
+        "name": "Licence Ouverte / Open Licence 2.0 (Etalab), per the impots.gouv.fr legal notice",
+        "url": "https://www.impots.gouv.fr/mentions-legales",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/dgfip-dmto-rate-tables-2026-12-08"
+    },
+    {
       "id": "ec-ameco-autumn-2026-2026-11-27",
       "title": "European Commission AMECO database, autumn 2026 release as re-issued on 27 November 2026 (bulk file ameco0.zip)",
       "description": "Exact bytes of AMECO's bulk download ameco0.zip, autumn 2026 economic forecast, in the re-issue whose member AMECO16.TXT is dated 27 November 2026 (the other 17 members are dated 24 November 2026). Eighteen semicolon-separated text files with every AMECO series for the EU members, candidate and partner countries and aggregates, 1960 to the forecast horizon 2028. Stored so that consumers no longer depend on the live download URL, which the Commission replaces at every forecast and re-issue.",

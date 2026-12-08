@@ -1,14 +1,18 @@
 {
   "canonical": {
-    "complete_license_datasets": 90,
-    "dataset_count": 90,
-    "file_count": 815,
-    "verified_checksum_files": 815
+    "complete_license_datasets": 94,
+    "dataset_count": 94,
+    "file_count": 820,
+    "verified_checksum_files": 820
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
       "bnetza-kraftwerksliste-2026-12-08",
       "desnz-final-uk-ghg-emissions-1990-2024-by-source",
+      "dgfip-dmto-rate-table-2025-04-01-archived",
+      "dgfip-dmto-rate-table-2025-05-01-archived",
+      "dgfip-dmto-rate-table-2025-06-01-archived",
+      "dgfip-dmto-rate-tables-2026-12-08",
       "ec-weekly-oil-bulletin-2026-12-08",
       "eia-860-generators-2025-2026-12-08",
       "eia-923-generation-2025-2026-12-08",
@@ -103,7 +107,7 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 90,
+    "current_dataset_count": 94,
     "datasets_added_since_baseline": [
       "bls-cpi-rent-us-metros",
       "bnetza-kraftwerksliste-2026-12-08",
@@ -111,6 +115,10 @@
       "census-acs-housing-costs-msa",
       "desnz-final-uk-ghg-emissions-1990-2024-by-source",
       "detroit-berlin-techno-heritage-2026-12-02",
+      "dgfip-dmto-rate-table-2025-04-01-archived",
+      "dgfip-dmto-rate-table-2025-05-01-archived",
+      "dgfip-dmto-rate-table-2025-06-01-archived",
+      "dgfip-dmto-rate-tables-2026-12-08",
       "ec-ameco-autumn-2026-2026-11-27",
       "ec-cohesion-absorption-2026-12-01",
       "ec-weekly-oil-bulletin-2026-12-08",
@@ -198,6 +206,10 @@
     "exemptions": {
       "bnetza-kraftwerksliste-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/d170b186c1c83e9c8d1292fa46e5d2c48a7a5c40/data_sources/fossil-plant-closures.json. medium-blog/fossil-plant-closures switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "desnz-final-uk-ghg-emissions-1990-2024-by-source": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/desnz-final-uk-ghg-emissions-1990-2024-by-source.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
+      "dgfip-dmto-rate-table-2025-04-01-archived": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/8ef07dee6a0604b30a59c149c5e6a49eddec20e7/acquisitions/contracts/dgfip-dmto-rate-table-2025-04-01-archived.json. medium-research-lab/eu-tax-incidence switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
+      "dgfip-dmto-rate-table-2025-05-01-archived": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/8ef07dee6a0604b30a59c149c5e6a49eddec20e7/acquisitions/contracts/dgfip-dmto-rate-table-2025-05-01-archived.json. medium-research-lab/eu-tax-incidence switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
+      "dgfip-dmto-rate-table-2025-06-01-archived": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/8ef07dee6a0604b30a59c149c5e6a49eddec20e7/acquisitions/contracts/dgfip-dmto-rate-table-2025-06-01-archived.json. medium-research-lab/eu-tax-incidence switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
+      "dgfip-dmto-rate-tables-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/8ef07dee6a0604b30a59c149c5e6a49eddec20e7/acquisitions/contracts/dgfip-dmto-rate-tables-2026-12-08.json. medium-research-lab/eu-tax-incidence switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "ec-weekly-oil-bulletin-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/65be6e4f17f2115e657802d10e4e06d4c3492324/acquisitions/contracts/ec-weekly-oil-bulletin-2026-12-08.json. medium-research-lab/eu-tax-incidence switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "eia-860-generators-2025-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/d170b186c1c83e9c8d1292fa46e5d2c48a7a5c40/data_sources/fossil-plant-closures.json. medium-blog/fossil-plant-closures, medium-blog/wind-farm-ageing switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "eia-923-generation-2025-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/12e82b56cc0b195da6d3d5049d02353fb8bf0121/data_sources/wind-farm-ageing.json. medium-blog/wind-farm-ageing switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
@@ -243,9 +255,9 @@
       "medium-blog"
     ],
     "active_relationship_count": 73,
-    "canonical_dataset_adoption_coverage": 0.7666666666666667,
+    "canonical_dataset_adoption_coverage": 0.7340425531914894,
     "canonical_datasets_with_consumers": 69,
-    "canonical_datasets_without_consumers": 21,
+    "canonical_datasets_without_consumers": 25,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -320,6 +332,10 @@
     "datasets_without_consumers": [
       "bnetza-kraftwerksliste-2026-12-08",
       "desnz-final-uk-ghg-emissions-1990-2024-by-source",
+      "dgfip-dmto-rate-table-2025-04-01-archived",
+      "dgfip-dmto-rate-table-2025-05-01-archived",
+      "dgfip-dmto-rate-table-2025-06-01-archived",
+      "dgfip-dmto-rate-tables-2026-12-08",
       "ec-weekly-oil-bulletin-2026-12-08",
       "eia-860-generators-2025-2026-12-08",
       "eia-923-generation-2025-2026-12-08",
@@ -344,6 +360,10 @@
     "exempted_datasets_without_consumers": [
       "bnetza-kraftwerksliste-2026-12-08",
       "desnz-final-uk-ghg-emissions-1990-2024-by-source",
+      "dgfip-dmto-rate-table-2025-04-01-archived",
+      "dgfip-dmto-rate-table-2025-05-01-archived",
+      "dgfip-dmto-rate-table-2025-06-01-archived",
+      "dgfip-dmto-rate-tables-2026-12-08",
       "ec-weekly-oil-bulletin-2026-12-08",
       "eia-860-generators-2025-2026-12-08",
       "eia-923-generation-2025-2026-12-08",
@@ -378,13 +398,13 @@
   "external": {
     "pinned_immutable_identity_sources": 34,
     "redistribution": {
-      "resolved": 91,
+      "resolved": 93,
       "unresolved": 65
     },
-    "source_count": 156,
+    "source_count": 158,
     "source_usage": {
       "consumer_count": 69,
-      "consumer_references": 167,
+      "consumer_references": 169,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",

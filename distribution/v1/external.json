@@ -393,6 +393,38 @@
       "path": "external/desnz-renewable-energy-planning-database"
     },
     {
+      "id": "dgfip-demandes-de-valeurs-foncieres",
+      "title": "DGFiP Demandes de valeurs foncières (DVF): sales of land and buildings recorded from notarial deeds and cadastre, France except Alsace, Moselle and Mayotte, rolling five years",
+      "publisher": "Direction générale des Finances publiques (DGFiP)",
+      "source_url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres/",
+      "license": {
+        "name": "Licence Ouverte / Open Licence 2.0, subject to article R112 A-3 of the Livre des procédures fiscales (décret n° 2018-1350 du 28 décembre 2018)",
+        "url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0"
+      },
+      "redistribution": "restricted-personal-data",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/eu-tax-incidence"
+      ],
+      "path": "external/dgfip-demandes-de-valeurs-foncieres"
+    },
+    {
+      "id": "dgfip-dmto-rate-tables",
+      "title": "DGFiP tables of registration duty and land publicity tax rates on property sales (DMTO) by département, including the temporary 2025 rise to 5%",
+      "publisher": "Direction générale des Finances publiques (DGFiP)",
+      "source_url": "https://www.impots.gouv.fr/droits-denregistrement",
+      "license": {
+        "name": "Licence Ouverte / Open Licence 2.0 (Etalab), per the impots.gouv.fr legal notice",
+        "url": "https://www.impots.gouv.fr/mentions-legales"
+      },
+      "redistribution": "allowed-with-attribution",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/eu-tax-incidence"
+      ],
+      "path": "external/dgfip-dmto-rate-tables"
+    },
+    {
       "id": "dgo-2026-social-security-budget",
       "title": "DGO State Budget 2026 Social Security balance and financial projections",
       "publisher": "Direção-Geral do Orçamento (DGO); Ministério das Finanças",

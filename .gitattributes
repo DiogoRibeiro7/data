@@ -74,3 +74,7 @@ datasets/eia-860-generators-2025-2026-12-08/raw/** -text
 datasets/eia-923-generation-2025-2026-12-08/raw/** -text
 datasets/ens-stamdataregister-vindkraftanlaeg-2026-12-08/raw/** -text
 datasets/ec-weekly-oil-bulletin-2026-12-08/raw/** -text
+datasets/dgfip-dmto-rate-table-2025-04-01-archived/raw/** -text
+datasets/dgfip-dmto-rate-table-2025-05-01-archived/raw/** -text
+datasets/dgfip-dmto-rate-table-2025-06-01-archived/raw/** -text
+datasets/dgfip-dmto-rate-tables-2026-12-08/raw/** -text
