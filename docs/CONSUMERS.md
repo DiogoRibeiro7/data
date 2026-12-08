@@ -41,6 +41,19 @@ The registry currently records four active canonical relationships:
 Browse the generated [canonical consumer catalog](generated/consumer-catalog.md) or use
 the registry CLI's `consumers`, `consumer`, `used-by`, and `uses` commands.
 
+## Medium Research Lab
+
+For new research programmes in `medium-research-lab`, use the same canonical
+consumer schema under the separate `consumers/medium-research-lab/` identity.
+When research uses curated tables through the data platform, register verified
+canonical source lineage, not curated table checksums. Existing Medium-Blog
+programmes and records remain independent and continue to use their current
+synchronisation workflow.
+
+See the [lab registration procedure](../consumers/README.md#medium-research-lab-records)
+for the verified evidence, publication and review requirements. Register no
+planned or synthetic lab relationship as active adoption.
+
 ## Lifecycle migration state
 
 Consumer records may include an optional `migration` block. It is unnecessary

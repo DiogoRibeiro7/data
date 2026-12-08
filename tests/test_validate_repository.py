@@ -711,6 +711,39 @@ class ValidatorTests(unittest.TestCase):
         self.fixture.write_catalogs()
         self.assertEqual(self.errors(), [])
 
+    def test_medium_research_lab_and_medium_blog_share_a_canonical_dataset(self) -> None:
+        """Independent companions may retain distinct, valid pins to one source."""
+        dataset = "example-dataset"
+        self.fixture.add_canonical(dataset)
+        legacy = self.fixture.add_consumer("medium-blog", dataset)
+        original = yaml.safe_load(legacy.read_text(encoding="utf-8"))
+        original["consumer_repository"] = "DiogoRibeiro7/Medium-Blog"
+        legacy.write_text(yaml.safe_dump(original), encoding="utf-8")
+        lab = self.fixture.add_consumer(
+            "medium-research-lab", dataset, registry_commit="c" * 40,
+        )
+        record = yaml.safe_load(lab.read_text(encoding="utf-8"))
+        record["consumer_commit"] = "d" * 40
+        record["evidence_url"] = (
+            "https://github.com/DiogoRibeiro7/medium-research-lab/blob/"
+            + "d" * 40
+            + "/studies/statistics/example/evidence.json"
+        )
+        record["notes"] = "Synthetic test of indirect canonical lineage via curated tables."
+        lab.write_text(yaml.safe_dump(record), encoding="utf-8")
+        before = legacy.read_bytes()
+
+        self.fixture.write_catalogs()
+        self.assertEqual(self.errors(), [])
+        self.assertEqual(legacy.read_bytes(), before)
+        catalog = json.loads(
+            (self.fixture.root / "consumers" / "catalog.json").read_text(encoding="utf-8")
+        )
+        self.assertEqual(
+            {item["consumer_id"] for item in catalog["relationships"]},
+            {"medium-blog", "medium-research-lab"},
+        )
+
     def test_consumer_schema_rejects_floating_registry_ref(self) -> None:
         self.fixture.add_canonical("example-dataset")
         self.fixture.add_consumer(
