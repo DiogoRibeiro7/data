@@ -1,0 +1,23 @@
+schema_version: 1
+status: active
+
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+
+dataset_id: frontier-model-price-anchors-2026-12-08
+
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: "2e89661924398d20b3f161d955cebc589f7feda9"
+
+path: datasets/frontier-model-price-anchors-2026-12-08/raw/model_observations.csv
+sha256: "1a73bc1361f8e4c2967c3ea3ca6c3fc5ffd316b431ba046400fea5462d9f2f8b"
+
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/second-mover-cost/data_sources/frontier-model-price-anchors-2026-12-08.json
+
+notes: >-
+  Folder second-mover-cost reads both raw files of the dataset, not only the one named
+  here: model_observations.csv and anchors.csv. Medium-Blog records the registry commit,
+  URL, size and SHA-256 of each in
+  data_sources/frontier-model-price-anchors-2026-12-08.json, and fetch.py stops if any
+  byte differs.
