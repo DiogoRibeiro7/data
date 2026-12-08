@@ -302,8 +302,8 @@
     },
     "source_count": 132,
     "source_usage": {
-      "consumer_count": 56,
-      "consumer_references": 136,
+      "consumer_count": 57,
+      "consumer_references": 137,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -315,6 +315,7 @@
         "medium-blog/airline-operations-optimization",
         "medium-blog/battery-predict-then-optimise",
         "medium-blog/changepoint-penalty-tcpd",
+        "medium-blog/churn-expected-maximum-profit",
         "medium-blog/curvature-prior",
         "medium-blog/decoding-loops",
         "medium-blog/dynamic-pricing-london",

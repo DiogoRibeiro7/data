@@ -805,7 +805,9 @@
       "license": null,
       "redistribution": "unresolved",
       "storage": "authoritative-upstream-pinned-snapshot",
-      "consumers": [],
+      "consumers": [
+        "medium-blog/churn-expected-maximum-profit"
+      ],
       "path": "external/ibm-telco-customer-churn",
       "resolution": {
         "review_status": "terminal",

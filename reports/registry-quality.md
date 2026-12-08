@@ -18,8 +18,8 @@ It makes no live network requests.
 
 External source usage annotations:
 
-- Referenced consumer repositories: **56**
-- Source usage references: **136**
+- Referenced consumer repositories: **57**
+- Source usage references: **137**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -31,6 +31,7 @@ External source usage annotations:
 - `medium-blog/airline-operations-optimization`
 - `medium-blog/battery-predict-then-optimise`
 - `medium-blog/changepoint-penalty-tcpd`
+- `medium-blog/churn-expected-maximum-profit`
 - `medium-blog/curvature-prior`
 - `medium-blog/decoding-loops`
 - `medium-blog/dynamic-pricing-london`
