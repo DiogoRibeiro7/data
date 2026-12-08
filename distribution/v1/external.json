@@ -490,6 +490,22 @@
       "path": "external/ec-ameco-vintages-2011-2021"
     },
     {
+      "id": "ec-weekly-oil-bulletin",
+      "title": "European Commission Weekly Oil Bulletin: consumer prices of petroleum products with and without taxes, EU member states, weekly from 2005",
+      "publisher": "European Commission, Directorate-General for Energy",
+      "source_url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+      "license": {
+        "name": "Commission reuse policy (Commission Decision 2011/833/EU), CC BY 4.0",
+        "url": "https://commission.europa.eu/legal-notice_en"
+      },
+      "redistribution": "allowed-with-attribution",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/eu-tax-incidence"
+      ],
+      "path": "external/ec-weekly-oil-bulletin"
+    },
+    {
       "id": "ecb-distributional-wealth-accounts",
       "title": "ECB Distributional Wealth Accounts (quarterly household net wealth)",
       "publisher": "European Central Bank / European System of Central Banks",

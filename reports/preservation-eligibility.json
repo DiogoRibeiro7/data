@@ -105,6 +105,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "ec-weekly-oil-bulletin-2026-12-08",
+      "license_name": "Commission reuse policy (Commission Decision 2011/833/EU), CC BY 4.0",
+      "metadata_path": "datasets/ec-weekly-oil-bulletin-2026-12-08/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "European Commission Weekly Oil Bulletin: consumer prices of petroleum products with and without taxes, EU member states, weekly from 2005 (snapshot 2026-12-08)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "ecb-distributional-wealth-accounts-2026-12-01",
       "license_name": "ECB statistics reuse policy (attribution required)",
       "metadata_path": "datasets/ecb-distributional-wealth-accounts-2026-12-01/metadata.yaml",
@@ -1010,6 +1019,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "ec-weekly-oil-bulletin",
+      "metadata_path": "external/ec-weekly-oil-bulletin/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "ecb-distributional-wealth-accounts",
       "metadata_path": "external/ecb-distributional-wealth-accounts/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1788,11 +1803,11 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 89,
-    "canonical_dataset_count": 89,
+    "canonical_byte_archive_eligible_count": 90,
+    "canonical_dataset_count": 90,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 155,
-    "external_source_count": 155,
+    "external_metadata_only_count": 156,
+    "external_source_count": 156,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

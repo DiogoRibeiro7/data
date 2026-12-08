@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **89**
-- Canonical byte-archive eligible: **89**
+- Canonical datasets: **90**
+- Canonical byte-archive eligible: **90**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **155**
+- External sources (metadata-only): **156**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -25,6 +25,7 @@ the recorded upstream licence/terms.
 | `detroit-berlin-techno-heritage-2026-12-02` | eligible | allowed | CC BY 4.0 |
 | `ec-ameco-autumn-2026-2026-11-27` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU) |
 | `ec-cohesion-absorption-2026-12-01` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU) |
+| `ec-weekly-oil-bulletin-2026-12-08` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU), CC BY 4.0 |
 | `ecb-distributional-wealth-accounts-2026-12-01` | eligible | allowed | ECB statistics reuse policy (attribution required) |
 | `eia-860-generators-2025-2026-12-08` | eligible | allowed | U.S. federal government work (public domain) |
 | `eia-923-generation-2025-2026-12-08` | eligible | allowed | U.S. federal government work (public domain) |

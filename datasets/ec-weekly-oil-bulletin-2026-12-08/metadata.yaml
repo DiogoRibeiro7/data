@@ -1,0 +1,44 @@
+schema_version: 1
+id: ec-weekly-oil-bulletin-2026-12-08
+title: 'European Commission Weekly Oil Bulletin: consumer prices of petroleum products with and without
+  taxes, EU member states, weekly from 2005 (snapshot 2026-12-08)'
+description: Exact upstream files behind the external reference ec-weekly-oil-bulletin, downloaded on
+  2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable
+  bytes instead of the live host. 3 files.
+domain:
+- energy
+- prices
+- taxation
+- europe
+source:
+  publisher: European Commission, Directorate-General for Energy
+  url: https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en
+  retrieved_at: '2026-12-08'
+  snapshot: 3 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/65be6e4f17f2115e657802d10e4e06d4c3492324/acquisitions/contracts/ec-weekly-oil-bulletin-2026-12-08.json
+license:
+  name: Commission reuse policy (Commission Decision 2011/833/EU), CC BY 4.0
+  url: https://commission.europa.eu/legal-notice_en
+  redistribution: allowed
+files:
+- path: raw/Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx
+  role: raw
+  format: xlsx
+  compression: null
+  sha256: 3317ecfa4eae706f5f5a078ee14edf841db26536df06b21a9edf3d7d49918c93
+  notes: 'Exact upstream file, 4,518,734 bytes. URL: https://energy.ec.europa.eu/document/download/906e60ca-8b6a-44e7-8589-652854d2fd3f_en?filename=Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx
+    Differs from the consumer''s earlier pin None.'
+- path: raw/Oil_Bulletin_Duties_and_taxes.xlsx
+  role: raw
+  format: xlsx
+  compression: null
+  sha256: f9cc280f69a15d0345c397daf8693e8a3321a05f58fa4df7e54053e4d9e20aae
+  notes: 'Exact upstream file, 23,052 bytes. URL: https://energy.ec.europa.eu/document/download/ccdc6e96-6792-40cb-b0b4-b6609f1e30d0_en?filename=Oil_Bulletin_Duties_and_taxes.xlsx
+    Differs from the consumer''s earlier pin None.'
+- path: raw/2014_italy_notes.pdf
+  role: raw
+  format: pdf
+  compression: null
+  sha256: de7e3ee321e99655cb0964a2ec9a8d52a245872b2798cd5758c3fd80551a6c8d
+  notes: 'Exact upstream file, 104,350 bytes. URL: https://energy.ec.europa.eu/document/download/eecb8488-6a38-4df2-9fd9-b1ca658f5ebf_en?filename=2014_italy_notes.pdf
+    Differs from the consumer''s earlier pin None.'
+lineage: []
