@@ -5,8 +5,8 @@ title: 'Large-scale Renewable Projects Reported by NYSERDA: Beginning 2004'
 publisher: New York State Energy Research and Development Authority (NYSERDA), on data.ny.gov
 source_url: https://data.ny.gov/d/dprp-55ye
 license:
-  name: Open NY terms of use (no dataset licence stated)
-  url: https://data.ny.gov/
+  name: OPEN-NY Terms of Use of 8 March 2013 (no dataset licence stated, text of the terms not yet checked)
+  url: https://data.ny.gov/dataset/OPEN-NY-Terms-Of-Use/77gx-ii52
 redistribution: unresolved
 storage: authoritative-upstream
 usage:
@@ -17,7 +17,8 @@ usage:
     solicitation, technology, fixed REC price or index (O)REC strike price, status including cancelled, bid capacity)
     and keeps the RESRFP and ORECRFP rows. NYSERDA refreshes the table in place (the pinned export is data through
     30 September 2026), so a later download will not match the pinned SHA-256. For contracts of the 2017 to 2019
-    solicitations the index strike is the 2021 conversion offer, not the original bid.'
+    solicitations the index strike is the 2021 conversion offer, not the original bid. A private copy of the pinned CSV is kept
+    in the R2 bucket (private-backups/nyserda-large-scale-renewables.json).'
 consumers:
 - medium-blog/wind-auctions-winners-curse
 medium_blog:

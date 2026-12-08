@@ -1,0 +1,14 @@
+{
+  "dataset_id": "boem-offshore-wind-lease-sales-2026-12-06",
+  "external_record": "boem-offshore-wind-lease-sales",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/9691e527378f3a84c50d959ec41a027aafbd997a/data_sources/wind-auctions-winners-curse.json",
+  "paths": [
+    "boem_"
+  ],
+  "domain": [
+    "energy",
+    "auctions",
+    "united-states"
+  ],
+  "allow_revised": false
+}
