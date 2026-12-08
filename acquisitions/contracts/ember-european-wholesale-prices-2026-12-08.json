@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "dataset": "ember-european-wholesale-prices-2026-12-08",
+  "layer": "external",
+  "source_release": "Ember European wholesale electricity price data, daily and monthly CSVs as served on 8 December 2026",
+  "source_url": "https://ember-energy.org/data/european-wholesale-electricity-price-data",
+  "files": [
+    {
+      "path": "raw/european_wholesale_electricity_price_data_daily.csv",
+      "url": "https://files.ember-energy.org/public-downloads/price/outputs/european_wholesale_electricity_price_data_daily.csv",
+      "bytes": 3707566,
+      "sha256": "54db626d1a695e20a8f06f241d4bf0e30f65e9ef615649f5f73673adae43f772"
+    },
+    {
+      "path": "raw/european_wholesale_electricity_price_data_monthly.csv",
+      "url": "https://files.ember-energy.org/public-downloads/price/outputs/european_wholesale_electricity_price_data_monthly.csv",
+      "bytes": 122795,
+      "sha256": "aa797a5453a04eeeb72ea537fede1b15dc5b07753e0c7a700fc6e2bd10a8d420"
+    }
+  ]
+}
