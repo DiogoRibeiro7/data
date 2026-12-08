@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "dataset": "ec-weekly-oil-bulletin-2026-12-08",
+  "layer": "external",
+  "source_release": "European Commission Weekly Oil Bulletin, price history from 2005, duties and taxes, and the Italian methodological note, as served on 8 December 2026",
+  "source_url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
+  "files": [
+    {
+      "path": "raw/Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx",
+      "url": "https://energy.ec.europa.eu/document/download/906e60ca-8b6a-44e7-8589-652854d2fd3f_en?filename=Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx"
+    },
+    {
+      "path": "raw/Oil_Bulletin_Duties_and_taxes.xlsx",
+      "url": "https://energy.ec.europa.eu/document/download/ccdc6e96-6792-40cb-b0b4-b6609f1e30d0_en?filename=Oil_Bulletin_Duties_and_taxes.xlsx"
+    },
+    {
+      "path": "raw/2014_italy_notes.pdf",
+      "url": "https://energy.ec.europa.eu/document/download/eecb8488-6a38-4df2-9fd9-b1ca658f5ebf_en?filename=2014_italy_notes.pdf"
+    }
+  ]
+}

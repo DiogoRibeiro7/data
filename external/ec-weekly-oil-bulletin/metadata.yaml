@@ -1,0 +1,27 @@
+schema_version: 1
+status: external-reference
+id: ec-weekly-oil-bulletin
+title: "European Commission Weekly Oil Bulletin: consumer prices of petroleum products with and without taxes, EU member states, weekly from 2005"
+publisher: "European Commission, Directorate-General for Energy"
+source_url: "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en"
+license:
+  name: "Commission reuse policy (Commission Decision 2011/833/EU), CC BY 4.0"
+  url: "https://commission.europa.eu/legal-notice_en"
+redistribution: allowed-with-attribution
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: allowed-with-attribution
+  attribution_required: true
+  note: >-
+    Member states report weekly consumer prices of Euro-super 95, automotive gas oil, heating gas
+    oil, fuel oils and LPG, with and without taxes, under Council Decision 1999/280/EC and Commission
+    Decision 1999/566/EC; the Commission publishes them in euro per 1,000 litres (euro per tonne for
+    fuel oils). The price history workbook (Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx)
+    covers 2005 onwards and is replaced in place every week at a fixed document address, so the bytes
+    are stored as a dated dataset snapshot. The duties and taxes workbook holds the current VAT and
+    excise rates by country. Country methodological notes (PDF) describe each national survey; the
+    Italian note is stored with the snapshot. Shell access to energy.ec.europa.eu is refused from
+    some environments, so the snapshot is acquired in GitHub Actions.
+consumers:
+  - medium-research-lab/eu-tax-incidence

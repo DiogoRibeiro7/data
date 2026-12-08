@@ -178,6 +178,28 @@
       "path": "datasets/ec-cohesion-absorption-2026-12-01"
     },
     {
+      "id": "ec-weekly-oil-bulletin-2026-12-08",
+      "title": "European Commission Weekly Oil Bulletin: consumer prices of petroleum products with and without taxes, EU member states, weekly from 2005 (snapshot 2026-12-08)",
+      "description": "Exact upstream files behind the external reference ec-weekly-oil-bulletin, downloaded on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 3 files.",
+      "domain": [
+        "energy",
+        "prices",
+        "taxation",
+        "europe"
+      ],
+      "snapshot": "3 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/65be6e4f17f2115e657802d10e4e06d4c3492324/acquisitions/contracts/ec-weekly-oil-bulletin-2026-12-08.json",
+      "source": {
+        "publisher": "European Commission, Directorate-General for Energy",
+        "url": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en"
+      },
+      "license": {
+        "name": "Commission reuse policy (Commission Decision 2011/833/EU), CC BY 4.0",
+        "url": "https://commission.europa.eu/legal-notice_en",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/ec-weekly-oil-bulletin-2026-12-08"
+    },
+    {
       "id": "ecb-distributional-wealth-accounts-2026-12-01",
       "title": "ECB Distributional Wealth Accounts: household net wealth, assets and liabilities by wealth group, euro area and countries, 2009-Q1 to 2026-Q2",
       "description": "Household net wealth and its components (deposits, debt securities, equity and investment fund shares, pension and life insurance entitlements, housing, business wealth, loans for house purchase, other loans, total assets and liabilities) by wealth group (bottom 50%, deciles 6 to 10), shares of net wealth of the bottom 50%, top 10% and top 5%, and the Gini coefficient, for the euro area at fixed composition (EA20 code I9, EA21 code I10) and 21 reporting countries, quarterly from 2009-Q1. One exact SDMX-CSV response (observations only), 118,920 rows; no transformation.",

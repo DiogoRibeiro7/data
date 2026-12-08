@@ -707,6 +707,21 @@
       "title": "European Commission cohesion open data: payments, selection and spending of the 2007-2013, 2014-2020 and 2021-2027 programmes"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "ec-weekly-oil-bulletin-2026-12-08",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "ec-weekly-oil-bulletin-2026-12-08",
+      "replacement_chain": [
+        "ec-weekly-oil-bulletin-2026-12-08"
+      ],
+      "status": "active",
+      "title": "European Commission Weekly Oil Bulletin: consumer prices of petroleum products with and without taxes, EU member states, weekly from 2005 (snapshot 2026-12-08)"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -1926,8 +1941,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 73,
-    "active_count": 89,
-    "canonical_dataset_count": 89,
+    "active_count": 90,
+    "canonical_dataset_count": 90,
     "current_consumer_relationship_count": 73,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
