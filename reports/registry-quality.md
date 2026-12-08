@@ -5,21 +5,21 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **83**
-- Canonical files: **794**
-- Files with verified SHA-256: **794**
-- Canonical datasets with complete licence metadata: **83**
+- Canonical datasets: **87**
+- Canonical files: **800**
+- Files with verified SHA-256: **800**
+- Canonical datasets with complete licence metadata: **87**
 
 ## External sources
 
-- External source records: **151**
-- Redistribution resolved / unresolved: **86 / 65**
+- External source records: **155**
+- Redistribution resolved / unresolved: **90 / 65**
 - Sources pinned to an immutable Git commit: **34**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **66**
-- Source usage references: **161**
+- Referenced consumer repositories: **68**
+- Source usage references: **166**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -38,6 +38,7 @@ External source usage annotations:
 - `medium-blog/dynamic-pricing-london`
 - `medium-blog/estado-novo-legacy`
 - `medium-blog/europe-industrial-regions`
+- `medium-blog/fossil-plant-closures`
 - `medium-blog/glmm-laplace-vs-quadrature`
 - `medium-blog/growth-finite-world`
 - `medium-blog/iberian-exception-prices`
@@ -77,6 +78,7 @@ External source usage annotations:
 - `medium-blog/us-germany-gdp-gap`
 - `medium-blog/wild-bootstrap-few-treated`
 - `medium-blog/wind-auctions-winners-curse`
+- `medium-blog/wind-farm-ageing`
 - `medium-blog/wind-solar-droughts`
 - `medium-blog/wind-solar-elcc`
 - `medium-statistical-dynamics`
@@ -96,8 +98,8 @@ External source usage annotations:
 - Pinned contracts: **73 / 73**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **69**
-- Canonical datasets with zero active consumers: **14**
-- Canonical dataset adoption coverage: **83%**
+- Canonical datasets with zero active consumers: **18**
+- Canonical dataset adoption coverage: **79%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -112,15 +114,16 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **83**
-- Added since baseline: **81**
+- Current canonical datasets: **87**
+- Added since baseline: **85**
 - Added with active consumers: **67**
-- Added with exemptions: **17**
+- Added with exemptions: **21**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
 
 - `bls-cpi-rent-us-metros`
+- `bnetza-kraftwerksliste-2026-12-08`
 - `boem-gulf-of-mexico-lease-sale-bids-2026-12-02`
 - `census-acs-housing-costs-msa`
 - `desnz-final-uk-ghg-emissions-1990-2024-by-source`
@@ -128,11 +131,14 @@ Datasets added since baseline:
 - `ec-ameco-autumn-2026-2026-11-27`
 - `ec-cohesion-absorption-2026-12-01`
 - `ecb-distributional-wealth-accounts-2026-12-01`
+- `eia-860-generators-2025-2026-12-08`
+- `eia-923-generation-2025-2026-12-08`
 - `eia-state-electricity-data-2026-12-08`
 - `ember-european-wholesale-prices-2026-12-08`
 - `ember-monthly-electricity-data-2026-12-08`
 - `ember-yearly-electricity-data-2026-12-08`
 - `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07`
+- `ens-stamdataregister-vindkraftanlaeg-2026-12-08`
 - `european-football-club-control-2026-27`
 - `eurostat-debt-adjustment-incidence-2026-12-01`
 - `eurostat-engel-basic-needs-2026-12-06`
@@ -204,12 +210,16 @@ Datasets added since baseline:
 
 Adoption exemptions:
 
+- `bnetza-kraftwerksliste-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/d170b186c1c83e9c8d1292fa46e5d2c48a7a5c40/data_sources/fossil-plant-closures.json. medium-blog/fossil-plant-closures switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `desnz-final-uk-ghg-emissions-1990-2024-by-source`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/desnz-final-uk-ghg-emissions-1990-2024-by-source.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `eia-860-generators-2025-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/d170b186c1c83e9c8d1292fa46e5d2c48a7a5c40/data_sources/fossil-plant-closures.json. medium-blog/fossil-plant-closures, medium-blog/wind-farm-ageing switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `eia-923-generation-2025-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/12e82b56cc0b195da6d3d5049d02353fb8bf0121/data_sources/wind-farm-ageing.json. medium-blog/wind-farm-ageing switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eia-state-electricity-data-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eia-state-electricity-data-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `ember-european-wholesale-prices-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/7e7962d3caed09b787d1dd7388665b6c0058c607/acquisitions/contracts/ember-european-wholesale-prices-2026-12-08.json. medium-blog/iberian-exception-prices switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `ember-monthly-electricity-data-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/7e7962d3caed09b787d1dd7388665b6c0058c607/acquisitions/contracts/ember-monthly-electricity-data-2026-12-08.json. medium-blog/iberian-exception-prices switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `ember-yearly-electricity-data-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/ember-yearly-electricity-data-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/model-swap-tails, medium-blog/post-cutoff-forecasting, medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `ens-stamdataregister-vindkraftanlaeg-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/12e82b56cc0b195da6d3d5049d02353fb8bf0121/data_sources/wind-farm-ageing.json. medium-blog/wind-farm-ageing switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-power-sector-co2-crf1a1a-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eurostat-power-sector-co2-crf1a1a-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `geonames-cities15000-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/346d606647741ec3fb46b3c2bd0eb029161a5412/data_sources/geonames-cities15000.json. medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `ine-portugal-new-lease-rents`: Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.

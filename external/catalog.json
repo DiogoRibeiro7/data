@@ -160,6 +160,22 @@
       "path": "external/bis-portugal-residential-property-indices"
     },
     {
+      "id": "bnetza-kraftwerksliste",
+      "title": "Bundesnetzagentur, Kraftwerksliste: power plants in Germany with 10 MW or more per site, in operation, in reserve and closed",
+      "publisher": "Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen",
+      "source_url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/start.html",
+      "license": {
+        "name": "Datenlizenz Deutschland – Namensnennung – Version 2.0 (the Bundesnetzagentur licenses its .xls, .xlsx and .csv data under it unless otherwise indicated)",
+        "url": "https://www.govdata.de/dl-de/by-2-0"
+      },
+      "redistribution": "allowed-with-attribution",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/fossil-plant-closures"
+      ],
+      "path": "external/bnetza-kraftwerksliste"
+    },
+    {
       "id": "bnetza-onshore-wind-tenders",
       "title": "Bundesnetzagentur onshore wind tenders under the EEG: round statistics and results, May 2017 onward",
       "publisher": "Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen",
@@ -511,6 +527,23 @@
       "path": "external/ecb-portugal-mortgage-borrowing-cost"
     },
     {
+      "id": "eia-860-generators",
+      "title": "EIA-860 Annual Electric Generator Report: operable, proposed and retired generators, annual files 2011-2025",
+      "publisher": "U.S. Energy Information Administration",
+      "source_url": "https://www.eia.gov/electricity/data/eia860/",
+      "license": {
+        "name": "U.S. federal government work (public domain)",
+        "url": "https://www.eia.gov/about/copyrights_reuse.php"
+      },
+      "redistribution": "public-domain-federal-work",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/fossil-plant-closures",
+        "medium-blog/wind-farm-ageing"
+      ],
+      "path": "external/eia-860-generators"
+    },
+    {
       "id": "eia-861-annual-electric-power-industry-report",
       "title": "Form EIA-861 annual electric power industry report, detailed data files 2013-2025 (reliability, net metering)",
       "publisher": "U.S. Energy Information Administration",
@@ -526,6 +559,22 @@
         "medium-blog/rooftop-solar-diffusion"
       ],
       "path": "external/eia-861-annual-electric-power-industry-report"
+    },
+    {
+      "id": "eia-923-generation",
+      "title": "EIA-923 (EIA-906/920 before 2008) Power Plant Operations Report: net generation by plant and energy source, annual files 2001-2025",
+      "publisher": "U.S. Energy Information Administration",
+      "source_url": "https://www.eia.gov/electricity/data/eia923/",
+      "license": {
+        "name": "U.S. federal government work (public domain)",
+        "url": "https://www.eia.gov/about/copyrights_reuse.php"
+      },
+      "redistribution": "public-domain-federal-work",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/wind-farm-ageing"
+      ],
+      "path": "external/eia-923-generation"
     },
     {
       "id": "eia-930-hourly-electric-grid-monitor",
@@ -626,6 +675,22 @@
         "medium-blog/post-cutoff-forecasting"
       ],
       "path": "external/energy-charts-electricity-load"
+    },
+    {
+      "id": "ens-stamdataregister-vindkraftanlaeg",
+      "title": "Energistyrelsen (Danish Energy Agency), Stamdataregister for vindkraftanlæg: master data register of wind turbines, current and decommissioned turbines with production",
+      "publisher": "Energistyrelsen (Danish Energy Agency)",
+      "source_url": "https://ens.dk/en/analyses-and-statistics/overview-energy-sector",
+      "license": {
+        "name": "Terms of ens.dk: material other than images may be copied free of charge, with Energistyrelsen named as the source and without altering its content",
+        "url": "https://ens.dk/om-os/om-ensdk"
+      },
+      "redistribution": "permitted-with-attribution",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/wind-farm-ageing"
+      ],
+      "path": "external/ens-stamdataregister-vindkraftanlaeg"
     },
     {
       "id": "epoch-llm-benchmark-efficiency",

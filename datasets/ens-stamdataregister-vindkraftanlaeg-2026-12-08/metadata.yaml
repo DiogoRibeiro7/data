@@ -1,0 +1,42 @@
+schema_version: 1
+id: ens-stamdataregister-vindkraftanlaeg-2026-12-08
+title: 'Energistyrelsen (Danish Energy Agency), Stamdataregister for vindkraftanlæg: master data register
+  of wind turbines, current and decommissioned turbines with production (snapshot 2026-12-08)'
+description: Exact upstream files behind the external reference ens-stamdataregister-vindkraftanlaeg,
+  downloaded on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read
+  immutable bytes instead of the live host. 3 files.
+domain:
+- energy
+- electricity
+- wind
+- denmark
+source:
+  publisher: Energistyrelsen (Danish Energy Agency)
+  url: https://ens.dk/en/analyses-and-statistics/overview-energy-sector
+  retrieved_at: '2026-12-08'
+  snapshot: 3 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/12e82b56cc0b195da6d3d5049d02353fb8bf0121/data_sources/wind-farm-ageing.json
+license:
+  name: 'Terms of ens.dk: material other than images may be copied free of charge, with Energistyrelsen
+    named as the source and without altering its content'
+  url: https://ens.dk/om-os/om-ensdk
+  redistribution: allowed
+files:
+- path: raw/ens_vinddata.xlsx
+  role: raw
+  format: xlsx
+  compression: null
+  sha256: 167e8bf514f13cfd7d69846bcda97d64824e8213304c5c9d92b26ce8c772fba9
+  notes: 'Exact upstream file, 2,579,350 bytes. URL: https://ens.dk/media/8748/download'
+- path: raw/ens_parkproduktion.xlsx
+  role: raw
+  format: xlsx
+  compression: null
+  sha256: fb9ebc0a18ec1914b5abe176d5930391bf887a70c0eb8b154c4fa645c4e32995
+  notes: 'Exact upstream file, 182,718 bytes. URL: https://ens.dk/media/8747/download'
+- path: raw/ens_historiske_vinddata.xlsx
+  role: raw
+  format: xlsx
+  compression: null
+  sha256: e08632169f78cbfe6cbe6eb9c8c15cc21ac4c1bab9c7478115a3c8afe9fe92b4
+  notes: 'Exact upstream file, 1,280,243 bytes. URL: https://ens.dk/media/8746/download'
+lineage: []

@@ -25,6 +25,27 @@
       "path": "datasets/bls-cpi-rent-us-metros"
     },
     {
+      "id": "bnetza-kraftwerksliste-2026-12-08",
+      "title": "Bundesnetzagentur, Kraftwerksliste: power plants in Germany with 10 MW or more per site, in operation, in reserve and closed (snapshot 2026-12-08)",
+      "description": "Exact upstream files behind the external reference bnetza-kraftwerksliste, downloaded on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
+      "domain": [
+        "energy",
+        "electricity",
+        "germany"
+      ],
+      "snapshot": "1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/d170b186c1c83e9c8d1292fa46e5d2c48a7a5c40/data_sources/fossil-plant-closures.json",
+      "source": {
+        "publisher": "Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen",
+        "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/start.html"
+      },
+      "license": {
+        "name": "Datenlizenz Deutschland – Namensnennung – Version 2.0 (the Bundesnetzagentur licenses its .xls, .xlsx and .csv data under it unless otherwise indicated)",
+        "url": "https://www.govdata.de/dl-de/by-2-0",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/bnetza-kraftwerksliste-2026-12-08"
+    },
+    {
       "id": "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
       "title": "BOEM Gulf of America (Gulf of Mexico) oil and gas lease sale bids, sales 231 to BBG3 (snapshot 2026-12-01)",
       "description": "Exact upstream files behind the external reference boem-gulf-of-mexico-lease-sale-bids, downloaded on 2026-12-01 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 23 files.",
@@ -179,6 +200,48 @@
       "path": "datasets/ecb-distributional-wealth-accounts-2026-12-01"
     },
     {
+      "id": "eia-860-generators-2025-2026-12-08",
+      "title": "EIA-860 Annual Electric Generator Report: operable, proposed and retired generators, annual files 2011-2025 (snapshot 2026-12-08)",
+      "description": "Exact upstream files behind the external reference eia-860-generators, downloaded on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
+      "domain": [
+        "energy",
+        "electricity",
+        "united-states"
+      ],
+      "snapshot": "1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/d170b186c1c83e9c8d1292fa46e5d2c48a7a5c40/data_sources/fossil-plant-closures.json",
+      "source": {
+        "publisher": "U.S. Energy Information Administration",
+        "url": "https://www.eia.gov/electricity/data/eia860/"
+      },
+      "license": {
+        "name": "U.S. federal government work (public domain)",
+        "url": "https://www.eia.gov/about/copyrights_reuse.php",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eia-860-generators-2025-2026-12-08"
+    },
+    {
+      "id": "eia-923-generation-2025-2026-12-08",
+      "title": "EIA-923 (EIA-906/920 before 2008) Power Plant Operations Report: net generation by plant and energy source, annual files 2001-2025 (snapshot 2026-12-08)",
+      "description": "Exact upstream files behind the external reference eia-923-generation, downloaded on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
+      "domain": [
+        "energy",
+        "electricity",
+        "united-states"
+      ],
+      "snapshot": "1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/12e82b56cc0b195da6d3d5049d02353fb8bf0121/data_sources/wind-farm-ageing.json",
+      "source": {
+        "publisher": "U.S. Energy Information Administration",
+        "url": "https://www.eia.gov/electricity/data/eia923/"
+      },
+      "license": {
+        "name": "U.S. federal government work (public domain)",
+        "url": "https://www.eia.gov/about/copyrights_reuse.php",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eia-923-generation-2025-2026-12-08"
+    },
+    {
       "id": "eia-state-electricity-data-2026-12-08",
       "title": "EIA state electricity historical tables: power-sector CO2, SO2 and NOx by state 1990-2024, net generation by state and energy source 1990-2025, and retail sales by state 1990-2025 (snapshot 2026-12-08)",
       "description": "Exact upstream files behind the external reference eia-state-electricity-data, downloaded on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 4 files.",
@@ -286,6 +349,28 @@
         "redistribution": "allowed"
       },
       "path": "datasets/energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07"
+    },
+    {
+      "id": "ens-stamdataregister-vindkraftanlaeg-2026-12-08",
+      "title": "Energistyrelsen (Danish Energy Agency), Stamdataregister for vindkraftanlæg: master data register of wind turbines, current and decommissioned turbines with production (snapshot 2026-12-08)",
+      "description": "Exact upstream files behind the external reference ens-stamdataregister-vindkraftanlaeg, downloaded on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 3 files.",
+      "domain": [
+        "energy",
+        "electricity",
+        "wind",
+        "denmark"
+      ],
+      "snapshot": "3 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/12e82b56cc0b195da6d3d5049d02353fb8bf0121/data_sources/wind-farm-ageing.json",
+      "source": {
+        "publisher": "Energistyrelsen (Danish Energy Agency)",
+        "url": "https://ens.dk/en/analyses-and-statistics/overview-energy-sector"
+      },
+      "license": {
+        "name": "Terms of ens.dk: material other than images may be copied free of charge, with Energistyrelsen named as the source and without altering its content",
+        "url": "https://ens.dk/om-os/om-ensdk",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/ens-stamdataregister-vindkraftanlaeg-2026-12-08"
     },
     {
       "id": "european-football-club-control-2026-27",

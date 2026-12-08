@@ -1,0 +1,14 @@
+{
+  "dataset_id": "eia-923-generation-2025-2026-12-08",
+  "external_record": "eia-923-generation",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/12e82b56cc0b195da6d3d5049d02353fb8bf0121/data_sources/wind-farm-ageing.json",
+  "paths": [
+    "f923_2025.zip"
+  ],
+  "domain": [
+    "energy",
+    "electricity",
+    "united-states"
+  ],
+  "allow_revised": false
+}

@@ -1,0 +1,29 @@
+schema_version: 1
+id: bnetza-kraftwerksliste-2026-12-08
+title: 'Bundesnetzagentur, Kraftwerksliste: power plants in Germany with 10 MW or more per site, in operation,
+  in reserve and closed (snapshot 2026-12-08)'
+description: Exact upstream files behind the external reference bnetza-kraftwerksliste, downloaded on
+  2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable
+  bytes instead of the live host. 1 files.
+domain:
+- energy
+- electricity
+- germany
+source:
+  publisher: Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen
+  url: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/start.html
+  retrieved_at: '2026-12-08'
+  snapshot: 1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/d170b186c1c83e9c8d1292fa46e5d2c48a7a5c40/data_sources/fossil-plant-closures.json
+license:
+  name: Datenlizenz Deutschland – Namensnennung – Version 2.0 (the Bundesnetzagentur licenses its .xls,
+    .xlsx and .csv data under it unless otherwise indicated)
+  url: https://www.govdata.de/dl-de/by-2-0
+  redistribution: allowed
+files:
+- path: raw/bnetza_kraftwerksliste_2026-11-05.xlsx
+  role: raw
+  format: xlsx
+  compression: null
+  sha256: b27a4ada1b89957b40a974d901910ac1c997e4ea4159fc3ce2ecc9c973957267
+  notes: 'Exact upstream file, 392,569 bytes. URL: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile&v=18'
+lineage: []

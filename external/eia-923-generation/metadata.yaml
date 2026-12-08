@@ -1,0 +1,131 @@
+schema_version: 1
+status: external-reference
+id: eia-923-generation
+title: 'EIA-923 (EIA-906/920 before 2008) Power Plant Operations Report: net generation by plant and energy source, annual
+  files 2001-2025'
+publisher: U.S. Energy Information Administration
+source_url: https://www.eia.gov/electricity/data/eia923/
+license:
+  name: U.S. federal government work (public domain)
+  url: https://www.eia.gov/about/copyrights_reuse.php
+redistribution: public-domain-federal-work
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: public-domain-federal-work
+  attribution_required: false
+  note: 'One zip per year: f906920_YYYY.zip for 2001-2007 (Form EIA-906/920) and f923_YYYY.zip for 2008-2025 (Form EIA-923),
+    each with the annual workbook of generation and fuel consumption by plant, prime mover and energy source (header rows
+    differ between years). Years up to 2024 sit in the archive folder and are downloaded and checked by SHA-256 at each run.
+    The 2025 file sits in the current folder and moves to the archive when EIA publishes the next year, so its bytes are stored
+    as the dataset snapshot eia-923-generation-2025-2026-12-08.'
+consumers:
+- medium-blog/wind-farm-ageing
+medium_blog:
+  contracts:
+  - folder: wind-farm-ageing
+    contract: data_sources/wind-farm-ageing.json
+    branch: wind-farm-ageing
+    uses: net generation of US wind plants by year, 2001-2025, for the ageing panel
+  retrieved: '2026-12-05'
+  files:
+  - path: f906920_2001.zip
+    url: https://www.eia.gov/electricity/data/eia923/archive/xls/f906920_2001.zip
+    bytes: 2026962
+    sha256: 1822ad2334a08ef0280591939d03bc4e53def8710ee61ceb037f82c2f96b56e4
+  - path: f906920_2002.zip
+    url: https://www.eia.gov/electricity/data/eia923/archive/xls/f906920_2002.zip
+    bytes: 2488575
+    sha256: e79c9688c501f98b27af91ea6caf76a7f79ba52b1862ff80ee2f0413e355e311
+  - path: f906920_2003.zip
+    url: https://www.eia.gov/electricity/data/eia923/archive/xls/f906920_2003.zip
+    bytes: 2761192
+    sha256: 70f5faa45d51285bbe7cd5ffa2261eaa8914cbdf3e13a586b8483ceb48fdb213
+  - path: f906920_2004.zip
+    url: https://www.eia.gov/electricity/data/eia923/archive/xls/f906920_2004.zip
+    bytes: 2923730
+    sha256: 0ea4f28a1347850c9d82aec228d9f2f968d34b923eb8c25cc1c9aa094cc64263
+  - path: f906920_2005.zip
+    url: https://www.eia.gov/electricity/data/eia923/archive/xls/f906920_2005.zip
+    bytes: 3364457
+    sha256: fc965f5e874d8d3877956cf73eb043154200e4fe457daac247402ce0ef52fca9
+  - path: f906920_2006.zip
+    url: https://www.eia.gov/electricity/data/eia923/archive/xls/f906920_2006.zip
+    bytes: 3194891
+    sha256: b35784f795048a6a00edba0c7e145728c57a68db293cd10124f85ec27ae62d01
+  - path: f906920_2007.zip
+    url: https://www.eia.gov/electricity/data/eia923/archive/xls/f906920_2007.zip
+    bytes: 3097802
+    sha256: 7fd24dcaa8a315bfb4f7edc447bccf1400e93ded9b43d24c46965abe4ff74b54
+  - path: f923_2008.zip
+    url: https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2008.zip
+    bytes: 12029482
+    sha256: 6fe3a6f2f869d5413d3af44482a8afe2aa7494f22aef41db0f3831ced8842ee0
+  - path: f923_2009.zip
+    url: https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2009.zip
+    bytes: 10106774
+    sha256: d768350c38da663d19e82e2b0737ccc9dcfa7d6253c44a1cb10c5434c26733df
+  - path: f923_2010.zip
+    url: https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2010.zip
+    bytes: 11004016
+    sha256: ad78232bbc2cbc32fe91fc27539e7f7506ef216c7ab2feea45375182be1967ca
+  - path: f923_2011.zip
+    url: https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2011.zip
+    bytes: 20002292
+    sha256: cc1dfd5a90c0b49c7e853cb03d84a51b97aa6d330070e4a1af65fb4abc10e828
+  - path: f923_2012.zip
+    url: https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2012.zip
+    bytes: 17886184
+    sha256: 99e936f3eab3c3883197b2a8950353cf1fb55d6b8efeeacc8bb891871bbcd066
+  - path: f923_2013.zip
+    url: https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2013.zip
+    bytes: 18854113
+    sha256: 60b14d0587ff600861c2761f4133c86b8404bc86abf09816737484f49ba3ad66
+  - path: f923_2014.zip
+    url: https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2014.zip
+    bytes: 20951748
+    sha256: 9e91ff0acd4163230d0c248171d6b7bb7c79047122d4802446f158c852af20d7
+  - path: f923_2015.zip
+    url: https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2015.zip
+    bytes: 20071619
+    sha256: da903cbf95e36c2e047356e56c8ce2f2dd2c8bcda701b52c0854200048ead0f3
+  - path: f923_2016.zip
+    url: https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2016.zip
+    bytes: 19648061
+    sha256: 86a306a07db6f3f7f19c898694c735bef7ce94fc254a088a305570547006fdbe
+  - path: f923_2017.zip
+    url: https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2017.zip
+    bytes: 21584197
+    sha256: 36a30bf77c40b9e8651967afe14c619904769fe4b67e3ec4785e218dfde0ac1f
+  - path: f923_2018.zip
+    url: https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2018.zip
+    bytes: 21305966
+    sha256: 44e6447730d755fb5d41d6c0c91e34ae0b9fab9f8b4c17559627bdad1e030007
+  - path: f923_2019.zip
+    url: https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2019.zip
+    bytes: 21885522
+    sha256: c2fd692e7994dda8e7b04645c3cac4881c471003d417d8419da20ba015be7cce
+  - path: f923_2020.zip
+    url: https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2020.zip
+    bytes: 21465660
+    sha256: b8c6516cc0ae306abffc03a4af393de496d52b84b41347521f7acb184a4f7bf9
+  - path: f923_2021.zip
+    url: https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2021.zip
+    bytes: 22281584
+    sha256: 9db69876593a669a0a02aa67ea3abaebf7dc0ea961424912c75156432851ccd8
+  - path: f923_2022.zip
+    url: https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2022.zip
+    bytes: 22871857
+    sha256: 2f030b7da3802b9310ecd93ef98014890d3519e6d1db55e5a49173121e5e82e4
+  - path: f923_2023.zip
+    url: https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2023.zip
+    bytes: 22359936
+    sha256: f96326c003bcdc0534144718c96fa8c31f803190e92b936b97d210db27acc557
+  - path: f923_2024.zip
+    url: https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2024.zip
+    bytes: 22755334
+    sha256: 272055f2d748f6486fc3076abd5a40ec736dbff45458bdb4c895761278c50f2b
+  - path: f923_2025.zip
+    url: https://www.eia.gov/electricity/data/eia923/xls/f923_2025.zip
+    bytes: 23340452
+    sha256: 1bff7092a86f6678c069c986829da5a23104048fc1aafb65b0776e3c904284de

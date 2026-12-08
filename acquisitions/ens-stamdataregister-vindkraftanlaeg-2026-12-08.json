@@ -1,0 +1,15 @@
+{
+  "dataset_id": "ens-stamdataregister-vindkraftanlaeg-2026-12-08",
+  "external_record": "ens-stamdataregister-vindkraftanlaeg",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/12e82b56cc0b195da6d3d5049d02353fb8bf0121/data_sources/wind-farm-ageing.json",
+  "paths": [
+    "ens_"
+  ],
+  "domain": [
+    "energy",
+    "electricity",
+    "wind",
+    "denmark"
+  ],
+  "allow_revised": false
+}
