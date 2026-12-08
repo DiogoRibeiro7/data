@@ -1,0 +1,704 @@
+{
+ "source": "Bundesnetzagentur, Marktstammdatenregister",
+ "source_page": "https://www.marktstammdatenregister.de/MaStR/Datendownload",
+ "licence": "Datenlizenz Deutschland - Namensnennung - Version 2.0 (dl-de/by-2-0)",
+ "raw_file": "Gesamtdatenexport_20261001_26.1.zip",
+ "raw_url": "https://download.marktstammdatenregister.de/Stichtag/Gesamtdatenexport_20261001_26.1.zip",
+ "raw_bytes": 3218297640,
+ "raw_sha256": "3084c3849082b3fda1e21e0067e8b678542dc6f35980bf1edb63996d2578ebbf",
+ "raw_members_read": [
+  {
+   "name": "EinheitenSolar_1.xml",
+   "bytes": 369798758,
+   "compressed": 18349609,
+   "crc32": "f566059a"
+  },
+  {
+   "name": "EinheitenSolar_2.xml",
+   "bytes": 368605408,
+   "compressed": 18319084,
+   "crc32": "24127640"
+  },
+  {
+   "name": "EinheitenSolar_3.xml",
+   "bytes": 367441844,
+   "compressed": 18412140,
+   "crc32": "2d705035"
+  },
+  {
+   "name": "EinheitenSolar_4.xml",
+   "bytes": 366218144,
+   "compressed": 18165574,
+   "crc32": "ff9d0079"
+  },
+  {
+   "name": "EinheitenSolar_5.xml",
+   "bytes": 365670110,
+   "compressed": 18100443,
+   "crc32": "bf8bff77"
+  },
+  {
+   "name": "EinheitenSolar_6.xml",
+   "bytes": 365616366,
+   "compressed": 18165531,
+   "crc32": "4bd4634f"
+  },
+  {
+   "name": "EinheitenSolar_7.xml",
+   "bytes": 365422168,
+   "compressed": 18020523,
+   "crc32": "4f49de04"
+  },
+  {
+   "name": "EinheitenSolar_8.xml",
+   "bytes": 365188788,
+   "compressed": 18033495,
+   "crc32": "3f7d3f54"
+  },
+  {
+   "name": "EinheitenSolar_9.xml",
+   "bytes": 364530018,
+   "compressed": 18022800,
+   "crc32": "4f14725c"
+  },
+  {
+   "name": "EinheitenSolar_10.xml",
+   "bytes": 364824938,
+   "compressed": 18058537,
+   "crc32": "cd17e857"
+  },
+  {
+   "name": "EinheitenSolar_11.xml",
+   "bytes": 364282542,
+   "compressed": 17992037,
+   "crc32": "882844bf"
+  },
+  {
+   "name": "EinheitenSolar_12.xml",
+   "bytes": 364716782,
+   "compressed": 18007222,
+   "crc32": "3f5e43d9"
+  },
+  {
+   "name": "EinheitenSolar_13.xml",
+   "bytes": 365011796,
+   "compressed": 18076277,
+   "crc32": "f7b733b0"
+  },
+  {
+   "name": "EinheitenSolar_14.xml",
+   "bytes": 364801604,
+   "compressed": 18118511,
+   "crc32": "9f68c472"
+  },
+  {
+   "name": "EinheitenSolar_15.xml",
+   "bytes": 364480304,
+   "compressed": 18173947,
+   "crc32": "654769de"
+  },
+  {
+   "name": "EinheitenSolar_16.xml",
+   "bytes": 364346354,
+   "compressed": 18107313,
+   "crc32": "4866107f"
+  },
+  {
+   "name": "EinheitenSolar_17.xml",
+   "bytes": 363424942,
+   "compressed": 17985132,
+   "crc32": "5b284bcf"
+  },
+  {
+   "name": "EinheitenSolar_18.xml",
+   "bytes": 364631528,
+   "compressed": 18234600,
+   "crc32": "ee363b6a"
+  },
+  {
+   "name": "EinheitenSolar_19.xml",
+   "bytes": 364863956,
+   "compressed": 18378047,
+   "crc32": "ad4bfe9d"
+  },
+  {
+   "name": "EinheitenSolar_20.xml",
+   "bytes": 363746884,
+   "compressed": 18003470,
+   "crc32": "b8c849d2"
+  },
+  {
+   "name": "EinheitenSolar_21.xml",
+   "bytes": 364495958,
+   "compressed": 17749861,
+   "crc32": "6ac0f6a1"
+  },
+  {
+   "name": "EinheitenSolar_22.xml",
+   "bytes": 362419784,
+   "compressed": 17736998,
+   "crc32": "469be9ca"
+  },
+  {
+   "name": "EinheitenSolar_23.xml",
+   "bytes": 362255310,
+   "compressed": 17614626,
+   "crc32": "02404586"
+  },
+  {
+   "name": "EinheitenSolar_24.xml",
+   "bytes": 359889736,
+   "compressed": 17443496,
+   "crc32": "3c7ac590"
+  },
+  {
+   "name": "EinheitenSolar_25.xml",
+   "bytes": 358908594,
+   "compressed": 17350261,
+   "crc32": "7d64fe1e"
+  },
+  {
+   "name": "EinheitenSolar_26.xml",
+   "bytes": 357529278,
+   "compressed": 17306678,
+   "crc32": "3424485b"
+  },
+  {
+   "name": "EinheitenSolar_27.xml",
+   "bytes": 353582914,
+   "compressed": 16815665,
+   "crc32": "c9b6ca45"
+  },
+  {
+   "name": "EinheitenSolar_28.xml",
+   "bytes": 348215042,
+   "compressed": 16225659,
+   "crc32": "7f85fd7f"
+  },
+  {
+   "name": "EinheitenSolar_29.xml",
+   "bytes": 345706148,
+   "compressed": 16141872,
+   "crc32": "87e76601"
+  },
+  {
+   "name": "EinheitenSolar_30.xml",
+   "bytes": 344766574,
+   "compressed": 16098967,
+   "crc32": "9ef3ebb9"
+  },
+  {
+   "name": "EinheitenSolar_31.xml",
+   "bytes": 344007250,
+   "compressed": 16062779,
+   "crc32": "a1342714"
+  },
+  {
+   "name": "EinheitenSolar_32.xml",
+   "bytes": 344700354,
+   "compressed": 16114741,
+   "crc32": "8436d623"
+  },
+  {
+   "name": "EinheitenSolar_33.xml",
+   "bytes": 344220204,
+   "compressed": 16164953,
+   "crc32": "dad4673d"
+  },
+  {
+   "name": "EinheitenSolar_34.xml",
+   "bytes": 344445566,
+   "compressed": 16179849,
+   "crc32": "d0cedf64"
+  },
+  {
+   "name": "EinheitenSolar_35.xml",
+   "bytes": 344995082,
+   "compressed": 16259925,
+   "crc32": "eb881fdf"
+  },
+  {
+   "name": "EinheitenSolar_36.xml",
+   "bytes": 346174816,
+   "compressed": 16421570,
+   "crc32": "63054fe2"
+  },
+  {
+   "name": "EinheitenSolar_37.xml",
+   "bytes": 347372958,
+   "compressed": 16568941,
+   "crc32": "a5fedbe7"
+  },
+  {
+   "name": "EinheitenSolar_38.xml",
+   "bytes": 342597442,
+   "compressed": 16754407,
+   "crc32": "2d37efa9"
+  },
+  {
+   "name": "EinheitenSolar_39.xml",
+   "bytes": 333085074,
+   "compressed": 16571596,
+   "crc32": "f2f2601d"
+  },
+  {
+   "name": "EinheitenSolar_40.xml",
+   "bytes": 325171240,
+   "compressed": 16343713,
+   "crc32": "a8116e9c"
+  },
+  {
+   "name": "EinheitenSolar_41.xml",
+   "bytes": 320393624,
+   "compressed": 16116519,
+   "crc32": "669a19bc"
+  },
+  {
+   "name": "EinheitenSolar_42.xml",
+   "bytes": 316390226,
+   "compressed": 15835604,
+   "crc32": "e8ed9efa"
+  },
+  {
+   "name": "EinheitenSolar_43.xml",
+   "bytes": 316508164,
+   "compressed": 15806886,
+   "crc32": "fd8d2090"
+  },
+  {
+   "name": "EinheitenSolar_44.xml",
+   "bytes": 319697930,
+   "compressed": 16070497,
+   "crc32": "d5363ffc"
+  },
+  {
+   "name": "EinheitenSolar_45.xml",
+   "bytes": 317984390,
+   "compressed": 15929191,
+   "crc32": "e6b78ec9"
+  },
+  {
+   "name": "EinheitenSolar_46.xml",
+   "bytes": 319836900,
+   "compressed": 16055281,
+   "crc32": "b956a4c6"
+  },
+  {
+   "name": "EinheitenSolar_47.xml",
+   "bytes": 323028620,
+   "compressed": 16226444,
+   "crc32": "a4c4667a"
+  },
+  {
+   "name": "EinheitenSolar_48.xml",
+   "bytes": 328898174,
+   "compressed": 16605978,
+   "crc32": "678406ee"
+  },
+  {
+   "name": "EinheitenSolar_49.xml",
+   "bytes": 329802250,
+   "compressed": 16726727,
+   "crc32": "ed04b5e9"
+  },
+  {
+   "name": "EinheitenSolar_50.xml",
+   "bytes": 326879270,
+   "compressed": 16594896,
+   "crc32": "7332a542"
+  },
+  {
+   "name": "EinheitenSolar_51.xml",
+   "bytes": 316926190,
+   "compressed": 15830029,
+   "crc32": "0824b6b7"
+  },
+  {
+   "name": "EinheitenSolar_52.xml",
+   "bytes": 314172864,
+   "compressed": 15589563,
+   "crc32": "0c9f82a8"
+  },
+  {
+   "name": "EinheitenSolar_53.xml",
+   "bytes": 316763072,
+   "compressed": 15740553,
+   "crc32": "47bb63a5"
+  },
+  {
+   "name": "EinheitenSolar_54.xml",
+   "bytes": 314983870,
+   "compressed": 15594563,
+   "crc32": "8392e555"
+  },
+  {
+   "name": "EinheitenSolar_55.xml",
+   "bytes": 315576332,
+   "compressed": 15662325,
+   "crc32": "36e20960"
+  },
+  {
+   "name": "EinheitenSolar_56.xml",
+   "bytes": 315801382,
+   "compressed": 15685884,
+   "crc32": "06e6b5cd"
+  },
+  {
+   "name": "EinheitenSolar_57.xml",
+   "bytes": 320319326,
+   "compressed": 15994139,
+   "crc32": "24c5b692"
+  },
+  {
+   "name": "EinheitenSolar_58.xml",
+   "bytes": 326337812,
+   "compressed": 16319415,
+   "crc32": "e9a3c4e9"
+  },
+  {
+   "name": "EinheitenSolar_59.xml",
+   "bytes": 324870172,
+   "compressed": 16294563,
+   "crc32": "507aecc9"
+  },
+  {
+   "name": "EinheitenSolar_60.xml",
+   "bytes": 313442066,
+   "compressed": 15497693,
+   "crc32": "2cb91587"
+  },
+  {
+   "name": "EinheitenSolar_61.xml",
+   "bytes": 311104546,
+   "compressed": 15262011,
+   "crc32": "ca6da716"
+  },
+  {
+   "name": "EinheitenSolar_62.xml",
+   "bytes": 312145306,
+   "compressed": 15298483,
+   "crc32": "cd03e7fb"
+  },
+  {
+   "name": "EinheitenSolar_63.xml",
+   "bytes": 314476692,
+   "compressed": 15403952,
+   "crc32": "3c971a15"
+  },
+  {
+   "name": "EinheitenSolar_64.xml",
+   "bytes": 313504368,
+   "compressed": 15320934,
+   "crc32": "879521ab"
+  },
+  {
+   "name": "EinheitenSolar_65.xml",
+   "bytes": 314292736,
+   "compressed": 15248941,
+   "crc32": "7d28d031"
+  },
+  {
+   "name": "EinheitenSolar_66.xml",
+   "bytes": 111849918,
+   "compressed": 5367984,
+   "crc32": "3e2ee9b9"
+  },
+  {
+   "name": "Katalogkategorien.xml",
+   "bytes": 19842,
+   "compressed": 1852,
+   "crc32": "26cb63b0"
+  },
+  {
+   "name": "Katalogwerte.xml",
+   "bytes": 414152,
+   "compressed": 28366,
+   "crc32": "4d9b17e6"
+  }
+ ],
+ "columns": {
+  "ags": {
+   "xml": "Gemeindeschluessel",
+   "kind": "text"
+  },
+  "commissioned": {
+   "xml": "Inbetriebnahmedatum",
+   "kind": "month"
+  },
+  "planned": {
+   "xml": "GeplantesInbetriebnahmedatum",
+   "kind": "month"
+  },
+  "registered": {
+   "xml": "Registrierungsdatum",
+   "kind": "month"
+  },
+  "closed": {
+   "xml": "DatumEndgueltigeStilllegung",
+   "kind": "month"
+  },
+  "status": {
+   "xml": "EinheitBetriebsstatus",
+   "kind": "code"
+  },
+  "kind": {
+   "xml": "ArtDerSolaranlage",
+   "kind": "code"
+  },
+  "use": {
+   "xml": "Nutzungsbereich",
+   "kind": "code"
+  },
+  "feed_in": {
+   "xml": "Einspeisungsart",
+   "kind": "code"
+  },
+  "kw_net": {
+   "xml": "Nettonennleistung",
+   "kind": "number"
+  },
+  "kw_gross": {
+   "xml": "Bruttoleistung",
+   "kind": "number"
+  },
+  "kw_inverter": {
+   "xml": "ZugeordneteWirkleistungWechselrichter",
+   "kind": "number"
+  },
+  "storage_on_site": {
+   "xml": "SpeicherAmGleichenOrt",
+   "kind": "flag"
+  },
+  "not_migrated": {
+   "xml": "NichtVorhandenInMigriertenEinheiten",
+   "kind": "flag"
+  }
+ },
+ "codes": {
+  "status": {
+   "31": {
+    "label": "In Planung",
+    "category": "Betriebsstatus",
+    "units": 68565
+   },
+   "35": {
+    "label": "In Betrieb",
+    "category": "Betriebsstatus",
+    "units": 6371995
+   },
+   "37": {
+    "label": "Vorübergehend stillgelegt",
+    "category": "Betriebsstatus",
+    "units": 7837
+   },
+   "38": {
+    "label": "Endgültig stillgelegt",
+    "category": "Betriebsstatus",
+    "units": 87150
+   }
+  },
+  "kind": {
+   "2484": {
+    "label": "Sonstige Solaranlage",
+    "category": "Art der Solaranlage",
+    "units": 154
+   },
+   "2961": {
+    "label": "Steckerfertige Solaranlage (sog. Balkonkraftwerk)",
+    "category": "Art der Solaranlage",
+    "units": 1605657
+   },
+   "852": {
+    "label": "Freiflächensolaranlage",
+    "category": "Art der Solaranlage",
+    "units": 21264
+   },
+   "853": {
+    "label": "Gebäudesolaranlage",
+    "category": "Art der Solaranlage",
+    "units": 4908472
+   }
+  },
+  "use": {
+   "": {
+    "label": "",
+    "category": "",
+    "units": 1852767
+   },
+   "713": {
+    "label": "Haushalt",
+    "category": "SolarNutzungsbereich",
+    "units": 3842043
+   },
+   "714": {
+    "label": "Gewerbe, Handel und Dienstleistungen",
+    "category": "SolarNutzungsbereich",
+    "units": 299670
+   },
+   "715": {
+    "label": "Industrie",
+    "category": "SolarNutzungsbereich",
+    "units": 30479
+   },
+   "716": {
+    "label": "Landwirtschaft",
+    "category": "SolarNutzungsbereich",
+    "units": 299957
+   },
+   "717": {
+    "label": "Öffentliches Gebäude",
+    "category": "SolarNutzungsbereich",
+    "units": 56329
+   },
+   "718": {
+    "label": "Sonstige",
+    "category": "SolarNutzungsbereich",
+    "units": 154302
+   }
+  },
+  "feed_in": {
+   "": {
+    "label": "",
+    "category": "",
+    "units": 18257
+   },
+   "688": {
+    "label": "Volleinspeisung",
+    "category": "Einspeisungsart",
+    "units": 1142709
+   },
+   "689": {
+    "label": "Teileinspeisung (einschließlich Eigenverbrauch)",
+    "category": "Einspeisungsart",
+    "units": 5374581
+   }
+  }
+ },
+ "checks": {
+  "energy_source_2495": 6535547,
+  "system_status_472": 6535547,
+  "units": 6535547
+ },
+ "rows": 6535547,
+ "files": [
+  {
+   "file": "solar_units_land_01.csv.gz",
+   "land": "01",
+   "rows": 224915,
+   "bytes": 1961599,
+   "sha256": "b8243446c55b8446959a9071c4297bb38aee6301509cfc947dd4fff32bee84aa"
+  },
+  {
+   "file": "solar_units_land_02.csv.gz",
+   "land": "02",
+   "rows": 34612,
+   "bytes": 218901,
+   "sha256": "ea7eb9592c518efb03949bdc0ba488207e45f2ca44dd049a75674230310e6c98"
+  },
+  {
+   "file": "solar_units_land_03.csv.gz",
+   "land": "03",
+   "rows": 744502,
+   "bytes": 6503378,
+   "sha256": "7a1136795167e59e3d2cb826c39b0b8c18ed6753b308e3d5c7da9406cb5005df"
+  },
+  {
+   "file": "solar_units_land_04.csv.gz",
+   "land": "04",
+   "rows": 19842,
+   "bytes": 126506,
+   "sha256": "b84fbf709fd3531260334b9d722f125a72fb35d7f3a3fc08d84cb642b9431b93"
+  },
+  {
+   "file": "solar_units_land_05.csv.gz",
+   "land": "05",
+   "rows": 1212604,
+   "bytes": 10416369,
+   "sha256": "6d46b2a9d09703f5ad01526983af18e46a81c434574db616c07b97c2bcaf34b7"
+  },
+  {
+   "file": "solar_units_land_06.csv.gz",
+   "land": "06",
+   "rows": 441779,
+   "bytes": 3789186,
+   "sha256": "203af6918d70eb157fe3b21e05f1ae90c77cb752d93e51510a1bd61a3eddb406"
+  },
+  {
+   "file": "solar_units_land_07.csv.gz",
+   "land": "07",
+   "rows": 387804,
+   "bytes": 3527081,
+   "sha256": "e882643d4602644d69c8ff78deb774e4d5b948528d1a40ce3dc873a0172ccaf3"
+  },
+  {
+   "file": "solar_units_land_08.csv.gz",
+   "land": "08",
+   "rows": 1038242,
+   "bytes": 9762730,
+   "sha256": "6bf5f59235c702c4179c849d268731d8df17a2967d2f8915bbb7738a7cd7a90c"
+  },
+  {
+   "file": "solar_units_land_09.csv.gz",
+   "land": "09",
+   "rows": 1454847,
+   "bytes": 14432309,
+   "sha256": "34709fa7b7477c771b10096abb3c0f4b7461347e90b35c8ef2d8cbef75bcc469"
+  },
+  {
+   "file": "solar_units_land_10.csv.gz",
+   "land": "10",
+   "rows": 78850,
+   "bytes": 613473,
+   "sha256": "7296a175ce75f5bf480c8fcbc89e918dbd7782e8f853b3e03677f405ed64c2c9"
+  },
+  {
+   "file": "solar_units_land_11.csv.gz",
+   "land": "11",
+   "rows": 67681,
+   "bytes": 393039,
+   "sha256": "bcfca707197a028b012ef641c9d700c54c22983ed762f260441fdf5bbe00ea12"
+  },
+  {
+   "file": "solar_units_land_12.csv.gz",
+   "land": "12",
+   "rows": 199175,
+   "bytes": 1710302,
+   "sha256": "c0f3af9426ec0292653dc8f8178f5a0c0da1aeab504ffde14bcbcc815deadced"
+  },
+  {
+   "file": "solar_units_land_13.csv.gz",
+   "land": "13",
+   "rows": 99637,
+   "bytes": 844667,
+   "sha256": "2b823d9845c20c180c0d302adc3e21efaa58a2e1a934a190e4deaa38f4959061"
+  },
+  {
+   "file": "solar_units_land_14.csv.gz",
+   "land": "14",
+   "rows": 236752,
+   "bytes": 1965988,
+   "sha256": "876eb6800ffd5b3fda8785d2fb64e9617dca8373a9222159108c9a59fd0563a2"
+  },
+  {
+   "file": "solar_units_land_15.csv.gz",
+   "land": "15",
+   "rows": 150694,
+   "bytes": 1259824,
+   "sha256": "de9a44383f41f82061fb195979ff12d3dee3d776f1c8b99e60134c85e65aab37"
+  },
+  {
+   "file": "solar_units_land_16.csv.gz",
+   "land": "16",
+   "rows": 143553,
+   "bytes": 1240032,
+   "sha256": "9d7767cd1e2d33b1ccc836aff60622e61d08b555e97315d28e5a0d824a9b402f"
+  },
+  {
+   "file": "solar_units_land_xx.csv.gz",
+   "land": "xx",
+   "rows": 58,
+   "bytes": 844,
+   "sha256": "daf5d991e2fc84381c5e19dee1e8422c8ddf7f2b3e918305de52eb471f62d3ca"
+  }
+ ]
+}
