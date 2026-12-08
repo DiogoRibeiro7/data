@@ -621,6 +621,29 @@
       "path": "datasets/eurostat-government-subsector-accounts-2026-12-01"
     },
     {
+      "id": "eurostat-hicp-constant-tax-2026-12-08",
+      "title": "Eurostat: monthly HICP and HICP at constant tax rates for 95 COICOP classes, with item weights, EU-27 2002-2025, retrieved 8 December 2026",
+      "description": "Seven Eurostat API responses kept byte for byte, for measuring how much of each product tax change in the EU reached consumer prices: the monthly HICP and the monthly HICP at constant tax rates for the 95 four-digit ECOICOP version 1 classes in the 27 member states from 2002 to 2025, and the HICP item weights of the same classes. The difference between the monthly log changes of the two indices is the price change that full and immediate pass-through of that month's tax change would produce. The version 1 series were archived by Eurostat in 2026 and are final. No registry snapshot holds monthly HICP sub-indices or the HICP at constant tax rates.\n",
+      "domain": [
+        "economics",
+        "prices",
+        "taxation",
+        "vat",
+        "eu"
+      ],
+      "snapshot": "API responses retrieved 2026-12-08 with scripts/acquire_eurostat_hicp_constant_tax.py; manifest SHA-256 97a5fcdf7e79c476d45f4c3a24c75ad9f70ff61089a01d6ee6f5bcdeb17475d6",
+      "source": {
+        "publisher": "Eurostat (European Commission)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-hicp-constant-tax-2026-12-08"
+    },
+    {
       "id": "eurostat-income-consumption-wealth-2026-12-01",
       "title": "Eurostat: joint distribution of income, consumption and wealth (propensity to consume and resource shares by quantile), 2010, 2015, 2020",
       "description": "Two exact JSON-stat responses from Eurostat's experimental statistics on the joint distribution of household income, consumption and wealth (statistical matching of the Household Budget Survey, EU-SILC and the Household Finance and Consumption Survey) - the aggregate propensity to consume by income quintile (icw_sr_10) and the shares of households, disposable income, consumption and net wealth by income, consumption and wealth quantiles (icw_res_01), every country and the EU and euro area aggregates, reference years 2010, 2015 and 2020. No transformation.",

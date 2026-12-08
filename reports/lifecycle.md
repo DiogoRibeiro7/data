@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **88**
-- Active: **88**
+- Canonical datasets: **89**
+- Active: **89**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -49,6 +49,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-government-spending-gdp-2026-11-28` | active | -- | eurostat-government-spending-gdp-2026-11-28 | 1 | 0 |
 | `eurostat-government-spending-lines-2026-12-02` | active | -- | eurostat-government-spending-lines-2026-12-02 | 1 | 0 |
 | `eurostat-government-subsector-accounts-2026-12-01` | active | -- | eurostat-government-subsector-accounts-2026-12-01 | 1 | 0 |
+| `eurostat-hicp-constant-tax-2026-12-08` | active | -- | eurostat-hicp-constant-tax-2026-12-08 | 0 | 0 |
 | `eurostat-income-consumption-wealth-2026-12-01` | active | -- | eurostat-income-consumption-wealth-2026-12-01 | 1 | 0 |
 | `eurostat-material-use` | active | -- | eurostat-material-use | 1 | 0 |
 | `eurostat-payroll-contribution-shift-2026-12-08` | active | -- | eurostat-payroll-contribution-shift-2026-12-08 | 0 | 0 |

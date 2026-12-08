@@ -1007,6 +1007,21 @@
       "title": "Eurostat: government accounts by subsector (central, state, local, social security funds), EU27, 1995–2025"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eurostat-hicp-constant-tax-2026-12-08",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-hicp-constant-tax-2026-12-08",
+      "replacement_chain": [
+        "eurostat-hicp-constant-tax-2026-12-08"
+      ],
+      "status": "active",
+      "title": "Eurostat: monthly HICP and HICP at constant tax rates for 95 COICOP classes, with item weights, EU-27 2002-2025, retrieved 8 December 2026"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -1911,8 +1926,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 73,
-    "active_count": 88,
-    "canonical_dataset_count": 88,
+    "active_count": 89,
+    "canonical_dataset_count": 89,
     "current_consumer_relationship_count": 73,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
