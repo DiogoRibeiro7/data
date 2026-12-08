@@ -4,6 +4,8 @@ Source: Direction générale des Finances publiques (DGFiP), https://www.impots.
 
 ## Why the bytes are stored here
 
+DGFiP removed this table from impots.gouv.fr (its address answered 404 on 8 December 2026). The file was retrieved from the Internet Archive capture nearest to 2025-06-01; the capture address is the `url` in `metadata.yaml`. The table states on its first page the date from which it applies.
+
 Consumers used to download these files from the live host, which can change or remove them. These are the exact files listed in the consumer contract, downloaded on 2026-12-08 and checked against it (some differed from the earlier pins, see `metadata.yaml`). The live-host history stays in [`external/dgfip-dmto-rate-tables`](../../external/dgfip-dmto-rate-tables/).
 
 ## Files
