@@ -1,0 +1,22 @@
+schema_version: 1
+status: active
+
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+
+dataset_id: pioneers-and-followers-2026-12-08
+
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: "77ca0b088865ebb9609a9b69d95de0b71ce712b5"
+
+path: datasets/pioneers-and-followers-2026-12-08/raw/entrants.csv
+sha256: "e32f92dc3019884ba45c3a5745d01e0e826be92eef7416676fc02c189e0970a6"
+
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/pioneer-follower-survival/data_sources/pioneers-and-followers-2026-12-08.json
+
+notes: >-
+  Folder pioneer-follower-survival reads raw/entrants.csv. Medium-Blog records the registry
+  commit, URL, size and SHA-256 in data_sources/pioneers-and-followers-2026-12-08.json, and
+  fetch.py stops if any byte differs. The same folder reads 21 Fortune 500 list files through
+  the external record fortune500-lists-cmusam to check the money codes.
