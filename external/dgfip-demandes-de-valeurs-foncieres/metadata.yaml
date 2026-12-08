@@ -1,0 +1,27 @@
+schema_version: 1
+status: external-reference
+id: dgfip-demandes-de-valeurs-foncieres
+title: "DGFiP Demandes de valeurs foncières (DVF): sales of land and buildings recorded from notarial deeds and cadastre, France except Alsace, Moselle and Mayotte, rolling five years"
+publisher: "Direction générale des Finances publiques (DGFiP)"
+source_url: "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres/"
+license:
+  name: "Licence Ouverte / Open Licence 2.0, subject to article R112 A-3 of the Livre des procédures fiscales (décret n° 2018-1350 du 28 décembre 2018)"
+  url: "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0"
+redistribution: restricted-personal-data
+storage: authoritative-upstream
+usage:
+  storage: private-local-cache
+  redistribution: aggregates-only
+  attribution_required: true
+  note: >-
+    DVF lists every sale recorded in the land publicity and cadastre systems over the last five
+    years: date of the deed, nature of the transfer, price, address, cadastral parcel, type of
+    premises, built and land area. DGFiP states that the files contain personal data and that reuse
+    must not allow re-identification of the persons concerned or indexing by external search
+    engines. The raw files are therefore not stored in this public registry. Consumers download the
+    exact files listed in the README, verify them against the pinned checksums, keep them in a
+    private local cache and publish only aggregates. Each half-yearly delivery (April and October)
+    revises the whole history and replaces the files at new dated addresses, so earlier deliveries
+    may disappear upstream.
+consumers:
+  - medium-research-lab/eu-tax-incidence

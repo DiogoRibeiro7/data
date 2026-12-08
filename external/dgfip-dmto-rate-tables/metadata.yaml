@@ -1,0 +1,26 @@
+schema_version: 1
+status: external-reference
+id: dgfip-dmto-rate-tables
+title: "DGFiP tables of registration duty and land publicity tax rates on property sales (DMTO) by département, including the temporary 2025 rise to 5%"
+publisher: "Direction générale des Finances publiques (DGFiP)"
+source_url: "https://www.impots.gouv.fr/droits-denregistrement"
+license:
+  name: "Licence Ouverte / Open Licence 2.0 (Etalab), per the impots.gouv.fr legal notice"
+  url: "https://www.impots.gouv.fr/mentions-legales"
+redistribution: allowed-with-attribution
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: allowed-with-attribution
+  attribution_required: true
+  note: >-
+    DGFiP publishes, for notaries, the rate of the departmental registration duty or land publicity
+    tax voted by each département, with base allowances, rate reductions and optional exemptions.
+    Article 116 of loi n° 2025-127 du 14 février 2025 let départements raise the rate from 4.50% to
+    at most 5% for deeds from 1 April 2025 to 31 March 2028, first-time buyers excluded. DGFiP issued
+    a new table each time a group of deliberations took effect (1 April, 1 May and 1 June 2025, then
+    2026 tables in a dmto/ subfolder). Each table is a PDF replaced at its own dated address; the
+    tables are stored as a dated dataset snapshot. Shell access to impots.gouv.fr is refused from
+    some environments, so the snapshot is acquired in GitHub Actions.
+consumers:
+  - medium-research-lab/eu-tax-incidence
