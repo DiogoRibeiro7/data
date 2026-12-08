@@ -68,3 +68,27 @@ source inventory and byte-level checksums if a compatible snapshot
 does not already exist. Follow the registry's canonical proposal and
 licensing workflow before adding raw files. Do not refresh an existing
 snapshot or create an independent downloader in a downstream project.
+
+## Uploaded workbook verification
+
+On 8 December 2026 the owner supplied `Wealth_Top10_percent_share.xlsx`.
+The original file is 60,535 bytes with SHA-256
+`95d5552aab4e3d3c2c54aa0acff4dd04f5eff23c7d05f1509aab20ed9d2bae8b`.
+All ZIP members passed CRC checks. The size matches the harvested
+DataverseNL record, and the workbook's title and numeric coverage match
+the Clio Infra indicator: 240 populated estimates for 39 country names
+and 39 numeric country codes, 1820–2010; no repeated country-name/year
+keys among those values. Values range from 32.8 to 92.6571, in percent.
+The webmapper layout contains many empty historical-entity rows and
+year headings from 1500 through 2050; these are not extra observations.
+Do not treat blanks as zeros, infer source quality from cell presence,
+or use webmapper codes as ISO codes. All four initial comparison
+countries (United Kingdom, France, United States, Sweden) have values
+in 1870 and 1910. The entries include historical reconstructions.
+
+This pins the supplied file, not the publisher's file ID or independent
+publisher checksum. The primary deposit and documentation are still
+needed to confirm file-specific licence and source limitations. The
+reported CC0 1.0 in the harvested record is promising but the
+redistribution decision remains unresolved. No wealth workbook bytes
+are committed or acquired by this change.
