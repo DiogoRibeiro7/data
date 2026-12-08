@@ -433,6 +433,17 @@
       "status": "active"
     },
     {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "frontier-model-price-anchors-2026-12-08",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/second-mover-cost/data_sources/frontier-model-price-anchors-2026-12-08.json",
+      "path": "datasets/frontier-model-price-anchors-2026-12-08/raw/model_observations.csv",
+      "registry_commit": "2e89661924398d20b3f161d955cebc589f7feda9",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "1a73bc1361f8e4c2967c3ea3ca6c3fc5ffd316b431ba046400fea5462d9f2f8b",
+      "status": "active"
+    },
+    {
       "consumer_commit": "bb57bba714377a7a172f89f6f99e47e513b397f4",
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",

@@ -5,21 +5,21 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **73**
-- Canonical files: **760**
-- Files with verified SHA-256: **760**
-- Canonical datasets with complete licence metadata: **73**
+- Canonical datasets: **74**
+- Canonical files: **762**
+- Files with verified SHA-256: **762**
+- Canonical datasets with complete licence metadata: **74**
 
 ## External sources
 
-- External source records: **132**
-- Redistribution resolved / unresolved: **71 / 61**
-- Sources pinned to an immutable Git commit: **24**
+- External source records: **133**
+- Redistribution resolved / unresolved: **71 / 62**
+- Sources pinned to an immutable Git commit: **25**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **57**
-- Source usage references: **137**
+- Referenced consumer repositories: **58**
+- Source usage references: **138**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -58,6 +58,7 @@ External source usage annotations:
 - `medium-blog/ranking-extremes`
 - `medium-blog/rent-or-buy-us`
 - `medium-blog/retrieval-stage-eval`
+- `medium-blog/second-mover-cost`
 - `medium-blog/social-contract-break-dates`
 - `medium-blog/spending-line-multipliers`
 - `medium-blog/stock-buybacks-ceo-wealth`
@@ -82,11 +83,11 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **4**
-- Active canonical relationships: **71**
+- Active canonical relationships: **72**
 - Deprecated relationships: **0**
-- Pinned contracts: **71 / 71**
+- Pinned contracts: **72 / 72**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **67**
+- Canonical datasets with >=1 active consumer: **68**
 - Canonical datasets with zero active consumers: **6**
 - Canonical dataset adoption coverage: **92%**
 - Lifecycle migration coverage: **100%** (0 / 0)
@@ -103,9 +104,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **73**
-- Added since baseline: **71**
-- Added with active consumers: **65**
+- Current canonical datasets: **74**
+- Added since baseline: **72**
+- Added with active consumers: **66**
 - Added with exemptions: **9**
 - Uncovered canonical datasets: **0**
 
@@ -141,6 +142,7 @@ Datasets added since baseline:
 - `eurostat-services-relative-prices`
 - `eurostat-urban-audit-cities-fuas-2026-12-01`
 - `eurostat-wages-house-prices-2026-12-07`
+- `frontier-model-price-anchors-2026-12-08`
 - `geonames-cities15000-2026-12-07`
 - `house-techno-origins-and-earnings-2026-12-01`
 - `ibiza-tourism-clubs-history-2026-12-02`
@@ -202,11 +204,11 @@ Adoption exemptions:
 
 ## Provenance and licensing debt
 
-- Total debt items: **69**
-- External actionable / terminal: **32 / 26**
+- Total debt items: **70**
+- External actionable / terminal: **33 / 26**
 - Legacy actionable / terminal: **0 / 2**
 - Oldest review date: **2026-10-05**
-- Oldest deterministic debt age (days): **63**
+- Oldest deterministic debt age (days): **64**
 
 Debt by blocker category:
 
@@ -214,7 +216,7 @@ Debt by blocker category:
 - `dataset-vs-repository-licence-scope`: **4**
 - `exact-snapshot-identity`: **4**
 - `historical-export-route`: **1**
-- `redistribution-rights`: **44**
+- `redistribution-rights`: **45**
 
 ## Generated catalog freshness
 

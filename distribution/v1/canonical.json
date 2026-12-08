@@ -670,6 +670,27 @@
       "path": "datasets/eurostat-wages-house-prices-2026-12-07"
     },
     {
+      "id": "frontier-model-price-anchors-2026-12-08",
+      "title": "Frontier AI models, 2025-2026: Artificial Analysis scores and costs of Google's Gemini models and peers, with capital-spending, training-run and trend-rate anchors",
+      "description": "Two small tables compiled by hand on 8 December 2026, every row with its source. model_observations.csv holds the Artificial Analysis Intelligence Index score, cost per index task and token prices of Gemini 3 Pro, 3 Flash, 3.5 Flash, 4 Argon, 4 Carbon and 4 Neon and of GPT-6 Astra, as published on given dates. anchors.csv holds scalar figures used beside them - Alphabet's capital expenditure and guidance, the DeepSeek-V3 training run, Epoch AI's trend rates for prices, compute and training costs, and Artificial Analysis coding-agent costs. Compiled for the Medium-Blog study second-mover-cost.",
+      "domain": [
+        "artificial-intelligence",
+        "technology-economics",
+        "prices"
+      ],
+      "snapshot": "Values as published on the pages cited per row, read between 8 December 2026 and the publication dates in the rows",
+      "source": {
+        "publisher": "Artificial Analysis, Epoch AI, Alphabet (via Reuters and filing summaries), DeepSeek-AI and others as cited per row, compiled by Diogo Ribeiro",
+        "url": "https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain"
+      },
+      "license": {
+        "name": "Facts from the cited sources with attribution to each; compilation under CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/frontier-model-price-anchors-2026-12-08"
+    },
+    {
       "id": "geonames-cities15000-2026-12-07",
       "title": "GeoNames cities15000: populated places of 15,000 people or more, with coordinates, country, first-level division and population (snapshot 2026-12-07)",
       "description": "Exact upstream files behind the external reference geonames-cities, downloaded on 2026-12-07 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
