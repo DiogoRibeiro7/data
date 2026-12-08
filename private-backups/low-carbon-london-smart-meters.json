@@ -1,0 +1,5 @@
+{
+  "external_record": "low-carbon-london-smart-meters",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/ef0cf54706fda0798ba75d3e076b1127156a05dd/data_sources/dynamic-pricing-london.json",
+  "reason": "The licence (CC BY 4.0) allows storing the bytes, but the readings archive is 801.7 MB, too large for this repository, and the provider already replaced both files once, in October 2025; the price schedule is also stored in git."
+}

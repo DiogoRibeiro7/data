@@ -1,0 +1,28 @@
+schema_version: 1
+id: low-carbon-london-dtou-price-schedule-2013-2026-12-07
+title: 'Low Carbon London smart-meter readings: half-hourly electricity use of 5,566 London households,
+  November 2011 to February 2014, with the 2013 dynamic time-of-use price schedule (snapshot 2026-12-07)'
+description: Exact upstream files behind the external reference low-carbon-london-smart-meters, downloaded
+  on 2026-12-07 in GitHub Actions and checked against the consumer contract, so consumers read immutable
+  bytes instead of the live host. 1 files.
+domain:
+- energy
+- electricity
+- europe
+source:
+  publisher: UK Power Networks (Low Carbon London), published by the London Datastore
+  url: https://data.london.gov.uk/dataset/smartmeter-energy-use-data-in-london-households
+  retrieved_at: '2026-12-07'
+  snapshot: 1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/ef0cf54706fda0798ba75d3e076b1127156a05dd/data_sources/dynamic-pricing-london.json
+license:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistribution: allowed
+files:
+- path: raw/tariffs/Tariffs.xlsx
+  role: raw
+  format: xlsx
+  compression: null
+  sha256: 8a2eff6dcb737aee96cfa6c357d2947604d7f812896405c2ab5f98433d2cb150
+  notes: 'Exact upstream file, 245,384 bytes. URL: https://data.london.gov.uk/download/vqm0d/14855047-44c2-4856-8a48-e5649200e6ce/Tariffs.xlsx'
+lineage: []
