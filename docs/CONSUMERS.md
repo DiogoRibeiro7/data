@@ -50,7 +50,7 @@ canonical source lineage, not curated table checksums. Existing Medium-Blog
 programmes and records remain independent and continue to use their current
 synchronisation workflow.
 
-See the [lab registration procedure](../consumers/README.md#medium-research-lab-records)
+See the [lab registration procedure](https://github.com/DiogoRibeiro7/data/blob/main/consumers/README.md#medium-research-lab-records)
 for the verified evidence, publication and review requirements. Register no
 planned or synthetic lab relationship as active adoption.
 

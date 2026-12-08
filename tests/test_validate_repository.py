@@ -16,6 +16,7 @@ import yaml
 SCRIPTS_DIR = Path(__file__).resolve().parents[1] / "scripts"
 sys.path.insert(0, str(SCRIPTS_DIR))
 
+import generate_consumer_catalog as CONSUMER_CATALOG  # noqa: E402
 import validate_repository as VALIDATOR  # noqa: E402
 
 
@@ -736,9 +737,7 @@ class ValidatorTests(unittest.TestCase):
         self.fixture.write_catalogs()
         self.assertEqual(self.errors(), [])
         self.assertEqual(legacy.read_bytes(), before)
-        catalog = json.loads(
-            (self.fixture.root / "consumers" / "catalog.json").read_text(encoding="utf-8")
-        )
+        catalog = CONSUMER_CATALOG.build_catalog(self.fixture.root / "consumers")
         self.assertEqual(
             {item["consumer_id"] for item in catalog["relationships"]},
             {"medium-blog", "medium-research-lab"},
