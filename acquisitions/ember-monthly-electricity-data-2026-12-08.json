@@ -8,5 +8,6 @@
     "emissions",
     "global"
   ],
-  "allow_revised": false
+  "allow_revised": false,
+  "large_file_reviewed": true
 }
