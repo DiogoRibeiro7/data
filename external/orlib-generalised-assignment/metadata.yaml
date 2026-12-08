@@ -1,0 +1,76 @@
+schema_version: 1
+status: external-reference
+id: orlib-generalised-assignment
+title: "OR-Library generalised assignment instances (types A to D, 24 problems) with published bounds, from pinned GitHub copies"
+publisher: "J. E. Beasley, OR-Library (Brunel University London); instances of Chu and Beasley (1997)"
+source_url: "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/gapinfo.html"
+source_commit: "3564e9be421d78a398056aaae58953dc3413e225"
+source_path: "data/gap/gapa.txt; gapb.txt; gapc.txt; gapd.txt"
+license:
+  name: "MIT"
+  url: "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/legal.html"
+redistribution: permitted-with-attribution
+storage: third-party-mirror
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: permitted-with-attribution
+  attribution_required: true
+  note: >-
+    The OR-Library files gapa, gapb, gapc and gapd (six problems each, 5 to 20 agents and 100 or 200
+    jobs: costs, resource use and agent capacities), read from kunlei/large-scale-opt-python at
+    3564e9be421d78a398056aaae58953dc3413e225. Every problem was checked number by number against the
+    per-instance files of rafaelmartinelli/AssignmentProblems.jl at
+    416b73566baf6193a37e0dabced2473ae10388f5 (MIT), whose data/bounds.txt supplies the lower and
+    upper bounds of the minimisation problems used as best known values. OR-Library is released
+    under the MIT licence. Cite Beasley, J. E. (1990), OR-Library, Journal of the Operational
+    Research Society 41(11), 1069-1072, doi:10.1057/jors.1990.166, and Chu, P. C. and Beasley, J. E.
+    (1997), A genetic algorithm for the generalised assignment problem, Computers & Operations
+    Research 24(1), 17-23. No bytes are mirrored here.
+consumers:
+  - medium-blog/mip-vs-heuristics-orlib
+resolution:
+  review_status: actionable
+  last_reviewed: 2026-12-08
+  blocker_category: authoritative-source-identity
+  blocker_summary: >-
+    The bytes come from a pinned third-party GitHub copy whose numbers match a second independent
+    copy; they were not compared byte for byte with the OR-Library files, which the retrieval
+    environment could not reach. The bounds are a third-party compilation and some type D bounds may
+    predate later results.
+  evidence:
+    - "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/gapinfo.html"
+    - "https://github.com/kunlei/large-scale-opt-python/tree/3564e9be421d78a398056aaae58953dc3413e225/data/gap"
+  next_action: >-
+    Compare the files with the OR-Library downloads and update the type D bounds from the latest
+    published results.
+  terminal: false
+medium_blog:
+  contracts:
+    - folder: mip-vs-heuristics-orlib
+      contract: data_sources/mip-vs-heuristics-orlib.json
+      branch: mip-vs-heuristics-orlib
+      uses: >-
+        the 24 minimisation problems, the MTHG regret heuristic and local search, the LP relaxation
+        and HiGHS with a node limit, gaps measured against the published upper bounds
+  retrieved: "2026-12-08"
+  files:
+    - path: "gapa.txt"
+      url: "https://raw.githubusercontent.com/kunlei/large-scale-opt-python/3564e9be421d78a398056aaae58953dc3413e225/data/gap/gapa.txt"
+      bytes: 64474
+      sha256: "cc6b50abf72f2862bb8b3fdc928372102f12b3ab4a15da2ec9a0beabba2dad30"
+    - path: "gapb.txt"
+      url: "https://raw.githubusercontent.com/kunlei/large-scale-opt-python/3564e9be421d78a398056aaae58953dc3413e225/data/gap/gapb.txt"
+      bytes: 64451
+      sha256: "67f8374979cef7767109108a48fb0a60d310d15cde0fbdae38d543be17255f60"
+    - path: "gapc.txt"
+      url: "https://raw.githubusercontent.com/kunlei/large-scale-opt-python/3564e9be421d78a398056aaae58953dc3413e225/data/gap/gapc.txt"
+      bytes: 64369
+      sha256: "a031252f57febef30067deeaf48a44ab3ab93ccc6e10bf95a775a8646025a0eb"
+    - path: "gapd.txt"
+      url: "https://raw.githubusercontent.com/kunlei/large-scale-opt-python/3564e9be421d78a398056aaae58953dc3413e225/data/gap/gapd.txt"
+      bytes: 67118
+      sha256: "4e9e843ff7766d65a0d0b370b2ca79d2b468709ba1e39f470553c3d13873d52b"
+    - path: "gap_bounds.txt"
+      url: "https://raw.githubusercontent.com/rafaelmartinelli/AssignmentProblems.jl/416b73566baf6193a37e0dabced2473ae10388f5/data/bounds.txt"
+      bytes: 5027
+      sha256: "3fd964dc05c017948f166ca08d8ada340148db350f7a87c31cebfcfea2d00d04"
