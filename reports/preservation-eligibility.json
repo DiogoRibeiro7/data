@@ -555,6 +555,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "pioneers-and-followers-2026-12-08",
+      "license_name": "Facts from the cited sources with attribution to each; compilation and codes under CC BY 4.0",
+      "metadata_path": "datasets/pioneers-and-followers-2026-12-08/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Pioneers and followers in 21 product categories, 1948-2026: entry, leadership and exit years, with money and complementary-asset codes"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "portal-base-contracts-extract-2026-11-29",
       "license_name": "Public domain (dados.gov.pt licence \"Outra (Domínio Público)\", other-pd)",
       "metadata_path": "datasets/portal-base-contracts-extract-2026-11-29/metadata.yaml",
@@ -967,6 +976,12 @@
       "byte_archive_eligibility": "metadata-only",
       "id": "farsad-naeimi-2020-sugar-adhd-review",
       "metadata_path": "external/farsad-naeimi-2020-sugar-adhd-review/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "fortune500-lists-cmusam",
+      "metadata_path": "external/fortune500-lists-cmusam/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -1581,11 +1596,11 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 76,
-    "canonical_dataset_count": 76,
+    "canonical_byte_archive_eligible_count": 77,
+    "canonical_dataset_count": 77,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 140,
-    "external_source_count": 140,
+    "external_metadata_only_count": 141,
+    "external_source_count": 141,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

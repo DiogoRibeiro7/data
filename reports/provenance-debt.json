@@ -322,6 +322,22 @@
       "title": "Farsad-Naeimi et al. (2020): sugar and ADHD observational evidence"
     },
     {
+      "age_days": 0,
+      "blocker_category": "redistribution-rights",
+      "blocker_summary": "The repository has no licence file and the rankings are Fortune's, so the files are not mirrored.",
+      "evidence_count": 2,
+      "id": "fortune500-lists-cmusam",
+      "last_reviewed": "2026-12-08",
+      "layer": "external",
+      "next_action": "Keep consumers pinned to the upstream commit with size and SHA-256 checks; mirror nothing unless the repository gains a licence and Fortune's terms allow it.",
+      "path": "external/fortune500-lists-cmusam/metadata.yaml",
+      "redistribution": "unresolved",
+      "review_status": "actionable",
+      "structured_evidence": true,
+      "terminal": false,
+      "title": "Fortune 500 lists 1955-2019: rank, company, revenue and profit (cmusam/fortune500)"
+    },
+    {
       "age_days": 32,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "GPP permits partial reproduction of public information under conditions, but its published legal notice does not explicitly establish permission to mirror an entire SIMA wholesale-market CSV export in this registry.",
@@ -1220,21 +1236,21 @@
   ],
   "schema_version": 1,
   "summary": {
-    "actionable_count": 39,
+    "actionable_count": 40,
     "by_blocker_category": {
       "authoritative-source-identity": 9,
       "dataset-vs-repository-licence-scope": 4,
       "derived-lineage": 3,
       "exact-snapshot-identity": 4,
       "historical-export-route": 1,
-      "redistribution-rights": 46,
+      "redistribution-rights": 47,
       "unstructured": 9
     },
-    "external_count": 74,
+    "external_count": 75,
     "legacy_count": 2,
-    "structured_count": 67,
+    "structured_count": 68,
     "terminal_count": 28,
-    "total_debt": 76,
+    "total_debt": 77,
     "unstructured_count": 9
   }
 }

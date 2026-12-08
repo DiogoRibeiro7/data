@@ -3,13 +3,13 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **76**
-- Active: **76**
+- Canonical datasets: **77**
+- Active: **77**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **72**
-- Current consumer relationships: **72**
+- Active consumer relationships: **73**
+- Current consumer relationships: **73**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -79,6 +79,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `ons-gross-median-weekly-pay` | active | -- | ons-gross-median-weekly-pay | 1 | 0 |
 | `open-meteo-era5-city-cells-2016-2025-2026-12-07` | active | -- | open-meteo-era5-city-cells-2016-2025-2026-12-07 | 0 | 0 |
 | `parlgov-2024-v1` | active | -- | parlgov-2024-v1 | 1 | 0 |
+| `pioneers-and-followers-2026-12-08` | active | -- | pioneers-and-followers-2026-12-08 | 1 | 0 |
 | `portal-base-contracts-extract-2026-11-29` | active | -- | portal-base-contracts-extract-2026-11-29 | 1 | 0 |
 | `portugal-electronic-music-1990s-2026-12-02` | active | -- | portugal-electronic-music-1990s-2026-12-02 | 1 | 0 |
 | `portugal-gdp-population-revision-anchors-2026-12-05` | active | -- | portugal-gdp-population-revision-anchors-2026-12-05 | 1 | 0 |
@@ -162,6 +163,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `oecd-union-density-life-expectancy-2026-12-02` | current | `oecd-union-density-life-expectancy-2026-12-02` | -- |
 | `medium-blog` | `online-retail-ii` | current | `online-retail-ii` | -- |
 | `medium-blog` | `parlgov-2024-v1` | current | `parlgov-2024-v1` | -- |
+| `medium-blog` | `pioneers-and-followers-2026-12-08` | current | `pioneers-and-followers-2026-12-08` | -- |
 | `medium-blog` | `portal-base-contracts-extract-2026-11-29` | current | `portal-base-contracts-extract-2026-11-29` | -- |
 | `medium-blog` | `portugal-electronic-music-1990s-2026-12-02` | current | `portugal-electronic-music-1990s-2026-12-02` | -- |
 | `medium-blog` | `portugal-gdp-population-revision-anchors-2026-12-05` | current | `portugal-gdp-population-revision-anchors-2026-12-05` | -- |
