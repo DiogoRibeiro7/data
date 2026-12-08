@@ -11,7 +11,7 @@ CC BY 4.0, as stated for the Tracking the Sun dataset on the [Open Energy Data I
 
 ## Data notes
 
-- The public file leaves out data supplied under confidentiality agreements. Residential systems (segments RES, RES_SF and RES_MF, 3,872,115 rows) come from 27 states, and California alone has 2,208,964. A state's series follows its data providers: Massachusetts falls to 398 residential systems in 2024 and 47 in 2025, Florida is covered only through a few municipal utilities.
+- The public file leaves out data supplied under confidentiality agreements. Residential systems (segments RES, RES_SF and RES_MF, 3,872,115 rows) come from 27 states, and California alone has 2,208,964. A state's series follows its data providers: Massachusetts falls to 398 residential systems in 2024 and 47 in 2025, and 11,662 of the 14,555 Florida systems come from one municipal utility (Orlando Utilities Commission).
 - Missing values are coded `-1`. Zip codes are written as decimals (`95648.0`), so leading zeros are lost.
 - The zip is compressed with Deflate64, which Python's `zipfile` cannot read; Info-ZIP `unzip` can.
 - `trackingthesun.lbl.gov` answers GitHub's runners with HTTP 403. The Drive file downloads in seconds.
