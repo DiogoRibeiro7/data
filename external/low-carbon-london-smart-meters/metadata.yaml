@@ -1,0 +1,44 @@
+schema_version: 1
+status: external-reference
+id: low-carbon-london-smart-meters
+title: 'Low Carbon London smart-meter readings: half-hourly electricity use of 5,566 London households, November 2011
+  to February 2014, with the 2013 dynamic time-of-use price schedule'
+publisher: UK Power Networks (Low Carbon London), published by the London Datastore
+source_url: https://data.london.gov.uk/dataset/smartmeter-energy-use-data-in-london-households
+license:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+redistribution: allowed-with-attribution
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: allowed-with-attribution
+  attribution_required: true
+  note: Two files. LCL-FullData.zip (801,674,949 bytes) holds one CSV of 8.5 GB, CC_LCL-FullData.csv, with 167,932,474
+    rows of household id (LCLid), tariff group (Std, the flat rate of 14.228 p/kWh, or ToU, the dynamic tariff of 2013),
+    time stamp and kWh of the half hour; 4,443 households are Std and 1,123 ToU, and 5,560 readings are Null. The archive
+    is compressed with Deflate64, which Python's zipfile cannot read (Info-ZIP unzip can). Tariffs.xlsx gives the price
+    signal (High 67.20 p, Low 3.99 p or Normal 11.76 p per kWh) of each of the 17,520 half hours of 2013, announced a
+    day ahead. Both files carried an HTTP Last-Modified of 21 October 2025 when pinned on 7 December 2026; the readings
+    file then had four columns, without the ACORN group that earlier releases carried. Attribution UK Power Networks,
+    Low Carbon London. The 801.7 MB archive is too large for this repository, so a private copy is kept in R2
+    (private-backups/), and the price schedule is stored as dataset low-carbon-london-dtou-price-schedule-2013-2026-12-07.
+consumers:
+- medium-blog/dynamic-pricing-london
+medium_blog:
+  contracts:
+  - folder: dynamic-pricing-london
+    contract: data_sources/dynamic-pricing-london.json
+    branch: dynamic-pricing-london
+    evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/dynamic-pricing-london/data_sources/dynamic-pricing-london.json
+    uses: half-hourly readings of every household and the 2013 price schedule, for the effect of the dynamic tariff
+  retrieved: '2026-12-07'
+  files:
+  - path: lcl/LCL-FullData.zip
+    url: https://data.london.gov.uk/download/vqm0d/3527bf39-d93e-4071-8451-df2ade1ea4f2/LCL-FullData.zip
+    bytes: 801674949
+    sha256: 68a35598cc8e70898a7651c482216fb096a0a6910c2d180c616632dfc7a9b014
+  - path: tariffs/Tariffs.xlsx
+    url: https://data.london.gov.uk/download/vqm0d/14855047-44c2-4856-8a48-e5649200e6ce/Tariffs.xlsx
+    bytes: 245384
+    sha256: 8a2eff6dcb737aee96cfa6c357d2947604d7f812896405c2ab5f98433d2cb150

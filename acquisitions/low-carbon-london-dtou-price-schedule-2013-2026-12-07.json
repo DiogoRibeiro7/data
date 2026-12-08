@@ -1,0 +1,8 @@
+{
+  "dataset_id": "low-carbon-london-dtou-price-schedule-2013-2026-12-07",
+  "external_record": "low-carbon-london-smart-meters",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/ef0cf54706fda0798ba75d3e076b1127156a05dd/data_sources/dynamic-pricing-london.json",
+  "paths": ["tariffs/"],
+  "domain": ["energy", "electricity", "europe"],
+  "allow_revised": false
+}
