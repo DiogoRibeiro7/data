@@ -18,6 +18,22 @@
       "title": "AIMA migration and asylum reports, original and revised resident-stock vintages"
     },
     {
+      "age_days": 0,
+      "blocker_category": "redistribution-rights",
+      "blocker_summary": "The harvested dataset metadata reports CC0 1.0, but the primary version-specific licence and source exceptions have not been independently checked.",
+      "evidence_count": 4,
+      "id": "alfani-schifano-wealth-top10",
+      "last_reviewed": "2026-12-08",
+      "layer": "external",
+      "next_action": "Inspect the exact DataverseNL version and licence from an authorised environment, check the shared platform and cache for compatible retained bytes, and record file identifiers, SHA-256 checksums and source-level reuse constraints before deciding whether canonical storage and commercial reuse are appropriate.",
+      "path": "external/alfani-schifano-wealth-top10/metadata.yaml",
+      "redistribution": "unresolved",
+      "review_status": "actionable",
+      "structured_evidence": true,
+      "terminal": false,
+      "title": "Alfani and Schifano: historical top 10% wealth shares, 1820-2010"
+    },
+    {
       "age_days": 39,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "AMT publishes the dashboards and statutory reports publicly, but the source pages examined do not state dataset-specific terms authorizing republication of the manually transcribed tables as a dataset.",
@@ -1204,21 +1220,21 @@
   ],
   "schema_version": 1,
   "summary": {
-    "actionable_count": 38,
+    "actionable_count": 39,
     "by_blocker_category": {
       "authoritative-source-identity": 9,
       "dataset-vs-repository-licence-scope": 4,
       "derived-lineage": 3,
       "exact-snapshot-identity": 4,
       "historical-export-route": 1,
-      "redistribution-rights": 45,
+      "redistribution-rights": 46,
       "unstructured": 9
     },
-    "external_count": 73,
+    "external_count": 74,
     "legacy_count": 2,
-    "structured_count": 66,
+    "structured_count": 67,
     "terminal_count": 28,
-    "total_debt": 75,
+    "total_debt": 76,
     "unstructured_count": 9
   }
 }

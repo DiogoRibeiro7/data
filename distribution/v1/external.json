@@ -20,6 +20,22 @@
       }
     },
     {
+      "id": "alfani-schifano-wealth-top10",
+      "title": "Alfani and Schifano: historical top 10% wealth shares, 1820-2010",
+      "publisher": "Guido Alfani and Sonia Schifano; Clio Infra / DataverseNL",
+      "source_url": "https://doi.org/10.34894/AYMP5W",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/alfani-schifano-wealth-top10",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
       "id": "amt-porto-metro-demand",
       "title": "AMT Metro do Porto demand, service and section flows (2019–2024)",
       "publisher": "Autoridade da Mobilidade e dos Transportes (AMT)",
