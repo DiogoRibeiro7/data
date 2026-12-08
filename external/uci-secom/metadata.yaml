@@ -1,0 +1,64 @@
+schema_version: 1
+status: external-reference
+id: uci-secom
+title: "UCI SECOM semiconductor manufacturing data (1,567 runs, 590 sensors, pass/fail), from pinned GitHub mirrors"
+publisher: "UCI Machine Learning Repository; Michael McCann and Adrian Johnston"
+source_url: "https://archive.ics.uci.edu/dataset/179/secom"
+doi: "10.24432/C54305"
+source_commit: "c6e3cc0a06b60155aafb6c06bb7cb39b7cf96d14"
+source_path: "data/secom.data; data/secom_labels.data"
+license:
+  name: "CC BY 4.0"
+  url: "https://creativecommons.org/licenses/by/4.0/"
+redistribution: permitted-with-attribution
+storage: third-party-mirror
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: permitted-with-attribution
+  attribution_required: true
+  note: >-
+    The UCI SECOM files secom.data (590 sensor readings per production run, NaN for missing) and
+    secom_labels.data (-1 pass, 1 fail, with a timestamp), read from two third-party GitHub copies
+    pinned to commits: Aylin1/SECOM_Project at c6e3cc0a06b60155aafb6c06bb7cb39b7cf96d14 and
+    halinh1512/Predictive-Model-Semiconductor-SECOM at a4aff0133c2e2dce5311721fdb3874f7c3b956ba, which
+    serve identical bytes. Consumers verify the SHA-256 below and rebuild every table at each run. Cite
+    McCann, M. and Johnston, A. (2008), SECOM, UCI Machine Learning Repository, doi:10.24432/C54305. No
+    bytes are mirrored here.
+consumers:
+  - medium-blog/statistical-process-control
+  - medium-blog/simulated-annealing-feature-selection
+  - medium-blog/preprocessing-leakage-cv
+resolution:
+  review_status: actionable
+  last_reviewed: 2026-12-05
+  blocker_category: authoritative-source-identity
+  blocker_summary: >-
+    The bytes come from pinned third-party GitHub copies; they were not compared byte for byte with a
+    download from the UCI repository, which the retrieval environment could not reach.
+  evidence:
+    - "https://archive.ics.uci.edu/dataset/179/secom"
+    - "https://github.com/Aylin1/SECOM_Project/tree/c6e3cc0a06b60155aafb6c06bb7cb39b7cf96d14"
+  next_action: >-
+    Compare both files with the UCI download (secom.zip) and record the publisher bytes or a match.
+  terminal: false
+medium_blog:
+  contracts:
+    - folder: simulated-annealing-feature-selection
+      uses: digests pinned in simulated-annealing-feature-selection/analysis.py
+    - folder: preprocessing-leakage-cv
+      contract: data_sources/preprocessing-leakage-cv.json
+      branch: preprocessing-leakage-cv
+      uses: >-
+        the 474 SECOM measurements that are not constant or empty, failures as the positive class,
+        to compare median and k-nearest-neighbour imputation, standardisation, PCA, top-20
+        selection, random oversampling and SMOTE fitted before and inside cross-validation
+  retrieved: "2026-12-05"
+  files:
+    - path: "raw/secom.data"
+      url: "https://raw.githubusercontent.com/Aylin1/SECOM_Project/c6e3cc0a06b60155aafb6c06bb7cb39b7cf96d14/data/secom.data"
+      bytes: 5388416
+      sha256: "4503bdb42e63687d1c7586bdc1796df9a7cb5ae9cc9c0443d84957a446de3aaf"
+    - path: "raw/secom_labels.data"
+      url: "https://raw.githubusercontent.com/Aylin1/SECOM_Project/c6e3cc0a06b60155aafb6c06bb7cb39b7cf96d14/data/secom_labels.data"
+      bytes: 39071
+      sha256: "2fb2e8b5dfe77ba96ecf0960ff00f2ba9311795383a8342d4588a7cb37c816ef"
