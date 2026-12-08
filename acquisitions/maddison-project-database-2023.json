@@ -1,0 +1,11 @@
+{
+  "dataset_id": "maddison-project-database-2023",
+  "external_record": "maddison-project-database-2023",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/data/28bd6dcb2b9d424b300d9d9520d696aeb683a9fc/acquisitions/contracts/maddison-project-database-2023.json",
+  "domain": [
+    "economics",
+    "economic-history",
+    "population"
+  ],
+  "allow_revised": false
+}
