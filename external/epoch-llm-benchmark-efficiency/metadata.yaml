@@ -1,0 +1,55 @@
+schema_version: 1
+status: external-reference
+id: epoch-llm-benchmark-efficiency
+title: "Epoch AI price and benchmark panel of language models, November 2021 to February 2025 (llm-benchmark-efficiency)"
+publisher: "Epoch AI (Ben Cottier and co-authors); prices and most scores from Artificial Analysis"
+source_url: "https://github.com/epoch-research/llm-benchmark-efficiency"
+source_commit: "34b923314338360d1b1bbed6ec30d9299e54fdae"
+source_path: "data/aa_data_with_math5.csv"
+redistribution: unresolved
+storage: authoritative-upstream
+usage:
+  storage: authoritative-upstream
+  redistribution: unresolved
+  attribution_required: true
+  note: >-
+    The data behind Epoch AI's data insight "LLM inference prices have fallen rapidly but unequally
+    across tasks" (March 2025). Two CSV files at the pinned commit: data/aa_data_with_math5.csv
+    (38 models, release dates March 2023 to February 2025, blended price in US dollars per million
+    tokens and scores on MMLU, GPQA Diamond, HumanEval, MATH-500, Chatbot Arena Elo and MATH level 5,
+    mostly from Artificial Analysis) and data/epoch_ai_price_data_not_in_aa_with_benchmarks.csv
+    (35 rows collected by Epoch AI from November 2021). In the second file some dates are the date a
+    price was observed, later than the model's release; Epoch's notebook treats every date as a date
+    of availability. HumanEval holds implausible values for Llama-3-Instruct-70B (18) and
+    Gemini-1.5-Flash-8B (12). The repository carries no licence file and the scores and prices come
+    largely from Artificial Analysis, so no bytes are kept here: consumers download from the pinned
+    commit and check size and SHA-256. Cite Epoch AI and Artificial Analysis.
+consumers:
+  - medium-blog/second-mover-cost
+medium_blog:
+  folder: second-mover-cost
+  contract: data_sources/epoch-llm-benchmark-efficiency.json
+  retrieved: "2026-12-08"
+  files:
+    - path: "data/aa_data_with_math5.csv"
+      url: "https://raw.githubusercontent.com/epoch-research/llm-benchmark-efficiency/34b923314338360d1b1bbed6ec30d9299e54fdae/data/aa_data_with_math5.csv"
+      bytes: 2784
+      sha256: "323cda04c6711662f24ce11a12a3b26c4529df12da701f35765e68f0bc608899"
+    - path: "data/epoch_ai_price_data_not_in_aa_with_benchmarks.csv"
+      url: "https://raw.githubusercontent.com/epoch-research/llm-benchmark-efficiency/34b923314338360d1b1bbed6ec30d9299e54fdae/data/epoch_ai_price_data_not_in_aa_with_benchmarks.csv"
+      bytes: 1855
+      sha256: "e3164f4ec72f8ec7a995c998251729b8e4f4630ec989197f7559d26ca9771f76"
+resolution:
+  review_status: actionable
+  last_reviewed: 2026-12-08
+  blocker_category: redistribution-rights
+  blocker_summary: >-
+    The repository has no licence file, and most scores and prices are Artificial Analysis figures
+    whose terms are Artificial Analysis's, so the files are not mirrored.
+  evidence:
+    - "https://github.com/epoch-research/llm-benchmark-efficiency/tree/34b923314338360d1b1bbed6ec30d9299e54fdae"
+    - "https://epoch.ai/data-insights/llm-inference-price-trends"
+  next_action: >-
+    Keep consumers pinned to the upstream commit with size and SHA-256 checks; mirror nothing unless
+    Epoch AI adds a licence to the repository.
+  terminal: false
