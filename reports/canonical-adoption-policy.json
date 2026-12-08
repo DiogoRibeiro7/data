@@ -46,6 +46,10 @@
     {
       "dataset_id": "mastr-solar-units-extract-2026-10-01",
       "rationale": "Extracted on 2026-12-08 from the Marktstammdatenregister export of 1 October 2026 and listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/bb9e82fcf499cf8c1458522fdb5e7f31b28fbe43/data_sources/rooftop-solar-diffusion.json. medium-blog/rooftop-solar-diffusion reads these files. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
+    },
+    {
+      "dataset_id": "maddison-project-database-2023",
+      "rationale": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/28bd6dcb2b9d424b300d9d9520d696aeb683a9fc/acquisitions/contracts/maddison-project-database-2023.json. portugal-living-standards-reassessment, medium-blog/growth-finite-world, medium-blog/estado-novo-legacy switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
     }
   ]
 }

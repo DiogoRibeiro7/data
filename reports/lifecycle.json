@@ -1198,6 +1198,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "maddison-project-database-2023",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "maddison-project-database-2023",
+      "replacement_chain": [
+        "maddison-project-database-2023"
+      ],
+      "status": "active",
+      "title": "Maddison Project Database, version 2023: historical country GDP per capita and population (snapshot 2026-12-08)"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "mastr-solar-units-extract-2026-10-01",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -1708,8 +1723,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 72,
-    "active_count": 75,
-    "canonical_dataset_count": 75,
+    "active_count": 76,
+    "canonical_dataset_count": 76,
     "current_consumer_relationship_count": 72,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
