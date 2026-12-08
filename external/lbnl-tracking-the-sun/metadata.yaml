@@ -1,0 +1,43 @@
+schema_version: 1
+status: external-reference
+id: lbnl-tracking-the-sun
+title: 'Tracking the Sun public data file (Berkeley Lab), release of 28 July 2026: 3,995,665 grid-connected photovoltaic
+  systems installed in the United States from 1998 to 2025, rooftop systems of any size and ground-mounted systems up
+  to 7 MW DC'
+publisher: Lawrence Berkeley National Laboratory (Berkeley Lab), Electricity Markets and Policy Department
+source_url: https://trackingthesun.lbl.gov/
+license:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+redistribution: allowed-with-attribution
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: allowed-with-attribution
+  attribution_required: true
+  note: One zip of 252,277,242 bytes, compressed with Deflate64 (Python's zipfile cannot read it, Info-ZIP unzip can),
+    holding TTS_LBNL_public_file_28-Jul-2026_all.csv (2,423,981,133 bytes, 3,995,665 systems, 94 columns) and the user
+    guide. Missing values are coded -1. Berkeley Lab's user guide links the file through https://bit.ly/trackingthesun2026,
+    which redirects to a shared Google Drive file; the pinned URL is that file's direct download. The public file leaves
+    out data supplied under confidentiality agreements, so it covers 27 states for residential systems (3,872,115 rows),
+    with California at 2,208,964, and a state's series stops or thins when its data provider stops reporting (Massachusetts
+    has 398 residential systems in 2024 and 47 in 2025). Zip codes are written as decimals (95648.0), so leading zeros
+    are lost. Licence as stated for the Tracking the Sun dataset on the Open Energy Data Initiative (data.openei.org/submissions/3);
+    the 2026 user guide states none. trackingthesun.lbl.gov answers GitHub's runners with HTTP 403; the Drive file
+    does not. The zip (252.3 MB) is too large for this repository, so a private copy is kept in R2 (private-backups/).
+consumers:
+- medium-blog/rooftop-solar-diffusion
+medium_blog:
+  contracts:
+  - folder: rooftop-solar-diffusion
+    contract: data_sources/rooftop-solar-diffusion.json
+    branch: rooftop-solar-diffusion
+    evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/rooftop-solar-diffusion/data_sources/rooftop-solar-diffusion.json
+    uses: installation date, state, zip code, customer segment, capacity and installed price of every system, for
+      diffusion models of residential rooftop solar
+  retrieved: '2026-12-08'
+  files:
+  - path: tts/TTS_LBNL_public_file_28-Jul-2026.zip
+    url: https://drive.usercontent.google.com/download?id=1oveEmHwabXYmASZ1_4UK16jIXJ4WyyLY&export=download&confirm=t
+    bytes: 252277242
+    sha256: 75f3b4a5cdf6c0188296d97a1955c46ee80e90fcc8a6b2f39c41b7f13e0af8a1

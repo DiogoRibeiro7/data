@@ -75,6 +75,19 @@ class TestRestrictedBackup(unittest.TestCase):
             self.assertEqual(manifest["licence"]["redistribution"], "unresolved")
             self.assertEqual(manifest["files"][0]["source_url"], "https://host/a.xlsx")
 
+    def test_paths_keep_only_the_named_source(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            s = setup(root)
+            bucket = FakeBucket()
+            calls: list = []
+            request = dict(s["request"], paths=["raw/b"])
+            result = back_up(bucket, "b", request, root=root, fetch=fetcher(s["contract"], FILES, calls))
+            self.assertEqual(result["stored"], ["raw/b.dta"])
+            self.assertNotIn("https://host/a.xlsx", calls)
+            with self.assertRaises(SystemExit):
+                back_up(bucket, "b", dict(request, paths=["tts/"]), root=root, fetch=fetcher(s["contract"], FILES))
+
     def test_second_run_downloads_nothing_but_the_contract(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

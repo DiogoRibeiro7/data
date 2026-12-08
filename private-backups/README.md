@@ -19,6 +19,7 @@ Current backups:
 - `roses-wolf-regional-gdp-v7`: the Rosés-Wolf v7 workbook and shapefile, read by Medium-Blog/europe-industrial-regions.
 - `miller-2008-suffrage-mortality-finance`: two Stata files of Miller (2008), read by Medium-Blog/suffrage-public-health.
 - `low-carbon-london-smart-meters`: the Low Carbon London readings archive (801.7 MB, too large for this repository) and price schedule, read by Medium-Blog/dynamic-pricing-london.
+- `lbnl-tracking-the-sun`: the Tracking the Sun public data file of 28 July 2026 (252.3 MB, too large for this repository), read by Medium-Blog/rooftop-solar-diffusion.
 
 Format of a request:
 
@@ -26,6 +27,7 @@ Format of a request:
 {
   "external_record": "<id in external/>",
   "contract_url": "https://raw.githubusercontent.com/<owner>/<repo>/<commit>/data_sources/<name>.json",
-  "reason": "<why the bytes cannot be stored in the public registry>"
+  "reason": "<why the bytes cannot be stored in the public registry>",
+  "paths": ["<optional: only the contract files under these prefixes>"]
 }
 ```

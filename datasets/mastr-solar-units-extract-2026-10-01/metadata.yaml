@@ -1,0 +1,353 @@
+schema_version: 1
+id: mastr-solar-units-extract-2026-10-01
+title: 'Marktstammdatenregister (Bundesnetzagentur): every solar unit in the full export of 1 October 2026, column-reduced
+  extract (6,535,547 units)'
+description: 'Every unit in the EinheitenSolar files of the Stichtag export of 1 October 2026 (6,535,547 units: in operation,
+  planned, temporarily or permanently closed), reduced to fourteen fields: municipality key, months of commissioning, planned
+  commissioning, registration and permanent closure, operating status, kind of installation (ground, building, other, plug-in),
+  use of the building, feed-in type, net and gross capacity and inverter power (kW), storage at the same place, and whether
+  the unit was absent from the migrated registers. Codes as published, labels in raw/Katalogwerte.xml and derived/manifest.json.
+  No unit or operator number, name, address, postcode or coordinate. The raw zip (3,218,297,640 bytes) is not stored; it is
+  identified by URL, size and SHA-256.'
+domain:
+- energy
+- electricity
+- solar
+- germany
+- europe
+- administrative-data
+source:
+  publisher: Bundesnetzagentur, Marktstammdatenregister
+  url: https://www.marktstammdatenregister.de/MaStR/Datendownload
+  retrieved_at: '2026-12-08'
+  snapshot: Gesamtdatenexport_20261001_26.1.zip, the quarterly Stichtag export of 1 October 2026 at https://download.marktstammdatenregister.de/Stichtag/Gesamtdatenexport_20261001_26.1.zip,
+    HTTP Last-Modified Thu, 01 Oct 2026 01:30:10 GMT, 3218297640 bytes, SHA-256 3084c3849082b3fda1e21e0067e8b678542dc6f35980bf1edb63996d2578ebbf.
+license:
+  name: Datenlizenz Deutschland - Namensnennung - Version 2.0 (dl-de/by-2-0)
+  url: https://www.govdata.de/dl-de/by-2-0
+  redistribution: allowed
+citation:
+  text: Bundesnetzagentur, Marktstammdatenregister, Gesamtdatenexport of 1 October 2026 (dl-de/by-2-0); column-reduced extract
+    of the solar units by D. Ribeiro, DiogoRibeiro7/data dataset mastr-solar-units-extract-2026-10-01.
+  url: https://www.marktstammdatenregister.de/MaStR/Datendownload
+files:
+- path: raw/Katalogwerte.xml
+  role: raw
+  format: xml
+  encoding: utf-16
+  compression: null
+  sha256: b1a5d0ac6db36745f9dc884e5838483ac8087879f95dd0f29a57bbcf76fde53b
+  notes: Byte copy of member Katalogwerte.xml of the export zip (code values and their categories), needed to read the codes
+    in the extract.
+- path: raw/Katalogkategorien.xml
+  role: raw
+  format: xml
+  encoding: utf-16
+  compression: null
+  sha256: 28385d6ac478656fa085f7c30dfd844137f8d78110143471b9919b87d6e916da
+  notes: Byte copy of member Katalogkategorien.xml of the export zip (code values and their categories), needed to read the
+    codes in the extract.
+- path: derived/solar_units_land_01.csv.gz
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: gzip
+  sha256: b8243446c55b8446959a9071c4297bb38aee6301509cfc947dd4fff32bee84aa
+  row_count: 224915
+  column_count: 14
+  notes: Solar units of Schleswig-Holstein (municipality key starting 01).
+- path: derived/solar_units_land_02.csv.gz
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: gzip
+  sha256: ea7eb9592c518efb03949bdc0ba488207e45f2ca44dd049a75674230310e6c98
+  row_count: 34612
+  column_count: 14
+  notes: Solar units of Hamburg (municipality key starting 02).
+- path: derived/solar_units_land_03.csv.gz
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: gzip
+  sha256: 7a1136795167e59e3d2cb826c39b0b8c18ed6753b308e3d5c7da9406cb5005df
+  row_count: 744502
+  column_count: 14
+  notes: Solar units of Niedersachsen (municipality key starting 03).
+- path: derived/solar_units_land_04.csv.gz
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: gzip
+  sha256: b84fbf709fd3531260334b9d722f125a72fb35d7f3a3fc08d84cb642b9431b93
+  row_count: 19842
+  column_count: 14
+  notes: Solar units of Bremen (municipality key starting 04).
+- path: derived/solar_units_land_05.csv.gz
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: gzip
+  sha256: 6d46b2a9d09703f5ad01526983af18e46a81c434574db616c07b97c2bcaf34b7
+  row_count: 1212604
+  column_count: 14
+  notes: Solar units of Nordrhein-Westfalen (municipality key starting 05).
+- path: derived/solar_units_land_06.csv.gz
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: gzip
+  sha256: 203af6918d70eb157fe3b21e05f1ae90c77cb752d93e51510a1bd61a3eddb406
+  row_count: 441779
+  column_count: 14
+  notes: Solar units of Hessen (municipality key starting 06).
+- path: derived/solar_units_land_07.csv.gz
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: gzip
+  sha256: e882643d4602644d69c8ff78deb774e4d5b948528d1a40ce3dc873a0172ccaf3
+  row_count: 387804
+  column_count: 14
+  notes: Solar units of Rheinland-Pfalz (municipality key starting 07).
+- path: derived/solar_units_land_08.csv.gz
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: gzip
+  sha256: 6bf5f59235c702c4179c849d268731d8df17a2967d2f8915bbb7738a7cd7a90c
+  row_count: 1038242
+  column_count: 14
+  notes: Solar units of Baden-Württemberg (municipality key starting 08).
+- path: derived/solar_units_land_09.csv.gz
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: gzip
+  sha256: 34709fa7b7477c771b10096abb3c0f4b7461347e90b35c8ef2d8cbef75bcc469
+  row_count: 1454847
+  column_count: 14
+  notes: Solar units of Bayern (municipality key starting 09).
+- path: derived/solar_units_land_10.csv.gz
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: gzip
+  sha256: 7296a175ce75f5bf480c8fcbc89e918dbd7782e8f853b3e03677f405ed64c2c9
+  row_count: 78850
+  column_count: 14
+  notes: Solar units of Saarland (municipality key starting 10).
+- path: derived/solar_units_land_11.csv.gz
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: gzip
+  sha256: bcfca707197a028b012ef641c9d700c54c22983ed762f260441fdf5bbe00ea12
+  row_count: 67681
+  column_count: 14
+  notes: Solar units of Berlin (municipality key starting 11).
+- path: derived/solar_units_land_12.csv.gz
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: gzip
+  sha256: c0f3af9426ec0292653dc8f8178f5a0c0da1aeab504ffde14bcbcc815deadced
+  row_count: 199175
+  column_count: 14
+  notes: Solar units of Brandenburg (municipality key starting 12).
+- path: derived/solar_units_land_13.csv.gz
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: gzip
+  sha256: 2b823d9845c20c180c0d302adc3e21efaa58a2e1a934a190e4deaa38f4959061
+  row_count: 99637
+  column_count: 14
+  notes: Solar units of Mecklenburg-Vorpommern (municipality key starting 13).
+- path: derived/solar_units_land_14.csv.gz
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: gzip
+  sha256: 876eb6800ffd5b3fda8785d2fb64e9617dca8373a9222159108c9a59fd0563a2
+  row_count: 236752
+  column_count: 14
+  notes: Solar units of Sachsen (municipality key starting 14).
+- path: derived/solar_units_land_15.csv.gz
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: gzip
+  sha256: de9a44383f41f82061fb195979ff12d3dee3d776f1c8b99e60134c85e65aab37
+  row_count: 150694
+  column_count: 14
+  notes: Solar units of Sachsen-Anhalt (municipality key starting 15).
+- path: derived/solar_units_land_16.csv.gz
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: gzip
+  sha256: 9d7767cd1e2d33b1ccc836aff60622e61d08b555e97315d28e5a0d824a9b402f
+  row_count: 143553
+  column_count: 14
+  notes: Solar units of Thüringen (municipality key starting 16).
+- path: derived/solar_units_land_xx.csv.gz
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: gzip
+  sha256: daf5d991e2fc84381c5e19dee1e8422c8ddf7f2b3e918305de52eb471f62d3ca
+  row_count: 58
+  column_count: 14
+  notes: Solar units without a municipality key.
+- path: derived/manifest.json
+  role: derived
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: cfb50cd651ddfec45a3a1b566f85db052849761e67e26f668f4ebb876dcd7f76
+  notes: The raw zip's URL, size and SHA-256, the members read with their CRC-32, the columns and XML tags, every code value
+    with its label and number of units, the checks and each extract's rows and SHA-256.
+lineage:
+- output: derived/solar_units_land_01.csv.gz
+  inputs:
+  - https://download.marktstammdatenregister.de/Stichtag/Gesamtdatenexport_20261001_26.1.zip
+  transformation: Read the EinheitenSolar_<n>.xml members in numeric order, keep fourteen fields of each unit with the code
+    values as published, cut dates to the month, drop unit and operator numbers, names, addresses, postcodes and coordinates,
+    write one CSV per federal state (first two digits of the municipality key); deterministic gzip (mtime 0).
+  code: scripts/extract_mastr_solar_units.py
+  version: 1.0 (2026-12-08)
+- output: derived/solar_units_land_02.csv.gz
+  inputs:
+  - https://download.marktstammdatenregister.de/Stichtag/Gesamtdatenexport_20261001_26.1.zip
+  transformation: Read the EinheitenSolar_<n>.xml members in numeric order, keep fourteen fields of each unit with the code
+    values as published, cut dates to the month, drop unit and operator numbers, names, addresses, postcodes and coordinates,
+    write one CSV per federal state (first two digits of the municipality key); deterministic gzip (mtime 0).
+  code: scripts/extract_mastr_solar_units.py
+  version: 1.0 (2026-12-08)
+- output: derived/solar_units_land_03.csv.gz
+  inputs:
+  - https://download.marktstammdatenregister.de/Stichtag/Gesamtdatenexport_20261001_26.1.zip
+  transformation: Read the EinheitenSolar_<n>.xml members in numeric order, keep fourteen fields of each unit with the code
+    values as published, cut dates to the month, drop unit and operator numbers, names, addresses, postcodes and coordinates,
+    write one CSV per federal state (first two digits of the municipality key); deterministic gzip (mtime 0).
+  code: scripts/extract_mastr_solar_units.py
+  version: 1.0 (2026-12-08)
+- output: derived/solar_units_land_04.csv.gz
+  inputs:
+  - https://download.marktstammdatenregister.de/Stichtag/Gesamtdatenexport_20261001_26.1.zip
+  transformation: Read the EinheitenSolar_<n>.xml members in numeric order, keep fourteen fields of each unit with the code
+    values as published, cut dates to the month, drop unit and operator numbers, names, addresses, postcodes and coordinates,
+    write one CSV per federal state (first two digits of the municipality key); deterministic gzip (mtime 0).
+  code: scripts/extract_mastr_solar_units.py
+  version: 1.0 (2026-12-08)
+- output: derived/solar_units_land_05.csv.gz
+  inputs:
+  - https://download.marktstammdatenregister.de/Stichtag/Gesamtdatenexport_20261001_26.1.zip
+  transformation: Read the EinheitenSolar_<n>.xml members in numeric order, keep fourteen fields of each unit with the code
+    values as published, cut dates to the month, drop unit and operator numbers, names, addresses, postcodes and coordinates,
+    write one CSV per federal state (first two digits of the municipality key); deterministic gzip (mtime 0).
+  code: scripts/extract_mastr_solar_units.py
+  version: 1.0 (2026-12-08)
+- output: derived/solar_units_land_06.csv.gz
+  inputs:
+  - https://download.marktstammdatenregister.de/Stichtag/Gesamtdatenexport_20261001_26.1.zip
+  transformation: Read the EinheitenSolar_<n>.xml members in numeric order, keep fourteen fields of each unit with the code
+    values as published, cut dates to the month, drop unit and operator numbers, names, addresses, postcodes and coordinates,
+    write one CSV per federal state (first two digits of the municipality key); deterministic gzip (mtime 0).
+  code: scripts/extract_mastr_solar_units.py
+  version: 1.0 (2026-12-08)
+- output: derived/solar_units_land_07.csv.gz
+  inputs:
+  - https://download.marktstammdatenregister.de/Stichtag/Gesamtdatenexport_20261001_26.1.zip
+  transformation: Read the EinheitenSolar_<n>.xml members in numeric order, keep fourteen fields of each unit with the code
+    values as published, cut dates to the month, drop unit and operator numbers, names, addresses, postcodes and coordinates,
+    write one CSV per federal state (first two digits of the municipality key); deterministic gzip (mtime 0).
+  code: scripts/extract_mastr_solar_units.py
+  version: 1.0 (2026-12-08)
+- output: derived/solar_units_land_08.csv.gz
+  inputs:
+  - https://download.marktstammdatenregister.de/Stichtag/Gesamtdatenexport_20261001_26.1.zip
+  transformation: Read the EinheitenSolar_<n>.xml members in numeric order, keep fourteen fields of each unit with the code
+    values as published, cut dates to the month, drop unit and operator numbers, names, addresses, postcodes and coordinates,
+    write one CSV per federal state (first two digits of the municipality key); deterministic gzip (mtime 0).
+  code: scripts/extract_mastr_solar_units.py
+  version: 1.0 (2026-12-08)
+- output: derived/solar_units_land_09.csv.gz
+  inputs:
+  - https://download.marktstammdatenregister.de/Stichtag/Gesamtdatenexport_20261001_26.1.zip
+  transformation: Read the EinheitenSolar_<n>.xml members in numeric order, keep fourteen fields of each unit with the code
+    values as published, cut dates to the month, drop unit and operator numbers, names, addresses, postcodes and coordinates,
+    write one CSV per federal state (first two digits of the municipality key); deterministic gzip (mtime 0).
+  code: scripts/extract_mastr_solar_units.py
+  version: 1.0 (2026-12-08)
+- output: derived/solar_units_land_10.csv.gz
+  inputs:
+  - https://download.marktstammdatenregister.de/Stichtag/Gesamtdatenexport_20261001_26.1.zip
+  transformation: Read the EinheitenSolar_<n>.xml members in numeric order, keep fourteen fields of each unit with the code
+    values as published, cut dates to the month, drop unit and operator numbers, names, addresses, postcodes and coordinates,
+    write one CSV per federal state (first two digits of the municipality key); deterministic gzip (mtime 0).
+  code: scripts/extract_mastr_solar_units.py
+  version: 1.0 (2026-12-08)
+- output: derived/solar_units_land_11.csv.gz
+  inputs:
+  - https://download.marktstammdatenregister.de/Stichtag/Gesamtdatenexport_20261001_26.1.zip
+  transformation: Read the EinheitenSolar_<n>.xml members in numeric order, keep fourteen fields of each unit with the code
+    values as published, cut dates to the month, drop unit and operator numbers, names, addresses, postcodes and coordinates,
+    write one CSV per federal state (first two digits of the municipality key); deterministic gzip (mtime 0).
+  code: scripts/extract_mastr_solar_units.py
+  version: 1.0 (2026-12-08)
+- output: derived/solar_units_land_12.csv.gz
+  inputs:
+  - https://download.marktstammdatenregister.de/Stichtag/Gesamtdatenexport_20261001_26.1.zip
+  transformation: Read the EinheitenSolar_<n>.xml members in numeric order, keep fourteen fields of each unit with the code
+    values as published, cut dates to the month, drop unit and operator numbers, names, addresses, postcodes and coordinates,
+    write one CSV per federal state (first two digits of the municipality key); deterministic gzip (mtime 0).
+  code: scripts/extract_mastr_solar_units.py
+  version: 1.0 (2026-12-08)
+- output: derived/solar_units_land_13.csv.gz
+  inputs:
+  - https://download.marktstammdatenregister.de/Stichtag/Gesamtdatenexport_20261001_26.1.zip
+  transformation: Read the EinheitenSolar_<n>.xml members in numeric order, keep fourteen fields of each unit with the code
+    values as published, cut dates to the month, drop unit and operator numbers, names, addresses, postcodes and coordinates,
+    write one CSV per federal state (first two digits of the municipality key); deterministic gzip (mtime 0).
+  code: scripts/extract_mastr_solar_units.py
+  version: 1.0 (2026-12-08)
+- output: derived/solar_units_land_14.csv.gz
+  inputs:
+  - https://download.marktstammdatenregister.de/Stichtag/Gesamtdatenexport_20261001_26.1.zip
+  transformation: Read the EinheitenSolar_<n>.xml members in numeric order, keep fourteen fields of each unit with the code
+    values as published, cut dates to the month, drop unit and operator numbers, names, addresses, postcodes and coordinates,
+    write one CSV per federal state (first two digits of the municipality key); deterministic gzip (mtime 0).
+  code: scripts/extract_mastr_solar_units.py
+  version: 1.0 (2026-12-08)
+- output: derived/solar_units_land_15.csv.gz
+  inputs:
+  - https://download.marktstammdatenregister.de/Stichtag/Gesamtdatenexport_20261001_26.1.zip
+  transformation: Read the EinheitenSolar_<n>.xml members in numeric order, keep fourteen fields of each unit with the code
+    values as published, cut dates to the month, drop unit and operator numbers, names, addresses, postcodes and coordinates,
+    write one CSV per federal state (first two digits of the municipality key); deterministic gzip (mtime 0).
+  code: scripts/extract_mastr_solar_units.py
+  version: 1.0 (2026-12-08)
+- output: derived/solar_units_land_16.csv.gz
+  inputs:
+  - https://download.marktstammdatenregister.de/Stichtag/Gesamtdatenexport_20261001_26.1.zip
+  transformation: Read the EinheitenSolar_<n>.xml members in numeric order, keep fourteen fields of each unit with the code
+    values as published, cut dates to the month, drop unit and operator numbers, names, addresses, postcodes and coordinates,
+    write one CSV per federal state (first two digits of the municipality key); deterministic gzip (mtime 0).
+  code: scripts/extract_mastr_solar_units.py
+  version: 1.0 (2026-12-08)
+- output: derived/solar_units_land_xx.csv.gz
+  inputs:
+  - https://download.marktstammdatenregister.de/Stichtag/Gesamtdatenexport_20261001_26.1.zip
+  transformation: Read the EinheitenSolar_<n>.xml members in numeric order, keep fourteen fields of each unit with the code
+    values as published, cut dates to the month, drop unit and operator numbers, names, addresses, postcodes and coordinates,
+    write one CSV per federal state (first two digits of the municipality key); deterministic gzip (mtime 0).
+  code: scripts/extract_mastr_solar_units.py
+  version: 1.0 (2026-12-08)
+- output: derived/manifest.json
+  inputs:
+  - https://download.marktstammdatenregister.de/Stichtag/Gesamtdatenexport_20261001_26.1.zip
+  transformation: Written by the extraction run alongside the extracts.
+  code: scripts/extract_mastr_solar_units.py
+  version: 1.0 (2026-12-08)

@@ -1,7 +1,7 @@
 schema_version: 1
 status: external-reference
 id: eia-861-annual-electric-power-industry-report
-title: Form EIA-861 annual electric power industry report, detailed data files 2013-2025 (reliability)
+title: Form EIA-861 annual electric power industry report, detailed data files 2013-2025 (reliability, net metering)
 publisher: U.S. Energy Information Administration
 source_url: https://www.eia.gov/electricity/data/eia861/
 license:
@@ -17,15 +17,25 @@ usage:
     for those years returns an HTML page, so consumers must check the zip signature. Reliability_YYYY.xlsx holds, per utility,
     SAIDI, SAIFI and CAIDI with and without major event days under the IEEE 1366 standard and under other standards, and
     the number of customers. The 2019 file has an extra Short Form column before the IEEE block, and from 2021 the headers
-    take three rows. Files for recent years may be revised in place.
+    take three rows. Files for recent years may be revised in place. Net_Metering_YYYY gives, per utility and state,
+    the capacity and number of net-metered photovoltaic customers by sector (2013 and 2014 as .xls); from 2021 the
+    column is headed Installations instead of Customers, and from 2016 storage and virtual net metering have their
+    own columns. On 8 December 2026 all thirteen zips still matched their pins.
 consumers:
 - medium-blog/outage-extreme-days
+- medium-blog/rooftop-solar-diffusion
 medium_blog:
   contracts:
   - folder: outage-extreme-days
     contract: data_sources/outage-extreme-days.json
     branch: outage-extreme-days
     uses: utility SAIDI with and without major event days under the IEEE 1366 standard, 2013-2025
+  - folder: rooftop-solar-diffusion
+    contract: data_sources/rooftop-solar-diffusion.json
+    branch: rooftop-solar-diffusion
+    evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/rooftop-solar-diffusion/data_sources/rooftop-solar-diffusion.json
+    uses: residential photovoltaic net-metering customers by state, 2013-2025, to measure the coverage of Tracking
+      the Sun
   retrieved: '2026-12-07'
   files:
   - path: eia/f8612013.zip
