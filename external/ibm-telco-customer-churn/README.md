@@ -48,3 +48,8 @@ licensing evidence.
 
 No current consumer of the legacy filename was found, so the redundant local
 serialization remains removed.
+
+## Consumers
+
+- Medium-Blog `churn-expected-maximum-profit` reads `data/Telco-Customer-Churn.csv` from the pinned IBM
+  commit and checks its size (970,457 bytes) and SHA-256 (`16320c9c…3055e91`). Nothing is mirrored.

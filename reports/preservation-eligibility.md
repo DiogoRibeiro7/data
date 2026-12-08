@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **73**
-- Canonical byte-archive eligible: **73**
+- Canonical datasets: **74**
+- Canonical byte-archive eligible: **74**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **132**
+- External sources (metadata-only): **133**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -47,6 +47,7 @@ the recorded upstream licence/terms.
 | `eurostat-services-relative-prices` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-urban-audit-cities-fuas-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-wages-house-prices-2026-12-07` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
+| `frontier-model-price-anchors-2026-12-08` | eligible | allowed | Facts from the cited sources with attribution to each; compilation under CC BY 4.0 |
 | `geonames-cities15000-2026-12-07` | eligible | allowed | CC BY 4.0 |
 | `house-techno-origins-and-earnings-2026-12-01` | eligible | allowed | CC BY 4.0 |
 | `ibiza-tourism-clubs-history-2026-12-02` | eligible | allowed | CC BY 4.0 |

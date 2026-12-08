@@ -1,0 +1,56 @@
+schema_version: 1
+id: frontier-model-price-anchors-2026-12-08
+title: 'Frontier AI models, 2025-2026: Artificial Analysis scores and costs of Google''s Gemini models and peers, with
+  capital-spending, training-run and trend-rate anchors'
+description: Two small tables compiled by hand on 8 December 2026, every row with its source. model_observations.csv
+  holds the Artificial Analysis Intelligence Index score, cost per index task and token prices of Gemini 3 Pro, 3 Flash,
+  3.5 Flash, 4 Argon, 4 Carbon and 4 Neon and of GPT-6 Astra, as published on given dates. anchors.csv holds scalar
+  figures used beside them - Alphabet's capital expenditure and guidance, the DeepSeek-V3 training run, Epoch AI's trend
+  rates for prices, compute and training costs, and Artificial Analysis coding-agent costs. Compiled for the Medium-Blog
+  study second-mover-cost.
+domain:
+- artificial-intelligence
+- technology-economics
+- prices
+source:
+  publisher: Artificial Analysis, Epoch AI, Alphabet (via Reuters and filing summaries), DeepSeek-AI and others as cited
+    per row, compiled by Diogo Ribeiro
+  url: https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain
+  retrieved_at: '2026-12-08'
+  snapshot: Values as published on the pages cited per row, read between 8 December 2026 and the publication dates in
+    the rows
+license:
+  name: Facts from the cited sources with attribution to each; compilation under CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistribution: allowed
+citation:
+  text: 'Ribeiro, D. (2026). Frontier AI models, 2025-2026: score, cost and spending anchors. DiogoRibeiro7/data, dataset
+    frontier-model-price-anchors-2026-12-08. Sources per row.'
+  url: https://github.com/DiogoRibeiro7/data/tree/main/datasets/frontier-model-price-anchors-2026-12-08
+files:
+- path: raw/model_observations.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 1a73bc1361f8e4c2967c3ea3ca6c3fc5ffd316b431ba046400fea5462d9f2f8b
+  row_count: 10
+  column_count: 11
+  notes: One row per model, index date and reasoning setting. Columns release_date, index_as_of (the date of the index
+    version the score belongs to), aa_intelligence_index, setting, cost_per_index_task_usd (US dollars at standard prices
+    unless the note says otherwise), input_usd_per_mtok, output_usd_per_mtok, source_url and note. Scores from different
+    index dates are not comparable with each other; Gemini 4 Carbon (high) has 59 on 28 October and 60 on 18 November
+    2026 with no new model. Two scores are implied by a stated gap, not printed (Gemini 3 Pro Preview, Carbon on 18
+    November); the note says so.
+- path: raw/anchors.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 3e6afabc4013e06117e24524b784dc540beca7e6694913138c0f4a57a2c19a65
+  row_count: 27
+  column_count: 7
+  notes: 'One scalar per row with anchor_id, quantity, value, unit, period, source_url and note: Alphabet capital expenditure
+    (2025, 2026 guidance in February and July, Q3 2026, trailing twelve months), DeepSeek-V3 training (GPU hours and
+    cost at an assumed $2 per hour, excluding prior research and ablations), Epoch AI trend rates (price of fixed performance,
+    pre-training efficiency, frontier training compute and cost, development cost shares), Gundlach et al. inference
+    efficiency and frontier running prices, and Artificial Analysis coding-agent costs and scores of 18 November 2026.'
+lineage: []

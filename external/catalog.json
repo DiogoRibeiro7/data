@@ -515,6 +515,24 @@
       "path": "external/energy-charts-electricity-load"
     },
     {
+      "id": "epoch-llm-benchmark-efficiency",
+      "title": "Epoch AI price and benchmark panel of language models, November 2021 to February 2025 (llm-benchmark-efficiency)",
+      "publisher": "Epoch AI (Ben Cottier and co-authors); prices and most scores from Artificial Analysis",
+      "source_url": "https://github.com/epoch-research/llm-benchmark-efficiency",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/second-mover-cost"
+      ],
+      "path": "external/epoch-llm-benchmark-efficiency",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
       "id": "ercot-public-reports",
       "title": "ERCOT public reports: historical day-ahead hub and load-zone prices, native load and fuel mix",
       "publisher": "Electric Reliability Council of Texas (ERCOT)",
@@ -805,7 +823,9 @@
       "license": null,
       "redistribution": "unresolved",
       "storage": "authoritative-upstream-pinned-snapshot",
-      "consumers": [],
+      "consumers": [
+        "medium-blog/churn-expected-maximum-profit"
+      ],
       "path": "external/ibm-telco-customer-churn",
       "resolution": {
         "review_status": "terminal",
