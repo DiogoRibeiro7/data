@@ -3,19 +3,20 @@
 This file is generated deterministically from committed external and legacy metadata.
 Do not edit it by hand.
 
-- Total debt items: **70**
-- External records: **68**
+- Total debt items: **75**
+- External records: **73**
 - Legacy packages: **2**
-- Structured evidence: **61**
+- Structured evidence: **66**
 - Unstructured debt: **9**
-- Actionable: **33**
+- Actionable: **38**
 - Terminal: **28**
 - Age reference date: **2026-12-08**
 
 ## Blocker categories
 
-- `authoritative-source-identity`: **7**
+- `authoritative-source-identity`: **9**
 - `dataset-vs-repository-licence-scope`: **4**
+- `derived-lineage`: **3**
 - `exact-snapshot-identity`: **4**
 - `historical-export-route`: **1**
 - `redistribution-rights`: **45**
@@ -89,6 +90,11 @@ Do not edit it by hand.
 | external | `snap-cit-hepth` | actionable | The bytes come from pinned third-party GitHub copies; they were not compared with cit-HepTh.txt.gz on snap.stanford.edu, which the retrieval environment could not reach. Both copies carry SNAP's 352,807 edges. | 2026-12-05 | 3 | 2 | unresolved | Compare the edge list with cit-HepTh.txt.gz from SNAP, obtain the HEP-TH dates file from SNAP itself, and confirm the terms of reuse before any canonical promotion. |
 | external | `sp500-buybacks-ceo-pay-aggregates` | actionable | The figures were transcribed from web pages whose reuse terms have not been checked (S&P DJI press releases, EPI data page). They are small aggregates, but there is no upstream file, revision identifier or checksum to pin. | 2026-11-28 | 10 | 3 | unresolved | Check S&P DJI and EPI reuse terms; if clear, replace the transcription by the S&P DJI buyback spreadsheet and the EPI downloadable series with a dated retrieval and hash. A firm-level follow-up (ExecuComp, Form 4) would need a licensed source and stays outside this registry. |
 | external | `turing-change-point-dataset` | actionable | Licences are set series by series. Ten of the 42 series are not in the repository and are built from their providers by build_tcpd.py because they cannot be redistributed. The 27 real-world series pinned for Medium-Blog are files the TCPD repository distributes itself, each with its licence statement in its own README at the pinned commit. No bytes are mirrored here. | 2026-12-06 | 2 | 3 | dataset-specific | Record the licence of each pinned series from its README before mirroring any file; until then consumers download from the pinned commit and verify the SHA-256. |
+| external | `uci-diabetes-130-us-hospitals` | actionable | The bytes come from pinned third-party GitHub copies that agree with each other; they were not compared byte for byte with the UCI download (dataset_diabetes.zip), which the retrieval environment could not reach. | 2026-12-08 | 0 | 3 | permitted-with-attribution | Compare diabetic_data.csv with the file in the UCI archive and record the publisher bytes or a match. |
+| external | `uci-ionosphere` | actionable | PMLB converted the UCI file to a tab-separated table and recoded the g/b class as 1/0; the conversion was not re-derived from the UCI file here. | 2026-12-05 | 3 | 2 | permitted-with-attribution | Re-derive the table from ionosphere.data on UCI and confirm the class coding before any canonical promotion. |
+| external | `uci-secom` | actionable | The bytes come from pinned third-party GitHub copies; they were not compared byte for byte with a download from the UCI repository, which the retrieval environment could not reach. | 2026-12-05 | 3 | 2 | permitted-with-attribution | Compare both files with the UCI download (secom.zip) and record the publisher bytes or a match. |
+| external | `uci-sonar-mines-rocks` | actionable | PMLB converted the UCI files to one tab-separated table with a numeric target; the conversion was not re-derived from the UCI files here. | 2026-12-05 | 3 | 2 | permitted-with-attribution | Re-derive the table from the UCI files and confirm the target coding before any canonical promotion. |
+| external | `uci-spambase` | actionable | PMLB converted the UCI file to a tab-separated table with a header; the conversion was not re- derived from the UCI file here. | 2026-12-05 | 3 | 2 | permitted-with-attribution | Re-derive the table from spambase.data on UCI before any canonical promotion. |
 | external | `who-2015-free-sugars-guideline` | actionable | No explicit redistribution permission established for this source. Metadata only. | 2026-11-28 | 10 | 1 | unresolved | Verify source access and article-specific reuse terms before mirroring any bytes. |
 | external | `wolraich-1994-sucrose-diet-trial` | actionable | No explicit redistribution permission established for this source. Metadata only. | 2026-11-28 | 10 | 1 | unresolved | Verify source access and article-specific reuse terms before mirroring any bytes. |
 | external | `wolraich-1995-sugar-behaviour-meta-analysis` | actionable | No explicit redistribution permission established for this source. Metadata only. | 2026-11-28 | 10 | 1 | unresolved | Verify source access and article-specific reuse terms before mirroring any bytes. |

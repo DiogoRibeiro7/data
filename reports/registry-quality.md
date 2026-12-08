@@ -12,14 +12,14 @@ It makes no live network requests.
 
 ## External sources
 
-- External source records: **133**
-- Redistribution resolved / unresolved: **71 / 62**
-- Sources pinned to an immutable Git commit: **25**
+- External source records: **138**
+- Redistribution resolved / unresolved: **76 / 62**
+- Sources pinned to an immutable Git commit: **30**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **58**
-- Source usage references: **138**
+- Referenced consumer repositories: **61**
+- Source usage references: **148**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -53,14 +53,17 @@ External source usage annotations:
 - `medium-blog/portugal-realtime-output-gap`
 - `medium-blog/post-cutoff-forecasting`
 - `medium-blog/preferential-attachment-citations`
+- `medium-blog/preprocessing-leakage-cv`
 - `medium-blog/psd-name-outlived-party`
 - `medium-blog/queue-competing-risks`
 - `medium-blog/ranking-extremes`
 - `medium-blog/rent-or-buy-us`
 - `medium-blog/retrieval-stage-eval`
 - `medium-blog/second-mover-cost`
+- `medium-blog/simulated-annealing-feature-selection`
 - `medium-blog/social-contract-break-dates`
 - `medium-blog/spending-line-multipliers`
+- `medium-blog/statistical-process-control`
 - `medium-blog/stock-buybacks-ceo-wealth`
 - `medium-blog/stock-buybacks-insider-sales`
 - `medium-blog/suffrage-public-health`
@@ -204,16 +207,17 @@ Adoption exemptions:
 
 ## Provenance and licensing debt
 
-- Total debt items: **70**
-- External actionable / terminal: **33 / 26**
+- Total debt items: **75**
+- External actionable / terminal: **38 / 26**
 - Legacy actionable / terminal: **0 / 2**
 - Oldest review date: **2026-10-05**
 - Oldest deterministic debt age (days): **64**
 
 Debt by blocker category:
 
-- `authoritative-source-identity`: **7**
+- `authoritative-source-identity`: **9**
 - `dataset-vs-repository-licence-scope`: **4**
+- `derived-lineage`: **3**
 - `exact-snapshot-identity`: **4**
 - `historical-export-route`: **1**
 - `redistribution-rights`: **45**

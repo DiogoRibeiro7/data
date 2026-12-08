@@ -2082,6 +2082,49 @@
       "path": "external/ucdp-conflict-data"
     },
     {
+      "id": "uci-diabetes-130-us-hospitals",
+      "title": "UCI Diabetes 130-US Hospitals for Years 1999-2008 (101,766 encounters), from pinned GitHub copies",
+      "publisher": "UCI Machine Learning Repository; John Clore, Krzysztof Cios, Jon DeShazo and Beata Strack (Virginia Commonwealth University), from the Health Facts database (Cerner Corporation)",
+      "source_url": "https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "redistribution": "permitted-with-attribution",
+      "storage": "third-party-mirror",
+      "consumers": [
+        "medium-blog/preprocessing-leakage-cv"
+      ],
+      "path": "external/uci-diabetes-130-us-hospitals",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "authoritative-source-identity"
+      }
+    },
+    {
+      "id": "uci-ionosphere",
+      "title": "UCI Ionosphere, PMLB copy",
+      "publisher": "UCI Machine Learning Repository; V. Sigillito, S. Wing, L. Hutton and K. Baker (Johns Hopkins University Applied Physics Laboratory); tab-separated copy by the PMLB project",
+      "source_url": "https://archive.ics.uci.edu/dataset/52/ionosphere",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "redistribution": "permitted-with-attribution",
+      "storage": "third-party-mirror",
+      "consumers": [
+        "medium-blog/preprocessing-leakage-cv",
+        "medium-blog/simulated-annealing-feature-selection"
+      ],
+      "path": "external/uci-ionosphere",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "derived-lineage"
+      }
+    },
+    {
       "id": "uci-online-news-popularity",
       "title": "UCI Online News Popularity: Mashable statistical features and shares",
       "publisher": "UCI Machine Learning Repository; Fernandes, Vinagre, Cortez and Sernadela",
@@ -2096,6 +2139,73 @@
         "medium-statistical-dynamics"
       ],
       "path": "external/uci-online-news-popularity"
+    },
+    {
+      "id": "uci-secom",
+      "title": "UCI SECOM semiconductor manufacturing data (1,567 runs, 590 sensors, pass/fail), from pinned GitHub mirrors",
+      "publisher": "UCI Machine Learning Repository; Michael McCann and Adrian Johnston",
+      "source_url": "https://archive.ics.uci.edu/dataset/179/secom",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "redistribution": "permitted-with-attribution",
+      "storage": "third-party-mirror",
+      "consumers": [
+        "medium-blog/preprocessing-leakage-cv",
+        "medium-blog/simulated-annealing-feature-selection",
+        "medium-blog/statistical-process-control"
+      ],
+      "path": "external/uci-secom",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "authoritative-source-identity"
+      }
+    },
+    {
+      "id": "uci-sonar-mines-rocks",
+      "title": "UCI Connectionist Bench (Sonar, Mines vs. Rocks), PMLB copy",
+      "publisher": "UCI Machine Learning Repository; Terry Sejnowski and R. Paul Gorman; tab-separated copy by the Penn Machine Learning Benchmarks (PMLB) project",
+      "source_url": "https://archive.ics.uci.edu/dataset/151/connectionist+bench+sonar+mines+vs+rocks",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "redistribution": "permitted-with-attribution",
+      "storage": "third-party-mirror",
+      "consumers": [
+        "medium-blog/preprocessing-leakage-cv",
+        "medium-blog/simulated-annealing-feature-selection"
+      ],
+      "path": "external/uci-sonar-mines-rocks",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "derived-lineage"
+      }
+    },
+    {
+      "id": "uci-spambase",
+      "title": "UCI Spambase, PMLB copy",
+      "publisher": "UCI Machine Learning Repository; Mark Hopkins, Erik Reeber, George Forman and Jaap Suermondt (Hewlett-Packard Labs); tab-separated copy by the PMLB project",
+      "source_url": "https://archive.ics.uci.edu/dataset/94/spambase",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "redistribution": "permitted-with-attribution",
+      "storage": "third-party-mirror",
+      "consumers": [
+        "medium-blog/preprocessing-leakage-cv",
+        "medium-blog/simulated-annealing-feature-selection"
+      ],
+      "path": "external/uci-spambase",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "derived-lineage"
+      }
     },
     {
       "id": "un-igme-child-mortality-2026",

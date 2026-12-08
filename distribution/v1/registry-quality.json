@@ -298,15 +298,15 @@
     "uncovered_datasets_without_consumers": []
   },
   "external": {
-    "pinned_immutable_identity_sources": 25,
+    "pinned_immutable_identity_sources": 30,
     "redistribution": {
-      "resolved": 71,
+      "resolved": 76,
       "unresolved": 62
     },
-    "source_count": 133,
+    "source_count": 138,
     "source_usage": {
-      "consumer_count": 58,
-      "consumer_references": 138,
+      "consumer_count": 61,
+      "consumer_references": 148,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -340,14 +340,17 @@
         "medium-blog/portugal-realtime-output-gap",
         "medium-blog/post-cutoff-forecasting",
         "medium-blog/preferential-attachment-citations",
+        "medium-blog/preprocessing-leakage-cv",
         "medium-blog/psd-name-outlived-party",
         "medium-blog/queue-competing-risks",
         "medium-blog/ranking-extremes",
         "medium-blog/rent-or-buy-us",
         "medium-blog/retrieval-stage-eval",
         "medium-blog/second-mover-cost",
+        "medium-blog/simulated-annealing-feature-selection",
         "medium-blog/social-contract-break-dates",
         "medium-blog/spending-line-multipliers",
+        "medium-blog/statistical-process-control",
         "medium-blog/stock-buybacks-ceo-wealth",
         "medium-blog/stock-buybacks-insider-sales",
         "medium-blog/suffrage-public-health",
@@ -379,14 +382,15 @@
   },
   "provenance_debt": {
     "by_blocker_category": {
-      "authoritative-source-identity": 7,
+      "authoritative-source-identity": 9,
       "dataset-vs-repository-licence-scope": 4,
+      "derived-lineage": 3,
       "exact-snapshot-identity": 4,
       "historical-export-route": 1,
       "redistribution-rights": 45
     },
     "external": {
-      "actionable": 33,
+      "actionable": 38,
       "terminal": 26
     },
     "legacy": {
@@ -395,7 +399,7 @@
     },
     "oldest_age_days": 64,
     "oldest_review_date": "2026-10-05",
-    "total_count": 70
+    "total_count": 75
   },
   "schema_version": 1,
   "snapshots": {
