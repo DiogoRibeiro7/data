@@ -1,0 +1,111 @@
+schema_version: 1
+
+id: eurostat-hicp-constant-tax-2026-12-08
+title: "Eurostat: monthly HICP and HICP at constant tax rates for 95 COICOP classes, with item weights, EU-27 2002-2025, retrieved 8 December 2026"
+description: >
+  Seven Eurostat API responses kept byte for byte, for measuring how much of
+  each product tax change in the EU reached consumer prices: the monthly HICP
+  and the monthly HICP at constant tax rates for the 95 four-digit ECOICOP
+  version 1 classes in the 27 member states from 2002 to 2025, and the HICP
+  item weights of the same classes. The difference between the monthly log
+  changes of the two indices is the price change that full and immediate
+  pass-through of that month's tax change would produce. The version 1 series
+  were archived by Eurostat in 2026 and are final. No registry snapshot holds
+  monthly HICP sub-indices or the HICP at constant tax rates.
+
+domain:
+  - economics
+  - prices
+  - taxation
+  - vat
+  - eu
+
+source:
+  publisher: "Eurostat (European Commission)"
+  url: "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
+  retrieved_at: '2026-12-08'
+  snapshot: "API responses retrieved 2026-12-08 with scripts/acquire_eurostat_hicp_constant_tax.py; manifest SHA-256 97a5fcdf7e79c476d45f4c3a24c75ad9f70ff61089a01d6ee6f5bcdeb17475d6"
+
+license:
+  name: "Eurostat free re-use policy (Commission Decision 2011/833/EU)"
+  url: "https://ec.europa.eu/eurostat/help/copyright-notice"
+  redistribution: allowed
+
+citation:
+  text: "Eurostat, datasets prc_hicp_midx, prc_hicp_cind and prc_hicp_inw (ECOICOP version 1), retrieved 8 December 2026."
+  url: "https://ec.europa.eu/eurostat/data/database"
+
+files:
+- path: raw/prc_hicp_midx_1.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 9c78a53cfc80361cd73cc299cb0e0074cad126ff21b4e71a0432c49b790fa5e6
+  source_updated: '2026-02-06T23:00:00+0100'
+  notes: >-
+    HICP monthly index, 2015 = 100, for the 95 four-digit ECOICOP version 1 classes, member states BE, BG, CZ, DK, DE, EE, IE, EL, ES, 2002-01 to 2025-12 (archived version 1 series). Exact Eurostat JSON-stat 2.0 response, 2985106 bytes, 203415 observations, upstream dataset updated 2026-02-06T23:00:00+0100, retrieved 2026-12-08T21:52:05Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_midx?format=JSON&lang=EN&unit=I15&coicop=CP0111&coicop=CP0112&coicop=CP0113&coicop=CP0114&coicop=CP0115&coicop=CP0116&coicop=CP0117&coicop=CP0118&coicop=CP0119&coicop=CP0121&coicop=CP0122&coicop=CP0211&coicop=CP0212&coicop=CP0213&coicop=CP0311&coicop=CP0312&coicop=CP0313&coicop=CP0314&coicop=CP0321&coicop=CP0322&coicop=CP0411&coicop=CP0412&coicop=CP0431&coicop=CP0432&coicop=CP0441&coicop=CP0442&coicop=CP0443&coicop=CP0444&coicop=CP0451&coicop=CP0452&coicop=CP0453&coicop=CP0454&coicop=CP0455&coicop=CP0511&coicop=CP0512&coicop=CP0513&coicop=CP0531&coicop=CP0532&coicop=CP0533&coicop=CP0551&coicop=CP0552&coicop=CP0561&coicop=CP0562&coicop=CP0611&coicop=CP0612&coicop=CP0613&coicop=CP0621&coicop=CP0622&coicop=CP0623&coicop=CP0711&coicop=CP0712&coicop=CP0713&coicop=CP0714&coicop=CP0721&coicop=CP0722&coicop=CP0723&coicop=CP0724&coicop=CP0731&coicop=CP0732&coicop=CP0733&coicop=CP0734&coicop=CP0735&coicop=CP0736&coicop=CP0820&coicop=CP0830&coicop=CP0911&coicop=CP0912&coicop=CP0913&coicop=CP0914&coicop=CP0915&coicop=CP0921&coicop=CP0922&coicop=CP0923&coicop=CP0931&coicop=CP0932&coicop=CP0933&coicop=CP0934&coicop=CP0935&coicop=CP0941&coicop=CP0942&coicop=CP0951&coicop=CP0952&coicop=CP0953&coicop=CP0954&coicop=CP1111&coicop=CP1112&coicop=CP1211&coicop=CP1212&coicop=CP1213&coicop=CP1231&coicop=CP1232&coicop=CP1252&coicop=CP1253&coicop=CP1254&coicop=CP1255&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&sinceTimePeriod=2002-01
+- path: raw/prc_hicp_cind_1.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 8bf656e45525e2bcd2a76f60776324428e1c4b501c497f863a161dc06efd7e38
+  source_updated: '2026-02-06T23:00:00+0100'
+  notes: >-
+    HICP at constant tax rates, monthly index, 2015 = 100, same 95 classes, member states BE, BG, CZ, DK, DE, EE, IE, EL, ES, from the first month each country publishes (2002-12 at the earliest) to 2025-12 (archived version 1 series). Exact Eurostat JSON-stat 2.0 response, 2337058 bytes, 157514 observations, upstream dataset updated 2026-02-06T23:00:00+0100, retrieved 2026-12-08T21:52:11Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_cind?format=JSON&lang=EN&unit=I15&coicop=CP0111&coicop=CP0112&coicop=CP0113&coicop=CP0114&coicop=CP0115&coicop=CP0116&coicop=CP0117&coicop=CP0118&coicop=CP0119&coicop=CP0121&coicop=CP0122&coicop=CP0211&coicop=CP0212&coicop=CP0213&coicop=CP0311&coicop=CP0312&coicop=CP0313&coicop=CP0314&coicop=CP0321&coicop=CP0322&coicop=CP0411&coicop=CP0412&coicop=CP0431&coicop=CP0432&coicop=CP0441&coicop=CP0442&coicop=CP0443&coicop=CP0444&coicop=CP0451&coicop=CP0452&coicop=CP0453&coicop=CP0454&coicop=CP0455&coicop=CP0511&coicop=CP0512&coicop=CP0513&coicop=CP0531&coicop=CP0532&coicop=CP0533&coicop=CP0551&coicop=CP0552&coicop=CP0561&coicop=CP0562&coicop=CP0611&coicop=CP0612&coicop=CP0613&coicop=CP0621&coicop=CP0622&coicop=CP0623&coicop=CP0711&coicop=CP0712&coicop=CP0713&coicop=CP0714&coicop=CP0721&coicop=CP0722&coicop=CP0723&coicop=CP0724&coicop=CP0731&coicop=CP0732&coicop=CP0733&coicop=CP0734&coicop=CP0735&coicop=CP0736&coicop=CP0820&coicop=CP0830&coicop=CP0911&coicop=CP0912&coicop=CP0913&coicop=CP0914&coicop=CP0915&coicop=CP0921&coicop=CP0922&coicop=CP0923&coicop=CP0931&coicop=CP0932&coicop=CP0933&coicop=CP0934&coicop=CP0935&coicop=CP0941&coicop=CP0942&coicop=CP0951&coicop=CP0952&coicop=CP0953&coicop=CP0954&coicop=CP1111&coicop=CP1112&coicop=CP1211&coicop=CP1212&coicop=CP1213&coicop=CP1231&coicop=CP1232&coicop=CP1252&coicop=CP1253&coicop=CP1254&coicop=CP1255&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&sinceTimePeriod=2002-01
+- path: raw/prc_hicp_midx_2.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 0363f82ec1511635bd4fa32bb7f164f91b1d2495488cefb4624e35b8f6380264
+  source_updated: '2026-02-06T23:00:00+0100'
+  notes: >-
+    HICP monthly index, 2015 = 100, for the 95 four-digit ECOICOP version 1 classes, member states FR, HR, IT, CY, LV, LT, LU, HU, MT, 2002-01 to 2025-12 (archived version 1 series). Exact Eurostat JSON-stat 2.0 response, 3058643 bytes, 203304 observations, upstream dataset updated 2026-02-06T23:00:00+0100, retrieved 2026-12-08T21:52:20Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_midx?format=JSON&lang=EN&unit=I15&coicop=CP0111&coicop=CP0112&coicop=CP0113&coicop=CP0114&coicop=CP0115&coicop=CP0116&coicop=CP0117&coicop=CP0118&coicop=CP0119&coicop=CP0121&coicop=CP0122&coicop=CP0211&coicop=CP0212&coicop=CP0213&coicop=CP0311&coicop=CP0312&coicop=CP0313&coicop=CP0314&coicop=CP0321&coicop=CP0322&coicop=CP0411&coicop=CP0412&coicop=CP0431&coicop=CP0432&coicop=CP0441&coicop=CP0442&coicop=CP0443&coicop=CP0444&coicop=CP0451&coicop=CP0452&coicop=CP0453&coicop=CP0454&coicop=CP0455&coicop=CP0511&coicop=CP0512&coicop=CP0513&coicop=CP0531&coicop=CP0532&coicop=CP0533&coicop=CP0551&coicop=CP0552&coicop=CP0561&coicop=CP0562&coicop=CP0611&coicop=CP0612&coicop=CP0613&coicop=CP0621&coicop=CP0622&coicop=CP0623&coicop=CP0711&coicop=CP0712&coicop=CP0713&coicop=CP0714&coicop=CP0721&coicop=CP0722&coicop=CP0723&coicop=CP0724&coicop=CP0731&coicop=CP0732&coicop=CP0733&coicop=CP0734&coicop=CP0735&coicop=CP0736&coicop=CP0820&coicop=CP0830&coicop=CP0911&coicop=CP0912&coicop=CP0913&coicop=CP0914&coicop=CP0915&coicop=CP0921&coicop=CP0922&coicop=CP0923&coicop=CP0931&coicop=CP0932&coicop=CP0933&coicop=CP0934&coicop=CP0935&coicop=CP0941&coicop=CP0942&coicop=CP0951&coicop=CP0952&coicop=CP0953&coicop=CP0954&coicop=CP1111&coicop=CP1112&coicop=CP1211&coicop=CP1212&coicop=CP1213&coicop=CP1231&coicop=CP1232&coicop=CP1252&coicop=CP1253&coicop=CP1254&coicop=CP1255&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&sinceTimePeriod=2002-01
+- path: raw/prc_hicp_cind_2.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 3bce4698e4c2b4292b9db4773455616c8cbe51931e4645099afea441546576f3
+  source_updated: '2026-02-06T23:00:00+0100'
+  notes: >-
+    HICP at constant tax rates, monthly index, 2015 = 100, same 95 classes, member states FR, HR, IT, CY, LV, LT, LU, HU, MT, from the first month each country publishes (2002-12 at the earliest) to 2025-12 (archived version 1 series). Exact Eurostat JSON-stat 2.0 response, 2437461 bytes, 160299 observations, upstream dataset updated 2026-02-06T23:00:00+0100, retrieved 2026-12-08T21:52:26Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_cind?format=JSON&lang=EN&unit=I15&coicop=CP0111&coicop=CP0112&coicop=CP0113&coicop=CP0114&coicop=CP0115&coicop=CP0116&coicop=CP0117&coicop=CP0118&coicop=CP0119&coicop=CP0121&coicop=CP0122&coicop=CP0211&coicop=CP0212&coicop=CP0213&coicop=CP0311&coicop=CP0312&coicop=CP0313&coicop=CP0314&coicop=CP0321&coicop=CP0322&coicop=CP0411&coicop=CP0412&coicop=CP0431&coicop=CP0432&coicop=CP0441&coicop=CP0442&coicop=CP0443&coicop=CP0444&coicop=CP0451&coicop=CP0452&coicop=CP0453&coicop=CP0454&coicop=CP0455&coicop=CP0511&coicop=CP0512&coicop=CP0513&coicop=CP0531&coicop=CP0532&coicop=CP0533&coicop=CP0551&coicop=CP0552&coicop=CP0561&coicop=CP0562&coicop=CP0611&coicop=CP0612&coicop=CP0613&coicop=CP0621&coicop=CP0622&coicop=CP0623&coicop=CP0711&coicop=CP0712&coicop=CP0713&coicop=CP0714&coicop=CP0721&coicop=CP0722&coicop=CP0723&coicop=CP0724&coicop=CP0731&coicop=CP0732&coicop=CP0733&coicop=CP0734&coicop=CP0735&coicop=CP0736&coicop=CP0820&coicop=CP0830&coicop=CP0911&coicop=CP0912&coicop=CP0913&coicop=CP0914&coicop=CP0915&coicop=CP0921&coicop=CP0922&coicop=CP0923&coicop=CP0931&coicop=CP0932&coicop=CP0933&coicop=CP0934&coicop=CP0935&coicop=CP0941&coicop=CP0942&coicop=CP0951&coicop=CP0952&coicop=CP0953&coicop=CP0954&coicop=CP1111&coicop=CP1112&coicop=CP1211&coicop=CP1212&coicop=CP1213&coicop=CP1231&coicop=CP1232&coicop=CP1252&coicop=CP1253&coicop=CP1254&coicop=CP1255&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&sinceTimePeriod=2002-01
+- path: raw/prc_hicp_midx_3.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: ab957e6050dbc9ce94c07068a3d95e6bb7a47f58e45d60fd69a5556edabe23ac
+  source_updated: '2026-02-06T23:00:00+0100'
+  notes: >-
+    HICP monthly index, 2015 = 100, for the 95 four-digit ECOICOP version 1 classes, member states NL, AT, PL, PT, RO, SI, SK, FI, SE, 2002-01 to 2025-12 (archived version 1 series). Exact Eurostat JSON-stat 2.0 response, 3056571 bytes, 203168 observations, upstream dataset updated 2026-02-06T23:00:00+0100, retrieved 2026-12-08T21:52:34Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_midx?format=JSON&lang=EN&unit=I15&coicop=CP0111&coicop=CP0112&coicop=CP0113&coicop=CP0114&coicop=CP0115&coicop=CP0116&coicop=CP0117&coicop=CP0118&coicop=CP0119&coicop=CP0121&coicop=CP0122&coicop=CP0211&coicop=CP0212&coicop=CP0213&coicop=CP0311&coicop=CP0312&coicop=CP0313&coicop=CP0314&coicop=CP0321&coicop=CP0322&coicop=CP0411&coicop=CP0412&coicop=CP0431&coicop=CP0432&coicop=CP0441&coicop=CP0442&coicop=CP0443&coicop=CP0444&coicop=CP0451&coicop=CP0452&coicop=CP0453&coicop=CP0454&coicop=CP0455&coicop=CP0511&coicop=CP0512&coicop=CP0513&coicop=CP0531&coicop=CP0532&coicop=CP0533&coicop=CP0551&coicop=CP0552&coicop=CP0561&coicop=CP0562&coicop=CP0611&coicop=CP0612&coicop=CP0613&coicop=CP0621&coicop=CP0622&coicop=CP0623&coicop=CP0711&coicop=CP0712&coicop=CP0713&coicop=CP0714&coicop=CP0721&coicop=CP0722&coicop=CP0723&coicop=CP0724&coicop=CP0731&coicop=CP0732&coicop=CP0733&coicop=CP0734&coicop=CP0735&coicop=CP0736&coicop=CP0820&coicop=CP0830&coicop=CP0911&coicop=CP0912&coicop=CP0913&coicop=CP0914&coicop=CP0915&coicop=CP0921&coicop=CP0922&coicop=CP0923&coicop=CP0931&coicop=CP0932&coicop=CP0933&coicop=CP0934&coicop=CP0935&coicop=CP0941&coicop=CP0942&coicop=CP0951&coicop=CP0952&coicop=CP0953&coicop=CP0954&coicop=CP1111&coicop=CP1112&coicop=CP1211&coicop=CP1212&coicop=CP1213&coicop=CP1231&coicop=CP1232&coicop=CP1252&coicop=CP1253&coicop=CP1254&coicop=CP1255&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=2002-01
+- path: raw/prc_hicp_cind_3.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: e4975483a2c54d890645408171a005b5a9c8d6e52fa163759028cd78601ebfa8
+  source_updated: '2026-02-06T23:00:00+0100'
+  notes: >-
+    HICP at constant tax rates, monthly index, 2015 = 100, same 95 classes, member states NL, AT, PL, PT, RO, SI, SK, FI, SE, from the first month each country publishes (2002-12 at the earliest) to 2025-12 (archived version 1 series). Exact Eurostat JSON-stat 2.0 response, 2378036 bytes, 157001 observations, upstream dataset updated 2026-02-06T23:00:00+0100, retrieved 2026-12-08T21:52:39Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_cind?format=JSON&lang=EN&unit=I15&coicop=CP0111&coicop=CP0112&coicop=CP0113&coicop=CP0114&coicop=CP0115&coicop=CP0116&coicop=CP0117&coicop=CP0118&coicop=CP0119&coicop=CP0121&coicop=CP0122&coicop=CP0211&coicop=CP0212&coicop=CP0213&coicop=CP0311&coicop=CP0312&coicop=CP0313&coicop=CP0314&coicop=CP0321&coicop=CP0322&coicop=CP0411&coicop=CP0412&coicop=CP0431&coicop=CP0432&coicop=CP0441&coicop=CP0442&coicop=CP0443&coicop=CP0444&coicop=CP0451&coicop=CP0452&coicop=CP0453&coicop=CP0454&coicop=CP0455&coicop=CP0511&coicop=CP0512&coicop=CP0513&coicop=CP0531&coicop=CP0532&coicop=CP0533&coicop=CP0551&coicop=CP0552&coicop=CP0561&coicop=CP0562&coicop=CP0611&coicop=CP0612&coicop=CP0613&coicop=CP0621&coicop=CP0622&coicop=CP0623&coicop=CP0711&coicop=CP0712&coicop=CP0713&coicop=CP0714&coicop=CP0721&coicop=CP0722&coicop=CP0723&coicop=CP0724&coicop=CP0731&coicop=CP0732&coicop=CP0733&coicop=CP0734&coicop=CP0735&coicop=CP0736&coicop=CP0820&coicop=CP0830&coicop=CP0911&coicop=CP0912&coicop=CP0913&coicop=CP0914&coicop=CP0915&coicop=CP0921&coicop=CP0922&coicop=CP0923&coicop=CP0931&coicop=CP0932&coicop=CP0933&coicop=CP0934&coicop=CP0935&coicop=CP0941&coicop=CP0942&coicop=CP0951&coicop=CP0952&coicop=CP0953&coicop=CP0954&coicop=CP1111&coicop=CP1112&coicop=CP1211&coicop=CP1212&coicop=CP1213&coicop=CP1231&coicop=CP1232&coicop=CP1252&coicop=CP1253&coicop=CP1254&coicop=CP1255&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=2002-01
+- path: raw/prc_hicp_inw.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 8f80f148fbe4adc8dfd23229edcccbc15950e9193b3efb11cfc07bfaab12cfa0
+  source_updated: '2025-08-20T11:00:00+0200'
+  notes: >-
+    HICP item weights (per mille of the national HICP) of the same 95 classes, 27 member states, 2002 to 2025. Exact Eurostat JSON-stat 2.0 response, 729104 bytes, 54879 observations, upstream dataset updated 2025-08-20T11:00:00+0200, retrieved 2026-12-08T21:52:42Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_inw?format=JSON&lang=EN&coicop=CP0111&coicop=CP0112&coicop=CP0113&coicop=CP0114&coicop=CP0115&coicop=CP0116&coicop=CP0117&coicop=CP0118&coicop=CP0119&coicop=CP0121&coicop=CP0122&coicop=CP0211&coicop=CP0212&coicop=CP0213&coicop=CP0311&coicop=CP0312&coicop=CP0313&coicop=CP0314&coicop=CP0321&coicop=CP0322&coicop=CP0411&coicop=CP0412&coicop=CP0431&coicop=CP0432&coicop=CP0441&coicop=CP0442&coicop=CP0443&coicop=CP0444&coicop=CP0451&coicop=CP0452&coicop=CP0453&coicop=CP0454&coicop=CP0455&coicop=CP0511&coicop=CP0512&coicop=CP0513&coicop=CP0531&coicop=CP0532&coicop=CP0533&coicop=CP0551&coicop=CP0552&coicop=CP0561&coicop=CP0562&coicop=CP0611&coicop=CP0612&coicop=CP0613&coicop=CP0621&coicop=CP0622&coicop=CP0623&coicop=CP0711&coicop=CP0712&coicop=CP0713&coicop=CP0714&coicop=CP0721&coicop=CP0722&coicop=CP0723&coicop=CP0724&coicop=CP0731&coicop=CP0732&coicop=CP0733&coicop=CP0734&coicop=CP0735&coicop=CP0736&coicop=CP0820&coicop=CP0830&coicop=CP0911&coicop=CP0912&coicop=CP0913&coicop=CP0914&coicop=CP0915&coicop=CP0921&coicop=CP0922&coicop=CP0923&coicop=CP0931&coicop=CP0932&coicop=CP0933&coicop=CP0934&coicop=CP0935&coicop=CP0941&coicop=CP0942&coicop=CP0951&coicop=CP0952&coicop=CP0953&coicop=CP0954&coicop=CP1111&coicop=CP1112&coicop=CP1211&coicop=CP1212&coicop=CP1213&coicop=CP1231&coicop=CP1232&coicop=CP1252&coicop=CP1253&coicop=CP1254&coicop=CP1255&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=2002
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 97a5fcdf7e79c476d45f4c3a24c75ad9f70ff61089a01d6ee6f5bcdeb17475d6
+  notes: >-
+    Acquisition manifest written by scripts/acquire_eurostat_hicp_constant_tax.py: URL, size, SHA-256, upstream update stamp and retrieval time of every file.
+
+lineage: []

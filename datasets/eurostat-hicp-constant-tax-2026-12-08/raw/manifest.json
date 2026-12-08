@@ -1,0 +1,76 @@
+{
+  "files": [
+    {
+      "bytes": 2985106,
+      "dataset": "prc_hicp_midx",
+      "non_null_observations": 203415,
+      "path": "prc_hicp_midx_1.json",
+      "retrieved_utc": "2026-12-08T21:52:05.801050+00:00",
+      "sha256": "9c78a53cfc80361cd73cc299cb0e0074cad126ff21b4e71a0432c49b790fa5e6",
+      "source_updated": "2026-02-06T23:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_midx?format=JSON&lang=EN&unit=I15&coicop=CP0111&coicop=CP0112&coicop=CP0113&coicop=CP0114&coicop=CP0115&coicop=CP0116&coicop=CP0117&coicop=CP0118&coicop=CP0119&coicop=CP0121&coicop=CP0122&coicop=CP0211&coicop=CP0212&coicop=CP0213&coicop=CP0311&coicop=CP0312&coicop=CP0313&coicop=CP0314&coicop=CP0321&coicop=CP0322&coicop=CP0411&coicop=CP0412&coicop=CP0431&coicop=CP0432&coicop=CP0441&coicop=CP0442&coicop=CP0443&coicop=CP0444&coicop=CP0451&coicop=CP0452&coicop=CP0453&coicop=CP0454&coicop=CP0455&coicop=CP0511&coicop=CP0512&coicop=CP0513&coicop=CP0531&coicop=CP0532&coicop=CP0533&coicop=CP0551&coicop=CP0552&coicop=CP0561&coicop=CP0562&coicop=CP0611&coicop=CP0612&coicop=CP0613&coicop=CP0621&coicop=CP0622&coicop=CP0623&coicop=CP0711&coicop=CP0712&coicop=CP0713&coicop=CP0714&coicop=CP0721&coicop=CP0722&coicop=CP0723&coicop=CP0724&coicop=CP0731&coicop=CP0732&coicop=CP0733&coicop=CP0734&coicop=CP0735&coicop=CP0736&coicop=CP0820&coicop=CP0830&coicop=CP0911&coicop=CP0912&coicop=CP0913&coicop=CP0914&coicop=CP0915&coicop=CP0921&coicop=CP0922&coicop=CP0923&coicop=CP0931&coicop=CP0932&coicop=CP0933&coicop=CP0934&coicop=CP0935&coicop=CP0941&coicop=CP0942&coicop=CP0951&coicop=CP0952&coicop=CP0953&coicop=CP0954&coicop=CP1111&coicop=CP1112&coicop=CP1211&coicop=CP1212&coicop=CP1213&coicop=CP1231&coicop=CP1232&coicop=CP1252&coicop=CP1253&coicop=CP1254&coicop=CP1255&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&sinceTimePeriod=2002-01"
+    },
+    {
+      "bytes": 2337058,
+      "dataset": "prc_hicp_cind",
+      "non_null_observations": 157514,
+      "path": "prc_hicp_cind_1.json",
+      "retrieved_utc": "2026-12-08T21:52:11.244343+00:00",
+      "sha256": "8bf656e45525e2bcd2a76f60776324428e1c4b501c497f863a161dc06efd7e38",
+      "source_updated": "2026-02-06T23:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_cind?format=JSON&lang=EN&unit=I15&coicop=CP0111&coicop=CP0112&coicop=CP0113&coicop=CP0114&coicop=CP0115&coicop=CP0116&coicop=CP0117&coicop=CP0118&coicop=CP0119&coicop=CP0121&coicop=CP0122&coicop=CP0211&coicop=CP0212&coicop=CP0213&coicop=CP0311&coicop=CP0312&coicop=CP0313&coicop=CP0314&coicop=CP0321&coicop=CP0322&coicop=CP0411&coicop=CP0412&coicop=CP0431&coicop=CP0432&coicop=CP0441&coicop=CP0442&coicop=CP0443&coicop=CP0444&coicop=CP0451&coicop=CP0452&coicop=CP0453&coicop=CP0454&coicop=CP0455&coicop=CP0511&coicop=CP0512&coicop=CP0513&coicop=CP0531&coicop=CP0532&coicop=CP0533&coicop=CP0551&coicop=CP0552&coicop=CP0561&coicop=CP0562&coicop=CP0611&coicop=CP0612&coicop=CP0613&coicop=CP0621&coicop=CP0622&coicop=CP0623&coicop=CP0711&coicop=CP0712&coicop=CP0713&coicop=CP0714&coicop=CP0721&coicop=CP0722&coicop=CP0723&coicop=CP0724&coicop=CP0731&coicop=CP0732&coicop=CP0733&coicop=CP0734&coicop=CP0735&coicop=CP0736&coicop=CP0820&coicop=CP0830&coicop=CP0911&coicop=CP0912&coicop=CP0913&coicop=CP0914&coicop=CP0915&coicop=CP0921&coicop=CP0922&coicop=CP0923&coicop=CP0931&coicop=CP0932&coicop=CP0933&coicop=CP0934&coicop=CP0935&coicop=CP0941&coicop=CP0942&coicop=CP0951&coicop=CP0952&coicop=CP0953&coicop=CP0954&coicop=CP1111&coicop=CP1112&coicop=CP1211&coicop=CP1212&coicop=CP1213&coicop=CP1231&coicop=CP1232&coicop=CP1252&coicop=CP1253&coicop=CP1254&coicop=CP1255&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&sinceTimePeriod=2002-01"
+    },
+    {
+      "bytes": 3058643,
+      "dataset": "prc_hicp_midx",
+      "non_null_observations": 203304,
+      "path": "prc_hicp_midx_2.json",
+      "retrieved_utc": "2026-12-08T21:52:20.196775+00:00",
+      "sha256": "0363f82ec1511635bd4fa32bb7f164f91b1d2495488cefb4624e35b8f6380264",
+      "source_updated": "2026-02-06T23:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_midx?format=JSON&lang=EN&unit=I15&coicop=CP0111&coicop=CP0112&coicop=CP0113&coicop=CP0114&coicop=CP0115&coicop=CP0116&coicop=CP0117&coicop=CP0118&coicop=CP0119&coicop=CP0121&coicop=CP0122&coicop=CP0211&coicop=CP0212&coicop=CP0213&coicop=CP0311&coicop=CP0312&coicop=CP0313&coicop=CP0314&coicop=CP0321&coicop=CP0322&coicop=CP0411&coicop=CP0412&coicop=CP0431&coicop=CP0432&coicop=CP0441&coicop=CP0442&coicop=CP0443&coicop=CP0444&coicop=CP0451&coicop=CP0452&coicop=CP0453&coicop=CP0454&coicop=CP0455&coicop=CP0511&coicop=CP0512&coicop=CP0513&coicop=CP0531&coicop=CP0532&coicop=CP0533&coicop=CP0551&coicop=CP0552&coicop=CP0561&coicop=CP0562&coicop=CP0611&coicop=CP0612&coicop=CP0613&coicop=CP0621&coicop=CP0622&coicop=CP0623&coicop=CP0711&coicop=CP0712&coicop=CP0713&coicop=CP0714&coicop=CP0721&coicop=CP0722&coicop=CP0723&coicop=CP0724&coicop=CP0731&coicop=CP0732&coicop=CP0733&coicop=CP0734&coicop=CP0735&coicop=CP0736&coicop=CP0820&coicop=CP0830&coicop=CP0911&coicop=CP0912&coicop=CP0913&coicop=CP0914&coicop=CP0915&coicop=CP0921&coicop=CP0922&coicop=CP0923&coicop=CP0931&coicop=CP0932&coicop=CP0933&coicop=CP0934&coicop=CP0935&coicop=CP0941&coicop=CP0942&coicop=CP0951&coicop=CP0952&coicop=CP0953&coicop=CP0954&coicop=CP1111&coicop=CP1112&coicop=CP1211&coicop=CP1212&coicop=CP1213&coicop=CP1231&coicop=CP1232&coicop=CP1252&coicop=CP1253&coicop=CP1254&coicop=CP1255&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&sinceTimePeriod=2002-01"
+    },
+    {
+      "bytes": 2437461,
+      "dataset": "prc_hicp_cind",
+      "non_null_observations": 160299,
+      "path": "prc_hicp_cind_2.json",
+      "retrieved_utc": "2026-12-08T21:52:26.964653+00:00",
+      "sha256": "3bce4698e4c2b4292b9db4773455616c8cbe51931e4645099afea441546576f3",
+      "source_updated": "2026-02-06T23:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_cind?format=JSON&lang=EN&unit=I15&coicop=CP0111&coicop=CP0112&coicop=CP0113&coicop=CP0114&coicop=CP0115&coicop=CP0116&coicop=CP0117&coicop=CP0118&coicop=CP0119&coicop=CP0121&coicop=CP0122&coicop=CP0211&coicop=CP0212&coicop=CP0213&coicop=CP0311&coicop=CP0312&coicop=CP0313&coicop=CP0314&coicop=CP0321&coicop=CP0322&coicop=CP0411&coicop=CP0412&coicop=CP0431&coicop=CP0432&coicop=CP0441&coicop=CP0442&coicop=CP0443&coicop=CP0444&coicop=CP0451&coicop=CP0452&coicop=CP0453&coicop=CP0454&coicop=CP0455&coicop=CP0511&coicop=CP0512&coicop=CP0513&coicop=CP0531&coicop=CP0532&coicop=CP0533&coicop=CP0551&coicop=CP0552&coicop=CP0561&coicop=CP0562&coicop=CP0611&coicop=CP0612&coicop=CP0613&coicop=CP0621&coicop=CP0622&coicop=CP0623&coicop=CP0711&coicop=CP0712&coicop=CP0713&coicop=CP0714&coicop=CP0721&coicop=CP0722&coicop=CP0723&coicop=CP0724&coicop=CP0731&coicop=CP0732&coicop=CP0733&coicop=CP0734&coicop=CP0735&coicop=CP0736&coicop=CP0820&coicop=CP0830&coicop=CP0911&coicop=CP0912&coicop=CP0913&coicop=CP0914&coicop=CP0915&coicop=CP0921&coicop=CP0922&coicop=CP0923&coicop=CP0931&coicop=CP0932&coicop=CP0933&coicop=CP0934&coicop=CP0935&coicop=CP0941&coicop=CP0942&coicop=CP0951&coicop=CP0952&coicop=CP0953&coicop=CP0954&coicop=CP1111&coicop=CP1112&coicop=CP1211&coicop=CP1212&coicop=CP1213&coicop=CP1231&coicop=CP1232&coicop=CP1252&coicop=CP1253&coicop=CP1254&coicop=CP1255&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&sinceTimePeriod=2002-01"
+    },
+    {
+      "bytes": 3056571,
+      "dataset": "prc_hicp_midx",
+      "non_null_observations": 203168,
+      "path": "prc_hicp_midx_3.json",
+      "retrieved_utc": "2026-12-08T21:52:34.285120+00:00",
+      "sha256": "ab957e6050dbc9ce94c07068a3d95e6bb7a47f58e45d60fd69a5556edabe23ac",
+      "source_updated": "2026-02-06T23:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_midx?format=JSON&lang=EN&unit=I15&coicop=CP0111&coicop=CP0112&coicop=CP0113&coicop=CP0114&coicop=CP0115&coicop=CP0116&coicop=CP0117&coicop=CP0118&coicop=CP0119&coicop=CP0121&coicop=CP0122&coicop=CP0211&coicop=CP0212&coicop=CP0213&coicop=CP0311&coicop=CP0312&coicop=CP0313&coicop=CP0314&coicop=CP0321&coicop=CP0322&coicop=CP0411&coicop=CP0412&coicop=CP0431&coicop=CP0432&coicop=CP0441&coicop=CP0442&coicop=CP0443&coicop=CP0444&coicop=CP0451&coicop=CP0452&coicop=CP0453&coicop=CP0454&coicop=CP0455&coicop=CP0511&coicop=CP0512&coicop=CP0513&coicop=CP0531&coicop=CP0532&coicop=CP0533&coicop=CP0551&coicop=CP0552&coicop=CP0561&coicop=CP0562&coicop=CP0611&coicop=CP0612&coicop=CP0613&coicop=CP0621&coicop=CP0622&coicop=CP0623&coicop=CP0711&coicop=CP0712&coicop=CP0713&coicop=CP0714&coicop=CP0721&coicop=CP0722&coicop=CP0723&coicop=CP0724&coicop=CP0731&coicop=CP0732&coicop=CP0733&coicop=CP0734&coicop=CP0735&coicop=CP0736&coicop=CP0820&coicop=CP0830&coicop=CP0911&coicop=CP0912&coicop=CP0913&coicop=CP0914&coicop=CP0915&coicop=CP0921&coicop=CP0922&coicop=CP0923&coicop=CP0931&coicop=CP0932&coicop=CP0933&coicop=CP0934&coicop=CP0935&coicop=CP0941&coicop=CP0942&coicop=CP0951&coicop=CP0952&coicop=CP0953&coicop=CP0954&coicop=CP1111&coicop=CP1112&coicop=CP1211&coicop=CP1212&coicop=CP1213&coicop=CP1231&coicop=CP1232&coicop=CP1252&coicop=CP1253&coicop=CP1254&coicop=CP1255&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=2002-01"
+    },
+    {
+      "bytes": 2378036,
+      "dataset": "prc_hicp_cind",
+      "non_null_observations": 157001,
+      "path": "prc_hicp_cind_3.json",
+      "retrieved_utc": "2026-12-08T21:52:39.543679+00:00",
+      "sha256": "e4975483a2c54d890645408171a005b5a9c8d6e52fa163759028cd78601ebfa8",
+      "source_updated": "2026-02-06T23:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_cind?format=JSON&lang=EN&unit=I15&coicop=CP0111&coicop=CP0112&coicop=CP0113&coicop=CP0114&coicop=CP0115&coicop=CP0116&coicop=CP0117&coicop=CP0118&coicop=CP0119&coicop=CP0121&coicop=CP0122&coicop=CP0211&coicop=CP0212&coicop=CP0213&coicop=CP0311&coicop=CP0312&coicop=CP0313&coicop=CP0314&coicop=CP0321&coicop=CP0322&coicop=CP0411&coicop=CP0412&coicop=CP0431&coicop=CP0432&coicop=CP0441&coicop=CP0442&coicop=CP0443&coicop=CP0444&coicop=CP0451&coicop=CP0452&coicop=CP0453&coicop=CP0454&coicop=CP0455&coicop=CP0511&coicop=CP0512&coicop=CP0513&coicop=CP0531&coicop=CP0532&coicop=CP0533&coicop=CP0551&coicop=CP0552&coicop=CP0561&coicop=CP0562&coicop=CP0611&coicop=CP0612&coicop=CP0613&coicop=CP0621&coicop=CP0622&coicop=CP0623&coicop=CP0711&coicop=CP0712&coicop=CP0713&coicop=CP0714&coicop=CP0721&coicop=CP0722&coicop=CP0723&coicop=CP0724&coicop=CP0731&coicop=CP0732&coicop=CP0733&coicop=CP0734&coicop=CP0735&coicop=CP0736&coicop=CP0820&coicop=CP0830&coicop=CP0911&coicop=CP0912&coicop=CP0913&coicop=CP0914&coicop=CP0915&coicop=CP0921&coicop=CP0922&coicop=CP0923&coicop=CP0931&coicop=CP0932&coicop=CP0933&coicop=CP0934&coicop=CP0935&coicop=CP0941&coicop=CP0942&coicop=CP0951&coicop=CP0952&coicop=CP0953&coicop=CP0954&coicop=CP1111&coicop=CP1112&coicop=CP1211&coicop=CP1212&coicop=CP1213&coicop=CP1231&coicop=CP1232&coicop=CP1252&coicop=CP1253&coicop=CP1254&coicop=CP1255&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=2002-01"
+    },
+    {
+      "bytes": 729104,
+      "dataset": "prc_hicp_inw",
+      "non_null_observations": 54879,
+      "path": "prc_hicp_inw.json",
+      "retrieved_utc": "2026-12-08T21:52:42.049360+00:00",
+      "sha256": "8f80f148fbe4adc8dfd23229edcccbc15950e9193b3efb11cfc07bfaab12cfa0",
+      "source_updated": "2025-08-20T11:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_inw?format=JSON&lang=EN&coicop=CP0111&coicop=CP0112&coicop=CP0113&coicop=CP0114&coicop=CP0115&coicop=CP0116&coicop=CP0117&coicop=CP0118&coicop=CP0119&coicop=CP0121&coicop=CP0122&coicop=CP0211&coicop=CP0212&coicop=CP0213&coicop=CP0311&coicop=CP0312&coicop=CP0313&coicop=CP0314&coicop=CP0321&coicop=CP0322&coicop=CP0411&coicop=CP0412&coicop=CP0431&coicop=CP0432&coicop=CP0441&coicop=CP0442&coicop=CP0443&coicop=CP0444&coicop=CP0451&coicop=CP0452&coicop=CP0453&coicop=CP0454&coicop=CP0455&coicop=CP0511&coicop=CP0512&coicop=CP0513&coicop=CP0531&coicop=CP0532&coicop=CP0533&coicop=CP0551&coicop=CP0552&coicop=CP0561&coicop=CP0562&coicop=CP0611&coicop=CP0612&coicop=CP0613&coicop=CP0621&coicop=CP0622&coicop=CP0623&coicop=CP0711&coicop=CP0712&coicop=CP0713&coicop=CP0714&coicop=CP0721&coicop=CP0722&coicop=CP0723&coicop=CP0724&coicop=CP0731&coicop=CP0732&coicop=CP0733&coicop=CP0734&coicop=CP0735&coicop=CP0736&coicop=CP0820&coicop=CP0830&coicop=CP0911&coicop=CP0912&coicop=CP0913&coicop=CP0914&coicop=CP0915&coicop=CP0921&coicop=CP0922&coicop=CP0923&coicop=CP0931&coicop=CP0932&coicop=CP0933&coicop=CP0934&coicop=CP0935&coicop=CP0941&coicop=CP0942&coicop=CP0951&coicop=CP0952&coicop=CP0953&coicop=CP0954&coicop=CP1111&coicop=CP1112&coicop=CP1211&coicop=CP1212&coicop=CP1213&coicop=CP1231&coicop=CP1232&coicop=CP1252&coicop=CP1253&coicop=CP1254&coicop=CP1255&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=2002"
+    }
+  ],
+  "reuse_policy": "https://ec.europa.eu/eurostat/help/copyright-notice",
+  "source": "Eurostat"
+}
