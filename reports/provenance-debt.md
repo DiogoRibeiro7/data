@@ -3,12 +3,12 @@
 This file is generated deterministically from committed external and legacy metadata.
 Do not edit it by hand.
 
-- Total debt items: **76**
-- External records: **74**
+- Total debt items: **77**
+- External records: **75**
 - Legacy packages: **2**
-- Structured evidence: **67**
+- Structured evidence: **68**
 - Unstructured debt: **9**
-- Actionable: **39**
+- Actionable: **40**
 - Terminal: **28**
 - Age reference date: **2026-12-08**
 
@@ -19,7 +19,7 @@ Do not edit it by hand.
 - `derived-lineage`: **3**
 - `exact-snapshot-identity`: **4**
 - `historical-export-route`: **1**
-- `redistribution-rights`: **46**
+- `redistribution-rights`: **47**
 - `unstructured`: **9**
 
 ## Queue
@@ -46,6 +46,7 @@ Do not edit it by hand.
 | external | `eurostat-multicountry-housing-tax-covariates` | actionable | No raw response files, SHA-256 checksums or extraction timestamps have been pinned for these cross-country Eurostat consumer requests. Eurostat's API publishes current datasets, not immutable historical API versions. | 2026-11-10 | 28 | 8 | allowed | Capture the exact query, geography, dataset code and DOI, response timestamp, Eurostat update metadata, data/structure dimensions, raw JSON SHA-256, observation status flags, and transformation revision for each selected series. Verify exact response dimensions and unique series keys in downstream regression tests before considering a canonical snapshot. |
 | external | `eurotoptech-happiness-taxes-europe` | actionable | The upstream page is a live recomputation with no versioned export, so the 22 November 2026 values exist only as the consumer's transcription and its digest. The site's terms on reuse of research pages were not reviewed, so redistribution of the transcribed values is unresolved. | 2026-11-22 | 16 | 3 | unresolved | Capture the page in a web archive and record the capture URL, or obtain a dated export from Euro Top Tech; review the terms of service for reuse of the published aggregates. |
 | external | `farsad-naeimi-2020-sugar-adhd-review` | actionable | No explicit redistribution permission established for this source. Metadata only. | 2026-11-28 | 10 | 1 | unresolved | Verify source access and article-specific reuse terms before mirroring any bytes. |
+| external | `fortune500-lists-cmusam` | actionable | The repository has no licence file and the rankings are Fortune's, so the files are not mirrored. | 2026-12-08 | 0 | 2 | unresolved | Keep consumers pinned to the upstream commit with size and SHA-256 checks; mirror nothing unless the repository gains a licence and Fortune's terms allow it. |
 | external | `gpp-sima-orange-wholesale-quotations` | terminal | GPP permits partial reproduction of public information under conditions, but its published legal notice does not explicitly establish permission to mirror an entire SIMA wholesale-market CSV export in this registry. | 2026-11-06 | 32 | 4 | unresolved | Continue linking to GPP and the consumer's pinned snapshot. Revisit central mirroring only if GPP publishes explicit reuse terms covering complete SIMA CSV exports or grants the necessary permission. |
 | external | `hillstrom-minethatdata-email-experiment-2008` | terminal | Kevin Hillstrom publicly invited download and analysis of the 2008 competition CSV, but an explicit grant to redistribute its full underlying data from a central public repository was not located. A Kaggle uploader's description or licence cannot independently prove that the original dataset owner granted downstream sublicensing rights. | 2026-10-31 | 38 | 3 | unresolved | Continue upstream-on-demand acquisition in the research project. Revisit canonical preservation only with documented owner permission for the exact source file and a verified SHA-256 snapshot. |
 | external | `hoover-milich-1994-sugar-expectancies` | actionable | No explicit redistribution permission established for this source. Metadata only. | 2026-11-28 | 10 | 1 | unresolved | Verify source access and article-specific reuse terms before mirroring any bytes. |

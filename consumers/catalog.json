@@ -673,6 +673,17 @@
       "status": "active"
     },
     {
+      "consumer_id": "medium-blog",
+      "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+      "dataset_id": "pioneers-and-followers-2026-12-08",
+      "evidence_url": "https://github.com/DiogoRibeiro7/Medium-Blog/blob/pioneer-follower-survival/data_sources/pioneers-and-followers-2026-12-08.json",
+      "path": "datasets/pioneers-and-followers-2026-12-08/raw/entrants.csv",
+      "registry_commit": "77ca0b088865ebb9609a9b69d95de0b71ce712b5",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "e32f92dc3019884ba45c3a5745d01e0e826be92eef7416676fc02c189e0970a6",
+      "status": "active"
+    },
+    {
       "consumer_commit": "4a6ce548ef9606c7894b44e7d00934328a09430e",
       "consumer_id": "medium-blog",
       "consumer_repository": "DiogoRibeiro7/Medium-Blog",

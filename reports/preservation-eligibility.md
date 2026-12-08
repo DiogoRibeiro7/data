@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **80**
-- Canonical byte-archive eligible: **80**
+- Canonical datasets: **81**
+- Canonical byte-archive eligible: **81**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **144**
+- External sources (metadata-only): **145**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -79,6 +79,7 @@ the recorded upstream licence/terms.
 | `ons-gross-median-weekly-pay` | eligible | allowed | Open Government Licence v3.0 |
 | `open-meteo-era5-city-cells-2016-2025-2026-12-07` | eligible | allowed | CC BY 4.0 (Open-Meteo data); ERA5 is Copernicus Climate Change Service information and is credited as such |
 | `parlgov-2024-v1` | eligible | allowed | CC0 1.0 (exact unrestricted Dataverse release files) |
+| `pioneers-and-followers-2026-12-08` | eligible | allowed | Facts from the cited sources with attribution to each; compilation and codes under CC BY 4.0 |
 | `portal-base-contracts-extract-2026-11-29` | eligible | allowed | Public domain (dados.gov.pt licence "Outra (Domínio Público)", other-pd) |
 | `portugal-electronic-music-1990s-2026-12-02` | eligible | allowed | CC BY 4.0 |
 | `portugal-gdp-population-revision-anchors-2026-12-05` | eligible | allowed | Facts from official statistics with attribution to each source; compilation under CC BY 4.0 |

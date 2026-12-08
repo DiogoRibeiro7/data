@@ -5,21 +5,21 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **80**
-- Canonical files: **790**
-- Files with verified SHA-256: **790**
-- Canonical datasets with complete licence metadata: **80**
+- Canonical datasets: **81**
+- Canonical files: **791**
+- Files with verified SHA-256: **791**
+- Canonical datasets with complete licence metadata: **81**
 
 ## External sources
 
-- External source records: **144**
-- Redistribution resolved / unresolved: **81 / 63**
-- Sources pinned to an immutable Git commit: **30**
+- External source records: **145**
+- Redistribution resolved / unresolved: **81 / 64**
+- Sources pinned to an immutable Git commit: **31**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **63**
-- Source usage references: **154**
+- Referenced consumer repositories: **64**
+- Source usage references: **155**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -51,6 +51,7 @@ External source usage annotations:
 - `medium-blog/pay-gap-decomposition`
 - `medium-blog/pca-monitoring-pumps`
 - `medium-blog/peak-demand-temperature`
+- `medium-blog/pioneer-follower-survival`
 - `medium-blog/portugal-realtime-output-gap`
 - `medium-blog/post-cutoff-forecasting`
 - `medium-blog/preferential-attachment-citations`
@@ -88,11 +89,11 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **4**
-- Active canonical relationships: **72**
+- Active canonical relationships: **73**
 - Deprecated relationships: **0**
-- Pinned contracts: **72 / 72**
+- Pinned contracts: **73 / 73**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **68**
+- Canonical datasets with >=1 active consumer: **69**
 - Canonical datasets with zero active consumers: **12**
 - Canonical dataset adoption coverage: **85%**
 - Lifecycle migration coverage: **100%** (0 / 0)
@@ -109,9 +110,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **80**
-- Added since baseline: **78**
-- Added with active consumers: **66**
+- Current canonical datasets: **81**
+- Added since baseline: **79**
+- Added with active consumers: **67**
 - Added with exemptions: **15**
 - Uncovered canonical datasets: **0**
 
@@ -178,6 +179,7 @@ Datasets added since baseline:
 - `ons-gross-median-weekly-pay`
 - `open-meteo-era5-city-cells-2016-2025-2026-12-07`
 - `parlgov-2024-v1`
+- `pioneers-and-followers-2026-12-08`
 - `portal-base-contracts-extract-2026-11-29`
 - `portugal-electronic-music-1990s-2026-12-02`
 - `portugal-gdp-population-revision-anchors-2026-12-05`
@@ -221,8 +223,8 @@ Adoption exemptions:
 
 ## Provenance and licensing debt
 
-- Total debt items: **76**
-- External actionable / terminal: **39 / 26**
+- Total debt items: **77**
+- External actionable / terminal: **40 / 26**
 - Legacy actionable / terminal: **0 / 2**
 - Oldest review date: **2026-10-05**
 - Oldest deterministic debt age (days): **64**
@@ -234,7 +236,7 @@ Debt by blocker category:
 - `derived-lineage`: **3**
 - `exact-snapshot-identity`: **4**
 - `historical-export-route`: **1**
-- `redistribution-rights`: **46**
+- `redistribution-rights`: **47**
 
 ## Generated catalog freshness
 

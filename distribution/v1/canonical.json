@@ -1366,6 +1366,27 @@
       "path": "datasets/parlgov-2024-v1"
     },
     {
+      "id": "pioneers-and-followers-2026-12-08",
+      "title": "Pioneers and followers in 21 product categories, 1948-2026: entry, leadership and exit years, with money and complementary-asset codes",
+      "description": "One table compiled by hand on 8 December 2026, one row per entry of a firm into a product category, every row with its sources. Seven categories whose first seller entered before 1990 (instant photography, plain-paper copiers, diet cola, light beer, CT scanners, jet airliners, PC spreadsheets) and fourteen after (web browsers, web search, social networks, web mapping, MP3 players, smartphones, e-readers, tablets, smart speakers, cloud infrastructure, subscription video, music streaming, team chat, online auctions). For each entry it records the year of entry, the first year the firm led its category, the year it lost the lead, the year it left, the last year its status is confirmed, the category leader when it entered, whether its parent firm had more revenue than that leader's parent (money) and whether it already owned a channel, default position or catalogue reaching the category's buyers (assets). Compiled for the Medium-Blog study pioneer-follower-survival.",
+      "domain": [
+        "industrial-organisation",
+        "business-history",
+        "technology-economics"
+      ],
+      "snapshot": "Facts as published on the pages cited per row, read on 8 December 2026",
+      "source": {
+        "publisher": "Company histories, trade press, market research firms (comScore, IDC, Synergy Research, StatCounter, NPD) and encyclopaedias as cited per row, compiled by Diogo Ribeiro",
+        "url": "https://github.com/DiogoRibeiro7/data/tree/main/datasets/pioneers-and-followers-2026-12-08"
+      },
+      "license": {
+        "name": "Facts from the cited sources with attribution to each; compilation and codes under CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/pioneers-and-followers-2026-12-08"
+    },
+    {
       "id": "portal-base-contracts-extract-2026-11-29",
       "title": "Portal BASE (IMPIC): Portuguese public contracts 2012–2026, pseudonymised extract of the 29 November 2026 files",
       "description": "Every contract in the fifteen yearly files that IMPIC publishes on dados.gov.pt (contracts signed 2012 to 29 November 2026; 2,305,354 rows), reduced to 42 columns: procedure, legal basis, regime, contract type, buyer, CPV code, place of execution, dates, contract, base, estimated and effective prices, numbers of bidders, proposals, lots and invited firms. Suppliers appear only as integer codes (95,572), with their kind (company, person, public body, foreign), country, SME flag and, for firms, NUTS region. No supplier, bidder or invited-firm name and no free text is kept. The raw files (16–77 MB each, replaced every two weeks) are not stored; each is identified by URL, size, SHA-1 and SHA-256.",

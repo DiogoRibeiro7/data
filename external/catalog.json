@@ -784,6 +784,24 @@
       }
     },
     {
+      "id": "fortune500-lists-cmusam",
+      "title": "Fortune 500 lists 1955-2019: rank, company, revenue and profit (cmusam/fortune500)",
+      "publisher": "Fortune magazine (lists); compiled into CSV files by the GitHub user cmusam from several sources",
+      "source_url": "https://github.com/cmusam/fortune500",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/pioneer-follower-survival"
+      ],
+      "path": "external/fortune500-lists-cmusam",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
       "id": "fred-economic-data",
       "title": "FRED economic data",
       "publisher": "Federal Reserve Bank of St. Louis",
