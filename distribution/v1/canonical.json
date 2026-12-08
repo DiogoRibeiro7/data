@@ -201,6 +201,50 @@
       "path": "datasets/eia-state-electricity-data-2026-12-08"
     },
     {
+      "id": "ember-european-wholesale-prices-2026-12-08",
+      "title": "Ember European wholesale electricity price data (day-ahead prices by country, daily and monthly, from 2015) (snapshot 2026-12-08)",
+      "description": "Exact upstream files behind the external reference ember-european-wholesale-electricity-prices, downloaded on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 2 files.",
+      "domain": [
+        "energy",
+        "electricity",
+        "prices",
+        "europe"
+      ],
+      "snapshot": "2 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/7e7962d3caed09b787d1dd7388665b6c0058c607/acquisitions/contracts/ember-european-wholesale-prices-2026-12-08.json",
+      "source": {
+        "publisher": "Ember",
+        "url": "https://ember-energy.org/data/european-wholesale-electricity-price-data"
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/ember-european-wholesale-prices-2026-12-08"
+    },
+    {
+      "id": "ember-monthly-electricity-data-2026-12-08",
+      "title": "Ember monthly electricity data, global release (generation, demand, net imports and emissions by country, fuel and month) (snapshot 2026-12-08)",
+      "description": "Exact upstream files behind the external reference ember-monthly-electricity-data, downloaded on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
+      "domain": [
+        "energy",
+        "electricity",
+        "emissions",
+        "global"
+      ],
+      "snapshot": "1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/7e7962d3caed09b787d1dd7388665b6c0058c607/acquisitions/contracts/ember-monthly-electricity-data-2026-12-08.json",
+      "source": {
+        "publisher": "Ember",
+        "url": "https://ember-energy.org/data/monthly-electricity-data/"
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/ember-monthly-electricity-data-2026-12-08"
+    },
+    {
       "id": "ember-yearly-electricity-data-2026-12-08",
       "title": "Ember yearly electricity data, global release (generation, capacity, demand, net imports and power-sector emissions by country and source, 1985-2025) (snapshot 2026-12-08)",
       "description": "Exact upstream files behind the external reference ember-yearly-electricity-data, downloaded on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",

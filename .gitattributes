@@ -67,3 +67,5 @@ datasets/desnz-final-uk-ghg-emissions-1990-2024-by-source/raw/** -text
 datasets/eia-state-electricity-data-2026-12-08/raw/** -text
 datasets/ember-yearly-electricity-data-2026-12-08/raw/** -text
 datasets/eurostat-power-sector-co2-crf1a1a-2026-12-08/raw/** -text
+datasets/ember-european-wholesale-prices-2026-12-08/raw/** -text
+datasets/ember-monthly-electricity-data-2026-12-08/raw/** -text

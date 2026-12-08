@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **81**
-- Canonical byte-archive eligible: **81**
+- Canonical datasets: **83**
+- Canonical byte-archive eligible: **83**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **145**
+- External sources (metadata-only): **148**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -26,6 +26,8 @@ the recorded upstream licence/terms.
 | `ec-cohesion-absorption-2026-12-01` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU) |
 | `ecb-distributional-wealth-accounts-2026-12-01` | eligible | allowed | ECB statistics reuse policy (attribution required) |
 | `eia-state-electricity-data-2026-12-08` | eligible | allowed | U.S. federal government work (public domain) |
+| `ember-european-wholesale-prices-2026-12-08` | eligible | allowed | CC BY 4.0 |
+| `ember-monthly-electricity-data-2026-12-08` | eligible | allowed | CC BY 4.0 |
 | `ember-yearly-electricity-data-2026-12-08` | eligible | allowed | CC BY 4.0 |
 | `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07` | eligible | allowed | CC BY 4.0 (Energy-Charts API default; per-response licence field governs) |
 | `european-football-club-control-2026-27` | eligible | allowed | CC BY 4.0 |

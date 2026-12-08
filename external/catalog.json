@@ -277,6 +277,22 @@
       }
     },
     {
+      "id": "cnmc-precio-final-energia",
+      "title": "CNMC, precio final de la energía en el mercado eléctrico español: definitive final prices 2022 and 2023 and the hourly unit cost of the adjustment mechanism of Real Decreto-ley 10/2022 borne by non-exempt demand",
+      "publisher": "Comisión Nacional de los Mercados y la Competencia (CNMC)",
+      "source_url": "https://cnmc.es/estadistica/precios-mercado-2022",
+      "license": {
+        "name": "Spanish public sector information (Ley 37/2007 on reuse); the CNMC website states no specific licence for these files",
+        "url": "https://www.boe.es/eli/es/l/2007/11/16/37/con"
+      },
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/iberian-exception-prices"
+      ],
+      "path": "external/cnmc-precio-final-energia"
+    },
+    {
       "id": "criteo-uplift-prediction-benchmark",
       "title": "Criteo Uplift Prediction Dataset, original and v2.1 research distributions",
       "publisher": "Criteo AI Lab / Criteo Research",
@@ -542,6 +558,38 @@
         "medium-blog/carbon-pricing-power-emissions"
       ],
       "path": "external/eia-state-electricity-data"
+    },
+    {
+      "id": "ember-european-wholesale-electricity-prices",
+      "title": "Ember European wholesale electricity price data (day-ahead prices by country, daily and monthly, from 2015)",
+      "publisher": "Ember",
+      "source_url": "https://ember-energy.org/data/european-wholesale-electricity-price-data",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "redistribution": "allowed-with-attribution",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/iberian-exception-prices"
+      ],
+      "path": "external/ember-european-wholesale-electricity-prices"
+    },
+    {
+      "id": "ember-monthly-electricity-data",
+      "title": "Ember monthly electricity data, global release (generation, demand, net imports and emissions by country, fuel and month)",
+      "publisher": "Ember",
+      "source_url": "https://ember-energy.org/data/monthly-electricity-data/",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "redistribution": "allowed-with-attribution",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/iberian-exception-prices"
+      ],
+      "path": "external/ember-monthly-electricity-data"
     },
     {
       "id": "ember-yearly-electricity-data",

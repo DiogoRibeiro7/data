@@ -3,11 +3,11 @@
 This file is generated deterministically from committed external and legacy metadata.
 Do not edit it by hand.
 
-- Total debt items: **77**
-- External records: **75**
+- Total debt items: **78**
+- External records: **76**
 - Legacy packages: **2**
 - Structured evidence: **68**
-- Unstructured debt: **9**
+- Unstructured debt: **10**
 - Actionable: **40**
 - Terminal: **28**
 - Age reference date: **2026-12-08**
@@ -20,7 +20,7 @@ Do not edit it by hand.
 - `exact-snapshot-identity`: **4**
 - `historical-export-route`: **1**
 - `redistribution-rights`: **47**
-- `unstructured`: **9**
+- `unstructured`: **10**
 
 ## Queue
 
@@ -36,6 +36,7 @@ Do not edit it by hand.
 | external | `cfp-social-security-execution-2023-2025` | terminal | CFP publicly provides the underlying XLSX annexes, but no source-specific licence authorizing central republication of these workbooks or the normalized extraction has been established. | 2026-10-31 | 38 | 2 | unresolved | Keep this as an external reference unless explicit applicable reuse terms are established for the source annexes and their derived tables. |
 | external | `cge-social-security-accounts-2013-2025` | terminal | Ministry of Finance CGE tables are publicly downloadable, but no source-specific terms authorizing republication of the thirteen Excel workbooks as canonical dataset bytes have been established. | 2026-10-31 | 38 | 2 | unresolved | Retain authoritative upstream links and downstream checksum evidence; reconsider promotion only after explicit reuse and pinned snapshot checks. |
 | external | `ches-europe-trend-1999-2024` | actionable | The official download and required citation were confirmed, but explicit redistribution terms for the specific trend CSV were not established. | 2026-12-01 | 7 | 3 | unresolved | Confirm dataset-specific reuse and republication terms with the publisher before any canonical promotion. |
+| external | `cnmc-precio-final-energia` | — | Structured resolution evidence not yet recorded. | — | — | 0 | unresolved | Backfill structured resolution evidence. |
 | external | `damodaran-historical-returns` | actionable | The data page offers the workbook for free use with citation but states no redistribution terms, and the live file changes every January. | 2026-11-22 | 16 | 2 | unresolved | Keep the consumer pinned to the archived capture with its checksum; ask the author for redistribution terms before mirroring the bytes. |
 | external | `de-ruyter-2012-drink-trial` | actionable | No explicit redistribution permission established for this source. Metadata only. | 2026-11-28 | 10 | 1 | unresolved | Verify source access and article-specific reuse terms before mirroring any bytes. |
 | external | `dgo-2026-social-security-budget` | terminal | DGO publishes the State Budget report and separate open-budget datasets, but licence terms for rehosting this specific report or a standalone transcribed table have not been established. | 2026-10-31 | 38 | 2 | unresolved | Preserve official source attribution and forecast vintage; reconsider canonical archiving only for a specifically licensed official table. |
