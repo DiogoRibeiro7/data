@@ -121,6 +121,44 @@ class SyncTests(unittest.TestCase):
         written = yaml.safe_load((self.records / f"{DATASET}.yaml").read_text(encoding="utf-8"))
         self.assertEqual(written, record)
 
+    def test_medium_blog_sync_preserves_independent_lab_record(self) -> None:
+        """Creating and updating Medium-Blog records must not change lab records."""
+        lab = self.root / "consumers" / "medium-research-lab" / f"{DATASET}.yaml"
+        lab.parent.mkdir(parents=True)
+        record = {
+            "schema_version": 1,
+            "status": "active",
+            "consumer_id": "medium-research-lab",
+            "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+            "dataset_id": DATASET,
+            "registry_layer": "canonical",
+            "registry_repository": "DiogoRibeiro7/data",
+            "registry_commit": REGISTRY_COMMIT,
+            "path": f"datasets/{DATASET}/raw/a.csv",
+            "sha256": SHA_1,
+            "consumer_commit": OLD_COMMIT,
+            "notes": "Independent synthetic test relationship.",
+        }
+        lab.write_text(yaml.safe_dump(record), encoding="utf-8")
+        before = lab.read_bytes()
+
+        runner, plan = self.run_sync({f"{DATASET}.json": contract()})
+        self.assertEqual(list(plan.create), [DATASET])
+        runner.write(plan)
+        self.assertEqual(lab.read_bytes(), before)
+
+        updated = contract(files=[{"path": "raw/b.csv", "sha256": SHA_2}])
+        runner, plan = self.run_sync({f"{DATASET}.json": updated})
+        self.assertEqual(list(plan.update), [DATASET])
+        runner.write(plan)
+        self.assertEqual(lab.read_bytes(), before)
+        legacy = yaml.safe_load(
+            (self.records / f"{DATASET}.yaml").read_text(encoding="utf-8")
+        )
+        self.assertEqual(legacy["consumer_id"], "medium-blog")
+        self.assertEqual(legacy["path"], f"datasets/{DATASET}/raw/b.csv")
+        self.assertEqual(legacy["sha256"], SHA_2)
+
     def test_existing_record_on_the_branch_is_left_alone(self) -> None:
         existing = sync.build_record(
             DATASET, [sync.parse_contract(f"{DATASET}.json", contract())],

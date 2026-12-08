@@ -50,6 +50,56 @@ the contract on the article's branch and no `consumer_commit`. The adoption inva
 satisfied at once, and the sync pins the commit after the article's pull request merges.
 The order is registry first, then Medium-Blog, then the manuscript.
 
+## Medium Research Lab records
+
+[medium-research-lab](https://github.com/DiogoRibeiro7/medium-research-lab)
+is the companion for entirely new Medium research programmes. Existing
+Medium-Blog programmes continue in their original repository, including
+new article parts, analyses and releases. Keep both consumer identities
+independent even when they depend on the same canonical dataset.
+
+Register a verified lab relationship under
+`consumers/medium-research-lab/<dataset-id>.yaml` using the existing
+[consumer template](../templates/consumer-dataset.yaml), with
+`consumer_id: medium-research-lab` and
+`consumer_repository: DiogoRibeiro7/medium-research-lab`.
+
+The lab normally consumes verified curated tables via data-platform-access,
+not registry files directly. The registry records canonical source lineage,
+not a replacement catalogue of curated tables:
+
+1. Inspect the completed lab run, its pinned article-data contract, and
+   the verified catalogue's original registry source lineage. Verify the
+   actual registry commit, source dataset slug, canonical file path and
+   SHA-256 against the immutable source and current canonical metadata.
+   Do not derive a canonical source ID from a curated table's name or
+   substitute a Parquet or catalogue hash for a source-file checksum.
+2. Identify the implemented lab consumer at its exact merged commit and
+   link to publicly accessible, immutable evidence that establishes the
+   source dependency, including the curated table pins and original
+   source lineage when the relationship is indirect. For a dataset with
+   multiple source files, the v1 relationship records one verified
+   representative canonical file; the evidence must retain all source
+   pins. State indirect consumption through the platform in the notes.
+3. Add a reviewed record only for a real implemented dependency. Leave
+   planned relationships, synthetic fixtures, private cache paths and
+   unpublished evidence out of the public consumer catalogue. The lab
+   is currently private; register its verified public relationships only
+   after the owner approves release. If a new canonical source needs
+   promotion first, follow the existing adoption policy and its reviewed
+   exemption mechanism where applicable; do not fabricate active adoption.
+4. Use the existing offline validator and generated consumer catalogues.
+   Do not commit generated views manually. Preserve any existing lab
+   relationship and its historical pin unless a reviewed change is needed.
+
+This is an additive registration procedure using the existing v1 schema.
+The Medium-Blog synchroniser remains scoped to `consumers/medium-blog/`,
+and continues creating and updating records for ongoing Medium-Blog work.
+Do not rename, move, deactivate or overwrite those records when adding lab
+relationships. A lab-specific synchroniser can be considered when real
+public consumers and a stable lineage handoff exist; no new scheduled
+network access or cross-repository credentials are needed now.
+
 ## Status
 
 Use:
