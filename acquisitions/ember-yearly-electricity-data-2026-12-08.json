@@ -1,0 +1,12 @@
+{
+  "dataset_id": "ember-yearly-electricity-data-2026-12-08",
+  "external_record": "ember-yearly-electricity-data",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/ember-yearly-electricity-data-2026-12-08.json",
+  "domain": [
+    "energy",
+    "electricity",
+    "emissions",
+    "global"
+  ],
+  "allow_revised": false
+}

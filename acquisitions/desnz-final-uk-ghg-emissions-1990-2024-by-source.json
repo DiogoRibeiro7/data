@@ -1,0 +1,12 @@
+{
+  "dataset_id": "desnz-final-uk-ghg-emissions-1990-2024-by-source",
+  "external_record": "desnz-final-uk-greenhouse-gas-emissions",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/desnz-final-uk-ghg-emissions-1990-2024-by-source.json",
+  "domain": [
+    "energy",
+    "emissions",
+    "climate",
+    "united-kingdom"
+  ],
+  "allow_revised": false
+}
