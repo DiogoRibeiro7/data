@@ -1198,6 +1198,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "mastr-solar-units-extract-2026-10-01",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "mastr-solar-units-extract-2026-10-01",
+      "replacement_chain": [
+        "mastr-solar-units-extract-2026-10-01"
+      ],
+      "status": "active",
+      "title": "Marktstammdatenregister (Bundesnetzagentur): every solar unit in the full export of 1 October 2026, column-reduced extract (6,535,547 units)"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "neso-tec-register-2026-12-04",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -1693,8 +1708,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 72,
-    "active_count": 74,
-    "canonical_dataset_count": 74,
+    "active_count": 75,
+    "canonical_dataset_count": 75,
     "current_consumer_relationship_count": 72,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

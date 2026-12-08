@@ -464,7 +464,7 @@
     },
     {
       "id": "eia-861-annual-electric-power-industry-report",
-      "title": "Form EIA-861 annual electric power industry report, detailed data files 2013-2025 (reliability)",
+      "title": "Form EIA-861 annual electric power industry report, detailed data files 2013-2025 (reliability, net metering)",
       "publisher": "U.S. Energy Information Administration",
       "source_url": "https://www.eia.gov/electricity/data/eia861/",
       "license": {
@@ -474,7 +474,8 @@
       "redistribution": "public-domain-federal-work",
       "storage": "authoritative-upstream",
       "consumers": [
-        "medium-blog/outage-extreme-days"
+        "medium-blog/outage-extreme-days",
+        "medium-blog/rooftop-solar-diffusion"
       ],
       "path": "external/eia-861-annual-electric-power-industry-report"
     },
@@ -1041,6 +1042,22 @@
         "medium-blog/queue-competing-risks"
       ],
       "path": "external/lbnl-queued-up-interconnection-queues"
+    },
+    {
+      "id": "lbnl-tracking-the-sun",
+      "title": "Tracking the Sun public data file (Berkeley Lab), release of 28 July 2026: 3,995,665 grid-connected photovoltaic systems installed in the United States from 1998 to 2025, rooftop systems of any size and ground-mounted systems up to 7 MW DC",
+      "publisher": "Lawrence Berkeley National Laboratory (Berkeley Lab), Electricity Markets and Policy Department",
+      "source_url": "https://trackingthesun.lbl.gov/",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "redistribution": "allowed-with-attribution",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/rooftop-solar-diffusion"
+      ],
+      "path": "external/lbnl-tracking-the-sun"
     },
     {
       "id": "lme4-cbpp",

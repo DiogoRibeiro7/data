@@ -402,6 +402,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "mastr-solar-units-extract-2026-10-01",
+      "license_name": "Datenlizenz Deutschland - Namensnennung - Version 2.0 (dl-de/by-2-0)",
+      "metadata_path": "datasets/mastr-solar-units-extract-2026-10-01/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Marktstammdatenregister (Bundesnetzagentur): every solar unit in the full export of 1 October 2026, column-reduced extract (6,535,547 units)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "neso-tec-register-2026-12-04",
       "license_name": "NESO Open Data Licence",
       "metadata_path": "datasets/neso-tec-register-2026-12-04/metadata.yaml",
@@ -1073,6 +1082,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "lbnl-tracking-the-sun",
+      "metadata_path": "external/lbnl-tracking-the-sun/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "lme4-cbpp",
       "metadata_path": "external/lme4-cbpp/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1551,11 +1566,11 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 74,
-    "canonical_dataset_count": 74,
+    "canonical_byte_archive_eligible_count": 75,
+    "canonical_dataset_count": 75,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 138,
-    "external_source_count": 138,
+    "external_metadata_only_count": 139,
+    "external_source_count": 139,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

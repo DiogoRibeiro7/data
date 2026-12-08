@@ -904,6 +904,30 @@
       "path": "datasets/low-carbon-london-dtou-price-schedule-2013-2026-12-07"
     },
     {
+      "id": "mastr-solar-units-extract-2026-10-01",
+      "title": "Marktstammdatenregister (Bundesnetzagentur): every solar unit in the full export of 1 October 2026, column-reduced extract (6,535,547 units)",
+      "description": "Every unit in the EinheitenSolar files of the Stichtag export of 1 October 2026 (6,535,547 units: in operation, planned, temporarily or permanently closed), reduced to fourteen fields: municipality key, months of commissioning, planned commissioning, registration and permanent closure, operating status, kind of installation (ground, building, other, plug-in), use of the building, feed-in type, net and gross capacity and inverter power (kW), storage at the same place, and whether the unit was absent from the migrated registers. Codes as published, labels in raw/Katalogwerte.xml and derived/manifest.json. No unit or operator number, name, address, postcode or coordinate. The raw zip (3,218,297,640 bytes) is not stored; it is identified by URL, size and SHA-256.",
+      "domain": [
+        "energy",
+        "electricity",
+        "solar",
+        "germany",
+        "europe",
+        "administrative-data"
+      ],
+      "snapshot": "Gesamtdatenexport_20261001_26.1.zip, the quarterly Stichtag export of 1 October 2026 at https://download.marktstammdatenregister.de/Stichtag/Gesamtdatenexport_20261001_26.1.zip, HTTP Last-Modified Thu, 01 Oct 2026 01:30:10 GMT, 3218297640 bytes, SHA-256 3084c3849082b3fda1e21e0067e8b678542dc6f35980bf1edb63996d2578ebbf.",
+      "source": {
+        "publisher": "Bundesnetzagentur, Marktstammdatenregister",
+        "url": "https://www.marktstammdatenregister.de/MaStR/Datendownload"
+      },
+      "license": {
+        "name": "Datenlizenz Deutschland - Namensnennung - Version 2.0 (dl-de/by-2-0)",
+        "url": "https://www.govdata.de/dl-de/by-2-0",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/mastr-solar-units-extract-2026-10-01"
+    },
+    {
       "id": "neso-tec-register-2026-12-04",
       "title": "Transmission Entry Capacity (TEC) register, Great Britain (snapshot 2026-12-07)",
       "description": "Exact upstream files behind the external reference neso-tec-register, downloaded on 2026-12-07 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",

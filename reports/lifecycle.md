@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **74**
-- Active: **74**
+- Canonical datasets: **75**
+- Active: **75**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -62,6 +62,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `ine-portugal-municipal-population-2023` | active | -- | ine-portugal-municipal-population-2023 | 1 | 0 |
 | `ine-portugal-new-lease-rents` | active | -- | ine-portugal-new-lease-rents | 0 | 0 |
 | `low-carbon-london-dtou-price-schedule-2013-2026-12-07` | active | -- | low-carbon-london-dtou-price-schedule-2013-2026-12-07 | 0 | 0 |
+| `mastr-solar-units-extract-2026-10-01` | active | -- | mastr-solar-units-extract-2026-10-01 | 0 | 0 |
 | `neso-tec-register-2026-12-04` | active | -- | neso-tec-register-2026-12-04 | 0 | 0 |
 | `new-york-dance-clubs-1977-2018-2026-12-03` | active | -- | new-york-dance-clubs-1977-2018-2026-12-03 | 1 | 0 |
 | `nypd-murders-1939-2017-2026-12-03` | active | -- | nypd-murders-1939-2017-2026-12-03 | 1 | 0 |
