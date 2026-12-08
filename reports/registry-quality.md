@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **75**
-- Canonical files: **782**
-- Files with verified SHA-256: **782**
-- Canonical datasets with complete licence metadata: **75**
+- Canonical datasets: **76**
+- Canonical files: **783**
+- Files with verified SHA-256: **783**
+- Canonical datasets with complete licence metadata: **76**
 
 ## External sources
 
@@ -92,8 +92,8 @@ External source usage annotations:
 - Pinned contracts: **72 / 72**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **68**
-- Canonical datasets with zero active consumers: **7**
-- Canonical dataset adoption coverage: **91%**
+- Canonical datasets with zero active consumers: **8**
+- Canonical dataset adoption coverage: **89%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -108,10 +108,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **75**
-- Added since baseline: **73**
+- Current canonical datasets: **76**
+- Added since baseline: **74**
 - Added with active consumers: **66**
-- Added with exemptions: **10**
+- Added with exemptions: **11**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -157,6 +157,7 @@ Datasets added since baseline:
 - `ine-portugal-municipal-population-2023`
 - `ine-portugal-new-lease-rents`
 - `low-carbon-london-dtou-price-schedule-2013-2026-12-07`
+- `maddison-project-database-2023`
 - `mastr-solar-units-extract-2026-10-01`
 - `neso-tec-register-2026-12-04`
 - `new-york-dance-clubs-1977-2018-2026-12-03`
@@ -196,6 +197,7 @@ Adoption exemptions:
 - `geonames-cities15000-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/346d606647741ec3fb46b3c2bd0eb029161a5412/data_sources/geonames-cities15000.json. medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `ine-portugal-new-lease-rents`: Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.
 - `low-carbon-london-dtou-price-schedule-2013-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/ef0cf54706fda0798ba75d3e076b1127156a05dd/data_sources/dynamic-pricing-london.json. medium-blog/dynamic-pricing-london switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `maddison-project-database-2023`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/28bd6dcb2b9d424b300d9d9520d696aeb683a9fc/acquisitions/contracts/maddison-project-database-2023.json. portugal-living-standards-reassessment, medium-blog/growth-finite-world, medium-blog/estado-novo-legacy switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `mastr-solar-units-extract-2026-10-01`: Extracted on 2026-12-08 from the Marktstammdatenregister export of 1 October 2026 and listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/bb9e82fcf499cf8c1458522fdb5e7f31b28fbe43/data_sources/rooftop-solar-diffusion.json. medium-blog/rooftop-solar-diffusion reads these files. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `neso-tec-register-2026-12-04`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/47dbadc0a0c9952d4cf6093b387238ccd2e7c851/data_sources/neso-tec-register.json. medium-blog/queue-competing-risks switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `oecd-msti-innovation-convergence-2026-12-07`: Verified OECD MSTI innovation snapshot (proposal #366, run 47836558991, artifact 16065863357) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values.

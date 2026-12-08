@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "dataset": "maddison-project-database-2023",
+  "layer": "external",
+  "source_release": "Maddison Project Database 2023; DOI 10.34894/INZBF2; Excel",
+  "source_url": "https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023",
+  "files": [
+    {
+      "path": "raw/mpd2023_web.xlsx",
+      "url": "https://dataverse.nl/api/access/datafile/421302",
+      "bytes": 4903804,
+      "sha256": "ecc5916ca12789b983fc4be437f8a354bbf4291323605324ac3e0aea4c57cbb6"
+    }
+  ]
+}

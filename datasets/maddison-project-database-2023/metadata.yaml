@@ -1,0 +1,28 @@
+schema_version: 1
+id: maddison-project-database-2023
+title: 'Maddison Project Database, version 2023: historical country GDP per capita and population (snapshot
+  2026-12-08)'
+description: Exact upstream files behind the external reference maddison-project-database-2023, downloaded
+  on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable
+  bytes instead of the live host. 1 files.
+domain:
+- economics
+- economic-history
+- population
+source:
+  publisher: Groningen Growth and Development Centre (GGDC), University of Groningen
+  url: https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023
+  retrieved_at: '2026-12-08'
+  snapshot: 1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/28bd6dcb2b9d424b300d9d9520d696aeb683a9fc/acquisitions/contracts/maddison-project-database-2023.json
+license:
+  name: CC BY 4.0 (Maddison Project Database 2023)
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistribution: allowed
+files:
+- path: raw/mpd2023_web.xlsx
+  role: raw
+  format: xlsx
+  compression: null
+  sha256: ecc5916ca12789b983fc4be437f8a354bbf4291323605324ac3e0aea4c57cbb6
+  notes: 'Exact upstream file, 4,903,804 bytes. URL: https://dataverse.nl/api/access/datafile/421302'
+lineage: []

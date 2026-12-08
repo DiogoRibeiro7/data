@@ -20,7 +20,9 @@ usage:
     checksums before canonical promotion or monetised reuse.
     The Clio Infra indicator covers historical wealth estimates, not
     a complete annual panel; country and population definitions and
-    quality annotations must be retained. No data bytes are stored here.
+    quality annotations must be retained. No data bytes are stored here. The owner-supplied workbook has a recorded
+    SHA-256 and verified coverage; see README.md. Primary file identity and
+    terms remain unverified.
 resolution:
   review_status: actionable
   last_reviewed: 2026-12-08

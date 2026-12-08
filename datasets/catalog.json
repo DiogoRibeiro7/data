@@ -904,6 +904,27 @@
       "path": "datasets/low-carbon-london-dtou-price-schedule-2013-2026-12-07"
     },
     {
+      "id": "maddison-project-database-2023",
+      "title": "Maddison Project Database, version 2023: historical country GDP per capita and population (snapshot 2026-12-08)",
+      "description": "Exact upstream files behind the external reference maddison-project-database-2023, downloaded on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
+      "domain": [
+        "economics",
+        "economic-history",
+        "population"
+      ],
+      "snapshot": "1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/28bd6dcb2b9d424b300d9d9520d696aeb683a9fc/acquisitions/contracts/maddison-project-database-2023.json",
+      "source": {
+        "publisher": "Groningen Growth and Development Centre (GGDC), University of Groningen",
+        "url": "https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023"
+      },
+      "license": {
+        "name": "CC BY 4.0 (Maddison Project Database 2023)",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/maddison-project-database-2023"
+    },
+    {
       "id": "mastr-solar-units-extract-2026-10-01",
       "title": "Marktstammdatenregister (Bundesnetzagentur): every solar unit in the full export of 1 October 2026, column-reduced extract (6,535,547 units)",
       "description": "Every unit in the EinheitenSolar files of the Stichtag export of 1 October 2026 (6,535,547 units: in operation, planned, temporarily or permanently closed), reduced to fourteen fields: municipality key, months of commissioning, planned commissioning, registration and permanent closure, operating status, kind of installation (ground, building, other, plug-in), use of the building, feed-in type, net and gross capacity and inverter power (kW), storage at the same place, and whether the unit was absent from the migrated registers. Codes as published, labels in raw/Katalogwerte.xml and derived/manifest.json. No unit or operator number, name, address, postcode or coordinate. The raw zip (3,218,297,640 bytes) is not stored; it is identified by URL, size and SHA-256.",
