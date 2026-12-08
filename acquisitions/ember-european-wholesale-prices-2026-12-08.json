@@ -1,0 +1,12 @@
+{
+  "dataset_id": "ember-european-wholesale-prices-2026-12-08",
+  "external_record": "ember-european-wholesale-electricity-prices",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/data/7e7962d3caed09b787d1dd7388665b6c0058c607/acquisitions/contracts/ember-european-wholesale-prices-2026-12-08.json",
+  "domain": [
+    "energy",
+    "electricity",
+    "prices",
+    "europe"
+  ],
+  "allow_revised": false
+}
