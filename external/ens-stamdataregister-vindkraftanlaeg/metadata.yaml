@@ -6,20 +6,21 @@ title: 'Energistyrelsen (Danish Energy Agency), Stamdataregister for vindkraftan
 publisher: Energistyrelsen (Danish Energy Agency)
 source_url: https://ens.dk/en/analyses-and-statistics/overview-energy-sector
 license:
-  name: Danish public sector data, for which the Danish Energy Agency states no reuse licence
-  url: https://ens.dk/en/analyses-and-statistics/overview-energy-sector
-redistribution: unresolved
+  name: 'Terms of ens.dk: material other than images may be copied free of charge, with Energistyrelsen named as the source
+    and without altering its content'
+  url: https://ens.dk/om-os/om-ensdk
+redistribution: permitted-with-attribution
 storage: authoritative-upstream
 usage:
-  storage: consumer-downloads-and-verifies
-  redistribution: unresolved
+  storage: project-local
+  redistribution: permitted-with-attribution
   attribution_required: true
-  note: Three workbooks behind ens.dk/media download links. ens_historiske_vinddata.xlsx is the register of decommissioned
+  note: 'Three workbooks behind ens.dk/media download links. ens_historiske_vinddata.xlsx is the register of decommissioned
     turbines, with grid connection and decommissioning dates, capacity, rotor, hub height, location and yearly metered production
     from 1977 to 2022 (the only file the consumer reads). ens_vinddata.xlsx is the current register, with monthly production
     for the last four years for turbines owned by companies, and ens_parkproduktion.xlsx is production by wind park. The agency
-    replaces the current files about every two months and the historical file about once a year, so the pinned SHA-256 will
-    stop matching the live links. No bytes are stored here because no reuse licence is stated for them.
+    replaces the current files about every two months and the historical file about once a year, so the bytes are stored unaltered
+    as the dataset snapshot ens-stamdataregister-vindkraftanlaeg-2026-12-08. Attribution: Energistyrelsen.'
 consumers:
 - medium-blog/wind-farm-ageing
 medium_blog:
