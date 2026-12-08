@@ -1,0 +1,36 @@
+schema_version: 1
+status: external-reference
+id: bnetza-kraftwerksliste
+title: 'Bundesnetzagentur, Kraftwerksliste: power plants in Germany with 10 MW or more per site, in operation, in reserve
+  and closed'
+publisher: Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen
+source_url: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/start.html
+license:
+  name: Datenlizenz Deutschland – Namensnennung – Version 2.0 (the Bundesnetzagentur licenses its .xls, .xlsx and .csv data
+    under it unless otherwise indicated)
+  url: https://www.govdata.de/dl-de/by-2-0
+redistribution: allowed-with-attribution
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: allowed-with-attribution
+  attribution_required: true
+  note: 'One workbook, Kraftwerksliste.xlsx, with every generating unit at a site of 10 MW or more (data from the Marktstammdatenregister,
+    state of 5 November 2026): operator, location, energy carrier, net capacity, year of commissioning, status (in operation,
+    reserve, temporarily or finally closed), year of final closure and the legal route of closure. The Bundesnetzagentur replaces
+    the file several times a year and the version parameter of the URL changes, so the bytes are stored as the dataset snapshot
+    bnetza-kraftwerksliste-2026-12-08. Attribution: Bundesnetzagentur, Marktstammdatenregister, dl-de/by-2-0.'
+consumers:
+- medium-blog/fossil-plant-closures
+medium_blog:
+  contracts:
+  - folder: fossil-plant-closures
+    contract: data_sources/fossil-plant-closures.json
+    branch: fossil-plant-closures
+    uses: commissioning and closure years of German coal, lignite and gas units for a survival analysis with left truncation
+  retrieved: '2026-12-05'
+  files:
+  - path: bnetza_kraftwerksliste_2026-11-05.xlsx
+    url: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/_DL/Kraftwerksliste.xlsx?__blob=publicationFile&v=18
+    bytes: 392569
+    sha256: b27a4ada1b89957b40a974d901910ac1c997e4ea4159fc3ce2ecc9c973957267
