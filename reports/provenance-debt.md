@@ -3,18 +3,18 @@
 This file is generated deterministically from committed external and legacy metadata.
 Do not edit it by hand.
 
-- Total debt items: **78**
-- External records: **76**
+- Total debt items: **81**
+- External records: **79**
 - Legacy packages: **2**
-- Structured evidence: **68**
+- Structured evidence: **71**
 - Unstructured debt: **10**
-- Actionable: **40**
+- Actionable: **43**
 - Terminal: **28**
 - Age reference date: **2026-12-08**
 
 ## Blocker categories
 
-- `authoritative-source-identity`: **9**
+- `authoritative-source-identity`: **12**
 - `dataset-vs-repository-licence-scope`: **4**
 - `derived-lineage`: **3**
 - `exact-snapshot-identity`: **4**
@@ -76,6 +76,9 @@ Do not edit it by hand.
 | external | `oecd-patents-foreign-ownership` | — | Structured resolution evidence not yet recorded. | — | — | 0 | unresolved | Backfill structured resolution evidence. |
 | external | `oecd-sdbs-high-growth-enterprises` | — | Structured resolution evidence not yet recorded. | — | — | 0 | unresolved | Backfill structured resolution evidence. |
 | external | `oecd-venture-capital-investments` | — | Structured resolution evidence not yet recorded. | — | — | 0 | unresolved | Backfill structured resolution evidence. |
+| external | `orlib-generalised-assignment` | actionable | The bytes come from a pinned third-party GitHub copy whose numbers match a second independent copy; they were not compared byte for byte with the OR-Library files, which the retrieval environment could not reach. The bounds are a third-party compilation and some type D bounds may predate later results. | 2026-12-08 | 0 | 2 | permitted-with-attribution | Compare the files with the OR-Library downloads and update the type D bounds from the latest published results. |
+| external | `orlib-set-covering` | actionable | The bytes come from pinned third-party GitHub copies that agree with each other where they overlap; they were not compared byte for byte with the OR-Library files, which the retrieval environment could not reach. The best known values are a third-party compilation. | 2026-12-08 | 0 | 2 | permitted-with-attribution | Compare the files with the OR-Library downloads and check the best known values against the published tables. |
+| external | `orlib-uncapacitated-facility-location` | actionable | The bytes come from pinned third-party GitHub copies that agree with each other; they were not compared byte for byte with the OR-Library and UflLib downloads, which the retrieval environment could not reach. | 2026-12-08 | 0 | 2 | permitted-with-attribution | Compare the files with the OR-Library and UflLib downloads. |
 | external | `owid-datasets-inequality-and-trust` | terminal | Our World in Data releases its own work under CC BY 4.0 but states that third-party data keep their original licences; WID.world and NORC terms for mirroring these extracts were not reviewed, so the bytes stay with the upstream repository. | 2026-11-28 | 10 | 3 | unresolved | Keep the consumer download-and-verify contract. Reopen only if a canonical snapshot is wanted, after checking the WID.world and NORC terms. |
 | external | `pordata-ine-portugal-infant-mortality` | terminal | The underlying official INE statistics can be attributed and used, but no PORDATA/FFMS terms permitting verbatim redistribution of its complete portal export or repackaged table were established for this source. | 2026-10-31 | 38 | 3 | unresolved | Retain external citation and the limited attributed downstream transcriptions. Obtain explicit table-export reuse terms, or source the same series directly from INE under its applicable redistribution policy before considering canonical promotion. |
 | external | `pordata-portugal-resident-population` | terminal | INE permits rediffusion of official statistical information with source attribution, but the historical workbook was a PORDATA-generated Excel export and no authoritative term was recovered that clearly permits mirroring that secondary-source artifact. | 2026-10-05 | 64 | 3 | unresolved | Reopen only if PORDATA or FFMS publishes terms explicitly authorizing redistribution of exported table files, or if the registry replaces the artifact with a directly sourced INE representation under INE reuse terms. |

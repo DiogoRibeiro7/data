@@ -12,14 +12,14 @@ It makes no live network requests.
 
 ## External sources
 
-- External source records: **148**
-- Redistribution resolved / unresolved: **83 / 65**
-- Sources pinned to an immutable Git commit: **31**
+- External source records: **151**
+- Redistribution resolved / unresolved: **86 / 65**
+- Sources pinned to an immutable Git commit: **34**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **65**
-- Source usage references: **158**
+- Referenced consumer repositories: **66**
+- Source usage references: **161**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -45,6 +45,7 @@ External source usage annotations:
 - `medium-blog/llm-spending-centre`
 - `medium-blog/long-horizon-stock-risk`
 - `medium-blog/merit-order-effect`
+- `medium-blog/mip-vs-heuristics-orlib`
 - `medium-blog/model-swap-tails`
 - `medium-blog/oecd-health-austerity`
 - `medium-blog/oecd-health-spending-outcomes`
@@ -228,15 +229,15 @@ Adoption exemptions:
 
 ## Provenance and licensing debt
 
-- Total debt items: **78**
-- External actionable / terminal: **40 / 26**
+- Total debt items: **81**
+- External actionable / terminal: **43 / 26**
 - Legacy actionable / terminal: **0 / 2**
 - Oldest review date: **2026-10-05**
 - Oldest deterministic debt age (days): **64**
 
 Debt by blocker category:
 
-- `authoritative-source-identity`: **9**
+- `authoritative-source-identity`: **12**
 - `dataset-vs-repository-licence-scope`: **4**
 - `derived-lineage`: **3**
 - `exact-snapshot-identity`: **4**

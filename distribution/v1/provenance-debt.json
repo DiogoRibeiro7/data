@@ -802,6 +802,54 @@
       "title": "OECD venture capital investments (market statistics), by stage"
     },
     {
+      "age_days": 0,
+      "blocker_category": "authoritative-source-identity",
+      "blocker_summary": "The bytes come from a pinned third-party GitHub copy whose numbers match a second independent copy; they were not compared byte for byte with the OR-Library files, which the retrieval environment could not reach. The bounds are a third-party compilation and some type D bounds may predate later results.",
+      "evidence_count": 2,
+      "id": "orlib-generalised-assignment",
+      "last_reviewed": "2026-12-08",
+      "layer": "external",
+      "next_action": "Compare the files with the OR-Library downloads and update the type D bounds from the latest published results.",
+      "path": "external/orlib-generalised-assignment/metadata.yaml",
+      "redistribution": "permitted-with-attribution",
+      "review_status": "actionable",
+      "structured_evidence": true,
+      "terminal": false,
+      "title": "OR-Library generalised assignment instances (types A to D, 24 problems) with published bounds, from pinned GitHub copies"
+    },
+    {
+      "age_days": 0,
+      "blocker_category": "authoritative-source-identity",
+      "blocker_summary": "The bytes come from pinned third-party GitHub copies that agree with each other where they overlap; they were not compared byte for byte with the OR-Library files, which the retrieval environment could not reach. The best known values are a third-party compilation.",
+      "evidence_count": 2,
+      "id": "orlib-set-covering",
+      "last_reviewed": "2026-12-08",
+      "layer": "external",
+      "next_action": "Compare the files with the OR-Library downloads and check the best known values against the published tables.",
+      "path": "external/orlib-set-covering/metadata.yaml",
+      "redistribution": "permitted-with-attribution",
+      "review_status": "actionable",
+      "structured_evidence": true,
+      "terminal": false,
+      "title": "OR-Library set covering instances (Beasley sets 4, 5, A, B, C and NRE to NRH, 55 files) with best known values, from pinned GitHub copies"
+    },
+    {
+      "age_days": 0,
+      "blocker_category": "authoritative-source-identity",
+      "blocker_summary": "The bytes come from pinned third-party GitHub copies that agree with each other; they were not compared byte for byte with the OR-Library and UflLib downloads, which the retrieval environment could not reach.",
+      "evidence_count": 2,
+      "id": "orlib-uncapacitated-facility-location",
+      "last_reviewed": "2026-12-08",
+      "layer": "external",
+      "next_action": "Compare the files with the OR-Library and UflLib downloads.",
+      "path": "external/orlib-uncapacitated-facility-location/metadata.yaml",
+      "redistribution": "permitted-with-attribution",
+      "review_status": "actionable",
+      "structured_evidence": true,
+      "terminal": false,
+      "title": "OR-Library uncapacitated warehouse location instances (cap71 to cap134, capa, capb, capc) with UflLib optimal solutions, from pinned GitHub copies"
+    },
+    {
       "age_days": 10,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "Our World in Data releases its own work under CC BY 4.0 but states that third-party data keep their original licences; WID.world and NORC terms for mirroring these extracts were not reviewed, so the bytes stay with the upstream repository.",
@@ -1252,9 +1300,9 @@
   ],
   "schema_version": 1,
   "summary": {
-    "actionable_count": 40,
+    "actionable_count": 43,
     "by_blocker_category": {
-      "authoritative-source-identity": 9,
+      "authoritative-source-identity": 12,
       "dataset-vs-repository-licence-scope": 4,
       "derived-lineage": 3,
       "exact-snapshot-identity": 4,
@@ -1262,11 +1310,11 @@
       "redistribution-rights": 47,
       "unstructured": 10
     },
-    "external_count": 76,
+    "external_count": 79,
     "legacy_count": 2,
-    "structured_count": 68,
+    "structured_count": 71,
     "terminal_count": 28,
-    "total_debt": 78,
+    "total_debt": 81,
     "unstructured_count": 10
   }
 }

@@ -10,7 +10,7 @@ the recorded upstream licence/terms.
 - Canonical datasets: **83**
 - Canonical byte-archive eligible: **83**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **148**
+- External sources (metadata-only): **151**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes

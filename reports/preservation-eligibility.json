@@ -1388,6 +1388,24 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "orlib-generalised-assignment",
+      "metadata_path": "external/orlib-generalised-assignment/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "orlib-set-covering",
+      "metadata_path": "external/orlib-set-covering/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "orlib-uncapacitated-facility-location",
+      "metadata_path": "external/orlib-uncapacitated-facility-location/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "our-world-in-data",
       "metadata_path": "external/our-world-in-data/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1695,8 +1713,8 @@
     "canonical_byte_archive_eligible_count": 83,
     "canonical_dataset_count": 83,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 148,
-    "external_source_count": 148,
+    "external_metadata_only_count": 151,
+    "external_source_count": 151,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

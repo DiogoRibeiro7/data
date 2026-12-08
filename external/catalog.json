@@ -1715,6 +1715,69 @@
       "path": "external/openflights-airports"
     },
     {
+      "id": "orlib-generalised-assignment",
+      "title": "OR-Library generalised assignment instances (types A to D, 24 problems) with published bounds, from pinned GitHub copies",
+      "publisher": "J. E. Beasley, OR-Library (Brunel University London); instances of Chu and Beasley (1997)",
+      "source_url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/gapinfo.html",
+      "license": {
+        "name": "MIT",
+        "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/legal.html"
+      },
+      "redistribution": "permitted-with-attribution",
+      "storage": "third-party-mirror",
+      "consumers": [
+        "medium-blog/mip-vs-heuristics-orlib"
+      ],
+      "path": "external/orlib-generalised-assignment",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "authoritative-source-identity"
+      }
+    },
+    {
+      "id": "orlib-set-covering",
+      "title": "OR-Library set covering instances (Beasley sets 4, 5, A, B, C and NRE to NRH, 55 files) with best known values, from pinned GitHub copies",
+      "publisher": "J. E. Beasley, OR-Library (Brunel University London); problem sets from Balas and Ho (1980) and Beasley (1987, 1990)",
+      "source_url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/scpinfo.html",
+      "license": {
+        "name": "MIT",
+        "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/legal.html"
+      },
+      "redistribution": "permitted-with-attribution",
+      "storage": "third-party-mirror",
+      "consumers": [
+        "medium-blog/mip-vs-heuristics-orlib"
+      ],
+      "path": "external/orlib-set-covering",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "authoritative-source-identity"
+      }
+    },
+    {
+      "id": "orlib-uncapacitated-facility-location",
+      "title": "OR-Library uncapacitated warehouse location instances (cap71 to cap134, capa, capb, capc) with UflLib optimal solutions, from pinned GitHub copies",
+      "publisher": "J. E. Beasley, OR-Library (Brunel University London); optimal solutions from UflLib (Max Planck Institute for Informatics)",
+      "source_url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/uncapinfo.html",
+      "license": {
+        "name": "MIT",
+        "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/legal.html"
+      },
+      "redistribution": "permitted-with-attribution",
+      "storage": "third-party-mirror",
+      "consumers": [
+        "medium-blog/mip-vs-heuristics-orlib"
+      ],
+      "path": "external/orlib-uncapacitated-facility-location",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "authoritative-source-identity"
+      }
+    },
+    {
       "id": "our-world-in-data",
       "title": "Our World in Data / Grapher datasets",
       "publisher": "Global Change Data Lab / Our World in Data",
