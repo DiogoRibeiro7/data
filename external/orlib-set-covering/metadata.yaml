@@ -1,0 +1,302 @@
+schema_version: 1
+status: external-reference
+id: orlib-set-covering
+title: "OR-Library set covering instances (Beasley sets 4, 5, A, B, C and NRE to NRH, 55 files) with best known values, from pinned GitHub copies"
+publisher: "J. E. Beasley, OR-Library (Brunel University London); problem sets from Balas and Ho (1980) and Beasley (1987, 1990)"
+source_url: "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/scpinfo.html"
+source_commit: "9b46677abe627d23927519c1a48c0419bca68657"
+source_path: "data/scp*.txt"
+license:
+  name: "MIT"
+  url: "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/legal.html"
+redistribution: permitted-with-attribution
+storage: third-party-mirror
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: permitted-with-attribution
+  attribution_required: true
+  note: >-
+    The OR-Library set covering files scp41 to scp410, scp51 to scp510, scpa1 to scpa5, scpb1 to
+    scpb5, scpc1 to scpc5 and scpnre1 to scpnrh5 (rows, columns, column costs, and for each row the
+    columns that cover it), read from caerbannogwhite/set-covering-problem at
+    9b46677abe627d23927519c1a48c0419bca68657 and, for set C, from
+    Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization at
+    c7190a75a913d616be93d63038ba3bc78f2524b6, which serves identical bytes for the sets 4, A and B
+    it shares. scp_best.txt is the list of optimal or best known values compiled in
+    charlyisidore/scp at 340df63e795dd9e324a3f5d7fdc4d6f3838a5949. OR-Library is released under the
+    MIT licence. Cite Beasley, J. E. (1990), OR-Library: distributing test problems by electronic
+    mail, Journal of the Operational Research Society 41(11), 1069-1072, doi:10.1057/jors.1990.166,
+    and Beasley (1987), An algorithm for set covering problems, European Journal of Operational
+    Research 31, 85-93, and (1990), A Lagrangian heuristic for set-covering problems, Naval Research
+    Logistics 37, 151-164. No bytes are mirrored here.
+consumers:
+  - medium-blog/mip-vs-heuristics-orlib
+resolution:
+  review_status: actionable
+  last_reviewed: 2026-12-08
+  blocker_category: authoritative-source-identity
+  blocker_summary: >-
+    The bytes come from pinned third-party GitHub copies that agree with each other where they
+    overlap; they were not compared byte for byte with the OR-Library files, which the retrieval
+    environment could not reach. The best known values are a third-party compilation.
+  evidence:
+    - "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/scpinfo.html"
+    - "https://github.com/caerbannogwhite/set-covering-problem/tree/9b46677abe627d23927519c1a48c0419bca68657/data"
+  next_action: >-
+    Compare the files with the OR-Library downloads and check the best known values against the
+    published tables.
+  terminal: false
+medium_blog:
+  contracts:
+    - folder: mip-vs-heuristics-orlib
+      contract: data_sources/mip-vs-heuristics-orlib.json
+      branch: mip-vs-heuristics-orlib
+      uses: >-
+        the 55 instances, the greedy and Lagrangian heuristics, the LP relaxation and HiGHS with a
+        node limit, gaps measured against scp_best.txt
+  retrieved: "2026-12-08"
+  files:
+    - path: "scp41.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scp41.txt"
+      mirror: "https://raw.githubusercontent.com/Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization/c7190a75a913d616be93d63038ba3bc78f2524b6/Benchmark/set4/scp41.txt"
+      bytes: 20562
+      sha256: "85788fe18b2af8034fea25619a8ce0e8db1c870935854f73d9be4bb721ae445e"
+    - path: "scp42.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scp42.txt"
+      mirror: "https://raw.githubusercontent.com/Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization/c7190a75a913d616be93d63038ba3bc78f2524b6/Benchmark/set4/scp42.txt"
+      bytes: 20428
+      sha256: "08094a5dda03cdc4975e5750978131f45462645ff1f44abd0816c05cf706edd7"
+    - path: "scp43.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scp43.txt"
+      mirror: "https://raw.githubusercontent.com/Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization/c7190a75a913d616be93d63038ba3bc78f2524b6/Benchmark/set4/scp43.txt"
+      bytes: 20401
+      sha256: "19e94d9825584b00fb795af2bd3cd17d1e21966ad75c563c8b936da8b83c4105"
+    - path: "scp44.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scp44.txt"
+      mirror: "https://raw.githubusercontent.com/Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization/c7190a75a913d616be93d63038ba3bc78f2524b6/Benchmark/set4/scp44.txt"
+      bytes: 20531
+      sha256: "253cc2e40df68757edb97b272d4b844000297b40894532bd85e33e2e045a6c68"
+    - path: "scp45.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scp45.txt"
+      mirror: "https://raw.githubusercontent.com/Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization/c7190a75a913d616be93d63038ba3bc78f2524b6/Benchmark/set4/scp45.txt"
+      bytes: 20262
+      sha256: "05ddb202c92a26623036486fadd089f73d5ec0ce8cfc262ca44f17a3b9de8863"
+    - path: "scp46.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scp46.txt"
+      mirror: "https://raw.githubusercontent.com/Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization/c7190a75a913d616be93d63038ba3bc78f2524b6/Benchmark/set4/scp46.txt"
+      bytes: 20855
+      sha256: "465c0a82beed8789cf0ae6104c035925d4539b6967956428cd8fbafe65a1c316"
+    - path: "scp47.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scp47.txt"
+      mirror: "https://raw.githubusercontent.com/Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization/c7190a75a913d616be93d63038ba3bc78f2524b6/Benchmark/set4/scp47.txt"
+      bytes: 20149
+      sha256: "74bcc2f3544a37c4ef0f18cce72285a665137e9b509fb48e8ab1be581c10a9db"
+    - path: "scp48.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scp48.txt"
+      mirror: "https://raw.githubusercontent.com/Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization/c7190a75a913d616be93d63038ba3bc78f2524b6/Benchmark/set4/scp48.txt"
+      bytes: 20554
+      sha256: "5c1137889bc04ea982f21ce9783c16fb88092d628fd9fe739150821cc03f3be8"
+    - path: "scp49.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scp49.txt"
+      mirror: "https://raw.githubusercontent.com/Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization/c7190a75a913d616be93d63038ba3bc78f2524b6/Benchmark/set4/scp49.txt"
+      bytes: 20355
+      sha256: "4239aa79093ee7cb00ec2958ad5f6e092b0f099742cbd2822bd8ad9177c18c79"
+    - path: "scp410.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scp410.txt"
+      mirror: "https://raw.githubusercontent.com/Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization/c7190a75a913d616be93d63038ba3bc78f2524b6/Benchmark/set4/scp410.txt"
+      bytes: 20123
+      sha256: "d10d8531380a005299a4dce4c08a77c11568cdbd484a0ccf1da3a3e7c65b5187"
+    - path: "scp51.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scp51.txt"
+      bytes: 44155
+      sha256: "c97d8cb7b00e8528efb9114565c02292fd5efa147ce4bf8e6208df843d1a60f8"
+    - path: "scp52.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scp52.txt"
+      bytes: 44205
+      sha256: "070585918b02d5eee078b03373b6cc4e6d5b1643da06e4b18a3f06963cd1f1b0"
+    - path: "scp53.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scp53.txt"
+      bytes: 44312
+      sha256: "15bf4cdf3e88040b11f9991389c5285001fa665f8a22fc1b17f30a9616a8131a"
+    - path: "scp54.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scp54.txt"
+      bytes: 43921
+      sha256: "ff32fd1cb0eadd2f056a5eb7b08ba60934253ef2546b449159d5c379d7c803ab"
+    - path: "scp55.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scp55.txt"
+      bytes: 43595
+      sha256: "939e60400a50bd9ca400e90242e5d9085fa7350a74c8827ecc328dfc74f84395"
+    - path: "scp56.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scp56.txt"
+      bytes: 44197
+      sha256: "1cbb7f77759117fb18c15be5c6b1f79dbf85999ed1f98ba6710b5db82d8e04c9"
+    - path: "scp57.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scp57.txt"
+      bytes: 44615
+      sha256: "f953675a5252b8108cf438307eefc95edab69ff057bbc4fc601e02b9ff60e51f"
+    - path: "scp58.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scp58.txt"
+      bytes: 43835
+      sha256: "23868d4492a4dc1d8879d20fff14aecfe0bbe9181515395a4ad175f69502fbaa"
+    - path: "scp59.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scp59.txt"
+      bytes: 43637
+      sha256: "cc8bf6b4f4f56ac076041e2f28578e25438bb6de19d32c57432f28de2d255d96"
+    - path: "scp510.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scp510.txt"
+      bytes: 44238
+      sha256: "e7d521e4d2df266cb80d87d9f43604bac0805d2bb634b959b21a2f934cb32e87"
+    - path: "scpa1.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpa1.txt"
+      mirror: "https://raw.githubusercontent.com/Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization/c7190a75a913d616be93d63038ba3bc78f2524b6/Benchmark/setA/scpa1.txt"
+      bytes: 97110
+      sha256: "e47f63dcaf249b141396a0ad9dbb34ace7b97de3d5554907e0bbf5389a5bf39d"
+    - path: "scpa2.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpa2.txt"
+      mirror: "https://raw.githubusercontent.com/Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization/c7190a75a913d616be93d63038ba3bc78f2524b6/Benchmark/setA/scpa2.txt"
+      bytes: 97016
+      sha256: "e8fd17b3e0e505c905531d561f4f594a592d23963fb4bff4115fcf0e58b307de"
+    - path: "scpa3.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpa3.txt"
+      mirror: "https://raw.githubusercontent.com/Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization/c7190a75a913d616be93d63038ba3bc78f2524b6/Benchmark/setA/scpa3.txt"
+      bytes: 97052
+      sha256: "f94819f246404fec3e84ea05c04dacca271a1c8f93cfb2dc398dd693d9eda7a9"
+    - path: "scpa4.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpa4.txt"
+      mirror: "https://raw.githubusercontent.com/Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization/c7190a75a913d616be93d63038ba3bc78f2524b6/Benchmark/setA/scpa4.txt"
+      bytes: 97021
+      sha256: "bee46166d53b16141d0148cbe25b16da358bb0de8b7b2ae935c70a302cd481d3"
+    - path: "scpa5.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpa5.txt"
+      mirror: "https://raw.githubusercontent.com/Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization/c7190a75a913d616be93d63038ba3bc78f2524b6/Benchmark/setA/scpa5.txt"
+      bytes: 97012
+      sha256: "676c40fc9a984507922345cefb59a6b1f5ff42256e8913e4d470d151eb625255"
+    - path: "scpb1.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpb1.txt"
+      mirror: "https://raw.githubusercontent.com/Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization/c7190a75a913d616be93d63038ba3bc78f2524b6/Benchmark/setB/scpb1.txt"
+      bytes: 225212
+      sha256: "301b3235b29af5e20f4f4478d5e0f8a472ade9139495fb74d8a9c70811c91fc1"
+    - path: "scpb2.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpb2.txt"
+      mirror: "https://raw.githubusercontent.com/Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization/c7190a75a913d616be93d63038ba3bc78f2524b6/Benchmark/setB/scpb2.txt"
+      bytes: 225038
+      sha256: "d89600b2f4c6300199063aa84346e537819e2ff7837873e911ba2fdeefd059ff"
+    - path: "scpb3.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpb3.txt"
+      mirror: "https://raw.githubusercontent.com/Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization/c7190a75a913d616be93d63038ba3bc78f2524b6/Benchmark/setB/scpb3.txt"
+      bytes: 225263
+      sha256: "fb76451bf349d1ecdbcfad1dbf12902e901a306b5caa9be78095ea7860cb0924"
+    - path: "scpb4.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpb4.txt"
+      mirror: "https://raw.githubusercontent.com/Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization/c7190a75a913d616be93d63038ba3bc78f2524b6/Benchmark/setB/scpb4.txt"
+      bytes: 225215
+      sha256: "2af8da888923351f192fc7b604e8b3aca58fdb7b65dfa9660a824669742b6e22"
+    - path: "scpb5.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpb5.txt"
+      mirror: "https://raw.githubusercontent.com/Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization/c7190a75a913d616be93d63038ba3bc78f2524b6/Benchmark/setB/scpb5.txt"
+      bytes: 225198
+      sha256: "ba760cb95a5294a4b64f8fbddb67f4030833f89817c869d64d94208d4b1a72cf"
+    - path: "scpc1.txt"
+      url: "https://raw.githubusercontent.com/Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization/c7190a75a913d616be93d63038ba3bc78f2524b6/Benchmark/setC/scpc1.txt"
+      bytes: 170051
+      sha256: "2edb7c60a7b237184d2d1bd2e0548626e7cb68274fb5ed8729ff3c96274f30b4"
+    - path: "scpc2.txt"
+      url: "https://raw.githubusercontent.com/Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization/c7190a75a913d616be93d63038ba3bc78f2524b6/Benchmark/setC/scpc2.txt"
+      bytes: 169702
+      sha256: "e5eee8ff791b3cef6d798d22de4adef0c29ace58c956557c9ac57e2366f04b4c"
+    - path: "scpc3.txt"
+      url: "https://raw.githubusercontent.com/Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization/c7190a75a913d616be93d63038ba3bc78f2524b6/Benchmark/setC/scpc3.txt"
+      bytes: 169682
+      sha256: "ee57a67bdedf79cd8fd4db862d5c24534a29ce485b11a67d18e07107bdf2e515"
+    - path: "scpc4.txt"
+      url: "https://raw.githubusercontent.com/Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization/c7190a75a913d616be93d63038ba3bc78f2524b6/Benchmark/setC/scpc4.txt"
+      bytes: 169724
+      sha256: "50f6664962ab5310c0f69cd1c7279da4a8df6ababe6b1ff8af6817e44d606b6c"
+    - path: "scpc5.txt"
+      url: "https://raw.githubusercontent.com/Melissabr20/MaximumCoveringProblem-x-ParticleSwarmOptimization/c7190a75a913d616be93d63038ba3bc78f2524b6/Benchmark/setC/scpc5.txt"
+      bytes: 169664
+      sha256: "964524c45719d928d9f8f78da721e118c8cd5ca3e8406b25e74e7499bb9911ac"
+    - path: "scpnre1.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpnre1.txt"
+      bytes: 1243844
+      sha256: "d47ed62600f686c0a37c61f51606c5eba42ff0201fcdd9cb824fbb4ed823e0df"
+    - path: "scpnre2.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpnre2.txt"
+      bytes: 1243435
+      sha256: "305ffd74282d5280351465b0362f78c99a296fbd8ffee188461b48c8bdfc5b23"
+    - path: "scpnre3.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpnre3.txt"
+      bytes: 1243514
+      sha256: "53237a6e9e7210edc5a5123c568cbd047234121d49850a9b7756dfd529fad821"
+    - path: "scpnre4.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpnre4.txt"
+      bytes: 1243363
+      sha256: "337726599934cda5d44d5c2df965a3a9958f3e6da5e4b6ab82f7134b1dc0f1d9"
+    - path: "scpnre5.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpnre5.txt"
+      bytes: 1243736
+      sha256: "8ab78be03043f8ac1934dc0e82ae9b70ef21038799f597a5047ebd32f9fca666"
+    - path: "scpnrf1.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpnrf1.txt"
+      bytes: 2470947
+      sha256: "85685258dee69f21aedd8cf6246ebf51a8e7e93e40e61d71fc2beaed54362370"
+    - path: "scpnrf2.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpnrf2.txt"
+      bytes: 2470699
+      sha256: "6b60e0d6fae1ed81a9b1c6c6e6bf616cea4846668df12fb1f512b065040fdb98"
+    - path: "scpnrf3.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpnrf3.txt"
+      bytes: 2470758
+      sha256: "63ee594cfe45332cd30481e27772c548559a25feec2995e2e56b04ebce3f47d6"
+    - path: "scpnrf4.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpnrf4.txt"
+      bytes: 2471049
+      sha256: "00763b8683d0880f5c05d67825418c4b7631a712a8641bb7a473ab46192b89c9"
+    - path: "scpnrf5.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpnrf5.txt"
+      bytes: 2471133
+      sha256: "fa44b2c468f1291745952cb86f4a3c4062ee8536502ff30949aa9f55ca526665"
+    - path: "scpnrg1.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpnrg1.txt"
+      bytes: 1039042
+      sha256: "ca3b01d305d33db1cd01b4cb8e8d2718e2d5773387afc6dd1a4cdb1945722dd4"
+    - path: "scpnrg2.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpnrg2.txt"
+      bytes: 1038805
+      sha256: "11cf31e6a1b850d0efca5873f10072335c52404acca62c9c83a5aaf396521b54"
+    - path: "scpnrg3.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpnrg3.txt"
+      bytes: 1039319
+      sha256: "bb408dc057bb2bc04bcc6334acb440b8014c459d186b6dc6342bcebc0bd13e29"
+    - path: "scpnrg4.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpnrg4.txt"
+      bytes: 1039026
+      sha256: "07597c9bd064cb0210807104d59a2ddc7d7f7a5ee39ecdd113931fed6649777d"
+    - path: "scpnrg5.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpnrg5.txt"
+      bytes: 1038997
+      sha256: "d2ac940bef937984a5d1b720fdd9a8dc3478dcfad73fa58a6bc44fb11d980400"
+    - path: "scpnrh1.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpnrh1.txt"
+      bytes: 2544309
+      sha256: "7bc0e64eb601ba6327b356dafb041206d0f7c84f7867d97a6bdb07d3998f95c2"
+    - path: "scpnrh2.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpnrh2.txt"
+      bytes: 2544411
+      sha256: "77b710c07e045d39ea9ebb5739adecb2476c85b6d0ebcb6209a310eb999a210c"
+    - path: "scpnrh3.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpnrh3.txt"
+      bytes: 2544330
+      sha256: "7adad74e197e807f0c0fb72ccfbc804f7fb9756c2a8e19baf2e9938c16805d89"
+    - path: "scpnrh4.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpnrh4.txt"
+      bytes: 2544457
+      sha256: "ada7e3e4b547626623e7bc0c990abac5ca8296b469fdbb26ceafd2e4beb49fda"
+    - path: "scpnrh5.txt"
+      url: "https://raw.githubusercontent.com/caerbannogwhite/set-covering-problem/9b46677abe627d23927519c1a48c0419bca68657/data/scpnrh5.txt"
+      bytes: 2544360
+      sha256: "827afb4d69ce6acfcb379f1b0f3a380b04c9bb99f44e2d436d4ed8535cb89b8c"
+    - path: "scp_best.txt"
+      url: "https://raw.githubusercontent.com/charlyisidore/scp/340df63e795dd9e324a3f5d7fdc4d6f3838a5949/best.txt"
+      bytes: 1025
+      sha256: "f7c8ec01c92be6075f0ff67b46391d99a76703db78de3b120ded28b3c84e10a4"
