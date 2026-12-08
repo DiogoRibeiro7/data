@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "dataset": "dgfip-dmto-rate-table-2025-04-01-archived",
+  "layer": "external",
+  "source_release": "DGFiP table of DMTO rates by département applicable from 2025-04-01, removed from impots.gouv.fr and retrieved from the Internet Archive capture nearest to 2025-04-01",
+  "source_url": "https://www.impots.gouv.fr/droits-denregistrement",
+  "files": [
+    {
+      "path": "raw/nid_11316_dmto_2025-04-01.pdf",
+      "url": "https://web.archive.org/web/20250401id_/https://www.impots.gouv.fr/sites/default/files/media/1_metier/3_partenaire/notaires/nid_11316_dmto_2025-04-01.pdf"
+    }
+  ]
+}
