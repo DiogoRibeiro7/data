@@ -15,6 +15,20 @@ from typing import Any
 import yaml
 
 SPECS = {
+    "european_paradox": {
+        "slug": "world-bank-wdi-european-paradox-2026-12-09",
+        "manifest": "4bc99eb7479958c5d8d12f3139dbd3e1cf5e6807fba3b23cc27ecfc17cf479c1",
+        "source_id": "2", "start": 1995, "end": 2025, "file_count": 12,
+        "country_count": 32, "retrieved_at": "2026-12-09",
+        "catalog": "https://databank.worldbank.org/source/world-development-indicators",
+        "license_url": "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+        "title": "World Bank WDI: real PPP output and consumption, employment, age composition, inequality and life expectancy, 1995–2025",
+        "vintage": "WDI source 2; observation lastupdated 2026-11-11; acquisition run 48364098918, artifact 16313722384",
+        "coverage": "32 geographies including the EU aggregate; 5,660 observed of 5,952 requested cells, 292 explicit nulls, no absent keys. GDP, employment and age composition complete; household consumption 984 of 992; Gini 740 of 992, no EU aggregate; life expectancy 960 of 992. Gini income/consumption concepts differ.",
+        "domain": ["economics", "national-accounts", "economic-growth", "labour", "well-being"],
+        "review": "See the [European Paradox candidate review](../../docs/consumer-source-audits/european-paradox-wdi-2026-12-09.md). Preserve original-provider attribution and World Bank additional dataset terms.",
+        "rationale": "Reviewed source promotion precedes the European Paradox curated input contract. Remove when the implemented consumer registers pinned source lineage and evidence.",
+    },
     "wdi": {
         "slug": "world-bank-wdi-gdp-resilience-2026-11-26",
         "manifest": "45807a39fe812ba771fb88812509cdd55c23b2f0cc020de799bde86cb2e1838f",
@@ -50,10 +64,15 @@ def verify_candidate(directory: Path, spec: dict[str, Any]) -> tuple[bytes, dict
     manifest = json.loads(manifest_bytes)
     if (str(manifest["source_id"]) != spec["source_id"]
             or (manifest["start"], manifest["end"]) != (spec["start"], spec["end"])
-            or len(set(manifest["countries"])) != 33
+            or len(set(manifest["countries"])) != spec.get("country_count", 33)
             or len(manifest["files"]) != spec["file_count"]
             or manifest["status"] != "candidate_only"):
         raise ValueError("Unexpected reviewed snapshot scope")
+    if spec.get("country_count") == 32 and (
+        manifest.get("profile") != "european-paradox"
+        or manifest.get("reuse_vintage_matches") is not True
+    ):
+        raise ValueError("Unexpected European Paradox profile or vintage")
     records: list[tuple[dict[str, Any], bytes]] = []
     names: set[str] = set()
     for entry in manifest["files"]:
@@ -113,21 +132,23 @@ def promote(directory: Path, root: Path, key: str) -> None:
         "notes": "Original acquisition provenance manifest (not an upstream observation response).",
     })
     dates = sorted(entry["retrieved_at"] for entry, _ in records)
+    retrieved_at = spec.get("retrieved_at", "2026-11-26")
+    review = spec.get("review", "See the [review and interpretation contract](../../docs/consumer-source-audits/reviewed-gdp-resilience-snapshots-2026-11-26.md).")
     metadata = {
         "schema_version": 1, "id": spec["slug"], "title": spec["title"],
         "description": spec["coverage"] + " Original API responses and manifest.",
-        "domain": ["economics", "national-accounts", "economic-growth", "wealth" if key == "cwon" else "population"],
+        "domain": spec.get("domain", ["economics", "national-accounts", "economic-growth", "wealth" if key == "cwon" else "population"]),
         "source": {
             "publisher": "World Bank (and original providers identified in indicator metadata)",
-            "url": spec["catalog"], "retrieved_at": "2026-11-26",
+            "url": spec["catalog"], "retrieved_at": retrieved_at,
             "snapshot": f"{spec['vintage']}; API retrieval {dates[0]} to {dates[-1]}; manifest SHA-256 {spec['manifest']}",
         },
         "license": {
             "name": "CC BY 4.0 (World Bank dataset terms, including attribution and provider exceptions)",
-            "url": spec["catalog"], "redistribution": "allowed",
+            "url": spec.get("license_url", spec["catalog"]), "redistribution": "allowed",
         },
         "citation": {
-            "text": f"World Bank. {'The Changing Wealth of Nations 2024' if key == 'cwon' else 'World Development Indicators'}. Retrieved November 26, 2026. Original provider attribution in raw metadata.",
+            "text": f"World Bank. {'The Changing Wealth of Nations 2024' if key == 'cwon' else 'World Development Indicators'}. Retrieved {retrieved_at}. Original provider attribution in raw metadata.",
             "url": spec["catalog"],
         },
         "files": sorted(files, key=lambda item: item["path"]), "lineage": [],
@@ -144,14 +165,14 @@ def promote(directory: Path, root: Path, key: str) -> None:
         "The manifest is preserved unchanged. No missing data imputation.\n\n"
         f"{alias_text}\n\n"
         "## Usage and limitations\n\n"
-        "See the [review and interpretation contract](../../docs/consumer-source-audits/reviewed-gdp-resilience-snapshots-2026-11-26.md). "
+        f"{review} "
         "Retain World Bank and source-provider attribution; comply with the [dataset terms](https://data.worldbank.org/summary-terms-of-use). "
         "Do not add chained wealth components or treat missing observations as zero.\n",
         encoding="utf-8",
     )
     policy["exemptions"].append({
         "dataset_id": spec["slug"],
-        "rationale": "Reviewed source promotion precedes the Medium-Blog GDP resilience analysis (PR #776). Remove when the implemented consumer registers its pinned registry revision, data paths and checksums.",
+        "rationale": spec.get("rationale", "Reviewed source promotion precedes the Medium-Blog GDP resilience analysis (PR #776). Remove when the implemented consumer registers its pinned registry revision, data paths and checksums."),
     })
     policy_file.write_text(json.dumps(policy, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
@@ -161,11 +182,12 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--wdi", type=Path)
     parser.add_argument("--cwon", type=Path)
+    parser.add_argument("--european-paradox", type=Path)
     parser.add_argument("--root", type=Path, default=Path("."))
     args = parser.parse_args()
-    if args.wdi is None and args.cwon is None:
+    if args.wdi is None and args.cwon is None and args.european_paradox is None:
         parser.error("Provide at least one reviewed candidate directory")
-    for key in ("wdi", "cwon"):
+    for key in ("wdi", "cwon", "european_paradox"):
         directory = getattr(args, key)
         if directory is not None:
             promote(directory, args.root, key)
