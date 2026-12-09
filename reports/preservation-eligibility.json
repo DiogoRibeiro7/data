@@ -1757,6 +1757,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "transfermarkt-games-2026-07-06",
+      "metadata_path": "external/transfermarkt-games-2026-07-06/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "turing-change-point-dataset",
       "metadata_path": "external/turing-change-point-dataset/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1896,8 +1902,8 @@
     "canonical_byte_archive_eligible_count": 98,
     "canonical_dataset_count": 98,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 159,
-    "external_source_count": 159,
+    "external_metadata_only_count": 160,
+    "external_source_count": 160,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }
