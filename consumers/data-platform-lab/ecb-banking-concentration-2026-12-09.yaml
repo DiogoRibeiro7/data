@@ -1,0 +1,19 @@
+schema_version: 1
+status: active
+consumer_id: data-platform-lab
+consumer_repository: DiogoRibeiro7/data-platform-lab
+dataset_id: ecb-banking-concentration-2026-12-09
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: ce3b7ef13c641df0fcdd5c2447df0e64c6801325
+path: datasets/ecb-banking-concentration-2026-12-09/raw/ssi_concentration.csv
+sha256: 5ef075a1af75b222815bdc71dcd51a1d22ebd4edc287887a84f1c739ae43c396
+consumer_commit: eacbbd719a18b03d4899e21af42794b11562486c
+evidence_url: https://github.com/DiogoRibeiro7/data-platform-lab/blob/eacbbd719a18b03d4899e21af42794b11562486c/configs/research-ingest/eu-business-size-owners.recipe.json
+notes: The research-ingest job eu-business-size-owners pins this registry commit and curates
+  the dataset's single file, as published, into the Silver table
+  eu-business-size-owners.ecb_ssi_concentration with the reviewed sdmx-csv adapter. Local
+  preview runs of the lab's and the control plane's engines gave the same curation
+  manifest and archive catalogue
+  e5db6adc42af2948e6cadffa73a92f01aa364d1c0f4f4e4d29cd918e72dbcc03. Hosted R2
+  publication is not attested by this record.

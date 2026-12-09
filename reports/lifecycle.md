@@ -8,8 +8,8 @@ and the committed consumer catalog. Do not edit it by hand.
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **81**
-- Current consumer relationships: **81**
+- Active consumer relationships: **83**
+- Current consumer relationships: **83**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -38,7 +38,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `ec-ameco-autumn-2026-2026-11-27` | active | -- | ec-ameco-autumn-2026-2026-11-27 | 1 | 0 |
 | `ec-cohesion-absorption-2026-12-01` | active | -- | ec-cohesion-absorption-2026-12-01 | 1 | 0 |
 | `ec-weekly-oil-bulletin-2026-12-08` | active | -- | ec-weekly-oil-bulletin-2026-12-08 | 0 | 0 |
-| `ecb-banking-concentration-2026-12-09` | active | -- | ecb-banking-concentration-2026-12-09 | 1 | 0 |
+| `ecb-banking-concentration-2026-12-09` | active | -- | ecb-banking-concentration-2026-12-09 | 2 | 0 |
 | `ecb-distributional-wealth-accounts-2026-12-01` | active | -- | ecb-distributional-wealth-accounts-2026-12-01 | 1 | 0 |
 | `eia-860-generators-2025-2026-12-08` | active | -- | eia-860-generators-2025-2026-12-08 | 0 | 0 |
 | `eia-923-generation-2025-2026-12-08` | active | -- | eia-923-generation-2025-2026-12-08 | 0 | 0 |
@@ -49,7 +49,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07` | active | -- | energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07 | 0 | 0 |
 | `ens-stamdataregister-vindkraftanlaeg-2026-12-08` | active | -- | ens-stamdataregister-vindkraftanlaeg-2026-12-08 | 0 | 0 |
 | `european-football-club-control-2026-27` | active | -- | european-football-club-control-2026-27 | 1 | 0 |
-| `eurostat-business-size-self-employment-2026-12-09` | active | -- | eurostat-business-size-self-employment-2026-12-09 | 1 | 0 |
+| `eurostat-business-size-self-employment-2026-12-09` | active | -- | eurostat-business-size-self-employment-2026-12-09 | 2 | 0 |
 | `eurostat-debt-adjustment-incidence-2026-12-01` | active | -- | eurostat-debt-adjustment-incidence-2026-12-01 | 3 | 0 |
 | `eurostat-engel-basic-needs-2026-12-06` | active | -- | eurostat-engel-basic-needs-2026-12-06 | 1 | 0 |
 | `eurostat-eu-convergence-education` | active | -- | eurostat-eu-convergence-education | 1 | 0 |
@@ -134,6 +134,8 @@ and the committed consumer catalog. Do not edit it by hand.
 | Consumer | Dataset | State | Preferred dataset | Rationale |
 | --- | --- | --- | --- | --- |
 | `city-wage-cost-global` | `ons-gross-median-weekly-pay` | current | `ons-gross-median-weekly-pay` | -- |
+| `data-platform-lab` | `ecb-banking-concentration-2026-12-09` | current | `ecb-banking-concentration-2026-12-09` | -- |
+| `data-platform-lab` | `eurostat-business-size-self-employment-2026-12-09` | current | `eurostat-business-size-self-employment-2026-12-09` | -- |
 | `data-platform-lab` | `eurostat-debt-adjustment-incidence-2026-12-01` | current | `eurostat-debt-adjustment-incidence-2026-12-01` | -- |
 | `data-platform-lab` | `eurostat-government-spending-gdp-2026-11-28` | current | `eurostat-government-spending-gdp-2026-11-28` | -- |
 | `data-platform-lab` | `eurostat-services-energy-time` | current | `eurostat-services-energy-time` | -- |
