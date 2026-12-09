@@ -66,12 +66,12 @@ def normalized_rows(raw: bytes) -> tuple[set[str], list[dict[str, str]]]:
 
 
 def validate_census_history(raw: bytes) -> int:
-    """Check all state observations needed before the 2020 Census boundary."""
+    """Validate Vintage 2020 (NATURALINC, not the newer NATURALCHG)."""
     fields, rows = normalized_rows(raw)
     required = {"sumlev", "state", "name"} | {
         f"{prefix}{year}"
         for year in CENSUS_HISTORY_YEARS
-        for prefix in ("popestimate", "births", "deaths", "naturalchg",
+        for prefix in ("popestimate", "births", "deaths", "naturalinc",
                        "domesticmig", "internationalmig", "residual")
     }
     if not required <= fields:
@@ -84,7 +84,7 @@ def validate_census_history(raw: bytes) -> int:
         for year in CENSUS_HISTORY_YEARS:
             if int(row[f"popestimate{year}"]) <= 0:
                 raise ValueError(f"Invalid population: {row['name']} {year}")
-            natural = int(row[f"naturalchg{year}"])
+            natural = int(row[f"naturalinc{year}"])
             if natural != int(row[f"births{year}"]) - int(row[f"deaths{year}"]):
                 raise ValueError(f"Natural-change mismatch: {row['name']} {year}")
             for prefix in ("domesticmig", "internationalmig", "residual"):
@@ -133,14 +133,23 @@ def acquire(output: Path) -> None:
         raise FileExistsError(output)
     payloads: dict[str, bytes] = {}
     records: list[dict[str, str | int]] = []
+    failures: list[str] = []
     for name, (url, family, vintage) in sources().items():
-        raw = download(url)
-        if family == "census":
-            count = validate_census_history(raw)
-        elif family == "gross":
-            count = validate_gross(raw)
-        else:
-            count = validate_bilateral(raw, family)
+        # Report all incompatible source responses in one run, but never stage
+        # an incomplete or unvalidated candidate as a successful acquisition.
+        try:
+            raw = download(url)
+            if family == "census":
+                count = validate_census_history(raw)
+            elif family == "gross":
+                count = validate_gross(raw)
+            else:
+                count = validate_bilateral(raw, family)
+        except (OSError, ValueError) as exc:
+            detail = f"{name}: {type(exc).__name__}: {exc}"
+            failures.append(detail)
+            print(f"Failed {detail}", flush=True)
+            continue
         payloads[name] = raw
         records.append({
             "path": name, "url": url, "family": family, "vintage": vintage,
@@ -149,6 +158,8 @@ def acquire(output: Path) -> None:
             "retrieved_utc": datetime.now(UTC).isoformat(),
         })
         print(f"Validated {name}: {count} rows", flush=True)
+    if failures:
+        raise ValueError("Source acquisition failures:\n" + "\n".join(failures))
     output.mkdir(parents=True, exist_ok=False)
     for name, raw in payloads.items():
         (output / name).write_bytes(raw)
