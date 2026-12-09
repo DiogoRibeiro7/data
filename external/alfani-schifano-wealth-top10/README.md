@@ -92,3 +92,15 @@ needed to confirm file-specific licence and source limitations. The
 reported CC0 1.0 in the harvested record is promising but the
 redistribution decision remains unresolved. No wealth workbook bytes
 are committed or acquired by this change.
+
+## Primary-source evidence capture
+
+The read-only [capture workflow](../../.github/workflows/capture-wealth-dataverse.yml)
+requests DataverseNL DOI 10.34894/AYMP5W, released version 1.2, with its
+file inventory. It records the actual licence and terms; when the CC0
+URI, harvested inventory and unrestricted access agree, it checks the
+files against the publisher's checksums and compares the workbook SHA-256
+with the owner-supplied snapshot. Only the public metadata and checksum
+receipt are retained as workflow artifacts, not either source file.
+Inspect the receipt and source documentation before approving canonical
+redistribution or commercial reuse. A completed capture is not approval.
