@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **92**
-- Canonical byte-archive eligible: **92**
+- Canonical datasets: **93**
+- Canonical byte-archive eligible: **93**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **156**
 - Legacy packages (metadata-only): **2**
@@ -60,6 +60,7 @@ the recorded upstream licence/terms.
 | `eurostat-rrf-government-flows-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-services-energy-time` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-services-relative-prices` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
+| `eurostat-unemployment-gross-debt-2026-12-08` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-urban-audit-cities-fuas-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-wages-house-prices-2026-12-07` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `frontier-model-price-anchors-2026-12-08` | eligible | allowed | Facts from the cited sources with attribution to each; compilation under CC BY 4.0 |

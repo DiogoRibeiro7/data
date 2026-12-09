@@ -953,6 +953,28 @@
       "path": "datasets/eurostat-services-relative-prices"
     },
     {
+      "id": "eurostat-unemployment-gross-debt-2026-12-08",
+      "title": "Eurostat: annual LFS unemployment rate (lfsa_urgan) and general government gross debt (gov_10dd_edpt1), EU-27 1995-2025, retrieved 8 December 2026",
+      "description": "Two Eurostat API responses kept byte for byte: the annual Labour Force Survey unemployment rate (ages 15 to 74, percent of the labour force) and general government gross debt in percent of GDP, for the 27 member states from 1995. Snapshotted for a study of lagged correlation matrices between fiscal policy and macroeconomic outcomes, because Eurostat's API serves only the current vintage and no registry snapshot holds complete EU-27 series for either variable.\n",
+      "domain": [
+        "economics",
+        "public-finance",
+        "labour-market",
+        "eu"
+      ],
+      "snapshot": "API responses retrieved 2026-12-08 with scripts/acquire_eurostat_unemployment_gross_debt.py; manifest SHA-256 0366c61b9389c291bcc652a8737ab10f70d169bc137307900fe82d429e446641",
+      "source": {
+        "publisher": "Eurostat (European Commission)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-unemployment-gross-debt-2026-12-08"
+    },
+    {
       "id": "eurostat-urban-audit-cities-fuas-2026-12-01",
       "title": "Eurostat city statistics (Urban Audit) for cities and functional urban areas, with national-accounts employment (snapshot 2026-12-01)",
       "description": "Exact API responses behind the external reference eurostat-urban-audit-cities-fuas, as downloaded on 2026-12-01 by the Medium-Blog folder(s) that use them, stored so that consumers read immutable bytes instead of the live API. 7 JSON files.",

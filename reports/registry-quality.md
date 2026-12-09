@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **92**
-- Canonical files: **825**
-- Files with verified SHA-256: **825**
-- Canonical datasets with complete licence metadata: **92**
+- Canonical datasets: **93**
+- Canonical files: **828**
+- Files with verified SHA-256: **828**
+- Canonical datasets with complete licence metadata: **93**
 
 ## External sources
 
@@ -99,8 +99,8 @@ External source usage annotations:
 - Pinned contracts: **73 / 73**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **69**
-- Canonical datasets with zero active consumers: **23**
-- Canonical dataset adoption coverage: **75%**
+- Canonical datasets with zero active consumers: **24**
+- Canonical dataset adoption coverage: **74%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -115,10 +115,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **92**
-- Added since baseline: **90**
+- Current canonical datasets: **93**
+- Added since baseline: **91**
 - Added with active consumers: **67**
-- Added with exemptions: **26**
+- Added with exemptions: **27**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -166,6 +166,7 @@ Datasets added since baseline:
 - `eurostat-rrf-government-flows-2026-12-01`
 - `eurostat-services-energy-time`
 - `eurostat-services-relative-prices`
+- `eurostat-unemployment-gross-debt-2026-12-08`
 - `eurostat-urban-audit-cities-fuas-2026-12-01`
 - `eurostat-wages-house-prices-2026-12-07`
 - `frontier-model-price-anchors-2026-12-08`
@@ -232,6 +233,7 @@ Adoption exemptions:
 - `eurostat-hicp-constant-tax-2026-12-08`: Acquired on 2026-12-08 for medium-research-lab study economics/eu-tax-incidence, Part 2, whose research design was recorded before acquisition at https://github.com/DiogoRibeiro7/medium-research-lab/blob/80a6aaaa4aaaa6e33fcd63e7efe11576378fa13a/studies/economics/eu-tax-incidence/README.md. The lab consumes these files through data-platform-lab curation and an article-data contract in a following change. Remove this exemption when consumers/medium-research-lab records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-payroll-contribution-shift-2026-12-08`: Acquired on 2026-12-08 for medium-research-lab study economics/eu-tax-incidence, Part 1, whose research design was recorded before acquisition at https://github.com/DiogoRibeiro7/medium-research-lab/blob/833206ff55f6840c0c1bead8884731b28a926350/studies/economics/eu-tax-incidence/README.md. The lab consumes these files through data-platform-lab curation and an article-data contract in a following change. Remove this exemption when consumers/medium-research-lab records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-power-sector-co2-crf1a1a-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eurostat-power-sector-co2-crf1a1a-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `eurostat-unemployment-gross-debt-2026-12-08`: Acquired on 2026-12-08 for medium-research-lab study statistics/lagged-policy-correlations, whose research design was recorded before acquisition at https://github.com/DiogoRibeiro7/medium-research-lab/blob/aafa2c2b90a4bf2b77ac25b0b6e799d207326d15/studies/statistics/lagged-policy-correlations/README.md. The lab consumes these files through data-platform-lab curation and an article-data contract in a following change. Remove this exemption when consumers/medium-research-lab records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `geonames-cities15000-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/346d606647741ec3fb46b3c2bd0eb029161a5412/data_sources/geonames-cities15000.json. medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `ine-portugal-new-lease-rents`: Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.
 - `low-carbon-london-dtou-price-schedule-2013-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/ef0cf54706fda0798ba75d3e076b1127156a05dd/data_sources/dynamic-pricing-london.json. medium-blog/dynamic-pricing-london switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.

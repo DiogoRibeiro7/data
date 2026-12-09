@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **92**
-- Active: **92**
+- Canonical datasets: **93**
+- Active: **93**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -64,6 +64,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-rrf-government-flows-2026-12-01` | active | -- | eurostat-rrf-government-flows-2026-12-01 | 1 | 0 |
 | `eurostat-services-energy-time` | active | -- | eurostat-services-energy-time | 2 | 0 |
 | `eurostat-services-relative-prices` | active | -- | eurostat-services-relative-prices | 2 | 0 |
+| `eurostat-unemployment-gross-debt-2026-12-08` | active | -- | eurostat-unemployment-gross-debt-2026-12-08 | 0 | 0 |
 | `eurostat-urban-audit-cities-fuas-2026-12-01` | active | -- | eurostat-urban-audit-cities-fuas-2026-12-01 | 1 | 0 |
 | `eurostat-wages-house-prices-2026-12-07` | active | -- | eurostat-wages-house-prices-2026-12-07 | 1 | 0 |
 | `frontier-model-price-anchors-2026-12-08` | active | -- | frontier-model-price-anchors-2026-12-08 | 1 | 0 |
