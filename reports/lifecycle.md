@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **90**
-- Active: **90**
+- Canonical datasets: **92**
+- Active: **92**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -23,7 +23,9 @@ and the committed consumer catalog. Do not edit it by hand.
 | --- | --- | --- | --- | ---: | ---: |
 | `bls-cpi-rent-us-metros` | active | -- | bls-cpi-rent-us-metros | 1 | 0 |
 | `bnetza-kraftwerksliste-2026-12-08` | active | -- | bnetza-kraftwerksliste-2026-12-08 | 0 | 0 |
+| `bnetza-onshore-wind-tenders-2026-12-06` | active | -- | bnetza-onshore-wind-tenders-2026-12-06 | 0 | 0 |
 | `boem-gulf-of-mexico-lease-sale-bids-2026-12-02` | active | -- | boem-gulf-of-mexico-lease-sale-bids-2026-12-02 | 1 | 0 |
+| `boem-offshore-wind-lease-sales-2026-12-06` | active | -- | boem-offshore-wind-lease-sales-2026-12-06 | 0 | 0 |
 | `census-acs-housing-costs-msa` | active | -- | census-acs-housing-costs-msa | 1 | 0 |
 | `desnz-final-uk-ghg-emissions-1990-2024-by-source` | active | -- | desnz-final-uk-ghg-emissions-1990-2024-by-source | 0 | 0 |
 | `detroit-berlin-techno-heritage-2026-12-02` | active | -- | detroit-berlin-techno-heritage-2026-12-02 | 1 | 0 |

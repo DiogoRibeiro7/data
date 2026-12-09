@@ -1,0 +1,70 @@
+schema_version: 1
+id: boem-offshore-wind-lease-sales-2026-12-06
+title: BOEM offshore wind competitive lease sales, round-by-round results and lease status (snapshot 2026-12-06)
+description: Exact upstream files behind the external reference boem-offshore-wind-lease-sales, as downloaded
+  from the live host on 2026-12-06 when the consumer pinned them. They were stored on 2026-12-08 from
+  that verified copy, because BOEM revises the sale table and the lease page in place. Every file matches
+  the size and SHA-256 of the consumer contract. 8 files.
+domain:
+- energy
+- auctions
+- united-states
+source:
+  publisher: Bureau of Ocean Energy Management (U.S. Department of the Interior)
+  url: https://www.boem.gov/renewable-energy/lease-and-grant-information
+  retrieved_at: '2026-12-06'
+  snapshot: 8 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/9691e527378f3a84c50d959ec41a027aafbd997a/data_sources/wind-auctions-winners-curse.json
+license:
+  name: U.S. federal government work (generally public domain)
+  url: https://www.boem.gov/copyright
+  redistribution: allowed
+files:
+- path: raw/boem_swiler.pdf
+  role: raw
+  format: pdf
+  compression: null
+  sha256: 0b6f98417b5da5e7ecf05e5c8c89429d746911f6e261cd9c17396f439ab9b8c0
+  notes: 'Exact upstream file, 422,093 bytes. URL: https://www.boem.gov/sites/default/files/documents/oil-gas-energy/leasing/Swiler%20Table%20-%20Offshore%20Wind%20Competitive%20Lease%20Sales_0.pdf'
+- path: raw/boem_leases.html
+  role: raw
+  format: html
+  compression: null
+  sha256: d2a6dca4cb00ee47d33b2f994780d49821ff5986b317eda2101e5338846e3172
+  notes: 'Exact upstream file, 81,650 bytes. URL: https://www.boem.gov/renewable-energy/lease-and-grant-information'
+- path: raw/boem_atlw4a.pdf
+  role: raw
+  format: pdf
+  compression: null
+  sha256: fe22826341def2dc15944adb1817e330f63e02c93ddd5c74b18cb6c53a0e0248
+  notes: 'Exact upstream file, 199,677 bytes. URL: https://www.boem.gov/sites/default/files/renewable-energy-program/State-Activities/MA/Bids-Received-Lease-Sale-ATLW-4-A.pdf'
+- path: raw/boem_atlw8.pdf
+  role: raw
+  format: pdf
+  compression: null
+  sha256: 5e78b5f477ea701b14909f4673c2d03687701e13408dde104d8ce70ebcf2cfd2
+  notes: 'Exact upstream file, 556,878 bytes. URL: https://www.boem.gov/sites/default/files/documents/renewable-energy/state-activities/Results%20Round%20by%20Round%20v2.pdf'
+- path: raw/boem_atlw9.pdf
+  role: raw
+  format: pdf
+  compression: null
+  sha256: 04b87fcb4631a899c6d07189a557e41e4eb4cc1ac7b3bc8b230711eef1890aec
+  notes: 'Exact upstream file, 238,501 bytes. URL: https://www.boem.gov/sites/default/files/documents/renewable-energy/state-activities/Round%20by%20Round%20ATLW-9%20Carolina%20Long%20Bay%20.pdf'
+- path: raw/boem_pacw1.pdf
+  role: raw
+  format: pdf
+  compression: null
+  sha256: e3c6e37dfdf7b851178ee6884185fd3114e246e53f94208bf7f7b39b3504dc94
+  notes: 'Exact upstream file, 303,292 bytes. URL: https://www.boem.gov/sites/default/files/documents/renewable-energy/state-activities/PACW-1-Round-by-Round-Results.pdf'
+- path: raw/boem_gomw1.pdf
+  role: raw
+  format: pdf
+  compression: null
+  sha256: 86e43934bab7703999c8cf3e0b2e6513b1f364ef633856acaf2a4a0452d69310
+  notes: 'Exact upstream file, 124,537 bytes. URL: https://www.boem.gov/sites/default/files/documents/renewable-energy/state-activities/GOMW-1-Round-by-Round-Results_0.pdf'
+- path: raw/boem_atlw10.pdf
+  role: raw
+  format: pdf
+  compression: null
+  sha256: 54ef470690cf4eef90af9361667bb68441a86ab5939d218a33062e669242c300
+  notes: 'Exact upstream file, 90,191 bytes. URL: https://www.boem.gov/sites/default/files/documents/renewable-energy/state-activities/Round%20by%20Round%20Results%20ATLW-10%202.pdf'
+lineage: []

@@ -5,20 +5,22 @@ title: 'Bundesnetzagentur onshore wind tenders under the EEG: round statistics a
 publisher: Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen
 source_url: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Wind_Onshore/start.html
 license:
-  name: Datenlizenz Deutschland – Namensnennung – Version 2.0 for the .xlsx statistics; the results page is © Bundesnetzagentur
-  url: https://www.govdata.de/dl-de/by-2-0
-redistribution: dataset-specific
+  name: Datenlizenz Deutschland – Namensnennung – Version 2.0 for the .xlsx statistics, Creative Commons Namensnennung-Keine
+    Bearbeitung 4.0 (CC BY-ND 4.0) for the results page, both under the legal notice of the Bundesnetzagentur
+  url: https://www.bundesnetzagentur.de/DE/Service/Impressum/start.html
+redistribution: allowed-with-attribution
 storage: authoritative-upstream
 usage:
   storage: consumer-downloads-and-verifies
-  redistribution: dataset-specific
+  redistribution: allowed-with-attribution
   attribution_required: true
   note: 'The consumer downloads the statistics workbook Statistik_Onshore.xlsx (sheets Übersicht and Übersicht_Bietertyp:
     one row per bidding date with tendered volume, ceiling, bid and award volumes, counts, lowest, highest and volume-weighted
-    mean bid values, deadlines) and the page of completed tenders (realisation rates of the 2017 to 2021 rounds
-    and the latest round). Both are replaced in place after every round, so a later download will not match the
-    pinned SHA-256. The legal notice of the Bundesnetzagentur licenses its .xls, .xlsx and .csv data under dl-de/by-2-0
-    unless otherwise indicated; the HTML page is not covered. Attribution: Bundesnetzagentur.'
+    mean bid values, deadlines) and the page of completed tenders (realisation rates of the 2017 to 2021 rounds and the latest
+    round). Both are replaced in place after every round, and the workbook pinned on 6 December 2026 was replaced by 8 December
+    2026, so the pinned bytes of both files are stored as the dataset snapshot bnetza-onshore-wind-tenders-2026-12-06. The
+    legal notice of the Bundesnetzagentur licenses its .xls, .xlsx and .csv data under dl-de/by-2-0 and the contents of its
+    website under CC BY-ND 4.0, unless otherwise indicated, so the page is stored unmodified. Attribution: Bundesnetzagentur.'
 consumers:
 - medium-blog/wind-auctions-winners-curse
 medium_blog:

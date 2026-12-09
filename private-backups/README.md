@@ -22,6 +22,7 @@ Current backups:
 - `miller-2008-suffrage-mortality-finance`: two Stata files of Miller (2008), read by Medium-Blog/suffrage-public-health.
 - `low-carbon-london-smart-meters`: the Low Carbon London readings archive (801.7 MB, too large for this repository) and price schedule, read by Medium-Blog/dynamic-pricing-london.
 - `lbnl-tracking-the-sun`: the Tracking the Sun public data file of 28 July 2026 (252.3 MB, too large for this repository), read by Medium-Blog/rooftop-solar-diffusion.
+- `nyserda-large-scale-renewables`: NYSERDA's export of the large-scale renewable contracts (data through 30 September 2026), read by Medium-Blog/wind-auctions-winners-curse, until the OPEN-NY Terms of Use are checked.
 
 Format of a request:
 

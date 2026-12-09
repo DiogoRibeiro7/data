@@ -74,3 +74,5 @@ datasets/eia-860-generators-2025-2026-12-08/raw/** -text
 datasets/eia-923-generation-2025-2026-12-08/raw/** -text
 datasets/ens-stamdataregister-vindkraftanlaeg-2026-12-08/raw/** -text
 datasets/ec-weekly-oil-bulletin-2026-12-08/raw/** -text
+datasets/bnetza-onshore-wind-tenders-2026-12-06/raw/** -text
+datasets/boem-offshore-wind-lease-sales-2026-12-06/raw/** -text
