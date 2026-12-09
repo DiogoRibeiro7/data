@@ -1,0 +1,60 @@
+{
+  "cc0_uri_confirmed": true,
+  "doi": "doi:10.34894/AYMP5W",
+  "files": [
+    {
+      "checksum": {
+        "type": "SHA-1",
+        "value": "8b437b330f92e0b79ba315d3245ae126711af4c0"
+      },
+      "content_type": "application/msword",
+      "description": "",
+      "downloaded_bytes": 32768,
+      "filename": "Wealth_Top10_percent_share.doc",
+      "id": 576120,
+      "owner_workbook_matches": null,
+      "publisher_checksum_verified": true,
+      "restricted": false,
+      "sha256": "cebde2c5b2e802d7ae973bb2a25f3b45eb5c512a5e30636e8f84af2b6a96d405",
+      "size_bytes": 32768,
+      "size_verified": true,
+      "url": "https://dataverse.nl/api/access/datafile/576120"
+    },
+    {
+      "checksum": {
+        "type": "SHA-1",
+        "value": "d23314afc26860af2125aba08dc991653b8aea1b"
+      },
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "description": "",
+      "downloaded_bytes": 60535,
+      "filename": "Wealth_Top10_percent_share.xlsx",
+      "id": 576121,
+      "owner_workbook_matches": true,
+      "publisher_checksum_verified": true,
+      "restricted": false,
+      "sha256": "95d5552aab4e3d3c2c54aa0acff4dd04f5eff23c7d05f1509aab20ed9d2bae8b",
+      "size_bytes": 60535,
+      "size_verified": true,
+      "url": "https://dataverse.nl/api/access/datafile/576121"
+    }
+  ],
+  "inventory_matches_harvest": true,
+  "license": {
+    "iconUri": "https://licensebuttons.net/p/zero/1.0/88x31.png",
+    "languageCode": "en",
+    "name": "CC0-1.0",
+    "rightsIdentifier": "CC0-1.0",
+    "rightsIdentifierScheme": "SPDX",
+    "schemeUri": "https://spdx.org/licenses/",
+    "uri": "http://creativecommons.org/publicdomain/zero/1.0"
+  },
+  "metadata_sha256": "57a4758483db974cdff1a66dc24fed0d045d299258fd8d6f1657afe1c6b4fc31",
+  "metadata_url": "https://dataverse.nl/api/datasets/:persistentId/versions/1.2?persistentId=doi%3A10.34894%2FAYMP5W&excludeFiles=false",
+  "redistribution_review_required": true,
+  "schema_version": 1,
+  "status": "captured-for-review",
+  "terms_of_access": null,
+  "terms_of_use": null,
+  "version": "1.2"
+}

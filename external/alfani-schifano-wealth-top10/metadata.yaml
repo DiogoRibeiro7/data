@@ -5,48 +5,25 @@ title: "Alfani and Schifano: historical top 10% wealth shares, 1820-2010"
 publisher: "Guido Alfani and Sonia Schifano; Clio Infra / DataverseNL"
 source_url: "https://doi.org/10.34894/AYMP5W"
 doi: "10.34894/AYMP5W"
-redistribution: unresolved
+license:
+  name: "CC0 1.0 (DataverseNL release 1.2)"
+  url: "https://creativecommons.org/publicdomain/zero/1.0/"
+redistribution: allowed
 storage: authoritative-upstream
 usage:
   storage: project-local
-  redistribution: unresolved
+  redistribution: allowed
   attribution_required: true
   note: >-
-    DataverseNL version 1.2 is described by harvested B2FIND metadata
-    as open access under CC0 1.0, with a spreadsheet and a Word
-    documentation file. The primary repository record and bytes could
-    not be retrieved during the review. Verify the version-specific
-    licence, underlying source exceptions, actual file inventory and
-    checksums before canonical promotion or monetised reuse.
-    The Clio Infra indicator covers historical wealth estimates, not
-    a complete annual panel; country and population definitions and
-    quality annotations must be retained. No data bytes are stored here. The owner-supplied workbook has a recorded
-    SHA-256 and verified coverage; see README.md. Primary file identity and
-    terms remain unverified.
-resolution:
-  review_status: actionable
-  last_reviewed: 2026-12-08
-  blocker_category: redistribution-rights
-  blocker_summary: >-
-    The harvested dataset metadata reports CC0 1.0, but the
-    primary version-specific licence and source exceptions have not
-    been independently checked.
-  evidence:
-    - "https://b2find.eudat.eu/dataset/7f5fdd38-e419-5f3f-b4e0-617ecc809d5f"
-    - "https://doi.org/10.34894/AYMP5W"
-    - "https://clio-infra.eu/Indicators/WealthTop10percentshare.html"
-    - "https://www.oecd.org/en/publications/how-was-life-volume-ii_3d96efc5-en/full-report/component-10.html"
-  reviewer_note: >-
-    The Clio Infra indicator links to legacy handle 10622/BI8EQU.
-    The newer harvested record identifies DOI 10.34894/AYMP5W,
-    version 1.2. Do not treat the two deposits or an author-site
-    workbook as byte-identical without evidence. Failure to access the
-    primary page from the review environment does not establish an
-    upstream outage or permanent disappearance.
-  next_action: >-
-    Inspect the exact DataverseNL version and licence from an
-    authorised environment, check the shared platform and cache for
-    compatible retained bytes, and record file identifiers, SHA-256
-    checksums and source-level reuse constraints before deciding whether
-    canonical storage and commercial reuse are appropriate.
-  terminal: false
+    The primary DataverseNL API for released version 1.2 confirms CC0 1.0
+    for the deposit, no file access restrictions, no custom terms of use
+    or access, and two files. Both files passed their published SHA-1
+    and size checks in capture run 48285871288 on 2026-12-09.
+    The workbook SHA-256 also matches the owner-supplied snapshot.
+    The exact metadata and capture receipt are preserved in capture-2026-12-09/.
+    The grant is for the deposited files, not unrelated OECD chapter text,
+    figures or independently sourced materials. Cite Alfani and Schifano
+    and review the accompanying source documentation and underlying
+    sources before analytical curation and publication. Historical estimates
+    are sparse, not a complete annual panel; retain country and population
+    definitions, original references and quality annotations.

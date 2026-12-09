@@ -1,0 +1,11 @@
+{
+  "dataset_id": "alfani-schifano-wealth-top10",
+  "external_record": "alfani-schifano-wealth-top10",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/data/4020e92c9193e4aab528b2cb14ffe6c0b865d9c4/acquisitions/contracts/alfani-schifano-wealth-top10.json",
+  "domain": [
+    "economics",
+    "economic-history",
+    "wealth-inequality"
+  ],
+  "allow_revised": false
+}
