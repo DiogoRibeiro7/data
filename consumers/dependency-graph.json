@@ -530,6 +530,25 @@
         }
       ],
       "repository": "DiogoRibeiro7/Medium-Blog"
+    },
+    "medium-research-lab": {
+      "datasets": [
+        {
+          "dataset_id": "ecb-banking-concentration-2026-12-09",
+          "path": "datasets/ecb-banking-concentration-2026-12-09/raw/ssi_concentration.csv",
+          "registry_commit": "ce3b7ef13c641df0fcdd5c2447df0e64c6801325",
+          "sha256": "5ef075a1af75b222815bdc71dcd51a1d22ebd4edc287887a84f1c739ae43c396",
+          "status": "active"
+        },
+        {
+          "dataset_id": "eurostat-business-size-self-employment-2026-12-09",
+          "path": "datasets/eurostat-business-size-self-employment-2026-12-09/raw/sbs_sc_ind_r2.json",
+          "registry_commit": "ce3b7ef13c641df0fcdd5c2447df0e64c6801325",
+          "sha256": "86a94d3e0a51332079e38b929941e35c9ac888b144290e388040669c5dcb9970",
+          "status": "active"
+        }
+      ],
+      "repository": "DiogoRibeiro7/medium-research-lab"
     }
   },
   "datasets": {
@@ -605,6 +624,18 @@
         }
       ]
     },
+    "ecb-banking-concentration-2026-12-09": {
+      "consumers": [
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/ecb-banking-concentration-2026-12-09/raw/ssi_concentration.csv",
+          "registry_commit": "ce3b7ef13c641df0fcdd5c2447df0e64c6801325",
+          "sha256": "5ef075a1af75b222815bdc71dcd51a1d22ebd4edc287887a84f1c739ae43c396",
+          "status": "active"
+        }
+      ]
+    },
     "ecb-distributional-wealth-accounts-2026-12-01": {
       "consumers": [
         {
@@ -625,6 +656,18 @@
           "path": "datasets/european-football-club-control-2026-27/raw/clubs.csv",
           "registry_commit": "34be2dd6c3b4417707b4738b4d4195bc4955ca79",
           "sha256": "16bb039d4d02f3f4c6902d50427f8661600020cb5d5cdd91cfb07869ba0f50d8",
+          "status": "active"
+        }
+      ]
+    },
+    "eurostat-business-size-self-employment-2026-12-09": {
+      "consumers": [
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/eurostat-business-size-self-employment-2026-12-09/raw/sbs_sc_ind_r2.json",
+          "registry_commit": "ce3b7ef13c641df0fcdd5c2447df0e64c6801325",
+          "sha256": "86a94d3e0a51332079e38b929941e35c9ac888b144290e388040669c5dcb9970",
           "status": "active"
         }
       ]

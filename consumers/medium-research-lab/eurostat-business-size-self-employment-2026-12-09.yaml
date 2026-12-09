@@ -1,0 +1,28 @@
+schema_version: 1
+status: active
+
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+
+dataset_id: eurostat-business-size-self-employment-2026-12-09
+
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: "ce3b7ef13c641df0fcdd5c2447df0e64c6801325"
+
+path: datasets/eurostat-business-size-self-employment-2026-12-09/raw/sbs_sc_ind_r2.json
+sha256: "86a94d3e0a51332079e38b929941e35c9ac888b144290e388040669c5dcb9970"
+
+consumer_commit: "f45a55a847ebcd2c84686eda2b77d3878aa525af"
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/blob/f45a55a847ebcd2c84686eda2b77d3878aa525af/studies/economics/concentration-owner-class/parts/concentration-panel/config.json
+
+notes: >
+  Study economics/concentration-owner-class, part concentration-panel, reads all
+  eight Eurostat files of the dataset directly from a registry checkout, not
+  through the platform: sbs_sc_ind_r2, sbs_sc_con_r2, sbs_sc_dt_r2,
+  sbs_sc_1b_se_r2, sbs_sc_ovw, lfsa_esgan2, lfsa_egan2 and demo_pjanbroad. The
+  linked config.json pins the SHA-256 of each one and analysis.py stops if any
+  byte differs. The file named here is representative. Rerun at this registry
+  commit with --no-figures, the analysis reproduced results/estimates.json and
+  long_difference_cells.csv byte for byte. The curated tables of the
+  eu-business-size-owners platform job are not attested by this record.
