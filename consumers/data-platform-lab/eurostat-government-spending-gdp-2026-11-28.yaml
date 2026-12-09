@@ -1,0 +1,20 @@
+schema_version: 1
+status: active
+consumer_id: data-platform-lab
+consumer_repository: DiogoRibeiro7/data-platform-lab
+dataset_id: eurostat-government-spending-gdp-2026-11-28
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 0feb04e816f65dcb19d7b861a451e0d0ef6242a9
+path: datasets/eurostat-government-spending-gdp-2026-11-28/raw/fiscal.json
+sha256: 79b09a14b89cf193b4d228e7d598a81389e041e3f8b3ff85a3efe56e3e16addb
+consumer_commit: 2c2858e45c62808c7f95599e41562185b75a0f7f
+evidence_url: https://github.com/DiogoRibeiro7/data-platform-lab/blob/2c2858e45c62808c7f95599e41562185b75a0f7f/configs/research-ingest/eu-fiscal-cycle.recipe.json
+notes: The research-ingest job eu-fiscal-cycle pins this registry commit and curates
+  gov_10a_main (fiscal.json) and nama_10_gdp (growth.json), as published, into the
+  Silver tables eu-fiscal-cycle.gov_10a_main and eu-fiscal-cycle.nama_10_gdp with the
+  reviewed jsonstat adapter. The linked recipe holds every source path; the path in this
+  record is representative. Local preview runs of the lab's and the control plane's
+  engines gave the same curation manifest and archive catalogue
+  c6ba6c2c1909290ea1cd6f0413e507ee79932d706ae909bc67d878766e24b6b0. Hosted R2
+  publication is not attested by this record.
