@@ -1,0 +1,25 @@
+schema_version: 1
+status: active
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+dataset_id: eurostat-government-spending-gdp-2026-11-28
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 0feb04e816f65dcb19d7b861a451e0d0ef6242a9
+path: datasets/eurostat-government-spending-gdp-2026-11-28/raw/fiscal.json
+sha256: 79b09a14b89cf193b4d228e7d598a81389e041e3f8b3ff85a3efe56e3e16addb
+consumer_commit: 5b365c589c24efdc6715feaa4055fba38e41ad21
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/blob/5b365c589c24efdc6715feaa4055fba38e41ad21/studies/statistics/lagged-policy-correlations/parts/matrix-audit/README.md
+notes: Indirect consumption through the platform. Study statistics/lagged-policy-correlations,
+  part matrix-audit, reads fiscal.json and growth.json of this dataset as
+  eu-fiscal-cycle.gov_10a_main and eu-fiscal-cycle.nama_10_gdp, curated by
+  data-platform-lab job eu-fiscal-cycle from this registry commit. The study's
+  studies/statistics/lagged-policy-correlations/parts/matrix-audit/article-data.json
+  pins each table by catalogue SHA-256
+  c6ba6c2c1909290ea1cd6f0413e507ee79932d706ae909bc67d878766e24b6b0 and Parquet SHA-256.
+  The runner run and its byte-identical replay are at source commit
+  42c975787d460c858415c44d4c14f9ca7291ef39, with
+  studies/statistics/lagged-policy-correlations/parts/matrix-audit/publication/run-manifest.json
+  and publication.json as evidence, merged in lab pull request 33. The path in this
+  record is representative, and the linked README lists every source file. Hosted R2
+  publication of the tables is not attested by this record.
