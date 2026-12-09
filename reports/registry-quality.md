@@ -5,15 +5,15 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **98**
-- Canonical files: **835**
-- Files with verified SHA-256: **835**
-- Canonical datasets with complete licence metadata: **98**
+- Canonical datasets: **99**
+- Canonical files: **837**
+- Files with verified SHA-256: **837**
+- Canonical datasets with complete licence metadata: **99**
 
 ## External sources
 
 - External source records: **160**
-- Redistribution resolved / unresolved: **94 / 66**
+- Redistribution resolved / unresolved: **95 / 65**
 - Sources pinned to an immutable Git commit: **34**
 
 External source usage annotations:
@@ -99,7 +99,7 @@ External source usage annotations:
 - Pinned contracts: **73 / 73**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **69**
-- Canonical datasets with zero active consumers: **29**
+- Canonical datasets with zero active consumers: **30**
 - Canonical dataset adoption coverage: **70%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
@@ -115,14 +115,15 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **98**
-- Added since baseline: **96**
+- Current canonical datasets: **99**
+- Added since baseline: **97**
 - Added with active consumers: **67**
-- Added with exemptions: **32**
+- Added with exemptions: **33**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
 
+- `alfani-schifano-wealth-top10`
 - `bls-cpi-rent-us-metros`
 - `bnetza-kraftwerksliste-2026-12-08`
 - `bnetza-onshore-wind-tenders-2026-12-06`
@@ -222,6 +223,7 @@ Datasets added since baseline:
 
 Adoption exemptions:
 
+- `alfani-schifano-wealth-top10`: Acquired on 2026-12-09 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/4020e92c9193e4aab528b2cb14ffe6c0b865d9c4/acquisitions/contracts/alfani-schifano-wealth-top10.json. its consumer switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `bnetza-kraftwerksliste-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/d170b186c1c83e9c8d1292fa46e5d2c48a7a5c40/data_sources/fossil-plant-closures.json. medium-blog/fossil-plant-closures switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `bnetza-onshore-wind-tenders-2026-12-06`: Stored on 2026-12-08 from the verified copies, downloaded on 2026-12-06, of the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/9691e527378f3a84c50d959ec41a027aafbd997a/data_sources/wind-auctions-winners-curse.json. medium-blog/wind-auctions-winners-curse switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `boem-offshore-wind-lease-sales-2026-12-06`: Stored on 2026-12-08 from the verified copies, downloaded on 2026-12-06, of the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/9691e527378f3a84c50d959ec41a027aafbd997a/data_sources/wind-auctions-winners-curse.json. medium-blog/wind-auctions-winners-curse switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
@@ -262,8 +264,8 @@ Adoption exemptions:
 
 ## Provenance and licensing debt
 
-- Total debt items: **82**
-- External actionable / terminal: **44 / 26**
+- Total debt items: **81**
+- External actionable / terminal: **43 / 26**
 - Legacy actionable / terminal: **0 / 2**
 - Oldest review date: **2026-10-05**
 - Oldest deterministic debt age (days): **65**
@@ -275,7 +277,7 @@ Debt by blocker category:
 - `derived-lineage`: **3**
 - `exact-snapshot-identity`: **4**
 - `historical-export-route`: **1**
-- `redistribution-rights`: **48**
+- `redistribution-rights`: **47**
 
 ## Generated catalog freshness
 

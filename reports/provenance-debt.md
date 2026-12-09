@@ -3,12 +3,12 @@
 This file is generated deterministically from committed external and legacy metadata.
 Do not edit it by hand.
 
-- Total debt items: **82**
-- External records: **80**
+- Total debt items: **81**
+- External records: **79**
 - Legacy packages: **2**
-- Structured evidence: **72**
+- Structured evidence: **71**
 - Unstructured debt: **10**
-- Actionable: **44**
+- Actionable: **43**
 - Terminal: **28**
 - Age reference date: **2026-12-09**
 
@@ -19,7 +19,7 @@ Do not edit it by hand.
 - `derived-lineage`: **3**
 - `exact-snapshot-identity`: **4**
 - `historical-export-route`: **1**
-- `redistribution-rights`: **48**
+- `redistribution-rights`: **47**
 - `unstructured`: **10**
 
 ## Queue
@@ -27,7 +27,6 @@ Do not edit it by hand.
 | Layer | ID | Review status | Blocker | Last reviewed | Age (days) | Evidence | Redistribution | Next action |
 | --- | --- | --- | --- | --- | ---: | ---: | --- | --- |
 | external | `aima-migration-report-vintages-2023-2025` | terminal | AIMA publishes these administrative statistics and source PDF reports, but source-specific terms authorizing central republication of the reports or transcribed annexes were not established. | 2026-10-31 | 39 | 3 | unresolved | Keep the report originals and revision chain externally referenced unless AIMA publishes applicable reuse terms for the exact documents and their tabulated extracts. |
-| external | `alfani-schifano-wealth-top10` | actionable | The harvested dataset metadata reports CC0 1.0, but the primary version-specific licence and source exceptions have not been independently checked. | 2026-12-08 | 1 | 4 | unresolved | Inspect the exact DataverseNL version and licence from an authorised environment, check the shared platform and cache for compatible retained bytes, and record file identifiers, SHA-256 checksums and source-level reuse constraints before deciding whether canonical storage and commercial reuse are appropriate. |
 | external | `amt-porto-metro-demand` | actionable | AMT publishes the dashboards and statutory reports publicly, but the source pages examined do not state dataset-specific terms authorizing republication of the manually transcribed tables as a dataset. | 2026-10-30 | 40 | 3 | unresolved | Check whether AMT publishes applicable data reuse terms or an official downloadable dataset; seek authoritative clarification before proposing any canonical redistribution of the extracted values. |
 | external | `anes-time-series-cumulative-1948-2016` | terminal | The bytes come from a third-party R package rather than from ANES, whose download needs a registration; the package's copy matches the 2016 release in size and variables but was not compared byte for byte with an ANES download. | 2026-11-28 | 11 | 2 | unresolved | Keep the pinned mirror for the consumer; compare it with a registered ANES download before any canonical promotion or a move to a newer release. |
 | external | `barro-lee-educational-attainment` | actionable | The repository's MIT licence file and the site's "All rights reserved" footer disagree, so it is not clear that the data files may be mirrored. | 2026-11-25 | 14 | 2 | unresolved | Keep the consumer pinned to the repository commit with checksums; ask the authors whether the MIT licence covers the data before mirroring bytes. |
