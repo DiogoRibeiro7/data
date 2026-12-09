@@ -15,6 +15,7 @@ These are still acquisition candidates, not canonical dataset pins.
 - One [Census Vintage 2020 evaluation-estimates CSV](https://www.census.gov/programs-surveys/popest/technical-documentation/research/evaluation-estimates/2020-evaluation-estimates/2010s-state-total.html) for 2015–2019. Preserve the 2020 census-base discontinuity; do not calculate change across incompatible vintages.
 - Sixteen [IRS bilateral flow files](https://www.irs.gov/statistics/soi-tax-stats-migration-data) covering eight filing-year pairs from 2015–2016 through 2022–2023. Reuse the already captured 2023–2024 pair.
 - Nine IRS gross migration files (2015–2016 through 2023–2024). These supply state-level income and age strata, not bilateral flows stratified by income.
+- Census Vintage 2020 names its natural-increase fields `NATURALINC<year>`, unlike Vintage 2025 (`NATURALCHG<year>`). Validate the historical fields against births minus deaths and preserve the original headers in the raw snapshot.
 - The script verifies source family, schema, geography and receipt hashes. It deliberately does not convert suppression markers into zeros, derive rates, or harmonize vintages.
 
 ## Interpretation constraints
