@@ -1,0 +1,38 @@
+schema_version: 1
+id: bnetza-onshore-wind-tenders-2026-12-06
+title: 'Bundesnetzagentur onshore wind tenders under the EEG: round statistics and results, May 2017 onward
+  (snapshot 2026-12-06)'
+description: Exact upstream files behind the external reference bnetza-onshore-wind-tenders, as downloaded
+  from the live host on 2026-12-06 when the consumer pinned them. They were stored on 2026-12-08 from
+  that verified copy, after the Bundesnetzagentur replaced the workbook under the same URL. Every file
+  matches the size and SHA-256 of the consumer contract. 2 files.
+domain:
+- energy
+- electricity
+- auctions
+- germany
+source:
+  publisher: Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen
+  url: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Wind_Onshore/start.html
+  retrieved_at: '2026-12-06'
+  snapshot: 2 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/9691e527378f3a84c50d959ec41a027aafbd997a/data_sources/wind-auctions-winners-curse.json
+license:
+  name: Datenlizenz Deutschland – Namensnennung – Version 2.0 for the .xlsx statistics, Creative Commons
+    Namensnennung-Keine Bearbeitung 4.0 (CC BY-ND 4.0) for the results page, both under the legal notice
+    of the Bundesnetzagentur
+  url: https://www.bundesnetzagentur.de/DE/Service/Impressum/start.html
+  redistribution: allowed
+files:
+- path: raw/bnetza_statistik_onshore.xlsx
+  role: raw
+  format: xlsx
+  compression: null
+  sha256: 3ab578704e6a5676eb5a693ad4d82a5a709755897893373c2248fbed108085e3
+  notes: 'Exact upstream file, 1,145,494 bytes. URL: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/_DL/Statistiken/Statistik_Onshore.xlsx?__blob=publicationFile&v=18'
+- path: raw/bnetza_results.html
+  role: raw
+  format: html
+  compression: null
+  sha256: f9d6266a94a2c2d540161fae89b784578af814ca2328ad52fa39a042d2a78e8a
+  notes: 'Exact upstream file, 128,235 bytes. URL: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Wind_Onshore/BeendeteAusschreibungen/start.html'
+lineage: []

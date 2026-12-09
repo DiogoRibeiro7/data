@@ -617,6 +617,21 @@
       "title": "Bundesnetzagentur, Kraftwerksliste: power plants in Germany with 10 MW or more per site, in operation, in reserve and closed (snapshot 2026-12-08)"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "bnetza-onshore-wind-tenders-2026-12-06",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "bnetza-onshore-wind-tenders-2026-12-06",
+      "replacement_chain": [
+        "bnetza-onshore-wind-tenders-2026-12-06"
+      ],
+      "status": "active",
+      "title": "Bundesnetzagentur onshore wind tenders under the EEG: round statistics and results, May 2017 onward (snapshot 2026-12-06)"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -630,6 +645,21 @@
       ],
       "status": "active",
       "title": "BOEM Gulf of America (Gulf of Mexico) oil and gas lease sale bids, sales 231 to BBG3 (snapshot 2026-12-01)"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "boem-offshore-wind-lease-sales-2026-12-06",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "boem-offshore-wind-lease-sales-2026-12-06",
+      "replacement_chain": [
+        "boem-offshore-wind-lease-sales-2026-12-06"
+      ],
+      "status": "active",
+      "title": "BOEM offshore wind competitive lease sales, round-by-round results and lease status (snapshot 2026-12-06)"
     },
     {
       "active_consumer_count": 1,
@@ -1260,6 +1290,21 @@
       ],
       "status": "active",
       "title": "Eurostat: industry prices, wages, hours and margins, consumer prices of services and goods, and price levels, EU 1995-2025"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eurostat-unemployment-gross-debt-2026-12-08",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-unemployment-gross-debt-2026-12-08",
+      "replacement_chain": [
+        "eurostat-unemployment-gross-debt-2026-12-08"
+      ],
+      "status": "active",
+      "title": "Eurostat: annual LFS unemployment rate (lfsa_urgan) and general government gross debt (gov_10dd_edpt1), EU-27 1995-2025, retrieved 8 December 2026"
     },
     {
       "active_consumer_count": 1,
@@ -2001,8 +2046,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 73,
-    "active_count": 94,
-    "canonical_dataset_count": 94,
+    "active_count": 97,
+    "canonical_dataset_count": 97,
     "current_consumer_relationship_count": 73,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

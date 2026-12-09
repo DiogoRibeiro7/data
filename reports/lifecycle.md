@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **94**
-- Active: **94**
+- Canonical datasets: **97**
+- Active: **97**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -23,7 +23,9 @@ and the committed consumer catalog. Do not edit it by hand.
 | --- | --- | --- | --- | ---: | ---: |
 | `bls-cpi-rent-us-metros` | active | -- | bls-cpi-rent-us-metros | 1 | 0 |
 | `bnetza-kraftwerksliste-2026-12-08` | active | -- | bnetza-kraftwerksliste-2026-12-08 | 0 | 0 |
+| `bnetza-onshore-wind-tenders-2026-12-06` | active | -- | bnetza-onshore-wind-tenders-2026-12-06 | 0 | 0 |
 | `boem-gulf-of-mexico-lease-sale-bids-2026-12-02` | active | -- | boem-gulf-of-mexico-lease-sale-bids-2026-12-02 | 1 | 0 |
+| `boem-offshore-wind-lease-sales-2026-12-06` | active | -- | boem-offshore-wind-lease-sales-2026-12-06 | 0 | 0 |
 | `census-acs-housing-costs-msa` | active | -- | census-acs-housing-costs-msa | 1 | 0 |
 | `desnz-final-uk-ghg-emissions-1990-2024-by-source` | active | -- | desnz-final-uk-ghg-emissions-1990-2024-by-source | 0 | 0 |
 | `detroit-berlin-techno-heritage-2026-12-02` | active | -- | detroit-berlin-techno-heritage-2026-12-02 | 1 | 0 |
@@ -66,6 +68,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-rrf-government-flows-2026-12-01` | active | -- | eurostat-rrf-government-flows-2026-12-01 | 1 | 0 |
 | `eurostat-services-energy-time` | active | -- | eurostat-services-energy-time | 2 | 0 |
 | `eurostat-services-relative-prices` | active | -- | eurostat-services-relative-prices | 2 | 0 |
+| `eurostat-unemployment-gross-debt-2026-12-08` | active | -- | eurostat-unemployment-gross-debt-2026-12-08 | 0 | 0 |
 | `eurostat-urban-audit-cities-fuas-2026-12-01` | active | -- | eurostat-urban-audit-cities-fuas-2026-12-01 | 1 | 0 |
 | `eurostat-wages-house-prices-2026-12-07` | active | -- | eurostat-wages-house-prices-2026-12-07 | 1 | 0 |
 | `frontier-model-price-anchors-2026-12-08` | active | -- | frontier-model-price-anchors-2026-12-08 | 1 | 0 |

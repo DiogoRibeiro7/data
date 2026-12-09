@@ -46,6 +46,28 @@
       "path": "datasets/bnetza-kraftwerksliste-2026-12-08"
     },
     {
+      "id": "bnetza-onshore-wind-tenders-2026-12-06",
+      "title": "Bundesnetzagentur onshore wind tenders under the EEG: round statistics and results, May 2017 onward (snapshot 2026-12-06)",
+      "description": "Exact upstream files behind the external reference bnetza-onshore-wind-tenders, as downloaded from the live host on 2026-12-06 when the consumer pinned them. They were stored on 2026-12-08 from that verified copy, after the Bundesnetzagentur replaced the workbook under the same URL. Every file matches the size and SHA-256 of the consumer contract. 2 files.",
+      "domain": [
+        "energy",
+        "electricity",
+        "auctions",
+        "germany"
+      ],
+      "snapshot": "2 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/9691e527378f3a84c50d959ec41a027aafbd997a/data_sources/wind-auctions-winners-curse.json",
+      "source": {
+        "publisher": "Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen",
+        "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Wind_Onshore/start.html"
+      },
+      "license": {
+        "name": "Datenlizenz Deutschland – Namensnennung – Version 2.0 for the .xlsx statistics, Creative Commons Namensnennung-Keine Bearbeitung 4.0 (CC BY-ND 4.0) for the results page, both under the legal notice of the Bundesnetzagentur",
+        "url": "https://www.bundesnetzagentur.de/DE/Service/Impressum/start.html",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/bnetza-onshore-wind-tenders-2026-12-06"
+    },
+    {
       "id": "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
       "title": "BOEM Gulf of America (Gulf of Mexico) oil and gas lease sale bids, sales 231 to BBG3 (snapshot 2026-12-01)",
       "description": "Exact upstream files behind the external reference boem-gulf-of-mexico-lease-sale-bids, downloaded on 2026-12-01 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 23 files.",
@@ -65,6 +87,27 @@
         "redistribution": "allowed"
       },
       "path": "datasets/boem-gulf-of-mexico-lease-sale-bids-2026-12-02"
+    },
+    {
+      "id": "boem-offshore-wind-lease-sales-2026-12-06",
+      "title": "BOEM offshore wind competitive lease sales, round-by-round results and lease status (snapshot 2026-12-06)",
+      "description": "Exact upstream files behind the external reference boem-offshore-wind-lease-sales, as downloaded from the live host on 2026-12-06 when the consumer pinned them. They were stored on 2026-12-08 from that verified copy, because BOEM revises the sale table and the lease page in place. Every file matches the size and SHA-256 of the consumer contract. 8 files.",
+      "domain": [
+        "energy",
+        "auctions",
+        "united-states"
+      ],
+      "snapshot": "8 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/9691e527378f3a84c50d959ec41a027aafbd997a/data_sources/wind-auctions-winners-curse.json",
+      "source": {
+        "publisher": "Bureau of Ocean Energy Management (U.S. Department of the Interior)",
+        "url": "https://www.boem.gov/renewable-energy/lease-and-grant-information"
+      },
+      "license": {
+        "name": "U.S. federal government work (generally public domain)",
+        "url": "https://www.boem.gov/copyright",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/boem-offshore-wind-lease-sales-2026-12-06"
     },
     {
       "id": "census-acs-housing-costs-msa",
@@ -996,6 +1039,28 @@
         "redistribution": "allowed"
       },
       "path": "datasets/eurostat-services-relative-prices"
+    },
+    {
+      "id": "eurostat-unemployment-gross-debt-2026-12-08",
+      "title": "Eurostat: annual LFS unemployment rate (lfsa_urgan) and general government gross debt (gov_10dd_edpt1), EU-27 1995-2025, retrieved 8 December 2026",
+      "description": "Two Eurostat API responses kept byte for byte: the annual Labour Force Survey unemployment rate (ages 15 to 74, percent of the labour force) and general government gross debt in percent of GDP, for the 27 member states from 1995. Snapshotted for a study of lagged correlation matrices between fiscal policy and macroeconomic outcomes, because Eurostat's API serves only the current vintage and no registry snapshot holds complete EU-27 series for either variable.\n",
+      "domain": [
+        "economics",
+        "public-finance",
+        "labour-market",
+        "eu"
+      ],
+      "snapshot": "API responses retrieved 2026-12-08 with scripts/acquire_eurostat_unemployment_gross_debt.py; manifest SHA-256 0366c61b9389c291bcc652a8737ab10f70d169bc137307900fe82d429e446641",
+      "source": {
+        "publisher": "Eurostat (European Commission)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-unemployment-gross-debt-2026-12-08"
     },
     {
       "id": "eurostat-urban-audit-cities-fuas-2026-12-01",

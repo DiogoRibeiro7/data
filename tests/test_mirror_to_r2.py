@@ -10,7 +10,7 @@ from unittest.mock import patch
 
 import yaml
 
-from scripts.mirror_to_r2 import inventory, key_for, main, manifest, mirror, publish_manifest
+from scripts.mirror_to_r2 import Budget, bucket_bytes, inventory, key_for, main, manifest, mirror, publish_manifest
 
 
 class Missing(Exception):
@@ -33,6 +33,16 @@ class FakeBucket:
 
     def get_object(self, Bucket: str, Key: str) -> dict:
         return {"Body": io.BytesIO(self.objects[Key])}
+
+    def list_objects_v2(self, Bucket: str, ContinuationToken: str | None = None, **_: object) -> dict:
+        keys = sorted(self.objects)
+        start = int(ContinuationToken or 0)
+        page = keys[start:start + 2]
+        more = start + 2 < len(keys)
+        out = {"Contents": [{"Key": k, "Size": len(self.objects[k])} for k in page], "IsTruncated": more}
+        if more:
+            out["NextContinuationToken"] = str(start + 2)
+        return out
 
 
 def make_registry(root: Path, files: dict[str, dict[str, bytes]]) -> None:
@@ -60,6 +70,26 @@ class TestMirror(unittest.TestCase):
             second = mirror(bucket, "b", items, root=root, verify_all=True)
             self.assertEqual((second["uploaded"], len(second["present"]), second["verified"]), ([], 2, 2))
             self.assertEqual(bucket.puts, 2)
+
+    def test_upload_past_the_storage_cap_is_refused_and_reported(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            make_registry(root, {"a": {"x.csv": b"1,2\n", "y.zip": b"zip-bytes-longer"}})
+            bucket = FakeBucket()
+            bucket.objects["restricted/sha256/other"] = b"0123456789"
+            budget = Budget(bucket_bytes(bucket, "b"), limit=16)
+            result = mirror(bucket, "b", inventory(root), root=root, budget=budget)
+            self.assertEqual(len(result["uploaded"]), 1)
+            self.assertEqual(len(result["over_budget"]), 1)
+            self.assertIn("16", result["over_budget"][0])
+            self.assertLessEqual(budget.used, 16)
+            self.assertEqual(bucket.puts, 1)
+
+    def test_bucket_size_counts_every_page(self) -> None:
+        bucket = FakeBucket()
+        for i in range(5):
+            bucket.objects[f"k{i}"] = b"x" * (i + 1)
+        self.assertEqual(bucket_bytes(bucket, "b"), 15)
 
     def test_wrong_size_in_bucket_is_replaced(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

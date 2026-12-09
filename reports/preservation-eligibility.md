@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **94**
-- Canonical byte-archive eligible: **94**
+- Canonical datasets: **97**
+- Canonical byte-archive eligible: **97**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **158**
 - Legacy packages (metadata-only): **2**
@@ -19,7 +19,9 @@ the recorded upstream licence/terms.
 | --- | --- | --- | --- |
 | `bls-cpi-rent-us-metros` | eligible | allowed | U.S. Government work, public domain (17 U.S.C. 105) |
 | `bnetza-kraftwerksliste-2026-12-08` | eligible | allowed | Datenlizenz Deutschland – Namensnennung – Version 2.0 (the Bundesnetzagentur licenses its .xls, .xlsx and .csv data under it unless otherwise indicated) |
+| `bnetza-onshore-wind-tenders-2026-12-06` | eligible | allowed | Datenlizenz Deutschland – Namensnennung – Version 2.0 for the .xlsx statistics, Creative Commons Namensnennung-Keine Bearbeitung 4.0 (CC BY-ND 4.0) for the results page, both under the legal notice of the Bundesnetzagentur |
 | `boem-gulf-of-mexico-lease-sale-bids-2026-12-02` | eligible | allowed | U.S. federal government work (generally public domain) |
+| `boem-offshore-wind-lease-sales-2026-12-06` | eligible | allowed | U.S. federal government work (generally public domain) |
 | `census-acs-housing-costs-msa` | eligible | allowed | U.S. Government work, public domain (17 U.S.C. 105) |
 | `desnz-final-uk-ghg-emissions-1990-2024-by-source` | eligible | allowed | Open Government Licence v3.0 |
 | `detroit-berlin-techno-heritage-2026-12-02` | eligible | allowed | CC BY 4.0 |
@@ -62,6 +64,7 @@ the recorded upstream licence/terms.
 | `eurostat-rrf-government-flows-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-services-energy-time` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-services-relative-prices` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
+| `eurostat-unemployment-gross-debt-2026-12-08` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-urban-audit-cities-fuas-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-wages-house-prices-2026-12-07` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `frontier-model-price-anchors-2026-12-08` | eligible | allowed | Facts from the cited sources with attribution to each; compilation under CC BY 4.0 |

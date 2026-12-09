@@ -51,12 +51,30 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "bnetza-onshore-wind-tenders-2026-12-06",
+      "license_name": "Datenlizenz Deutschland – Namensnennung – Version 2.0 for the .xlsx statistics, Creative Commons Namensnennung-Keine Bearbeitung 4.0 (CC BY-ND 4.0) for the results page, both under the legal notice of the Bundesnetzagentur",
+      "metadata_path": "datasets/bnetza-onshore-wind-tenders-2026-12-06/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Bundesnetzagentur onshore wind tenders under the EEG: round statistics and results, May 2017 onward (snapshot 2026-12-06)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
       "license_name": "U.S. federal government work (generally public domain)",
       "metadata_path": "datasets/boem-gulf-of-mexico-lease-sale-bids-2026-12-02/metadata.yaml",
       "reason": "canonical metadata explicitly permits redistribution",
       "redistribution": "allowed",
       "title": "BOEM Gulf of America (Gulf of Mexico) oil and gas lease sale bids, sales 231 to BBG3 (snapshot 2026-12-01)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "boem-offshore-wind-lease-sales-2026-12-06",
+      "license_name": "U.S. federal government work (generally public domain)",
+      "metadata_path": "datasets/boem-offshore-wind-lease-sales-2026-12-06/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "BOEM offshore wind competitive lease sales, round-by-round results and lease status (snapshot 2026-12-06)"
     },
     {
       "byte_archive_eligibility": "eligible",
@@ -435,6 +453,15 @@
       "reason": "canonical metadata explicitly permits redistribution",
       "redistribution": "allowed",
       "title": "Eurostat: industry prices, wages, hours and margins, consumer prices of services and goods, and price levels, EU 1995-2025"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "eurostat-unemployment-gross-debt-2026-12-08",
+      "license_name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+      "metadata_path": "datasets/eurostat-unemployment-gross-debt-2026-12-08/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Eurostat: annual LFS unemployment rate (lfsa_urgan) and general government gross debt (gov_10dd_edpt1), EU-27 1995-2025, retrieved 8 December 2026"
     },
     {
       "byte_archive_eligibility": "eligible",
@@ -1851,8 +1878,8 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 94,
-    "canonical_dataset_count": 94,
+    "canonical_byte_archive_eligible_count": 97,
+    "canonical_dataset_count": 97,
     "canonical_metadata_only_count": 0,
     "external_metadata_only_count": 158,
     "external_source_count": 158,

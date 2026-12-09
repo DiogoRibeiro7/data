@@ -9,6 +9,7 @@ from pathlib import Path
 
 import yaml
 
+from scripts.mirror_to_r2 import Budget
 from scripts.backup_restricted_to_r2 import back_up, key_for, load_requests, manifest_key, restore
 
 FILES = {"https://host/a.xlsx": b"xlsx-bytes", "https://host/b.dta": b"dta-bytes"}
@@ -33,6 +34,16 @@ class FakeBucket:
 
     def get_object(self, Bucket: str, Key: str) -> dict:
         return {"Body": io.BytesIO(self.objects[Key])}
+
+    def list_objects_v2(self, Bucket: str, ContinuationToken: str | None = None, **_: object) -> dict:
+        keys = sorted(self.objects)
+        start = int(ContinuationToken or 0)
+        page = keys[start:start + 2]
+        more = start + 2 < len(keys)
+        out = {"Contents": [{"Key": k, "Size": len(self.objects[k])} for k in page], "IsTruncated": more}
+        if more:
+            out["NextContinuationToken"] = str(start + 2)
+        return out
 
 
 def setup(root: Path) -> dict:
@@ -140,6 +151,18 @@ class TestRestrictedBackup(unittest.TestCase):
             result = back_up(bucket, "b", s["request"], root=root, fetch=fetcher(s["contract"], FILES, calls), verify_all=True)
             self.assertEqual((len(result["present"]), result["failed"], calls), (2, [], [CONTRACT_URL]))
             self.assertEqual(len(json.loads(bucket.objects[manifest_key("demo-source")])["files"]), 2)
+
+    def test_file_past_the_storage_cap_is_not_downloaded(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            s = setup(root)
+            bucket = FakeBucket()
+            calls: list = []
+            budget = Budget(used=0, limit=len(b"xlsx-bytes"))
+            result = back_up(bucket, "b", s["request"], root=root, fetch=fetcher(s["contract"], FILES, calls), budget=budget)
+            self.assertEqual(result["stored"], ["raw/a.xlsx"])
+            self.assertEqual(len(result["over_budget"]), 1)
+            self.assertNotIn("https://host/b.dta", calls)
 
     def test_restore_writes_contract_paths_and_checks_hashes(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
