@@ -1,0 +1,36 @@
+name: Capture historical wealth source evidence
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/capture_wealth_dataverse.py'
+      - 'tests/test_capture_wealth_dataverse.py'
+      - '.github/workflows/capture-wealth-dataverse.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Test source evidence capture offline
+        run: python -m unittest discover -s tests -p test_capture_wealth_dataverse.py -v
+      - name: Capture released Dataverse version and file checksums
+        run: python scripts/capture_wealth_dataverse.py --output "$RUNNER_TEMP/wealth-evidence"
+      - name: Retain metadata and review receipt
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: wealth-dataverse-v1-2-evidence
+          path: ${{ runner.temp }}/wealth-evidence/
+          if-no-files-found: warn
+          retention-days: 30
