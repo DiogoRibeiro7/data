@@ -421,12 +421,12 @@
     "uncovered_datasets_without_consumers": []
   },
   "external": {
-    "pinned_immutable_identity_sources": 34,
+    "pinned_immutable_identity_sources": 49,
     "redistribution": {
-      "resolved": 95,
-      "unresolved": 65
+      "resolved": 96,
+      "unresolved": 79
     },
-    "source_count": 160,
+    "source_count": 175,
     "source_usage": {
       "consumer_count": 69,
       "consumer_references": 170,
@@ -513,16 +513,16 @@
   },
   "provenance_debt": {
     "by_blocker_category": {
-      "authoritative-source-identity": 12,
+      "authoritative-source-identity": 16,
       "dataset-vs-repository-licence-scope": 4,
-      "derived-lineage": 3,
-      "exact-snapshot-identity": 4,
+      "derived-lineage": 4,
+      "exact-snapshot-identity": 5,
       "historical-export-route": 1,
-      "redistribution-rights": 47
+      "redistribution-rights": 55
     },
     "external": {
       "actionable": 43,
-      "terminal": 26
+      "terminal": 40
     },
     "legacy": {
       "actionable": 0,
@@ -530,7 +530,7 @@
     },
     "oldest_age_days": 65,
     "oldest_review_date": "2026-10-05",
-    "total_count": 81
+    "total_count": 95
   },
   "schema_version": 1,
   "snapshots": {

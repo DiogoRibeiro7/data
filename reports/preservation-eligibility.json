@@ -1490,6 +1490,96 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-airbnb-data",
+      "metadata_path": "external/nosql-labs-airbnb-data/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-crunchbase",
+      "metadata_path": "external/nosql-labs-crunchbase/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-dbenvyload",
+      "metadata_path": "external/nosql-labs-dbenvyload/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-enron",
+      "metadata_path": "external/nosql-labs-enron/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-food-express",
+      "metadata_path": "external/nosql-labs-food-express/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-foodmart",
+      "metadata_path": "external/nosql-labs-foodmart/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-graphtest",
+      "metadata_path": "external/nosql-labs-graphtest/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-medical-database",
+      "metadata_path": "external/nosql-labs-medical-database/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-mongomart",
+      "metadata_path": "external/nosql-labs-mongomart/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-movies-kaggle",
+      "metadata_path": "external/nosql-labs-movies-kaggle/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-nyse",
+      "metadata_path": "external/nosql-labs-nyse/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-practice-data",
+      "metadata_path": "external/nosql-labs-practice-data/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-sample-databases",
+      "metadata_path": "external/nosql-labs-sample-databases/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-wine-quality",
+      "metadata_path": "external/nosql-labs-wine-quality/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-world-db",
+      "metadata_path": "external/nosql-labs-world-db/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "nyserda-large-scale-renewables",
       "metadata_path": "external/nyserda-large-scale-renewables/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1911,8 +2001,8 @@
     "canonical_byte_archive_eligible_count": 99,
     "canonical_dataset_count": 99,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 160,
-    "external_source_count": 160,
+    "external_metadata_only_count": 175,
+    "external_source_count": 175,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

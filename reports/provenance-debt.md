@@ -3,23 +3,23 @@
 This file is generated deterministically from committed external and legacy metadata.
 Do not edit it by hand.
 
-- Total debt items: **81**
-- External records: **79**
+- Total debt items: **95**
+- External records: **93**
 - Legacy packages: **2**
-- Structured evidence: **71**
+- Structured evidence: **85**
 - Unstructured debt: **10**
 - Actionable: **43**
-- Terminal: **28**
+- Terminal: **42**
 - Age reference date: **2026-12-09**
 
 ## Blocker categories
 
-- `authoritative-source-identity`: **12**
+- `authoritative-source-identity`: **16**
 - `dataset-vs-repository-licence-scope`: **4**
-- `derived-lineage`: **3**
-- `exact-snapshot-identity`: **4**
+- `derived-lineage`: **4**
+- `exact-snapshot-identity`: **5**
 - `historical-export-route`: **1**
-- `redistribution-rights`: **47**
+- `redistribution-rights`: **55**
 - `unstructured`: **10**
 
 ## Queue
@@ -66,6 +66,20 @@ Do not edit it by hand.
 | external | `medium-jansma-historical` | terminal | The pinned research repository documents collection of roughly 1.4 million Medium stories and says the dataset was published for public use on Kaggle, but the actual dataset is off-repository, the GitHub repository has no LICENSE, and no authoritative dataset-specific redistribution licence for the exact Kaggle object was recovered. The record is terminal external-only. | 2026-10-11 | 59 | 4 | unresolved | Reopen only if the exact Kaggle object/version and authoritative dataset-specific redistribution terms are recovered. |
 | external | `miller-2008-suffrage-mortality-finance` | actionable | The author publishes the files openly on his university page for replication, but neither the page nor the online appendix states a licence or redistribution terms. | 2026-11-22 | 17 | 2 | unresolved | Keep the files consumer-downloaded and checksum-verified. Ask the author for terms before any mirror or canonical promotion. |
 | external | `mlmrev-contraception` | actionable | The bytes are a CSV conversion of the mlmRev data object made by Rdatasets, not the data/Contraception.rda file of the mlmRev source package nor the file of the Centre for Multilevel Modelling; neither comparison was made. | 2026-12-05 | 4 | 2 | allowed | Compare the CSV with data(Contraception) from a pinned mlmRev release before any canonical promotion. |
+| external | `nosql-labs-airbnb-data` | terminal | The listings are generated (names such as 'Beautiful Lisbon Flat 1', hosts 'Lisbon_Host_0', evenly spaced coordinates) but the generator, its author and its terms were not recorded. | 2026-12-09 | 0 | 2 | unresolved | Reopen only if the generator is found or a project needs these listings as public bytes. |
+| external | `nosql-labs-crunchbase` | terminal | The course copy recorded neither where it was downloaded nor under which terms, and no redistribution grant for it is known. | 2026-12-09 | 0 | 1 | unresolved | Reopen only if a project needs the records and the copy's origin and terms are established. |
+| external | `nosql-labs-dbenvyload` | terminal | The folder was added to the course repository in December 2025 without any note of where the collections came from, so neither the upstream nor its terms are known. | 2026-12-09 | 0 | 2 | unresolved | Reopen only if the origin is found or a project needs these collections as public bytes. |
+| external | `nosql-labs-enron` | terminal | The course copy recorded neither the source it was downloaded from nor its terms, so which release it is and whether this copy may be republished are unknown. | 2026-12-09 | 0 | 1 | unresolved | Reopen only if a project needs the messages, and then compare them with a documented release of the corpus. |
+| external | `nosql-labs-food-express` | terminal | The course repository never recorded who generated these documents or how. The course data README calls them synthetic, but their author and terms are unknown. | 2026-12-09 | 0 | 3 | unresolved | Reopen only if the author is identified or a project needs these documents as public bytes. |
+| external | `nosql-labs-foodmart` | terminal | The course copy recorded neither which FoodMart distribution it was converted from nor the terms of that distribution. | 2026-12-09 | 0 | 1 | unresolved | Reopen only if a project needs the star schema, and then identify the distribution and its terms. |
+| external | `nosql-labs-graphtest` | terminal | The folder was added to the course repository in December 2025 without any note of where the collection came from, so neither the upstream nor its terms are known. | 2026-12-09 | 0 | 2 | unresolved | Reopen only if the origin is found or a project needs this collection as public bytes. |
+| external | `nosql-labs-mongomart` | terminal | The course copy recorded neither the repository it came from nor its licence. | 2026-12-09 | 0 | 1 | unresolved | Reopen only if a project needs the collections, and then find the published MongoMart sample and its licence. |
+| external | `nosql-labs-movies-kaggle` | terminal | The course copy recorded only 'Kaggle' as its source, and MovieLens-derived ratings carry GroupLens's own terms, which were never checked for this copy. | 2026-12-09 | 0 | 1 | unresolved | Reopen only if a project needs the ratings, and then compare them with the GroupLens release and its terms. |
+| external | `nosql-labs-nyse` | terminal | The course converted the Kaggle files to JSON Lines without recording the Kaggle version or its licence, so the copy cannot be matched to a release or its terms. | 2026-12-09 | 0 | 2 | unresolved | Reopen only if a project needs the prices, and then compare them with the Kaggle release and its licence. |
+| external | `nosql-labs-practice-data` | terminal | The course repository never recorded who generated these documents or how. | 2026-12-09 | 0 | 2 | unresolved | Reopen only if the generator is found or a project needs these documents as public bytes. |
+| external | `nosql-labs-sample-databases` | terminal | The conversions mix four upstream samples whose licences were not recorded. Only the design notes are the course's own work. | 2026-12-09 | 0 | 1 | unresolved | Reopen only if a project needs a conversion. The course's download_sample_databases.py rebuilds them from the public sources. |
+| external | `nosql-labs-wine-quality` | terminal | The copy carries the authors' winequality.names, which asks for a citation, but its bytes were never compared with the files and licence the UCI repository publishes now. | 2026-12-09 | 0 | 2 | unresolved | Reopen only if a project needs the data, and then compare with the UCI files and, if they match and the licence allows, promote a canonical snapshot. |
+| external | `nosql-labs-world-db` | terminal | The course copy of world.sql recorded neither the download nor the terms of Oracle's example databases. | 2026-12-09 | 0 | 1 | unresolved | Reopen only if a project needs the tables, and then check Oracle's terms for the example databases. |
 | external | `nyserda-large-scale-renewables` | — | Structured resolution evidence not yet recorded. | — | — | 0 | unresolved | Backfill structured resolution evidence. |
 | external | `oecd-analytical-house-price-indicators` | actionable | OECD's general terms allow data reuse with attribution unless additional source-specific or third-party restrictions apply. Country-measure source ownership is not verified for this consumer. Its open SDMX measure/unit selector and first-value pivot also need an exact-series, uniqueness and unit check before a response can support empirical results. | 2026-11-09 | 30 | 5 | unresolved | In the consumer, select and validate exact country, annual-frequency, measure, unit and seasonal-adjustment dimensions; reject duplicate observations per country/year/measure. Inspect OECD Data Explorer source metadata for PRT, ESP, FRA, ITA, IRL and NLD and each selected measure; confirm third-party permissions. Pin exact query, dated SDMX response, raw SHA-256 and transformation revision before canonical consideration. |
 | external | `oecd-asset-backed-pensions` | — | Structured resolution evidence not yet recorded. | — | — | 0 | unresolved | Backfill structured resolution evidence. |
