@@ -1,0 +1,15 @@
+{
+  "files": [
+    {
+      "bytes": 470520,
+      "dataset": "SSI",
+      "path": "ssi_concentration.csv",
+      "retrieved_utc": "2026-12-09T14:57:18.204476+00:00",
+      "rows": 1310,
+      "sha256": "5ef075a1af75b222815bdc71dcd51a1d22ebd4edc287887a84f1c739ae43c396",
+      "url": "https://data-api.ecb.europa.eu/service/data/SSI/A.BE+BG+CZ+DK+DE+EE+IE+GR+ES+FR+HR+IT+CY+LV+LT+LU+HU+MT+NL+AT+PL+PT+RO+SI+SK+FI+SE.122C.S10+H10.X.A1+U6.Z0Z.Z?format=csvdata&startPeriod=2008"
+    }
+  ],
+  "reuse_policy": "https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html",
+  "source": "European Central Bank"
+}

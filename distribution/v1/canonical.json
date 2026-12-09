@@ -352,6 +352,28 @@
       "path": "datasets/ec-weekly-oil-bulletin-2026-12-08"
     },
     {
+      "id": "ecb-banking-concentration-2026-12-09",
+      "title": "ECB structural financial indicators: share of the five largest credit institutions in total assets (CR5) and Herfindahl index of total assets, EU-27 2008-2025, retrieved 9 December 2026",
+      "description": "One ECB data portal response kept byte for byte: the annual structural financial indicators that measure banking concentration in each of the 27 member states, the share of the five largest credit institutions in total assets (CR5) and the Herfindahl index of credit institutions' total assets, 2008 onward. Snapshotted for a study of market concentration and the owners of their own work, as the banking case beside the business statistics, because no registry snapshot holds these indicators and the portal serves only the current vintage.\n",
+      "domain": [
+        "economics",
+        "banking",
+        "business-structure",
+        "eu"
+      ],
+      "snapshot": "SSI as served on 2026-12-09, retrieved with scripts/acquire_ecb_banking_concentration.py; manifest SHA-256 0e7d825bfabad85221cee3b3f3fb1dbb8a67bbd3e51ecbddec2a44eb84848f66",
+      "source": {
+        "publisher": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/SSI"
+      },
+      "license": {
+        "name": "ECB statistics reuse policy (attribution required)",
+        "url": "https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/ecb-banking-concentration-2026-12-09"
+    },
+    {
       "id": "ecb-distributional-wealth-accounts-2026-12-01",
       "title": "ECB Distributional Wealth Accounts: household net wealth, assets and liabilities by wealth group, euro area and countries, 2009-Q1 to 2026-Q2",
       "description": "Household net wealth and its components (deposits, debt securities, equity and investment fund shares, pension and life insurance entitlements, housing, business wealth, loans for house purchase, other loans, total assets and liabilities) by wealth group (bottom 50%, deciles 6 to 10), shares of net wealth of the bottom 50%, top 10% and top 5%, and the Gini coefficient, for the euro area at fixed composition (EA20 code I9, EA21 code I10) and 21 reporting countries, quarterly from 2009-Q1. One exact SDMX-CSV response (observations only), 118,920 rows; no transformation.",
@@ -567,6 +589,28 @@
         "redistribution": "allowed"
       },
       "path": "datasets/european-football-club-control-2026-27"
+    },
+    {
+      "id": "eurostat-business-size-self-employment-2026-12-09",
+      "title": "Eurostat: structural business statistics by employment size class (2008-2020 and from 2021), LFS self-employment and employment by NACE section, and population aged 15-64, EU-27, retrieved 9 December 2026",
+      "description": "Eight Eurostat API responses kept byte for byte: the four structural business statistics tables by employment size class for 2008 to 2020 (industry, construction, distributive trades, services), the size-class table compiled from 2021 under the European business statistics regulation, Labour Force Survey self-employment with and without employees and employment by NACE section, and population aged 15 to 64, for the 27 member states. Snapshotted for a study of market concentration and the owners of their own work, because no registry snapshot holds business statistics by size class or self-employment by industry, and the API serves only the current vintage.\n",
+      "domain": [
+        "economics",
+        "business-structure",
+        "labour-market",
+        "eu"
+      ],
+      "snapshot": "API responses retrieved 2026-12-09 with scripts/acquire_eurostat_business_size_self_employment.py; manifest SHA-256 4350e48d912d07a3865f622989b6bef3fc916555a99e8bc76c1d306a42f3dd47",
+      "source": {
+        "publisher": "Eurostat (European Commission)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-business-size-self-employment-2026-12-09"
     },
     {
       "id": "eurostat-debt-adjustment-incidence-2026-12-01",

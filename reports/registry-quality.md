@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **99**
-- Canonical files: **837**
-- Files with verified SHA-256: **837**
-- Canonical datasets with complete licence metadata: **99**
+- Canonical datasets: **101**
+- Canonical files: **848**
+- Files with verified SHA-256: **848**
+- Canonical datasets with complete licence metadata: **101**
 
 ## External sources
 
@@ -99,8 +99,8 @@ External source usage annotations:
 - Pinned contracts: **73 / 73**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **69**
-- Canonical datasets with zero active consumers: **30**
-- Canonical dataset adoption coverage: **70%**
+- Canonical datasets with zero active consumers: **32**
+- Canonical dataset adoption coverage: **68%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -115,10 +115,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **99**
-- Added since baseline: **97**
+- Current canonical datasets: **101**
+- Added since baseline: **99**
 - Added with active consumers: **67**
-- Added with exemptions: **33**
+- Added with exemptions: **35**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -139,6 +139,7 @@ Datasets added since baseline:
 - `ec-ameco-autumn-2026-2026-11-27`
 - `ec-cohesion-absorption-2026-12-01`
 - `ec-weekly-oil-bulletin-2026-12-08`
+- `ecb-banking-concentration-2026-12-09`
 - `ecb-distributional-wealth-accounts-2026-12-01`
 - `eia-860-generators-2025-2026-12-08`
 - `eia-923-generation-2025-2026-12-08`
@@ -149,6 +150,7 @@ Datasets added since baseline:
 - `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07`
 - `ens-stamdataregister-vindkraftanlaeg-2026-12-08`
 - `european-football-club-control-2026-27`
+- `eurostat-business-size-self-employment-2026-12-09`
 - `eurostat-debt-adjustment-incidence-2026-12-01`
 - `eurostat-engel-basic-needs-2026-12-06`
 - `eurostat-eu-convergence-education`
@@ -233,6 +235,7 @@ Adoption exemptions:
 - `dgfip-dmto-rate-table-2025-06-01-archived`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/8ef07dee6a0604b30a59c149c5e6a49eddec20e7/acquisitions/contracts/dgfip-dmto-rate-table-2025-06-01-archived.json. medium-research-lab/eu-tax-incidence switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `dgfip-dmto-rate-tables-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/8ef07dee6a0604b30a59c149c5e6a49eddec20e7/acquisitions/contracts/dgfip-dmto-rate-tables-2026-12-08.json. medium-research-lab/eu-tax-incidence switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `ec-weekly-oil-bulletin-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/65be6e4f17f2115e657802d10e4e06d4c3492324/acquisitions/contracts/ec-weekly-oil-bulletin-2026-12-08.json. medium-research-lab/eu-tax-incidence switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `ecb-banking-concentration-2026-12-09`: Acquired on 2026-12-09 for medium-research-lab study economics/concentration-owner-class, whose research design was recorded before acquisition at https://github.com/DiogoRibeiro7/medium-research-lab/blob/1be497babc2265d966583213207286a07f65524d/studies/economics/concentration-owner-class/README.md. The lab consumes these files through data-platform-lab curation and an article-data contract in a following change. Remove this exemption when consumers/medium-research-lab records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eia-860-generators-2025-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/d170b186c1c83e9c8d1292fa46e5d2c48a7a5c40/data_sources/fossil-plant-closures.json. medium-blog/fossil-plant-closures, medium-blog/wind-farm-ageing switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eia-923-generation-2025-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/12e82b56cc0b195da6d3d5049d02353fb8bf0121/data_sources/wind-farm-ageing.json. medium-blog/wind-farm-ageing switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eia-state-electricity-data-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eia-state-electricity-data-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
@@ -241,6 +244,7 @@ Adoption exemptions:
 - `ember-yearly-electricity-data-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/ember-yearly-electricity-data-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/model-swap-tails, medium-blog/post-cutoff-forecasting, medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `ens-stamdataregister-vindkraftanlaeg-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/12e82b56cc0b195da6d3d5049d02353fb8bf0121/data_sources/wind-farm-ageing.json. medium-blog/wind-farm-ageing switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `eurostat-business-size-self-employment-2026-12-09`: Acquired on 2026-12-09 for medium-research-lab study economics/concentration-owner-class, whose research design was recorded before acquisition at https://github.com/DiogoRibeiro7/medium-research-lab/blob/1be497babc2265d966583213207286a07f65524d/studies/economics/concentration-owner-class/README.md. The lab consumes these files through data-platform-lab curation and an article-data contract in a following change. Remove this exemption when consumers/medium-research-lab records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-hicp-constant-tax-2026-12-08`: Acquired on 2026-12-08 for medium-research-lab study economics/eu-tax-incidence, Part 2, whose research design was recorded before acquisition at https://github.com/DiogoRibeiro7/medium-research-lab/blob/80a6aaaa4aaaa6e33fcd63e7efe11576378fa13a/studies/economics/eu-tax-incidence/README.md. The lab consumes these files through data-platform-lab curation and an article-data contract in a following change. Remove this exemption when consumers/medium-research-lab records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-payroll-contribution-shift-2026-12-08`: Acquired on 2026-12-08 for medium-research-lab study economics/eu-tax-incidence, Part 1, whose research design was recorded before acquisition at https://github.com/DiogoRibeiro7/medium-research-lab/blob/833206ff55f6840c0c1bead8884731b28a926350/studies/economics/eu-tax-incidence/README.md. The lab consumes these files through data-platform-lab curation and an article-data contract in a following change. Remove this exemption when consumers/medium-research-lab records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-power-sector-co2-crf1a1a-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eurostat-power-sector-co2-crf1a1a-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
