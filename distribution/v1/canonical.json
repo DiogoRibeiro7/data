@@ -2159,6 +2159,29 @@
       "path": "datasets/world-bank-wdi-deflators-cpi-productivity-2026-12-07"
     },
     {
+      "id": "world-bank-wdi-european-paradox-2026-12-09",
+      "title": "World Bank WDI: real PPP output and consumption, employment, age composition, inequality and life expectancy, 1995–2025",
+      "description": "32 geographies including the EU aggregate; 5,660 observed of 5,952 requested cells, 292 explicit nulls, no absent keys. GDP, employment and age composition complete; household consumption 984 of 992; Gini 740 of 992, no EU aggregate; life expectancy 960 of 992. Gini income/consumption concepts differ. Original API responses and manifest.",
+      "domain": [
+        "economics",
+        "national-accounts",
+        "economic-growth",
+        "labour",
+        "well-being"
+      ],
+      "snapshot": "WDI source 2; observation lastupdated 2026-11-11; acquisition run 48364098918, artifact 16313722384; API retrieval 2026-12-09T17:38:40.984591+00:00 to 2026-12-09T17:38:44.301061+00:00; manifest SHA-256 4bc99eb7479958c5d8d12f3139dbd3e1cf5e6807fba3b23cc27ecfc17cf479c1",
+      "source": {
+        "publisher": "World Bank (and original providers identified in indicator metadata)",
+        "url": "https://databank.worldbank.org/source/world-development-indicators"
+      },
+      "license": {
+        "name": "CC BY 4.0 (World Bank dataset terms, including attribution and provider exceptions)",
+        "url": "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/world-bank-wdi-european-paradox-2026-12-09"
+    },
+    {
       "id": "world-bank-wdi-gdp-resilience-2026-11-26",
       "title": "World Bank WDI: GDP, population and sectoral value added, 33 countries, 1995–2025",
       "description": "8,116 non-null of 8,184 requested cells; 68 explicit nulls. GDP and population complete. Broad sectors balanced through 2021 (1995–1996 also incomplete); manufacturing missing for Bulgaria. Manufacturing is nested within industry. Original API responses and manifest.",

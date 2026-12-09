@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **101**
-- Canonical files: **848**
-- Files with verified SHA-256: **848**
-- Canonical datasets with complete licence metadata: **101**
+- Canonical datasets: **102**
+- Canonical files: **862**
+- Files with verified SHA-256: **862**
+- Canonical datasets with complete licence metadata: **102**
 
 ## External sources
 
@@ -94,13 +94,13 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **5**
-- Active canonical relationships: **75**
+- Active canonical relationships: **81**
 - Deprecated relationships: **0**
-- Pinned contracts: **75 / 75**
+- Pinned contracts: **81 / 81**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **71**
+- Canonical datasets with >=1 active consumer: **72**
 - Canonical datasets with zero active consumers: **30**
-- Canonical dataset adoption coverage: **70%**
+- Canonical dataset adoption coverage: **71%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -116,9 +116,9 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **101**
-- Added since baseline: **99**
-- Added with active consumers: **69**
+- Current canonical datasets: **102**
+- Added since baseline: **100**
+- Added with active consumers: **70**
 - Added with exemptions: **33**
 - Uncovered canonical datasets: **0**
 
@@ -220,6 +220,7 @@ Datasets added since baseline:
 - `world-bank-cwon-2024-gdp-resilience-2026-11-26`
 - `world-bank-portugal-gdp-history-2026-12-05`
 - `world-bank-wdi-deflators-cpi-productivity-2026-12-07`
+- `world-bank-wdi-european-paradox-2026-12-09`
 - `world-bank-wdi-gdp-resilience-2026-11-26`
 - `world-bank-wdi-innovation-convergence-2026-12-07`
 - `world-bank-wgi-2026-12-01`
@@ -247,7 +248,6 @@ Adoption exemptions:
 - `eurostat-hicp-constant-tax-2026-12-08`: Acquired on 2026-12-08 for medium-research-lab study economics/eu-tax-incidence, Part 2, whose research design was recorded before acquisition at https://github.com/DiogoRibeiro7/medium-research-lab/blob/80a6aaaa4aaaa6e33fcd63e7efe11576378fa13a/studies/economics/eu-tax-incidence/README.md. The lab consumes these files through data-platform-lab curation and an article-data contract in a following change. Remove this exemption when consumers/medium-research-lab records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-payroll-contribution-shift-2026-12-08`: Acquired on 2026-12-08 for medium-research-lab study economics/eu-tax-incidence, Part 1, whose research design was recorded before acquisition at https://github.com/DiogoRibeiro7/medium-research-lab/blob/833206ff55f6840c0c1bead8884731b28a926350/studies/economics/eu-tax-incidence/README.md. The lab consumes these files through data-platform-lab curation and an article-data contract in a following change. Remove this exemption when consumers/medium-research-lab records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-power-sector-co2-crf1a1a-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eurostat-power-sector-co2-crf1a1a-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
-- `eurostat-unemployment-gross-debt-2026-12-08`: Acquired on 2026-12-08 for medium-research-lab study statistics/lagged-policy-correlations, whose research design was recorded before acquisition at https://github.com/DiogoRibeiro7/medium-research-lab/blob/aafa2c2b90a4bf2b77ac25b0b6e799d207326d15/studies/statistics/lagged-policy-correlations/README.md. The lab consumes these files through data-platform-lab curation and an article-data contract in a following change. Remove this exemption when consumers/medium-research-lab records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `geonames-cities15000-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/346d606647741ec3fb46b3c2bd0eb029161a5412/data_sources/geonames-cities15000.json. medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `ine-portugal-new-lease-rents`: Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.
 - `low-carbon-london-dtou-price-schedule-2013-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/ef0cf54706fda0798ba75d3e076b1127156a05dd/data_sources/dynamic-pricing-london.json. medium-blog/dynamic-pricing-london switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
@@ -258,6 +258,7 @@ Adoption exemptions:
 - `oecd-msti-innovation-convergence-2026-12-07`: Verified OECD MSTI innovation snapshot (proposal #366, run 47836558991, artifact 16065863357) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values.
 - `open-meteo-era5-city-cells-2016-2025-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/wind-solar-elcc, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `parlgov-2024-v1`: Reviewed source registration precedes the source-specific Medium-Blog/electoral-fatigue-analysis adapter (merged panel contract PR #856). Remove this exemption when the implemented consumer registers exact canonical paths, SHA-256 values and the merged registry/consumer commits.
+- `world-bank-wdi-european-paradox-2026-12-09`: Reviewed source promotion precedes the European Paradox curated input contract. Remove when the implemented consumer registers pinned source lineage and evidence.
 - `world-bank-wdi-innovation-convergence-2026-12-07`: Verified WDI innovation snapshot (proposal #366, run 47799793355, artifact 16051126469) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values.
 
 ## Legacy quarantine

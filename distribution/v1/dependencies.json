@@ -15,6 +15,20 @@
     "data-platform-lab": {
       "datasets": [
         {
+          "dataset_id": "eurostat-debt-adjustment-incidence-2026-12-01",
+          "path": "datasets/eurostat-debt-adjustment-incidence-2026-12-01/raw/prc_hicp_aind.json",
+          "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
+          "sha256": "bdb9ceab6bff24d7dd4d8095926228d2d1f3d633804497cd6e99a631df3aed98",
+          "status": "active"
+        },
+        {
+          "dataset_id": "eurostat-government-spending-gdp-2026-11-28",
+          "path": "datasets/eurostat-government-spending-gdp-2026-11-28/raw/fiscal.json",
+          "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
+          "sha256": "79b09a14b89cf193b4d228e7d598a81389e041e3f8b3ff85a3efe56e3e16addb",
+          "status": "active"
+        },
+        {
           "dataset_id": "eurostat-services-energy-time",
           "path": "datasets/eurostat-services-energy-time/raw/nama_10_a10.json",
           "registry_commit": "6911646f783bad0475e5942b1e043169e4e5cb02",
@@ -26,6 +40,13 @@
           "path": "datasets/eurostat-services-relative-prices/raw/nama_10_a64.json",
           "registry_commit": "61f630990532bd6bcf6793621d6646d50be23d5c",
           "sha256": "11ee27e6a719fc8a255c7b48ddae42c3301e0632578191e5e7545c0b2602a8c4",
+          "status": "active"
+        },
+        {
+          "dataset_id": "eurostat-unemployment-gross-debt-2026-12-08",
+          "path": "datasets/eurostat-unemployment-gross-debt-2026-12-08/raw/lfsa_urgan.json",
+          "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
+          "sha256": "691b7d5c0482c0e31a90d9a0b0af04d7ccb581067bfe40b623b3f69f5b04b283",
           "status": "active"
         },
         {
@@ -546,6 +567,27 @@
           "registry_commit": "ce3b7ef13c641df0fcdd5c2447df0e64c6801325",
           "sha256": "86a94d3e0a51332079e38b929941e35c9ac888b144290e388040669c5dcb9970",
           "status": "active"
+        },
+        {
+          "dataset_id": "eurostat-debt-adjustment-incidence-2026-12-01",
+          "path": "datasets/eurostat-debt-adjustment-incidence-2026-12-01/raw/prc_hicp_aind.json",
+          "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
+          "sha256": "bdb9ceab6bff24d7dd4d8095926228d2d1f3d633804497cd6e99a631df3aed98",
+          "status": "active"
+        },
+        {
+          "dataset_id": "eurostat-government-spending-gdp-2026-11-28",
+          "path": "datasets/eurostat-government-spending-gdp-2026-11-28/raw/fiscal.json",
+          "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
+          "sha256": "79b09a14b89cf193b4d228e7d598a81389e041e3f8b3ff85a3efe56e3e16addb",
+          "status": "active"
+        },
+        {
+          "dataset_id": "eurostat-unemployment-gross-debt-2026-12-08",
+          "path": "datasets/eurostat-unemployment-gross-debt-2026-12-08/raw/lfsa_urgan.json",
+          "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
+          "sha256": "691b7d5c0482c0e31a90d9a0b0af04d7ccb581067bfe40b623b3f69f5b04b283",
+          "status": "active"
         }
       ],
       "repository": "DiogoRibeiro7/medium-research-lab"
@@ -675,11 +717,27 @@
     "eurostat-debt-adjustment-incidence-2026-12-01": {
       "consumers": [
         {
+          "consumer_id": "data-platform-lab",
+          "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+          "path": "datasets/eurostat-debt-adjustment-incidence-2026-12-01/raw/prc_hicp_aind.json",
+          "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
+          "sha256": "bdb9ceab6bff24d7dd4d8095926228d2d1f3d633804497cd6e99a631df3aed98",
+          "status": "active"
+        },
+        {
           "consumer_id": "medium-blog",
           "consumer_repository": "DiogoRibeiro7/Medium-Blog",
           "path": "datasets/eurostat-debt-adjustment-incidence-2026-12-01/raw/ilc_di01.json",
           "registry_commit": "4a19b859e6626be0557fe7013897c4f983b3a101",
           "sha256": "667734ac7b4484ed8a97b70c2054fa0e7b2c0222a2e2a7abadd403872562c1c1",
+          "status": "active"
+        },
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/eurostat-debt-adjustment-incidence-2026-12-01/raw/prc_hicp_aind.json",
+          "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
+          "sha256": "bdb9ceab6bff24d7dd4d8095926228d2d1f3d633804497cd6e99a631df3aed98",
           "status": "active"
         }
       ]
@@ -759,10 +817,26 @@
     "eurostat-government-spending-gdp-2026-11-28": {
       "consumers": [
         {
+          "consumer_id": "data-platform-lab",
+          "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+          "path": "datasets/eurostat-government-spending-gdp-2026-11-28/raw/fiscal.json",
+          "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
+          "sha256": "79b09a14b89cf193b4d228e7d598a81389e041e3f8b3ff85a3efe56e3e16addb",
+          "status": "active"
+        },
+        {
           "consumer_id": "medium-blog",
           "consumer_repository": "DiogoRibeiro7/Medium-Blog",
           "path": "datasets/eurostat-government-spending-gdp-2026-11-28/raw/fiscal.json",
           "registry_commit": "09351da319637ac0c5dc40793d707919949fbaf7",
+          "sha256": "79b09a14b89cf193b4d228e7d598a81389e041e3f8b3ff85a3efe56e3e16addb",
+          "status": "active"
+        },
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/eurostat-government-spending-gdp-2026-11-28/raw/fiscal.json",
+          "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
           "sha256": "79b09a14b89cf193b4d228e7d598a81389e041e3f8b3ff85a3efe56e3e16addb",
           "status": "active"
         }
@@ -912,6 +986,26 @@
           "path": "datasets/eurostat-services-relative-prices/raw/nama_10_a64.json",
           "registry_commit": "61f630990532bd6bcf6793621d6646d50be23d5c",
           "sha256": "11ee27e6a719fc8a255c7b48ddae42c3301e0632578191e5e7545c0b2602a8c4",
+          "status": "active"
+        }
+      ]
+    },
+    "eurostat-unemployment-gross-debt-2026-12-08": {
+      "consumers": [
+        {
+          "consumer_id": "data-platform-lab",
+          "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+          "path": "datasets/eurostat-unemployment-gross-debt-2026-12-08/raw/lfsa_urgan.json",
+          "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
+          "sha256": "691b7d5c0482c0e31a90d9a0b0af04d7ccb581067bfe40b623b3f69f5b04b283",
+          "status": "active"
+        },
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/eurostat-unemployment-gross-debt-2026-12-08/raw/lfsa_urgan.json",
+          "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
+          "sha256": "691b7d5c0482c0e31a90d9a0b0af04d7ccb581067bfe40b623b3f69f5b04b283",
           "status": "active"
         }
       ]

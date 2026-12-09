@@ -138,3 +138,16 @@ attribution and measurement limitations.
 The earlier paragraphs in this README describe the state before this capture;
 the version-specific primary evidence supersedes their licence and file
 identity uncertainty.
+
+## Source documentation review completed
+
+The merged source snapshot includes the exact `Wealth_Top10_percent_share.doc`.
+Its 18-field Clio Infra metadata form (production date 10 March 2020)
+was inspected. It identifies country-level top-decile wealth percentages
+in 1820–2010 and refers to the OECD chapter for source, methods and
+quality (Table 5.1). No additional reuse condition is stated in this
+document. The earlier pending source-document check is therefore
+complete for deposit storage and normalization. Measurement comparability
+still needs the chapter and the underlying sources during research.
+See the [canonical dataset](../../datasets/alfani-schifano-wealth-top10/README.md) for the normalized
+observations and reproducible transformation.

@@ -1,0 +1,20 @@
+schema_version: 1
+status: active
+consumer_id: data-platform-lab
+consumer_repository: DiogoRibeiro7/data-platform-lab
+dataset_id: eurostat-unemployment-gross-debt-2026-12-08
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 0feb04e816f65dcb19d7b861a451e0d0ef6242a9
+path: datasets/eurostat-unemployment-gross-debt-2026-12-08/raw/lfsa_urgan.json
+sha256: 691b7d5c0482c0e31a90d9a0b0af04d7ccb581067bfe40b623b3f69f5b04b283
+consumer_commit: 2c2858e45c62808c7f95599e41562185b75a0f7f
+evidence_url: https://github.com/DiogoRibeiro7/data-platform-lab/blob/2c2858e45c62808c7f95599e41562185b75a0f7f/configs/research-ingest/eu-fiscal-cycle.recipe.json
+notes: The research-ingest job eu-fiscal-cycle pins this registry commit and curates lfsa_urgan
+  (lfsa_urgan.json) and gov_10dd_edpt1 (gov_10dd_edpt1.json), as published, into the
+  Silver tables eu-fiscal-cycle.lfsa_urgan and eu-fiscal-cycle.gov_10dd_edpt1 with the
+  reviewed jsonstat adapter. The linked recipe holds every source path; the path in this
+  record is representative. Local preview runs of the lab's and the control plane's
+  engines gave the same curation manifest and archive catalogue
+  c6ba6c2c1909290ea1cd6f0413e507ee79932d706ae909bc67d878766e24b6b0. Hosted R2
+  publication is not attested by this record.

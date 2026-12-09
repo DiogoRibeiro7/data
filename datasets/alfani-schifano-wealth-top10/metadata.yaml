@@ -17,6 +17,9 @@ license:
   name: CC0 1.0 (DataverseNL release 1.2)
   url: https://creativecommons.org/publicdomain/zero/1.0/
   redistribution: allowed
+citation:
+  text: "Alfani, G., and Schifano, S. (2021). Wealth inequality in the long run. In How Was Life? Volume II: New Perspectives on Well-being and Global Inequality since 1820, chapter 5. OECD Publishing."
+  url: https://www.oecd.org/en/publications/how-was-life-volume-ii_3d96efc5-en/full-report/component-10.html
 files:
 - path: raw/Wealth_Top10_percent_share.doc
   role: raw
@@ -30,4 +33,24 @@ files:
   compression: null
   sha256: 95d5552aab4e3d3c2c54aa0acff4dd04f5eff23c7d05f1509aab20ed9d2bae8b
   notes: 'Exact upstream file, 60,535 bytes. URL: https://dataverse.nl/api/access/datafile/576121'
-lineage: []
+- path: derived/wealth_top10_observations.csv
+  role: derived
+  format: csv
+  sha256: e9734f9fbf02ab5b6a7985190d15bd7f3f2a16977edd92aed0da62042baeec19
+  row_count: 240
+  column_count: 9
+  encoding: utf-8
+  compression: null
+  notes: "One row per populated estimate, preserving all six source identifiers and map attributes, year, numeric value and original worksheet row."
+lineage:
+- output: derived/wealth_top10_observations.csv
+  inputs:
+  - raw/Wealth_Top10_percent_share.xlsx
+  transformation: >-
+    Unpivot Sheet1, using its exact row-three header and year columns 1500-2050.
+    Keep only populated numeric estimates, preserve original decimal lexemes and
+    Webmapper attributes, retain the original one-based worksheet row, and write
+    UTF-8 CSV with LF line endings in source row and ascending year order.
+    No interpolation, boundary-date filtering, geographic recoding or inferred values.
+  code: scripts/normalize_wealth_top10.py
+  version: "1.0 (2026-12-09)"
