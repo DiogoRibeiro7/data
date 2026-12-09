@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **99**
-- Active: **99**
+- Canonical datasets: **101**
+- Active: **101**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -21,6 +21,7 @@ and the committed consumer catalog. Do not edit it by hand.
 
 | Dataset | Status | Direct replacement | Preferred dataset | Consumers | Migration needed |
 | --- | --- | --- | --- | ---: | ---: |
+| `alfani-schifano-wealth-top10` | active | -- | alfani-schifano-wealth-top10 | 0 | 0 |
 | `bls-cpi-rent-us-metros` | active | -- | bls-cpi-rent-us-metros | 1 | 0 |
 | `bnetza-kraftwerksliste-2026-12-08` | active | -- | bnetza-kraftwerksliste-2026-12-08 | 0 | 0 |
 | `bnetza-onshore-wind-tenders-2026-12-06` | active | -- | bnetza-onshore-wind-tenders-2026-12-06 | 0 | 0 |
@@ -89,6 +90,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `neso-tec-register-2026-12-04` | active | -- | neso-tec-register-2026-12-04 | 0 | 0 |
 | `new-york-dance-clubs-1977-2018-2026-12-03` | active | -- | new-york-dance-clubs-1977-2018-2026-12-03 | 1 | 0 |
 | `nypd-murders-1939-2017-2026-12-03` | active | -- | nypd-murders-1939-2017-2026-12-03 | 1 | 0 |
+| `oecd-corporate-tax-employer-ssc-2026-12-09` | active | -- | oecd-corporate-tax-employer-ssc-2026-12-09 | 0 | 0 |
 | `oecd-household-balance-sheets-usa-deu-2026-12-04` | active | -- | oecd-household-balance-sheets-usa-deu-2026-12-04 | 1 | 0 |
 | `oecd-household-distribution-sector-debt-2026-12-01` | active | -- | oecd-household-distribution-sector-debt-2026-12-01 | 1 | 0 |
 | `oecd-migration-employment-portugal-2026-12-05` | active | -- | oecd-migration-employment-portugal-2026-12-05 | 1 | 0 |

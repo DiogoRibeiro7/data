@@ -1,12 +1,13 @@
 {
   "canonical": {
-    "complete_license_datasets": 99,
-    "dataset_count": 99,
-    "file_count": 844,
-    "verified_checksum_files": 844
+    "complete_license_datasets": 101,
+    "dataset_count": 101,
+    "file_count": 848,
+    "verified_checksum_files": 848
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
+      "alfani-schifano-wealth-top10",
       "bnetza-kraftwerksliste-2026-12-08",
       "bnetza-onshore-wind-tenders-2026-12-06",
       "boem-offshore-wind-lease-sales-2026-12-06",
@@ -36,6 +37,7 @@
       "maddison-project-database-2023",
       "mastr-solar-units-extract-2026-10-01",
       "neso-tec-register-2026-12-04",
+      "oecd-corporate-tax-employer-ssc-2026-12-09",
       "oecd-msti-innovation-convergence-2026-12-07",
       "open-meteo-era5-city-cells-2016-2025-2026-12-07",
       "parlgov-2024-v1",
@@ -112,8 +114,9 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 99,
+    "current_dataset_count": 101,
     "datasets_added_since_baseline": [
+      "alfani-schifano-wealth-top10",
       "bls-cpi-rent-us-metros",
       "bnetza-kraftwerksliste-2026-12-08",
       "bnetza-onshore-wind-tenders-2026-12-06",
@@ -182,6 +185,7 @@
       "neso-tec-register-2026-12-04",
       "new-york-dance-clubs-1977-2018-2026-12-03",
       "nypd-murders-1939-2017-2026-12-03",
+      "oecd-corporate-tax-employer-ssc-2026-12-09",
       "oecd-household-balance-sheets-usa-deu-2026-12-04",
       "oecd-household-distribution-sector-debt-2026-12-01",
       "oecd-migration-employment-portugal-2026-12-05",
@@ -214,6 +218,7 @@
     ],
     "datasets_removed_since_baseline": [],
     "exemptions": {
+      "alfani-schifano-wealth-top10": "Acquired on 2026-12-09 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/4020e92c9193e4aab528b2cb14ffe6c0b865d9c4/acquisitions/contracts/alfani-schifano-wealth-top10.json. its consumer switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "bnetza-kraftwerksliste-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/d170b186c1c83e9c8d1292fa46e5d2c48a7a5c40/data_sources/fossil-plant-closures.json. medium-blog/fossil-plant-closures switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "bnetza-onshore-wind-tenders-2026-12-06": "Stored on 2026-12-08 from the verified copies, downloaded on 2026-12-06, of the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/9691e527378f3a84c50d959ec41a027aafbd997a/data_sources/wind-auctions-winners-curse.json. medium-blog/wind-auctions-winners-curse switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "boem-offshore-wind-lease-sales-2026-12-06": "Stored on 2026-12-08 from the verified copies, downloaded on 2026-12-06, of the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/9691e527378f3a84c50d959ec41a027aafbd997a/data_sources/wind-auctions-winners-curse.json. medium-blog/wind-auctions-winners-curse switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
@@ -243,6 +248,7 @@
       "maddison-project-database-2023": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/28bd6dcb2b9d424b300d9d9520d696aeb683a9fc/acquisitions/contracts/maddison-project-database-2023.json. portugal-living-standards-reassessment, medium-blog/growth-finite-world, medium-blog/estado-novo-legacy switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "mastr-solar-units-extract-2026-10-01": "Extracted on 2026-12-08 from the Marktstammdatenregister export of 1 October 2026 and listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/bb9e82fcf499cf8c1458522fdb5e7f31b28fbe43/data_sources/rooftop-solar-diffusion.json. medium-blog/rooftop-solar-diffusion reads these files. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "neso-tec-register-2026-12-04": "Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/47dbadc0a0c9952d4cf6093b387238ccd2e7c851/data_sources/neso-tec-register.json. medium-blog/queue-competing-risks switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
+      "oecd-corporate-tax-employer-ssc-2026-12-09": "Acquired on 2026-12-09 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/edeef50dc069fd1a9b17454253770cea96559077/acquisitions/contracts/oecd-corporate-tax-employer-ssc-2026-12-09.json. medium-research-lab/eu-tax-incidence switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "oecd-msti-innovation-convergence-2026-12-07": "Verified OECD MSTI innovation snapshot (proposal #366, run 47836558991, artifact 16065863357) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values.",
       "open-meteo-era5-city-cells-2016-2025-2026-12-07": "Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/wind-solar-elcc, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "parlgov-2024-v1": "Reviewed source registration precedes the source-specific Medium-Blog/electoral-fatigue-analysis adapter (merged panel contract PR #856). Remove this exemption when the implemented consumer registers exact canonical paths, SHA-256 values and the merged registry/consumer commits.",
@@ -270,9 +276,9 @@
       "medium-blog"
     ],
     "active_relationship_count": 73,
-    "canonical_dataset_adoption_coverage": 0.696969696969697,
+    "canonical_dataset_adoption_coverage": 0.6831683168316832,
     "canonical_datasets_with_consumers": 69,
-    "canonical_datasets_without_consumers": 30,
+    "canonical_datasets_without_consumers": 32,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -345,6 +351,7 @@
       "world-bank-wgi-2026-12-01"
     ],
     "datasets_without_consumers": [
+      "alfani-schifano-wealth-top10",
       "bnetza-kraftwerksliste-2026-12-08",
       "bnetza-onshore-wind-tenders-2026-12-06",
       "boem-offshore-wind-lease-sales-2026-12-06",
@@ -374,10 +381,12 @@
       "maddison-project-database-2023",
       "mastr-solar-units-extract-2026-10-01",
       "neso-tec-register-2026-12-04",
+      "oecd-corporate-tax-employer-ssc-2026-12-09",
       "open-meteo-era5-city-cells-2016-2025-2026-12-07"
     ],
     "deprecated_relationship_count": 0,
     "exempted_datasets_without_consumers": [
+      "alfani-schifano-wealth-top10",
       "bnetza-kraftwerksliste-2026-12-08",
       "bnetza-onshore-wind-tenders-2026-12-06",
       "boem-offshore-wind-lease-sales-2026-12-06",
@@ -407,6 +416,7 @@
       "maddison-project-database-2023",
       "mastr-solar-units-extract-2026-10-01",
       "neso-tec-register-2026-12-04",
+      "oecd-corporate-tax-employer-ssc-2026-12-09",
       "open-meteo-era5-city-cells-2016-2025-2026-12-07"
     ],
     "migration_applicable_relationship_count": 0,
@@ -421,15 +431,15 @@
     "uncovered_datasets_without_consumers": []
   },
   "external": {
-    "pinned_immutable_identity_sources": 34,
+    "pinned_immutable_identity_sources": 49,
     "redistribution": {
-      "resolved": 93,
-      "unresolved": 65
+      "resolved": 96,
+      "unresolved": 79
     },
-    "source_count": 158,
+    "source_count": 175,
     "source_usage": {
       "consumer_count": 69,
-      "consumer_references": 169,
+      "consumer_references": 170,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -513,24 +523,24 @@
   },
   "provenance_debt": {
     "by_blocker_category": {
-      "authoritative-source-identity": 12,
+      "authoritative-source-identity": 16,
       "dataset-vs-repository-licence-scope": 4,
-      "derived-lineage": 3,
-      "exact-snapshot-identity": 4,
+      "derived-lineage": 4,
+      "exact-snapshot-identity": 5,
       "historical-export-route": 1,
-      "redistribution-rights": 47
+      "redistribution-rights": 55
     },
     "external": {
       "actionable": 43,
-      "terminal": 26
+      "terminal": 40
     },
     "legacy": {
       "actionable": 0,
       "terminal": 2
     },
-    "oldest_age_days": 64,
+    "oldest_age_days": 65,
     "oldest_review_date": "2026-10-05",
-    "total_count": 81
+    "total_count": 95
   },
   "schema_version": 1,
   "snapshots": {

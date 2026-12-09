@@ -24,16 +24,14 @@
       "title": "Alfani and Schifano: historical top 10% wealth shares, 1820-2010",
       "publisher": "Guido Alfani and Sonia Schifano; Clio Infra / DataverseNL",
       "source_url": "https://doi.org/10.34894/AYMP5W",
-      "license": null,
-      "redistribution": "unresolved",
+      "license": {
+        "name": "CC0 1.0 (DataverseNL release 1.2)",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "redistribution": "allowed",
       "storage": "authoritative-upstream",
       "consumers": [],
-      "path": "external/alfani-schifano-wealth-top10",
-      "resolution": {
-        "review_status": "actionable",
-        "terminal": false,
-        "blocker_category": "redistribution-rights"
-      }
+      "path": "external/alfani-schifano-wealth-top10"
     },
     {
       "id": "amt-porto-metro-demand",
@@ -1589,6 +1587,244 @@
       "path": "external/nltk-gutenberg-selections"
     },
     {
+      "id": "nosql-labs-airbnb-data",
+      "title": "Synthetic Lisbon and Porto short-let listings in the Inside Airbnb column layout",
+      "publisher": "Copy kept in DiogoRibeiro7/nosql-databases-labs, upstream: none: the listings are synthetic and only borrow Inside Airbnb's column names",
+      "source_url": "https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/airbnb_data",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream-pinned-snapshot",
+      "consumers": [],
+      "path": "external/nosql-labs-airbnb-data",
+      "resolution": {
+        "review_status": "terminal",
+        "terminal": true,
+        "blocker_category": "derived-lineage"
+      }
+    },
+    {
+      "id": "nosql-labs-crunchbase",
+      "title": "Crunchbase company records as a mongodump (copy formerly in the NoSQL course labs)",
+      "publisher": "Copy kept in DiogoRibeiro7/nosql-databases-labs, upstream: Crunchbase company records, apparently the copy MongoDB courses distribute (not confirmed)",
+      "source_url": "https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/crunchbase",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream-pinned-snapshot",
+      "consumers": [],
+      "path": "external/nosql-labs-crunchbase",
+      "resolution": {
+        "review_status": "terminal",
+        "terminal": true,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
+      "id": "nosql-labs-dbenvyload",
+      "title": "DBEnvyLoad load-testing collections (customers, orders, products) as a mongodump",
+      "publisher": "Copy kept in DiogoRibeiro7/nosql-databases-labs, upstream: not recorded",
+      "source_url": "https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/DBEnvyLoad",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream-pinned-snapshot",
+      "consumers": [],
+      "path": "external/nosql-labs-dbenvyload",
+      "resolution": {
+        "review_status": "terminal",
+        "terminal": true,
+        "blocker_category": "authoritative-source-identity"
+      }
+    },
+    {
+      "id": "nosql-labs-enron",
+      "title": "Enron email messages as a mongodump (copy formerly in the NoSQL course labs)",
+      "publisher": "Copy kept in DiogoRibeiro7/nosql-databases-labs, upstream: the Enron email corpus made public by FERC, apparently in the copy MongoDB courses distribute (not confirmed)",
+      "source_url": "https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/enron",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream-pinned-snapshot",
+      "consumers": [],
+      "path": "external/nosql-labs-enron",
+      "resolution": {
+        "review_status": "terminal",
+        "terminal": true,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
+      "id": "nosql-labs-food-express",
+      "title": "FoodExpress synthetic restaurant and order documents (copy formerly in the NoSQL course labs)",
+      "publisher": "Copy kept in DiogoRibeiro7/nosql-databases-labs, upstream: not recorded (synthetic French restaurants and orders)",
+      "source_url": "https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/food_express",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream-pinned-snapshot",
+      "consumers": [],
+      "path": "external/nosql-labs-food-express",
+      "resolution": {
+        "review_status": "terminal",
+        "terminal": true,
+        "blocker_category": "authoritative-source-identity"
+      }
+    },
+    {
+      "id": "nosql-labs-foodmart",
+      "title": "FoodMart retail sample database as a mongodump (copy formerly in the NoSQL course labs)",
+      "publisher": "Copy kept in DiogoRibeiro7/nosql-databases-labs, upstream: the FoodMart sample database shipped with OLAP tools (Microsoft Analysis Services, Pentaho Mondrian), and the conversion to MongoDB was not recorded",
+      "source_url": "https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/foodmart",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream-pinned-snapshot",
+      "consumers": [],
+      "path": "external/nosql-labs-foodmart",
+      "resolution": {
+        "review_status": "terminal",
+        "terminal": true,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
+      "id": "nosql-labs-graphtest",
+      "title": "GraphTest small graph test collection as a mongodump",
+      "publisher": "Copy kept in DiogoRibeiro7/nosql-databases-labs, upstream: not recorded",
+      "source_url": "https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/GraphTest",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream-pinned-snapshot",
+      "consumers": [],
+      "path": "external/nosql-labs-graphtest",
+      "resolution": {
+        "review_status": "terminal",
+        "terminal": true,
+        "blocker_category": "authoritative-source-identity"
+      }
+    },
+    {
+      "id": "nosql-labs-medical-database",
+      "title": "Synthetic medical records generator and data for the NoSQL course (patients, visits, lab results)",
+      "publisher": "Copy kept in DiogoRibeiro7/nosql-databases-labs, upstream: the course itself (Diogo Ribeiro wrote the generator, and its README states MIT)",
+      "source_url": "https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/medical_database",
+      "license": {
+        "name": "MIT",
+        "url": "https://github.com/DiogoRibeiro7/nosql-databases-labs/blob/406a8b1078c24a5891fb5e6ef8253a2b9f481697/LICENSE"
+      },
+      "redistribution": "allowed-with-attribution",
+      "storage": "authoritative-upstream-pinned-snapshot",
+      "consumers": [],
+      "path": "external/nosql-labs-medical-database"
+    },
+    {
+      "id": "nosql-labs-mongomart",
+      "title": "MongoMart e-commerce sample (cart and item collections) as a mongodump",
+      "publisher": "Copy kept in DiogoRibeiro7/nosql-databases-labs, upstream: the MongoMart sample application of MongoDB University courses (not confirmed)",
+      "source_url": "https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/mongomart",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream-pinned-snapshot",
+      "consumers": [],
+      "path": "external/nosql-labs-mongomart",
+      "resolution": {
+        "review_status": "terminal",
+        "terminal": true,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
+      "id": "nosql-labs-movies-kaggle",
+      "title": "Movie ratings sample (ratings_smalls.json, copy formerly in the NoSQL course labs)",
+      "publisher": "Copy kept in DiogoRibeiro7/nosql-databases-labs, upstream: a Kaggle copy of movie ratings whose fields and first rows look like GroupLens's MovieLens 'small' ratings (not confirmed)",
+      "source_url": "https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/movies_kaggle",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream-pinned-snapshot",
+      "consumers": [],
+      "path": "external/nosql-labs-movies-kaggle",
+      "resolution": {
+        "review_status": "terminal",
+        "terminal": true,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
+      "id": "nosql-labs-nyse",
+      "title": "NYSE daily prices, split-adjusted prices, fundamentals and securities as JSON Lines",
+      "publisher": "Copy kept in DiogoRibeiro7/nosql-databases-labs, upstream: the Kaggle 'New York Stock Exchange' dataset, converted to JSON Lines by the course",
+      "source_url": "https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/nyse",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream-pinned-snapshot",
+      "consumers": [],
+      "path": "external/nosql-labs-nyse",
+      "resolution": {
+        "review_status": "terminal",
+        "terminal": true,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
+      "id": "nosql-labs-practice-data",
+      "title": "Generated practice collections (orders, mixed documents and a large file) from the NoSQL course labs",
+      "publisher": "Copy kept in DiogoRibeiro7/nosql-databases-labs, upstream: not recorded (generated documents such as 'Product 1')",
+      "source_url": "https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/practice_data",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream-pinned-snapshot",
+      "consumers": [],
+      "path": "external/nosql-labs-practice-data",
+      "resolution": {
+        "review_status": "terminal",
+        "terminal": true,
+        "blocker_category": "authoritative-source-identity"
+      }
+    },
+    {
+      "id": "nosql-labs-sample-databases",
+      "title": "Northwind, Chinook, IMDB and Airbnb conversions with the Northwind schema-design notes",
+      "publisher": "Copy kept in DiogoRibeiro7/nosql-databases-labs, upstream: the public Northwind, Chinook, IMDB and Airbnb samples, converted by the course",
+      "source_url": "https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/sample_databases",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream-pinned-snapshot",
+      "consumers": [],
+      "path": "external/nosql-labs-sample-databases",
+      "resolution": {
+        "review_status": "terminal",
+        "terminal": true,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
+      "id": "nosql-labs-wine-quality",
+      "title": "Wine Quality (Cortez et al., 2009): red and white wine physicochemical tests with quality scores",
+      "publisher": "Copy kept in DiogoRibeiro7/nosql-databases-labs, upstream: the UCI Machine Learning Repository's Wine Quality data set (Cortez et al., 2009), per its winequality.names",
+      "source_url": "https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/wine_quality",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream-pinned-snapshot",
+      "consumers": [],
+      "path": "external/nosql-labs-wine-quality",
+      "resolution": {
+        "review_status": "terminal",
+        "terminal": true,
+        "blocker_category": "exact-snapshot-identity"
+      }
+    },
+    {
+      "id": "nosql-labs-world-db",
+      "title": "MySQL World sample database with the course's CSV and JSON conversions",
+      "publisher": "Copy kept in DiogoRibeiro7/nosql-databases-labs, upstream: the MySQL World sample database published by Oracle, with the course's conversion script and outputs",
+      "source_url": "https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/world-db",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream-pinned-snapshot",
+      "consumers": [],
+      "path": "external/nosql-labs-world-db",
+      "resolution": {
+        "review_status": "terminal",
+        "terminal": true,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
       "id": "nyserda-large-scale-renewables",
       "title": "Large-scale Renewable Projects Reported by NYSERDA: Beginning 2004",
       "publisher": "New York State Energy Research and Development Authority (NYSERDA), on data.ny.gov",
@@ -1661,6 +1897,22 @@
         "terminal": false,
         "blocker_category": "redistribution-rights"
       }
+    },
+    {
+      "id": "oecd-ctp-tax-rates",
+      "title": "OECD Centre for Tax Policy and Administration: statutory corporate income tax rates (Corporate Tax Statistics) and employer social security contribution rates (Taxing Wages)",
+      "publisher": "Organisation for Economic Co-operation and Development (OECD), Centre for Tax Policy and Administration",
+      "source_url": "https://data-explorer.oecd.org/",
+      "license": {
+        "name": "OECD terms and conditions (re-use with attribution)",
+        "url": "https://www.oecd.org/en/about/terms-conditions.html"
+      },
+      "redistribution": "allowed-with-attribution",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/eu-tax-incidence"
+      ],
+      "path": "external/oecd-ctp-tax-rates"
     },
     {
       "id": "oecd-government-at-a-glance-satisfaction-2025",
@@ -2381,6 +2633,25 @@
         "medium-blog/agent-equivalence-tests"
       ],
       "path": "external/thirty-agents-stored-results"
+    },
+    {
+      "id": "transfermarkt-games-2026-07-06",
+      "title": "Transfermarkt-derived match-level games, snapshot through 6 July 2026",
+      "publisher": "dcaribou / transfermarkt-datasets (derived from Transfermarkt)",
+      "source_url": "https://github.com/dcaribou/transfermarkt-datasets",
+      "license": {
+        "name": "CC0 1.0 (dataset publisher declaration)",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/transfermarkt-games-2026-07-06",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
     },
     {
       "id": "turing-change-point-dataset",

@@ -81,5 +81,8 @@ datasets/dgfip-dmto-rate-tables-2026-12-08/raw/** -text
 datasets/bnetza-onshore-wind-tenders-2026-12-06/raw/** -text
 datasets/boem-offshore-wind-lease-sales-2026-12-06/raw/** -text
 datasets/eurostat-unemployment-gross-debt-2026-12-08/raw/** -text
+datasets/oecd-corporate-tax-employer-ssc-2026-12-09/raw/** -text
+external/alfani-schifano-wealth-top10/capture-2026-12-09/** -text
+datasets/alfani-schifano-wealth-top10/raw/** -text
 datasets/eurostat-business-size-self-employment-2026-12-09/raw/** -text
 datasets/ecb-banking-concentration-2026-12-09/raw/** -text

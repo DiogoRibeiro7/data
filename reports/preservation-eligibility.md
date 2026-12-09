@@ -7,16 +7,17 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **99**
-- Canonical byte-archive eligible: **99**
+- Canonical datasets: **101**
+- Canonical byte-archive eligible: **101**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **158**
+- External sources (metadata-only): **175**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
 
 | Dataset | Eligibility | Redistribution | Licence |
 | --- | --- | --- | --- |
+| `alfani-schifano-wealth-top10` | eligible | allowed | CC0 1.0 (DataverseNL release 1.2) |
 | `bls-cpi-rent-us-metros` | eligible | allowed | U.S. Government work, public domain (17 U.S.C. 105) |
 | `bnetza-kraftwerksliste-2026-12-08` | eligible | allowed | Datenlizenz Deutschland – Namensnennung – Version 2.0 (the Bundesnetzagentur licenses its .xls, .xlsx and .csv data under it unless otherwise indicated) |
 | `bnetza-onshore-wind-tenders-2026-12-06` | eligible | allowed | Datenlizenz Deutschland – Namensnennung – Version 2.0 for the .xlsx statistics, Creative Commons Namensnennung-Keine Bearbeitung 4.0 (CC BY-ND 4.0) for the results page, both under the legal notice of the Bundesnetzagentur |
@@ -85,6 +86,7 @@ the recorded upstream licence/terms.
 | `neso-tec-register-2026-12-04` | eligible | allowed | NESO Open Data Licence |
 | `new-york-dance-clubs-1977-2018-2026-12-03` | eligible | allowed | CC BY 4.0 |
 | `nypd-murders-1939-2017-2026-12-03` | eligible | allowed | Public record of the City of New York (facts), transcription under CC BY 4.0 |
+| `oecd-corporate-tax-employer-ssc-2026-12-09` | eligible | allowed | OECD terms and conditions (re-use with attribution) |
 | `oecd-household-balance-sheets-usa-deu-2026-12-04` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
 | `oecd-household-distribution-sector-debt-2026-12-01` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
 | `oecd-migration-employment-portugal-2026-12-05` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |

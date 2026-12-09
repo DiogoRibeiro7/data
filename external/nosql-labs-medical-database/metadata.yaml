@@ -1,0 +1,25 @@
+schema_version: 1
+status: external-reference
+id: nosql-labs-medical-database
+title: Synthetic medical records generator and data for the NoSQL course (patients, visits, lab results)
+publisher: 'Copy kept in DiogoRibeiro7/nosql-databases-labs, upstream: the course itself (Diogo Ribeiro
+  wrote the generator, and its README states MIT)'
+source_url: https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/medical_database
+source_commit: 406a8b1078c24a5891fb5e6ef8253a2b9f481697
+source_path: data/medical_database/
+license:
+  name: MIT
+  url: https://github.com/DiogoRibeiro7/nosql-databases-labs/blob/406a8b1078c24a5891fb5e6ef8253a2b9f481697/LICENSE
+redistribution: allowed-with-attribution
+storage: authoritative-upstream-pinned-snapshot
+usage:
+  storage: pinned-git-history-and-private-r2-copy
+  redistribution: allowed-with-attribution
+  attribution_required: true
+  note: >-
+    12 files, 8.2 MB, pinned at commit 406a8b1078c24a5891fb5e6ef8253a2b9f481697 of DiogoRibeiro7/nosql-databases-labs
+    (folder data/medical_database/), which dropped the folder from develop in December 2026 because no
+    lab used it. Since 2026-12-09 a private copy of every file is kept in the registry's R2 bucket only
+    (restricted/, requested in private-backups/nosql-labs-medical-database.json), and it is not redistributed.
+    The data-platform-lab inventory configs/nosql-teaching-datasets-sources.json lists each file's URL,
+    size and SHA-256.

@@ -1,0 +1,35 @@
+schema_version: 1
+status: external-reference
+id: nosql-labs-practice-data
+title: Generated practice collections (orders, mixed documents and a large file) from the NoSQL course
+  labs
+publisher: 'Copy kept in DiogoRibeiro7/nosql-databases-labs, upstream: not recorded (generated documents
+  such as ''Product 1'')'
+source_url: https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/practice_data
+source_commit: 406a8b1078c24a5891fb5e6ef8253a2b9f481697
+source_path: data/practice_data/
+redistribution: unresolved
+storage: authoritative-upstream-pinned-snapshot
+usage:
+  storage: pinned-git-history-and-private-r2-copy
+  redistribution: unresolved
+  note: >-
+    3 files, 16.8 MB, pinned at commit 406a8b1078c24a5891fb5e6ef8253a2b9f481697 of DiogoRibeiro7/nosql-databases-labs
+    (folder data/practice_data/), which dropped the folder from develop in December 2026 because no lab
+    used it. Since 2026-12-09 a private copy of every file is kept in the registry's R2 bucket only (restricted/,
+    requested in private-backups/nosql-labs-practice-data.json), and it is not redistributed. The data-platform-lab
+    inventory configs/nosql-teaching-datasets-sources.json lists each file's URL, size and SHA-256.
+resolution:
+  review_status: terminal
+  last_reviewed: 2026-12-09
+  blocker_category: authoritative-source-identity
+  blocker_summary: >-
+    The course repository never recorded who generated these documents or how.
+  evidence:
+  - https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/practice_data
+  - https://github.com/DiogoRibeiro7/nosql-databases-labs/commit/9c2f37405a70434b148b20f82159c840b77a6acd
+  reviewer_note: >-
+    No project reads these files, so the copy stays private instead of being researched now.
+  next_action: >-
+    Reopen only if the generator is found or a project needs these documents as public bytes.
+  terminal: true

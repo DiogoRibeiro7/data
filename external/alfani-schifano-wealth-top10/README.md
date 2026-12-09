@@ -1,6 +1,6 @@
 # Historical top 10% wealth shares, 1820–2010
 
-External source reference only; no dataset bytes are stored in this registry.
+External source record and review history. See the latest review and acquisition decision below for the current state.
 
 ## Source and version
 
@@ -104,3 +104,37 @@ with the owner-supplied snapshot. Only the public metadata and checksum
 receipt are retained as workflow artifacts, not either source file.
 Inspect the receipt and source documentation before approving canonical
 redistribution or commercial reuse. A completed capture is not approval.
+
+## Primary-source verification, 9 December 2026
+
+[Capture run 48285871288](https://github.com/DiogoRibeiro7/data/actions/runs/48285871288)
+succeeded. The [exact released version](capture-2026-12-09/version.json)
+and [checksum receipt](capture-2026-12-09/receipt.json) are preserved from
+the workflow artifact, with no modification.
+
+The earlier blocker concerning the primary deposit is resolved:
+DataverseNL DOI 10.34894/AYMP5W, version 1.2 (released 8 January 2026),
+explicitly declares CC0 1.0. Both files are unrestricted; the API
+contains no custom terms of use or access. The file inventory matches
+the harvested record.
+
+| File ID | Name | Bytes | Publisher SHA-1 | Verified SHA-256 |
+| --- | --- | ---: | --- | --- |
+| 576120 | Wealth_Top10_percent_share.doc | 32,768 | `8b437b330f92e0b79ba315d3245ae126711af4c0` | `cebde2c5b2e802d7ae973bb2a25f3b45eb5c512a5e30636e8f84af2b6a96d405` |
+| 576121 | Wealth_Top10_percent_share.xlsx | 60,535 | `d23314afc26860af2125aba08dc991653b8aea1b` | `95d5552aab4e3d3c2c54aa0acff4dd04f5eff23c7d05f1509aab20ed9d2bae8b` |
+
+The downloaded workbook exactly matches the owner's previously inspected
+workbook. No change of vintage or substitution is allowed.
+
+**Deposit-level rights decision:** the explicit dataset-specific grant
+permits storing the two unchanged deposit files. Prepare the acquisition
+on a review branch, using the [pinned file contract](../../acquisitions/contracts/alfani-schifano-wealth-top10.json).
+The original source notes in the Word file have not yet been inspected;
+review them before merging the candidate and before analytical curation
+or publication. This decision does not extend to independently sourced
+third-party data or the OECD chapter's copyright material. Preserve
+attribution and measurement limitations.
+
+The earlier paragraphs in this README describe the state before this capture;
+the version-specific primary evidence supersedes their licence and file
+identity uncertainty.

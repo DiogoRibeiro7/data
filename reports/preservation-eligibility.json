@@ -33,6 +33,15 @@
   "canonical": [
     {
       "byte_archive_eligibility": "eligible",
+      "id": "alfani-schifano-wealth-top10",
+      "license_name": "CC0 1.0 (DataverseNL release 1.2)",
+      "metadata_path": "datasets/alfani-schifano-wealth-top10/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Alfani and Schifano: historical top 10% wealth shares, 1820-2010 (snapshot 2026-12-09)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "bls-cpi-rent-us-metros",
       "license_name": "U.S. Government work, public domain (17 U.S.C. 105)",
       "metadata_path": "datasets/bls-cpi-rent-us-metros/metadata.yaml",
@@ -642,6 +651,15 @@
       "reason": "canonical metadata explicitly permits redistribution",
       "redistribution": "allowed",
       "title": "New York City murders, 1939-2017: the NYPD historical murder count table"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "oecd-corporate-tax-employer-ssc-2026-12-09",
+      "license_name": "OECD terms and conditions (re-use with attribution)",
+      "metadata_path": "datasets/oecd-corporate-tax-employer-ssc-2026-12-09/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "OECD Centre for Tax Policy and Administration: statutory corporate income tax rates (Corporate Tax Statistics) and employer social security contribution rates (Taxing Wages) (snapshot 2026-12-09)"
     },
     {
       "byte_archive_eligibility": "eligible",
@@ -1490,6 +1508,96 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-airbnb-data",
+      "metadata_path": "external/nosql-labs-airbnb-data/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-crunchbase",
+      "metadata_path": "external/nosql-labs-crunchbase/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-dbenvyload",
+      "metadata_path": "external/nosql-labs-dbenvyload/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-enron",
+      "metadata_path": "external/nosql-labs-enron/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-food-express",
+      "metadata_path": "external/nosql-labs-food-express/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-foodmart",
+      "metadata_path": "external/nosql-labs-foodmart/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-graphtest",
+      "metadata_path": "external/nosql-labs-graphtest/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-medical-database",
+      "metadata_path": "external/nosql-labs-medical-database/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-mongomart",
+      "metadata_path": "external/nosql-labs-mongomart/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-movies-kaggle",
+      "metadata_path": "external/nosql-labs-movies-kaggle/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-nyse",
+      "metadata_path": "external/nosql-labs-nyse/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-practice-data",
+      "metadata_path": "external/nosql-labs-practice-data/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-sample-databases",
+      "metadata_path": "external/nosql-labs-sample-databases/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-wine-quality",
+      "metadata_path": "external/nosql-labs-wine-quality/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "nosql-labs-world-db",
+      "metadata_path": "external/nosql-labs-world-db/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "nyserda-large-scale-renewables",
       "metadata_path": "external/nyserda-large-scale-renewables/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1510,6 +1618,12 @@
       "byte_archive_eligibility": "metadata-only",
       "id": "oecd-average-annual-wages",
       "metadata_path": "external/oecd-average-annual-wages/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "oecd-ctp-tax-rates",
+      "metadata_path": "external/oecd-ctp-tax-rates/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -1760,6 +1874,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "transfermarkt-games-2026-07-06",
+      "metadata_path": "external/transfermarkt-games-2026-07-06/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "turing-change-point-dataset",
       "metadata_path": "external/turing-change-point-dataset/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1896,11 +2016,11 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 99,
-    "canonical_dataset_count": 99,
+    "canonical_byte_archive_eligible_count": 101,
+    "canonical_dataset_count": 101,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 158,
-    "external_source_count": 158,
+    "external_metadata_only_count": 175,
+    "external_source_count": 175,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

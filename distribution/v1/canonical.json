@@ -2,6 +2,27 @@
   "schema_version": 1,
   "datasets": [
     {
+      "id": "alfani-schifano-wealth-top10",
+      "title": "Alfani and Schifano: historical top 10% wealth shares, 1820-2010 (snapshot 2026-12-09)",
+      "description": "Exact upstream files behind the external reference alfani-schifano-wealth-top10, downloaded on 2026-12-09 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 2 files.",
+      "domain": [
+        "economics",
+        "economic-history",
+        "wealth-inequality"
+      ],
+      "snapshot": "2 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/4020e92c9193e4aab528b2cb14ffe6c0b865d9c4/acquisitions/contracts/alfani-schifano-wealth-top10.json",
+      "source": {
+        "publisher": "Guido Alfani and Sonia Schifano; Clio Infra / DataverseNL",
+        "url": "https://doi.org/10.34894/AYMP5W"
+      },
+      "license": {
+        "name": "CC0 1.0 (DataverseNL release 1.2)",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/alfani-schifano-wealth-top10"
+    },
+    {
       "id": "bls-cpi-rent-us-metros",
       "title": "BLS consumer price index: rent of primary residence for the U.S. and 16 metropolitan areas, and all-items CPI-U",
       "description": "Eighteen responses kept byte for byte: the CPI-U index of rent of primary residence (not seasonally adjusted) for the U.S. city average and for sixteen metropolitan areas that also have an S&P CoreLogic Case-Shiller home price index, plus the all-items CPI-U. Retrieved from FRED's graph CSV endpoint, and from DBnomics for the two areas whose current BLS series FRED does not carry (Washington, and Los Angeles after 2017). Snapshotted because both services serve only the latest vintage. Metropolitan rent indices are published monthly, bimonthly, semiannually or annually depending on the area and period; each file keeps the frequency it was served in.",
@@ -1494,6 +1515,28 @@
         "redistribution": "allowed"
       },
       "path": "datasets/nypd-murders-1939-2017-2026-12-03"
+    },
+    {
+      "id": "oecd-corporate-tax-employer-ssc-2026-12-09",
+      "title": "OECD Centre for Tax Policy and Administration: statutory corporate income tax rates (Corporate Tax Statistics) and employer social security contribution rates (Taxing Wages) (snapshot 2026-12-09)",
+      "description": "Exact upstream files behind the external reference oecd-ctp-tax-rates, downloaded on 2026-12-09 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 2 files.",
+      "domain": [
+        "taxation",
+        "corporate-tax",
+        "labour",
+        "public-finance"
+      ],
+      "snapshot": "2 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/edeef50dc069fd1a9b17454253770cea96559077/acquisitions/contracts/oecd-corporate-tax-employer-ssc-2026-12-09.json",
+      "source": {
+        "publisher": "Organisation for Economic Co-operation and Development (OECD), Centre for Tax Policy and Administration",
+        "url": "https://data-explorer.oecd.org/"
+      },
+      "license": {
+        "name": "OECD terms and conditions (re-use with attribution)",
+        "url": "https://www.oecd.org/en/about/terms-conditions.html",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/oecd-corporate-tax-employer-ssc-2026-12-09"
     },
     {
       "id": "oecd-household-balance-sheets-usa-deu-2026-12-04",

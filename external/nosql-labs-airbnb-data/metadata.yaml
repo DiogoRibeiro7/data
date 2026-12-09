@@ -1,0 +1,35 @@
+schema_version: 1
+status: external-reference
+id: nosql-labs-airbnb-data
+title: Synthetic Lisbon and Porto short-let listings in the Inside Airbnb column layout
+publisher: 'Copy kept in DiogoRibeiro7/nosql-databases-labs, upstream: none: the listings are synthetic
+  and only borrow Inside Airbnb''s column names'
+source_url: https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/airbnb_data
+source_commit: 406a8b1078c24a5891fb5e6ef8253a2b9f481697
+source_path: data/airbnb_data/
+redistribution: unresolved
+storage: authoritative-upstream-pinned-snapshot
+usage:
+  storage: pinned-git-history-and-private-r2-copy
+  redistribution: unresolved
+  note: >-
+    2 files, 89 kB, pinned at commit 406a8b1078c24a5891fb5e6ef8253a2b9f481697 of DiogoRibeiro7/nosql-databases-labs
+    (folder data/airbnb_data/), which dropped the folder from develop in December 2026 because no lab
+    used it. Since 2026-12-09 a private copy of every file is kept in the registry's R2 bucket only (restricted/,
+    requested in private-backups/nosql-labs-airbnb-data.json), and it is not redistributed. The data-platform-lab
+    inventory configs/nosql-teaching-datasets-sources.json lists each file's URL, size and SHA-256.
+resolution:
+  review_status: terminal
+  last_reviewed: 2026-12-09
+  blocker_category: derived-lineage
+  blocker_summary: >-
+    The listings are generated (names such as 'Beautiful Lisbon Flat 1', hosts 'Lisbon_Host_0', evenly
+    spaced coordinates) but the generator, its author and its terms were not recorded.
+  evidence:
+  - https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/airbnb_data
+  - https://github.com/DiogoRibeiro7/nosql-databases-labs/blob/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/airbnb_data/sample_lisbon_listings.json
+  reviewer_note: >-
+    No project reads these files, so the copy stays private instead of being researched now.
+  next_action: >-
+    Reopen only if the generator is found or a project needs these listings as public bytes.
+  terminal: true

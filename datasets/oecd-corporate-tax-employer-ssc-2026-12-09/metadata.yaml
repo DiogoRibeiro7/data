@@ -1,0 +1,38 @@
+schema_version: 1
+id: oecd-corporate-tax-employer-ssc-2026-12-09
+title: 'OECD Centre for Tax Policy and Administration: statutory corporate income tax rates (Corporate
+  Tax Statistics) and employer social security contribution rates (Taxing Wages) (snapshot 2026-12-09)'
+description: Exact upstream files behind the external reference oecd-ctp-tax-rates, downloaded on 2026-12-09
+  in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead
+  of the live host. 2 files.
+domain:
+- taxation
+- corporate-tax
+- labour
+- public-finance
+source:
+  publisher: Organisation for Economic Co-operation and Development (OECD), Centre for Tax Policy and
+    Administration
+  url: https://data-explorer.oecd.org/
+  retrieved_at: '2026-12-09'
+  snapshot: 2 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/edeef50dc069fd1a9b17454253770cea96559077/acquisitions/contracts/oecd-corporate-tax-employer-ssc-2026-12-09.json
+license:
+  name: OECD terms and conditions (re-use with attribution)
+  url: https://www.oecd.org/en/about/terms-conditions.html
+  redistribution: allowed
+files:
+- path: raw/cit_combined_statutory_eu27.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: cdd1240dfe3142a3e0e5c5502f18dd8f8212338a6f7179e3d3b002e2d61605f0
+  notes: 'Exact upstream file, 249,161 bytes. URL: https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_TAX_CIT@DF_CIT,2.0/AUT+BEL+BGR+HRV+CYP+CZE+DNK+EST+FIN+FRA+DEU+GRC+HUN+IRL+ITA+LVA+LTU+LUX+MLT+NLD+POL+PRT+ROU+SVK+SVN+ESP+SWE.A.CIT_C.ST.PT_INC_TAX.S13._Z._Z._Z?format=csvfilewithlabels
+    Differs from the consumer''s earlier pin None.'
+- path: raw/employer_ssc_rate_aw100_single_eu.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 5e97b96312c5fcc15ecabcfffd55ffd420044633c1c73d7d402a6fabbb40ac12
+  notes: 'Exact upstream file, 227,109 bytes. URL: https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_TAX_WAGES_COMP@DF_TW_COMP,2.1/AUT+BEL+BGR+HRV+CYP+CZE+DNK+EST+FIN+FRA+DEU+GRC+HUN+IRL+ITA+LVA+LTU+LUX+MLT+NLD+POL+PRT+ROU+SVK+SVN+ESP+SWE.AV_R_EMPER_SSC.PT_WG_EARN_G.S_C0.AW100._Z.A?format=csvfilewithlabels
+    Differs from the consumer''s earlier pin None.'
+lineage: []

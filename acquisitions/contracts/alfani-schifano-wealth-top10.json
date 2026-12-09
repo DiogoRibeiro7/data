@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "dataset": "alfani-schifano-wealth-top10",
+  "layer": "external",
+  "source_release": "Alfani and Schifano, Wealth Top10 percent share; DataverseNL DOI 10.34894/AYMP5W, released version 1.2 (2026-01-08)",
+  "source_url": "https://doi.org/10.34894/AYMP5W",
+  "files": [
+    {
+      "path": "raw/Wealth_Top10_percent_share.doc",
+      "url": "https://dataverse.nl/api/access/datafile/576120",
+      "bytes": 32768,
+      "sha256": "cebde2c5b2e802d7ae973bb2a25f3b45eb5c512a5e30636e8f84af2b6a96d405"
+    },
+    {
+      "path": "raw/Wealth_Top10_percent_share.xlsx",
+      "url": "https://dataverse.nl/api/access/datafile/576121",
+      "bytes": 60535,
+      "sha256": "95d5552aab4e3d3c2c54aa0acff4dd04f5eff23c7d05f1509aab20ed9d2bae8b"
+    }
+  ]
+}

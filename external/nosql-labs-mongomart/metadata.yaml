@@ -1,0 +1,34 @@
+schema_version: 1
+status: external-reference
+id: nosql-labs-mongomart
+title: MongoMart e-commerce sample (cart and item collections) as a mongodump
+publisher: 'Copy kept in DiogoRibeiro7/nosql-databases-labs, upstream: the MongoMart sample application
+  of MongoDB University courses (not confirmed)'
+source_url: https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/mongomart
+source_commit: 406a8b1078c24a5891fb5e6ef8253a2b9f481697
+source_path: data/mongomart/
+redistribution: unresolved
+storage: authoritative-upstream-pinned-snapshot
+usage:
+  storage: pinned-git-history-and-private-r2-copy
+  redistribution: unresolved
+  note: >-
+    4 files, 14 kB, pinned at commit 406a8b1078c24a5891fb5e6ef8253a2b9f481697 of DiogoRibeiro7/nosql-databases-labs
+    (folder data/mongomart/), which dropped the folder from develop in December 2026 because no lab used
+    it. Since 2026-12-09 a private copy of every file is kept in the registry's R2 bucket only (restricted/,
+    requested in private-backups/nosql-labs-mongomart.json), and it is not redistributed. The data-platform-lab
+    inventory configs/nosql-teaching-datasets-sources.json lists each file's URL, size and SHA-256.
+resolution:
+  review_status: terminal
+  last_reviewed: 2026-12-09
+  blocker_category: redistribution-rights
+  blocker_summary: >-
+    The course copy recorded neither the repository it came from nor its licence.
+  evidence:
+  - https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/mongomart
+  reviewer_note: >-
+    No project reads these files, so the copy stays private instead of being researched now.
+  next_action: >-
+    Reopen only if a project needs the collections, and then find the published MongoMart sample and its
+    licence.
+  terminal: true

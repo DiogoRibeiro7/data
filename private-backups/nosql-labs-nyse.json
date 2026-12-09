@@ -1,0 +1,8 @@
+{
+  "external_record": "nosql-labs-nyse",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/data-platform-lab/71f3cf383430aa94824d47f5f22af95015485861/configs/nosql-teaching-datasets-sources.json",
+  "reason": "The course repository never recorded a licence for this copy, so its bytes cannot be stored in the public registry.",
+  "paths": [
+    "data/nyse/"
+  ]
+}
