@@ -2,6 +2,15 @@ name: Register reviewed GDP resilience snapshots
 
 on:
   workflow_dispatch:
+    inputs:
+      profile:
+        description: Reviewed snapshot profile
+        type: choice
+        required: true
+        default: gdp-resilience
+        options:
+          - gdp-resilience
+          - european-paradox
 
 permissions:
   contents: write
@@ -17,7 +26,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
-      TARGET_BRANCH: register/reviewed-gdp-resilience-snapshots
+      TARGET_BRANCH: ${{ inputs.profile == 'european-paradox' && 'register/european-paradox-wdi' || 'register/reviewed-gdp-resilience-snapshots' }}
+      PROFILE: ${{ inputs.profile }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -52,11 +62,23 @@ jobs:
             echo "::error::Exact reviewed $label artifact not found; refusing to use a fresh vintage."
             return 1
           }
-          locate acquire-wdi-gdp-resilience.yml wdi-gdp-resilience-candidate 45807a39fe812ba771fb88812509cdd55c23b2f0cc020de799bde86cb2e1838f WDI
+          if [ "$PROFILE" = european-paradox ]; then
+            directory="$RUNNER_TEMP/european-paradox"
+            mkdir -p "$directory"
+            gh run download 48364098918 --name wdi-european-paradox-candidate --dir "$directory"
+            printf '%s  %s\n' 4bc99eb7479958c5d8d12f3139dbd3e1cf5e6807fba3b23cc27ecfc17cf479c1 "$directory/manifest.json" | sha256sum -c -
+            echo "PARADOX_CANDIDATE=$directory" >> "$GITHUB_ENV"
+          else
+            locate acquire-wdi-gdp-resilience.yml wdi-gdp-resilience-candidate 45807a39fe812ba771fb88812509cdd55c23b2f0cc020de799bde86cb2e1838f WDI
           locate acquire-cwon-gdp-resilience.yml cwon-2024-gdp-resilience-candidate 9c64681577f4f4bf89f4e135ec05772bfb2712e8fcde52beaa8050be7145f6be CWON
-      - name: Stage both immutable snapshots
+          fi
+      - name: Stage reviewed immutable snapshots
         run: |
-          python scripts/promote_reviewed_gdp_snapshots.py --wdi "$WDI_CANDIDATE" --cwon "$CWON_CANDIDATE"
+          if [ "$PROFILE" = european-paradox ]; then
+            python scripts/promote_reviewed_gdp_snapshots.py --european-paradox "$PARADOX_CANDIDATE"
+          else
+            python scripts/promote_reviewed_gdp_snapshots.py --wdi "$WDI_CANDIDATE" --cwon "$CWON_CANDIDATE"
+          fi
           git add datasets reports
       - name: Regenerate registry outputs
         run: |
@@ -96,6 +118,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git diff --cached --stat
-          git commit -m "Register exact reviewed WDI and CWON snapshots"
+          git commit -m "Register exact reviewed $PROFILE snapshots"
           git push origin "HEAD:refs/heads/$TARGET_BRANCH"
           echo "Registration branch: $TARGET_BRANCH" >> "$GITHUB_STEP_SUMMARY"
