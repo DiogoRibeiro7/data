@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **101**
-- Active: **101**
+- Canonical datasets: **102**
+- Active: **102**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -119,6 +119,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | active | -- | world-bank-cwon-2024-gdp-resilience-2026-11-26 | 2 | 0 |
 | `world-bank-portugal-gdp-history-2026-12-05` | active | -- | world-bank-portugal-gdp-history-2026-12-05 | 1 | 0 |
 | `world-bank-wdi-deflators-cpi-productivity-2026-12-07` | active | -- | world-bank-wdi-deflators-cpi-productivity-2026-12-07 | 1 | 0 |
+| `world-bank-wdi-european-paradox-2026-12-09` | active | -- | world-bank-wdi-european-paradox-2026-12-09 | 0 | 0 |
 | `world-bank-wdi-gdp-resilience-2026-11-26` | active | -- | world-bank-wdi-gdp-resilience-2026-11-26 | 2 | 0 |
 | `world-bank-wdi-innovation-convergence-2026-12-07` | active | -- | world-bank-wdi-innovation-convergence-2026-12-07 | 1 | 0 |
 | `world-bank-wgi-2026-12-01` | active | -- | world-bank-wgi-2026-12-01 | 1 | 0 |
