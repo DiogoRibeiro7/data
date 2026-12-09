@@ -414,9 +414,9 @@
     "pinned_immutable_identity_sources": 34,
     "redistribution": {
       "resolved": 93,
-      "unresolved": 65
+      "unresolved": 66
     },
-    "source_count": 158,
+    "source_count": 159,
     "source_usage": {
       "consumer_count": 69,
       "consumer_references": 169,
@@ -508,19 +508,19 @@
       "derived-lineage": 3,
       "exact-snapshot-identity": 4,
       "historical-export-route": 1,
-      "redistribution-rights": 47
+      "redistribution-rights": 48
     },
     "external": {
-      "actionable": 43,
+      "actionable": 44,
       "terminal": 26
     },
     "legacy": {
       "actionable": 0,
       "terminal": 2
     },
-    "oldest_age_days": 64,
+    "oldest_age_days": 65,
     "oldest_review_date": "2026-10-05",
-    "total_count": 81
+    "total_count": 82
   },
   "schema_version": 1,
   "snapshots": {
