@@ -1,0 +1,35 @@
+schema_version: 1
+status: external-reference
+id: nosql-labs-foodmart
+title: FoodMart retail sample database as a mongodump (copy formerly in the NoSQL course labs)
+publisher: 'Copy kept in DiogoRibeiro7/nosql-databases-labs, upstream: the FoodMart sample database shipped
+  with OLAP tools (Microsoft Analysis Services, Pentaho Mondrian), and the conversion to MongoDB was not
+  recorded'
+source_url: https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/foodmart
+source_commit: 406a8b1078c24a5891fb5e6ef8253a2b9f481697
+source_path: data/foodmart/
+redistribution: unresolved
+storage: authoritative-upstream-pinned-snapshot
+usage:
+  storage: pinned-git-history-and-private-r2-copy
+  redistribution: unresolved
+  note: >-
+    45 files, 66.0 MB, pinned at commit 406a8b1078c24a5891fb5e6ef8253a2b9f481697 of DiogoRibeiro7/nosql-databases-labs
+    (folder data/foodmart/), which dropped the folder from develop in December 2026 because no lab used
+    it. Since 2026-12-09 a private copy of every file is kept in the registry's R2 bucket only (restricted/,
+    requested in private-backups/nosql-labs-foodmart.json), and it is not redistributed. The data-platform-lab
+    inventory configs/nosql-teaching-datasets-sources.json lists each file's URL, size and SHA-256.
+resolution:
+  review_status: terminal
+  last_reviewed: 2026-12-09
+  blocker_category: redistribution-rights
+  blocker_summary: >-
+    The course copy recorded neither which FoodMart distribution it was converted from nor the terms of
+    that distribution.
+  evidence:
+  - https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/foodmart
+  reviewer_note: >-
+    No project reads these files, so the copy stays private instead of being researched now.
+  next_action: >-
+    Reopen only if a project needs the star schema, and then identify the distribution and its terms.
+  terminal: true

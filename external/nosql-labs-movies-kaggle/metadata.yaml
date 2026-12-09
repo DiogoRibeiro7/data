@@ -1,0 +1,35 @@
+schema_version: 1
+status: external-reference
+id: nosql-labs-movies-kaggle
+title: Movie ratings sample (ratings_smalls.json, copy formerly in the NoSQL course labs)
+publisher: 'Copy kept in DiogoRibeiro7/nosql-databases-labs, upstream: a Kaggle copy of movie ratings
+  whose fields and first rows look like GroupLens''s MovieLens ''small'' ratings (not confirmed)'
+source_url: https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/movies_kaggle
+source_commit: 406a8b1078c24a5891fb5e6ef8253a2b9f481697
+source_path: data/movies_kaggle/
+redistribution: unresolved
+storage: authoritative-upstream-pinned-snapshot
+usage:
+  storage: pinned-git-history-and-private-r2-copy
+  redistribution: unresolved
+  note: >-
+    2 files, 10.3 MB, pinned at commit 406a8b1078c24a5891fb5e6ef8253a2b9f481697 of DiogoRibeiro7/nosql-databases-labs
+    (folder data/movies_kaggle/), which dropped the folder from develop in December 2026 because no lab
+    used it. Since 2026-12-09 a private copy of every file is kept in the registry's R2 bucket only (restricted/,
+    requested in private-backups/nosql-labs-movies-kaggle.json), and it is not redistributed. The data-platform-lab
+    inventory configs/nosql-teaching-datasets-sources.json lists each file's URL, size and SHA-256.
+resolution:
+  review_status: terminal
+  last_reviewed: 2026-12-09
+  blocker_category: redistribution-rights
+  blocker_summary: >-
+    The course copy recorded only 'Kaggle' as its source, and MovieLens-derived ratings carry GroupLens's
+    own terms, which were never checked for this copy.
+  evidence:
+  - https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/movies_kaggle
+  reviewer_note: >-
+    No project reads these files, so the copy stays private instead of being researched now.
+  next_action: >-
+    Reopen only if a project needs the ratings, and then compare them with the GroupLens release and its
+    terms.
+  terminal: true

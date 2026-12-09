@@ -1,0 +1,33 @@
+schema_version: 1
+status: external-reference
+id: nosql-labs-world-db
+title: MySQL World sample database with the course's CSV and JSON conversions
+publisher: 'Copy kept in DiogoRibeiro7/nosql-databases-labs, upstream: the MySQL World sample database
+  published by Oracle, with the course''s conversion script and outputs'
+source_url: https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/world-db
+source_commit: 406a8b1078c24a5891fb5e6ef8253a2b9f481697
+source_path: data/world-db/
+redistribution: unresolved
+storage: authoritative-upstream-pinned-snapshot
+usage:
+  storage: pinned-git-history-and-private-r2-copy
+  redistribution: unresolved
+  note: >-
+    8 files, 1.3 MB, pinned at commit 406a8b1078c24a5891fb5e6ef8253a2b9f481697 of DiogoRibeiro7/nosql-databases-labs
+    (folder data/world-db/), which dropped the folder from develop in December 2026 because no lab used
+    it. Since 2026-12-09 a private copy of every file is kept in the registry's R2 bucket only (restricted/,
+    requested in private-backups/nosql-labs-world-db.json), and it is not redistributed. The data-platform-lab
+    inventory configs/nosql-teaching-datasets-sources.json lists each file's URL, size and SHA-256.
+resolution:
+  review_status: terminal
+  last_reviewed: 2026-12-09
+  blocker_category: redistribution-rights
+  blocker_summary: >-
+    The course copy of world.sql recorded neither the download nor the terms of Oracle's example databases.
+  evidence:
+  - https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/world-db
+  reviewer_note: >-
+    No project reads these files, so the copy stays private instead of being researched now.
+  next_action: >-
+    Reopen only if a project needs the tables, and then check Oracle's terms for the example databases.
+  terminal: true
