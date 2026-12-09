@@ -913,6 +913,30 @@
       "status": "active"
     },
     {
+      "consumer_commit": "f45a55a847ebcd2c84686eda2b77d3878aa525af",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "ecb-banking-concentration-2026-12-09",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/f45a55a847ebcd2c84686eda2b77d3878aa525af/studies/economics/concentration-owner-class/parts/concentration-panel/config.json",
+      "path": "datasets/ecb-banking-concentration-2026-12-09/raw/ssi_concentration.csv",
+      "registry_commit": "ce3b7ef13c641df0fcdd5c2447df0e64c6801325",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "5ef075a1af75b222815bdc71dcd51a1d22ebd4edc287887a84f1c739ae43c396",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "f45a55a847ebcd2c84686eda2b77d3878aa525af",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-business-size-self-employment-2026-12-09",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/f45a55a847ebcd2c84686eda2b77d3878aa525af/studies/economics/concentration-owner-class/parts/concentration-panel/config.json",
+      "path": "datasets/eurostat-business-size-self-employment-2026-12-09/raw/sbs_sc_ind_r2.json",
+      "registry_commit": "ce3b7ef13c641df0fcdd5c2447df0e64c6801325",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "86a94d3e0a51332079e38b929941e35c9ac888b144290e388040669c5dcb9970",
+      "status": "active"
+    },
+    {
       "consumer_commit": "5b365c589c24efdc6715feaa4055fba38e41ad21",
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",

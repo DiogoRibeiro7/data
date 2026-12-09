@@ -84,8 +84,8 @@ not a replacement catalogue of curated tables:
 3. Add a reviewed record only for a real implemented dependency. Leave
    planned relationships, synthetic fixtures, private cache paths and
    unpublished evidence out of the public consumer catalogue. The lab
-   is currently private; register its verified public relationships only
-   after the owner approves release. If a new canonical source needs
+   is public since its [release review](https://github.com/DiogoRibeiro7/medium-research-lab/blob/main/docs/architecture/public-release.md),
+   so evidence at a merged lab commit is publicly accessible. If a new canonical source needs
    promotion first, follow the existing adoption policy and its reviewed
    exemption mechanism where applicable; do not fabricate active adoption.
 4. Use the existing offline validator and generated consumer catalogues.
