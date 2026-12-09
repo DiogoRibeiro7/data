@@ -1,0 +1,21 @@
+schema_version: 1
+status: active
+consumer_id: data-platform-lab
+consumer_repository: DiogoRibeiro7/data-platform-lab
+dataset_id: eurostat-business-size-self-employment-2026-12-09
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: ce3b7ef13c641df0fcdd5c2447df0e64c6801325
+path: datasets/eurostat-business-size-self-employment-2026-12-09/raw/sbs_sc_ind_r2.json
+sha256: 86a94d3e0a51332079e38b929941e35c9ac888b144290e388040669c5dcb9970
+consumer_commit: eacbbd719a18b03d4899e21af42794b11562486c
+evidence_url: https://github.com/DiogoRibeiro7/data-platform-lab/blob/eacbbd719a18b03d4899e21af42794b11562486c/configs/research-ingest/eu-business-size-owners.recipe.json
+notes: The research-ingest job eu-business-size-owners pins this registry commit and curates
+  all eight files of the dataset (sbs_sc_ind_r2, sbs_sc_con_r2, sbs_sc_dt_r2,
+  sbs_sc_1b_se_r2, sbs_sc_ovw, lfsa_esgan2, lfsa_egan2 and demo_pjanbroad), as published,
+  into eight Silver tables of the eu-business-size-owners namespace with the reviewed
+  jsonstat adapter. The linked recipe holds every source path, the path in this record is
+  representative. Local preview runs of the lab's and the control plane's engines gave the
+  same curation manifest and archive catalogue
+  e5db6adc42af2948e6cadffa73a92f01aa364d1c0f4f4e4d29cd918e72dbcc03. Hosted R2
+  publication is not attested by this record.
