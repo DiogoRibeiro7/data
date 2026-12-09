@@ -1452,6 +1452,28 @@
       "path": "datasets/nypd-murders-1939-2017-2026-12-03"
     },
     {
+      "id": "oecd-corporate-tax-employer-ssc-2026-12-09",
+      "title": "OECD Centre for Tax Policy and Administration: statutory corporate income tax rates (Corporate Tax Statistics) and employer social security contribution rates (Taxing Wages) (snapshot 2026-12-09)",
+      "description": "Exact upstream files behind the external reference oecd-ctp-tax-rates, downloaded on 2026-12-09 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 2 files.",
+      "domain": [
+        "taxation",
+        "corporate-tax",
+        "labour",
+        "public-finance"
+      ],
+      "snapshot": "2 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/edeef50dc069fd1a9b17454253770cea96559077/acquisitions/contracts/oecd-corporate-tax-employer-ssc-2026-12-09.json",
+      "source": {
+        "publisher": "Organisation for Economic Co-operation and Development (OECD), Centre for Tax Policy and Administration",
+        "url": "https://data-explorer.oecd.org/"
+      },
+      "license": {
+        "name": "OECD terms and conditions (re-use with attribution)",
+        "url": "https://www.oecd.org/en/about/terms-conditions.html",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/oecd-corporate-tax-employer-ssc-2026-12-09"
+    },
+    {
       "id": "oecd-household-balance-sheets-usa-deu-2026-12-04",
       "title": "OECD financial dashboard, every measure, United States and Germany: household balance sheets and the composition of household financial assets",
       "description": "One OECD SDMX-CSV response, kept byte for byte. The OECD financial dashboard (DSD_FIN_DASH@DF_FIN_DASH) for the United States and Germany, annual, 1995 to 2025, with all 55 measure and unit combinations the OECD publishes for the two areas. It adds what the earlier dashboard snapshot oecd-household-distribution-sector-debt-2026-12-01 does not hold - the shares of currency and deposits, debt securities, equity, investment fund shares, pension entitlements and life insurance in household financial assets, and household financial assets relative to gross and net disposable income - together with household net worth, net financial worth and debt. Snapshotted because the OECD API serves only the current vintage.",

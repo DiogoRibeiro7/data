@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **97**
-- Canonical byte-archive eligible: **97**
+- Canonical datasets: **98**
+- Canonical byte-archive eligible: **98**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **159**
+- External sources (metadata-only): **160**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -83,6 +83,7 @@ the recorded upstream licence/terms.
 | `neso-tec-register-2026-12-04` | eligible | allowed | NESO Open Data Licence |
 | `new-york-dance-clubs-1977-2018-2026-12-03` | eligible | allowed | CC BY 4.0 |
 | `nypd-murders-1939-2017-2026-12-03` | eligible | allowed | Public record of the City of New York (facts), transcription under CC BY 4.0 |
+| `oecd-corporate-tax-employer-ssc-2026-12-09` | eligible | allowed | OECD terms and conditions (re-use with attribution) |
 | `oecd-household-balance-sheets-usa-deu-2026-12-04` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
 | `oecd-household-distribution-sector-debt-2026-12-01` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
 | `oecd-migration-employment-portugal-2026-12-05` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |

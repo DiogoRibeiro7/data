@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "dataset": "oecd-corporate-tax-employer-ssc-2026-12-09",
+  "layer": "external",
+  "source_release": "OECD Corporate Tax Statistics (combined statutory CIT rate, EU-27) and Taxing Wages comparative indicators (average employer SSC rate, single person at the average wage, EU OECD members), as served on 9 December 2026",
+  "source_url": "https://data-explorer.oecd.org/",
+  "files": [
+    {
+      "path": "raw/cit_combined_statutory_eu27.csv",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_TAX_CIT@DF_CIT,2.0/AUT+BEL+BGR+HRV+CYP+CZE+DNK+EST+FIN+FRA+DEU+GRC+HUN+IRL+ITA+LVA+LTU+LUX+MLT+NLD+POL+PRT+ROU+SVK+SVN+ESP+SWE.A.CIT_C.ST.PT_INC_TAX.S13._Z._Z._Z?format=csvfilewithlabels"
+    },
+    {
+      "path": "raw/employer_ssc_rate_aw100_single_eu.csv",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_TAX_WAGES_COMP@DF_TW_COMP,2.1/AUT+BEL+BGR+HRV+CYP+CZE+DNK+EST+FIN+FRA+DEU+GRC+HUN+IRL+ITA+LVA+LTU+LUX+MLT+NLD+POL+PRT+ROU+SVK+SVN+ESP+SWE.AV_R_EMPER_SSC.PT_WG_EARN_G.S_C0.AW100._Z.A?format=csvfilewithlabels"
+    }
+  ]
+}

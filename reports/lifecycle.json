@@ -1577,6 +1577,21 @@
       "title": "New York City murders, 1939-2017: the NYPD historical murder count table"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "oecd-corporate-tax-employer-ssc-2026-12-09",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "oecd-corporate-tax-employer-ssc-2026-12-09",
+      "replacement_chain": [
+        "oecd-corporate-tax-employer-ssc-2026-12-09"
+      ],
+      "status": "active",
+      "title": "OECD Centre for Tax Policy and Administration: statutory corporate income tax rates (Corporate Tax Statistics) and employer social security contribution rates (Taxing Wages) (snapshot 2026-12-09)"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -2046,8 +2061,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 73,
-    "active_count": 97,
-    "canonical_dataset_count": 97,
+    "active_count": 98,
+    "canonical_dataset_count": 98,
     "current_consumer_relationship_count": 73,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
