@@ -11,6 +11,22 @@
     {
       "consumer_id": "data-platform-lab",
       "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+      "dataset_id": "eurostat-debt-adjustment-incidence-2026-12-01",
+      "preferred_dataset_id": "eurostat-debt-adjustment-incidence-2026-12-01",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "data-platform-lab",
+      "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+      "dataset_id": "eurostat-government-spending-gdp-2026-11-28",
+      "preferred_dataset_id": "eurostat-government-spending-gdp-2026-11-28",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "data-platform-lab",
+      "consumer_repository": "DiogoRibeiro7/data-platform-lab",
       "dataset_id": "eurostat-services-energy-time",
       "preferred_dataset_id": "eurostat-services-energy-time",
       "rationale": null,
@@ -21,6 +37,14 @@
       "consumer_repository": "DiogoRibeiro7/data-platform-lab",
       "dataset_id": "eurostat-services-relative-prices",
       "preferred_dataset_id": "eurostat-services-relative-prices",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "data-platform-lab",
+      "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+      "dataset_id": "eurostat-unemployment-gross-debt-2026-12-08",
+      "preferred_dataset_id": "eurostat-unemployment-gross-debt-2026-12-08",
       "rationale": null,
       "status": "current"
     },
@@ -583,6 +607,30 @@
       "preferred_dataset_id": "world-bank-wgi-2026-12-01",
       "rationale": null,
       "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-debt-adjustment-incidence-2026-12-01",
+      "preferred_dataset_id": "eurostat-debt-adjustment-incidence-2026-12-01",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-government-spending-gdp-2026-11-28",
+      "preferred_dataset_id": "eurostat-government-spending-gdp-2026-11-28",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-unemployment-gross-debt-2026-12-08",
+      "preferred_dataset_id": "eurostat-unemployment-gross-debt-2026-12-08",
+      "rationale": null,
+      "status": "current"
     }
   ],
   "datasets": [
@@ -1007,7 +1055,7 @@
       "title": "Eurostat: structural business statistics by employment size class (2008-2020 and from 2021), LFS self-employment and employment by NACE section, and population aged 15-64, EU-27, retrieved 9 December 2026"
     },
     {
-      "active_consumer_count": 1,
+      "active_consumer_count": 3,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -1112,7 +1160,7 @@
       "title": "Eurostat: liabilities of PPPs recorded off the government balance sheet, EU27, 2010–2024"
     },
     {
-      "active_consumer_count": 1,
+      "active_consumer_count": 3,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -1337,7 +1385,7 @@
       "title": "Eurostat: industry prices, wages, hours and margins, consumer prices of services and goods, and price levels, EU 1995-2025"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 2,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -2105,10 +2153,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 73,
+    "active_consumer_relationship_count": 79,
     "active_count": 101,
     "canonical_dataset_count": 101,
-    "current_consumer_relationship_count": 73,
+    "current_consumer_relationship_count": 79,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,

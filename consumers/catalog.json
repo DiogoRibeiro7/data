@@ -13,6 +13,30 @@
       "status": "active"
     },
     {
+      "consumer_commit": "2c2858e45c62808c7f95599e41562185b75a0f7f",
+      "consumer_id": "data-platform-lab",
+      "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+      "dataset_id": "eurostat-debt-adjustment-incidence-2026-12-01",
+      "evidence_url": "https://github.com/DiogoRibeiro7/data-platform-lab/blob/2c2858e45c62808c7f95599e41562185b75a0f7f/configs/research-ingest/eu-fiscal-cycle.recipe.json",
+      "path": "datasets/eurostat-debt-adjustment-incidence-2026-12-01/raw/prc_hicp_aind.json",
+      "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "bdb9ceab6bff24d7dd4d8095926228d2d1f3d633804497cd6e99a631df3aed98",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "2c2858e45c62808c7f95599e41562185b75a0f7f",
+      "consumer_id": "data-platform-lab",
+      "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+      "dataset_id": "eurostat-government-spending-gdp-2026-11-28",
+      "evidence_url": "https://github.com/DiogoRibeiro7/data-platform-lab/blob/2c2858e45c62808c7f95599e41562185b75a0f7f/configs/research-ingest/eu-fiscal-cycle.recipe.json",
+      "path": "datasets/eurostat-government-spending-gdp-2026-11-28/raw/fiscal.json",
+      "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "79b09a14b89cf193b4d228e7d598a81389e041e3f8b3ff85a3efe56e3e16addb",
+      "status": "active"
+    },
+    {
       "consumer_commit": "c534f10b55d88ea42ce1f318d35c21f3de6d2950",
       "consumer_id": "data-platform-lab",
       "consumer_repository": "DiogoRibeiro7/data-platform-lab",
@@ -34,6 +58,18 @@
       "registry_commit": "61f630990532bd6bcf6793621d6646d50be23d5c",
       "registry_repository": "DiogoRibeiro7/data",
       "sha256": "11ee27e6a719fc8a255c7b48ddae42c3301e0632578191e5e7545c0b2602a8c4",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "2c2858e45c62808c7f95599e41562185b75a0f7f",
+      "consumer_id": "data-platform-lab",
+      "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+      "dataset_id": "eurostat-unemployment-gross-debt-2026-12-08",
+      "evidence_url": "https://github.com/DiogoRibeiro7/data-platform-lab/blob/2c2858e45c62808c7f95599e41562185b75a0f7f/configs/research-ingest/eu-fiscal-cycle.recipe.json",
+      "path": "datasets/eurostat-unemployment-gross-debt-2026-12-08/raw/lfsa_urgan.json",
+      "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "691b7d5c0482c0e31a90d9a0b0af04d7ccb581067bfe40b623b3f69f5b04b283",
       "status": "active"
     },
     {
@@ -873,6 +909,42 @@
       "registry_commit": "b41876fb412c475307715e1fffdfb95fbc55441a",
       "registry_repository": "DiogoRibeiro7/data",
       "sha256": "d319ef9e019480f86909fcb6befa40ffb77046e2c69f43905c08421a360b58ef",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "5b365c589c24efdc6715feaa4055fba38e41ad21",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-debt-adjustment-incidence-2026-12-01",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/5b365c589c24efdc6715feaa4055fba38e41ad21/studies/statistics/lagged-policy-correlations/parts/matrix-audit/README.md",
+      "path": "datasets/eurostat-debt-adjustment-incidence-2026-12-01/raw/prc_hicp_aind.json",
+      "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "bdb9ceab6bff24d7dd4d8095926228d2d1f3d633804497cd6e99a631df3aed98",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "5b365c589c24efdc6715feaa4055fba38e41ad21",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-government-spending-gdp-2026-11-28",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/5b365c589c24efdc6715feaa4055fba38e41ad21/studies/statistics/lagged-policy-correlations/parts/matrix-audit/README.md",
+      "path": "datasets/eurostat-government-spending-gdp-2026-11-28/raw/fiscal.json",
+      "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "79b09a14b89cf193b4d228e7d598a81389e041e3f8b3ff85a3efe56e3e16addb",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "5b365c589c24efdc6715feaa4055fba38e41ad21",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-unemployment-gross-debt-2026-12-08",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/5b365c589c24efdc6715feaa4055fba38e41ad21/studies/statistics/lagged-policy-correlations/parts/matrix-audit/README.md",
+      "path": "datasets/eurostat-unemployment-gross-debt-2026-12-08/raw/lfsa_urgan.json",
+      "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "691b7d5c0482c0e31a90d9a0b0af04d7ccb581067bfe40b623b3f69f5b04b283",
       "status": "active"
     }
   ],
