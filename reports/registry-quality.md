@@ -5,21 +5,21 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **93**
-- Canonical files: **828**
-- Files with verified SHA-256: **828**
-- Canonical datasets with complete licence metadata: **93**
+- Canonical datasets: **97**
+- Canonical files: **833**
+- Files with verified SHA-256: **833**
+- Canonical datasets with complete licence metadata: **97**
 
 ## External sources
 
-- External source records: **156**
-- Redistribution resolved / unresolved: **91 / 65**
+- External source records: **158**
+- Redistribution resolved / unresolved: **93 / 65**
 - Sources pinned to an immutable Git commit: **34**
 
 External source usage annotations:
 
 - Referenced consumer repositories: **69**
-- Source usage references: **167**
+- Source usage references: **169**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -99,8 +99,8 @@ External source usage annotations:
 - Pinned contracts: **73 / 73**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **69**
-- Canonical datasets with zero active consumers: **24**
-- Canonical dataset adoption coverage: **74%**
+- Canonical datasets with zero active consumers: **28**
+- Canonical dataset adoption coverage: **71%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -115,10 +115,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **93**
-- Added since baseline: **91**
+- Current canonical datasets: **97**
+- Added since baseline: **95**
 - Added with active consumers: **67**
-- Added with exemptions: **27**
+- Added with exemptions: **31**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -131,6 +131,10 @@ Datasets added since baseline:
 - `census-acs-housing-costs-msa`
 - `desnz-final-uk-ghg-emissions-1990-2024-by-source`
 - `detroit-berlin-techno-heritage-2026-12-02`
+- `dgfip-dmto-rate-table-2025-04-01-archived`
+- `dgfip-dmto-rate-table-2025-05-01-archived`
+- `dgfip-dmto-rate-table-2025-06-01-archived`
+- `dgfip-dmto-rate-tables-2026-12-08`
 - `ec-ameco-autumn-2026-2026-11-27`
 - `ec-cohesion-absorption-2026-12-01`
 - `ec-weekly-oil-bulletin-2026-12-08`
@@ -221,6 +225,10 @@ Adoption exemptions:
 - `bnetza-onshore-wind-tenders-2026-12-06`: Stored on 2026-12-08 from the verified copies, downloaded on 2026-12-06, of the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/9691e527378f3a84c50d959ec41a027aafbd997a/data_sources/wind-auctions-winners-curse.json. medium-blog/wind-auctions-winners-curse switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `boem-offshore-wind-lease-sales-2026-12-06`: Stored on 2026-12-08 from the verified copies, downloaded on 2026-12-06, of the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/9691e527378f3a84c50d959ec41a027aafbd997a/data_sources/wind-auctions-winners-curse.json. medium-blog/wind-auctions-winners-curse switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `desnz-final-uk-ghg-emissions-1990-2024-by-source`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/desnz-final-uk-ghg-emissions-1990-2024-by-source.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `dgfip-dmto-rate-table-2025-04-01-archived`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/8ef07dee6a0604b30a59c149c5e6a49eddec20e7/acquisitions/contracts/dgfip-dmto-rate-table-2025-04-01-archived.json. medium-research-lab/eu-tax-incidence switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `dgfip-dmto-rate-table-2025-05-01-archived`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/8ef07dee6a0604b30a59c149c5e6a49eddec20e7/acquisitions/contracts/dgfip-dmto-rate-table-2025-05-01-archived.json. medium-research-lab/eu-tax-incidence switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `dgfip-dmto-rate-table-2025-06-01-archived`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/8ef07dee6a0604b30a59c149c5e6a49eddec20e7/acquisitions/contracts/dgfip-dmto-rate-table-2025-06-01-archived.json. medium-research-lab/eu-tax-incidence switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `dgfip-dmto-rate-tables-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/8ef07dee6a0604b30a59c149c5e6a49eddec20e7/acquisitions/contracts/dgfip-dmto-rate-tables-2026-12-08.json. medium-research-lab/eu-tax-incidence switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `ec-weekly-oil-bulletin-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/65be6e4f17f2115e657802d10e4e06d4c3492324/acquisitions/contracts/ec-weekly-oil-bulletin-2026-12-08.json. medium-research-lab/eu-tax-incidence switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eia-860-generators-2025-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/d170b186c1c83e9c8d1292fa46e5d2c48a7a5c40/data_sources/fossil-plant-closures.json. medium-blog/fossil-plant-closures, medium-blog/wind-farm-ageing switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eia-923-generation-2025-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/12e82b56cc0b195da6d3d5049d02353fb8bf0121/data_sources/wind-farm-ageing.json. medium-blog/wind-farm-ageing switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.

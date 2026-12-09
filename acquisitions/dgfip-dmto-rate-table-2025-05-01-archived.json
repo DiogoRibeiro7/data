@@ -1,0 +1,12 @@
+{
+  "dataset_id": "dgfip-dmto-rate-table-2025-05-01-archived",
+  "external_record": "dgfip-dmto-rate-tables",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/data/8ef07dee6a0604b30a59c149c5e6a49eddec20e7/acquisitions/contracts/dgfip-dmto-rate-table-2025-05-01-archived.json",
+  "domain": [
+    "taxation",
+    "housing",
+    "public-finance",
+    "france"
+  ],
+  "allow_revised": true
+}

@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **93**
-- Active: **93**
+- Canonical datasets: **97**
+- Active: **97**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -29,6 +29,10 @@ and the committed consumer catalog. Do not edit it by hand.
 | `census-acs-housing-costs-msa` | active | -- | census-acs-housing-costs-msa | 1 | 0 |
 | `desnz-final-uk-ghg-emissions-1990-2024-by-source` | active | -- | desnz-final-uk-ghg-emissions-1990-2024-by-source | 0 | 0 |
 | `detroit-berlin-techno-heritage-2026-12-02` | active | -- | detroit-berlin-techno-heritage-2026-12-02 | 1 | 0 |
+| `dgfip-dmto-rate-table-2025-04-01-archived` | active | -- | dgfip-dmto-rate-table-2025-04-01-archived | 0 | 0 |
+| `dgfip-dmto-rate-table-2025-05-01-archived` | active | -- | dgfip-dmto-rate-table-2025-05-01-archived | 0 | 0 |
+| `dgfip-dmto-rate-table-2025-06-01-archived` | active | -- | dgfip-dmto-rate-table-2025-06-01-archived | 0 | 0 |
+| `dgfip-dmto-rate-tables-2026-12-08` | active | -- | dgfip-dmto-rate-tables-2026-12-08 | 0 | 0 |
 | `ec-ameco-autumn-2026-2026-11-27` | active | -- | ec-ameco-autumn-2026-2026-11-27 | 1 | 0 |
 | `ec-cohesion-absorption-2026-12-01` | active | -- | ec-cohesion-absorption-2026-12-01 | 1 | 0 |
 | `ec-weekly-oil-bulletin-2026-12-08` | active | -- | ec-weekly-oil-bulletin-2026-12-08 | 0 | 0 |

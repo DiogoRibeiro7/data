@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **93**
-- Canonical byte-archive eligible: **93**
+- Canonical datasets: **97**
+- Canonical byte-archive eligible: **97**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **156**
+- External sources (metadata-only): **158**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -25,6 +25,10 @@ the recorded upstream licence/terms.
 | `census-acs-housing-costs-msa` | eligible | allowed | U.S. Government work, public domain (17 U.S.C. 105) |
 | `desnz-final-uk-ghg-emissions-1990-2024-by-source` | eligible | allowed | Open Government Licence v3.0 |
 | `detroit-berlin-techno-heritage-2026-12-02` | eligible | allowed | CC BY 4.0 |
+| `dgfip-dmto-rate-table-2025-04-01-archived` | eligible | allowed | Licence Ouverte / Open Licence 2.0 (Etalab), per the impots.gouv.fr legal notice |
+| `dgfip-dmto-rate-table-2025-05-01-archived` | eligible | allowed | Licence Ouverte / Open Licence 2.0 (Etalab), per the impots.gouv.fr legal notice |
+| `dgfip-dmto-rate-table-2025-06-01-archived` | eligible | allowed | Licence Ouverte / Open Licence 2.0 (Etalab), per the impots.gouv.fr legal notice |
+| `dgfip-dmto-rate-tables-2026-12-08` | eligible | allowed | Licence Ouverte / Open Licence 2.0 (Etalab), per the impots.gouv.fr legal notice |
 | `ec-ameco-autumn-2026-2026-11-27` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU) |
 | `ec-cohesion-absorption-2026-12-01` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU) |
 | `ec-weekly-oil-bulletin-2026-12-08` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU), CC BY 4.0 |
