@@ -2,6 +2,15 @@ name: Acquire WDI GDP resilience candidate
 
 on:
   workflow_dispatch:
+    inputs:
+      profile:
+        description: Research acquisition profile
+        type: choice
+        required: true
+        default: gdp-resilience
+        options:
+          - gdp-resilience
+          - european-paradox
 
 permissions:
   contents: read
@@ -18,11 +27,13 @@ jobs:
       - name: Test acquisition parser
         run: python -m unittest discover -s tests -p test_acquire_wdi_gdp_resilience.py -v
       - name: Acquire candidate data
-        run: python scripts/acquire_wdi_gdp_resilience.py --output wdi-candidate
+        env:
+          PROFILE: ${{ inputs.profile }}
+        run: python scripts/acquire_wdi_gdp_resilience.py --profile "$PROFILE" --output wdi-candidate
       - name: Upload complete candidate for review
         uses: actions/upload-artifact@v7
         with:
-          name: wdi-gdp-resilience-candidate
+          name: wdi-${{ inputs.profile }}-candidate
           path: wdi-candidate/
           if-no-files-found: error
           retention-days: 30

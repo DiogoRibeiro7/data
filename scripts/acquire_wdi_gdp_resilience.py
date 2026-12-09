@@ -1,4 +1,4 @@
-"""Acquire candidate WDI snapshots without promoting them to canonical data."""
+"""Acquire candidate WDI snapshots for reviewed research profiles, without promotion."""
 from __future__ import annotations
 
 import argparse
@@ -24,12 +24,32 @@ INDICATORS = (
 )
 
 
+# Only acquire indicators not already available in the shared registry snapshots.
+# Population and GDP per employed person are already held at WDI source 2 vintage
+# 2026-11-11. A different new vintage requires an explicit compatibility review.
+EUROPEAN_PARADOX_INDICATORS = (
+    "NY.GDP.MKTP.PP.KD", "NE.CON.PRVT.PP.KD", "SL.EMP.TOTL.SP.ZS",
+    "SP.POP.0014.TO.ZS", "SI.POV.GINI", "SP.DYN.LE00.IN",
+)
+EUROPEAN_PARADOX_COUNTRIES = tuple(sorted(
+    (set(COUNTRIES) - {"CHE", "IND"}) | {"EUU"}
+))
+PROFILES = {
+    "gdp-resilience": (COUNTRIES, INDICATORS),
+    "european-paradox": (EUROPEAN_PARADOX_COUNTRIES, EUROPEAN_PARADOX_INDICATORS),
+}
+MAX_RESPONSE_BYTES = 16 * 1024 * 1024
+
+
 def request(url: str) -> bytes:
     """Retry transient failures only; preserve response bytes."""
     for attempt in range(4):
         try:
             with urlopen(url, timeout=60) as response:
-                return response.read()
+                raw = response.read(MAX_RESPONSE_BYTES + 1)
+                if not raw or len(raw) > MAX_RESPONSE_BYTES:
+                    raise ValueError("Invalid WDI response size")
+                return raw
         except HTTPError as exc:
             if exc.code not in (429, 500, 502, 503, 504) or attempt == 3:
                 raise
@@ -91,11 +111,21 @@ def validate_rows(
     }
 
 
-def acquire(output: Path, start: int, end: int) -> None:
-    """Save paginated raw data and metadata; write manifest only on success."""
+def acquire(
+    output: Path, start: int, end: int, *, profile: str = "gdp-resilience",
+) -> None:
+    """Save one research profile's raw data and metadata, then a coverage manifest.
+
+    The default preserves the existing GDP-resilience acquisition interface.
+    An unknown profile is rejected before any directory or network operation.
+    """
+    if profile not in PROFILES:
+        raise ValueError(f"Unknown WDI acquisition profile: {profile}")
+    countries, indicators = PROFILES[profile]
     output.mkdir(parents=True, exist_ok=False)
     files: list[dict[str, Any]] = []
     coverage: dict[str, Any] = {}
+    vintages: dict[str, str] = {}
 
     def save(url: str, filename: str) -> bytes:
         raw = request(url)
@@ -107,7 +137,7 @@ def acquire(output: Path, start: int, end: int) -> None:
         })
         return raw
 
-    for indicator in INDICATORS:
+    for indicator in indicators:
         meta_url = f"{BASE}/indicator/{indicator}?format=json&source=2"
         metadata = json.loads(save(meta_url, f"{indicator}.metadata.json"))
         if (not isinstance(metadata, list) or len(metadata) != 2
@@ -123,7 +153,7 @@ def acquire(output: Path, start: int, end: int) -> None:
             query = urlencode({"format": "json", "source": 2,
                                "date": f"{start}:{end}", "per_page": 1000,
                                "page": page})
-            url = f"{BASE}/country/{';'.join(COUNTRIES)}/indicator/{indicator}?{query}"
+            url = f"{BASE}/country/{';'.join(countries)}/indicator/{indicator}?{query}"
             header, records = parse_page(save(url, f"{indicator}.page-{page}.json"), page)
             identity = (int(header["pages"]), int(header["total"]),
                         str(header.get("lastupdated", "")))
@@ -138,18 +168,29 @@ def acquire(output: Path, start: int, end: int) -> None:
             page += 1
         if len(rows) != identity[1]:
             raise ValueError("Pagination count mismatch")
-        coverage[indicator] = validate_rows(rows, indicator, COUNTRIES, start, end)
+        coverage[indicator] = validate_rows(rows, indicator, countries, start, end)
+        # API source release identity must be present for a cross-series comparison.
+        datetime.strptime(identity[2], "%Y-%m-%d")
+        vintages[indicator] = identity[2]
         if not coverage[indicator]["observed"]:
             raise ValueError(f"No observations: {indicator}")
+
+    if profile == "european-paradox" and len(set(vintages.values())) != 1:
+        raise ValueError("European Paradox indicators have inconsistent WDI releases")
 
     manifest = {
         "status": "candidate_only", "source_id": 2,
         "source": "World Development Indicators",
         "redistribution": "pending_indicator_level_review",
         "terms": "https://data.worldbank.org/summary-terms-of-use",
-        "countries": COUNTRIES, "start": start, "end": end,
+        "countries": countries, "start": start, "end": end,
         "files": files, "coverage": coverage,
     }
+    if profile == "european-paradox":
+        manifest["profile"] = profile
+        manifest["source_release_by_indicator"] = vintages
+        manifest["reuse_vintage"] = "2026-11-11"
+        manifest["reuse_vintage_matches"] = set(vintages.values()) == {"2026-11-11"}
     (output / "manifest.json").write_text(
         json.dumps(manifest, indent=2, sort_keys=True) + "\n", encoding="utf-8"
     )
@@ -159,12 +200,13 @@ def main() -> None:
     """Command-line entry point."""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--profile", choices=tuple(PROFILES), default="gdp-resilience")
     parser.add_argument("--start", type=int, default=1995)
     parser.add_argument("--end", type=int, default=2025)
     args = parser.parse_args()
     if not 1960 <= args.start <= args.end <= datetime.now(timezone.utc).year:
         parser.error("Invalid year range")
-    acquire(args.output, args.start, args.end)
+    acquire(args.output, args.start, args.end, profile=args.profile)
 
 
 if __name__ == "__main__":
