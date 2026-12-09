@@ -4,7 +4,7 @@ Tables of the departmental registration duty and land publicity tax on sales of 
 
 - Source: [impots.gouv.fr, Droits d'enregistrement](https://www.impots.gouv.fr/droits-denregistrement), dated PDF tables.
 - Snapshot of 8 December 2026: `datasets/dgfip-dmto-rate-tables-2026-12-08` (tables applicable from 1 February 2026 and 1 May 2026, from impots.gouv.fr).
-- The 2025 tables (applicable from 1 April, 1 May and 1 June 2025) are no longer on impots.gouv.fr: their addresses answered 404 on 8 December 2026. They are stored from the Internet Archive capture nearest to each date: `datasets/dgfip-dmto-rate-table-2025-04-01-archived`, `-2025-05-01-archived` and `-2025-06-01-archived`. The capture addresses are in each `metadata.yaml`.
+- The 2025 tables (applicable from 1 April, 1 May and 1 June 2025) are stored from the Internet Archive capture nearest to each date, because the address of the April table answered 404 on 8 December 2026 (the May and June addresses were not tried on the live host): `datasets/dgfip-dmto-rate-table-2025-04-01-archived`, `-2025-05-01-archived` and `-2025-06-01-archived`. The capture addresses are in each `metadata.yaml`.
 
 ## Rights
 
