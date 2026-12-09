@@ -611,6 +611,22 @@
     {
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "ecb-banking-concentration-2026-12-09",
+      "preferred_dataset_id": "ecb-banking-concentration-2026-12-09",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-business-size-self-employment-2026-12-09",
+      "preferred_dataset_id": "eurostat-business-size-self-employment-2026-12-09",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
       "dataset_id": "eurostat-debt-adjustment-incidence-2026-12-01",
       "preferred_dataset_id": "eurostat-debt-adjustment-incidence-2026-12-01",
       "rationale": null,
@@ -875,7 +891,7 @@
       "title": "European Commission Weekly Oil Bulletin: consumer prices of petroleum products with and without taxes, EU member states, weekly from 2005 (snapshot 2026-12-08)"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -1040,7 +1056,7 @@
       "title": "Who controls Europe's first-division football clubs, 2026/27: big five leagues and Liga Portugal"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -2168,10 +2184,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 79,
+    "active_consumer_relationship_count": 81,
     "active_count": 102,
     "canonical_dataset_count": 102,
-    "current_consumer_relationship_count": 79,
+    "current_consumer_relationship_count": 81,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,
