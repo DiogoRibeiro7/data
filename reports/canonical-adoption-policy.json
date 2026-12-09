@@ -144,6 +144,10 @@
       "rationale": "Acquired on 2026-12-09 for medium-research-lab study economics/concentration-owner-class, whose research design was recorded before acquisition at https://github.com/DiogoRibeiro7/medium-research-lab/blob/1be497babc2265d966583213207286a07f65524d/studies/economics/concentration-owner-class/README.md. The lab consumes these files through data-platform-lab curation and an article-data contract in a following change. Remove this exemption when consumers/medium-research-lab records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
     },
     {
+      "dataset_id": "world-bank-wdi-european-paradox-2026-12-09",
+      "rationale": "Reviewed source promotion precedes the European Paradox curated input contract. Remove when the implemented consumer registers pinned source lineage and evidence."
+    },
+    {
       "dataset_id": "dgfip-dvf-residential-monthly-2026-10-12",
       "rationale": "Stored on 2026-12-09 as the aggregate that medium-research-lab/eu-tax-incidence Part 5 already reads (SHA-256 5b156b4de33fc6690a0028e9dd70f8b6867fcefe12acbeac41334dd341eaeb1a), built by scripts/aggregate_dvf_residential.py from the DVF delivery of 12 October 2026. The part switches to the platform table curated from it in a following change. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
     }

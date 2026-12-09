@@ -2120,6 +2120,21 @@
       "title": "World Bank WDI: GDP deflator, household consumption at current and constant prices, consumer prices and GDP per person employed, all economies, 1990–2025, retrieved 7 December 2026"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "world-bank-wdi-european-paradox-2026-12-09",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "world-bank-wdi-european-paradox-2026-12-09",
+      "replacement_chain": [
+        "world-bank-wdi-european-paradox-2026-12-09"
+      ],
+      "status": "active",
+      "title": "World Bank WDI: real PPP output and consumption, employment, age composition, inequality and life expectancy, 1995–2025"
+    },
+    {
       "active_consumer_count": 2,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -2169,8 +2184,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 79,
-    "active_count": 102,
-    "canonical_dataset_count": 102,
+    "active_count": 103,
+    "canonical_dataset_count": 103,
     "current_consumer_relationship_count": 79,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
