@@ -1,0 +1,33 @@
+name: Acquire US historical migration candidates
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - scripts/acquire_us_migration_history.py
+      - scripts/acquire_us_interstate_migration.py
+      - tests/test_acquire_us_migration_history.py
+      - .github/workflows/acquire-us-migration-history.yml
+
+permissions:
+  contents: read
+
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Test historical source contracts
+        run: python -m unittest discover -s tests -p test_acquire_us_migration_history.py -v
+      - name: Acquire historical source responses
+        run: python scripts/acquire_us_migration_history.py --output us-migration-history-candidate
+      - uses: actions/upload-artifact@v7
+        with:
+          name: us-migration-history-candidate
+          path: us-migration-history-candidate/
+          if-no-files-found: error
+          retention-days: 30
