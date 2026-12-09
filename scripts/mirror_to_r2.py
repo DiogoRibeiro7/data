@@ -87,6 +87,52 @@ def _remote_sha256(client: Any, bucket: str, key: str) -> str:
     return digest.hexdigest()
 
 
+DEFAULT_BUDGET_GB = 8.0
+
+
+def bucket_bytes(client: Any, bucket: str) -> int:
+    """Total size of every object in the bucket, whoever wrote it."""
+    total, token = 0, None
+    while True:
+        kwargs: dict[str, Any] = {"Bucket": bucket}
+        if token:
+            kwargs["ContinuationToken"] = token
+        page = client.list_objects_v2(**kwargs)
+        total += sum(int(obj["Size"]) for obj in page.get("Contents", []))
+        if not page.get("IsTruncated"):
+            return total
+        token = page["NextContinuationToken"]
+
+
+class Budget:
+    """Storage cap that keeps the bucket inside Cloudflare's free tier.
+
+    R2 stores 10 GB a month for free per account, and the account may hold other buckets
+    (data-platform-lab-raw), so the default cap for this bucket is 8 GB. Set R2_BUDGET_GB to change it.
+    An upload that would take the bucket past the cap is refused and reported, never made.
+    """
+
+    def __init__(self, used: int, limit: int) -> None:
+        self.used, self.limit = used, limit
+
+    @classmethod
+    def from_bucket(cls, client: Any, bucket: str) -> "Budget":
+        gigabytes = float(os.environ.get("R2_BUDGET_GB") or DEFAULT_BUDGET_GB)
+        return cls(bucket_bytes(client, bucket), int(gigabytes * 1e9))
+
+    def allow(self, size: int) -> bool:
+        if self.used + size > self.limit:
+            return False
+        self.used += size
+        return True
+
+    def refusal(self, size: int) -> str:
+        return f"{size:,} bytes would take the bucket past its {self.limit / 1e9:g} GB cap ({self.used / 1e9:.2f} GB used)"
+
+    def line(self) -> str:
+        return f"- storage: {self.used / 1e9:.2f} GB of the {self.limit / 1e9:g} GB cap"
+
+
 def mirror(
     client: Any,
     bucket: str,
@@ -95,6 +141,7 @@ def mirror(
     verify_all: bool = False,
     *,
     audit_only: bool = False,
+    budget: Budget | None = None,
 ) -> dict[str, Any]:
     """Mirror and verify objects, or independently audit the bucket without writing.
 
@@ -104,7 +151,7 @@ def mirror(
     unique: dict[str, dict[str, Any]] = {}
     for item in items:
         unique.setdefault(item["sha256"], item)
-    uploaded, present, replaced, failed = [], [], [], []
+    uploaded, present, replaced, failed, over_budget = [], [], [], [], []
     verified = 0
     for sha, item in unique.items():
         key = key_for(sha)
@@ -116,6 +163,9 @@ def mirror(
             failed.append(f"{key} ({item['path']}): {reason}")
             continue
         else:
+            if budget is not None and not budget.allow(item["bytes"]):
+                over_budget.append(f"{key} ({item['path']}): {budget.refusal(item['bytes'])}")
+                continue
             if size is not None:
                 replaced.append(f"{key}: {size} bytes in R2, {item['bytes']} expected")
             # Verify the exact bytes that will be uploaded, not an earlier read.
@@ -138,7 +188,7 @@ def mirror(
                 verified += 1
     return {
         "files": len(items), "objects": len(unique), "uploaded": uploaded, "present": present,
-        "replaced": replaced, "failed": failed, "verified": verified,
+        "replaced": replaced, "failed": failed, "over_budget": over_budget, "verified": verified,
         "verification_mode": "full" if verify_all or audit_only else "new-objects",
     }
 
@@ -171,6 +221,7 @@ def report(result: dict[str, Any], bucket: str) -> str:
     ]
     lines += [f"- replaced (wrong size in R2): {r}" for r in result["replaced"]]
     lines += [f"- MISMATCH: {f}" for f in result["failed"]]
+    lines += [f"- NOT UPLOADED, over the storage cap: {f}" for f in result.get("over_budget", [])]
     return "\n".join(lines) + "\n"
 
 
@@ -209,11 +260,16 @@ def main(argv: list[str] | None = None) -> int:
         print(f"{len(items)} files, {len({i['sha256'] for i in items})} objects, {sum(i['bytes'] for i in items):,} bytes")
         return 0
     client, bucket = client_from_env()
-    result = mirror(client, bucket, items, verify_all=args.verify_all, audit_only=args.audit_only)
+    budget = None if args.audit_only else Budget.from_bucket(client, bucket)
+    result = mirror(client, bucket, items, verify_all=args.verify_all, audit_only=args.audit_only, budget=budget)
     text = report(result, bucket)
+    if budget is not None:
+        text += budget.line() + "\n"
     # Never advertise a failed or incomplete mirror as accepted.
     if result["failed"]:
         text += "- manifest: not published (verification failed); investigate and retry with --verify-all\n"
+    elif result["over_budget"]:
+        text += "- manifest: not published (files left out to stay inside the free tier)\n"
     elif args.audit_only:
         text += "- manifest: unchanged (read-only audit)\n"
     else:
@@ -223,7 +279,7 @@ def main(argv: list[str] | None = None) -> int:
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as handle:
             handle.write(text)
-    return 1 if result["failed"] else 0
+    return 1 if result["failed"] or result["over_budget"] else 0
 
 
 if __name__ == "__main__":

@@ -130,6 +130,12 @@ copy in the same bucket only, under `restricted/`, so the owner can still
 reproduce an article if an upstream file disappears. See
 [`private-backups/`](private-backups/README.md).
 
+Both workflows stay inside Cloudflare's free tier (10 GB of storage a month per
+account). Before uploading they total what the bucket already holds and refuse
+any file that would take it past 8 GB, which leaves room for the account's other
+bucket. A refused file is reported and fails the run, and nothing is paid for.
+Set `R2_BUDGET_GB` to change the cap.
+
 Credentials are bucket-scoped R2 tokens held as repository secrets
 ([`.env.r2.example`](.env.r2.example) lists the names). They are used only on
 `main`, never by pull requests:

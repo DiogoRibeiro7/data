@@ -4,7 +4,9 @@ Each file here asks the workflow [`r2-restricted-backup.yml`](../.github/workflo
 to keep a private copy of one source whose licence does not allow storing its bytes in this public
 repository. The files listed in the consumer contract are downloaded, checked against their pinned
 SHA-256 and stored only in the private R2 bucket, under `restricted/sha256/<hash>`, with a manifest at
-`restricted/manifests/<external record>.json`. Nothing is committed here and nothing is published.
+`restricted/manifests/<external record>.json`. Nothing is committed here and nothing is published. Uploads stop at an 8 GB cap on the
+bucket, so it stays inside Cloudflare's free tier, and a file past the cap is reported and not
+downloaded.
 
 The copies exist so the owner can still reproduce an article if an upstream file changes or
 disappears. To restore one source on your own machine, with the four R2 variables in the environment:
