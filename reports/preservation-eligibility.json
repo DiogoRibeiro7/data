@@ -627,6 +627,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "oecd-corporate-tax-employer-ssc-2026-12-09",
+      "license_name": "OECD terms and conditions (re-use with attribution)",
+      "metadata_path": "datasets/oecd-corporate-tax-employer-ssc-2026-12-09/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "OECD Centre for Tax Policy and Administration: statutory corporate income tax rates (Corporate Tax Statistics) and employer social security contribution rates (Taxing Wages) (snapshot 2026-12-09)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "oecd-household-balance-sheets-usa-deu-2026-12-04",
       "license_name": "Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024)",
       "metadata_path": "datasets/oecd-household-balance-sheets-usa-deu-2026-12-04/metadata.yaml",
@@ -1496,6 +1505,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "oecd-ctp-tax-rates",
+      "metadata_path": "external/oecd-ctp-tax-rates/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "oecd-government-at-a-glance-satisfaction-2025",
       "metadata_path": "external/oecd-government-at-a-glance-satisfaction-2025/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1884,11 +1899,11 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 97,
-    "canonical_dataset_count": 97,
+    "canonical_byte_archive_eligible_count": 98,
+    "canonical_dataset_count": 98,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 159,
-    "external_source_count": 159,
+    "external_metadata_only_count": 160,
+    "external_source_count": 160,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

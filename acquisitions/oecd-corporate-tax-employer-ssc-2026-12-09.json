@@ -1,0 +1,12 @@
+{
+  "dataset_id": "oecd-corporate-tax-employer-ssc-2026-12-09",
+  "external_record": "oecd-ctp-tax-rates",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/data/edeef50dc069fd1a9b17454253770cea96559077/acquisitions/contracts/oecd-corporate-tax-employer-ssc-2026-12-09.json",
+  "domain": [
+    "taxation",
+    "corporate-tax",
+    "labour",
+    "public-finance"
+  ],
+  "allow_revised": true
+}

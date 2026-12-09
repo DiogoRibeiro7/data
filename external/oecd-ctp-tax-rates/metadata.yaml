@@ -1,0 +1,29 @@
+schema_version: 1
+status: external-reference
+id: oecd-ctp-tax-rates
+title: "OECD Centre for Tax Policy and Administration: statutory corporate income tax rates (Corporate Tax Statistics) and employer social security contribution rates (Taxing Wages)"
+publisher: "Organisation for Economic Co-operation and Development (OECD), Centre for Tax Policy and Administration"
+source_url: "https://data-explorer.oecd.org/"
+license:
+  name: "OECD terms and conditions (re-use with attribution)"
+  url: "https://www.oecd.org/en/about/terms-conditions.html"
+redistribution: allowed-with-attribution
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: allowed-with-attribution
+  attribution_required: true
+  note: >-
+    Two OECD SDMX dataflows of the Centre for Tax Policy and Administration.
+    Corporate Tax Statistics (OECD.CTP.TPS, DSD_TAX_CIT@DF_CIT, 2.0) gives the
+    statutory corporate income tax rate by jurisdiction from 2000, with the
+    combined rate of all levels of government (measure CIT_C). Taxing Wages
+    comparative indicators (DSD_TAX_WAGES_COMP@DF_TW_COMP, 2.1) give the
+    average rate of employer social security contributions as a percentage of
+    gross wage earnings, by household type and earnings level, from 2000, for
+    OECD members. The OECD API serves only the current vintage, so responses
+    are stored as dated snapshots. The tax-wedge decomposition dataflow
+    (DSD_TAX_WAGES_DECOMP@DF_TW_DECOMP) holds only the latest year and is not
+    used for history.
+consumers:
+  - medium-research-lab/eu-tax-incidence
