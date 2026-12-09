@@ -7,17 +7,16 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **98**
-- Canonical byte-archive eligible: **98**
+- Canonical datasets: **97**
+- Canonical byte-archive eligible: **97**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **158**
+- External sources (metadata-only): **159**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
 
 | Dataset | Eligibility | Redistribution | Licence |
 | --- | --- | --- | --- |
-| `alfani-schifano-wealth-top10` | eligible | allowed | CC0 1.0 (DataverseNL release 1.2) |
 | `bls-cpi-rent-us-metros` | eligible | allowed | U.S. Government work, public domain (17 U.S.C. 105) |
 | `bnetza-kraftwerksliste-2026-12-08` | eligible | allowed | Datenlizenz Deutschland – Namensnennung – Version 2.0 (the Bundesnetzagentur licenses its .xls, .xlsx and .csv data under it unless otherwise indicated) |
 | `bnetza-onshore-wind-tenders-2026-12-06` | eligible | allowed | Datenlizenz Deutschland – Namensnennung – Version 2.0 for the .xlsx statistics, Creative Commons Namensnennung-Keine Bearbeitung 4.0 (CC BY-ND 4.0) for the results page, both under the legal notice of the Bundesnetzagentur |

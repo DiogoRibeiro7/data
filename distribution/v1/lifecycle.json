@@ -587,21 +587,6 @@
   ],
   "datasets": [
     {
-      "active_consumer_count": 0,
-      "deprecated_at": null,
-      "direct_predecessors": [],
-      "direct_replacement": null,
-      "id": "alfani-schifano-wealth-top10",
-      "migration_needed_consumer_count": 0,
-      "migration_note": null,
-      "preferred_dataset_id": "alfani-schifano-wealth-top10",
-      "replacement_chain": [
-        "alfani-schifano-wealth-top10"
-      ],
-      "status": "active",
-      "title": "Alfani and Schifano: historical top 10% wealth shares, 1820-2010 (snapshot 2026-12-09)"
-    },
-    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -2061,8 +2046,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 73,
-    "active_count": 98,
-    "canonical_dataset_count": 98,
+    "active_count": 97,
+    "canonical_dataset_count": 97,
     "current_consumer_relationship_count": 73,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

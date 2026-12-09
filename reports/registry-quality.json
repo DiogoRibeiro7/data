@@ -1,13 +1,12 @@
 {
   "canonical": {
-    "complete_license_datasets": 98,
-    "dataset_count": 98,
-    "file_count": 835,
-    "verified_checksum_files": 835
+    "complete_license_datasets": 97,
+    "dataset_count": 97,
+    "file_count": 833,
+    "verified_checksum_files": 833
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
-      "alfani-schifano-wealth-top10",
       "bnetza-kraftwerksliste-2026-12-08",
       "bnetza-onshore-wind-tenders-2026-12-06",
       "boem-offshore-wind-lease-sales-2026-12-06",
@@ -111,9 +110,8 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 98,
+    "current_dataset_count": 97,
     "datasets_added_since_baseline": [
-      "alfani-schifano-wealth-top10",
       "bls-cpi-rent-us-metros",
       "bnetza-kraftwerksliste-2026-12-08",
       "bnetza-onshore-wind-tenders-2026-12-06",
@@ -212,7 +210,6 @@
     ],
     "datasets_removed_since_baseline": [],
     "exemptions": {
-      "alfani-schifano-wealth-top10": "Acquired on 2026-12-09 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/4020e92c9193e4aab528b2cb14ffe6c0b865d9c4/acquisitions/contracts/alfani-schifano-wealth-top10.json. its consumer switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "bnetza-kraftwerksliste-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/d170b186c1c83e9c8d1292fa46e5d2c48a7a5c40/data_sources/fossil-plant-closures.json. medium-blog/fossil-plant-closures switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "bnetza-onshore-wind-tenders-2026-12-06": "Stored on 2026-12-08 from the verified copies, downloaded on 2026-12-06, of the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/9691e527378f3a84c50d959ec41a027aafbd997a/data_sources/wind-auctions-winners-curse.json. medium-blog/wind-auctions-winners-curse switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "boem-offshore-wind-lease-sales-2026-12-06": "Stored on 2026-12-08 from the verified copies, downloaded on 2026-12-06, of the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/9691e527378f3a84c50d959ec41a027aafbd997a/data_sources/wind-auctions-winners-curse.json. medium-blog/wind-auctions-winners-curse switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
@@ -267,9 +264,9 @@
       "medium-blog"
     ],
     "active_relationship_count": 73,
-    "canonical_dataset_adoption_coverage": 0.7040816326530612,
+    "canonical_dataset_adoption_coverage": 0.711340206185567,
     "canonical_datasets_with_consumers": 69,
-    "canonical_datasets_without_consumers": 29,
+    "canonical_datasets_without_consumers": 28,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -342,7 +339,6 @@
       "world-bank-wgi-2026-12-01"
     ],
     "datasets_without_consumers": [
-      "alfani-schifano-wealth-top10",
       "bnetza-kraftwerksliste-2026-12-08",
       "bnetza-onshore-wind-tenders-2026-12-06",
       "boem-offshore-wind-lease-sales-2026-12-06",
@@ -374,7 +370,6 @@
     ],
     "deprecated_relationship_count": 0,
     "exempted_datasets_without_consumers": [
-      "alfani-schifano-wealth-top10",
       "bnetza-kraftwerksliste-2026-12-08",
       "bnetza-onshore-wind-tenders-2026-12-06",
       "boem-offshore-wind-lease-sales-2026-12-06",
@@ -418,10 +413,10 @@
   "external": {
     "pinned_immutable_identity_sources": 34,
     "redistribution": {
-      "resolved": 94,
-      "unresolved": 64
+      "resolved": 93,
+      "unresolved": 66
     },
-    "source_count": 158,
+    "source_count": 159,
     "source_usage": {
       "consumer_count": 69,
       "consumer_references": 169,
@@ -513,19 +508,19 @@
       "derived-lineage": 3,
       "exact-snapshot-identity": 4,
       "historical-export-route": 1,
-      "redistribution-rights": 46
+      "redistribution-rights": 48
     },
     "external": {
-      "actionable": 42,
+      "actionable": 44,
       "terminal": 26
     },
     "legacy": {
       "actionable": 0,
       "terminal": 2
     },
-    "oldest_age_days": 64,
+    "oldest_age_days": 65,
     "oldest_review_date": "2026-10-05",
-    "total_count": 80
+    "total_count": 82
   },
   "schema_version": 1,
   "snapshots": {
