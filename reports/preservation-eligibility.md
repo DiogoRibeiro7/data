@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **101**
-- Canonical byte-archive eligible: **101**
+- Canonical datasets: **102**
+- Canonical byte-archive eligible: **102**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **175**
 - Legacy packages (metadata-only): **2**
@@ -30,6 +30,7 @@ the recorded upstream licence/terms.
 | `dgfip-dmto-rate-table-2025-05-01-archived` | eligible | allowed | Licence Ouverte / Open Licence 2.0 (Etalab), per the impots.gouv.fr legal notice |
 | `dgfip-dmto-rate-table-2025-06-01-archived` | eligible | allowed | Licence Ouverte / Open Licence 2.0 (Etalab), per the impots.gouv.fr legal notice |
 | `dgfip-dmto-rate-tables-2026-12-08` | eligible | allowed | Licence Ouverte / Open Licence 2.0 (Etalab), per the impots.gouv.fr legal notice |
+| `dgfip-dvf-residential-monthly-2026-10-12` | eligible | allowed | Licence Ouverte / Open Licence 2.0, subject to article R112 A-3 of the Livre des procédures fiscales (décret n° 2018-1350 du 28 décembre 2018) |
 | `ec-ameco-autumn-2026-2026-11-27` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU) |
 | `ec-cohesion-absorption-2026-12-01` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU) |
 | `ec-weekly-oil-bulletin-2026-12-08` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU), CC BY 4.0 |

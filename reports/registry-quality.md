@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **101**
-- Canonical files: **849**
-- Files with verified SHA-256: **849**
-- Canonical datasets with complete licence metadata: **101**
+- Canonical datasets: **102**
+- Canonical files: **851**
+- Files with verified SHA-256: **851**
+- Canonical datasets with complete licence metadata: **102**
 
 ## External sources
 
@@ -99,7 +99,7 @@ External source usage annotations:
 - Pinned contracts: **79 / 79**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **70**
-- Canonical datasets with zero active consumers: **31**
+- Canonical datasets with zero active consumers: **32**
 - Canonical dataset adoption coverage: **69%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
@@ -116,10 +116,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **101**
-- Added since baseline: **99**
+- Current canonical datasets: **102**
+- Added since baseline: **100**
 - Added with active consumers: **68**
-- Added with exemptions: **34**
+- Added with exemptions: **35**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -137,6 +137,7 @@ Datasets added since baseline:
 - `dgfip-dmto-rate-table-2025-05-01-archived`
 - `dgfip-dmto-rate-table-2025-06-01-archived`
 - `dgfip-dmto-rate-tables-2026-12-08`
+- `dgfip-dvf-residential-monthly-2026-10-12`
 - `ec-ameco-autumn-2026-2026-11-27`
 - `ec-cohesion-absorption-2026-12-01`
 - `ec-weekly-oil-bulletin-2026-12-08`
@@ -235,6 +236,7 @@ Adoption exemptions:
 - `dgfip-dmto-rate-table-2025-05-01-archived`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/8ef07dee6a0604b30a59c149c5e6a49eddec20e7/acquisitions/contracts/dgfip-dmto-rate-table-2025-05-01-archived.json. medium-research-lab/eu-tax-incidence switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `dgfip-dmto-rate-table-2025-06-01-archived`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/8ef07dee6a0604b30a59c149c5e6a49eddec20e7/acquisitions/contracts/dgfip-dmto-rate-table-2025-06-01-archived.json. medium-research-lab/eu-tax-incidence switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `dgfip-dmto-rate-tables-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/8ef07dee6a0604b30a59c149c5e6a49eddec20e7/acquisitions/contracts/dgfip-dmto-rate-tables-2026-12-08.json. medium-research-lab/eu-tax-incidence switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `dgfip-dvf-residential-monthly-2026-10-12`: Stored on 2026-12-09 as the aggregate that medium-research-lab/eu-tax-incidence Part 5 already reads (SHA-256 5b156b4de33fc6690a0028e9dd70f8b6867fcefe12acbeac41334dd341eaeb1a), built by scripts/aggregate_dvf_residential.py from the DVF delivery of 12 October 2026. The part switches to the platform table curated from it in a following change. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `ec-weekly-oil-bulletin-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/65be6e4f17f2115e657802d10e4e06d4c3492324/acquisitions/contracts/ec-weekly-oil-bulletin-2026-12-08.json. medium-research-lab/eu-tax-incidence switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `ecb-banking-concentration-2026-12-09`: Acquired on 2026-12-09 for medium-research-lab study economics/concentration-owner-class, whose research design was recorded before acquisition at https://github.com/DiogoRibeiro7/medium-research-lab/blob/1be497babc2265d966583213207286a07f65524d/studies/economics/concentration-owner-class/README.md. The lab consumes these files through data-platform-lab curation and an article-data contract in a following change. Remove this exemption when consumers/medium-research-lab records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eia-860-generators-2025-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/d170b186c1c83e9c8d1292fa46e5d2c48a7a5c40/data_sources/fossil-plant-closures.json. medium-blog/fossil-plant-closures, medium-blog/wind-farm-ageing switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.

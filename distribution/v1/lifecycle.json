@@ -830,6 +830,21 @@
       "title": "DGFiP tables of registration duty and land publicity tax rates on property sales (DMTO) by département, including the temporary 2025 rise to 5% (snapshot 2026-12-08)"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "dgfip-dvf-residential-monthly-2026-10-12",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "dgfip-dvf-residential-monthly-2026-10-12",
+      "replacement_chain": [
+        "dgfip-dvf-residential-monthly-2026-10-12"
+      ],
+      "status": "active",
+      "title": "DGFiP DVF, delivery of 12 October 2026: single-dwelling residential sales by département, month of deed, nature and type, January 2023 to June 2026 (aggregate, no personal data)"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -2154,8 +2169,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 79,
-    "active_count": 101,
-    "canonical_dataset_count": 101,
+    "active_count": 102,
+    "canonical_dataset_count": 102,
     "current_consumer_relationship_count": 79,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

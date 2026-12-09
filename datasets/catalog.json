@@ -287,6 +287,30 @@
       "path": "datasets/dgfip-dmto-rate-tables-2026-12-08"
     },
     {
+      "id": "dgfip-dvf-residential-monthly-2026-10-12",
+      "title": "DGFiP DVF, delivery of 12 October 2026: single-dwelling residential sales by département, month of deed, nature and type, January 2023 to June 2026 (aggregate, no personal data)",
+      "description": "Aggregate of the four DVF files of the delivery of 12 October 2026 (2023, 2024, 2025 and the first half of 2026), pinned by the external reference dgfip-demandes-de-valeurs-foncieres. One row per département, month of the deed, nature of sale (existing home, sale before completion) and type of dwelling (house, flat): 10,930 cells and 2,724,207 sales. A sale is rebuilt from the DVF rows of one disposition and kept when it holds exactly one dwelling, no commercial premises, a positive price and a positive built area. Each cell has the number of sales, the number with a price per square metre between 100 and 50,000 euros, and, only when that number is at least 11, the sum and median of prices, the median and quartiles of the price per square metre, the mean and standard deviation of its logarithm, and the median built area. The raw files are personal data and are not stored here.",
+      "domain": [
+        "housing",
+        "real-estate",
+        "taxation",
+        "france",
+        "europe",
+        "administrative-data"
+      ],
+      "snapshot": "Delivery of 12 October 2026 on data.gouv.fr: valeursfoncieres-2023.txt.zip, valeursfoncieres-2024.txt.zip, valeursfoncieres-2025.txt.zip and valeursfoncieres-2026-s1.txt.zip, pinned by SHA-1 and SHA-256 in external/dgfip-demandes-de-valeurs-foncieres/README.md and in scripts/aggregate_dvf_residential.py.",
+      "source": {
+        "publisher": "Direction générale des Finances publiques (DGFiP)",
+        "url": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres/"
+      },
+      "license": {
+        "name": "Licence Ouverte / Open Licence 2.0, subject to article R112 A-3 of the Livre des procédures fiscales (décret n° 2018-1350 du 28 décembre 2018)",
+        "url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/dgfip-dvf-residential-monthly-2026-10-12"
+    },
+    {
       "id": "ec-ameco-autumn-2026-2026-11-27",
       "title": "European Commission AMECO database, autumn 2026 release as re-issued on 27 November 2026 (bulk file ameco0.zip)",
       "description": "Exact bytes of AMECO's bulk download ameco0.zip, autumn 2026 economic forecast, in the re-issue whose member AMECO16.TXT is dated 27 November 2026 (the other 17 members are dated 24 November 2026). Eighteen semicolon-separated text files with every AMECO series for the EU members, candidate and partner countries and aggregates, 1960 to the forecast horizon 2028. Stored so that consumers no longer depend on the live download URL, which the Commission replaces at every forecast and re-issue.",
