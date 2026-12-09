@@ -1,0 +1,62 @@
+schema_version: 1
+
+id: eurostat-unemployment-gross-debt-2026-12-08
+title: "Eurostat: annual LFS unemployment rate (lfsa_urgan) and general government gross debt (gov_10dd_edpt1), EU-27 1995-2025, retrieved 8 December 2026"
+description: >
+  Two Eurostat API responses kept byte for byte: the annual Labour Force
+  Survey unemployment rate (ages 15 to 74, percent of the labour force) and
+  general government gross debt in percent of GDP, for the 27 member states
+  from 1995. Snapshotted for a study of lagged correlation matrices between
+  fiscal policy and macroeconomic outcomes, because Eurostat's API serves only
+  the current vintage and no registry snapshot holds complete EU-27 series for
+  either variable.
+
+domain:
+  - economics
+  - public-finance
+  - labour-market
+  - eu
+
+source:
+  publisher: "Eurostat (European Commission)"
+  url: "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
+  retrieved_at: '2026-12-08'
+  snapshot: "API responses retrieved 2026-12-08 with scripts/acquire_eurostat_unemployment_gross_debt.py; manifest SHA-256 0366c61b9389c291bcc652a8737ab10f70d169bc137307900fe82d429e446641"
+
+license:
+  name: "Eurostat free re-use policy (Commission Decision 2011/833/EU)"
+  url: "https://ec.europa.eu/eurostat/help/copyright-notice"
+  redistribution: allowed
+
+citation:
+  text: "Eurostat, datasets lfsa_urgan (10.2908/LFSA_URGAN) and gov_10dd_edpt1 (10.2908/GOV_10DD_EDPT1), retrieved 8 December 2026."
+  url: "https://ec.europa.eu/eurostat/data/database"
+
+files:
+- path: raw/lfsa_urgan.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 691b7d5c0482c0e31a90d9a0b0af04d7ccb581067bfe40b623b3f69f5b04b283
+  source_updated: '2026-10-30T23:00:00+0100'
+  notes: >-
+    Unemployment rate, percent of the labour force (PC), total sex, ages 15 to 74, all citizenships, annual, the 27 member states, 1995 onward. Eurostat flags 127 breaks in time series, clustered in 2005 and 2021. Exact Eurostat JSON-stat 2.0 response, 14193 bytes, 796 observations, upstream dataset updated 2026-10-30T23:00:00+0100, retrieved 2026-12-08T23:37:56Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_urgan?format=JSON&lang=EN&unit=PC&sex=T&age=Y15-74&citizen=TOTAL&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=1995
+- path: raw/gov_10dd_edpt1.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: f70f10824e9f5e288114934095577b50438c10de3796a2410b402847736cae05
+  source_updated: '2026-10-21T11:00:00+0200'
+  notes: >-
+    General government (S13) gross debt (GD), percent of GDP, annual, the 27 member states, 1995 onward (Denmark from 2000). Exact Eurostat JSON-stat 2.0 response, 13197 bytes, 832 observations, upstream dataset updated 2026-10-21T11:00:00+0200, retrieved 2026-12-08T23:37:57Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&lang=EN&unit=PC_GDP&sector=S13&na_item=GD&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=1995
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 0366c61b9389c291bcc652a8737ab10f70d169bc137307900fe82d429e446641
+  notes: Original acquisition manifest, not an observation response.
+
+lineage: []

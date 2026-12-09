@@ -110,6 +110,10 @@
     {
       "dataset_id": "boem-offshore-wind-lease-sales-2026-12-06",
       "rationale": "Stored on 2026-12-08 from the verified copies, downloaded on 2026-12-06, of the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/9691e527378f3a84c50d959ec41a027aafbd997a/data_sources/wind-auctions-winners-curse.json. medium-blog/wind-auctions-winners-curse switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
+    },
+    {
+      "dataset_id": "eurostat-unemployment-gross-debt-2026-12-08",
+      "rationale": "Acquired on 2026-12-08 for medium-research-lab study statistics/lagged-policy-correlations, whose research design was recorded before acquisition at https://github.com/DiogoRibeiro7/medium-research-lab/blob/aafa2c2b90a4bf2b77ac25b0b6e799d207326d15/studies/statistics/lagged-policy-correlations/README.md. The lab consumes these files through data-platform-lab curation and an article-data contract in a following change. Remove this exemption when consumers/medium-research-lab records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
     }
   ]
 }

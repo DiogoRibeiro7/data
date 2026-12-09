@@ -1,0 +1,26 @@
+{
+  "files": [
+    {
+      "bytes": 14193,
+      "dataset": "lfsa_urgan",
+      "non_null_observations": 796,
+      "path": "lfsa_urgan.json",
+      "retrieved_utc": "2026-12-08T23:37:56.721806+00:00",
+      "sha256": "691b7d5c0482c0e31a90d9a0b0af04d7ccb581067bfe40b623b3f69f5b04b283",
+      "source_updated": "2026-10-30T23:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_urgan?format=JSON&lang=EN&unit=PC&sex=T&age=Y15-74&citizen=TOTAL&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=1995"
+    },
+    {
+      "bytes": 13197,
+      "dataset": "gov_10dd_edpt1",
+      "non_null_observations": 832,
+      "path": "gov_10dd_edpt1.json",
+      "retrieved_utc": "2026-12-08T23:37:57.108176+00:00",
+      "sha256": "f70f10824e9f5e288114934095577b50438c10de3796a2410b402847736cae05",
+      "source_updated": "2026-10-21T11:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?format=JSON&lang=EN&unit=PC_GDP&sector=S13&na_item=GD&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=1995"
+    }
+  ],
+  "reuse_policy": "https://ec.europa.eu/eurostat/help/copyright-notice",
+  "source": "Eurostat"
+}
