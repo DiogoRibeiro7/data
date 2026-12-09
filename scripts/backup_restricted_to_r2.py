@@ -8,6 +8,10 @@ only those that match the pinned SHA-256, and stores them in the private R2 buck
 ``restricted/manifests/<external record>.json`` with the paths, original URLs, hashes and licence status.
 The copy is for the owner's own reproductions if an upstream file disappears. It is not published.
 
+Uploads stop at the storage cap of ``scripts/mirror_to_r2.Budget`` (8 GB by default, R2_BUDGET_GB to
+change it), so the bucket stays inside Cloudflare's free tier. A file past the cap is reported and
+not downloaded.
+
 Some hosts refuse automated downloads from servers (cepr.org answers GitHub's runners with HTTP 403).
 Such a file is reported as unreachable and the run fails, while the other sources carry on. Upload it
 once from your own machine to ``restricted/sha256/<its pinned SHA-256>``, for example with
@@ -49,10 +53,10 @@ import yaml
 
 try:  # imported as scripts.backup_restricted_to_r2 in tests, run as a script in Actions
     from scripts.acquire_contract_snapshot import download, select
-    from scripts.mirror_to_r2 import _remote_sha256, _remote_size, client_from_env
+    from scripts.mirror_to_r2 import Budget, _remote_sha256, _remote_size, client_from_env
 except ImportError:  # pragma: no cover - script execution path
     from acquire_contract_snapshot import download, select
-    from mirror_to_r2 import _remote_sha256, _remote_size, client_from_env
+    from mirror_to_r2 import Budget, _remote_sha256, _remote_size, client_from_env
 
 ROOT = Path(__file__).resolve().parents[1]
 PREFIX = "restricted"
@@ -85,12 +89,13 @@ def back_up(
     fetch: Callable[[str], bytes] = download,
     verify_all: bool = False,
     today: str | None = None,
+    budget: Budget | None = None,
 ) -> dict[str, Any]:
     """Store every file of one contract that matches its pin; report the rest without storing them."""
     record_id = request["external_record"]
     record = yaml.safe_load((root / "external" / record_id / "metadata.yaml").read_text(encoding="utf-8"))
     contract = json.loads(fetch(request["contract_url"]).decode("utf-8"))
-    stored, present, differs, unreachable, failed, files = [], [], [], [], [], []
+    stored, present, differs, unreachable, failed, over_budget, files = [], [], [], [], [], [], []
     for item in select(contract["files"], request.get("paths")):
         sha, key = item["sha256"], key_for(item["sha256"])
         size = _remote_size(client, bucket, key)
@@ -99,6 +104,9 @@ def back_up(
             if verify_all and _remote_sha256(client, bucket, key) != sha:
                 failed.append(f"{item['path']}: object in R2 does not hash to {sha}")
         else:
+            if budget is not None and not budget.allow(item["bytes"]):
+                over_budget.append(f"{item['path']}: {budget.refusal(item['bytes'])}. Not downloaded.")
+                continue
             try:
                 body = fetch(item["url"])
             except Exception as exc:  # a host that refuses the runner must not stop the other sources
@@ -128,7 +136,7 @@ def back_up(
         client.put_object(Bucket=bucket, Key=manifest_key(record_id), Body=(json.dumps(manifest, indent=1) + "\n").encode(),
                           ContentType="application/json")
     return {"record": record_id, "stored": stored, "present": present, "differs": differs,
-            "unreachable": unreachable, "failed": failed}
+            "unreachable": unreachable, "failed": failed, "over_budget": over_budget}
 
 
 def restore(client: Any, bucket: str, record: str, target: Path) -> list[Path]:
@@ -150,8 +158,9 @@ def report(results: list[dict[str, Any]], bucket: str) -> str:
     lines = [f"### Restricted R2 backups: {bucket}", ""]
     for r in results:
         lines.append(f"- {r['record']}: stored {len(r['stored'])}, already present {len(r['present'])}, "
-                     f"upstream differs {len(r['differs'])}, unreachable {len(r['unreachable'])}, failed {len(r['failed'])}")
-        lines += [f"  - {line}" for line in r["differs"] + r["unreachable"] + r["failed"]]
+                     f"upstream differs {len(r['differs'])}, unreachable {len(r['unreachable'])}, failed {len(r['failed'])}, "
+                     f"over the storage cap {len(r.get('over_budget', []))}")
+        lines += [f"  - {line}" for line in r["differs"] + r["unreachable"] + r["failed"] + r.get("over_budget", [])]
     return "\n".join(lines) + "\n"
 
 
@@ -166,13 +175,14 @@ def main() -> int:
         for path in restore(client, bucket, args.restore, args.to):
             print(f"restored {path}")
         return 0
-    results = [back_up(client, bucket, request, verify_all=args.verify_all) for request in load_requests()]
-    text = report(results, bucket)
+    budget = Budget.from_bucket(client, bucket)
+    results = [back_up(client, bucket, request, verify_all=args.verify_all, budget=budget) for request in load_requests()]
+    text = report(results, bucket) + budget.line() + "\n"
     print(text)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as handle:
             handle.write(text)
-    return 1 if any(r["differs"] or r["unreachable"] or r["failed"] for r in results) else 0
+    return 1 if any(r["differs"] or r["unreachable"] or r["failed"] or r["over_budget"] for r in results) else 0
 
 
 if __name__ == "__main__":

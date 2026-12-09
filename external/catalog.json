@@ -181,10 +181,10 @@
       "publisher": "Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen",
       "source_url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Wind_Onshore/start.html",
       "license": {
-        "name": "Datenlizenz Deutschland – Namensnennung – Version 2.0 for the .xlsx statistics; the results page is © Bundesnetzagentur",
-        "url": "https://www.govdata.de/dl-de/by-2-0"
+        "name": "Datenlizenz Deutschland – Namensnennung – Version 2.0 for the .xlsx statistics, Creative Commons Namensnennung-Keine Bearbeitung 4.0 (CC BY-ND 4.0) for the results page, both under the legal notice of the Bundesnetzagentur",
+        "url": "https://www.bundesnetzagentur.de/DE/Service/Impressum/start.html"
       },
-      "redistribution": "dataset-specific",
+      "redistribution": "allowed-with-attribution",
       "storage": "authoritative-upstream",
       "consumers": [
         "medium-blog/wind-auctions-winners-curse"
@@ -1562,8 +1562,8 @@
       "publisher": "New York State Energy Research and Development Authority (NYSERDA), on data.ny.gov",
       "source_url": "https://data.ny.gov/d/dprp-55ye",
       "license": {
-        "name": "Open NY terms of use (no dataset licence stated)",
-        "url": "https://data.ny.gov/"
+        "name": "OPEN-NY Terms of Use of 8 March 2013 (no dataset licence stated, text of the terms not yet checked)",
+        "url": "https://data.ny.gov/dataset/OPEN-NY-Terms-Of-Use/77gx-ii52"
       },
       "redistribution": "unresolved",
       "storage": "authoritative-upstream",

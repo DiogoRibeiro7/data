@@ -1,0 +1,6 @@
+{
+  "external_record": "nyserda-large-scale-renewables",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/9691e527378f3a84c50d959ec41a027aafbd997a/data_sources/wind-auctions-winners-curse.json",
+  "reason": "The dataset has no licence of its own and the text of the OPEN-NY Terms of Use has not been checked, so the bytes cannot be stored in the public registry yet. NYSERDA refreshes the table in place.",
+  "paths": ["nyserda_"]
+}
