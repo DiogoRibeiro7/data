@@ -1,0 +1,37 @@
+schema_version: 1
+status: external-reference
+id: nosql-labs-wine-quality
+title: 'Wine Quality (Cortez et al., 2009): red and white wine physicochemical tests with quality scores'
+publisher: 'Copy kept in DiogoRibeiro7/nosql-databases-labs, upstream: the UCI Machine Learning Repository''s
+  Wine Quality data set (Cortez et al., 2009), per its winequality.names'
+source_url: https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/wine_quality
+source_commit: 406a8b1078c24a5891fb5e6ef8253a2b9f481697
+source_path: data/wine_quality/
+redistribution: unresolved
+storage: authoritative-upstream-pinned-snapshot
+usage:
+  storage: pinned-git-history-and-private-r2-copy
+  redistribution: unresolved
+  attribution_required: true
+  note: >-
+    4 files, 1.7 MB, pinned at commit 406a8b1078c24a5891fb5e6ef8253a2b9f481697 of DiogoRibeiro7/nosql-databases-labs
+    (folder data/wine_quality/), which dropped the folder from develop in December 2026 because no lab
+    used it. Since 2026-12-09 a private copy of every file is kept in the registry's R2 bucket only (restricted/,
+    requested in private-backups/nosql-labs-wine-quality.json), and it is not redistributed. The data-platform-lab
+    inventory configs/nosql-teaching-datasets-sources.json lists each file's URL, size and SHA-256.
+resolution:
+  review_status: terminal
+  last_reviewed: 2026-12-09
+  blocker_category: exact-snapshot-identity
+  blocker_summary: >-
+    The copy carries the authors' winequality.names, which asks for a citation, but its bytes were never
+    compared with the files and licence the UCI repository publishes now.
+  evidence:
+  - https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/wine_quality
+  - https://github.com/DiogoRibeiro7/nosql-databases-labs/blob/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/wine_quality/winequality.names
+  reviewer_note: >-
+    No project reads these files, so the copy stays private instead of being researched now.
+  next_action: >-
+    Reopen only if a project needs the data, and then compare with the UCI files and, if they match and
+    the licence allows, promote a canonical snapshot.
+  terminal: true

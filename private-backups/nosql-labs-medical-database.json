@@ -1,0 +1,8 @@
+{
+  "external_record": "nosql-labs-medical-database",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/data-platform-lab/71f3cf383430aa94824d47f5f22af95015485861/configs/nosql-teaching-datasets-sources.json",
+  "reason": "MIT, so the bytes could be stored here, but no project reads them. The private copy keeps all fifteen datasets that left nosql-databases-labs restorable from one place.",
+  "paths": [
+    "data/medical_database/"
+  ]
+}

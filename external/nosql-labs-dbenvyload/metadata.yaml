@@ -1,0 +1,34 @@
+schema_version: 1
+status: external-reference
+id: nosql-labs-dbenvyload
+title: DBEnvyLoad load-testing collections (customers, orders, products) as a mongodump
+publisher: 'Copy kept in DiogoRibeiro7/nosql-databases-labs, upstream: not recorded'
+source_url: https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/DBEnvyLoad
+source_commit: 406a8b1078c24a5891fb5e6ef8253a2b9f481697
+source_path: data/DBEnvyLoad/
+redistribution: unresolved
+storage: authoritative-upstream-pinned-snapshot
+usage:
+  storage: pinned-git-history-and-private-r2-copy
+  redistribution: unresolved
+  note: >-
+    6 files, 49.7 MB, pinned at commit 406a8b1078c24a5891fb5e6ef8253a2b9f481697 of DiogoRibeiro7/nosql-databases-labs
+    (folder data/DBEnvyLoad/), which dropped the folder from develop in December 2026 because no lab used
+    it. Since 2026-12-09 a private copy of every file is kept in the registry's R2 bucket only (restricted/,
+    requested in private-backups/nosql-labs-dbenvyload.json), and it is not redistributed. The data-platform-lab
+    inventory configs/nosql-teaching-datasets-sources.json lists each file's URL, size and SHA-256.
+resolution:
+  review_status: terminal
+  last_reviewed: 2026-12-09
+  blocker_category: authoritative-source-identity
+  blocker_summary: >-
+    The folder was added to the course repository in December 2025 without any note of where the collections
+    came from, so neither the upstream nor its terms are known.
+  evidence:
+  - https://github.com/DiogoRibeiro7/nosql-databases-labs/tree/406a8b1078c24a5891fb5e6ef8253a2b9f481697/data/DBEnvyLoad
+  - https://github.com/DiogoRibeiro7/nosql-databases-labs/commit/e060fff6b026537ffbfeeb3dde306eadabd7c381
+  reviewer_note: >-
+    No project reads these files, so the copy stays private instead of being researched now.
+  next_action: >-
+    Reopen only if the origin is found or a project needs these collections as public bytes.
+  terminal: true
