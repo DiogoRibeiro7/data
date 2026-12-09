@@ -812,6 +812,21 @@
       "title": "European Commission Weekly Oil Bulletin: consumer prices of petroleum products with and without taxes, EU member states, weekly from 2005 (snapshot 2026-12-08)"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "ecb-banking-concentration-2026-12-09",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "ecb-banking-concentration-2026-12-09",
+      "replacement_chain": [
+        "ecb-banking-concentration-2026-12-09"
+      ],
+      "status": "active",
+      "title": "ECB structural financial indicators: share of the five largest credit institutions in total assets (CR5) and Herfindahl index of total assets, EU-27 2008-2025, retrieved 9 December 2026"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -960,6 +975,21 @@
       ],
       "status": "active",
       "title": "Who controls Europe's first-division football clubs, 2026/27: big five leagues and Liga Portugal"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eurostat-business-size-self-employment-2026-12-09",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-business-size-self-employment-2026-12-09",
+      "replacement_chain": [
+        "eurostat-business-size-self-employment-2026-12-09"
+      ],
+      "status": "active",
+      "title": "Eurostat: structural business statistics by employment size class (2008-2020 and from 2021), LFS self-employment and employment by NACE section, and population aged 15-64, EU-27, retrieved 9 December 2026"
     },
     {
       "active_consumer_count": 1,
@@ -2046,8 +2076,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 73,
-    "active_count": 97,
-    "canonical_dataset_count": 97,
+    "active_count": 99,
+    "canonical_dataset_count": 99,
     "current_consumer_relationship_count": 73,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

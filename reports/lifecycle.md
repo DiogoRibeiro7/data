@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **97**
-- Active: **97**
+- Canonical datasets: **99**
+- Active: **99**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -36,6 +36,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `ec-ameco-autumn-2026-2026-11-27` | active | -- | ec-ameco-autumn-2026-2026-11-27 | 1 | 0 |
 | `ec-cohesion-absorption-2026-12-01` | active | -- | ec-cohesion-absorption-2026-12-01 | 1 | 0 |
 | `ec-weekly-oil-bulletin-2026-12-08` | active | -- | ec-weekly-oil-bulletin-2026-12-08 | 0 | 0 |
+| `ecb-banking-concentration-2026-12-09` | active | -- | ecb-banking-concentration-2026-12-09 | 0 | 0 |
 | `ecb-distributional-wealth-accounts-2026-12-01` | active | -- | ecb-distributional-wealth-accounts-2026-12-01 | 1 | 0 |
 | `eia-860-generators-2025-2026-12-08` | active | -- | eia-860-generators-2025-2026-12-08 | 0 | 0 |
 | `eia-923-generation-2025-2026-12-08` | active | -- | eia-923-generation-2025-2026-12-08 | 0 | 0 |
@@ -46,6 +47,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07` | active | -- | energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07 | 0 | 0 |
 | `ens-stamdataregister-vindkraftanlaeg-2026-12-08` | active | -- | ens-stamdataregister-vindkraftanlaeg-2026-12-08 | 0 | 0 |
 | `european-football-club-control-2026-27` | active | -- | european-football-club-control-2026-27 | 1 | 0 |
+| `eurostat-business-size-self-employment-2026-12-09` | active | -- | eurostat-business-size-self-employment-2026-12-09 | 0 | 0 |
 | `eurostat-debt-adjustment-incidence-2026-12-01` | active | -- | eurostat-debt-adjustment-incidence-2026-12-01 | 1 | 0 |
 | `eurostat-engel-basic-needs-2026-12-06` | active | -- | eurostat-engel-basic-needs-2026-12-06 | 1 | 0 |
 | `eurostat-eu-convergence-education` | active | -- | eurostat-eu-convergence-education | 1 | 0 |

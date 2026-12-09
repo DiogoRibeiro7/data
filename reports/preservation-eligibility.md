@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **97**
-- Canonical byte-archive eligible: **97**
+- Canonical datasets: **99**
+- Canonical byte-archive eligible: **99**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **158**
 - Legacy packages (metadata-only): **2**
@@ -32,6 +32,7 @@ the recorded upstream licence/terms.
 | `ec-ameco-autumn-2026-2026-11-27` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU) |
 | `ec-cohesion-absorption-2026-12-01` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU) |
 | `ec-weekly-oil-bulletin-2026-12-08` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU), CC BY 4.0 |
+| `ecb-banking-concentration-2026-12-09` | eligible | allowed | ECB statistics reuse policy (attribution required) |
 | `ecb-distributional-wealth-accounts-2026-12-01` | eligible | allowed | ECB statistics reuse policy (attribution required) |
 | `eia-860-generators-2025-2026-12-08` | eligible | allowed | U.S. federal government work (public domain) |
 | `eia-923-generation-2025-2026-12-08` | eligible | allowed | U.S. federal government work (public domain) |
@@ -42,6 +43,7 @@ the recorded upstream licence/terms.
 | `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07` | eligible | allowed | CC BY 4.0 (Energy-Charts API default; per-response licence field governs) |
 | `ens-stamdataregister-vindkraftanlaeg-2026-12-08` | eligible | allowed | Terms of ens.dk: material other than images may be copied free of charge, with Energistyrelsen named as the source and without altering its content |
 | `european-football-club-control-2026-27` | eligible | allowed | CC BY 4.0 |
+| `eurostat-business-size-self-employment-2026-12-09` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-debt-adjustment-incidence-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-engel-basic-needs-2026-12-06` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-eu-convergence-education` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |

@@ -168,6 +168,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "ecb-banking-concentration-2026-12-09",
+      "license_name": "ECB statistics reuse policy (attribution required)",
+      "metadata_path": "datasets/ecb-banking-concentration-2026-12-09/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "ECB structural financial indicators: share of the five largest credit institutions in total assets (CR5) and Herfindahl index of total assets, EU-27 2008-2025, retrieved 9 December 2026"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "ecb-distributional-wealth-accounts-2026-12-01",
       "license_name": "ECB statistics reuse policy (attribution required)",
       "metadata_path": "datasets/ecb-distributional-wealth-accounts-2026-12-01/metadata.yaml",
@@ -255,6 +264,15 @@
       "reason": "canonical metadata explicitly permits redistribution",
       "redistribution": "allowed",
       "title": "Who controls Europe's first-division football clubs, 2026/27: big five leagues and Liga Portugal"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "eurostat-business-size-self-employment-2026-12-09",
+      "license_name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+      "metadata_path": "datasets/eurostat-business-size-self-employment-2026-12-09/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Eurostat: structural business statistics by employment size class (2008-2020 and from 2021), LFS self-employment and employment by NACE section, and population aged 15-64, EU-27, retrieved 9 December 2026"
     },
     {
       "byte_archive_eligibility": "eligible",
@@ -1878,8 +1896,8 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 97,
-    "canonical_dataset_count": 97,
+    "canonical_byte_archive_eligible_count": 99,
+    "canonical_dataset_count": 99,
     "canonical_metadata_only_count": 0,
     "external_metadata_only_count": 158,
     "external_source_count": 158,

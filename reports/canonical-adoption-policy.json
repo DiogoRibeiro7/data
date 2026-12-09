@@ -130,6 +130,14 @@
     {
       "dataset_id": "eurostat-unemployment-gross-debt-2026-12-08",
       "rationale": "Acquired on 2026-12-08 for medium-research-lab study statistics/lagged-policy-correlations, whose research design was recorded before acquisition at https://github.com/DiogoRibeiro7/medium-research-lab/blob/aafa2c2b90a4bf2b77ac25b0b6e799d207326d15/studies/statistics/lagged-policy-correlations/README.md. The lab consumes these files through data-platform-lab curation and an article-data contract in a following change. Remove this exemption when consumers/medium-research-lab records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
+    },
+    {
+      "dataset_id": "eurostat-business-size-self-employment-2026-12-09",
+      "rationale": "Acquired on 2026-12-09 for medium-research-lab study economics/concentration-owner-class, whose research design was recorded before acquisition at https://github.com/DiogoRibeiro7/medium-research-lab/blob/1be497babc2265d966583213207286a07f65524d/studies/economics/concentration-owner-class/README.md. The lab consumes these files through data-platform-lab curation and an article-data contract in a following change. Remove this exemption when consumers/medium-research-lab records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
+    },
+    {
+      "dataset_id": "ecb-banking-concentration-2026-12-09",
+      "rationale": "Acquired on 2026-12-09 for medium-research-lab study economics/concentration-owner-class, whose research design was recorded before acquisition at https://github.com/DiogoRibeiro7/medium-research-lab/blob/1be497babc2265d966583213207286a07f65524d/studies/economics/concentration-owner-class/README.md. The lab consumes these files through data-platform-lab curation and an article-data contract in a following change. Remove this exemption when consumers/medium-research-lab records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
     }
   ]
 }

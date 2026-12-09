@@ -1,0 +1,118 @@
+schema_version: 1
+
+id: eurostat-business-size-self-employment-2026-12-09
+title: "Eurostat: structural business statistics by employment size class (2008-2020 and from 2021), LFS self-employment and employment by NACE section, and population aged 15-64, EU-27, retrieved 9 December 2026"
+description: >
+  Eight Eurostat API responses kept byte for byte: the four structural business
+  statistics tables by employment size class for 2008 to 2020 (industry,
+  construction, distributive trades, services), the size-class table compiled
+  from 2021 under the European business statistics regulation, Labour Force
+  Survey self-employment with and without employees and employment by NACE
+  section, and population aged 15 to 64, for the 27 member states. Snapshotted
+  for a study of market concentration and the owners of their own work,
+  because no registry snapshot holds business statistics by size class or
+  self-employment by industry, and the API serves only the current vintage.
+
+domain:
+  - economics
+  - business-structure
+  - labour-market
+  - eu
+
+source:
+  publisher: "Eurostat (European Commission)"
+  url: "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
+  retrieved_at: '2026-12-09'
+  snapshot: "API responses retrieved 2026-12-09 with scripts/acquire_eurostat_business_size_self_employment.py; manifest SHA-256 4350e48d912d07a3865f622989b6bef3fc916555a99e8bc76c1d306a42f3dd47"
+
+license:
+  name: "Eurostat free re-use policy (Commission Decision 2011/833/EU)"
+  url: "https://ec.europa.eu/eurostat/help/copyright-notice"
+  redistribution: allowed
+
+citation:
+  text: "Eurostat, datasets sbs_sc_ind_r2, sbs_sc_con_r2, sbs_sc_dt_r2, sbs_sc_1b_se_r2, sbs_sc_ovw, lfsa_esgan2, lfsa_egan2 and demo_pjanbroad, retrieved 9 December 2026."
+  url: "https://ec.europa.eu/eurostat/data/database"
+
+files:
+- path: raw/sbs_sc_ind_r2.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 86a94d3e0a51332079e38b929941e35c9ac888b144290e388040669c5dcb9970
+  source_updated: '2024-03-01T23:00:00+0100'
+  notes: >-
+    Structural business statistics, industry (NACE Rev. 2 sections B to E and their divisions) by employment size class: enterprises (V11110), persons employed (V16110) and turnover (V12110), size classes total, 0-9, 10-19, 20-49, 50-249 and 250 or more, the 27 member states, 2008 to 2020 (the table ends in 2020). Exact Eurostat JSON-stat 2.0 response, 3322485 bytes, 202032 observations, upstream dataset updated 2024-03-01T23:00:00+0100, retrieved 2026-12-09T14:56:36Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ind_r2?format=JSON&lang=EN&nace_r2=B&nace_r2=B05&nace_r2=B06&nace_r2=B07&nace_r2=B08&nace_r2=B09&nace_r2=C&nace_r2=C10&nace_r2=C11&nace_r2=C12&nace_r2=C13&nace_r2=C14&nace_r2=C15&nace_r2=C16&nace_r2=C17&nace_r2=C18&nace_r2=C19&nace_r2=C20&nace_r2=C21&nace_r2=C22&nace_r2=C23&nace_r2=C24&nace_r2=C25&nace_r2=C26&nace_r2=C27&nace_r2=C28&nace_r2=C29&nace_r2=C30&nace_r2=C31&nace_r2=C32&nace_r2=C33&nace_r2=D&nace_r2=D35&nace_r2=E&nace_r2=E36&nace_r2=E37&nace_r2=E38&nace_r2=E39&indic_sb=V11110&indic_sb=V16110&indic_sb=V12110&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=2008
+- path: raw/sbs_sc_con_r2.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 72b51d4bff0da8aa0e00a64b00ad9c3cf26c3c42d86b04b4f41fd71b5a927b37
+  source_updated: '2024-03-01T23:00:00+0100'
+  notes: >-
+    Structural business statistics, construction (section F and its divisions) by employment size class: V11110, V16110, V12110, size classes total, 0-9, 10-19, 20-49, 50-249 and 250 or more, the 27 member states, 2008 to 2020. Exact Eurostat JSON-stat 2.0 response, 354731 bytes, 23511 observations, upstream dataset updated 2024-03-01T23:00:00+0100, retrieved 2026-12-09T14:56:38Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_con_r2?format=JSON&lang=EN&nace_r2=F&nace_r2=F41&nace_r2=F42&nace_r2=F43&indic_sb=V11110&indic_sb=V16110&indic_sb=V12110&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=2008
+- path: raw/sbs_sc_dt_r2.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 9fc23f7d877d7624ea7cc2d2c744c30dc025b83e31b8113eaca0ed61771a3f5f
+  source_updated: '2024-03-01T23:00:00+0100'
+  notes: >-
+    Structural business statistics, distributive trades (section G and divisions G45, G46, G47) by employment size class: V11110, V16110, V12110, size classes total, 0-1, 2-9, 10-19, 20-49, 50-249 and 250 or more, the 27 member states, 2008 to 2020. Exact Eurostat JSON-stat 2.0 response, 433406 bytes, 28235 observations, upstream dataset updated 2024-03-01T23:00:00+0100, retrieved 2026-12-09T14:56:40Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_dt_r2?format=JSON&lang=EN&nace_r2=G&nace_r2=G45&nace_r2=G46&nace_r2=G47&indic_sb=V11110&indic_sb=V16110&indic_sb=V12110&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=2008
+- path: raw/sbs_sc_1b_se_r2.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: e7cf401cdc0d2190e9b604a7b9e00474ccd31b3685303f07685d1bc7f88925c9
+  source_updated: '2024-03-01T23:00:00+0100'
+  notes: >-
+    Structural business statistics, services (sections H to N and their divisions, plus S95) by employment size class: V11110, V16110, V12110, size classes total, 0-1, 2-9, 10-19, 20-49, 50-249 and 250 or more, the 27 member states, 2008 to 2020. Exact Eurostat JSON-stat 2.0 response, 3640310 bytes, 220370 observations, upstream dataset updated 2024-03-01T23:00:00+0100, retrieved 2026-12-09T14:56:48Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_1b_se_r2?format=JSON&lang=EN&nace_r2=H&nace_r2=H49&nace_r2=H50&nace_r2=H51&nace_r2=H52&nace_r2=H53&nace_r2=I&nace_r2=I55&nace_r2=I56&nace_r2=J&nace_r2=J58&nace_r2=J59&nace_r2=J60&nace_r2=J61&nace_r2=J62&nace_r2=J63&nace_r2=L&nace_r2=L68&nace_r2=M&nace_r2=M69&nace_r2=M70&nace_r2=M71&nace_r2=M72&nace_r2=M73&nace_r2=M74&nace_r2=M75&nace_r2=N&nace_r2=N77&nace_r2=N78&nace_r2=N79&nace_r2=N80&nace_r2=N81&nace_r2=N82&nace_r2=S95&indic_sb=V11110&indic_sb=V16110&indic_sb=V12110&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=2008
+- path: raw/sbs_sc_ovw.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 4ac584721bed1d8bcf81f216b65e125af5c1e8936431941297371d9d21037db0
+  source_updated: '2026-09-30T11:00:00+0200'
+  notes: >-
+    Enterprise statistics by size class and NACE Rev. 2 activity from 2021 (European business statistics regulation): enterprises (ENT_NR), persons employed (EMP_NR), employees (SAL_NR) and net turnover (NETTUR_MEUR), sections B to N and their divisions plus S95, all size classes, the 27 member states, 2021 onward. Breaks with the 2008-2020 tables. Exact Eurostat JSON-stat 2.0 response, 3038507 bytes, 190991 observations, upstream dataset updated 2026-09-30T11:00:00+0200, retrieved 2026-12-09T14:56:55Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_sc_ovw?format=JSON&lang=EN&nace_r2=B&nace_r2=B05&nace_r2=B06&nace_r2=B07&nace_r2=B08&nace_r2=B09&nace_r2=C&nace_r2=C10&nace_r2=C11&nace_r2=C12&nace_r2=C13&nace_r2=C14&nace_r2=C15&nace_r2=C16&nace_r2=C17&nace_r2=C18&nace_r2=C19&nace_r2=C20&nace_r2=C21&nace_r2=C22&nace_r2=C23&nace_r2=C24&nace_r2=C25&nace_r2=C26&nace_r2=C27&nace_r2=C28&nace_r2=C29&nace_r2=C30&nace_r2=C31&nace_r2=C32&nace_r2=C33&nace_r2=D&nace_r2=D35&nace_r2=E&nace_r2=E36&nace_r2=E37&nace_r2=E38&nace_r2=E39&nace_r2=F&nace_r2=F41&nace_r2=F42&nace_r2=F43&nace_r2=G&nace_r2=G45&nace_r2=G46&nace_r2=G47&nace_r2=H&nace_r2=H49&nace_r2=H50&nace_r2=H51&nace_r2=H52&nace_r2=H53&nace_r2=I&nace_r2=I55&nace_r2=I56&nace_r2=J&nace_r2=J58&nace_r2=J59&nace_r2=J60&nace_r2=J61&nace_r2=J62&nace_r2=J63&nace_r2=K&nace_r2=K64&nace_r2=K65&nace_r2=K66&nace_r2=L&nace_r2=L68&nace_r2=M&nace_r2=M69&nace_r2=M70&nace_r2=M71&nace_r2=M72&nace_r2=M73&nace_r2=M74&nace_r2=M75&nace_r2=N&nace_r2=N77&nace_r2=N78&nace_r2=N79&nace_r2=N80&nace_r2=N81&nace_r2=N82&nace_r2=S95&indic_sbs=ENT_NR&indic_sbs=EMP_NR&indic_sbs=SAL_NR&indic_sbs=NETTUR_MEUR&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=2021
+- path: raw/lfsa_esgan2.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: a5e7d896c3f2fa1e8b6dcc357bdde9eb4adec18347c18fd66ec1fc1454e8bbe0
+  source_updated: '2026-10-30T11:00:00+0100'
+  notes: >-
+    Labour Force Survey, self-employed persons (SELF), with employees (SELF_S) and without employees (SELF_NS), by NACE Rev. 2 section, ages 15 and over, total sex, thousands, the 27 member states, 2008 onward. Exact Eurostat JSON-stat 2.0 response, 446293 bytes, 21020 observations, upstream dataset updated 2026-10-30T11:00:00+0100, retrieved 2026-12-09T14:56:58Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_esgan2?format=JSON&lang=EN&unit=THS_PER&sex=T&age=Y_GE15&wstatus=SELF&wstatus=SELF_S&wstatus=SELF_NS&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=2008
+- path: raw/lfsa_egan2.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 8b5b9da4bba4668c3eebb61fdad290627baa0d438845ba7deca7f90a0c15c46e
+  source_updated: '2026-10-30T11:00:00+0100'
+  notes: >-
+    Labour Force Survey, employment by NACE Rev. 2 section, ages 15 and over, total sex, thousands, the 27 member states, 2008 onward. Exact Eurostat JSON-stat 2.0 response, 167271 bytes, 10443 observations, upstream dataset updated 2026-10-30T11:00:00+0100, retrieved 2026-12-09T14:56:59Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egan2?format=JSON&lang=EN&unit=THS_PER&sex=T&age=Y_GE15&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=2008
+- path: raw/demo_pjanbroad.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 030fafa43b7f58c15c2a040588f4c55f5b6929fc0ff809c78f6fa8c03f11b208
+  source_updated: '2026-11-26T11:00:00+0100'
+  notes: >-
+    Population on 1 January aged 15 to 64, total sex, number, the 27 member states, 2008 onward. Exact Eurostat JSON-stat 2.0 response, 10926 bytes, 486 observations, upstream dataset updated 2026-11-26T11:00:00+0100, retrieved 2026-12-09T14:57:00Z. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjanbroad?format=JSON&lang=EN&unit=NR&sex=T&age=Y15-64&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&sinceTimePeriod=2008
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 4350e48d912d07a3865f622989b6bef3fc916555a99e8bc76c1d306a42f3dd47
+  notes: Original acquisition manifest, not an observation response.
+
+lineage: []
