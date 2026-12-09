@@ -41,6 +41,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 5547ec32a1a520cf50ffaefe6f2dc043120b081eb516a90d2efd898186691ed0
+  source_updated: '2026-11-11'
   notes: 'Unmodified API bytes; 279366 bytes; retrieved 2026-12-09T17:38:41.927997+00:00; URL: https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;CZE;DEU;DNK;ESP;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;JPN;LTU;LUX;LVA;MLT;NLD;POL;PRT;ROU;SVK;SVN;SWE;USA/indicator/NE.CON.PRVT.PP.KD?format=json&source=2&date=1995%3A2025&per_page=1000&page=1'
 - path: raw/NY.GDP.MKTP.PP.KD.metadata.json
   role: raw
@@ -55,6 +56,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 9a366ad6717d014f18ccdc90ac76378500884ed4256d2fb34c4ebaf14de15600
+  source_updated: '2026-11-11'
   notes: 'Unmodified API bytes; 231851 bytes; retrieved 2026-12-09T17:38:41.394130+00:00; URL: https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;CZE;DEU;DNK;ESP;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;JPN;LTU;LUX;LVA;MLT;NLD;POL;PRT;ROU;SVK;SVN;SWE;USA/indicator/NY.GDP.MKTP.PP.KD?format=json&source=2&date=1995%3A2025&per_page=1000&page=1'
 - path: raw/SI.POV.GINI.metadata.json
   role: raw
@@ -69,6 +71,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 96707e496d44f29a3792500a17cf2134b3873a81b59c86bf818fcfdd725a601b
+  source_updated: '2026-11-11'
   notes: 'Unmodified API bytes; 184226 bytes; retrieved 2026-12-09T17:38:43.738990+00:00; URL: https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;CZE;DEU;DNK;ESP;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;JPN;LTU;LUX;LVA;MLT;NLD;POL;PRT;ROU;SVK;SVN;SWE;USA/indicator/SI.POV.GINI?format=json&source=2&date=1995%3A2025&per_page=1000&page=1'
 - path: raw/SL.EMP.TOTL.SP.ZS.metadata.json
   role: raw
@@ -83,6 +86,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: a9f4aa6683130b64ee4363d25fe6b71b268dcf256bf85ef907fa2321a5c8558b
+  source_updated: '2026-11-11'
   notes: 'Unmodified API bytes; 250997 bytes; retrieved 2026-12-09T17:38:42.421383+00:00; URL: https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;CZE;DEU;DNK;ESP;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;JPN;LTU;LUX;LVA;MLT;NLD;POL;PRT;ROU;SVK;SVN;SWE;USA/indicator/SL.EMP.TOTL.SP.ZS?format=json&source=2&date=1995%3A2025&per_page=1000&page=1'
 - path: raw/SP.DYN.LE00.IN.metadata.json
   role: raw
@@ -97,6 +101,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 40154ac33f353c407496b8daec17e685f3dfda543a152db6499b0192bd2ae44b
+  source_updated: '2026-11-11'
   notes: 'Unmodified API bytes; 226701 bytes; retrieved 2026-12-09T17:38:44.301061+00:00; URL: https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;CZE;DEU;DNK;ESP;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;JPN;LTU;LUX;LVA;MLT;NLD;POL;PRT;ROU;SVK;SVN;SWE;USA/indicator/SP.DYN.LE00.IN?format=json&source=2&date=1995%3A2025&per_page=1000&page=1'
 - path: raw/SP.POP.0014.TO.ZS.metadata.json
   role: raw
@@ -111,6 +116,7 @@ files:
   encoding: utf-8
   compression: null
   sha256: 330d477a2e4376848f50b89f96cb5adc8215df51409e19a29badfd00fcffe559
+  source_updated: '2026-11-11'
   notes: 'Unmodified API bytes; 235828 bytes; retrieved 2026-12-09T17:38:42.973108+00:00; URL: https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;CZE;DEU;DNK;ESP;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;JPN;LTU;LUX;LVA;MLT;NLD;POL;PRT;ROU;SVK;SVN;SWE;USA/indicator/SP.POP.0014.TO.ZS?format=json&source=2&date=1995%3A2025&per_page=1000&page=1'
 - path: raw/acquisition-manifest.json
   role: raw

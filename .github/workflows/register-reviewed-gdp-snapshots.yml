@@ -76,8 +76,10 @@ jobs:
         run: |
           if [ "$PROFILE" = european-paradox ]; then
             python scripts/promote_reviewed_gdp_snapshots.py --european-paradox "$PARADOX_CANDIDATE"
+            python scripts/source_vintage.py --write --dataset world-bank-wdi-european-paradox-2026-12-09
           else
             python scripts/promote_reviewed_gdp_snapshots.py --wdi "$WDI_CANDIDATE" --cwon "$CWON_CANDIDATE"
+            python scripts/source_vintage.py --write --dataset world-bank-wdi-gdp-resilience-2026-11-26 --dataset world-bank-cwon-2024-gdp-resilience-2026-11-26
           fi
           git add datasets reports
       - name: Regenerate registry outputs
@@ -93,6 +95,7 @@ jobs:
           python scripts/generate_static_distribution.py --write
       - name: Verify full registry
         run: |
+          python scripts/source_vintage.py --check
           python -m unittest discover -s tests -v
           python scripts/validate_repository.py
           python scripts/generate_external_catalog.py
