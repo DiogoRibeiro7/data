@@ -150,6 +150,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "dgfip-dvf-residential-monthly-2026-10-12",
+      "license_name": "Licence Ouverte / Open Licence 2.0, subject to article R112 A-3 of the Livre des procédures fiscales (décret n° 2018-1350 du 28 décembre 2018)",
+      "metadata_path": "datasets/dgfip-dvf-residential-monthly-2026-10-12/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "DGFiP DVF, delivery of 12 October 2026: single-dwelling residential sales by département, month of deed, nature and type, January 2023 to June 2026 (aggregate, no personal data)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "ec-ameco-autumn-2026-2026-11-27",
       "license_name": "Commission reuse policy (Commission Decision 2011/833/EU)",
       "metadata_path": "datasets/ec-ameco-autumn-2026-2026-11-27/metadata.yaml",
@@ -2025,8 +2034,8 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 102,
-    "canonical_dataset_count": 102,
+    "canonical_byte_archive_eligible_count": 103,
+    "canonical_dataset_count": 103,
     "canonical_metadata_only_count": 0,
     "external_metadata_only_count": 175,
     "external_source_count": 175,

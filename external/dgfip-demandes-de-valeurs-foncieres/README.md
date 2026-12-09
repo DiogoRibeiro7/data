@@ -30,3 +30,7 @@ The same delivery also has `valeursfoncieres-2021-s2.txt.zip` and `valeursfoncie
 ## Consumer contracts
 
 - `medium-research-lab/eu-tax-incidence`, Part 5 (French property transfer duties, 2025): residential sales aggregated by département, month of deed and type (house, flat), 2023 to June 2026, on a GitHub-hosted runner. Only the aggregate leaves the runner.
+
+## Stored aggregate
+
+The residential aggregate of this delivery is stored as [`dgfip-dvf-residential-monthly-2026-10-12`](../../datasets/dgfip-dvf-residential-monthly-2026-10-12/) (no personal data), built by `scripts/aggregate_dvf_residential.py` and rebuilt from these files by the workflow `verify-dvf-residential-aggregate.yml`.

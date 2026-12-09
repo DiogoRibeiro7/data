@@ -1,0 +1,78 @@
+schema_version: 1
+id: dgfip-dvf-residential-monthly-2026-10-12
+title: 'DGFiP DVF, delivery of 12 October 2026: single-dwelling residential sales by département, month of deed, nature
+  and type, January 2023 to June 2026 (aggregate, no personal data)'
+description: 'Aggregate of the four DVF files of the delivery of 12 October 2026 (2023, 2024, 2025 and the first half of 2026),
+  pinned by the external reference dgfip-demandes-de-valeurs-foncieres. One row per département, month of the deed, nature
+  of sale (existing home, sale before completion) and type of dwelling (house, flat): 10,930 cells and 2,724,207 sales.
+  A sale is rebuilt from the DVF rows of one disposition and kept when it holds exactly one dwelling, no commercial premises,
+  a positive price and a positive built area. Each cell has the number of sales, the number with a price per square metre
+  between 100 and 50,000 euros, and, only when that number is at least 11, the sum and median of prices, the median and
+  quartiles of the price per square metre, the mean and standard deviation of its logarithm, and the median built area. The
+  raw files are personal data and are not stored here.'
+domain:
+- housing
+- real-estate
+- taxation
+- france
+- europe
+- administrative-data
+source:
+  publisher: Direction générale des Finances publiques (DGFiP)
+  url: https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres/
+  retrieved_at: '2026-12-08'
+  snapshot: 'Delivery of 12 October 2026 on data.gouv.fr: valeursfoncieres-2023.txt.zip, valeursfoncieres-2024.txt.zip, valeursfoncieres-2025.txt.zip
+    and valeursfoncieres-2026-s1.txt.zip, pinned by SHA-1 and SHA-256 in external/dgfip-demandes-de-valeurs-foncieres/README.md
+    and in scripts/aggregate_dvf_residential.py.'
+license:
+  name: Licence Ouverte / Open Licence 2.0, subject to article R112 A-3 of the Livre des procédures fiscales (décret n° 2018-1350
+    du 28 décembre 2018)
+  url: https://www.data.gouv.fr/pages/legal/licences/etalab-2.0
+  redistribution: allowed
+citation:
+  text: DGFiP, Demandes de valeurs foncières, delivery of 12 October 2026 (Licence Ouverte 2.0); residential aggregate by D.
+    Ribeiro, DiogoRibeiro7/data dataset dgfip-dvf-residential-monthly-2026-10-12.
+  url: https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres/
+files:
+- path: derived/dvf_residential_monthly.csv
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: 5b156b4de33fc6690a0028e9dd70f8b6867fcefe12acbeac41334dd341eaeb1a
+  row_count: 10930
+  column_count: 14
+  notes: One row per département, month of deed (2023-01 to 2026-06), nature (sale, vefa) and type (house, flat), sorted.
+    Price statistics are blank where fewer than 11 sales have a price per square metre within the bounds.
+- path: derived/dvf_profile.json
+  role: derived
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 66a8825720ef7940a609f45a6b80bb8945a77a675af105a6e6534621066451a9
+  notes: Profile of the four input files that exposes no sale (header, rows, natures, types of premises, months, dispositions,
+    exclusions), their SHA-1 and SHA-256, national sales of existing homes by month, the aggregate's SHA-256 and the parameters.
+lineage:
+- output: derived/dvf_residential_monthly.csv
+  inputs:
+  - https://static.data.gouv.fr/resources/demandes-de-valeurs-foncieres/20261012-171627/valeursfoncieres-2023.txt.zip
+  - https://static.data.gouv.fr/resources/demandes-de-valeurs-foncieres/20261012-171636/valeursfoncieres-2024.txt.zip
+  - https://static.data.gouv.fr/resources/demandes-de-valeurs-foncieres/20261012-171642/valeursfoncieres-2025.txt.zip
+  - https://static.data.gouv.fr/resources/demandes-de-valeurs-foncieres/20261012-171648/valeursfoncieres-2026-s1.txt.zip
+  transformation: Check each file against its pinned SHA-1 and SHA-256, group rows into dispositions on département, commune,
+    deed date, nature, price and disposition number for the natures Vente and Vente en l'état futur d'achèvement and deed
+    months 2023-01 to 2026-06, keep dispositions with exactly one house or flat, no commercial premises, a positive price
+    and a positive built area, count them by département, month, nature and type, and compute price statistics only for
+    cells with at least 11 sales whose price per square metre is between 100 and 50,000 euros. Cells are written in sorted
+    order with LF line endings.
+  code: scripts/aggregate_dvf_residential.py
+  version: 1.0 (2026-12-09)
+- output: derived/dvf_profile.json
+  inputs:
+  - https://static.data.gouv.fr/resources/demandes-de-valeurs-foncieres/20261012-171627/valeursfoncieres-2023.txt.zip
+  - https://static.data.gouv.fr/resources/demandes-de-valeurs-foncieres/20261012-171636/valeursfoncieres-2024.txt.zip
+  - https://static.data.gouv.fr/resources/demandes-de-valeurs-foncieres/20261012-171642/valeursfoncieres-2025.txt.zip
+  - https://static.data.gouv.fr/resources/demandes-de-valeurs-foncieres/20261012-171648/valeursfoncieres-2026-s1.txt.zip
+  transformation: Counts that describe each input file without exposing any sale, written by the same run.
+  code: scripts/aggregate_dvf_residential.py
+  version: 1.0 (2026-12-09)
