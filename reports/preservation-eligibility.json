@@ -33,6 +33,15 @@
   "canonical": [
     {
       "byte_archive_eligibility": "eligible",
+      "id": "alfani-schifano-wealth-top10",
+      "license_name": "CC0 1.0 (DataverseNL release 1.2)",
+      "metadata_path": "datasets/alfani-schifano-wealth-top10/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Alfani and Schifano: historical top 10% wealth shares, 1820-2010 (snapshot 2026-12-09)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "bls-cpi-rent-us-metros",
       "license_name": "U.S. Government work, public domain (17 U.S.C. 105)",
       "metadata_path": "datasets/bls-cpi-rent-us-metros/metadata.yaml",
@@ -1878,8 +1887,8 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 97,
-    "canonical_dataset_count": 97,
+    "canonical_byte_archive_eligible_count": 98,
+    "canonical_dataset_count": 98,
     "canonical_metadata_only_count": 0,
     "external_metadata_only_count": 158,
     "external_source_count": 158,

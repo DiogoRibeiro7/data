@@ -24,16 +24,14 @@
       "title": "Alfani and Schifano: historical top 10% wealth shares, 1820-2010",
       "publisher": "Guido Alfani and Sonia Schifano; Clio Infra / DataverseNL",
       "source_url": "https://doi.org/10.34894/AYMP5W",
-      "license": null,
-      "redistribution": "unresolved",
+      "license": {
+        "name": "CC0 1.0 (DataverseNL release 1.2)",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "redistribution": "allowed",
       "storage": "authoritative-upstream",
       "consumers": [],
-      "path": "external/alfani-schifano-wealth-top10",
-      "resolution": {
-        "review_status": "actionable",
-        "terminal": false,
-        "blocker_category": "redistribution-rights"
-      }
+      "path": "external/alfani-schifano-wealth-top10"
     },
     {
       "id": "amt-porto-metro-demand",
