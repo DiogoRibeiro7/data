@@ -28,7 +28,7 @@ consumers:
   - medium-blog/lean-mathlib-software
 medium_blog:
   folder: lean-mathlib-software
-  contract: data_sources/mathlib-git-history.json
+  contract: data_sources/leanprover-mathlib4-git-history.json
   retrieved: "2026-12-10"
   tag: "v4.36.0"
   commit: "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
