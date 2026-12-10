@@ -261,6 +261,37 @@ def write_dataset(
     (folder / "README.md").write_text(readme, encoding="utf-8")
 
 
+def register_adoption_exemptions(root: Path) -> None:
+    """Record the seven planned consumers without inventing active contracts."""
+    policy_path = root / "reports" / "canonical-adoption-policy.json"
+    policy = json.loads(policy_path.read_text(encoding="utf-8"))
+    exemptions = policy["exemptions"]
+    if not isinstance(exemptions, list):
+        raise ValueError("Invalid canonical adoption policy: exemptions must be a list")
+    existing = {entry["dataset_id"] for entry in exemptions}
+    if len(existing) != len(exemptions):
+        raise ValueError("Duplicate canonical adoption exemption")
+    changed = False
+    for dataset in DATASETS:
+        if dataset.slug in existing:
+            continue
+        exemptions.append({
+            "dataset_id": dataset.slug,
+            "rationale": (
+                "Reviewed US interstate migration source registration precedes the planned "
+                "data-platform-lab curation and medium-research-lab study. "
+                "Acquisition and checksum verification are complete; no implemented consumer "
+                "is asserted. Remove this exemption when the actual consumer registers its "
+                "implementation commit, merged registry commit, exact file paths and SHA-256 values."
+            ),
+        })
+        changed = True
+    if changed:
+        policy_path.write_text(
+            json.dumps(policy, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+        )
+
+
 def promote(root: Path, candidates: Path) -> None:
     """Verify all 47 sources before staging 36 licensed source files."""
     records = {a.directory: read_candidate(candidates, a) for a in ARTIFACTS}
@@ -280,7 +311,8 @@ def promote(root: Path, candidates: Path) -> None:
     rules = "\n".join(f"datasets/{dataset.slug}/raw/** -text" for dataset in DATASETS)
     attributes.write_text(text + "\n\n# Preserve exact reviewed US migration source bytes.\n"
                           + rules + "\n", encoding="utf-8")
-    print("Staged 7 datasets, 36 source files; 11 FRED CSVs withheld.")
+    register_adoption_exemptions(root)
+    print("Staged 7 datasets, 36 source files, and scoped adoption exemptions; 11 FRED CSVs withheld.")
 
 
 def main() -> None:
