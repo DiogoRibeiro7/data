@@ -7,7 +7,9 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from promote_reviewed_us_migration import Artifact, ARTIFACTS, DATASETS, read_candidate
+from promote_reviewed_us_migration import (
+    Artifact, ARTIFACTS, DATASETS, read_candidate, register_adoption_exemptions,
+)
 
 
 class PromotionTests(unittest.TestCase):
@@ -19,6 +21,27 @@ class PromotionTests(unittest.TestCase):
         self.assertEqual(sum(a.count for a in ARTIFACTS), 47)
         self.assertFalse(any("fred" in name.lower() or "itep" in name.lower()
                              for _, name in selected))
+
+    def test_adoption_exemptions_preserve_existing_policy(self) -> None:
+        with TemporaryDirectory() as work:
+            root = Path(work)
+            policy_path = root / "reports" / "canonical-adoption-policy.json"
+            policy_path.parent.mkdir()
+            existing = {"dataset_id": "other-study", "rationale": "Existing reviewed exemption."}
+            baseline = {"snapshot": "existing-snapshot", "dataset_ids": ["other-study"]}
+            policy_path.write_text(json.dumps({"baseline": baseline, "exemptions": [existing]}))
+            register_adoption_exemptions(root)
+            result = json.loads(policy_path.read_text())
+            self.assertEqual(result["baseline"], baseline)
+            self.assertEqual(result["exemptions"][0], existing)
+            new = result["exemptions"][1:]
+            self.assertEqual({e["dataset_id"] for e in new}, {d.slug for d in DATASETS})
+            self.assertEqual(len(new), 7)
+            self.assertTrue(all("Remove" in e["rationale"] and
+                                "medium-research-lab" in e["rationale"] for e in new))
+            before = policy_path.read_bytes()
+            register_adoption_exemptions(root)
+            self.assertEqual(policy_path.read_bytes(), before)
 
     def test_exact_manifest_and_source_identity(self) -> None:
         with TemporaryDirectory() as work:
