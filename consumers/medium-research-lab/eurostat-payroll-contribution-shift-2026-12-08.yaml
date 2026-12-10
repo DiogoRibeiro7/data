@@ -1,0 +1,28 @@
+schema_version: 1
+status: active
+
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+
+dataset_id: eurostat-payroll-contribution-shift-2026-12-08
+
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: "0c5ae37bbcaf4c647687e981531585b7f0f88da9"
+
+path: datasets/eurostat-payroll-contribution-shift-2026-12-08/raw/lc_lci_r2_q.json
+sha256: "45ebb92345492917b5f07be84b5d477c3efdb9adfb69a263744dc0783f69d44e"
+
+consumer_commit: "f914a750ef1cdc4f998a1085ab1e6bb5fee8e66a"
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/tree/f914a750ef1cdc4f998a1085ab1e6bb5fee8e66a/studies/economics/eu-tax-incidence/parts/payroll-contribution-shift
+
+notes: >
+  Study economics/eu-tax-incidence, Part 1 (payroll-contribution-shift, lab #38),
+  reads lc_lci_r2_q.json and lc_lci_lev.json through the platform: the
+  data-platform-lab job eu-tax-incidence curates them at this registry commit into
+  eu-tax-incidence.lc_lci_r2_q and eu-tax-incidence.lc_lci_lev (catalogue
+  f75a45cf...7eb2), which article-data.json pins. config.json pins the SHA-256 of
+  all three files of the dataset, and the registry mode of analysis.py reads them
+  directly. The runner's run and replay at this consumer commit gave the same
+  manifest, with result tables and figures byte-identical to the registry-mode
+  run (estimates.json differs only in its provenance keys).

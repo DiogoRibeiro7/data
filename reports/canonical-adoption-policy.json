@@ -92,32 +92,8 @@
       "rationale": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/12e82b56cc0b195da6d3d5049d02353fb8bf0121/data_sources/wind-farm-ageing.json. medium-blog/wind-farm-ageing switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
     },
     {
-      "dataset_id": "eurostat-payroll-contribution-shift-2026-12-08",
-      "rationale": "Acquired on 2026-12-08 for medium-research-lab study economics/eu-tax-incidence, Part 1, whose research design was recorded before acquisition at https://github.com/DiogoRibeiro7/medium-research-lab/blob/833206ff55f6840c0c1bead8884731b28a926350/studies/economics/eu-tax-incidence/README.md. The lab consumes these files through data-platform-lab curation and an article-data contract in a following change. Remove this exemption when consumers/medium-research-lab records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
-    },
-    {
-      "dataset_id": "eurostat-hicp-constant-tax-2026-12-08",
-      "rationale": "Acquired on 2026-12-08 for medium-research-lab study economics/eu-tax-incidence, Part 2, whose research design was recorded before acquisition at https://github.com/DiogoRibeiro7/medium-research-lab/blob/80a6aaaa4aaaa6e33fcd63e7efe11576378fa13a/studies/economics/eu-tax-incidence/README.md. The lab consumes these files through data-platform-lab curation and an article-data contract in a following change. Remove this exemption when consumers/medium-research-lab records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
-    },
-    {
       "dataset_id": "ec-weekly-oil-bulletin-2026-12-08",
       "rationale": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/65be6e4f17f2115e657802d10e4e06d4c3492324/acquisitions/contracts/ec-weekly-oil-bulletin-2026-12-08.json. medium-research-lab/eu-tax-incidence switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
-    },
-    {
-      "dataset_id": "dgfip-dmto-rate-table-2025-04-01-archived",
-      "rationale": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/8ef07dee6a0604b30a59c149c5e6a49eddec20e7/acquisitions/contracts/dgfip-dmto-rate-table-2025-04-01-archived.json. medium-research-lab/eu-tax-incidence switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
-    },
-    {
-      "dataset_id": "dgfip-dmto-rate-table-2025-05-01-archived",
-      "rationale": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/8ef07dee6a0604b30a59c149c5e6a49eddec20e7/acquisitions/contracts/dgfip-dmto-rate-table-2025-05-01-archived.json. medium-research-lab/eu-tax-incidence switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
-    },
-    {
-      "dataset_id": "dgfip-dmto-rate-table-2025-06-01-archived",
-      "rationale": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/8ef07dee6a0604b30a59c149c5e6a49eddec20e7/acquisitions/contracts/dgfip-dmto-rate-table-2025-06-01-archived.json. medium-research-lab/eu-tax-incidence switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
-    },
-    {
-      "dataset_id": "dgfip-dmto-rate-tables-2026-12-08",
-      "rationale": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/8ef07dee6a0604b30a59c149c5e6a49eddec20e7/acquisitions/contracts/dgfip-dmto-rate-tables-2026-12-08.json. medium-research-lab/eu-tax-incidence switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
     },
     {
       "dataset_id": "bnetza-onshore-wind-tenders-2026-12-06",
@@ -138,10 +114,6 @@
     {
       "dataset_id": "world-bank-wdi-european-paradox-2026-12-09",
       "rationale": "Reviewed source promotion precedes the European Paradox curated input contract. Remove when the implemented consumer registers pinned source lineage and evidence."
-    },
-    {
-      "dataset_id": "dgfip-dvf-residential-monthly-2026-10-12",
-      "rationale": "Stored on 2026-12-09 as the aggregate that medium-research-lab/eu-tax-incidence Part 5 already reads (SHA-256 5b156b4de33fc6690a0028e9dd70f8b6867fcefe12acbeac41334dd341eaeb1a), built by scripts/aggregate_dvf_residential.py from the DVF delivery of 12 October 2026. The part switches to the platform table curated from it in a following change. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
     }
   ]
 }

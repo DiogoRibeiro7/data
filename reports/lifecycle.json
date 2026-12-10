@@ -627,6 +627,46 @@
     {
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "dgfip-dmto-rate-table-2025-04-01-archived",
+      "preferred_dataset_id": "dgfip-dmto-rate-table-2025-04-01-archived",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "dgfip-dmto-rate-table-2025-05-01-archived",
+      "preferred_dataset_id": "dgfip-dmto-rate-table-2025-05-01-archived",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "dgfip-dmto-rate-table-2025-06-01-archived",
+      "preferred_dataset_id": "dgfip-dmto-rate-table-2025-06-01-archived",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "dgfip-dmto-rate-tables-2026-12-08",
+      "preferred_dataset_id": "dgfip-dmto-rate-tables-2026-12-08",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "dgfip-dvf-residential-monthly-2026-10-12",
+      "preferred_dataset_id": "dgfip-dvf-residential-monthly-2026-10-12",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
       "dataset_id": "ecb-banking-concentration-2026-12-09",
       "preferred_dataset_id": "ecb-banking-concentration-2026-12-09",
       "rationale": null,
@@ -653,6 +693,22 @@
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
       "dataset_id": "eurostat-government-spending-gdp-2026-11-28",
       "preferred_dataset_id": "eurostat-government-spending-gdp-2026-11-28",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-hicp-constant-tax-2026-12-08",
+      "preferred_dataset_id": "eurostat-hicp-constant-tax-2026-12-08",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-payroll-contribution-shift-2026-12-08",
+      "preferred_dataset_id": "eurostat-payroll-contribution-shift-2026-12-08",
       "rationale": null,
       "status": "current"
     },
@@ -802,7 +858,7 @@
       "title": "Techno heritage in Detroit and Berlin: tourism, club economics, the Love Parade, Movement and public recognition"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -817,7 +873,7 @@
       "title": "DGFiP tables of registration duty and land publicity tax rates on property sales (DMTO) by département, including the temporary 2025 rise to 5% (snapshot 2026-12-08)"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -832,7 +888,7 @@
       "title": "DGFiP tables of registration duty and land publicity tax rates on property sales (DMTO) by département, including the temporary 2025 rise to 5% (snapshot 2026-12-08)"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -847,7 +903,7 @@
       "title": "DGFiP tables of registration duty and land publicity tax rates on property sales (DMTO) by département, including the temporary 2025 rise to 5% (snapshot 2026-12-08)"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -862,7 +918,7 @@
       "title": "DGFiP tables of registration duty and land publicity tax rates on property sales (DMTO) by département, including the temporary 2025 rise to 5% (snapshot 2026-12-08)"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -1252,7 +1308,7 @@
       "title": "Eurostat: government accounts by subsector (central, state, local, social security funds), EU27, 1995–2025"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -1297,7 +1353,7 @@
       "title": "Eurostat: EU material use, material footprint, circularity and waste treatment, with GDP, construction and population, 2000-2025"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -2215,10 +2271,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 83,
+    "active_consumer_relationship_count": 90,
     "active_count": 103,
     "canonical_dataset_count": 103,
-    "current_consumer_relationship_count": 83,
+    "current_consumer_relationship_count": 90,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,
