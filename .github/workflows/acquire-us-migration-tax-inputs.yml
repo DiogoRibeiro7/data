@@ -1,0 +1,33 @@
+name: Acquire US migration tax inputs
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - scripts/acquire_us_migration_tax_inputs.py
+      - scripts/acquire_us_interstate_migration.py
+      - tests/test_acquire_us_migration_tax_inputs.py
+      - .github/workflows/acquire-us-migration-tax-inputs.yml
+
+permissions:
+  contents: read
+
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Test tax-source contracts
+        run: python -m unittest discover -s tests -p test_acquire_us_migration_tax_inputs.py -v
+      - name: Capture public tax sources and inspect historical workbook identity
+        run: python scripts/acquire_us_migration_tax_inputs.py --output us-migration-tax-candidate --inspect-itep
+      - uses: actions/upload-artifact@v7
+        with:
+          name: us-migration-tax-candidate
+          path: us-migration-tax-candidate/
+          if-no-files-found: error
+          retention-days: 30
