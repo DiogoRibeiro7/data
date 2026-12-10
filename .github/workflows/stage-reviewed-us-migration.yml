@@ -1,0 +1,68 @@
+name: Stage reviewed US migration snapshots
+
+on:
+  push:
+    branches:
+      - research/stage-us-migration-snapshots
+    paths:
+      - .github/workflows/stage-reviewed-us-migration.yml
+      - scripts/promote_reviewed_us_migration.py
+      - tests/test_promote_reviewed_us_migration.py
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: stage-reviewed-us-migration
+  cancel-in-progress: false
+
+jobs:
+  stage:
+    if: github.ref == 'refs/heads/research/stage-us-migration-snapshots'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Install registry dependencies
+        run: |
+          python -m pip install -r requirements-dev.txt
+          python -m pip install -e .
+      - name: Test promotion contracts
+        run: python -m unittest discover -s tests -p test_promote_reviewed_us_migration.py -v
+      - name: Retrieve exact reviewed acquisitions
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$RUNNER_TEMP/us-migration-review"
+          mkdir -p "$root"
+          gh run download 48351279397 --name us-interstate-migration-candidate --dir "$root/initial"
+          gh run download 48374408904 --name us-migration-history-candidate --dir "$root/history"
+          gh run download 48417442847 --name us-migration-controls-candidate --dir "$root/controls"
+          gh run download 48423473781 --name us-migration-tax-candidate --dir "$root/tax"
+          echo "CANDIDATES=$root" >> "$GITHUB_ENV"
+      - name: Stage reviewed source bytes
+        run: python scripts/promote_reviewed_us_migration.py --candidates "$CANDIDATES"
+      - name: Validate registry
+        run: |
+          python scripts/regenerate_all.py
+          python scripts/source_vintage.py --check
+          python scripts/validate_repository.py
+      - name: Commit only reviewed source snapshots to this review branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .gitattributes datasets/census-state-population-vintage-2025 datasets/census-state-population-vintage-2020 datasets/irs-soi-state-migration-2015-2024 datasets/bea-state-regional-price-parities-2026-12-09 datasets/fhfa-state-all-transactions-hpi-2026-12-09 datasets/census-state-tax-collections-2025 datasets/taxmath-income-tax-v9
+          git diff --cached --stat
+          git commit -m "Register seven reviewed US migration source datasets"
+          git push origin HEAD:refs/heads/research/stage-us-migration-snapshots
+          echo "Seven datasets staged on research/stage-us-migration-snapshots. Open a PR for review." >> "$GITHUB_STEP_SUMMARY"
