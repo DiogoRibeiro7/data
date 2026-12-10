@@ -1,0 +1,408 @@
+{
+  "byte_preservation": "exact",
+  "dataset_id": "irs-soi-state-migration-2015-2024",
+  "reviewed_at": "2026-12-10",
+  "source_files": [
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 99999,
+        "family": "inflow",
+        "path": "stateinflow1516.csv",
+        "retrieved_utc": "2026-12-09T18:29:42.413277+00:00",
+        "rows": 2855,
+        "sha256": "b071611143f66706ee4da1373b76e655a73366324fd50373320e0d484062be8a",
+        "url": "https://www.irs.gov/pub/irs-soi/stateinflow1516.csv",
+        "vintage": "2015-2016"
+      }
+    },
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 100023,
+        "family": "outflow",
+        "path": "stateoutflow1516.csv",
+        "retrieved_utc": "2026-12-09T18:29:42.635713+00:00",
+        "rows": 2855,
+        "sha256": "af90ed6ba6a6cbb1e868dc03cdc59020ddd0b3160b24526dd0ef03fee6cf44ca",
+        "url": "https://www.irs.gov/pub/irs-soi/stateoutflow1516.csv",
+        "vintage": "2015-2016"
+      }
+    },
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 101085,
+        "family": "inflow",
+        "path": "stateinflow1617.csv",
+        "retrieved_utc": "2026-12-09T18:29:42.882137+00:00",
+        "rows": 2855,
+        "sha256": "535cd081a5722b5f0a47b4d70bb9caf2c71e4b0238580113793e90a3897ac1ea",
+        "url": "https://www.irs.gov/pub/irs-soi/stateinflow1617.csv",
+        "vintage": "2016-2017"
+      }
+    },
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 101106,
+        "family": "outflow",
+        "path": "stateoutflow1617.csv",
+        "retrieved_utc": "2026-12-09T18:29:43.122101+00:00",
+        "rows": 2855,
+        "sha256": "2a8bc5aeb93962c9315d09d2604bf0266f3c8679beae5b2689a1f6e06e5595a0",
+        "url": "https://www.irs.gov/pub/irs-soi/stateoutflow1617.csv",
+        "vintage": "2016-2017"
+      }
+    },
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 100141,
+        "family": "inflow",
+        "path": "stateinflow1718.csv",
+        "retrieved_utc": "2026-12-09T18:29:43.649533+00:00",
+        "rows": 2855,
+        "sha256": "733b98afeeda62f30ff5619af443d515ffac6e25d754de84571df5a460c5a61f",
+        "url": "https://www.irs.gov/pub/irs-soi/stateinflow1718.csv",
+        "vintage": "2017-2018"
+      }
+    },
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 100117,
+        "family": "outflow",
+        "path": "stateoutflow1718.csv",
+        "retrieved_utc": "2026-12-09T18:29:43.840138+00:00",
+        "rows": 2855,
+        "sha256": "996b3a698c8da238bee296c458638160618af0fb300822d0721bf5345771159a",
+        "url": "https://www.irs.gov/pub/irs-soi/stateoutflow1718.csv",
+        "vintage": "2017-2018"
+      }
+    },
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 100136,
+        "family": "inflow",
+        "path": "stateinflow1819.csv",
+        "retrieved_utc": "2026-12-09T18:29:44.022335+00:00",
+        "rows": 2855,
+        "sha256": "5106544e24a33cd40319f00fc7a96ac46eab86970321221d784c00dbb5cfc1c4",
+        "url": "https://www.irs.gov/pub/irs-soi/stateinflow1819.csv",
+        "vintage": "2018-2019"
+      }
+    },
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 100120,
+        "family": "outflow",
+        "path": "stateoutflow1819.csv",
+        "retrieved_utc": "2026-12-09T18:29:44.298376+00:00",
+        "rows": 2855,
+        "sha256": "f0edaeadb82f0fb306bf979159191285c612b3cbbccbda7a38a8d9e35931bf9e",
+        "url": "https://www.irs.gov/pub/irs-soi/stateoutflow1819.csv",
+        "vintage": "2018-2019"
+      }
+    },
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 100513,
+        "family": "inflow",
+        "path": "stateinflow1920.csv",
+        "retrieved_utc": "2026-12-09T18:29:44.739928+00:00",
+        "rows": 2855,
+        "sha256": "6a6c3f316f35290f393dfd565724b00346eb216c9abb94cea523a8c0f7fde5b2",
+        "url": "https://www.irs.gov/pub/irs-soi/stateinflow1920.csv",
+        "vintage": "2019-2020"
+      }
+    },
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 100468,
+        "family": "outflow",
+        "path": "stateoutflow1920.csv",
+        "retrieved_utc": "2026-12-09T18:29:44.922028+00:00",
+        "rows": 2855,
+        "sha256": "6b746ac30d7f0f82b6af3e2c55ab0893332f9d2a8dd9a659288b8ea1c79efc0b",
+        "url": "https://www.irs.gov/pub/irs-soi/stateoutflow1920.csv",
+        "vintage": "2019-2020"
+      }
+    },
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 100596,
+        "family": "inflow",
+        "path": "stateinflow2021.csv",
+        "retrieved_utc": "2026-12-09T18:29:45.093503+00:00",
+        "rows": 2855,
+        "sha256": "130561ac0f246d4de90e0f543575ebe6264df9739320dc402b020e950403980d",
+        "url": "https://www.irs.gov/pub/irs-soi/stateinflow2021.csv",
+        "vintage": "2020-2021"
+      }
+    },
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 100564,
+        "family": "outflow",
+        "path": "stateoutflow2021.csv",
+        "retrieved_utc": "2026-12-09T18:29:45.555600+00:00",
+        "rows": 2855,
+        "sha256": "8e6827aa2dbe8bec66133f1bfea87acfff91cb921d207882e0add614cd4bb4a6",
+        "url": "https://www.irs.gov/pub/irs-soi/stateoutflow2021.csv",
+        "vintage": "2020-2021"
+      }
+    },
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 100808,
+        "family": "inflow",
+        "path": "stateinflow2122.csv",
+        "retrieved_utc": "2026-12-09T18:29:45.720531+00:00",
+        "rows": 2855,
+        "sha256": "4f3924b115ad605b6b91eef2b394ad7ebfed23bc441b13fef9d167113e1c7e42",
+        "url": "https://www.irs.gov/pub/irs-soi/stateinflow2122.csv",
+        "vintage": "2021-2022"
+      }
+    },
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 100795,
+        "family": "outflow",
+        "path": "stateoutflow2122.csv",
+        "retrieved_utc": "2026-12-09T18:29:45.894602+00:00",
+        "rows": 2855,
+        "sha256": "6b60b07e3359b33b2795fa96352fa0fb9db140faeeffe56255ab9c96998d733b",
+        "url": "https://www.irs.gov/pub/irs-soi/stateoutflow2122.csv",
+        "vintage": "2021-2022"
+      }
+    },
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 100523,
+        "family": "inflow",
+        "path": "stateinflow2223.csv",
+        "retrieved_utc": "2026-12-09T18:29:46.068631+00:00",
+        "rows": 2849,
+        "sha256": "ea95debe27153e2a60aeb67e386250ad67d3ebe7ce226e02b540ca9b7ab01d73",
+        "url": "https://www.irs.gov/pub/irs-soi/stateinflow2223.csv",
+        "vintage": "2022-2023"
+      }
+    },
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 100548,
+        "family": "outflow",
+        "path": "stateoutflow2223.csv",
+        "retrieved_utc": "2026-12-09T18:29:46.303394+00:00",
+        "rows": 2849,
+        "sha256": "59d594df259ecb5b97ec832f8e4069bca4b8fce56e989d44ce511f3151332ceb",
+        "url": "https://www.irs.gov/pub/irs-soi/stateoutflow2223.csv",
+        "vintage": "2022-2023"
+      }
+    },
+    {
+      "acquisition_run": 48351279397,
+      "artifact_id": 16306723841,
+      "original_manifest_sha256": "cba62e7f753668cbb603f84c5a1789c0f814a2b12ccee8eb6de6a8e1ecf26c74",
+      "source": {
+        "bytes": 100611,
+        "path": "stateinflow2324.csv",
+        "retrieved_utc": "2026-12-09T16:37:19.888570+00:00",
+        "rows": 2852,
+        "sha256": "da98fc3bf695ab6da8215f0e60f6345b40163def055da0fa910a2a5aa5c54224",
+        "url": "https://www.irs.gov/pub/irs-soi/stateinflow2324.csv"
+      }
+    },
+    {
+      "acquisition_run": 48351279397,
+      "artifact_id": 16306723841,
+      "original_manifest_sha256": "cba62e7f753668cbb603f84c5a1789c0f814a2b12ccee8eb6de6a8e1ecf26c74",
+      "source": {
+        "bytes": 100651,
+        "path": "stateoutflow2324.csv",
+        "retrieved_utc": "2026-12-09T16:37:19.613530+00:00",
+        "rows": 2852,
+        "sha256": "362b99905718aa09207d6e8b63dae4d063fde730a99ea79294ad4963cdc2119a",
+        "url": "https://www.irs.gov/pub/irs-soi/stateoutflow2324.csv"
+      }
+    },
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 359351,
+        "family": "gross",
+        "path": "1516inmigall.csv",
+        "retrieved_utc": "2026-12-09T18:29:46.518350+00:00",
+        "rows": 408,
+        "sha256": "8b7b4667e1b3860ff2d7f737af38fcddbe4f45b819a38f6b8a7d9a2af004fbed",
+        "url": "https://www.irs.gov/pub/irs-soi/1516inmigall.csv",
+        "vintage": "2015-2016"
+      }
+    },
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 362818,
+        "family": "gross",
+        "path": "1617inmigall.csv",
+        "retrieved_utc": "2026-12-09T18:29:46.698334+00:00",
+        "rows": 408,
+        "sha256": "369a5223a262d19103dcc64eea12bd4f3c71124c4ffcfa9577462cd2d4b71950",
+        "url": "https://www.irs.gov/pub/irs-soi/1617inmigall.csv",
+        "vintage": "2016-2017"
+      }
+    },
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 359536,
+        "family": "gross",
+        "path": "1718inmigall.csv",
+        "retrieved_utc": "2026-12-09T18:29:46.872552+00:00",
+        "rows": 408,
+        "sha256": "d0d297828cc08015b4fdee0dc3f58ba7dc942f1b016c767080cc4cd5c727fe8e",
+        "url": "https://www.irs.gov/pub/irs-soi/1718inmigall.csv",
+        "vintage": "2017-2018"
+      }
+    },
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 359695,
+        "family": "gross",
+        "path": "1819inmigall.csv",
+        "retrieved_utc": "2026-12-09T18:29:47.065438+00:00",
+        "rows": 408,
+        "sha256": "5b69b28ca33cb0bae4aab3f5a6176a58fad8fd1fc206ffe643462d7c54ceaac8",
+        "url": "https://www.irs.gov/pub/irs-soi/1819inmigall.csv",
+        "vintage": "2018-2019"
+      }
+    },
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 361898,
+        "family": "gross",
+        "path": "1920inmigall.csv",
+        "retrieved_utc": "2026-12-09T18:29:47.255003+00:00",
+        "rows": 408,
+        "sha256": "0de05177317be3fe680c74bc64856e4e53f42edeed14793fae94aec2959d5c21",
+        "url": "https://www.irs.gov/pub/irs-soi/1920inmigall.csv",
+        "vintage": "2019-2020"
+      }
+    },
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 361990,
+        "family": "gross",
+        "path": "2021inmigall.csv",
+        "retrieved_utc": "2026-12-09T18:29:47.482349+00:00",
+        "rows": 408,
+        "sha256": "6813c541554a329f3cc542295c1efd5dea374865d09bf014653662eb6230f6e4",
+        "url": "https://www.irs.gov/pub/irs-soi/2021inmigall.csv",
+        "vintage": "2020-2021"
+      }
+    },
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 362984,
+        "family": "gross",
+        "path": "2122inmigall.csv",
+        "retrieved_utc": "2026-12-09T18:29:47.674237+00:00",
+        "rows": 408,
+        "sha256": "6c354461f1ab849a07a1bc819f6999df2f883def83f73d6606ff51740e53fcc1",
+        "url": "https://www.irs.gov/pub/irs-soi/2122inmigall.csv",
+        "vintage": "2021-2022"
+      }
+    },
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 364125,
+        "family": "gross",
+        "path": "2223inmigall.csv",
+        "retrieved_utc": "2026-12-09T18:29:47.853372+00:00",
+        "rows": 408,
+        "sha256": "a4b5bf4b8224a8bbb89bef2c46f3757f3c65964bea4c45d0582516c729c1c295",
+        "url": "https://www.irs.gov/pub/irs-soi/2223inmigall.csv",
+        "vintage": "2022-2023"
+      }
+    },
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 363969,
+        "family": "gross",
+        "path": "2324inmigall.csv",
+        "retrieved_utc": "2026-12-09T18:29:48.032372+00:00",
+        "rows": 408,
+        "sha256": "7fed0c19b837096a745fed03e1500d38f115f882d6578e21fa68d19fbaf3c85f",
+        "url": "https://www.irs.gov/pub/irs-soi/2324inmigall.csv",
+        "vintage": "2023-2024"
+      }
+    }
+  ]
+}

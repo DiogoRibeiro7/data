@@ -1,0 +1,221 @@
+schema_version: 1
+id: irs-soi-state-migration-2015-2024
+title: IRS SOI state migration, filing-year pairs 2015–2016 to 2023–2024
+description: Public aggregate state inflow and outflow tables, plus state-level gross
+  migration income and age breakdowns. Preserve suppression and aggregate rows. Matched-return
+  coverage changed in 2022–2023. Filing years are not Census periods.
+domain:
+- migration
+- income
+- united-states
+source:
+  publisher: Internal Revenue Service, Statistics of Income
+  url: https://www.irs.gov/statistics/soi-tax-stats-migration-data
+  retrieved_at: '2026-12-09'
+  snapshot: IRS SOI state migration, filing-year pairs 2015–2016 to 2023–2024; exact
+    acquisition receipt SHA-256 8b842987f115557bfc6512bb8ae5bd30ab2652894c4991456fd44faf5bf79803
+license:
+  name: U.S. federal government work (public domain)
+  url: https://www.law.cornell.edu/uscode/text/17/105
+  redistribution: allowed
+citation:
+  text: Internal Revenue Service, Statistics of Income. IRS SOI state migration, filing-year
+    pairs 2015–2016 to 2023–2024. Retrieved 2026-12-09.
+  url: https://www.irs.gov/statistics/soi-tax-stats-migration-data
+files:
+- path: raw/stateinflow1516.csv
+  role: raw
+  format: csv
+  sha256: b071611143f66706ee4da1373b76e655a73366324fd50373320e0d484062be8a
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/stateinflow1516.csv;
+    retrieved 2026-12-09T18:29:42.413277+00:00.'
+  row_count: 2855
+- path: raw/stateoutflow1516.csv
+  role: raw
+  format: csv
+  sha256: af90ed6ba6a6cbb1e868dc03cdc59020ddd0b3160b24526dd0ef03fee6cf44ca
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/stateoutflow1516.csv;
+    retrieved 2026-12-09T18:29:42.635713+00:00.'
+  row_count: 2855
+- path: raw/stateinflow1617.csv
+  role: raw
+  format: csv
+  sha256: 535cd081a5722b5f0a47b4d70bb9caf2c71e4b0238580113793e90a3897ac1ea
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/stateinflow1617.csv;
+    retrieved 2026-12-09T18:29:42.882137+00:00.'
+  row_count: 2855
+- path: raw/stateoutflow1617.csv
+  role: raw
+  format: csv
+  sha256: 2a8bc5aeb93962c9315d09d2604bf0266f3c8679beae5b2689a1f6e06e5595a0
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/stateoutflow1617.csv;
+    retrieved 2026-12-09T18:29:43.122101+00:00.'
+  row_count: 2855
+- path: raw/stateinflow1718.csv
+  role: raw
+  format: csv
+  sha256: 733b98afeeda62f30ff5619af443d515ffac6e25d754de84571df5a460c5a61f
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/stateinflow1718.csv;
+    retrieved 2026-12-09T18:29:43.649533+00:00.'
+  row_count: 2855
+- path: raw/stateoutflow1718.csv
+  role: raw
+  format: csv
+  sha256: 996b3a698c8da238bee296c458638160618af0fb300822d0721bf5345771159a
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/stateoutflow1718.csv;
+    retrieved 2026-12-09T18:29:43.840138+00:00.'
+  row_count: 2855
+- path: raw/stateinflow1819.csv
+  role: raw
+  format: csv
+  sha256: 5106544e24a33cd40319f00fc7a96ac46eab86970321221d784c00dbb5cfc1c4
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/stateinflow1819.csv;
+    retrieved 2026-12-09T18:29:44.022335+00:00.'
+  row_count: 2855
+- path: raw/stateoutflow1819.csv
+  role: raw
+  format: csv
+  sha256: f0edaeadb82f0fb306bf979159191285c612b3cbbccbda7a38a8d9e35931bf9e
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/stateoutflow1819.csv;
+    retrieved 2026-12-09T18:29:44.298376+00:00.'
+  row_count: 2855
+- path: raw/stateinflow1920.csv
+  role: raw
+  format: csv
+  sha256: 6a6c3f316f35290f393dfd565724b00346eb216c9abb94cea523a8c0f7fde5b2
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/stateinflow1920.csv;
+    retrieved 2026-12-09T18:29:44.739928+00:00.'
+  row_count: 2855
+- path: raw/stateoutflow1920.csv
+  role: raw
+  format: csv
+  sha256: 6b746ac30d7f0f82b6af3e2c55ab0893332f9d2a8dd9a659288b8ea1c79efc0b
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/stateoutflow1920.csv;
+    retrieved 2026-12-09T18:29:44.922028+00:00.'
+  row_count: 2855
+- path: raw/stateinflow2021.csv
+  role: raw
+  format: csv
+  sha256: 130561ac0f246d4de90e0f543575ebe6264df9739320dc402b020e950403980d
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/stateinflow2021.csv;
+    retrieved 2026-12-09T18:29:45.093503+00:00.'
+  row_count: 2855
+- path: raw/stateoutflow2021.csv
+  role: raw
+  format: csv
+  sha256: 8e6827aa2dbe8bec66133f1bfea87acfff91cb921d207882e0add614cd4bb4a6
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/stateoutflow2021.csv;
+    retrieved 2026-12-09T18:29:45.555600+00:00.'
+  row_count: 2855
+- path: raw/stateinflow2122.csv
+  role: raw
+  format: csv
+  sha256: 4f3924b115ad605b6b91eef2b394ad7ebfed23bc441b13fef9d167113e1c7e42
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/stateinflow2122.csv;
+    retrieved 2026-12-09T18:29:45.720531+00:00.'
+  row_count: 2855
+- path: raw/stateoutflow2122.csv
+  role: raw
+  format: csv
+  sha256: 6b60b07e3359b33b2795fa96352fa0fb9db140faeeffe56255ab9c96998d733b
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/stateoutflow2122.csv;
+    retrieved 2026-12-09T18:29:45.894602+00:00.'
+  row_count: 2855
+- path: raw/stateinflow2223.csv
+  role: raw
+  format: csv
+  sha256: ea95debe27153e2a60aeb67e386250ad67d3ebe7ce226e02b540ca9b7ab01d73
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/stateinflow2223.csv;
+    retrieved 2026-12-09T18:29:46.068631+00:00.'
+  row_count: 2849
+- path: raw/stateoutflow2223.csv
+  role: raw
+  format: csv
+  sha256: 59d594df259ecb5b97ec832f8e4069bca4b8fce56e989d44ce511f3151332ceb
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/stateoutflow2223.csv;
+    retrieved 2026-12-09T18:29:46.303394+00:00.'
+  row_count: 2849
+- path: raw/stateinflow2324.csv
+  role: raw
+  format: csv
+  sha256: da98fc3bf695ab6da8215f0e60f6345b40163def055da0fa910a2a5aa5c54224
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/stateinflow2324.csv;
+    retrieved 2026-12-09T16:37:19.888570+00:00.'
+  row_count: 2852
+- path: raw/stateoutflow2324.csv
+  role: raw
+  format: csv
+  sha256: 362b99905718aa09207d6e8b63dae4d063fde730a99ea79294ad4963cdc2119a
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/stateoutflow2324.csv;
+    retrieved 2026-12-09T16:37:19.613530+00:00.'
+  row_count: 2852
+- path: raw/1516inmigall.csv
+  role: raw
+  format: csv
+  sha256: 8b7b4667e1b3860ff2d7f737af38fcddbe4f45b819a38f6b8a7d9a2af004fbed
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/1516inmigall.csv;
+    retrieved 2026-12-09T18:29:46.518350+00:00.'
+  row_count: 408
+- path: raw/1617inmigall.csv
+  role: raw
+  format: csv
+  sha256: 369a5223a262d19103dcc64eea12bd4f3c71124c4ffcfa9577462cd2d4b71950
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/1617inmigall.csv;
+    retrieved 2026-12-09T18:29:46.698334+00:00.'
+  row_count: 408
+- path: raw/1718inmigall.csv
+  role: raw
+  format: csv
+  sha256: d0d297828cc08015b4fdee0dc3f58ba7dc942f1b016c767080cc4cd5c727fe8e
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/1718inmigall.csv;
+    retrieved 2026-12-09T18:29:46.872552+00:00.'
+  row_count: 408
+- path: raw/1819inmigall.csv
+  role: raw
+  format: csv
+  sha256: 5b69b28ca33cb0bae4aab3f5a6176a58fad8fd1fc206ffe643462d7c54ceaac8
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/1819inmigall.csv;
+    retrieved 2026-12-09T18:29:47.065438+00:00.'
+  row_count: 408
+- path: raw/1920inmigall.csv
+  role: raw
+  format: csv
+  sha256: 0de05177317be3fe680c74bc64856e4e53f42edeed14793fae94aec2959d5c21
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/1920inmigall.csv;
+    retrieved 2026-12-09T18:29:47.255003+00:00.'
+  row_count: 408
+- path: raw/2021inmigall.csv
+  role: raw
+  format: csv
+  sha256: 6813c541554a329f3cc542295c1efd5dea374865d09bf014653662eb6230f6e4
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/2021inmigall.csv;
+    retrieved 2026-12-09T18:29:47.482349+00:00.'
+  row_count: 408
+- path: raw/2122inmigall.csv
+  role: raw
+  format: csv
+  sha256: 6c354461f1ab849a07a1bc819f6999df2f883def83f73d6606ff51740e53fcc1
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/2122inmigall.csv;
+    retrieved 2026-12-09T18:29:47.674237+00:00.'
+  row_count: 408
+- path: raw/2223inmigall.csv
+  role: raw
+  format: csv
+  sha256: a4b5bf4b8224a8bbb89bef2c46f3757f3c65964bea4c45d0582516c729c1c295
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/2223inmigall.csv;
+    retrieved 2026-12-09T18:29:47.853372+00:00.'
+  row_count: 408
+- path: raw/2324inmigall.csv
+  role: raw
+  format: csv
+  sha256: 7fed0c19b837096a745fed03e1500d38f115f882d6578e21fa68d19fbaf3c85f
+  notes: 'Exact acquisition bytes; source URL: https://www.irs.gov/pub/irs-soi/2324inmigall.csv;
+    retrieved 2026-12-09T18:29:48.032372+00:00.'
+  row_count: 408
+- path: raw/manifest.json
+  role: raw
+  format: json
+  sha256: 8b842987f115557bfc6512bb8ae5bd30ab2652894c4991456fd44faf5bf79803
+  notes: Registration receipt derived from pinned acquisition manifests; not an observation
+    file.
+lineage: []

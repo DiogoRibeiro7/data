@@ -1,0 +1,39 @@
+schema_version: 1
+id: census-state-population-vintage-2020
+title: US Census state population evaluation estimates, Vintage 2020
+description: Historical population and demographic components; retain the complete
+  source CSV. For this study use 2015–2019 and do not splice incompatible Census bases
+  into a change rate.
+domain:
+- population
+- migration
+- united-states
+source:
+  publisher: US Census Bureau
+  url: https://www.census.gov/programs-surveys/popest/technical-documentation/research/evaluation-estimates/2020-evaluation-estimates/2010s-state-total.html
+  retrieved_at: '2026-12-09'
+  snapshot: US Census state population evaluation estimates, Vintage 2020; exact acquisition
+    receipt SHA-256 6abc4f3f4be040c790ac65743530f45fb42dc53e364c497530d2806fd914fd3a
+license:
+  name: U.S. federal government work (public domain)
+  url: https://www.census.gov/about/policies/citation.html
+  redistribution: allowed
+citation:
+  text: US Census Bureau. US Census state population evaluation estimates, Vintage
+    2020. Retrieved 2026-12-09.
+  url: https://www.census.gov/programs-surveys/popest/technical-documentation/research/evaluation-estimates/2020-evaluation-estimates/2010s-state-total.html
+files:
+- path: raw/nst-est2020-alldata.csv
+  role: raw
+  format: csv
+  sha256: 6e1289c0041f42b4238dd4e4fe7975b25816a7a40de9a5b70581821e6659c75c
+  notes: 'Exact acquisition bytes; source URL: https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/national/totals/nst-est2020-alldata.csv;
+    retrieved 2026-12-09T18:29:42.172837+00:00.'
+  row_count: 57
+- path: raw/manifest.json
+  role: raw
+  format: json
+  sha256: 6abc4f3f4be040c790ac65743530f45fb42dc53e364c497530d2806fd914fd3a
+  notes: Registration receipt derived from pinned acquisition manifests; not an observation
+    file.
+lineage: []
