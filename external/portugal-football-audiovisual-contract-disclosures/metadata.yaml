@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "status": "external-reference",
+  "id": "portugal-football-audiovisual-contract-disclosures",
+  "title": "Portuguese football audiovisual rights contracts and market disclosures",
+  "publisher": "Autoridade da Concorrência; Liga Portugal; CMVM issuers and operators",
+  "source_url": "https://www.concorrencia.pt/index.php/pt/artigos/adc-emite-parecer-sobre-modelo-de-comercializacao-dos-direitos-audiovisuais-das-competicoes",
+  "storage": "authoritative-upstream",
+  "redistribution": "unresolved",
+  "usage": {
+    "storage": "project-local",
+    "redistribution": "unresolved",
+    "attribution_required": true,
+    "note": "Source family for individual rights contracts, changes in media-market structure and the centralisation process. The public regulator announcement is not a contract-level dataset. Candidate disclosure evidence must be separately authenticated."
+  },
+  "resolution": {
+    "review_status": "actionable",
+    "last_reviewed": "2026-12-10",
+    "blocker_category": "exact-snapshot-identity",
+    "blocker_summary": "No verified dated contract-level inventory or harmonised domestic-rights series has been acquired; some terms are bundled or undisclosed.",
+    "evidence": [
+      "https://www.concorrencia.pt/index.php/pt/artigos/adc-emite-parecer-sobre-modelo-de-comercializacao-dos-direitos-audiovisuais-das-competicoes",
+      "https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-b-2021-159869156",
+      "https://media.slbenfica.pt/pt-pt/agora/noticias/2026/12/02/clube-benfica-discurso-presidente-rui-costa-conferencia-futebol-em-jogo-direitos-televisivos-museu",
+      "https://www.rtp.pt/noticias/economia/sporting-fechou-negocio-milionario-com-a-nos_v884555"
+    ],
+    "next_action": "Collect exact official issuer releases and regulatory records, record signature, effective dates, duration, parties, bundles, revisions and disclosed annual payments; check rights and provenance before curating. Keep commercial terms that are not public missing.",
+    "reviewer_note": "The 2026 law and regulator announcement establish the institutional framework. Contemporary reports identify contract packages with differing content, not directly comparable pure domestic-rights values.",
+    "terminal": false
+  }
+}
