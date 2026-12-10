@@ -520,6 +520,34 @@
       "path": "external/ec-ameco-vintages-2011-2021"
     },
     {
+      "id": "ec-op79-portugal-adjustment-programme-2011",
+      "title": "European Commission, The Economic Adjustment Programme for Portugal (European Economy Occasional Papers 79, June 2011)",
+      "publisher": "European Commission, Directorate-General for Economic and Financial Affairs",
+      "source_url": "https://ec.europa.eu/economy_finance/publications/occasional_paper/2011/pdf/ocp79_en.pdf",
+      "license": {
+        "name": "Commission reuse policy (Commission Decision 2011/833/EU)",
+        "url": "https://commission.europa.eu/legal-notice_en"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/ec-op79-portugal-adjustment-programme-2011"
+    },
+    {
+      "id": "ec-op94-greece-second-adjustment-programme-2012",
+      "title": "European Commission, The Second Economic Adjustment Programme for Greece, March 2012 (European Economy Occasional Papers 94)",
+      "publisher": "European Commission, Directorate-General for Economic and Financial Affairs",
+      "source_url": "https://ec.europa.eu/economy_finance/publications/occasional_paper/2012/pdf/ocp94_en.pdf",
+      "license": {
+        "name": "Commission reuse policy (Commission Decision 2011/833/EU); colophon: reproduction authorised provided the source is acknowledged",
+        "url": "https://commission.europa.eu/legal-notice_en"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/ec-op94-greece-second-adjustment-programme-2012"
+    },
+    {
       "id": "ec-weekly-oil-bulletin",
       "title": "European Commission Weekly Oil Bulletin: consumer prices of petroleum products with and without taxes, EU member states, weekly from 2005",
       "publisher": "European Commission, Directorate-General for Energy",

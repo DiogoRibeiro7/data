@@ -12,8 +12,8 @@ It makes no live network requests.
 
 ## External sources
 
-- External source records: **175**
-- Redistribution resolved / unresolved: **96 / 79**
+- External source records: **177**
+- Redistribution resolved / unresolved: **98 / 79**
 - Sources pinned to an immutable Git commit: **49**
 
 External source usage annotations:
