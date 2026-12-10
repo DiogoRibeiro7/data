@@ -2404,8 +2404,8 @@
       "consumers": [],
       "path": "external/repdem-basic-election-2026-10",
       "resolution": {
-        "review_status": "actionable",
-        "terminal": false,
+        "review_status": "terminal",
+        "terminal": true,
         "blocker_category": "redistribution-rights"
       }
     },

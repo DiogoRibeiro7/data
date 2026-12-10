@@ -523,14 +523,14 @@
       "redistribution-rights": 55
     },
     "external": {
-      "actionable": 43,
-      "terminal": 40
+      "actionable": 42,
+      "terminal": 41
     },
     "legacy": {
       "actionable": 0,
       "terminal": 2
     },
-    "oldest_age_days": 65,
+    "oldest_age_days": 66,
     "oldest_review_date": "2026-10-05",
     "total_count": 95
   },
