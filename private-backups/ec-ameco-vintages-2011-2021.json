@@ -1,0 +1,5 @@
+{
+  "external_record": "ec-ameco-vintages-2011-2021",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/36c2f381b70af881f51a8b29514c3ef8eba20ab5/data_sources/ec-ameco-vintages-2011-2021.json",
+  "reason": "The 17 archived AMECO vintages (97.8 MB) are too large to add to this repository, and the Commission has re-issued AMECO files under new URLs before."
+}
