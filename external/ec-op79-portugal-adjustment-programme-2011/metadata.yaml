@@ -1,0 +1,24 @@
+schema_version: 1
+status: external-reference
+id: ec-op79-portugal-adjustment-programme-2011
+title: "European Commission, The Economic Adjustment Programme for Portugal (European Economy Occasional Papers 79, June 2011)"
+publisher: "European Commission, Directorate-General for Economic and Financial Affairs"
+source_url: "https://ec.europa.eu/economy_finance/publications/occasional_paper/2011/pdf/ocp79_en.pdf"
+doi: "10.2765/16343"
+license:
+  name: "Commission reuse policy (Commission Decision 2011/833/EU)"
+  url: "https://commission.europa.eu/legal-notice_en"
+redistribution: allowed
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: allowed
+  attribution_required: true
+  note: >-
+    Single PDF, 1,150,379 bytes, SHA-256
+    c2b159bf99b55a788c87eca33646f0cf91187b7b3aa95bd1ef4d52413e69eed4, identical in
+    downloads of 2026-12-10. Catalogue number KC-AH-11-079-EN-N, ISBN 978-92-79-19332-3.
+    The DOI printed in the colophon returned HTTP 404 at doi.org on 2026-12-10, so cite the
+    URL and checksum rather than the DOI alone. A document-level reproduction notice was not
+    found in the extracted text; reuse rests on the Commission's general legal notice.
+    Programme document, not a transaction record: it states commitments, targets and timing.

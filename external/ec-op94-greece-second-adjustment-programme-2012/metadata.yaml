@@ -1,0 +1,23 @@
+schema_version: 1
+status: external-reference
+id: ec-op94-greece-second-adjustment-programme-2012
+title: "European Commission, The Second Economic Adjustment Programme for Greece, March 2012 (European Economy Occasional Papers 94)"
+publisher: "European Commission, Directorate-General for Economic and Financial Affairs"
+source_url: "https://ec.europa.eu/economy_finance/publications/occasional_paper/2012/pdf/ocp94_en.pdf"
+doi: "10.2765/20231"
+license:
+  name: "Commission reuse policy (Commission Decision 2011/833/EU); colophon: reproduction authorised provided the source is acknowledged"
+  url: "https://commission.europa.eu/legal-notice_en"
+redistribution: allowed
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: allowed
+  attribution_required: true
+  note: >-
+    Single PDF, 1,364,843 bytes, SHA-256
+    d52136681862a21df78d912729e958e28ff0b8fc016dc7ccf28f66538ff68313, identical in
+    downloads of 2026-12-10. Catalogue number KC-AH-12-094-EN-N, ISBN 978-92-79-22849-0.
+    The DOI printed in the colophon returned HTTP 404 at doi.org on 2026-12-10, so cite the
+    URL and checksum rather than the DOI alone. The publication page is on an EC site archived
+    on 27 January 2017. Programme document, not a transaction record.

@@ -1148,6 +1148,18 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "ec-op79-portugal-adjustment-programme-2011",
+      "metadata_path": "external/ec-op79-portugal-adjustment-programme-2011/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "ec-op94-greece-second-adjustment-programme-2012",
+      "metadata_path": "external/ec-op94-greece-second-adjustment-programme-2012/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "ec-weekly-oil-bulletin",
       "metadata_path": "external/ec-weekly-oil-bulletin/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -2037,8 +2049,8 @@
     "canonical_byte_archive_eligible_count": 103,
     "canonical_dataset_count": 103,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 175,
-    "external_source_count": 175,
+    "external_metadata_only_count": 177,
+    "external_source_count": 177,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }
