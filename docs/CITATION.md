@@ -96,7 +96,8 @@ The repository provides:
 
 These describe the **repository-maintained registry software/tooling**.
 
-They intentionally do not claim that all datasets in this repository are MIT-licensed.
+They intentionally do not claim that the tooling licence covers the datasets in this repository:
+the tooling is under the PolyForm Noncommercial License 1.0.0 since 2026-12-10 (MIT before).
 
 Dataset-specific rights and citations remain authoritative in:
 

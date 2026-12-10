@@ -19,7 +19,7 @@ class PackageMetadataTests(unittest.TestCase):
 
         self.assertEqual(poetry["name"], "diogo-data-registry")
         self.assertEqual(poetry["version"], "0.1.0")
-        self.assertEqual(poetry["license"], "MIT")
+        self.assertEqual(poetry["license"], "PolyForm-Noncommercial-1.0.0")
         self.assertEqual(poetry["authors"], ["Diogo Ribeiro"])
         self.assertEqual(poetry["maintainers"], ["Diogo Ribeiro"])
         self.assertEqual(

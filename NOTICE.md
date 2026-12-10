@@ -4,7 +4,7 @@ This repository is a **multi-license data registry**. No single repository-wide 
 
 ## Repository tooling
 
-Code and small infrastructure files maintained specifically for this repository, including scripts and tests, are licensed under the MIT License in [LICENSE-CODE](LICENSE-CODE), unless a file states otherwise.
+Code and small infrastructure files maintained specifically for this repository, including scripts and tests, are licensed under the PolyForm Noncommercial License 1.0.0 in [LICENSE-CODE](LICENSE-CODE), unless a file states otherwise. Commercial use of the tooling needs a separate licence from the copyright holder. Tooling published here before 2026-12-10 remains available under the MIT License.
 
 ## Documentation and metadata
 

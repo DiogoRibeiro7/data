@@ -22,7 +22,7 @@ snapshot.
 
 | Content | Archive treatment |
 | --- | --- |
-| Registry-maintained tooling | Allowed under `LICENSE-CODE` (MIT) |
+| Registry-maintained tooling | Allowed under `LICENSE-CODE` (PolyForm Noncommercial 1.0.0 since 2026-12-10; MIT before) |
 | Registry-authored metadata, policies, catalogs, manifests and summaries | Allowed |
 | Static machine-readable distribution | Allowed |
 | Canonical dataset bytes with `license.redistribution: allowed` | Eligible, with upstream attribution/licence preserved |
