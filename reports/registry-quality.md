@@ -271,10 +271,10 @@ Adoption exemptions:
 ## Provenance and licensing debt
 
 - Total debt items: **95**
-- External actionable / terminal: **43 / 40**
+- External actionable / terminal: **42 / 41**
 - Legacy actionable / terminal: **0 / 2**
 - Oldest review date: **2026-10-05**
-- Oldest deterministic debt age (days): **65**
+- Oldest deterministic debt age (days): **66**
 
 Debt by blocker category:
 
