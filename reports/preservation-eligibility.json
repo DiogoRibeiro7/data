@@ -1448,6 +1448,18 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "leanprover-mathlib3-git-history",
+      "metadata_path": "external/leanprover-mathlib3-git-history/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "leanprover-mathlib4-git-history",
+      "metadata_path": "external/leanprover-mathlib4-git-history/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "lme4-cbpp",
       "metadata_path": "external/lme4-cbpp/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -2049,8 +2061,8 @@
     "canonical_byte_archive_eligible_count": 103,
     "canonical_dataset_count": 103,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 177,
-    "external_source_count": 177,
+    "external_metadata_only_count": 179,
+    "external_source_count": 179,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }
