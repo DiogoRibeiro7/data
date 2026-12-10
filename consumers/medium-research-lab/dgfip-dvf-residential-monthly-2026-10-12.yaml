@@ -1,0 +1,27 @@
+schema_version: 1
+status: active
+
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+
+dataset_id: dgfip-dvf-residential-monthly-2026-10-12
+
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: "fbc707f367109289a2373a6391800cb266578e83"
+
+path: datasets/dgfip-dvf-residential-monthly-2026-10-12/derived/dvf_residential_monthly.csv
+sha256: "5b156b4de33fc6690a0028e9dd70f8b6867fcefe12acbeac41334dd341eaeb1a"
+
+consumer_commit: "bde18582a35978a3b59b2497c7306d9a243bceb0"
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/tree/bde18582a35978a3b59b2497c7306d9a243bceb0/studies/economics/eu-tax-incidence/parts/property-transfer-duties
+
+notes: >
+  Study economics/eu-tax-incidence, Part 5 (property-transfer-duties, lab #47),
+  reads the aggregate through the platform: the data-platform-lab job
+  eu-tax-incidence-dvf curates it at this registry commit into
+  eu-tax-incidence.dvf_residential_monthly (catalogue e247dab1...052a), which
+  article-data.json pins. config.json pins the CSV's SHA-256, read directly in
+  registry mode. The runner's run and replay at this consumer commit gave the same
+  manifest, with outputs byte-identical to the registry-mode run at this registry
+  commit.

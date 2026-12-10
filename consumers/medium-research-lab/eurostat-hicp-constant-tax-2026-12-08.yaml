@@ -1,0 +1,28 @@
+schema_version: 1
+status: active
+
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+
+dataset_id: eurostat-hicp-constant-tax-2026-12-08
+
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: "0c5ae37bbcaf4c647687e981531585b7f0f88da9"
+
+path: datasets/eurostat-hicp-constant-tax-2026-12-08/raw/prc_hicp_cind_1.json
+sha256: "8bf656e45525e2bcd2a76f60776324428e1c4b501c497f863a161dc06efd7e38"
+
+consumer_commit: "e1e1a20de7a255cb5b64c3570e2d731620ebb1bd"
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/tree/e1e1a20de7a255cb5b64c3570e2d731620ebb1bd/studies/economics/eu-tax-incidence/parts
+
+notes: >
+  Study economics/eu-tax-incidence, Parts 2 (vat-pass-through) and 4
+  (soft-drink-taxes), lab #39, read all seven files through the platform: the
+  data-platform-lab job eu-tax-incidence curates them at this registry commit into
+  eu-tax-incidence.prc_hicp_midx, prc_hicp_cind and prc_hicp_inw (catalogue
+  f75a45cf...7eb2), which each part's article-data.json pins. Each config.json pins
+  the SHA-256 of the seven files, read directly in registry mode. For both parts the
+  runner's run and replay at this consumer commit gave the same manifest, with
+  result tables and figures byte-identical to the registry-mode run
+  (estimates.json differs only in its provenance keys).

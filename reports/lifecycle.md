@@ -8,8 +8,8 @@ and the committed consumer catalog. Do not edit it by hand.
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **83**
-- Current consumer relationships: **83**
+- Active consumer relationships: **90**
+- Current consumer relationships: **90**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -30,11 +30,11 @@ and the committed consumer catalog. Do not edit it by hand.
 | `census-acs-housing-costs-msa` | active | -- | census-acs-housing-costs-msa | 1 | 0 |
 | `desnz-final-uk-ghg-emissions-1990-2024-by-source` | active | -- | desnz-final-uk-ghg-emissions-1990-2024-by-source | 0 | 0 |
 | `detroit-berlin-techno-heritage-2026-12-02` | active | -- | detroit-berlin-techno-heritage-2026-12-02 | 1 | 0 |
-| `dgfip-dmto-rate-table-2025-04-01-archived` | active | -- | dgfip-dmto-rate-table-2025-04-01-archived | 0 | 0 |
-| `dgfip-dmto-rate-table-2025-05-01-archived` | active | -- | dgfip-dmto-rate-table-2025-05-01-archived | 0 | 0 |
-| `dgfip-dmto-rate-table-2025-06-01-archived` | active | -- | dgfip-dmto-rate-table-2025-06-01-archived | 0 | 0 |
-| `dgfip-dmto-rate-tables-2026-12-08` | active | -- | dgfip-dmto-rate-tables-2026-12-08 | 0 | 0 |
-| `dgfip-dvf-residential-monthly-2026-10-12` | active | -- | dgfip-dvf-residential-monthly-2026-10-12 | 0 | 0 |
+| `dgfip-dmto-rate-table-2025-04-01-archived` | active | -- | dgfip-dmto-rate-table-2025-04-01-archived | 1 | 0 |
+| `dgfip-dmto-rate-table-2025-05-01-archived` | active | -- | dgfip-dmto-rate-table-2025-05-01-archived | 1 | 0 |
+| `dgfip-dmto-rate-table-2025-06-01-archived` | active | -- | dgfip-dmto-rate-table-2025-06-01-archived | 1 | 0 |
+| `dgfip-dmto-rate-tables-2026-12-08` | active | -- | dgfip-dmto-rate-tables-2026-12-08 | 1 | 0 |
+| `dgfip-dvf-residential-monthly-2026-10-12` | active | -- | dgfip-dvf-residential-monthly-2026-10-12 | 1 | 0 |
 | `ec-ameco-autumn-2026-2026-11-27` | active | -- | ec-ameco-autumn-2026-2026-11-27 | 1 | 0 |
 | `ec-cohesion-absorption-2026-12-01` | active | -- | ec-cohesion-absorption-2026-12-01 | 1 | 0 |
 | `ec-weekly-oil-bulletin-2026-12-08` | active | -- | ec-weekly-oil-bulletin-2026-12-08 | 0 | 0 |
@@ -60,10 +60,10 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-government-spending-gdp-2026-11-28` | active | -- | eurostat-government-spending-gdp-2026-11-28 | 3 | 0 |
 | `eurostat-government-spending-lines-2026-12-02` | active | -- | eurostat-government-spending-lines-2026-12-02 | 1 | 0 |
 | `eurostat-government-subsector-accounts-2026-12-01` | active | -- | eurostat-government-subsector-accounts-2026-12-01 | 1 | 0 |
-| `eurostat-hicp-constant-tax-2026-12-08` | active | -- | eurostat-hicp-constant-tax-2026-12-08 | 0 | 0 |
+| `eurostat-hicp-constant-tax-2026-12-08` | active | -- | eurostat-hicp-constant-tax-2026-12-08 | 1 | 0 |
 | `eurostat-income-consumption-wealth-2026-12-01` | active | -- | eurostat-income-consumption-wealth-2026-12-01 | 1 | 0 |
 | `eurostat-material-use` | active | -- | eurostat-material-use | 1 | 0 |
-| `eurostat-payroll-contribution-shift-2026-12-08` | active | -- | eurostat-payroll-contribution-shift-2026-12-08 | 0 | 0 |
+| `eurostat-payroll-contribution-shift-2026-12-08` | active | -- | eurostat-payroll-contribution-shift-2026-12-08 | 1 | 0 |
 | `eurostat-portugal-births-age-groups-2026-12-02` | active | -- | eurostat-portugal-births-age-groups-2026-12-02 | 1 | 0 |
 | `eurostat-portugal-government-finance-2026-12-01` | active | -- | eurostat-portugal-government-finance-2026-12-01 | 1 | 0 |
 | `eurostat-portugal-population-revision-2026-12-05` | active | -- | eurostat-portugal-population-revision-2026-12-05 | 1 | 0 |
@@ -211,10 +211,17 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `world-bank-wdi-gdp-resilience-2026-11-26` | current | `world-bank-wdi-gdp-resilience-2026-11-26` | -- |
 | `medium-blog` | `world-bank-wdi-innovation-convergence-2026-12-07` | current | `world-bank-wdi-innovation-convergence-2026-12-07` | -- |
 | `medium-blog` | `world-bank-wgi-2026-12-01` | current | `world-bank-wgi-2026-12-01` | -- |
+| `medium-research-lab` | `dgfip-dmto-rate-table-2025-04-01-archived` | current | `dgfip-dmto-rate-table-2025-04-01-archived` | -- |
+| `medium-research-lab` | `dgfip-dmto-rate-table-2025-05-01-archived` | current | `dgfip-dmto-rate-table-2025-05-01-archived` | -- |
+| `medium-research-lab` | `dgfip-dmto-rate-table-2025-06-01-archived` | current | `dgfip-dmto-rate-table-2025-06-01-archived` | -- |
+| `medium-research-lab` | `dgfip-dmto-rate-tables-2026-12-08` | current | `dgfip-dmto-rate-tables-2026-12-08` | -- |
+| `medium-research-lab` | `dgfip-dvf-residential-monthly-2026-10-12` | current | `dgfip-dvf-residential-monthly-2026-10-12` | -- |
 | `medium-research-lab` | `ecb-banking-concentration-2026-12-09` | current | `ecb-banking-concentration-2026-12-09` | -- |
 | `medium-research-lab` | `eurostat-business-size-self-employment-2026-12-09` | current | `eurostat-business-size-self-employment-2026-12-09` | -- |
 | `medium-research-lab` | `eurostat-debt-adjustment-incidence-2026-12-01` | current | `eurostat-debt-adjustment-incidence-2026-12-01` | -- |
 | `medium-research-lab` | `eurostat-government-spending-gdp-2026-11-28` | current | `eurostat-government-spending-gdp-2026-11-28` | -- |
+| `medium-research-lab` | `eurostat-hicp-constant-tax-2026-12-08` | current | `eurostat-hicp-constant-tax-2026-12-08` | -- |
+| `medium-research-lab` | `eurostat-payroll-contribution-shift-2026-12-08` | current | `eurostat-payroll-contribution-shift-2026-12-08` | -- |
 | `medium-research-lab` | `eurostat-unemployment-gross-debt-2026-12-08` | current | `eurostat-unemployment-gross-debt-2026-12-08` | -- |
 
 ## Semantics
