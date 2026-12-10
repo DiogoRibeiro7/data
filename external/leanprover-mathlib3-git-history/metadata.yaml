@@ -1,0 +1,31 @@
+schema_version: 1
+status: external-reference
+id: leanprover-mathlib3-git-history
+title: "mathlib (Lean 3) git history and source, final commit (leanprover-community/mathlib)"
+publisher: "Lean prover community (mathlib maintainers and contributors)"
+source_url: "https://github.com/leanprover-community/mathlib"
+source_commit: "65a1391a0106c9204fe45bc73a039f056558cb83"
+license:
+  name: "Apache License 2.0"
+  url: "https://github.com/leanprover-community/mathlib/blob/65a1391a0106c9204fe45bc73a039f056558cb83/LICENSE"
+redistribution: allowed
+storage: authoritative-upstream
+usage:
+  storage: consumer-clones-pinned-commit
+  redistribution: allowed
+  attribution_required: true
+  note: >-
+    The Lean 3 mathematical library, no longer maintained since the port to Lean 4 (its README
+    says so). Pinned to its last commit, 65a1391a0106c9204fe45bc73a039f056558cb83 (30 October
+    2023): 18,245 first-parent commits from the first commit on 21 July 2017. Sources sit
+    under src/ from early 2019 and at the repository root before that. Consumers clone with
+    `git clone --filter=blob:none` and check out quarterly snapshots. Nothing is mirrored here.
+    Author names and email addresses are personal data. Consumers publish aggregate counts
+    only. Apache-2.0, attribute to the mathlib community.
+consumers:
+  - medium-blog/lean-mathlib-software
+medium_blog:
+  folder: lean-mathlib-software
+  contract: data_sources/mathlib-git-history.json
+  retrieved: "2026-12-10"
+  commit: "65a1391a0106c9204fe45bc73a039f056558cb83"

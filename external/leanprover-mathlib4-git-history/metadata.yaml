@@ -1,0 +1,34 @@
+schema_version: 1
+status: external-reference
+id: leanprover-mathlib4-git-history
+title: "Mathlib (Lean 4) git history and source at release v4.36.0 (leanprover-community/mathlib4)"
+publisher: "Lean prover community (Mathlib maintainers and contributors)"
+source_url: "https://github.com/leanprover-community/mathlib4"
+source_commit: "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+license:
+  name: "Apache License 2.0"
+  url: "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/LICENSE"
+redistribution: allowed
+storage: authoritative-upstream
+usage:
+  storage: consumer-clones-pinned-commit
+  redistribution: allowed
+  attribution_required: true
+  note: >-
+    The git repository itself is the source: first-parent commits (one per merged pull request
+    since early 2019) with author, date and Co-authored-by trailers, and the Lean source tree at
+    quarterly snapshots. Pinned to tag v4.36.0, commit fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+    (16 November 2026), 36,244 first-parent commits from 9 May 2021. Consumers clone with
+    `git clone --filter=blob:none`, so file contents arrive only for the commits they check out,
+    and read history up to the pinned commit only, which makes later upstream commits
+    irrelevant. Nothing is mirrored here: the repository is public, versioned and large.
+    Author names and email addresses are personal data. Consumers publish aggregate counts
+    only. Apache-2.0, attribute to the Mathlib community.
+consumers:
+  - medium-blog/lean-mathlib-software
+medium_blog:
+  folder: lean-mathlib-software
+  contract: data_sources/mathlib-git-history.json
+  retrieved: "2026-12-10"
+  tag: "v4.36.0"
+  commit: "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
