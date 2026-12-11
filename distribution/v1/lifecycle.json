@@ -1289,6 +1289,21 @@
       "title": "Eurostat: income, prices, health, safety, climate, air, well-being, migration and tourism, EU 27, Norway, Switzerland and Iceland, 2005-2025 (population to 1 January 2026)"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eurostat-farmland-tenure-prices-accounts-2026-12-11",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-farmland-tenure-prices-accounts-2026-12-11",
+      "replacement_chain": [
+        "eurostat-farmland-tenure-prices-accounts-2026-12-11"
+      ],
+      "status": "active",
+      "title": "Eurostat: farmland tenure, legal form, land prices and rents, and agricultural accounts, EU-27 and UK, retrieved 11 December 2026"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -2219,6 +2234,21 @@
       "title": "UCDP Georeferenced Event Dataset (GED) 25.1"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "uk-farmland-tenure-finance-insolvency-2026-12-11",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "uk-farmland-tenure-finance-insolvency-2026-12-11",
+      "replacement_chain": [
+        "uk-farmland-tenure-finance-insolvency-2026-12-11"
+      ],
+      "status": "active",
+      "title": "UK: farmland tenure, farm balance sheets and company insolvencies by industry, retrieved 11 December 2026"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -2232,6 +2262,21 @@
       ],
       "status": "active",
       "title": "UNHCR Refugee Population Statistics — Global Trends 2024"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "us-farmland-tenure-debt-bankruptcy-2026-12-11",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "us-farmland-tenure-debt-bankruptcy-2026-12-11",
+      "replacement_chain": [
+        "us-farmland-tenure-debt-bankruptcy-2026-12-11"
+      ],
+      "status": "active",
+      "title": "US: farmland tenure, farm sector debt and bankruptcy filings by chapter, retrieved 11 December 2026"
     },
     {
       "active_consumer_count": 2,
@@ -2358,8 +2403,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 97,
-    "active_count": 105,
-    "canonical_dataset_count": 105,
+    "active_count": 108,
+    "canonical_dataset_count": 108,
     "current_consumer_relationship_count": 97,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

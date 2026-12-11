@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **105**
-- Active: **105**
+- Canonical datasets: **108**
+- Active: **108**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -55,6 +55,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-engel-basic-needs-2026-12-06` | active | -- | eurostat-engel-basic-needs-2026-12-06 | 1 | 0 |
 | `eurostat-eu-convergence-education` | active | -- | eurostat-eu-convergence-education | 1 | 0 |
 | `eurostat-europe-quality-of-life-2026-12-01` | active | -- | eurostat-europe-quality-of-life-2026-12-01 | 1 | 0 |
+| `eurostat-farmland-tenure-prices-accounts-2026-12-11` | active | -- | eurostat-farmland-tenure-prices-accounts-2026-12-11 | 0 | 0 |
 | `eurostat-food-vat-incidence` | active | -- | eurostat-food-vat-incidence | 1 | 0 |
 | `eurostat-government-capital-subsectors-2026-12-01` | active | -- | eurostat-government-capital-subsectors-2026-12-01 | 1 | 0 |
 | `eurostat-government-ppp-off-balance-2026-12-01` | active | -- | eurostat-government-ppp-off-balance-2026-12-01 | 1 | 0 |
@@ -117,7 +118,9 @@ and the committed consumer catalog. Do not edit it by hand.
 | `structural-break-ar1-benchmark-2026` | active | -- | structural-break-ar1-benchmark-2026 | 1 | 0 |
 | `tennessee-project-star` | active | -- | tennessee-project-star | 1 | 0 |
 | `ucdp-ged-25-1` | active | -- | ucdp-ged-25-1 | 1 | 0 |
+| `uk-farmland-tenure-finance-insolvency-2026-12-11` | active | -- | uk-farmland-tenure-finance-insolvency-2026-12-11 | 0 | 0 |
 | `unhcr-refugee-population-2024` | active | -- | unhcr-refugee-population-2024 | 1 | 0 |
+| `us-farmland-tenure-debt-bankruptcy-2026-12-11` | active | -- | us-farmland-tenure-debt-bankruptcy-2026-12-11 | 0 | 0 |
 | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | active | -- | world-bank-cwon-2024-gdp-resilience-2026-11-26 | 2 | 0 |
 | `world-bank-portugal-gdp-history-2026-12-05` | active | -- | world-bank-portugal-gdp-history-2026-12-05 | 1 | 0 |
 | `world-bank-wdi-deflators-cpi-productivity-2026-12-07` | active | -- | world-bank-wdi-deflators-cpi-productivity-2026-12-07 | 1 | 0 |

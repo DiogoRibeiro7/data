@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **105**
-- Canonical byte-archive eligible: **105**
+- Canonical datasets: **108**
+- Canonical byte-archive eligible: **108**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **180**
 - Legacy packages (metadata-only): **2**
@@ -51,6 +51,7 @@ the recorded upstream licence/terms.
 | `eurostat-engel-basic-needs-2026-12-06` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-eu-convergence-education` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-europe-quality-of-life-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
+| `eurostat-farmland-tenure-prices-accounts-2026-12-11` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-food-vat-incidence` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-government-capital-subsectors-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-government-ppp-off-balance-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
@@ -113,7 +114,9 @@ the recorded upstream licence/terms.
 | `structural-break-ar1-benchmark-2026` | eligible | allowed | CC BY 4.0 |
 | `tennessee-project-star` | eligible | allowed | GPL-2 | GPL-3 (R package AER, GPL (>= 2)) |
 | `ucdp-ged-25-1` | eligible | allowed | CC BY 4.0 |
+| `uk-farmland-tenure-finance-insolvency-2026-12-11` | eligible | allowed | Open Government Licence v3.0 |
 | `unhcr-refugee-population-2024` | eligible | allowed | CC BY 4.0 |
+| `us-farmland-tenure-debt-bankruptcy-2026-12-11` | eligible | allowed | US Government work, public domain (17 U.S.C. 105) |
 | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, including attribution and provider exceptions) |
 | `world-bank-portugal-gdp-history-2026-12-05` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, attribution required) |
 | `world-bank-wdi-deflators-cpi-productivity-2026-12-07` | eligible | allowed | CC BY 4.0 (WDI indicator-specific terms, original provider attribution required) |

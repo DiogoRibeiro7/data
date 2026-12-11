@@ -752,6 +752,28 @@
       "path": "datasets/eurostat-europe-quality-of-life-2026-12-01"
     },
     {
+      "id": "eurostat-farmland-tenure-prices-accounts-2026-12-11",
+      "title": "Eurostat: farmland tenure, legal form, land prices and rents, and agricultural accounts, EU-27 and UK, retrieved 11 December 2026",
+      "description": "Five Eurostat API responses kept byte for byte: agricultural area by tenure and by legal status of the holding, farmland prices and rents, and selected items of the economic accounts for agriculture, for the EU-27 aggregate, each member state and, where published, the United Kingdom. National aggregates only.",
+      "domain": [
+        "economics",
+        "agriculture",
+        "land-ownership",
+        "eu"
+      ],
+      "snapshot": "Retrieved 2026-12-11 with scripts/acquire_farmland_aggregates.py eu; manifest SHA-256 29119ee2fe8449790068e479d236b487a40b52d3fb35d14bb4546dc4c4953632",
+      "source": {
+        "publisher": "Eurostat (European Commission)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-farmland-tenure-prices-accounts-2026-12-11"
+    },
+    {
       "id": "eurostat-food-vat-incidence",
       "title": "Eurostat: household budgets, food shares and incomes by income fifth, for the incidence of VAT on food, EU 2010-2025",
       "description": "Seven Eurostat API responses, kept byte for byte, that show how the share of the household budget spent on food, drink and restaurants varies across income fifths in each member state, how much each fifth spends, what share of disposable income goes on food, where given incomes fall in each national income distribution, and how food prices moved since the last survey. Together they let a reader compute who gains, in euros and as a share of the budget, from a change in VAT on food. Snapshotted because Eurostat's API serves only the current vintage of each dataset.\n",
@@ -2114,6 +2136,29 @@
       "path": "datasets/ucdp-ged-25-1"
     },
     {
+      "id": "uk-farmland-tenure-finance-insolvency-2026-12-11",
+      "title": "UK: farmland tenure, farm balance sheets and company insolvencies by industry, retrieved 11 December 2026",
+      "description": "Three published table sets kept byte for byte: Defra land ownership and tenure for England (2002-2026), Defra Farm Business Survey balance sheet tables for England (2015/16-2024/25), and Insolvency Service company insolvency tables by industry (2016 to October 2026). Aggregates only.",
+      "domain": [
+        "economics",
+        "agriculture",
+        "land-ownership",
+        "insolvency",
+        "uk"
+      ],
+      "snapshot": "Retrieved 2026-12-11 with scripts/acquire_farmland_aggregates.py uk; manifest SHA-256 9f1e018185f56bfd7e68c9138c9c0a1f6043da090c76bff60242892ab7438d19",
+      "source": {
+        "publisher": "Department for Environment, Food and Rural Affairs; The Insolvency Service",
+        "url": "https://www.gov.uk/government/statistical-data-sets/agricultural-land-ownership-in-england"
+      },
+      "license": {
+        "name": "Open Government Licence v3.0",
+        "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/uk-farmland-tenure-finance-insolvency-2026-12-11"
+    },
+    {
       "id": "unhcr-refugee-population-2024",
       "title": "UNHCR Refugee Population Statistics — Global Trends 2024",
       "description": "Versioned population table from the refugees R package release 2024.12.0, representing the UNHCR Refugee Population Statistics Database through the Global Trends 2024 update.\n",
@@ -2135,6 +2180,29 @@
         "redistribution": "allowed"
       },
       "path": "datasets/unhcr-refugee-population-2024"
+    },
+    {
+      "id": "us-farmland-tenure-debt-bankruptcy-2026-12-11",
+      "title": "US: farmland tenure, farm sector debt and bankruptcy filings by chapter, retrieved 11 December 2026",
+      "description": "USDA ERS farm income and wealth statistics (December 2026 release), US Courts Table F-2 for eight calendar years, and national rows on owned and rented land and farm size extracted unchanged from the USDA NASS Quick Stats bulk file. Aggregates only.",
+      "domain": [
+        "economics",
+        "agriculture",
+        "land-ownership",
+        "insolvency",
+        "us"
+      ],
+      "snapshot": "Retrieved 2026-12-11 with scripts/acquire_farmland_aggregates.py us; manifest SHA-256 6b6a90e592bf65846af55bc3c1c7eac70d17e7b3e795a0854c0d1ddf0f6a2675",
+      "source": {
+        "publisher": "USDA Economic Research Service; USDA National Agricultural Statistics Service; Administrative Office of the US Courts",
+        "url": "https://www.ers.usda.gov/data-products/farm-income-and-wealth-statistics"
+      },
+      "license": {
+        "name": "US Government work, public domain (17 U.S.C. 105)",
+        "url": "https://www.law.cornell.edu/uscode/text/17/105",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/us-farmland-tenure-debt-bankruptcy-2026-12-11"
     },
     {
       "id": "world-bank-cwon-2024-gdp-resilience-2026-11-26",
