@@ -1,0 +1,55 @@
+schema_version: 1
+id: uk-farmland-tenure-finance-insolvency-2026-12-11
+title: 'UK: farmland tenure, farm balance sheets and company insolvencies by industry, retrieved 11 December 2026'
+description: 'Three published table sets kept byte for byte: Defra land ownership and tenure for England (2002-2026),
+  Defra Farm Business Survey balance sheet tables for England (2015/16-2024/25), and Insolvency Service company
+  insolvency tables by industry (2016 to October 2026). Aggregates only.'
+domain:
+- economics
+- agriculture
+- land-ownership
+- insolvency
+- uk
+source:
+  publisher: Department for Environment, Food and Rural Affairs; The Insolvency Service
+  url: https://www.gov.uk/government/statistical-data-sets/agricultural-land-ownership-in-england
+  retrieved_at: '2026-12-11'
+  snapshot: Retrieved 2026-12-11 with scripts/acquire_farmland_aggregates.py uk; manifest SHA-256 9f1e018185f56bfd7e68c9138c9c0a1f6043da090c76bff60242892ab7438d19
+license:
+  name: Open Government Licence v3.0
+  url: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+  redistribution: allowed
+citation:
+  text: Defra, Agricultural land ownership in England (24 September 2026) and Balance sheet analysis and farming
+    performance, England 2024/25; The Insolvency Service, Company Insolvency Statistics, October 2026. Retrieved
+    11 December 2026.
+  url: https://www.gov.uk/government/statistics/company-insolvencies-october-2026
+files:
+- path: raw/England_land_ownership_and_land_tenure_dataset_20260924.ods
+  role: raw
+  format: ods
+  compression: null
+  sha256: a536dbe6cbf6f429ae97cd603fa71faf36e0d99ab397e413bfa5d8a31f967547
+  notes: 'Owned and rented agricultural land in England, 2002-2026, and tenure structure of holdings. URL: https://assets.publishing.service.gov.uk/media/6ab3a480fe72ed1e2b02ef11/England_land_ownership_and_land_tenure_dataset_20260924.ods'
+- path: raw/fbs_balancesheetanalysis_machine_readable_2024_25.zip
+  role: raw
+  format: zip
+  compression: zip
+  sha256: db2b21f83e40a48d5f59cc3e31f962f3cd319c2c75b7798927bca51e3d41ceb2
+  notes: 'Farm Business Survey, England: grouped liabilities, gearing, net worth and interest tables, 2015/16-2024/25.
+    Estimates with confidence intervals, no farm records. URL: https://assets.publishing.service.gov.uk/media/69b7e808b84f01b2be53a27b/fbs_balancesheetanalysis_machine_readable_2024_25.zip'
+- path: raw/Data_Tables_in_Excel__xlsx__Format_-_Company_Insolvency_Statistics_October_2026.xlsx
+  role: raw
+  format: xlsx
+  compression: null
+  sha256: eca4a309d023fc714d616188838f498807f967a0cd101cdcdeddbcd2542c201a
+  notes: 'Company insolvency counts; Table 1c gives monthly counts by industry for England and Wales, January 2016
+    to October 2026. URL: https://assets.publishing.service.gov.uk/media/6af72f2a947e76cbe4c5c02f/Data_Tables_in_Excel__xlsx__Format_-_Company_Insolvency_Statistics_October_2026.xlsx'
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 9f1e018185f56bfd7e68c9138c9c0a1f6043da090c76bff60242892ab7438d19
+  notes: 'Retrieval record: URL, size, SHA-256 and time for every file.'
+lineage: []
