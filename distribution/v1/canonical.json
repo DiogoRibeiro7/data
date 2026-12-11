@@ -2182,6 +2182,28 @@
       "path": "datasets/unhcr-refugee-population-2024"
     },
     {
+      "id": "us-farmland-landlords-2026-12-11",
+      "title": "US: who owns rented-out farmland, national totals of the 2014 and 2024 landlord surveys, retrieved 11 December 2026",
+      "description": "National rows of the USDA NASS Tenure, Ownership, and Transition of Agricultural Land survey (TOTAL) broken down by landlord: acres, value, debt, rent, how the land was acquired, planned transfers, and ownership type. Extracted unchanged from the Quick Stats bulk file. Published totals only.",
+      "domain": [
+        "economics",
+        "agriculture",
+        "land-ownership",
+        "us"
+      ],
+      "snapshot": "Retrieved 2026-12-11 with scripts/acquire_farmland_aggregates.py us-landlords; manifest SHA-256 66bb6e5d6d6ecb4e7ddf852b11841ca47d9eeae5318fe62c8c2866f72c17375d",
+      "source": {
+        "publisher": "USDA National Agricultural Statistics Service",
+        "url": "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/TOTAL/index.php"
+      },
+      "license": {
+        "name": "US Government work, public domain (17 U.S.C. 105)",
+        "url": "https://www.law.cornell.edu/uscode/text/17/105",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/us-farmland-landlords-2026-12-11"
+    },
+    {
       "id": "us-farmland-tenure-debt-bankruptcy-2026-12-11",
       "title": "US: farmland tenure, farm sector debt and bankruptcy filings by chapter, retrieved 11 December 2026",
       "description": "USDA ERS farm income and wealth statistics (December 2026 release), US Courts Table F-2 for eight calendar years, and national rows on owned and rented land and farm size extracted unchanged from the USDA NASS Quick Stats bulk file. Aggregates only.",

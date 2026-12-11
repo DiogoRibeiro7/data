@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **108**
-- Canonical files: **895**
-- Files with verified SHA-256: **895**
-- Canonical datasets with complete licence metadata: **108**
+- Canonical datasets: **109**
+- Canonical files: **897**
+- Files with verified SHA-256: **897**
+- Canonical datasets with complete licence metadata: **109**
 
 ## External sources
 
@@ -100,8 +100,8 @@ External source usage annotations:
 - Pinned contracts: **97 / 97**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **83**
-- Canonical datasets with zero active consumers: **25**
-- Canonical dataset adoption coverage: **77%**
+- Canonical datasets with zero active consumers: **26**
+- Canonical dataset adoption coverage: **76%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -117,10 +117,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **108**
-- Added since baseline: **106**
+- Current canonical datasets: **109**
+- Added since baseline: **107**
 - Added with active consumers: **81**
-- Added with exemptions: **28**
+- Added with exemptions: **29**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -222,6 +222,7 @@ Datasets added since baseline:
 - `tennessee-project-star`
 - `uk-farmland-tenure-finance-insolvency-2026-12-11`
 - `unhcr-refugee-population-2024`
+- `us-farmland-landlords-2026-12-11`
 - `us-farmland-tenure-debt-bankruptcy-2026-12-11`
 - `world-bank-cwon-2024-gdp-resilience-2026-11-26`
 - `world-bank-portugal-gdp-history-2026-12-05`
@@ -259,6 +260,7 @@ Adoption exemptions:
 - `open-meteo-era5-city-cells-2016-2025-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/wind-solar-elcc, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `parlgov-2024-v1`: Reviewed source registration precedes the source-specific Medium-Blog/electoral-fatigue-analysis adapter (merged panel contract PR #856). Remove this exemption when the implemented consumer registers exact canonical paths, SHA-256 values and the merged registry/consumer commits.
 - `uk-farmland-tenure-finance-insolvency-2026-12-11`: Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `us-farmland-landlords-2026-12-11`: Acquired on 2026-12-11 for a descriptive study of who owns rented farmland. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `us-farmland-tenure-debt-bankruptcy-2026-12-11`: Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `world-bank-wdi-european-paradox-2026-12-09`: Reviewed source promotion precedes the European Paradox curated input contract. Remove when the implemented consumer registers pinned source lineage and evidence.
 - `world-bank-wdi-innovation-convergence-2026-12-07`: Verified WDI innovation snapshot (proposal #366, run 47799793355, artifact 16051126469) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values.

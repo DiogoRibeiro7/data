@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 108,
-    "dataset_count": 108,
-    "file_count": 895,
-    "verified_checksum_files": 895
+    "complete_license_datasets": 109,
+    "dataset_count": 109,
+    "file_count": 897,
+    "verified_checksum_files": 897
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -32,6 +32,7 @@
       "open-meteo-era5-city-cells-2016-2025-2026-12-07",
       "parlgov-2024-v1",
       "uk-farmland-tenure-finance-insolvency-2026-12-11",
+      "us-farmland-landlords-2026-12-11",
       "us-farmland-tenure-debt-bankruptcy-2026-12-11",
       "world-bank-wdi-european-paradox-2026-12-09",
       "world-bank-wdi-innovation-convergence-2026-12-07"
@@ -121,7 +122,7 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 108,
+    "current_dataset_count": 109,
     "datasets_added_since_baseline": [
       "alfani-schifano-wealth-top10",
       "bls-cpi-rent-us-metros",
@@ -220,6 +221,7 @@
       "tennessee-project-star",
       "uk-farmland-tenure-finance-insolvency-2026-12-11",
       "unhcr-refugee-population-2024",
+      "us-farmland-landlords-2026-12-11",
       "us-farmland-tenure-debt-bankruptcy-2026-12-11",
       "world-bank-cwon-2024-gdp-resilience-2026-11-26",
       "world-bank-portugal-gdp-history-2026-12-05",
@@ -257,6 +259,7 @@
       "open-meteo-era5-city-cells-2016-2025-2026-12-07": "Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/wind-solar-elcc, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "parlgov-2024-v1": "Reviewed source registration precedes the source-specific Medium-Blog/electoral-fatigue-analysis adapter (merged panel contract PR #856). Remove this exemption when the implemented consumer registers exact canonical paths, SHA-256 values and the merged registry/consumer commits.",
       "uk-farmland-tenure-finance-insolvency-2026-12-11": "Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
+      "us-farmland-landlords-2026-12-11": "Acquired on 2026-12-11 for a descriptive study of who owns rented farmland. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "us-farmland-tenure-debt-bankruptcy-2026-12-11": "Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "world-bank-wdi-european-paradox-2026-12-09": "Reviewed source promotion precedes the European Paradox curated input contract. Remove when the implemented consumer registers pinned source lineage and evidence.",
       "world-bank-wdi-innovation-convergence-2026-12-07": "Verified WDI innovation snapshot (proposal #366, run 47799793355, artifact 16051126469) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values."
@@ -285,9 +288,9 @@
       "medium-research-lab"
     ],
     "active_relationship_count": 97,
-    "canonical_dataset_adoption_coverage": 0.7685185185185185,
+    "canonical_dataset_adoption_coverage": 0.7614678899082569,
     "canonical_datasets_with_consumers": 83,
-    "canonical_datasets_without_consumers": 25,
+    "canonical_datasets_without_consumers": 26,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -397,6 +400,7 @@
       "neso-tec-register-2026-12-04",
       "open-meteo-era5-city-cells-2016-2025-2026-12-07",
       "uk-farmland-tenure-finance-insolvency-2026-12-11",
+      "us-farmland-landlords-2026-12-11",
       "us-farmland-tenure-debt-bankruptcy-2026-12-11",
       "world-bank-wdi-european-paradox-2026-12-09"
     ],
@@ -425,6 +429,7 @@
       "neso-tec-register-2026-12-04",
       "open-meteo-era5-city-cells-2016-2025-2026-12-07",
       "uk-farmland-tenure-finance-insolvency-2026-12-11",
+      "us-farmland-landlords-2026-12-11",
       "us-farmland-tenure-debt-bankruptcy-2026-12-11",
       "world-bank-wdi-european-paradox-2026-12-09"
     ],

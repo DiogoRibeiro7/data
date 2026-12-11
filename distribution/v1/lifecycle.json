@@ -2268,6 +2268,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "us-farmland-landlords-2026-12-11",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "us-farmland-landlords-2026-12-11",
+      "replacement_chain": [
+        "us-farmland-landlords-2026-12-11"
+      ],
+      "status": "active",
+      "title": "US: who owns rented-out farmland, national totals of the 2014 and 2024 landlord surveys, retrieved 11 December 2026"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "us-farmland-tenure-debt-bankruptcy-2026-12-11",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -2403,8 +2418,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 97,
-    "active_count": 108,
-    "canonical_dataset_count": 108,
+    "active_count": 109,
+    "canonical_dataset_count": 109,
     "current_consumer_relationship_count": 97,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **108**
-- Canonical byte-archive eligible: **108**
+- Canonical datasets: **109**
+- Canonical byte-archive eligible: **109**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **180**
 - Legacy packages (metadata-only): **2**
@@ -116,6 +116,7 @@ the recorded upstream licence/terms.
 | `ucdp-ged-25-1` | eligible | allowed | CC BY 4.0 |
 | `uk-farmland-tenure-finance-insolvency-2026-12-11` | eligible | allowed | Open Government Licence v3.0 |
 | `unhcr-refugee-population-2024` | eligible | allowed | CC BY 4.0 |
+| `us-farmland-landlords-2026-12-11` | eligible | allowed | US Government work, public domain (17 U.S.C. 105) |
 | `us-farmland-tenure-debt-bankruptcy-2026-12-11` | eligible | allowed | US Government work, public domain (17 U.S.C. 105) |
 | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, including attribution and provider exceptions) |
 | `world-bank-portugal-gdp-history-2026-12-05` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, attribution required) |
