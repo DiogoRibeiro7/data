@@ -1892,6 +1892,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "realtime-inequality-us-wealth",
+      "metadata_path": "external/realtime-inequality-us-wealth/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "repdem-basic-election-2026-10",
       "metadata_path": "external/repdem-basic-election-2026-10/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1912,6 +1918,12 @@
       "byte_archive_eligibility": "metadata-only",
       "id": "ryan-held-yang-globalopinionqa-2024",
       "metadata_path": "external/ryan-held-yang-globalopinionqa-2024/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "saez-zucman-us-wealth-2016",
+      "metadata_path": "external/saez-zucman-us-wealth-2016/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -2127,8 +2139,8 @@
     "canonical_byte_archive_eligible_count": 109,
     "canonical_dataset_count": 109,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 181,
-    "external_source_count": 181,
+    "external_metadata_only_count": 183,
+    "external_source_count": 183,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

@@ -2454,6 +2454,22 @@
       "path": "external/reading-era5-country-energy-1979-2019"
     },
     {
+      "id": "realtime-inequality-us-wealth",
+      "title": "Realtime Inequality: monthly US aggregate wealth distribution by group",
+      "publisher": "Thomas Blanchet, Léonard Mouillet, Emmanuel Saez and Gabriel Zucman",
+      "source_url": "https://realtimeinequality.org/",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/realtime-inequality-us-wealth",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "dataset-vs-repository-licence-scope"
+      }
+    },
+    {
       "id": "repdem-basic-election-2026-10",
       "title": "REPDEM Basic and Election datasets, version 2026.10",
       "publisher": "Johan Hellström, Jonas Lindahl and Elsa Karlsson Gustafsson (REPDEM; DEMSCORE)",
@@ -2524,6 +2540,22 @@
         "review_status": "actionable",
         "terminal": false,
         "blocker_category": "dataset-vs-repository-licence-scope"
+      }
+    },
+    {
+      "id": "saez-zucman-us-wealth-2016",
+      "title": "Saez and Zucman: US wealth inequality since 1913 (2016 publication vintage)",
+      "publisher": "Emmanuel Saez and Gabriel Zucman",
+      "source_url": "https://gabriel-zucman.eu/uswealth/",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/saez-zucman-us-wealth-2016",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
       }
     },
     {
