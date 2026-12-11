@@ -15,6 +15,7 @@ from acquire_farmland_aggregates import (
     _HashingLines,
     eurostat_url,
     filter_nass,
+    keep_landlord_row,
     validate_eurostat,
     validate_signature,
 )
@@ -51,6 +52,12 @@ class FarmlandAggregatesTests(unittest.TestCase):
         self.assertEqual(["\t".join(row) for row in kept], [HEADER, OWNED, SIZED])
         with self.assertRaises(ValueError):
             list(filter_nass([HEADER, "CENSUS\tNATIONAL"]))
+
+    def test_landlord_filter_keeps_survey_years_only(self) -> None:
+        row = {"SOURCE_DESC": "CENSUS", "AGG_LEVEL_DESC": "NATIONAL", "YEAR": "2024", "DOMAIN_DESC": "LANDLORDS, COMBINED"}
+        self.assertTrue(keep_landlord_row(row))
+        for change in ({"YEAR": "2022"}, {"AGG_LEVEL_DESC": "REGION : MULTI-STATE"}, {"DOMAIN_DESC": "TOTAL"}):
+            self.assertFalse(keep_landlord_row({**row, **change}))
 
     def test_stream_hash_and_truncation(self) -> None:
         raw = gzip.compress(b"a\nb\n")

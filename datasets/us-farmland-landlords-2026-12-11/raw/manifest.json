@@ -1,0 +1,14 @@
+{
+  "files": [
+    {
+      "bytes": 1396501,
+      "path": "derived/nass_total_landlords_national.tsv",
+      "retrieved_utc": "2026-12-11T17:10:21.196827+00:00",
+      "rows": 3161,
+      "sha256": "358310ad8469f83e49a86324089feaf459c5a4f212d6a54f7609f6aa2628f87f",
+      "source_bytes": 585410190,
+      "source_sha256": "e9d20f5698cf3782aa3c6997639b8726359dd88b2370aa12ee10d326c97df80f",
+      "url": "https://www.nass.usda.gov/sites/default/files/datasets/qs.economics_20261211.txt.gz"
+    }
+  ]
+}

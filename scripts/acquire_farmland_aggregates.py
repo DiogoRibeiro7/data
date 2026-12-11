@@ -1,7 +1,7 @@
 """Download published aggregates on farmland tenure, farm finance and farm insolvency for the EU, the UK and the US.
 
-Three snapshots can be acquired, one per call: ``eu`` (Eurostat API responses), ``uk`` (Defra and Insolvency Service
-tables) and ``us`` (USDA ERS farm income and wealth file, US Courts Table F-2, and national rows extracted from the
+Four snapshots can be acquired, one per call: ``eu`` (Eurostat API responses), ``uk`` (Defra and Insolvency Service
+tables), ``us-landlords`` (national rows of the USDA landlord survey, TOTAL, from the same bulk file) and ``us`` (USDA ERS farm income and wealth file, US Courts Table F-2, and national rows extracted from the
 USDA NASS Quick Stats bulk file, which is too large to store). Only published totals are kept: no file holds records of
 individual people, farms, land titles or companies. Writes the files and a manifest. Never promotes anything
 automatically."""
@@ -15,7 +15,7 @@ import io
 import json
 import time
 import zlib
-from collections.abc import Iterable, Iterator
+from collections.abc import Callable, Iterable, Iterator
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -99,7 +99,19 @@ def keep_nass_row(row: dict[str, str]) -> bool:
     return row["DOMAIN_DESC"] == NASS_SIZE_DOMAIN and row["SHORT_DESC"].startswith("FARM OPERATIONS - ")
 
 
-def filter_nass(lines: Iterable[str]) -> Iterator[list[str]]:
+def keep_landlord_row(row: dict[str, str]) -> bool:
+    """Keep national rows of the 2014 and 2024 landlord surveys that are broken down by landlord."""
+    return (
+        row["SOURCE_DESC"] == "CENSUS"
+        and row["AGG_LEVEL_DESC"] == "NATIONAL"
+        and row["YEAR"] in ("2014", "2024")
+        and row["DOMAIN_DESC"].startswith("LANDLORDS")
+    )
+
+
+def filter_nass(
+    lines: Iterable[str], keep: Callable[[dict[str, str]], bool] = keep_nass_row
+) -> Iterator[list[str]]:
     """Yield the header and the kept rows, unchanged, from a tab-separated Quick Stats file."""
     reader = csv.reader(lines, delimiter="\t", quoting=csv.QUOTE_NONE)
     header = next(reader)
@@ -107,7 +119,7 @@ def filter_nass(lines: Iterable[str]) -> Iterator[list[str]]:
     for values in reader:
         if len(values) != len(header):
             raise ValueError("Quick Stats row does not match the header")
-        if keep_nass_row(dict(zip(header, values, strict=True))):
+        if keep(dict(zip(header, values, strict=True))):
             yield values
 
 
@@ -173,7 +185,7 @@ def acquire(region: str, output: Path) -> None:
                     non_null_observations=len(payload["value"]),
                 )
             )
-    else:
+    elif region != "us-landlords":
         sources = (
             {name: GOVUK + folder + name for name, folder in UK_FILES.items()}
             if region == "uk"
@@ -185,17 +197,18 @@ def acquire(region: str, output: Path) -> None:
             (raw_dir / name).write_bytes(raw)
             files.append(record(f"raw/{name}", url, raw))
             time.sleep(5 if "uscourts" in url else 0)
-    if region == "us":
+    if region.startswith("us"):
         derived = output / "derived"
         derived.mkdir()
         with urlopen(Request(NASS_BULK, headers={"User-Agent": USER_AGENT}), timeout=600) as response:
             source = _HashingLines(response)
             buffer = io.StringIO(newline="")
             writer = csv.writer(buffer, delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_NONE, quotechar=None)
-            rows = list(filter_nass(source))
+            rows = list(filter_nass(source, keep_landlord_row if region == "us-landlords" else keep_nass_row))
         writer.writerows([rows[0], *sorted(rows[1:])])
         raw = buffer.getvalue().encode("utf-8")
-        name = "derived/nass_census_land_tenure_national.tsv"
+        extract = "total_landlords" if region == "us-landlords" else "census_land_tenure"
+        name = f"derived/nass_{extract}_national.tsv"
         (output / name).write_bytes(raw)
         files.append(
             record(
@@ -208,7 +221,7 @@ def acquire(region: str, output: Path) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("region", choices=("eu", "uk", "us"))
+    parser.add_argument("region", choices=("eu", "uk", "us", "us-landlords"))
     parser.add_argument("--output", required=True, type=Path)
     args = parser.parse_args()
     acquire(args.region, args.output)

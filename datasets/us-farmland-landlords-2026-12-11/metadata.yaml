@@ -1,0 +1,48 @@
+schema_version: 1
+id: us-farmland-landlords-2026-12-11
+title: 'US: who owns rented-out farmland, national totals of the 2014 and 2024 landlord surveys, retrieved 11 December
+  2026'
+description: 'National rows of the USDA NASS Tenure, Ownership, and Transition of Agricultural Land survey (TOTAL)
+  broken down by landlord: acres, value, debt, rent, how the land was acquired, planned transfers, and ownership
+  type. Extracted unchanged from the Quick Stats bulk file. Published totals only.'
+domain:
+- economics
+- agriculture
+- land-ownership
+- us
+source:
+  publisher: USDA National Agricultural Statistics Service
+  url: https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/TOTAL/index.php
+  retrieved_at: '2026-12-11'
+  snapshot: Retrieved 2026-12-11 with scripts/acquire_farmland_aggregates.py us-landlords; manifest SHA-256 66bb6e5d6d6ecb4e7ddf852b11841ca47d9eeae5318fe62c8c2866f72c17375d
+license:
+  name: US Government work, public domain (17 U.S.C. 105)
+  url: https://www.law.cornell.edu/uscode/text/17/105
+  redistribution: allowed
+citation:
+  text: USDA NASS, 2014 and 2024 Tenure, Ownership, and Transition of Agricultural Land surveys, Quick Stats file
+    of 11 December 2026.
+  url: https://www.nass.usda.gov/datasets
+files:
+- path: derived/nass_total_landlords_national.tsv
+  role: derived
+  format: tsv
+  encoding: utf-8
+  sha256: 358310ad8469f83e49a86324089feaf459c5a4f212d6a54f7609f6aa2628f87f
+  row_count: 3161
+  notes: 'National landlord rows for 2014 and 2024, unchanged and sorted. URL: https://www.nass.usda.gov/sites/default/files/datasets/qs.economics_20261211.txt.gz'
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  sha256: 66bb6e5d6d6ecb4e7ddf852b11841ca47d9eeae5318fe62c8c2866f72c17375d
+  notes: Retrieval record, with the SHA-256 of the source file.
+lineage:
+- output: derived/nass_total_landlords_national.tsv
+  inputs:
+  - https://www.nass.usda.gov/sites/default/files/datasets/qs.economics_20261211.txt.gz
+  transformation: Stream the bulk file (SHA-256 e9d20f5698cf3782aa3c6997639b8726359dd88b2370aa12ee10d326c97df80f),
+    keep national CENSUS rows for 2014 and 2024 whose domain starts with LANDLORDS, and write the unchanged rows
+    sorted with LF line endings.
+  code: scripts/acquire_farmland_aggregates.py
+  version: 1.1 (2026-12-11)

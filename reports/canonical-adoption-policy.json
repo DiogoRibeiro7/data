@@ -118,6 +118,10 @@
     {
       "dataset_id": "us-farmland-tenure-debt-bankruptcy-2026-12-11",
       "rationale": "Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads."
+    },
+    {
+      "dataset_id": "us-farmland-landlords-2026-12-11",
+      "rationale": "Acquired on 2026-12-11 for a descriptive study of who owns rented farmland. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads."
     }
   ]
 }
