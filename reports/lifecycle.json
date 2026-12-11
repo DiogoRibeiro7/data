@@ -667,6 +667,22 @@
     {
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "ec-ameco-autumn-2026-2026-11-27",
+      "preferred_dataset_id": "ec-ameco-autumn-2026-2026-11-27",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "ec-weekly-oil-bulletin-2026-12-08",
+      "preferred_dataset_id": "ec-weekly-oil-bulletin-2026-12-08",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
       "dataset_id": "ecb-banking-concentration-2026-12-09",
       "preferred_dataset_id": "ecb-banking-concentration-2026-12-09",
       "rationale": null,
@@ -717,6 +733,22 @@
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
       "dataset_id": "eurostat-unemployment-gross-debt-2026-12-08",
       "preferred_dataset_id": "eurostat-unemployment-gross-debt-2026-12-08",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-wages-house-prices-2026-12-07",
+      "preferred_dataset_id": "eurostat-wages-house-prices-2026-12-07",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "oecd-corporate-tax-employer-ssc-2026-12-09",
+      "preferred_dataset_id": "oecd-corporate-tax-employer-ssc-2026-12-09",
       "rationale": null,
       "status": "current"
     }
@@ -933,7 +965,7 @@
       "title": "DGFiP DVF, delivery of 12 October 2026: single-dwelling residential sales by département, month of deed, nature and type, January 2023 to June 2026 (aggregate, no personal data)"
     },
     {
-      "active_consumer_count": 1,
+      "active_consumer_count": 2,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -963,7 +995,7 @@
       "title": "European Commission cohesion open data: payments, selection and spending of the 2007-2013, 2014-2020 and 2021-2027 programmes"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -1518,7 +1550,7 @@
       "title": "Eurostat city statistics (Urban Audit) for cities and functional urban areas, with national-accounts employment (snapshot 2026-12-01)"
     },
     {
-      "active_consumer_count": 1,
+      "active_consumer_count": 2,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -1773,7 +1805,7 @@
       "title": "New York City murders, 1939-2017: the NYPD historical murder count table"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -2271,10 +2303,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 90,
+    "active_consumer_relationship_count": 94,
     "active_count": 103,
     "canonical_dataset_count": 103,
-    "current_consumer_relationship_count": 90,
+    "current_consumer_relationship_count": 94,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,

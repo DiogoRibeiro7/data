@@ -1,0 +1,30 @@
+schema_version: 1
+status: active
+
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+
+dataset_id: ec-weekly-oil-bulletin-2026-12-08
+
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: "0d0b467e3409a3f70abb858ff7159f1aaabbaf85"
+
+path: datasets/ec-weekly-oil-bulletin-2026-12-08/raw/Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx
+sha256: "3317ecfa4eae706f5f5a078ee14edf841db26536df06b21a9edf3d7d49918c93"
+
+consumer_commit: "d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9"
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/tree/d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9/studies/economics/eu-tax-incidence/parts/fuel-excise-pass-through
+
+notes: >
+  Study economics/eu-tax-incidence, Part 3 (fuel-excise-pass-through, lab #56),
+  reads the price history and the duties and taxes workbooks through the
+  platform: the data-platform-lab job eu-tax-incidence-oil-bulletin-ameco
+  curates them at this registry commit into
+  eu-tax-incidence.oil_bulletin_prices_with_tax, oil_bulletin_prices_wo_tax and
+  oil_bulletin_vat (catalogue ffc3d41c...148e), which article-data.json pins.
+  config.json pins the SHA-256 of both workbooks, and the registry mode of
+  analysis.py reads them directly. The runner's run and replay at this consumer
+  commit gave the same manifest, with result tables and figures byte-identical
+  to the registry-mode run (estimates.json differs only in its provenance keys).
+  Released as eu-tax-incidence-fuel-excise-pass-through-v1.

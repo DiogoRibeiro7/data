@@ -1,0 +1,29 @@
+schema_version: 1
+status: active
+
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+
+dataset_id: eurostat-wages-house-prices-2026-12-07
+
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: "e3593ffedffc3e27e94cf9866bc9bb449d03b1f1"
+
+path: datasets/eurostat-wages-house-prices-2026-12-07/raw/earn_mw_cur.json
+sha256: "8e6c490ed80e00194b4aa968208aa29e4688e1147a035343bcac78bcd8710e5e"
+
+consumer_commit: "d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9"
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/tree/d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9/studies/economics/eu-tax-incidence/parts
+
+notes: >
+  Study economics/eu-tax-incidence, Parts 1 (payroll-contribution-shift, lab #38)
+  and 6 (corporate-income-tax, lab #56), read earn_mw_cur.json through the
+  platform: the data-platform-lab job eu-wages-house-prices curates it at this
+  registry commit into eu-wages-house-prices.earn_mw_cur (catalogue
+  b4604b34...4ec0), which both parts' article-data.json pin. In registry mode
+  the parts read the copy of earn_mw_cur.json in
+  eurostat-payroll-contribution-shift-2026-12-08 instead, and both modes gave
+  byte-identical results and figures. The runner's run and replay at this
+  consumer commit gave the same manifest for Part 6. The Medium-Blog record for
+  this dataset is independent.

@@ -604,6 +604,20 @@
           "status": "active"
         },
         {
+          "dataset_id": "ec-ameco-autumn-2026-2026-11-27",
+          "path": "datasets/ec-ameco-autumn-2026-2026-11-27/raw/ameco0.zip",
+          "registry_commit": "0d0b467e3409a3f70abb858ff7159f1aaabbaf85",
+          "sha256": "c7dabc8029bdc69fa56ca67963a83895bbcda0969849eb22b4ef6ec499341dbd",
+          "status": "active"
+        },
+        {
+          "dataset_id": "ec-weekly-oil-bulletin-2026-12-08",
+          "path": "datasets/ec-weekly-oil-bulletin-2026-12-08/raw/Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx",
+          "registry_commit": "0d0b467e3409a3f70abb858ff7159f1aaabbaf85",
+          "sha256": "3317ecfa4eae706f5f5a078ee14edf841db26536df06b21a9edf3d7d49918c93",
+          "status": "active"
+        },
+        {
           "dataset_id": "ecb-banking-concentration-2026-12-09",
           "path": "datasets/ecb-banking-concentration-2026-12-09/raw/ssi_concentration.csv",
           "registry_commit": "ce3b7ef13c641df0fcdd5c2447df0e64c6801325",
@@ -650,6 +664,20 @@
           "path": "datasets/eurostat-unemployment-gross-debt-2026-12-08/raw/lfsa_urgan.json",
           "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
           "sha256": "691b7d5c0482c0e31a90d9a0b0af04d7ccb581067bfe40b623b3f69f5b04b283",
+          "status": "active"
+        },
+        {
+          "dataset_id": "eurostat-wages-house-prices-2026-12-07",
+          "path": "datasets/eurostat-wages-house-prices-2026-12-07/raw/earn_mw_cur.json",
+          "registry_commit": "e3593ffedffc3e27e94cf9866bc9bb449d03b1f1",
+          "sha256": "8e6c490ed80e00194b4aa968208aa29e4688e1147a035343bcac78bcd8710e5e",
+          "status": "active"
+        },
+        {
+          "dataset_id": "oecd-corporate-tax-employer-ssc-2026-12-09",
+          "path": "datasets/oecd-corporate-tax-employer-ssc-2026-12-09/raw/cit_combined_statutory_eu27.csv",
+          "registry_commit": "0c5ae37bbcaf4c647687e981531585b7f0f88da9",
+          "sha256": "cdd1240dfe3142a3e0e5c5502f18dd8f8212338a6f7179e3d3b002e2d61605f0",
           "status": "active"
         }
       ],
@@ -774,6 +802,14 @@
           "registry_commit": "572cdcfcfb36cef234c471f33108b89cd1983853",
           "sha256": "c7dabc8029bdc69fa56ca67963a83895bbcda0969849eb22b4ef6ec499341dbd",
           "status": "active"
+        },
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/ec-ameco-autumn-2026-2026-11-27/raw/ameco0.zip",
+          "registry_commit": "0d0b467e3409a3f70abb858ff7159f1aaabbaf85",
+          "sha256": "c7dabc8029bdc69fa56ca67963a83895bbcda0969849eb22b4ef6ec499341dbd",
+          "status": "active"
         }
       ]
     },
@@ -785,6 +821,18 @@
           "path": "datasets/ec-cohesion-absorption-2026-12-01/raw/pbbz-hmfu_payments_2021_2027.csv",
           "registry_commit": "b41876fb412c475307715e1fffdfb95fbc55441a",
           "sha256": "77cc38efd89c429ecda4b9c8620912a2f4d2bc19d3e8adbeb70d9ecd2016a6ea",
+          "status": "active"
+        }
+      ]
+    },
+    "ec-weekly-oil-bulletin-2026-12-08": {
+      "consumers": [
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/ec-weekly-oil-bulletin-2026-12-08/raw/Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx",
+          "registry_commit": "0d0b467e3409a3f70abb858ff7159f1aaabbaf85",
+          "sha256": "3317ecfa4eae706f5f5a078ee14edf841db26536df06b21a9edf3d7d49918c93",
           "status": "active"
         }
       ]
@@ -1194,6 +1242,14 @@
           "registry_commit": "3daecd518a6e9e8bfdefeb4ce2a32504ba5178d5",
           "sha256": "5ed8b96aa30aa556995f52166c1ffe4b64fdf9cd77123ca289a06f1d45543f0f",
           "status": "active"
+        },
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/eurostat-wages-house-prices-2026-12-07/raw/earn_mw_cur.json",
+          "registry_commit": "e3593ffedffc3e27e94cf9866bc9bb449d03b1f1",
+          "sha256": "8e6c490ed80e00194b4aa968208aa29e4688e1147a035343bcac78bcd8710e5e",
+          "status": "active"
         }
       ]
     },
@@ -1313,6 +1369,18 @@
           "path": "datasets/nypd-murders-1939-2017-2026-12-03/raw/nypd_murders_1939_2017.csv",
           "registry_commit": "83ac6af93292f7520abaeb4c4d637ae31295fad3",
           "sha256": "0a7dd7a4435f521a4df866d621f362d28f700f1aa93065faf75c27697200007d",
+          "status": "active"
+        }
+      ]
+    },
+    "oecd-corporate-tax-employer-ssc-2026-12-09": {
+      "consumers": [
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/oecd-corporate-tax-employer-ssc-2026-12-09/raw/cit_combined_statutory_eu27.csv",
+          "registry_commit": "0c5ae37bbcaf4c647687e981531585b7f0f88da9",
+          "sha256": "cdd1240dfe3142a3e0e5c5502f18dd8f8212338a6f7179e3d3b002e2d61605f0",
           "status": "active"
         }
       ]
