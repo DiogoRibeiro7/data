@@ -1,0 +1,17 @@
+schema_version: 1
+status: active
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+dataset_id: ecb-euro-reference-rates-2025-year-end-2026-12-11
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: d88265c8dd15011d4bba234732017719a1bf9737
+path: datasets/ecb-euro-reference-rates-2025-year-end-2026-12-11/raw/exr-2025-12-15-to-2025-12-31.csv
+sha256: 568329ce538bce561efaa519d9463fdc8ff84f9604bbcc7d831554045d84d974
+consumer_commit: 3ed65e759072b59cf9d62b77be1ba375404498d2
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/blob/3ed65e759072b59cf9d62b77be1ba375404498d2/studies/economics/wealth-ranking-choices/inputs.json
+notes: Direct consumption of the registry file. Study economics/wealth-ranking-choices, merged
+  in lab pull request 59, reads the ECB euro reference rates of 31 December 2025 to reproduce
+  the UBS conversion of US dollar figures to local currency, and checks the SHA-256 pinned
+  in the linked inputs.json before reading it. The study rerun on data main 603d01addfa950022dbfe0439c239a457197ae0f
+  reproduced its results byte for byte.
