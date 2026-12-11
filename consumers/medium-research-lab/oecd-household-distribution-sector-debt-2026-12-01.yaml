@@ -1,0 +1,16 @@
+schema_version: 1
+status: active
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+dataset_id: oecd-household-distribution-sector-debt-2026-12-01
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: d88265c8dd15011d4bba234732017719a1bf9737
+path: datasets/oecd-household-distribution-sector-debt-2026-12-01/raw/wealth_distribution.csv
+sha256: 68cc5def69127beddc260c2344f7fdc9d211aebdb2d334038cd2598263c4fde7
+consumer_commit: 3ed65e759072b59cf9d62b77be1ba375404498d2
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/blob/3ed65e759072b59cf9d62b77be1ba375404498d2/studies/economics/wealth-ranking-choices/inputs.json
+notes: Direct consumption of the registry file. Study economics/wealth-ranking-choices, merged
+  in lab pull request 59, reads the OECD household wealth distribution file for mean and median
+  net wealth per household and mean per person, and checks the SHA-256 pinned in the linked
+  inputs.json before reading it. Independent of the medium-blog record for this dataset.

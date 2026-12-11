@@ -1033,6 +1033,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "3ed65e759072b59cf9d62b77be1ba375404498d2",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "ecb-euro-reference-rates-2025-year-end-2026-12-11",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/3ed65e759072b59cf9d62b77be1ba375404498d2/studies/economics/wealth-ranking-choices/inputs.json",
+      "path": "datasets/ecb-euro-reference-rates-2025-year-end-2026-12-11/raw/exr-2025-12-15-to-2025-12-31.csv",
+      "registry_commit": "d88265c8dd15011d4bba234732017719a1bf9737",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "568329ce538bce561efaa519d9463fdc8ff84f9604bbcc7d831554045d84d974",
+      "status": "active"
+    },
+    {
       "consumer_commit": "f45a55a847ebcd2c84686eda2b77d3878aa525af",
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
@@ -1126,6 +1138,30 @@
       "registry_commit": "0c5ae37bbcaf4c647687e981531585b7f0f88da9",
       "registry_repository": "DiogoRibeiro7/data",
       "sha256": "cdd1240dfe3142a3e0e5c5502f18dd8f8212338a6f7179e3d3b002e2d61605f0",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "3ed65e759072b59cf9d62b77be1ba375404498d2",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "oecd-household-distribution-sector-debt-2026-12-01",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/3ed65e759072b59cf9d62b77be1ba375404498d2/studies/economics/wealth-ranking-choices/inputs.json",
+      "path": "datasets/oecd-household-distribution-sector-debt-2026-12-01/raw/wealth_distribution.csv",
+      "registry_commit": "d88265c8dd15011d4bba234732017719a1bf9737",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "68cc5def69127beddc260c2344f7fdc9d211aebdb2d334038cd2598263c4fde7",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "3ed65e759072b59cf9d62b77be1ba375404498d2",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "world-bank-wdi-wealth-ranking-conversions-2026-12-11",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/3ed65e759072b59cf9d62b77be1ba375404498d2/studies/economics/wealth-ranking-choices/inputs.json",
+      "path": "datasets/world-bank-wdi-wealth-ranking-conversions-2026-12-11/raw/PA.NUS.PPP.json",
+      "registry_commit": "d88265c8dd15011d4bba234732017719a1bf9737",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "6c449ac61f2b59d05706c66098d225477e4116fa26254542d5bb2d6aba8b17e1",
       "status": "active"
     }
   ],
