@@ -420,6 +420,26 @@
       "path": "datasets/ecb-distributional-wealth-accounts-2026-12-01"
     },
     {
+      "id": "ecb-euro-reference-rates-2025-year-end-2026-12-11",
+      "title": "ECB euro foreign exchange reference rates (EXR), daily (snapshot 2026-12-11)",
+      "description": "Exact upstream files behind the external reference ecb-euro-reference-rates, downloaded on 2026-12-11 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
+      "domain": [
+        "economics",
+        "exchange-rates"
+      ],
+      "snapshot": "1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/1f3d449e7981a726b7a198d0e48e61c28149901b/acquisitions/contracts/ecb-euro-reference-rates-2025-year-end-2026-12-11.json",
+      "source": {
+        "publisher": "European Central Bank",
+        "url": "https://data.ecb.europa.eu/data/datasets/EXR"
+      },
+      "license": {
+        "name": "ECB statistics reuse policy: free reuse of unmodified data with source citation",
+        "url": "https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/ecb-euro-reference-rates-2025-year-end-2026-12-11"
+    },
+    {
       "id": "eia-860-generators-2025-2026-12-08",
       "title": "EIA-860 Annual Electric Generator Report: operable, proposed and retired generators, annual files 2011-2025 (snapshot 2026-12-08)",
       "description": "Exact upstream files behind the external reference eia-860-generators, downloaded on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
@@ -2249,6 +2269,27 @@
         "redistribution": "allowed"
       },
       "path": "datasets/world-bank-wdi-innovation-convergence-2026-12-07"
+    },
+    {
+      "id": "world-bank-wdi-wealth-ranking-conversions-2026-12-11",
+      "title": "World Bank WDI: PPP conversion factors, official exchange rates and population by age, Europe and the United States, 2009-2025 (snapshot 2026-12-11)",
+      "description": "Exact upstream files behind the external reference world-bank-wdi-wealth-ranking-conversions, downloaded on 2026-12-11 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 9 files.",
+      "domain": [
+        "economics",
+        "prices",
+        "population"
+      ],
+      "snapshot": "9 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/1f3d449e7981a726b7a198d0e48e61c28149901b/acquisitions/contracts/world-bank-wdi-wealth-ranking-conversions-2026-12-11.json",
+      "source": {
+        "publisher": "World Bank World Development Indicators (PPP: ICP; population: UN World Population Prospects)",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.PPP"
+      },
+      "license": {
+        "name": "World Bank WDI indicators CC BY 4.0, subject to data-provider exceptions",
+        "url": "https://data.worldbank.org/summary-terms-of-use",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/world-bank-wdi-wealth-ranking-conversions-2026-12-11"
     },
     {
       "id": "world-bank-wgi-2026-12-01",

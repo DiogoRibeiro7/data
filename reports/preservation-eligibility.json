@@ -204,6 +204,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "ecb-euro-reference-rates-2025-year-end-2026-12-11",
+      "license_name": "ECB statistics reuse policy: free reuse of unmodified data with source citation",
+      "metadata_path": "datasets/ecb-euro-reference-rates-2025-year-end-2026-12-11/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "ECB euro foreign exchange reference rates (EXR), daily (snapshot 2026-12-11)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "eia-860-generators-2025-2026-12-08",
       "license_name": "U.S. federal government work (public domain)",
       "metadata_path": "datasets/eia-860-generators-2025-2026-12-08/metadata.yaml",
@@ -951,6 +960,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "world-bank-wdi-wealth-ranking-conversions-2026-12-11",
+      "license_name": "World Bank WDI indicators CC BY 4.0, subject to data-provider exceptions",
+      "metadata_path": "datasets/world-bank-wdi-wealth-ranking-conversions-2026-12-11/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "World Bank WDI: PPP conversion factors, official exchange rates and population by age, Europe and the United States, 2009-2025 (snapshot 2026-12-11)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "world-bank-wgi-2026-12-01",
       "license_name": "CC BY 4.0 (World Bank dataset terms, attribution required)",
       "metadata_path": "datasets/world-bank-wgi-2026-12-01/metadata.yaml",
@@ -1168,6 +1186,12 @@
       "byte_archive_eligibility": "metadata-only",
       "id": "ecb-distributional-wealth-accounts",
       "metadata_path": "external/ecb-distributional-wealth-accounts/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "ecb-euro-reference-rates",
+      "metadata_path": "external/ecb-euro-reference-rates/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -1916,6 +1940,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "ubs-global-wealth-report-2026",
+      "metadata_path": "external/ubs-global-wealth-report-2026/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "ucdp-conflict-data",
       "metadata_path": "external/ucdp-conflict-data/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -2018,6 +2048,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "world-bank-wdi-wealth-ranking-conversions",
+      "metadata_path": "external/world-bank-wdi-wealth-ranking-conversions/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "world-inequality-database-wealth-shares",
       "metadata_path": "external/world-inequality-database-wealth-shares/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -2046,11 +2082,11 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 103,
-    "canonical_dataset_count": 103,
+    "canonical_byte_archive_eligible_count": 105,
+    "canonical_dataset_count": 105,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 177,
-    "external_source_count": 177,
+    "external_metadata_only_count": 180,
+    "external_source_count": 180,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

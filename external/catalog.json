@@ -585,6 +585,22 @@
       }
     },
     {
+      "id": "ecb-euro-reference-rates",
+      "title": "ECB euro foreign exchange reference rates (EXR), daily",
+      "publisher": "European Central Bank",
+      "source_url": "https://data.ecb.europa.eu/data/datasets/EXR",
+      "license": {
+        "name": "ECB statistics reuse policy: free reuse of unmodified data with source citation",
+        "url": "https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html"
+      },
+      "redistribution": "allowed-with-attribution",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/wealth-ranking-choices"
+      ],
+      "path": "external/ecb-euro-reference-rates"
+    },
+    {
       "id": "ecb-portugal-mortgage-borrowing-cost",
       "title": "ECB Portugal mortgage cost-of-borrowing series (MIR)",
       "publisher": "European Central Bank / European System of Central Banks",
@@ -2704,6 +2720,22 @@
       }
     },
     {
+      "id": "ubs-global-wealth-report-2026",
+      "title": "UBS Global Wealth Report 2026: wealth per adult, top-30 average and median, and the composition of gross wealth",
+      "publisher": "UBS Switzerland AG",
+      "source_url": "https://www.ubs.com/content/dam/assets/wm/static/gwr/global-wealth-report-en-2026.pdf",
+      "license": {
+        "name": "UBS publication, all rights reserved",
+        "url": "https://www.ubs.com/global/en/legal.html"
+      },
+      "redistribution": "prohibited",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/wealth-ranking-choices"
+      ],
+      "path": "external/ubs-global-wealth-report-2026"
+    },
+    {
       "id": "ucdp-conflict-data",
       "title": "Uppsala Conflict Data Program datasets",
       "publisher": "Uppsala Conflict Data Program",
@@ -3008,6 +3040,22 @@
         "portugal-living-standards-reassessment"
       ],
       "path": "external/world-bank-wdi-infant-mortality"
+    },
+    {
+      "id": "world-bank-wdi-wealth-ranking-conversions",
+      "title": "World Bank WDI: PPP conversion factors, official exchange rates and population by age, Europe and the United States, 2009-2025",
+      "publisher": "World Bank World Development Indicators (PPP: ICP; population: UN World Population Prospects)",
+      "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
+      "license": {
+        "name": "World Bank WDI indicators CC BY 4.0, subject to data-provider exceptions",
+        "url": "https://data.worldbank.org/summary-terms-of-use"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/wealth-ranking-choices"
+      ],
+      "path": "external/world-bank-wdi-wealth-ranking-conversions"
     },
     {
       "id": "world-inequality-database-wealth-shares",

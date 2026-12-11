@@ -1,0 +1,25 @@
+schema_version: 1
+status: external-reference
+id: ecb-euro-reference-rates
+title: "ECB euro foreign exchange reference rates (EXR), daily"
+publisher: "European Central Bank"
+source_url: "https://data.ecb.europa.eu/data/datasets/EXR"
+license:
+  name: "ECB statistics reuse policy: free reuse of unmodified data with source citation"
+  url: "https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html"
+redistribution: allowed-with-attribution
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: allowed-with-attribution
+  attribution_required: true
+  note: >-
+    Daily euro reference rates against the US dollar, pound sterling, Swiss franc, Swedish,
+    Norwegian, Danish and Icelandic krona/krone for the last fortnight of 2025, stored unmodified
+    as served by the ECB Data Portal API (SDMX CSV). Used to turn wealth figures expressed in US
+    dollars at end-2025 exchange rates back into national currency before a PPP conversion, so the
+    year-end basis of the source is kept. Cross rates against the dollar are derived downstream,
+    never stored here. Shell access to data-api.ecb.europa.eu is refused from some environments,
+    so the snapshot is acquired in GitHub Actions.
+consumers:
+  - medium-research-lab/wealth-ranking-choices

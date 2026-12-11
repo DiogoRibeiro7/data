@@ -1,0 +1,27 @@
+schema_version: 1
+id: ecb-euro-reference-rates-2025-year-end-2026-12-11
+title: ECB euro foreign exchange reference rates (EXR), daily (snapshot 2026-12-11)
+description: Exact upstream files behind the external reference ecb-euro-reference-rates, downloaded on
+  2026-12-11 in GitHub Actions and checked against the consumer contract, so consumers read immutable
+  bytes instead of the live host. 1 files.
+domain:
+- economics
+- exchange-rates
+source:
+  publisher: European Central Bank
+  url: https://data.ecb.europa.eu/data/datasets/EXR
+  retrieved_at: '2026-12-11'
+  snapshot: 1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/1f3d449e7981a726b7a198d0e48e61c28149901b/acquisitions/contracts/ecb-euro-reference-rates-2025-year-end-2026-12-11.json
+license:
+  name: 'ECB statistics reuse policy: free reuse of unmodified data with source citation'
+  url: https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html
+  redistribution: allowed
+files:
+- path: raw/exr-2025-12-15-to-2025-12-31.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 568329ce538bce561efaa519d9463fdc8ff84f9604bbcc7d831554045d84d974
+  notes: 'Exact upstream file, 16,899 bytes. URL: https://data-api.ecb.europa.eu/service/data/EXR/D.USD+GBP+CHF+SEK+NOK+DKK+ISK.EUR.SP00.A?startPeriod=2025-12-15&endPeriod=2025-12-31&format=csvdata
+    Differs from the consumer''s earlier pin None.'
+lineage: []
