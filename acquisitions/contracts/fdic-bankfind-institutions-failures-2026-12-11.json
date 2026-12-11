@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "dataset": "fdic-bankfind-institutions-failures-2026-12-11",
+  "layer": "external",
+  "source_release": "FDIC BankFind Suite API, institutions (17 structure fields, four pages of 10,000 sorted by certificate) and failures (all fields), as served on the acquisition date",
+  "source_url": "https://api.fdic.gov/banks/",
+  "files": [
+    {
+      "path": "raw/institutions-1.json",
+      "url": "https://api.fdic.gov/banks/institutions?fields=CERT,NAME,STALP,ESTYMD,INSDATE,INSDROPDATE,ENDEFYMD,EFFDATE,ACTIVE,INACTIVE,INSFDIC,CHANGEC1,BKCLASS,REGAGNT,INSAGNT1,NEWCERT,ULTCERT&sort_by=CERT&sort_order=ASC&limit=10000&offset=0"
+    },
+    {
+      "path": "raw/institutions-2.json",
+      "url": "https://api.fdic.gov/banks/institutions?fields=CERT,NAME,STALP,ESTYMD,INSDATE,INSDROPDATE,ENDEFYMD,EFFDATE,ACTIVE,INACTIVE,INSFDIC,CHANGEC1,BKCLASS,REGAGNT,INSAGNT1,NEWCERT,ULTCERT&sort_by=CERT&sort_order=ASC&limit=10000&offset=10000"
+    },
+    {
+      "path": "raw/institutions-3.json",
+      "url": "https://api.fdic.gov/banks/institutions?fields=CERT,NAME,STALP,ESTYMD,INSDATE,INSDROPDATE,ENDEFYMD,EFFDATE,ACTIVE,INACTIVE,INSFDIC,CHANGEC1,BKCLASS,REGAGNT,INSAGNT1,NEWCERT,ULTCERT&sort_by=CERT&sort_order=ASC&limit=10000&offset=20000"
+    },
+    {
+      "path": "raw/institutions-4.json",
+      "url": "https://api.fdic.gov/banks/institutions?fields=CERT,NAME,STALP,ESTYMD,INSDATE,INSDROPDATE,ENDEFYMD,EFFDATE,ACTIVE,INACTIVE,INSFDIC,CHANGEC1,BKCLASS,REGAGNT,INSAGNT1,NEWCERT,ULTCERT&sort_by=CERT&sort_order=ASC&limit=10000&offset=30000"
+    },
+    {
+      "path": "raw/failures.json",
+      "url": "https://api.fdic.gov/banks/failures?sort_by=FAILDATE&sort_order=ASC&limit=10000&offset=0"
+    }
+  ]
+}
