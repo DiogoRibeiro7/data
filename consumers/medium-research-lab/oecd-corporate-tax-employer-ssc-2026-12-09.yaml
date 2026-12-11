@@ -1,0 +1,29 @@
+schema_version: 1
+status: active
+
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+
+dataset_id: oecd-corporate-tax-employer-ssc-2026-12-09
+
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: "0c5ae37bbcaf4c647687e981531585b7f0f88da9"
+
+path: datasets/oecd-corporate-tax-employer-ssc-2026-12-09/raw/cit_combined_statutory_eu27.csv
+sha256: "cdd1240dfe3142a3e0e5c5502f18dd8f8212338a6f7179e3d3b002e2d61605f0"
+
+consumer_commit: "d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9"
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/tree/d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9/studies/economics/eu-tax-incidence/parts/corporate-income-tax
+
+notes: >
+  Study economics/eu-tax-incidence, Part 6 (corporate-income-tax, lab #56),
+  reads cit_combined_statutory_eu27.csv and employer_ssc_rate_aw100_single_eu.csv
+  through the platform: the data-platform-lab job eu-tax-incidence curates them
+  at this registry commit into eu-tax-incidence.oecd_cit_statutory and
+  eu-tax-incidence.oecd_employer_ssc_aw100 (catalogue f75a45cf...7eb2), which
+  article-data.json pins. config.json pins the SHA-256 of both files, and the
+  registry mode of analysis.py reads them directly. The runner's run and replay
+  at this consumer commit gave the same manifest, with results.json and figures
+  byte-identical to the registry-mode run. Released as
+  eu-tax-incidence-corporate-income-tax-v1.

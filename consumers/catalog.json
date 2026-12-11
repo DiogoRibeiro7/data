@@ -997,6 +997,30 @@
       "status": "active"
     },
     {
+      "consumer_commit": "d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "ec-ameco-autumn-2026-2026-11-27",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/tree/d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9/studies/economics/eu-tax-incidence/parts/corporate-income-tax",
+      "path": "datasets/ec-ameco-autumn-2026-2026-11-27/raw/ameco0.zip",
+      "registry_commit": "0d0b467e3409a3f70abb858ff7159f1aaabbaf85",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "c7dabc8029bdc69fa56ca67963a83895bbcda0969849eb22b4ef6ec499341dbd",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "ec-weekly-oil-bulletin-2026-12-08",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/tree/d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9/studies/economics/eu-tax-incidence/parts/fuel-excise-pass-through",
+      "path": "datasets/ec-weekly-oil-bulletin-2026-12-08/raw/Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx",
+      "registry_commit": "0d0b467e3409a3f70abb858ff7159f1aaabbaf85",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "3317ecfa4eae706f5f5a078ee14edf841db26536df06b21a9edf3d7d49918c93",
+      "status": "active"
+    },
+    {
       "consumer_commit": "f45a55a847ebcd2c84686eda2b77d3878aa525af",
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
@@ -1078,6 +1102,30 @@
       "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
       "registry_repository": "DiogoRibeiro7/data",
       "sha256": "691b7d5c0482c0e31a90d9a0b0af04d7ccb581067bfe40b623b3f69f5b04b283",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-wages-house-prices-2026-12-07",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/tree/d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9/studies/economics/eu-tax-incidence/parts",
+      "path": "datasets/eurostat-wages-house-prices-2026-12-07/raw/earn_mw_cur.json",
+      "registry_commit": "e3593ffedffc3e27e94cf9866bc9bb449d03b1f1",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "8e6c490ed80e00194b4aa968208aa29e4688e1147a035343bcac78bcd8710e5e",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "oecd-corporate-tax-employer-ssc-2026-12-09",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/tree/d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9/studies/economics/eu-tax-incidence/parts/corporate-income-tax",
+      "path": "datasets/oecd-corporate-tax-employer-ssc-2026-12-09/raw/cit_combined_statutory_eu27.csv",
+      "registry_commit": "0c5ae37bbcaf4c647687e981531585b7f0f88da9",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "cdd1240dfe3142a3e0e5c5502f18dd8f8212338a6f7179e3d3b002e2d61605f0",
       "status": "active"
     }
   ],

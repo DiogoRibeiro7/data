@@ -25,4 +25,7 @@ notes: >
   all three files of the dataset, and the registry mode of analysis.py reads them
   directly. The runner's run and replay at this consumer commit gave the same
   manifest, with result tables and figures byte-identical to the registry-mode
-  run (estimates.json differs only in its provenance keys).
+  run (estimates.json differs only in its provenance keys). Part 6
+  (corporate-income-tax, lab #56, evidence at d50e004) reads eu-tax-incidence.lc_lci_r2_q
+  from the same curation, and its registry mode reads lc_lci_r2_q.json and
+  earn_mw_cur.json directly.

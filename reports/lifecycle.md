@@ -8,8 +8,8 @@ and the committed consumer catalog. Do not edit it by hand.
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **90**
-- Current consumer relationships: **90**
+- Active consumer relationships: **94**
+- Current consumer relationships: **94**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -35,9 +35,9 @@ and the committed consumer catalog. Do not edit it by hand.
 | `dgfip-dmto-rate-table-2025-06-01-archived` | active | -- | dgfip-dmto-rate-table-2025-06-01-archived | 1 | 0 |
 | `dgfip-dmto-rate-tables-2026-12-08` | active | -- | dgfip-dmto-rate-tables-2026-12-08 | 1 | 0 |
 | `dgfip-dvf-residential-monthly-2026-10-12` | active | -- | dgfip-dvf-residential-monthly-2026-10-12 | 1 | 0 |
-| `ec-ameco-autumn-2026-2026-11-27` | active | -- | ec-ameco-autumn-2026-2026-11-27 | 1 | 0 |
+| `ec-ameco-autumn-2026-2026-11-27` | active | -- | ec-ameco-autumn-2026-2026-11-27 | 2 | 0 |
 | `ec-cohesion-absorption-2026-12-01` | active | -- | ec-cohesion-absorption-2026-12-01 | 1 | 0 |
-| `ec-weekly-oil-bulletin-2026-12-08` | active | -- | ec-weekly-oil-bulletin-2026-12-08 | 0 | 0 |
+| `ec-weekly-oil-bulletin-2026-12-08` | active | -- | ec-weekly-oil-bulletin-2026-12-08 | 1 | 0 |
 | `ecb-banking-concentration-2026-12-09` | active | -- | ecb-banking-concentration-2026-12-09 | 2 | 0 |
 | `ecb-distributional-wealth-accounts-2026-12-01` | active | -- | ecb-distributional-wealth-accounts-2026-12-01 | 1 | 0 |
 | `eia-860-generators-2025-2026-12-08` | active | -- | eia-860-generators-2025-2026-12-08 | 0 | 0 |
@@ -74,7 +74,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-services-relative-prices` | active | -- | eurostat-services-relative-prices | 2 | 0 |
 | `eurostat-unemployment-gross-debt-2026-12-08` | active | -- | eurostat-unemployment-gross-debt-2026-12-08 | 2 | 0 |
 | `eurostat-urban-audit-cities-fuas-2026-12-01` | active | -- | eurostat-urban-audit-cities-fuas-2026-12-01 | 1 | 0 |
-| `eurostat-wages-house-prices-2026-12-07` | active | -- | eurostat-wages-house-prices-2026-12-07 | 1 | 0 |
+| `eurostat-wages-house-prices-2026-12-07` | active | -- | eurostat-wages-house-prices-2026-12-07 | 2 | 0 |
 | `frontier-model-price-anchors-2026-12-08` | active | -- | frontier-model-price-anchors-2026-12-08 | 1 | 0 |
 | `geonames-cities15000-2026-12-07` | active | -- | geonames-cities15000-2026-12-07 | 0 | 0 |
 | `house-techno-origins-and-earnings-2026-12-01` | active | -- | house-techno-origins-and-earnings-2026-12-01 | 1 | 0 |
@@ -91,7 +91,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `neso-tec-register-2026-12-04` | active | -- | neso-tec-register-2026-12-04 | 0 | 0 |
 | `new-york-dance-clubs-1977-2018-2026-12-03` | active | -- | new-york-dance-clubs-1977-2018-2026-12-03 | 1 | 0 |
 | `nypd-murders-1939-2017-2026-12-03` | active | -- | nypd-murders-1939-2017-2026-12-03 | 1 | 0 |
-| `oecd-corporate-tax-employer-ssc-2026-12-09` | active | -- | oecd-corporate-tax-employer-ssc-2026-12-09 | 0 | 0 |
+| `oecd-corporate-tax-employer-ssc-2026-12-09` | active | -- | oecd-corporate-tax-employer-ssc-2026-12-09 | 1 | 0 |
 | `oecd-household-balance-sheets-usa-deu-2026-12-04` | active | -- | oecd-household-balance-sheets-usa-deu-2026-12-04 | 1 | 0 |
 | `oecd-household-distribution-sector-debt-2026-12-01` | active | -- | oecd-household-distribution-sector-debt-2026-12-01 | 1 | 0 |
 | `oecd-migration-employment-portugal-2026-12-05` | active | -- | oecd-migration-employment-portugal-2026-12-05 | 1 | 0 |
@@ -216,6 +216,8 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-research-lab` | `dgfip-dmto-rate-table-2025-06-01-archived` | current | `dgfip-dmto-rate-table-2025-06-01-archived` | -- |
 | `medium-research-lab` | `dgfip-dmto-rate-tables-2026-12-08` | current | `dgfip-dmto-rate-tables-2026-12-08` | -- |
 | `medium-research-lab` | `dgfip-dvf-residential-monthly-2026-10-12` | current | `dgfip-dvf-residential-monthly-2026-10-12` | -- |
+| `medium-research-lab` | `ec-ameco-autumn-2026-2026-11-27` | current | `ec-ameco-autumn-2026-2026-11-27` | -- |
+| `medium-research-lab` | `ec-weekly-oil-bulletin-2026-12-08` | current | `ec-weekly-oil-bulletin-2026-12-08` | -- |
 | `medium-research-lab` | `ecb-banking-concentration-2026-12-09` | current | `ecb-banking-concentration-2026-12-09` | -- |
 | `medium-research-lab` | `eurostat-business-size-self-employment-2026-12-09` | current | `eurostat-business-size-self-employment-2026-12-09` | -- |
 | `medium-research-lab` | `eurostat-debt-adjustment-incidence-2026-12-01` | current | `eurostat-debt-adjustment-incidence-2026-12-01` | -- |
@@ -223,6 +225,8 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-research-lab` | `eurostat-hicp-constant-tax-2026-12-08` | current | `eurostat-hicp-constant-tax-2026-12-08` | -- |
 | `medium-research-lab` | `eurostat-payroll-contribution-shift-2026-12-08` | current | `eurostat-payroll-contribution-shift-2026-12-08` | -- |
 | `medium-research-lab` | `eurostat-unemployment-gross-debt-2026-12-08` | current | `eurostat-unemployment-gross-debt-2026-12-08` | -- |
+| `medium-research-lab` | `eurostat-wages-house-prices-2026-12-07` | current | `eurostat-wages-house-prices-2026-12-07` | -- |
+| `medium-research-lab` | `oecd-corporate-tax-employer-ssc-2026-12-09` | current | `oecd-corporate-tax-employer-ssc-2026-12-09` | -- |
 
 ## Semantics
 

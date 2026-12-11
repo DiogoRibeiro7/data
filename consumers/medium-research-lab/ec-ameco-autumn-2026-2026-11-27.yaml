@@ -1,0 +1,28 @@
+schema_version: 1
+status: active
+
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+
+dataset_id: ec-ameco-autumn-2026-2026-11-27
+
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: "0d0b467e3409a3f70abb858ff7159f1aaabbaf85"
+
+path: datasets/ec-ameco-autumn-2026-2026-11-27/raw/ameco0.zip
+sha256: "c7dabc8029bdc69fa56ca67963a83895bbcda0969849eb22b4ef6ec499341dbd"
+
+consumer_commit: "d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9"
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/tree/d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9/studies/economics/eu-tax-incidence/parts/corporate-income-tax
+
+notes: >
+  Study economics/eu-tax-incidence, Part 6 (corporate-income-tax, lab #56),
+  reads ameco0.zip through the platform: the data-platform-lab job
+  eu-tax-incidence-oil-bulletin-ameco curates it at this registry commit into
+  eu-tax-incidence.ameco (catalogue ffc3d41c...148e), which article-data.json
+  pins. config.json pins the SHA-256 of the archive, and the registry mode of
+  analysis.py reads it directly. The runner's run and replay at this consumer
+  commit gave the same manifest, with results.json and figures byte-identical to
+  the registry-mode run. Released as eu-tax-incidence-corporate-income-tax-v1.
+  The Medium-Blog record for this dataset is independent.
