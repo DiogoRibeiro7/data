@@ -1503,6 +1503,22 @@
       "path": "external/manifesto-project-2026a"
     },
     {
+      "id": "masselot-gasparrini-2023-eu-city-erf",
+      "title": "Temperature-related mortality exposure-response functions for 854 cities in Europe (Masselot and Gasparrini, version 2.0.0)",
+      "publisher": "London School of Hygiene & Tropical Medicine (Pierre Masselot, Antonio Gasparrini)",
+      "source_url": "https://zenodo.org/records/10288665",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "redistribution": "allowed-with-attribution",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/heat-cold-accounting-boundaries"
+      ],
+      "path": "external/masselot-gasparrini-2023-eu-city-erf"
+    },
+    {
       "id": "medium-crawlfeeds-corpus",
       "title": "Crawlfeeds Medium Articles Corpus",
       "publisher": "crawlfeeds",

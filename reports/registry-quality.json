@@ -447,13 +447,13 @@
   "external": {
     "pinned_immutable_identity_sources": 49,
     "redistribution": {
-      "resolved": 101,
+      "resolved": 102,
       "unresolved": 79
     },
-    "source_count": 180,
+    "source_count": 181,
     "source_usage": {
-      "consumer_count": 70,
-      "consumer_references": 173,
+      "consumer_count": 71,
+      "consumer_references": 174,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -475,6 +475,7 @@
         "medium-blog/fossil-plant-closures",
         "medium-blog/glmm-laplace-vs-quadrature",
         "medium-blog/growth-finite-world",
+        "medium-blog/heat-cold-accounting-boundaries",
         "medium-blog/iberian-exception-prices",
         "medium-blog/letter-loops",
         "medium-blog/llm-spending-centre",
