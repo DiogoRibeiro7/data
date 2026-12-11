@@ -1,0 +1,77 @@
+{
+  "files": [
+    {
+      "bytes": 6375518,
+      "path": "raw/december-2-2026-release.zip",
+      "retrieved_utc": "2026-12-11T16:28:33.379154+00:00",
+      "sha256": "7175f6c8643c438e35550f98975f7bd9b1c776399a59a961bba2e23b5e934c3b",
+      "url": "https://www.ers.usda.gov/media/30472/december-2-2026-release.zip"
+    },
+    {
+      "bytes": 85588,
+      "path": "raw/bf_f2_1231.2016.pdf",
+      "retrieved_utc": "2026-12-11T16:28:33.571638+00:00",
+      "sha256": "4f55e27f835a25e9c8b5530b427db3c64f67e5a29caa783f7f86c6f7e8f395df",
+      "url": "https://www.uscourts.gov/sites/default/files/data_tables/bf_f2_1231.2016.pdf"
+    },
+    {
+      "bytes": 97806,
+      "path": "raw/bf_f2_1231.2017.pdf",
+      "retrieved_utc": "2026-12-11T16:28:38.699727+00:00",
+      "sha256": "4bea453ac533293ddb7c0126e08adbaf3bca25a11de1007a349294ad1778e702",
+      "url": "https://www.uscourts.gov/sites/default/files/data_tables/bf_f2_1231.2017.pdf"
+    },
+    {
+      "bytes": 98273,
+      "path": "raw/bf_f2_1231.2018.pdf",
+      "retrieved_utc": "2026-12-11T16:28:43.893275+00:00",
+      "sha256": "d072b706000c1cd5a160c3ef96d78aeeec4fd7c0a002f0a2ab7b06bc2bcdbf92",
+      "url": "https://www.uscourts.gov/sites/default/files/data_tables/bf_f2_1231.2018.pdf"
+    },
+    {
+      "bytes": 98113,
+      "path": "raw/bf_f2_1231.2021.pdf",
+      "retrieved_utc": "2026-12-11T16:28:49.004870+00:00",
+      "sha256": "dc7c0b98f41e7339e166a005dc1951ebceed9da3bdb40682eefc61bab7ac20a3",
+      "url": "https://www.uscourts.gov/sites/default/files/data_tables/bf_f2_1231.2021.pdf"
+    },
+    {
+      "bytes": 70167,
+      "path": "raw/bf_f2_1231.2022.pdf",
+      "retrieved_utc": "2026-12-11T16:28:55.278906+00:00",
+      "sha256": "8f1639c6ac5318c042f76a5153c6192914e8e5e0bd721fbec8b80af60cb26764",
+      "url": "https://www.uscourts.gov/sites/default/files/data_tables/bf_f2_1231.2022.pdf"
+    },
+    {
+      "bytes": 94349,
+      "path": "raw/bf_f2_1231.2023.pdf",
+      "retrieved_utc": "2026-12-11T16:29:00.433056+00:00",
+      "sha256": "6abdc27e7bb679e6ccd6566dd4b2f43f3ded64677dad376446e6989d0f66c0bd",
+      "url": "https://www.uscourts.gov/sites/default/files/data_tables/bf_f2_1231.2023.pdf"
+    },
+    {
+      "bytes": 94640,
+      "path": "raw/bf_f2_1231.2024.pdf",
+      "retrieved_utc": "2026-12-11T16:34:24.742687+00:00",
+      "sha256": "1c95f3e8e122da5c1ead4d4208927e7ec9be2e0a107e74edbb584096aba3b099",
+      "url": "https://www.uscourts.gov/sites/default/files/2025-01/bf_f2_1231.2024.pdf"
+    },
+    {
+      "bytes": 94775,
+      "path": "raw/bf_f2_1231.2025.pdf",
+      "retrieved_utc": "2026-12-11T16:29:05.571408+00:00",
+      "sha256": "b2f94605597bb6bc54cc8b5bdd28ac0fa42979f6c530f1a82a5922a2a6c02514",
+      "url": "https://www.uscourts.gov/sites/default/files/document/bf_f2_1231.2025.pdf"
+    },
+    {
+      "bytes": 155838,
+      "path": "derived/nass_census_land_tenure_national.tsv",
+      "retrieved_utc": "2026-12-11T16:33:07.069576+00:00",
+      "rows": 432,
+      "sha256": "87150ea27cfff458dca71ee6a7fbd70862d8f66bfd6850ca1b2c650d90d22ef7",
+      "source_bytes": 585410190,
+      "source_sha256": "e9d20f5698cf3782aa3c6997639b8726359dd88b2370aa12ee10d326c97df80f",
+      "url": "https://www.nass.usda.gov/sites/default/files/datasets/qs.economics_20261211.txt.gz"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "files": [
+    {
+      "bytes": 125649,
+      "non_null_observations": 9833,
+      "path": "raw/ef_mp_tenure.json",
+      "retrieved_utc": "2026-12-11T16:28:23.575779+00:00",
+      "sha256": "ae94cf4c13baf0e6a9616f415fd282656891b7b2a884770a9460dac10de059f5",
+      "source_updated": "2026-12-02T23:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ef_mp_tenure?format=JSON&lang=EN&statinfo=TOTAL&age=TOTAL&sex=T&farmtype=TOTAL&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=UK"
+    },
+    {
+      "bytes": 75637,
+      "non_null_observations": 5535,
+      "path": "raw/ef_m_farmleg.json",
+      "retrieved_utc": "2026-12-11T16:28:25.509706+00:00",
+      "sha256": "84187b4c255b8720860f4b3708223119e6f4a5533ea200a042a53f72c736249e",
+      "source_updated": "2026-12-02T23:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ef_m_farmleg?format=JSON&lang=EN&statinfo=TOTAL&farmtype=TOTAL&so_eur=TOTAL&unit=HA&unit=HLD&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=UK"
+    },
+    {
+      "bytes": 13653,
+      "non_null_observations": 722,
+      "path": "raw/apri_lprc.json",
+      "retrieved_utc": "2026-12-11T16:28:26.438021+00:00",
+      "sha256": "3d61f82f57d2deb7fb783ffb20940393547867fa184ac5139ccdde085ccbd861",
+      "source_updated": "2026-11-24T23:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apri_lprc?format=JSON&lang=EN&unit=EUR_HA&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=UK"
+    },
+    {
+      "bytes": 11282,
+      "non_null_observations": 648,
+      "path": "raw/apri_lrnt.json",
+      "retrieved_utc": "2026-12-11T16:28:27.195287+00:00",
+      "sha256": "3ec61393dffc58a8162578caa36b0a9bab14c33c6b9313baf07604713e366c5c",
+      "source_updated": "2026-07-07T23:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apri_lrnt?format=JSON&lang=EN&unit=EUR_HA&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=UK"
+    },
+    {
+      "bytes": 81050,
+      "non_null_observations": 5396,
+      "path": "raw/aact_eaa01.json",
+      "retrieved_utc": "2026-12-11T16:28:27.982318+00:00",
+      "sha256": "ce580dd9ae98c379d87d2df61c198db490bfe0b27c3a338cec70f5a9098be2de",
+      "source_updated": "2026-11-24T23:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/aact_eaa01?format=JSON&lang=EN&am_item=AM180000&am_item=AM320000&am_item=AM340000&am_item=AM350000&am_item=AM360000&am_item=AM370000&indic_agr=PRD_BP&unit=MIO_EUR&sinceTimePeriod=1990&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=UK"
+    }
+  ]
+}

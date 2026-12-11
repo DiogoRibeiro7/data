@@ -114,6 +114,18 @@
     {
       "dataset_id": "world-bank-wdi-wealth-ranking-conversions-2026-12-11",
       "rationale": "Acquired on 2026-12-11 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/1f3d449e7981a726b7a198d0e48e61c28149901b/acquisitions/contracts/world-bank-wdi-wealth-ranking-conversions-2026-12-11.json. medium-research-lab/wealth-ranking-choices switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
+    },
+    {
+      "dataset_id": "eurostat-farmland-tenure-prices-accounts-2026-12-11",
+      "rationale": "Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads."
+    },
+    {
+      "dataset_id": "uk-farmland-tenure-finance-insolvency-2026-12-11",
+      "rationale": "Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads."
+    },
+    {
+      "dataset_id": "us-farmland-tenure-debt-bankruptcy-2026-12-11",
+      "rationale": "Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads."
     }
   ]
 }
