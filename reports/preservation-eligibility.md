@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **103**
-- Canonical byte-archive eligible: **103**
+- Canonical datasets: **105**
+- Canonical byte-archive eligible: **105**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **177**
+- External sources (metadata-only): **179**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -36,6 +36,7 @@ the recorded upstream licence/terms.
 | `ec-weekly-oil-bulletin-2026-12-08` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU), CC BY 4.0 |
 | `ecb-banking-concentration-2026-12-09` | eligible | allowed | ECB statistics reuse policy (attribution required) |
 | `ecb-distributional-wealth-accounts-2026-12-01` | eligible | allowed | ECB statistics reuse policy (attribution required) |
+| `ecb-euro-reference-rates-2025-year-end-2026-12-11` | eligible | allowed | ECB statistics reuse policy: free reuse of unmodified data with source citation |
 | `eia-860-generators-2025-2026-12-08` | eligible | allowed | U.S. federal government work (public domain) |
 | `eia-923-generation-2025-2026-12-08` | eligible | allowed | U.S. federal government work (public domain) |
 | `eia-state-electricity-data-2026-12-08` | eligible | allowed | U.S. federal government work (public domain) |
@@ -119,6 +120,7 @@ the recorded upstream licence/terms.
 | `world-bank-wdi-european-paradox-2026-12-09` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, including attribution and provider exceptions) |
 | `world-bank-wdi-gdp-resilience-2026-11-26` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, including attribution and provider exceptions) |
 | `world-bank-wdi-innovation-convergence-2026-12-07` | eligible | allowed | CC BY 4.0 (WDI indicator-specific terms, original provider attribution required) |
+| `world-bank-wdi-wealth-ranking-conversions-2026-12-11` | eligible | allowed | World Bank WDI indicators CC BY 4.0, subject to data-provider exceptions |
 | `world-bank-wgi-2026-12-01` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, attribution required) |
 
 ## External sources

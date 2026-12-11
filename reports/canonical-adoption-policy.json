@@ -106,6 +106,14 @@
     {
       "dataset_id": "world-bank-wdi-european-paradox-2026-12-09",
       "rationale": "Reviewed source promotion precedes the European Paradox curated input contract. Remove when the implemented consumer registers pinned source lineage and evidence."
+    },
+    {
+      "dataset_id": "ecb-euro-reference-rates-2025-year-end-2026-12-11",
+      "rationale": "Acquired on 2026-12-11 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/1f3d449e7981a726b7a198d0e48e61c28149901b/acquisitions/contracts/ecb-euro-reference-rates-2025-year-end-2026-12-11.json. medium-research-lab/wealth-ranking-choices switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
+    },
+    {
+      "dataset_id": "world-bank-wdi-wealth-ranking-conversions-2026-12-11",
+      "rationale": "Acquired on 2026-12-11 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/1f3d449e7981a726b7a198d0e48e61c28149901b/acquisitions/contracts/world-bank-wdi-wealth-ranking-conversions-2026-12-11.json. medium-research-lab/wealth-ranking-choices switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
     }
   ]
 }

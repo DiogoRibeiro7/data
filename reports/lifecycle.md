@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **103**
-- Active: **103**
+- Canonical datasets: **105**
+- Active: **105**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -40,6 +40,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `ec-weekly-oil-bulletin-2026-12-08` | active | -- | ec-weekly-oil-bulletin-2026-12-08 | 1 | 0 |
 | `ecb-banking-concentration-2026-12-09` | active | -- | ecb-banking-concentration-2026-12-09 | 2 | 0 |
 | `ecb-distributional-wealth-accounts-2026-12-01` | active | -- | ecb-distributional-wealth-accounts-2026-12-01 | 1 | 0 |
+| `ecb-euro-reference-rates-2025-year-end-2026-12-11` | active | -- | ecb-euro-reference-rates-2025-year-end-2026-12-11 | 0 | 0 |
 | `eia-860-generators-2025-2026-12-08` | active | -- | eia-860-generators-2025-2026-12-08 | 0 | 0 |
 | `eia-923-generation-2025-2026-12-08` | active | -- | eia-923-generation-2025-2026-12-08 | 0 | 0 |
 | `eia-state-electricity-data-2026-12-08` | active | -- | eia-state-electricity-data-2026-12-08 | 0 | 0 |
@@ -123,6 +124,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `world-bank-wdi-european-paradox-2026-12-09` | active | -- | world-bank-wdi-european-paradox-2026-12-09 | 0 | 0 |
 | `world-bank-wdi-gdp-resilience-2026-11-26` | active | -- | world-bank-wdi-gdp-resilience-2026-11-26 | 2 | 0 |
 | `world-bank-wdi-innovation-convergence-2026-12-07` | active | -- | world-bank-wdi-innovation-convergence-2026-12-07 | 1 | 0 |
+| `world-bank-wdi-wealth-ranking-conversions-2026-12-11` | active | -- | world-bank-wdi-wealth-ranking-conversions-2026-12-11 | 0 | 0 |
 | `world-bank-wgi-2026-12-01` | active | -- | world-bank-wgi-2026-12-01 | 1 | 0 |
 
 ## Replacement chains

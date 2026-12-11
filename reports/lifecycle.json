@@ -1044,6 +1044,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "ecb-euro-reference-rates-2025-year-end-2026-12-11",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "ecb-euro-reference-rates-2025-year-end-2026-12-11",
+      "replacement_chain": [
+        "ecb-euro-reference-rates-2025-year-end-2026-12-11"
+      ],
+      "status": "active",
+      "title": "ECB euro foreign exchange reference rates (EXR), daily (snapshot 2026-12-11)"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "eia-860-generators-2025-2026-12-08",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -2285,6 +2300,21 @@
       "title": "World Bank WDI: innovation, R&D and patent activity in seven convergence economies, 1995–2024"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "world-bank-wdi-wealth-ranking-conversions-2026-12-11",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "world-bank-wdi-wealth-ranking-conversions-2026-12-11",
+      "replacement_chain": [
+        "world-bank-wdi-wealth-ranking-conversions-2026-12-11"
+      ],
+      "status": "active",
+      "title": "World Bank WDI: PPP conversion factors, official exchange rates and population by age, Europe and the United States, 2009-2025 (snapshot 2026-12-11)"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -2304,8 +2334,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 94,
-    "active_count": 103,
-    "canonical_dataset_count": 103,
+    "active_count": 105,
+    "canonical_dataset_count": 105,
     "current_consumer_relationship_count": 94,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
