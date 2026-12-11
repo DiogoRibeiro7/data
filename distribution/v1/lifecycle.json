@@ -691,6 +691,14 @@
     {
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "ecb-euro-reference-rates-2025-year-end-2026-12-11",
+      "preferred_dataset_id": "ecb-euro-reference-rates-2025-year-end-2026-12-11",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
       "dataset_id": "eurostat-business-size-self-employment-2026-12-09",
       "preferred_dataset_id": "eurostat-business-size-self-employment-2026-12-09",
       "rationale": null,
@@ -749,6 +757,22 @@
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
       "dataset_id": "oecd-corporate-tax-employer-ssc-2026-12-09",
       "preferred_dataset_id": "oecd-corporate-tax-employer-ssc-2026-12-09",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "oecd-household-distribution-sector-debt-2026-12-01",
+      "preferred_dataset_id": "oecd-household-distribution-sector-debt-2026-12-01",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "world-bank-wdi-wealth-ranking-conversions-2026-12-11",
+      "preferred_dataset_id": "world-bank-wdi-wealth-ranking-conversions-2026-12-11",
       "rationale": null,
       "status": "current"
     }
@@ -1040,7 +1064,7 @@
       "title": "ECB Distributional Wealth Accounts: household net wealth, assets and liabilities by wealth group, euro area and countries, 2009-Q1 to 2026-Q2"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -1850,7 +1874,7 @@
       "title": "OECD financial dashboard, every measure, United States and Germany: household balance sheets and the composition of household financial assets"
     },
     {
-      "active_consumer_count": 1,
+      "active_consumer_count": 2,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -2300,7 +2324,7 @@
       "title": "World Bank WDI: innovation, R&D and patent activity in seven convergence economies, 1995–2024"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -2333,10 +2357,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 94,
+    "active_consumer_relationship_count": 97,
     "active_count": 105,
     "canonical_dataset_count": 105,
-    "current_consumer_relationship_count": 94,
+    "current_consumer_relationship_count": 97,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,
