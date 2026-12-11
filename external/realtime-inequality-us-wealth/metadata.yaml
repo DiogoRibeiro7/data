@@ -1,0 +1,40 @@
+schema_version: 1
+status: external-reference
+id: realtime-inequality-us-wealth
+title: "Realtime Inequality: monthly US aggregate wealth distribution by group"
+publisher: "Thomas Blanchet, Léonard Mouillet, Emmanuel Saez and Gabriel Zucman"
+source_url: "https://realtimeinequality.org/"
+redistribution: unresolved
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: unresolved
+  attribution_required: true
+  note: >-
+    The 2022 replication package licenses its databases and tables CC BY 4.0
+    and software under modified BSD. Its source-specific exceptions and the
+    licence scope for current website exports must be reviewed independently.
+    Acquire aggregate historical estimates only, not restricted input
+    microdata or current-day projections.
+resolution:
+  review_status: actionable
+  last_reviewed: 2026-12-11
+  blocker_category: dataset-vs-repository-licence-scope
+  blocker_summary: The exact current website aggregate export and its file-specific redistribution basis have not been verified.
+  evidence:
+    - "https://realtimeinequality.org/"
+    - "https://realtimeinequality.org/methodology/"
+    - "https://github.com/thomasblanchet/real-time-inequality"
+    - "https://github.com/thomasblanchet/real-time-inequality/blob/main/LICENSE.txt"
+    - "https://www.nber.org/papers/w30229"
+  reviewer_note: >-
+    The current site offers a download control and distinguishes historical
+    estimates from projections. The portal reported monthly estimates through
+    September 2026, updated 25 November 2026. This is a page-level release
+    label, not a byte-verified snapshot. The 2022 package licence alone does
+    not establish that a specific 2026 export is covered.
+  next_action: >-
+    Identify the official aggregate export route and exact vintage, inspect
+    the export's schema and terms, and obtain SHA-256 and size. Record
+    source-specific exclusions before canonical approval.
+  terminal: false

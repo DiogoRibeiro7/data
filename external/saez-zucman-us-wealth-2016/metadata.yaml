@@ -1,0 +1,36 @@
+schema_version: 1
+status: external-reference
+id: saez-zucman-us-wealth-2016
+title: "Saez and Zucman: US wealth inequality since 1913 (2016 publication vintage)"
+publisher: "Emmanuel Saez and Gabriel Zucman"
+source_url: "https://gabriel-zucman.eu/uswealth/"
+doi: "10.1093/qje/qjw004"
+redistribution: unresolved
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: unresolved
+  attribution_required: true
+  note: >-
+    The authors list a main aggregate XLSX and a replication ZIP. The published
+    series spans 1913-2012; updated Distributional National Accounts estimates
+    are a distinct vintage. Do not copy restricted microdata or infer permission
+    to mirror the aggregate workbooks from their public availability.
+resolution:
+  review_status: actionable
+  last_reviewed: 2026-12-11
+  blocker_category: redistribution-rights
+  blocker_summary: File-specific redistribution permission for the published aggregate workbook has not been established.
+  evidence:
+    - "https://gabriel-zucman.eu/uswealth/"
+    - "https://doi.org/10.1093/qje/qjw004"
+    - "https://gabriel-zucman.eu/usdina/"
+  reviewer_note: >-
+    The author page links the workbook directly. Its bytes, sheet inventory and
+    checksum have not been independently captured. The published QJE article
+    and later DINA series are not evidence of a licence for this workbook.
+  next_action: >-
+    Capture bounded file metadata and SHA-256 from the official workbook;
+    seek file-specific reuse terms or author permission before canonical
+    promotion. Keep the 2022 DINA workbook and WID release distinct.
+  terminal: false
