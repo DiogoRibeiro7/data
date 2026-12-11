@@ -36,3 +36,5 @@ medium_blog:
   sha256_anomaly_free: "7641a8742957100ef424dd97adfb3eeab27d4d180645fe2b3c49b7f7146ae9a6"
 consumers:
   - medium-blog/pca-monitoring-pumps
+  - medium-blog/lgt-change-point
+  - medium-blog/lgt-anomaly-detection

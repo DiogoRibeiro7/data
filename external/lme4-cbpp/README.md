@@ -4,7 +4,7 @@ Lesnoff, M., Laval, G., Bonnet, P., Abdicho, S., Workalemahu, A., Kifle, D., Pey
 
 ## Consumer contract
 
-`Medium-Blog/glmm-laplace-vs-quadrature` downloads the file listed in `metadata.yaml` from the pinned URL, checks the SHA-256 and rebuilds every table at each run.
+`Medium-Blog/glmm-laplace-vs-quadrature` downloads the file listed in `metadata.yaml` from the pinned URL, checks the SHA-256 and rebuilds every table at each run. `Medium-Blog/lgt-bayesian-posterior` reads the same file with the same digest through `data_sources/lme4-lgt-bayesian-posterior.json`, to sample the posterior of a binomial GLMM with one random intercept (real-data validation of Part 7 of *Generative Modelling Beyond Neural Networks*).
 
 ## Why the bytes are not mirrored
 
