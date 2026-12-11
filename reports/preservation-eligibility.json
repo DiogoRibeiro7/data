@@ -537,6 +537,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "fdic-bankfind-institutions-failures-2026-12-11",
+      "license_name": "US public domain (U.S. Government Works), as recorded for the BankFind Suite API on data.gov",
+      "metadata_path": "datasets/fdic-bankfind-institutions-failures-2026-12-11/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "FDIC BankFind Suite: every FDIC-insured institution since 1934, and bank failures and assistance transactions (snapshot 2026-12-11)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "frontier-model-price-anchors-2026-12-08",
       "license_name": "Facts from the cited sources with attribution to each; compilation under CC BY 4.0",
       "metadata_path": "datasets/frontier-model-price-anchors-2026-12-08/metadata.yaml",
@@ -1370,6 +1379,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "fdic-bankfind-institutions-failures",
+      "metadata_path": "external/fdic-bankfind-institutions-failures/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "fortune500-lists-cmusam",
       "metadata_path": "external/fortune500-lists-cmusam/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -2124,11 +2139,11 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 109,
-    "canonical_dataset_count": 109,
+    "canonical_byte_archive_eligible_count": 110,
+    "canonical_dataset_count": 110,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 181,
-    "external_source_count": 181,
+    "external_metadata_only_count": 182,
+    "external_source_count": 182,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

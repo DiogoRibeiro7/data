@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **109**
-- Canonical byte-archive eligible: **109**
+- Canonical datasets: **110**
+- Canonical byte-archive eligible: **110**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **181**
+- External sources (metadata-only): **182**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -73,6 +73,7 @@ the recorded upstream licence/terms.
 | `eurostat-unemployment-gross-debt-2026-12-08` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-urban-audit-cities-fuas-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-wages-house-prices-2026-12-07` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
+| `fdic-bankfind-institutions-failures-2026-12-11` | eligible | allowed | US public domain (U.S. Government Works), as recorded for the BankFind Suite API on data.gov |
 | `frontier-model-price-anchors-2026-12-08` | eligible | allowed | Facts from the cited sources with attribution to each; compilation under CC BY 4.0 |
 | `geonames-cities15000-2026-12-07` | eligible | allowed | CC BY 4.0 |
 | `house-techno-origins-and-earnings-2026-12-01` | eligible | allowed | CC BY 4.0 |

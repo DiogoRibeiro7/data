@@ -122,6 +122,10 @@
     {
       "dataset_id": "us-farmland-landlords-2026-12-11",
       "rationale": "Acquired on 2026-12-11 for a descriptive study of who owns rented farmland. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads."
+    },
+    {
+      "dataset_id": "fdic-bankfind-institutions-failures-2026-12-11",
+      "rationale": "Acquired on 2026-12-11 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/a3b8f2d9a0488d871f39646e1e5fa77ad65357cc/acquisitions/contracts/fdic-bankfind-institutions-failures-2026-12-11.json. medium-research-lab/survival-analysis-for-data-scientists switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
     }
   ]
 }

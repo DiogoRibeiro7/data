@@ -1239,6 +1239,27 @@
       "path": "datasets/eurostat-wages-house-prices-2026-12-07"
     },
     {
+      "id": "fdic-bankfind-institutions-failures-2026-12-11",
+      "title": "FDIC BankFind Suite: every FDIC-insured institution since 1934, and bank failures and assistance transactions (snapshot 2026-12-11)",
+      "description": "Exact upstream files behind the external reference fdic-bankfind-institutions-failures, downloaded on 2026-12-11 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 5 files.",
+      "domain": [
+        "finance",
+        "banking",
+        "survival"
+      ],
+      "snapshot": "5 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/a3b8f2d9a0488d871f39646e1e5fa77ad65357cc/acquisitions/contracts/fdic-bankfind-institutions-failures-2026-12-11.json",
+      "source": {
+        "publisher": "Federal Deposit Insurance Corporation (FDIC), BankFind Suite API",
+        "url": "https://api.fdic.gov/banks/docs/"
+      },
+      "license": {
+        "name": "US public domain (U.S. Government Works), as recorded for the BankFind Suite API on data.gov",
+        "url": "https://www.usa.gov/publicdomain/label/1.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/fdic-bankfind-institutions-failures-2026-12-11"
+    },
+    {
       "id": "frontier-model-price-anchors-2026-12-08",
       "title": "Frontier AI models, 2025-2026: Artificial Analysis scores and costs of Google's Gemini models and peers, with capital-spending, training-run and trend-rate anchors",
       "description": "Two small tables compiled by hand on 8 December 2026, every row with its source. model_observations.csv holds the Artificial Analysis Intelligence Index score, cost per index task and token prices of Gemini 3 Pro, 3 Flash, 3.5 Flash, 4 Argon, 4 Carbon and 4 Neon and of GPT-6 Astra, as published on given dates. anchors.csv holds scalar figures used beside them - Alphabet's capital expenditure and guidance, the DeepSeek-V3 training run, Epoch AI's trend rates for prices, compute and training costs, and Artificial Analysis coding-agent costs. Compiled for the Medium-Blog study second-mover-cost.",

@@ -1619,6 +1619,21 @@
       "title": "Eurostat: net earnings at low and average wages, statutory minimum wages and the house price index for the EU27 and member states, retrieved 7 December 2026"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "fdic-bankfind-institutions-failures-2026-12-11",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "fdic-bankfind-institutions-failures-2026-12-11",
+      "replacement_chain": [
+        "fdic-bankfind-institutions-failures-2026-12-11"
+      ],
+      "status": "active",
+      "title": "FDIC BankFind Suite: every FDIC-insured institution since 1934, and bank failures and assistance transactions (snapshot 2026-12-11)"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -2418,8 +2433,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 97,
-    "active_count": 109,
-    "canonical_dataset_count": 109,
+    "active_count": 110,
+    "canonical_dataset_count": 110,
     "current_consumer_relationship_count": 97,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

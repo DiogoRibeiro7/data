@@ -1,0 +1,57 @@
+schema_version: 1
+id: fdic-bankfind-institutions-failures-2026-12-11
+title: 'FDIC BankFind Suite: every FDIC-insured institution since 1934, and bank failures and assistance
+  transactions (snapshot 2026-12-11)'
+description: Exact upstream files behind the external reference fdic-bankfind-institutions-failures, downloaded
+  on 2026-12-11 in GitHub Actions and checked against the consumer contract, so consumers read immutable
+  bytes instead of the live host. 5 files.
+domain:
+- finance
+- banking
+- survival
+source:
+  publisher: Federal Deposit Insurance Corporation (FDIC), BankFind Suite API
+  url: https://api.fdic.gov/banks/docs/
+  retrieved_at: '2026-12-11'
+  snapshot: 5 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/a3b8f2d9a0488d871f39646e1e5fa77ad65357cc/acquisitions/contracts/fdic-bankfind-institutions-failures-2026-12-11.json
+license:
+  name: US public domain (U.S. Government Works), as recorded for the BankFind Suite API on data.gov
+  url: https://www.usa.gov/publicdomain/label/1.0/
+  redistribution: allowed
+files:
+- path: raw/institutions-1.json
+  role: raw
+  format: json
+  compression: null
+  sha256: 0b84dd4b648b802a60dc28acb8430207b489451cc0eeca006bee64c6172d5872
+  notes: 'Exact upstream file, 3,164,597 bytes. URL: https://api.fdic.gov/banks/institutions?fields=CERT,NAME,STALP,ESTYMD,INSDATE,INSDROPDATE,ENDEFYMD,EFFDATE,ACTIVE,INACTIVE,INSFDIC,CHANGEC1,BKCLASS,REGAGNT,INSAGNT1,NEWCERT,ULTCERT&sort_by=CERT&sort_order=ASC&limit=10000&offset=0
+    Differs from the consumer''s earlier pin None.'
+- path: raw/institutions-2.json
+  role: raw
+  format: json
+  compression: null
+  sha256: c1c6a4ef8ca2dea8feeca18c709291afdb2961d9161cbe3e767aa365f1171eeb
+  notes: 'Exact upstream file, 3,202,289 bytes. URL: https://api.fdic.gov/banks/institutions?fields=CERT,NAME,STALP,ESTYMD,INSDATE,INSDROPDATE,ENDEFYMD,EFFDATE,ACTIVE,INACTIVE,INSFDIC,CHANGEC1,BKCLASS,REGAGNT,INSAGNT1,NEWCERT,ULTCERT&sort_by=CERT&sort_order=ASC&limit=10000&offset=10000
+    Differs from the consumer''s earlier pin None.'
+- path: raw/institutions-3.json
+  role: raw
+  format: json
+  compression: null
+  sha256: 9dfa2e99caf59970283b7f8cb182ab1ef5a1355864a57cc980034b5514075d9f
+  notes: 'Exact upstream file, 2,534,762 bytes. URL: https://api.fdic.gov/banks/institutions?fields=CERT,NAME,STALP,ESTYMD,INSDATE,INSDROPDATE,ENDEFYMD,EFFDATE,ACTIVE,INACTIVE,INSFDIC,CHANGEC1,BKCLASS,REGAGNT,INSAGNT1,NEWCERT,ULTCERT&sort_by=CERT&sort_order=ASC&limit=10000&offset=20000
+    Differs from the consumer''s earlier pin None.'
+- path: raw/institutions-4.json
+  role: raw
+  format: json
+  compression: null
+  sha256: 8d498d68d60d5014f7af3f89cded9631522e9372482099b8d8ef393961723481
+  notes: 'Exact upstream file, 353 bytes. URL: https://api.fdic.gov/banks/institutions?fields=CERT,NAME,STALP,ESTYMD,INSDATE,INSDROPDATE,ENDEFYMD,EFFDATE,ACTIVE,INACTIVE,INSFDIC,CHANGEC1,BKCLASS,REGAGNT,INSAGNT1,NEWCERT,ULTCERT&sort_by=CERT&sort_order=ASC&limit=10000&offset=30000
+    Differs from the consumer''s earlier pin None.'
+- path: raw/failures.json
+  role: raw
+  format: json
+  compression: null
+  sha256: 98f8a869723c11698ed6600bb8fd1b9a40a48eb33a88fbbef8d5c2b7e9a39ab6
+  notes: 'Exact upstream file, 2,434,989 bytes. URL: https://api.fdic.gov/banks/failures?sort_by=FAILDATE&sort_order=ASC&limit=10000&offset=0
+    Differs from the consumer''s earlier pin None.'
+lineage: []
