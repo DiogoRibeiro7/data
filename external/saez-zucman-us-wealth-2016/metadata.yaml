@@ -25,12 +25,13 @@ resolution:
     - "https://gabriel-zucman.eu/uswealth/"
     - "https://doi.org/10.1093/qje/qjw004"
     - "https://gabriel-zucman.eu/usdina/"
+    - "https://github.com/DiogoRibeiro7/data/actions/runs/48873284636"
   reviewer_note: >-
-    The author page links the workbook directly. Its bytes, sheet inventory and
-    checksum have not been independently captured. The published QJE article
+    The author page links the workbook directly. Its file identity, worksheet inventory and
+    SHA-256 were captured in workflow run 48873284636 on 2026-12-11. The published QJE article
     and later DINA series are not evidence of a licence for this workbook.
   next_action: >-
-    Capture bounded file metadata and SHA-256 from the official workbook;
+    Preserve the pinned aggregate workbook in the owner's private R2 backup;
     seek file-specific reuse terms or author permission before canonical
     promotion. Keep the 2022 DINA workbook and WID release distinct.
   terminal: false

@@ -1,0 +1,38 @@
+schema_version: 1
+status: external-reference
+id: piketty-saez-zucman-us-dina-2022
+title: "Piketty, Saez and Zucman: US Distributional National Accounts, February 2022 distributional tables"
+publisher: "Thomas Piketty, Emmanuel Saez and Gabriel Zucman"
+source_url: "https://gabriel-zucman.eu/usdina/"
+doi: "10.1093/qje/qjx043"
+redistribution: unresolved
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: unresolved
+  attribution_required: true
+  note: >-
+    Author-hosted aggregate Tables II workbook, February 2022 vintage.
+    The wealth section is distinct from the original 2016 Saez-Zucman
+    estimates and from live Realtime Inequality and WID exports.
+    Preserve the verified workbook for private research reproduction only.
+resolution:
+  review_status: actionable
+  last_reviewed: 2026-12-11
+  blocker_category: redistribution-rights
+  blocker_summary: File-specific public redistribution permission for the February 2022 aggregate workbook has not been established.
+  evidence:
+    - "https://gabriel-zucman.eu/usdina/"
+    - "https://doi.org/10.1093/qje/qjx043"
+    - "https://github.com/DiogoRibeiro7/data/actions/runs/48873284636"
+  reviewer_note: >-
+    The author page identifies Tables II as the distributional series in
+    the February 2022 release. Workflow run 48873284636 captured the
+    exact XLSX identity and worksheet names including the wealth section.
+    Public download access is not explicit public redistribution permission.
+  next_action: >-
+    Preserve the checksum-pinned workbook in the owner's private R2
+    backup. Seek explicit reuse terms before canonical promotion;
+    inspect worksheet definitions and statistical units before
+    comparing to other wealth series.
+  terminal: false
