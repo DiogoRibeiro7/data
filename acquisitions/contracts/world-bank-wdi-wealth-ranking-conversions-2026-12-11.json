@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "dataset": "world-bank-wdi-wealth-ranking-conversions-2026-12-11",
+  "layer": "external",
+  "source_release": "World Bank WDI API v2 (source 2), nine indicators for 21 economies, 2009-2025, as served on the acquisition date",
+  "source_url": "https://api.worldbank.org/v2/",
+  "files": [
+    {
+      "path": "raw/PA.NUS.PPP.json",
+      "url": "https://api.worldbank.org/v2/country/AUT;BEL;CHE;DEU;DNK;ESP;FIN;FRA;GBR;GRC;IRL;ISL;ITA;LUX;MLT;NLD;NOR;PRT;SVN;SWE;USA/indicator/PA.NUS.PPP?format=json&date=2009:2025&per_page=2000&source=2"
+    },
+    {
+      "path": "raw/PA.NUS.PRVT.PP.json",
+      "url": "https://api.worldbank.org/v2/country/AUT;BEL;CHE;DEU;DNK;ESP;FIN;FRA;GBR;GRC;IRL;ISL;ITA;LUX;MLT;NLD;NOR;PRT;SVN;SWE;USA/indicator/PA.NUS.PRVT.PP?format=json&date=2009:2025&per_page=2000&source=2"
+    },
+    {
+      "path": "raw/PA.NUS.FCRF.json",
+      "url": "https://api.worldbank.org/v2/country/AUT;BEL;CHE;DEU;DNK;ESP;FIN;FRA;GBR;GRC;IRL;ISL;ITA;LUX;MLT;NLD;NOR;PRT;SVN;SWE;USA/indicator/PA.NUS.FCRF?format=json&date=2009:2025&per_page=2000&source=2"
+    },
+    {
+      "path": "raw/SP.POP.TOTL.json",
+      "url": "https://api.worldbank.org/v2/country/AUT;BEL;CHE;DEU;DNK;ESP;FIN;FRA;GBR;GRC;IRL;ISL;ITA;LUX;MLT;NLD;NOR;PRT;SVN;SWE;USA/indicator/SP.POP.TOTL?format=json&date=2009:2025&per_page=2000&source=2"
+    },
+    {
+      "path": "raw/SP.POP.TOTL.FE.IN.json",
+      "url": "https://api.worldbank.org/v2/country/AUT;BEL;CHE;DEU;DNK;ESP;FIN;FRA;GBR;GRC;IRL;ISL;ITA;LUX;MLT;NLD;NOR;PRT;SVN;SWE;USA/indicator/SP.POP.TOTL.FE.IN?format=json&date=2009:2025&per_page=2000&source=2"
+    },
+    {
+      "path": "raw/SP.POP.TOTL.MA.IN.json",
+      "url": "https://api.worldbank.org/v2/country/AUT;BEL;CHE;DEU;DNK;ESP;FIN;FRA;GBR;GRC;IRL;ISL;ITA;LUX;MLT;NLD;NOR;PRT;SVN;SWE;USA/indicator/SP.POP.TOTL.MA.IN?format=json&date=2009:2025&per_page=2000&source=2"
+    },
+    {
+      "path": "raw/SP.POP.0014.TO.json",
+      "url": "https://api.worldbank.org/v2/country/AUT;BEL;CHE;DEU;DNK;ESP;FIN;FRA;GBR;GRC;IRL;ISL;ITA;LUX;MLT;NLD;NOR;PRT;SVN;SWE;USA/indicator/SP.POP.0014.TO?format=json&date=2009:2025&per_page=2000&source=2"
+    },
+    {
+      "path": "raw/SP.POP.1519.FE.5Y.json",
+      "url": "https://api.worldbank.org/v2/country/AUT;BEL;CHE;DEU;DNK;ESP;FIN;FRA;GBR;GRC;IRL;ISL;ITA;LUX;MLT;NLD;NOR;PRT;SVN;SWE;USA/indicator/SP.POP.1519.FE.5Y?format=json&date=2009:2025&per_page=2000&source=2"
+    },
+    {
+      "path": "raw/SP.POP.1519.MA.5Y.json",
+      "url": "https://api.worldbank.org/v2/country/AUT;BEL;CHE;DEU;DNK;ESP;FIN;FRA;GBR;GRC;IRL;ISL;ITA;LUX;MLT;NLD;NOR;PRT;SVN;SWE;USA/indicator/SP.POP.1519.MA.5Y?format=json&date=2009:2025&per_page=2000&source=2"
+    }
+  ]
+}

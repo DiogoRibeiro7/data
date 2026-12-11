@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "dataset": "ecb-euro-reference-rates-2025-year-end-2026-12-11",
+  "layer": "external",
+  "source_release": "ECB Data Portal API, EXR daily reference rates, 15 to 31 December 2025, SDMX CSV",
+  "source_url": "https://data-api.ecb.europa.eu/service/data/EXR",
+  "files": [
+    {
+      "path": "raw/exr-2025-12-15-to-2025-12-31.csv",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+GBP+CHF+SEK+NOK+DKK+ISK.EUR.SP00.A?startPeriod=2025-12-15&endPeriod=2025-12-31&format=csvdata"
+    }
+  ]
+}
