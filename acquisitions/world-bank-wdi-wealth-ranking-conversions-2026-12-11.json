@@ -1,0 +1,11 @@
+{
+  "dataset_id": "world-bank-wdi-wealth-ranking-conversions-2026-12-11",
+  "external_record": "world-bank-wdi-wealth-ranking-conversions",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/data/1f3d449e7981a726b7a198d0e48e61c28149901b/acquisitions/contracts/world-bank-wdi-wealth-ranking-conversions-2026-12-11.json",
+  "domain": [
+    "economics",
+    "prices",
+    "population"
+  ],
+  "allow_revised": true
+}
