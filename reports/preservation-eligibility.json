@@ -1940,6 +1940,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "ubs-global-wealth-report-2026",
+      "metadata_path": "external/ubs-global-wealth-report-2026/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "ucdp-conflict-data",
       "metadata_path": "external/ucdp-conflict-data/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -2079,8 +2085,8 @@
     "canonical_byte_archive_eligible_count": 105,
     "canonical_dataset_count": 105,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 179,
-    "external_source_count": 179,
+    "external_metadata_only_count": 180,
+    "external_source_count": 180,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

@@ -431,13 +431,13 @@
   "external": {
     "pinned_immutable_identity_sources": 49,
     "redistribution": {
-      "resolved": 100,
+      "resolved": 101,
       "unresolved": 79
     },
-    "source_count": 179,
+    "source_count": 180,
     "source_usage": {
       "consumer_count": 70,
-      "consumer_references": 172,
+      "consumer_references": 173,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
