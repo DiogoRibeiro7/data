@@ -95,9 +95,9 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **5**
-- Active canonical relationships: **97**
+- Active canonical relationships: **98**
 - Deprecated relationships: **0**
-- Pinned contracts: **97 / 97**
+- Pinned contracts: **98 / 98**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **83**
 - Canonical datasets with zero active consumers: **26**

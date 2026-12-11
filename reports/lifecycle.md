@@ -8,8 +8,8 @@ and the committed consumer catalog. Do not edit it by hand.
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **97**
-- Current consumer relationships: **97**
+- Active consumer relationships: **98**
+- Current consumer relationships: **98**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -102,7 +102,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `oecd-share-prices-bond-yields-cpi` | active | -- | oecd-share-prices-bond-yields-cpi | 1 | 0 |
 | `oecd-trade-union-density-eu12-2026-12-02` | active | -- | oecd-trade-union-density-eu12-2026-12-02 | 1 | 0 |
 | `oecd-union-density-life-expectancy-2026-12-02` | active | -- | oecd-union-density-life-expectancy-2026-12-02 | 1 | 0 |
-| `online-retail-ii` | active | -- | online-retail-ii | 1 | 0 |
+| `online-retail-ii` | active | -- | online-retail-ii | 2 | 0 |
 | `ons-gross-median-weekly-pay` | active | -- | ons-gross-median-weekly-pay | 1 | 0 |
 | `open-meteo-era5-city-cells-2016-2025-2026-12-07` | active | -- | open-meteo-era5-city-cells-2016-2025-2026-12-07 | 0 | 0 |
 | `parlgov-2024-v1` | active | -- | parlgov-2024-v1 | 1 | 0 |
@@ -235,6 +235,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-research-lab` | `eurostat-wages-house-prices-2026-12-07` | current | `eurostat-wages-house-prices-2026-12-07` | -- |
 | `medium-research-lab` | `oecd-corporate-tax-employer-ssc-2026-12-09` | current | `oecd-corporate-tax-employer-ssc-2026-12-09` | -- |
 | `medium-research-lab` | `oecd-household-distribution-sector-debt-2026-12-01` | current | `oecd-household-distribution-sector-debt-2026-12-01` | -- |
+| `medium-research-lab` | `online-retail-ii` | current | `online-retail-ii` | -- |
 | `medium-research-lab` | `world-bank-wdi-wealth-ranking-conversions-2026-12-11` | current | `world-bank-wdi-wealth-ranking-conversions-2026-12-11` | -- |
 
 ## Semantics

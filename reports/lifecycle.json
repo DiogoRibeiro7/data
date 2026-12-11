@@ -771,6 +771,14 @@
     {
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "online-retail-ii",
+      "preferred_dataset_id": "online-retail-ii",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
       "dataset_id": "world-bank-wdi-wealth-ranking-conversions-2026-12-11",
       "preferred_dataset_id": "world-bank-wdi-wealth-ranking-conversions-2026-12-11",
       "rationale": null,
@@ -1994,7 +2002,7 @@
       "title": "OECD SDMX responses: trade union density (DF_TUD) and life expectancy at birth (DF_LE), 13 countries, 1960-2024, retrieved 2026-11-28 (snapshot 2026-12-02)"
     },
     {
-      "active_consumer_count": 1,
+      "active_consumer_count": 2,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -2417,10 +2425,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 97,
+    "active_consumer_relationship_count": 98,
     "active_count": 109,
     "canonical_dataset_count": 109,
-    "current_consumer_relationship_count": 97,
+    "current_consumer_relationship_count": 98,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,
