@@ -1,0 +1,37 @@
+name: Inspect pinned Realtime Inequality snapshot
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/inspect_realtime_inequality_snapshot.py'
+      - 'tests/test_inspect_realtime_inequality_snapshot.py'
+      - '.github/workflows/inspect-realtime-inequality-snapshot.yml'
+      - 'acquisitions/contracts/realtime-inequality-us-wealth.json'
+
+permissions:
+  contents: read
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Test offline
+        run: python -m unittest discover -s tests -p test_inspect_realtime_inequality_snapshot.py -v
+      - name: Verify pinned files and inspect nested schemas
+        run: python scripts/inspect_realtime_inequality_snapshot.py --output "$RUNNER_TEMP/realtime-inequality-structure"
+      - name: Retain structural receipt only
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: realtime-inequality-structural-evidence
+          path: ${{ runner.temp }}/realtime-inequality-structure/receipt.json
+          if-no-files-found: warn
+          retention-days: 30
