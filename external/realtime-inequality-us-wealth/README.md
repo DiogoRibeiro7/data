@@ -203,3 +203,49 @@ Use the existing private restoration contract, not live upstream
 downloads, for reproducible downstream research. All licences,
 publication restrictions and the unresolved historical splice remain
 unchanged.
+
+## Final acquisition review (12 December 2026)
+
+The [structural receipt](capture-2026-12-12/structural-receipt.json)
+and [population-diagnostic receipt](capture-2026-12-12/wealth-population-diagnostics-receipt.json)
+preserve the exact output from runs [48970193762](https://github.com/DiogoRibeiro7/data/actions/runs/48970193762)
+and [49001195273](https://github.com/DiogoRibeiro7/data/actions/runs/49001195273).
+The latter confirms all 12,789 wealth accounting identities under aggregate
+encoding and no successful identities under the mean-wealth interpretation.
+
+The population discrepancies remain unresolved: 19,269 fraction mismatches
+and 538 partition mismatches. All partition mismatches occur at the
+Top 0.001% parent: 175 for adult equal-split, 163 for households and 200
+for working-age equal-split. Counts alone do not measure error magnitude
+or establish its cause. No tolerance or source observation was changed.
+
+### Conditional chart reproduction
+
+Arithmetic mean of monthly publisher-labelled top 0.01% wealth shares:
+
+| Population definition | 1978 (%) | 2025 (%) |
+| --- | ---: | ---: |
+| Adult equal-split | 2.5 | 12.1 |
+| Households | 2.6 | 12.7 |
+| Working-age equal-split | 2.7 | 12.4 |
+
+Adult equal-split matches both chart annotations at one decimal place,
+consistent with its adult population description and annual-average
+convention. The ratio of annual sums also rounds to 2.5 and 12.1;
+December-only gives 2.5 and 12.5. Matching rounded benchmarks does not
+uniquely identify the annual calculation or prove the percentile
+membership, historical splice, or exact vintage of the entire chart.
+
+The strict combined accounting flag and population flag remain false;
+the aggregate-share arithmetic flag is true. Per-person measures and
+verified percentile membership are not approved.
+
+### Storage disposition
+
+All three source families and five files are pinned and stored in private R2.
+See the [restoration guide](../../private-backups/README.md#us-wealth-research-snapshots).
+The storage scope of issue #427 is complete. Public redistribution rights
+remain unresolved, and the original historical WID/Saez–Zucman splice is
+unverified. Do not replace source pins, create a canonical public dataset,
+publish through an API, or claim active consumers until independently
+authorised and evidenced.

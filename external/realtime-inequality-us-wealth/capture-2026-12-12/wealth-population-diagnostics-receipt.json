@@ -1,0 +1,431 @@
+{
+  "accounting_semantics_verified": false,
+  "aggregate_share_arithmetic_verified": true,
+  "annual_chart_benchmarks": {
+    "adult_equal_split": {
+      "1978": {
+        "chart_reference_percent": 2.5,
+        "matches_at_chart_precision": {
+          "december_share": true,
+          "mean_monthly_shares": true,
+          "ratio_of_annual_sums": true
+        },
+        "months": 12,
+        "rounded_percent": {
+          "december_share": 2.5,
+          "mean_monthly_shares": 2.5,
+          "ratio_of_annual_sums": 2.5
+        }
+      },
+      "2025": {
+        "chart_reference_percent": 12.1,
+        "matches_at_chart_precision": {
+          "december_share": false,
+          "mean_monthly_shares": true,
+          "ratio_of_annual_sums": true
+        },
+        "months": 12,
+        "rounded_percent": {
+          "december_share": 12.5,
+          "mean_monthly_shares": 12.1,
+          "ratio_of_annual_sums": 12.1
+        }
+      }
+    },
+    "adult_households": {
+      "1978": {
+        "chart_reference_percent": 2.5,
+        "matches_at_chart_precision": {
+          "december_share": false,
+          "mean_monthly_shares": false,
+          "ratio_of_annual_sums": false
+        },
+        "months": 12,
+        "rounded_percent": {
+          "december_share": 2.6,
+          "mean_monthly_shares": 2.6,
+          "ratio_of_annual_sums": 2.6
+        }
+      },
+      "2025": {
+        "chart_reference_percent": 12.1,
+        "matches_at_chart_precision": {
+          "december_share": false,
+          "mean_monthly_shares": false,
+          "ratio_of_annual_sums": false
+        },
+        "months": 12,
+        "rounded_percent": {
+          "december_share": 13.1,
+          "mean_monthly_shares": 12.7,
+          "ratio_of_annual_sums": 12.7
+        }
+      }
+    },
+    "working_age_equal_split": {
+      "1978": {
+        "chart_reference_percent": 2.5,
+        "matches_at_chart_precision": {
+          "december_share": false,
+          "mean_monthly_shares": false,
+          "ratio_of_annual_sums": false
+        },
+        "months": 12,
+        "rounded_percent": {
+          "december_share": 2.7,
+          "mean_monthly_shares": 2.7,
+          "ratio_of_annual_sums": 2.7
+        }
+      },
+      "2025": {
+        "chart_reference_percent": 12.1,
+        "matches_at_chart_precision": {
+          "december_share": false,
+          "mean_monthly_shares": false,
+          "ratio_of_annual_sums": false
+        },
+        "months": 12,
+        "rounded_percent": {
+          "december_share": 13.1,
+          "mean_monthly_shares": 12.4,
+          "ratio_of_annual_sums": 12.5
+        }
+      }
+    }
+  },
+  "benchmark_status": "conditional-publisher-labelled-aggregate-share",
+  "canonical_approval": false,
+  "chart_splice_verified": false,
+  "diagnostics": {
+    "group_population_fraction_mismatch": 19269,
+    "population_partition_mismatch": 538
+  },
+  "grid": {
+    "groups": 16,
+    "months": 609,
+    "rows": 29232,
+    "units": 3
+  },
+  "identified_wealth_encoding": {
+    "adult_equal_split": "aggregate",
+    "adult_households": "aggregate",
+    "working_age_equal_split": "aggregate"
+  },
+  "identity_verified": true,
+  "population_checks_passed": false,
+  "population_fraction_diagnostics": [
+    {
+      "above_nominal": 120,
+      "below_nominal": 145,
+      "group": "Bottom 50%",
+      "months": 265,
+      "unit": "adult_equal_split"
+    },
+    {
+      "above_nominal": 191,
+      "below_nominal": 200,
+      "group": "Middle 40%",
+      "months": 391,
+      "unit": "adult_equal_split"
+    },
+    {
+      "above_nominal": 79,
+      "below_nominal": 70,
+      "group": "Top 0.0001%-0.00001%",
+      "months": 149,
+      "unit": "adult_equal_split"
+    },
+    {
+      "above_nominal": 526,
+      "below_nominal": 52,
+      "group": "Top 0.001%",
+      "months": 578,
+      "unit": "adult_equal_split"
+    },
+    {
+      "above_nominal": 550,
+      "below_nominal": 40,
+      "group": "Top 0.001%-0.0001%",
+      "months": 590,
+      "unit": "adult_equal_split"
+    },
+    {
+      "above_nominal": 530,
+      "below_nominal": 38,
+      "group": "Top 0.01%",
+      "months": 568,
+      "unit": "adult_equal_split"
+    },
+    {
+      "above_nominal": 257,
+      "below_nominal": 274,
+      "group": "Top 0.01%-0.001%",
+      "months": 531,
+      "unit": "adult_equal_split"
+    },
+    {
+      "above_nominal": 477,
+      "below_nominal": 98,
+      "group": "Top 0.1%",
+      "months": 575,
+      "unit": "adult_equal_split"
+    },
+    {
+      "above_nominal": 264,
+      "below_nominal": 285,
+      "group": "Top 0.1%-0.01%",
+      "months": 549,
+      "unit": "adult_equal_split"
+    },
+    {
+      "above_nominal": 371,
+      "below_nominal": 219,
+      "group": "Top 1%",
+      "months": 590,
+      "unit": "adult_equal_split"
+    },
+    {
+      "above_nominal": 303,
+      "below_nominal": 274,
+      "group": "Top 1%-0.1%",
+      "months": 577,
+      "unit": "adult_equal_split"
+    },
+    {
+      "above_nominal": 288,
+      "below_nominal": 226,
+      "group": "Top 10%",
+      "months": 514,
+      "unit": "adult_equal_split"
+    },
+    {
+      "above_nominal": 266,
+      "below_nominal": 266,
+      "group": "Top 10%-1%",
+      "months": 532,
+      "unit": "adult_equal_split"
+    },
+    {
+      "above_nominal": 172,
+      "below_nominal": 171,
+      "group": "Bottom 50%",
+      "months": 343,
+      "unit": "adult_households"
+    },
+    {
+      "above_nominal": 212,
+      "below_nominal": 239,
+      "group": "Middle 40%",
+      "months": 451,
+      "unit": "adult_households"
+    },
+    {
+      "above_nominal": 513,
+      "below_nominal": 49,
+      "group": "Top 0.001%",
+      "months": 562,
+      "unit": "adult_households"
+    },
+    {
+      "above_nominal": 546,
+      "below_nominal": 28,
+      "group": "Top 0.001%-0.0001%",
+      "months": 574,
+      "unit": "adult_households"
+    },
+    {
+      "above_nominal": 507,
+      "below_nominal": 61,
+      "group": "Top 0.01%",
+      "months": 568,
+      "unit": "adult_households"
+    },
+    {
+      "above_nominal": 263,
+      "below_nominal": 250,
+      "group": "Top 0.01%-0.001%",
+      "months": 513,
+      "unit": "adult_households"
+    },
+    {
+      "above_nominal": 455,
+      "below_nominal": 108,
+      "group": "Top 0.1%",
+      "months": 563,
+      "unit": "adult_households"
+    },
+    {
+      "above_nominal": 274,
+      "below_nominal": 272,
+      "group": "Top 0.1%-0.01%",
+      "months": 546,
+      "unit": "adult_households"
+    },
+    {
+      "above_nominal": 300,
+      "below_nominal": 289,
+      "group": "Top 1%",
+      "months": 589,
+      "unit": "adult_households"
+    },
+    {
+      "above_nominal": 268,
+      "below_nominal": 332,
+      "group": "Top 1%-0.1%",
+      "months": 600,
+      "unit": "adult_households"
+    },
+    {
+      "above_nominal": 289,
+      "below_nominal": 254,
+      "group": "Top 10%",
+      "months": 543,
+      "unit": "adult_households"
+    },
+    {
+      "above_nominal": 301,
+      "below_nominal": 251,
+      "group": "Top 10%-1%",
+      "months": 552,
+      "unit": "adult_households"
+    },
+    {
+      "above_nominal": 152,
+      "below_nominal": 174,
+      "group": "Bottom 50%",
+      "months": 326,
+      "unit": "working_age_equal_split"
+    },
+    {
+      "above_nominal": 199,
+      "below_nominal": 210,
+      "group": "Middle 40%",
+      "months": 409,
+      "unit": "working_age_equal_split"
+    },
+    {
+      "above_nominal": 62,
+      "below_nominal": 82,
+      "group": "Top 0.0001%-0.00001%",
+      "months": 144,
+      "unit": "working_age_equal_split"
+    },
+    {
+      "above_nominal": 499,
+      "below_nominal": 60,
+      "group": "Top 0.001%",
+      "months": 559,
+      "unit": "working_age_equal_split"
+    },
+    {
+      "above_nominal": 536,
+      "below_nominal": 45,
+      "group": "Top 0.001%-0.0001%",
+      "months": 581,
+      "unit": "working_age_equal_split"
+    },
+    {
+      "above_nominal": 513,
+      "below_nominal": 53,
+      "group": "Top 0.01%",
+      "months": 566,
+      "unit": "working_age_equal_split"
+    },
+    {
+      "above_nominal": 242,
+      "below_nominal": 279,
+      "group": "Top 0.01%-0.001%",
+      "months": 521,
+      "unit": "working_age_equal_split"
+    },
+    {
+      "above_nominal": 460,
+      "below_nominal": 108,
+      "group": "Top 0.1%",
+      "months": 568,
+      "unit": "working_age_equal_split"
+    },
+    {
+      "above_nominal": 263,
+      "below_nominal": 273,
+      "group": "Top 0.1%-0.01%",
+      "months": 536,
+      "unit": "working_age_equal_split"
+    },
+    {
+      "above_nominal": 343,
+      "below_nominal": 241,
+      "group": "Top 1%",
+      "months": 584,
+      "unit": "working_age_equal_split"
+    },
+    {
+      "above_nominal": 302,
+      "below_nominal": 282,
+      "group": "Top 1%-0.1%",
+      "months": 584,
+      "unit": "working_age_equal_split"
+    },
+    {
+      "above_nominal": 291,
+      "below_nominal": 238,
+      "group": "Top 10%",
+      "months": 529,
+      "unit": "working_age_equal_split"
+    },
+    {
+      "above_nominal": 284,
+      "below_nominal": 265,
+      "group": "Top 10%-1%",
+      "months": 549,
+      "unit": "working_age_equal_split"
+    }
+  ],
+  "population_partition_diagnostics": [
+    {
+      "months": 175,
+      "parent": "Top 0.001%",
+      "unit": "adult_equal_split"
+    },
+    {
+      "months": 163,
+      "parent": "Top 0.001%",
+      "unit": "adult_households"
+    },
+    {
+      "months": 200,
+      "parent": "Top 0.001%",
+      "unit": "working_age_equal_split"
+    }
+  ],
+  "release_reference_matches": true,
+  "reviewed_at": "2026-12-12T17:02:19.622683+00:00",
+  "schema_version": 1,
+  "source": "pinned-upstream",
+  "source_hashes": {
+    "raw/metadata.json": "e13ca01295a6359ba6822621e9bfd65b494470ea48dd4a234919d52d0c0ecf8c",
+    "raw/online-database-popul-deflator.json": "988a4f25a8d46ae6dd90864324f86617773a4c3fe856de57fd6070913e722476",
+    "raw/online-database.json": "6d07445f942b696135ac9d66c8a0c0b892a093fb8aefc9fc4b48b4ee34d2d60a"
+  },
+  "tolerances": {
+    "population_absolute_persons": 1.0,
+    "relative": 1e-06
+  },
+  "wealth_accounting": {
+    "adult_equal_split": {
+      "aggregate": 4263,
+      "identities": 4263,
+      "mean": 0
+    },
+    "adult_households": {
+      "aggregate": 4263,
+      "identities": 4263,
+      "mean": 0
+    },
+    "working_age_equal_split": {
+      "aggregate": 4263,
+      "identities": 4263,
+      "mean": 0
+    }
+  }
+}

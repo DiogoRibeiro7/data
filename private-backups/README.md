@@ -26,6 +26,49 @@ Current backups:
 - `ec-ameco-vintages-2011-2021`: the 17 AMECO vintages from spring 2011 to autumn 2021 (97.8 MB, too large for this repository), read by Medium-Blog/portugal-realtime-output-gap and Medium-Blog/spending-line-multipliers.
 - `nyserda-large-scale-renewables`: NYSERDA's export of the large-scale renewable contracts (data through 30 September 2026), read by Medium-Blog/wind-auctions-winners-curse, until the OPEN-NY Terms of Use are checked.
 
+## US wealth research snapshots
+
+The three source-specific acquisition contracts from [issue #427](https://github.com/DiogoRibeiro7/data/issues/427)
+are preserved as private research backups, not canonical public datasets.
+
+| External record | Files | Bytes | Successful backup |
+| --- | ---: | ---: | --- |
+| [Saez–Zucman 2016](../external/saez-zucman-us-wealth-2016/README.md) | 1 | 334,847 | [48950223571](https://github.com/DiogoRibeiro7/data/actions/runs/48950223571) |
+| [DINA February 2022](../external/piketty-saez-zucman-us-dina-2022/README.md) | 1 | 5,166,777 | [48950223571](https://github.com/DiogoRibeiro7/data/actions/runs/48950223571) |
+| [Realtime Inequality November 2026](../external/realtime-inequality-us-wealth/README.md) | 3 | 12,929,321 | [48969873326](https://github.com/DiogoRibeiro7/data/actions/runs/48969873326) |
+| Total | 5 | 18,430,945 | |
+
+Restore each source to a separate private folder outside the repository,
+using the existing R2 environment variables and restore command:
+
+```sh
+python scripts/backup_restricted_to_r2.py --restore saez-zucman-us-wealth-2016 --to ../private-research-data/saez-zucman-us-wealth-2016
+python scripts/backup_restricted_to_r2.py --restore piketty-saez-zucman-us-dina-2022 --to ../private-research-data/piketty-saez-zucman-us-dina-2022
+python scripts/backup_restricted_to_r2.py --restore realtime-inequality-us-wealth --to ../private-research-data/realtime-inequality-us-wealth
+```
+
+The existing restore implementation verifies each restored object's SHA-256
+against the private manifest. Realtime Inequality can additionally be checked
+against the committed acquisition contract without contacting its upstream
+website:
+
+```sh
+python scripts/inspect_realtime_inequality_snapshot.py --source-dir ../private-research-data/realtime-inequality-us-wealth --output ../private-research-data/wealth-structure
+python scripts/validate_realtime_inequality_wealth.py --source-dir ../private-research-data/realtime-inequality-us-wealth --output ../private-research-data/wealth-accounting
+```
+
+The November 2026 release has verified aggregate wealth arithmetic and
+complete monthly coverage. It retains unresolved group-population checks.
+Use the validation receipt and conditional interpretation documented in
+the external source README. The historical workbooks are byte-pinned,
+not validated as a single harmonised series. Do not silently splice them.
+
+No public redistribution, public API serving, canonical promotion or
+new downstream consumer contract is authorised. Do not commit the restored
+files or any derived private tables. The current storage scope is complete;
+historical chart replication, population semantics, licensing and actual
+consumer integration are separate outstanding questions.
+
 Format of a request:
 
 ```json

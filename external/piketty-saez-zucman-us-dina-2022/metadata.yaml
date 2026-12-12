@@ -18,7 +18,7 @@ usage:
     Preserve the verified workbook for private research reproduction only.
 resolution:
   review_status: actionable
-  last_reviewed: 2026-12-11
+  last_reviewed: 2026-12-12
   blocker_category: redistribution-rights
   blocker_summary: File-specific public redistribution permission for the February 2022 aggregate workbook has not been established.
   evidence:
@@ -31,8 +31,8 @@ resolution:
     exact XLSX identity and worksheet names including the wealth section.
     Public download access is not explicit public redistribution permission.
   next_action: >-
-    Preserve the checksum-pinned workbook in the owner's private R2
-    backup. Seek explicit reuse terms before canonical promotion;
+    The checksum-pinned workbook is already preserved in private R2
+    (run 48950223571). Seek explicit reuse terms before canonical promotion;
     inspect worksheet definitions and statistical units before
     comparing to other wealth series.
   terminal: false
