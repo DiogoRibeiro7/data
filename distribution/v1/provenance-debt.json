@@ -1074,6 +1074,22 @@
       "title": "Our World in Data datasets repository at one commit: WID pre-tax income distribution, World Wealth and Income Database top income shares (2018) and GSS interpersonal trust"
     },
     {
+      "age_days": 0,
+      "blocker_category": "redistribution-rights",
+      "blocker_summary": "File-specific public redistribution permission for the February 2022 aggregate workbook has not been established.",
+      "evidence_count": 3,
+      "id": "piketty-saez-zucman-us-dina-2022",
+      "last_reviewed": "2026-12-11",
+      "layer": "external",
+      "next_action": "Preserve the checksum-pinned workbook in the owner's private R2 backup. Seek explicit reuse terms before canonical promotion; inspect worksheet definitions and statistical units before comparing to other wealth series.",
+      "path": "external/piketty-saez-zucman-us-dina-2022/metadata.yaml",
+      "redistribution": "unresolved",
+      "review_status": "actionable",
+      "structured_evidence": true,
+      "terminal": false,
+      "title": "Piketty, Saez and Zucman: US Distributional National Accounts, February 2022 distributional tables"
+    },
+    {
       "age_days": 41,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "The underlying official INE statistics can be attributed and used, but no PORDATA/FFMS terms permitting verbatim redistribution of its complete portal export or repackaged table were established for this source.",
@@ -1253,11 +1269,11 @@
       "age_days": 0,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "File-specific redistribution permission for the published aggregate workbook has not been established.",
-      "evidence_count": 3,
+      "evidence_count": 4,
       "id": "saez-zucman-us-wealth-2016",
       "last_reviewed": "2026-12-11",
       "layer": "external",
-      "next_action": "Capture bounded file metadata and SHA-256 from the official workbook; seek file-specific reuse terms or author permission before canonical promotion. Keep the 2022 DINA workbook and WID release distinct.",
+      "next_action": "Preserve the pinned aggregate workbook in the owner's private R2 backup; seek file-specific reuse terms or author permission before canonical promotion. Keep the 2022 DINA workbook and WID release distinct.",
       "path": "external/saez-zucman-us-wealth-2016/metadata.yaml",
       "redistribution": "unresolved",
       "review_status": "actionable",
@@ -1556,21 +1572,21 @@
   ],
   "schema_version": 1,
   "summary": {
-    "actionable_count": 44,
+    "actionable_count": 45,
     "by_blocker_category": {
       "authoritative-source-identity": 16,
       "dataset-vs-repository-licence-scope": 5,
       "derived-lineage": 4,
       "exact-snapshot-identity": 5,
       "historical-export-route": 1,
-      "redistribution-rights": 56,
+      "redistribution-rights": 57,
       "unstructured": 10
     },
-    "external_count": 95,
+    "external_count": 96,
     "legacy_count": 2,
-    "structured_count": 87,
+    "structured_count": 88,
     "terminal_count": 43,
-    "total_debt": 97,
+    "total_debt": 98,
     "unstructured_count": 10
   }
 }

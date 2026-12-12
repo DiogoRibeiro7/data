@@ -2302,6 +2302,22 @@
       "path": "external/penn-world-table-10-01"
     },
     {
+      "id": "piketty-saez-zucman-us-dina-2022",
+      "title": "Piketty, Saez and Zucman: US Distributional National Accounts, February 2022 distributional tables",
+      "publisher": "Thomas Piketty, Emmanuel Saez and Gabriel Zucman",
+      "source_url": "https://gabriel-zucman.eu/usdina/",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/piketty-saez-zucman-us-dina-2022",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
       "id": "pnnl-tgw-wind-solar-plant-profiles",
       "title": "Hourly wind and solar generation profiles for every EIA 2020 plant in the CONUS, historical weather (TGW), v1.2.0",
       "publisher": "Pacific Northwest National Laboratory (PNNL)",

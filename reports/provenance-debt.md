@@ -3,12 +3,12 @@
 This file is generated deterministically from committed external and legacy metadata.
 Do not edit it by hand.
 
-- Total debt items: **97**
-- External records: **95**
+- Total debt items: **98**
+- External records: **96**
 - Legacy packages: **2**
-- Structured evidence: **87**
+- Structured evidence: **88**
 - Unstructured debt: **10**
-- Actionable: **44**
+- Actionable: **45**
 - Terminal: **43**
 - Age reference date: **2026-12-11**
 
@@ -19,7 +19,7 @@ Do not edit it by hand.
 - `derived-lineage`: **4**
 - `exact-snapshot-identity`: **5**
 - `historical-export-route`: **1**
-- `redistribution-rights`: **56**
+- `redistribution-rights`: **57**
 - `unstructured`: **10**
 
 ## Queue
@@ -93,6 +93,7 @@ Do not edit it by hand.
 | external | `orlib-set-covering` | actionable | The bytes come from pinned third-party GitHub copies that agree with each other where they overlap; they were not compared byte for byte with the OR-Library files, which the retrieval environment could not reach. The best known values are a third-party compilation. | 2026-12-08 | 3 | 2 | permitted-with-attribution | Compare the files with the OR-Library downloads and check the best known values against the published tables. |
 | external | `orlib-uncapacitated-facility-location` | actionable | The bytes come from pinned third-party GitHub copies that agree with each other; they were not compared byte for byte with the OR-Library and UflLib downloads, which the retrieval environment could not reach. | 2026-12-08 | 3 | 2 | permitted-with-attribution | Compare the files with the OR-Library and UflLib downloads. |
 | external | `owid-datasets-inequality-and-trust` | terminal | Our World in Data releases its own work under CC BY 4.0 but states that third-party data keep their original licences; WID.world and NORC terms for mirroring these extracts were not reviewed, so the bytes stay with the upstream repository. | 2026-11-28 | 13 | 3 | unresolved | Keep the consumer download-and-verify contract. Reopen only if a canonical snapshot is wanted, after checking the WID.world and NORC terms. |
+| external | `piketty-saez-zucman-us-dina-2022` | actionable | File-specific public redistribution permission for the February 2022 aggregate workbook has not been established. | 2026-12-11 | 0 | 3 | unresolved | Preserve the checksum-pinned workbook in the owner's private R2 backup. Seek explicit reuse terms before canonical promotion; inspect worksheet definitions and statistical units before comparing to other wealth series. |
 | external | `pordata-ine-portugal-infant-mortality` | terminal | The underlying official INE statistics can be attributed and used, but no PORDATA/FFMS terms permitting verbatim redistribution of its complete portal export or repackaged table were established for this source. | 2026-10-31 | 41 | 3 | unresolved | Retain external citation and the limited attributed downstream transcriptions. Obtain explicit table-export reuse terms, or source the same series directly from INE under its applicable redistribution policy before considering canonical promotion. |
 | external | `pordata-portugal-resident-population` | terminal | INE permits rediffusion of official statistical information with source attribution, but the historical workbook was a PORDATA-generated Excel export and no authoritative term was recovered that clearly permits mirroring that secondary-source artifact. | 2026-10-05 | 67 | 3 | unresolved | Reopen only if PORDATA or FFMS publishes terms explicitly authorizing redistribution of exported table files, or if the registry replaces the artifact with a directly sourced INE representation under INE reuse terms. |
 | external | `porto-metro-gtfs-2026-09-07` | actionable | A historical Porto open-data catalog tagged this dataset CC0, but the current migrated listing did not expose a clearly linked licence for the exact 7 September 2026 ZIP; carryover of the old licence is unverified. | 2026-10-30 | 42 | 2 | unresolved | Verify the migrated portal's machine-readable licence metadata or obtain publisher confirmation for the dated ZIP before canonical promotion. |
@@ -104,7 +105,7 @@ Do not edit it by hand.
 | external | `roses-wolf-regional-gdp-v7` | actionable | The data-set page asks users to cite the database but states no licence or redistribution terms, and the host answers automated requests with HTTP 403, so neither a mirror nor a run-time download is available. | 2026-11-22 | 19 | 2 | unresolved | Keep the files consumer-supplied and checksum-verified. Ask the authors for redistribution terms; with written permission the files can become a canonical dataset. |
 | external | `rozado-llm-political-preferences-2024-v2` | actionable | The corrected Zenodo file was verified by checksum, but the dataset-specific licence was not confirmed from the release metadata. | 2026-12-01 | 10 | 3 | unresolved | Confirm the licence attached to the exact v2 dataset record before any redistribution or canonical promotion. |
 | external | `ryan-held-yang-globalopinionqa-2024` | actionable | The repository is MIT-licensed software, but its replication CSVs incorporate survey material and the upstream GlobalOpinionQA card specifies non-commercial share-alike terms. | 2026-12-01 | 10 | 3 | unresolved | Confirm rights for the exact replication outputs and any proposed reuse, especially commercial publication, before redistributing source rows or promoting bytes. |
-| external | `saez-zucman-us-wealth-2016` | actionable | File-specific redistribution permission for the published aggregate workbook has not been established. | 2026-12-11 | 0 | 3 | unresolved | Capture bounded file metadata and SHA-256 from the official workbook; seek file-specific reuse terms or author permission before canonical promotion. Keep the 2022 DINA workbook and WID release distinct. |
+| external | `saez-zucman-us-wealth-2016` | actionable | File-specific redistribution permission for the published aggregate workbook has not been established. | 2026-12-11 | 0 | 4 | unresolved | Preserve the pinned aggregate workbook in the owner's private R2 backup; seek file-specific reuse terms or author permission before canonical promotion. Keep the 2022 DINA workbook and WID release distinct. |
 | external | `sec-edgar-8k-form4-buyback-events` | actionable | The SEC files are public and immutable, but the run has no frozen input snapshot: the S&P 500 ticker list is current membership only, and the full-universe results exist only as outputs of one workflow run (GitHub Actions run 46267531806). | 2026-11-29 | 12 | 4 | allowed | Freeze the ticker list with historical index membership, and publish the events table of one pinned run as a canonical dataset if the project needs replay without re-fetching. |
 | external | `sef-rifa-foreign-residents-2017-2022` | terminal | SEF annual reports are publicly available through official/archival copies, but an explicit licence authorizing republication of the PDF files or machine-readable annex transcriptions is not established. | 2026-10-31 | 41 | 3 | unresolved | Preserve distinct original vintages and archival links; reconsider canonical storage only if the responsible publisher confirms data-table redistribution rights for this exact report family. |
 | external | `snap-cit-hepph` | actionable | The bytes come from a pinned third-party GitHub copy; they were not compared with the gzip files on snap.stanford.edu, which the retrieval environment could not reach. The edge file's header matches SNAP's counts (34,546 nodes, 421,578 edges). | 2026-12-05 | 6 | 2 | unresolved | Compare both files with cit-HepPh.txt.gz and cit-HepPh-dates.txt.gz from SNAP, and confirm the terms of reuse with SNAP before any canonical promotion. |

@@ -12,8 +12,8 @@ It makes no live network requests.
 
 ## External sources
 
-- External source records: **183**
-- Redistribution resolved / unresolved: **102 / 81**
+- External source records: **184**
+- Redistribution resolved / unresolved: **102 / 82**
 - Sources pinned to an immutable Git commit: **49**
 
 External source usage annotations:
@@ -273,8 +273,8 @@ Adoption exemptions:
 
 ## Provenance and licensing debt
 
-- Total debt items: **97**
-- External actionable / terminal: **44 / 41**
+- Total debt items: **98**
+- External actionable / terminal: **45 / 41**
 - Legacy actionable / terminal: **0 / 2**
 - Oldest review date: **2026-10-05**
 - Oldest deterministic debt age (days): **67**
@@ -286,7 +286,7 @@ Debt by blocker category:
 - `derived-lineage`: **4**
 - `exact-snapshot-identity`: **5**
 - `historical-export-route`: **1**
-- `redistribution-rights`: **56**
+- `redistribution-rights`: **57**
 
 ## Generated catalog freshness
 
