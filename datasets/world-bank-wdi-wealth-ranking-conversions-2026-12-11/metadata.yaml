@@ -1,0 +1,94 @@
+schema_version: 1
+id: world-bank-wdi-wealth-ranking-conversions-2026-12-11
+title: 'World Bank WDI: PPP conversion factors, official exchange rates and population by age, Europe
+  and the United States, 2009-2025 (snapshot 2026-12-11)'
+description: Exact upstream files behind the external reference world-bank-wdi-wealth-ranking-conversions,
+  downloaded on 2026-12-11 in GitHub Actions and checked against the consumer contract, so consumers read
+  immutable bytes instead of the live host. 9 files.
+domain:
+- economics
+- prices
+- population
+source:
+  publisher: 'World Bank World Development Indicators (PPP: ICP; population: UN World Population Prospects)'
+  url: https://data.worldbank.org/indicator/PA.NUS.PPP
+  retrieved_at: '2026-12-11'
+  snapshot: 9 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/1f3d449e7981a726b7a198d0e48e61c28149901b/acquisitions/contracts/world-bank-wdi-wealth-ranking-conversions-2026-12-11.json
+license:
+  name: World Bank WDI indicators CC BY 4.0, subject to data-provider exceptions
+  url: https://data.worldbank.org/summary-terms-of-use
+  redistribution: allowed
+files:
+- path: raw/PA.NUS.PPP.json
+  role: raw
+  format: json
+  compression: null
+  sha256: 6c449ac61f2b59d05706c66098d225477e4116fa26254542d5bb2d6aba8b17e1
+  source_updated: '2026-11-11'
+  notes: 'Exact upstream file, 82,515 bytes. URL: https://api.worldbank.org/v2/country/AUT;BEL;CHE;DEU;DNK;ESP;FIN;FRA;GBR;GRC;IRL;ISL;ITA;LUX;MLT;NLD;NOR;PRT;SVN;SWE;USA/indicator/PA.NUS.PPP?format=json&date=2009:2025&per_page=2000&source=2
+    Differs from the consumer''s earlier pin None.'
+- path: raw/PA.NUS.PRVT.PP.json
+  role: raw
+  format: json
+  compression: null
+  sha256: 282e1222aca161a8f40e3670ea355c7f19987e093b36fddb228a42bbb4cf286d
+  source_updated: '2026-11-11'
+  notes: 'Exact upstream file, 101,084 bytes. URL: https://api.worldbank.org/v2/country/AUT;BEL;CHE;DEU;DNK;ESP;FIN;FRA;GBR;GRC;IRL;ISL;ITA;LUX;MLT;NLD;NOR;PRT;SVN;SWE;USA/indicator/PA.NUS.PRVT.PP?format=json&date=2009:2025&per_page=2000&source=2
+    Differs from the consumer''s earlier pin None.'
+- path: raw/PA.NUS.FCRF.json
+  role: raw
+  format: json
+  compression: null
+  sha256: 9c96fc27f4f9696db05699c0b7aad7f900a8b4b82b1f172dff5d77d3f03dac0e
+  source_updated: '2026-11-11'
+  notes: 'Exact upstream file, 85,562 bytes. URL: https://api.worldbank.org/v2/country/AUT;BEL;CHE;DEU;DNK;ESP;FIN;FRA;GBR;GRC;IRL;ISL;ITA;LUX;MLT;NLD;NOR;PRT;SVN;SWE;USA/indicator/PA.NUS.FCRF?format=json&date=2009:2025&per_page=2000&source=2
+    Differs from the consumer''s earlier pin None.'
+- path: raw/SP.POP.TOTL.json
+  role: raw
+  format: json
+  compression: null
+  sha256: 6cb672802a94c9c89ac255f5cc3238981b7796d164fe91d27f41be321fae01e3
+  source_updated: '2026-11-11'
+  notes: 'Exact upstream file, 70,126 bytes. URL: https://api.worldbank.org/v2/country/AUT;BEL;CHE;DEU;DNK;ESP;FIN;FRA;GBR;GRC;IRL;ISL;ITA;LUX;MLT;NLD;NOR;PRT;SVN;SWE;USA/indicator/SP.POP.TOTL?format=json&date=2009:2025&per_page=2000&source=2
+    Differs from the consumer''s earlier pin None.'
+- path: raw/SP.POP.TOTL.FE.IN.json
+  role: raw
+  format: json
+  compression: null
+  sha256: 69bfc4e4956a8b38a178235ef6edf69faa023f9dfa35db28fc734cc7a30822d3
+  source_updated: '2026-11-11'
+  notes: 'Exact upstream file, 72,548 bytes. URL: https://api.worldbank.org/v2/country/AUT;BEL;CHE;DEU;DNK;ESP;FIN;FRA;GBR;GRC;IRL;ISL;ITA;LUX;MLT;NLD;NOR;PRT;SVN;SWE;USA/indicator/SP.POP.TOTL.FE.IN?format=json&date=2009:2025&per_page=2000&source=2
+    Differs from the consumer''s earlier pin None.'
+- path: raw/SP.POP.TOTL.MA.IN.json
+  role: raw
+  format: json
+  compression: null
+  sha256: ad1791e26175285224ccc6dbc52f9a38964b61efb927364c025fd04b2d36da95
+  source_updated: '2026-11-11'
+  notes: 'Exact upstream file, 71,834 bytes. URL: https://api.worldbank.org/v2/country/AUT;BEL;CHE;DEU;DNK;ESP;FIN;FRA;GBR;GRC;IRL;ISL;ITA;LUX;MLT;NLD;NOR;PRT;SVN;SWE;USA/indicator/SP.POP.TOTL.MA.IN?format=json&date=2009:2025&per_page=2000&source=2
+    Differs from the consumer''s earlier pin None.'
+- path: raw/SP.POP.0014.TO.json
+  role: raw
+  format: json
+  compression: null
+  sha256: 9104fdfe87996a73bee0817ac881a6af61006c69b9ff81d53fe6baa3be674ed7
+  source_updated: '2026-11-11'
+  notes: 'Exact upstream file, 74,520 bytes. URL: https://api.worldbank.org/v2/country/AUT;BEL;CHE;DEU;DNK;ESP;FIN;FRA;GBR;GRC;IRL;ISL;ITA;LUX;MLT;NLD;NOR;PRT;SVN;SWE;USA/indicator/SP.POP.0014.TO?format=json&date=2009:2025&per_page=2000&source=2
+    Differs from the consumer''s earlier pin None.'
+- path: raw/SP.POP.1519.FE.5Y.json
+  role: raw
+  format: json
+  compression: null
+  sha256: 119af920fb1dbef2aab013060a9786868f7c5be4b9c69ebfa0bd428570ab00f8
+  source_updated: '2026-11-11'
+  notes: 'Exact upstream file, 88,499 bytes. URL: https://api.worldbank.org/v2/country/AUT;BEL;CHE;DEU;DNK;ESP;FIN;FRA;GBR;GRC;IRL;ISL;ITA;LUX;MLT;NLD;NOR;PRT;SVN;SWE;USA/indicator/SP.POP.1519.FE.5Y?format=json&date=2009:2025&per_page=2000&source=2
+    Differs from the consumer''s earlier pin None.'
+- path: raw/SP.POP.1519.MA.5Y.json
+  role: raw
+  format: json
+  compression: null
+  sha256: 044bf621db70dfdb14f0b30eca4fede061842677a9645ef9f5eea50c63689c56
+  source_updated: '2026-11-11'
+  notes: 'Exact upstream file, 87,084 bytes. URL: https://api.worldbank.org/v2/country/AUT;BEL;CHE;DEU;DNK;ESP;FIN;FRA;GBR;GRC;IRL;ISL;ITA;LUX;MLT;NLD;NOR;PRT;SVN;SWE;USA/indicator/SP.POP.1519.MA.5Y?format=json&date=2009:2025&per_page=2000&source=2
+    Differs from the consumer''s earlier pin None.'
+lineage: []

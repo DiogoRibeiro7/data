@@ -381,7 +381,8 @@ dataset attribution.
 
 This repository contains material under different licensing regimes.
 
-- Repository-maintained tooling is covered by [LICENSE-CODE](LICENSE-CODE).
+- Repository-maintained tooling is covered by [LICENSE-CODE](LICENSE-CODE): the PolyForm
+  Noncommercial License 1.0.0 since 2026-12-10 (earlier tooling remains available under MIT).
 - Third-party and canonical dataset licensing is recorded per dataset/source.
 - No repository-level licence overrides upstream dataset terms.
 

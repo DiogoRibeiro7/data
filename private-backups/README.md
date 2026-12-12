@@ -23,6 +23,7 @@ Current backups:
 - `low-carbon-london-smart-meters`: the Low Carbon London readings archive (801.7 MB, too large for this repository) and price schedule, read by Medium-Blog/dynamic-pricing-london.
 - `lbnl-tracking-the-sun`: the Tracking the Sun public data file of 28 July 2026 (252.3 MB, too large for this repository), read by Medium-Blog/rooftop-solar-diffusion.
 - `nosql-labs-*` (15 records): the datasets that left DiogoRibeiro7/nosql-databases-labs in December 2026 because no lab used them (146 files, 373.7 MB), read from data-platform-lab's `configs/nosql-teaching-datasets-sources.json` with one `paths` prefix per course folder. Fourteen have no recorded licence, and `nosql-labs-medical-database` is MIT but has no consumer yet.
+- `ec-ameco-vintages-2011-2021`: the 17 AMECO vintages from spring 2011 to autumn 2021 (97.8 MB, too large for this repository), read by Medium-Blog/portugal-realtime-output-gap and Medium-Blog/spending-line-multipliers.
 - `nyserda-large-scale-renewables`: NYSERDA's export of the large-scale renewable contracts (data through 30 September 2026), read by Medium-Blog/wind-auctions-winners-curse, until the OPEN-NY Terms of Use are checked.
 
 Format of a request:

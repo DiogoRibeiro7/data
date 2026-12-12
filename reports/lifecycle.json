@@ -627,8 +627,72 @@
     {
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "dgfip-dmto-rate-table-2025-04-01-archived",
+      "preferred_dataset_id": "dgfip-dmto-rate-table-2025-04-01-archived",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "dgfip-dmto-rate-table-2025-05-01-archived",
+      "preferred_dataset_id": "dgfip-dmto-rate-table-2025-05-01-archived",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "dgfip-dmto-rate-table-2025-06-01-archived",
+      "preferred_dataset_id": "dgfip-dmto-rate-table-2025-06-01-archived",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "dgfip-dmto-rate-tables-2026-12-08",
+      "preferred_dataset_id": "dgfip-dmto-rate-tables-2026-12-08",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "dgfip-dvf-residential-monthly-2026-10-12",
+      "preferred_dataset_id": "dgfip-dvf-residential-monthly-2026-10-12",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "ec-ameco-autumn-2026-2026-11-27",
+      "preferred_dataset_id": "ec-ameco-autumn-2026-2026-11-27",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "ec-weekly-oil-bulletin-2026-12-08",
+      "preferred_dataset_id": "ec-weekly-oil-bulletin-2026-12-08",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
       "dataset_id": "ecb-banking-concentration-2026-12-09",
       "preferred_dataset_id": "ecb-banking-concentration-2026-12-09",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "ecb-euro-reference-rates-2025-year-end-2026-12-11",
+      "preferred_dataset_id": "ecb-euro-reference-rates-2025-year-end-2026-12-11",
       "rationale": null,
       "status": "current"
     },
@@ -659,8 +723,56 @@
     {
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-hicp-constant-tax-2026-12-08",
+      "preferred_dataset_id": "eurostat-hicp-constant-tax-2026-12-08",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-payroll-contribution-shift-2026-12-08",
+      "preferred_dataset_id": "eurostat-payroll-contribution-shift-2026-12-08",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
       "dataset_id": "eurostat-unemployment-gross-debt-2026-12-08",
       "preferred_dataset_id": "eurostat-unemployment-gross-debt-2026-12-08",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-wages-house-prices-2026-12-07",
+      "preferred_dataset_id": "eurostat-wages-house-prices-2026-12-07",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "oecd-corporate-tax-employer-ssc-2026-12-09",
+      "preferred_dataset_id": "oecd-corporate-tax-employer-ssc-2026-12-09",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "oecd-household-distribution-sector-debt-2026-12-01",
+      "preferred_dataset_id": "oecd-household-distribution-sector-debt-2026-12-01",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "world-bank-wdi-wealth-ranking-conversions-2026-12-11",
+      "preferred_dataset_id": "world-bank-wdi-wealth-ranking-conversions-2026-12-11",
       "rationale": null,
       "status": "current"
     }
@@ -802,7 +914,7 @@
       "title": "Techno heritage in Detroit and Berlin: tourism, club economics, the Love Parade, Movement and public recognition"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -817,7 +929,7 @@
       "title": "DGFiP tables of registration duty and land publicity tax rates on property sales (DMTO) by département, including the temporary 2025 rise to 5% (snapshot 2026-12-08)"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -832,7 +944,7 @@
       "title": "DGFiP tables of registration duty and land publicity tax rates on property sales (DMTO) by département, including the temporary 2025 rise to 5% (snapshot 2026-12-08)"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -847,7 +959,7 @@
       "title": "DGFiP tables of registration duty and land publicity tax rates on property sales (DMTO) by département, including the temporary 2025 rise to 5% (snapshot 2026-12-08)"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -862,7 +974,7 @@
       "title": "DGFiP tables of registration duty and land publicity tax rates on property sales (DMTO) by département, including the temporary 2025 rise to 5% (snapshot 2026-12-08)"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -877,7 +989,7 @@
       "title": "DGFiP DVF, delivery of 12 October 2026: single-dwelling residential sales by département, month of deed, nature and type, January 2023 to June 2026 (aggregate, no personal data)"
     },
     {
-      "active_consumer_count": 1,
+      "active_consumer_count": 2,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -907,7 +1019,7 @@
       "title": "European Commission cohesion open data: payments, selection and spending of the 2007-2013, 2014-2020 and 2021-2027 programmes"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -950,6 +1062,21 @@
       ],
       "status": "active",
       "title": "ECB Distributional Wealth Accounts: household net wealth, assets and liabilities by wealth group, euro area and countries, 2009-Q1 to 2026-Q2"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "ecb-euro-reference-rates-2025-year-end-2026-12-11",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "ecb-euro-reference-rates-2025-year-end-2026-12-11",
+      "replacement_chain": [
+        "ecb-euro-reference-rates-2025-year-end-2026-12-11"
+      ],
+      "status": "active",
+      "title": "ECB euro foreign exchange reference rates (EXR), daily (snapshot 2026-12-11)"
     },
     {
       "active_consumer_count": 0,
@@ -1162,6 +1289,21 @@
       "title": "Eurostat: income, prices, health, safety, climate, air, well-being, migration and tourism, EU 27, Norway, Switzerland and Iceland, 2005-2025 (population to 1 January 2026)"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eurostat-farmland-tenure-prices-accounts-2026-12-11",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-farmland-tenure-prices-accounts-2026-12-11",
+      "replacement_chain": [
+        "eurostat-farmland-tenure-prices-accounts-2026-12-11"
+      ],
+      "status": "active",
+      "title": "Eurostat: farmland tenure, legal form, land prices and rents, and agricultural accounts, EU-27 and UK, retrieved 11 December 2026"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -1252,7 +1394,7 @@
       "title": "Eurostat: government accounts by subsector (central, state, local, social security funds), EU27, 1995–2025"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -1297,7 +1439,7 @@
       "title": "Eurostat: EU material use, material footprint, circularity and waste treatment, with GDP, construction and population, 2000-2025"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -1462,7 +1604,7 @@
       "title": "Eurostat city statistics (Urban Audit) for cities and functional urban areas, with national-accounts employment (snapshot 2026-12-01)"
     },
     {
-      "active_consumer_count": 1,
+      "active_consumer_count": 2,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -1717,7 +1859,7 @@
       "title": "New York City murders, 1939-2017: the NYPD historical murder count table"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -1747,7 +1889,7 @@
       "title": "OECD financial dashboard, every measure, United States and Germany: household balance sheets and the composition of household financial assets"
     },
     {
-      "active_consumer_count": 1,
+      "active_consumer_count": 2,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -2092,6 +2234,21 @@
       "title": "UCDP Georeferenced Event Dataset (GED) 25.1"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "uk-farmland-tenure-finance-insolvency-2026-12-11",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "uk-farmland-tenure-finance-insolvency-2026-12-11",
+      "replacement_chain": [
+        "uk-farmland-tenure-finance-insolvency-2026-12-11"
+      ],
+      "status": "active",
+      "title": "UK: farmland tenure, farm balance sheets and company insolvencies by industry, retrieved 11 December 2026"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -2105,6 +2262,36 @@
       ],
       "status": "active",
       "title": "UNHCR Refugee Population Statistics — Global Trends 2024"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "us-farmland-landlords-2026-12-11",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "us-farmland-landlords-2026-12-11",
+      "replacement_chain": [
+        "us-farmland-landlords-2026-12-11"
+      ],
+      "status": "active",
+      "title": "US: who owns rented-out farmland, national totals of the 2014 and 2024 landlord surveys, retrieved 11 December 2026"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "us-farmland-tenure-debt-bankruptcy-2026-12-11",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "us-farmland-tenure-debt-bankruptcy-2026-12-11",
+      "replacement_chain": [
+        "us-farmland-tenure-debt-bankruptcy-2026-12-11"
+      ],
+      "status": "active",
+      "title": "US: farmland tenure, farm sector debt and bankruptcy filings by chapter, retrieved 11 December 2026"
     },
     {
       "active_consumer_count": 2,
@@ -2201,6 +2388,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "world-bank-wdi-wealth-ranking-conversions-2026-12-11",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "world-bank-wdi-wealth-ranking-conversions-2026-12-11",
+      "replacement_chain": [
+        "world-bank-wdi-wealth-ranking-conversions-2026-12-11"
+      ],
+      "status": "active",
+      "title": "World Bank WDI: PPP conversion factors, official exchange rates and population by age, Europe and the United States, 2009-2025 (snapshot 2026-12-11)"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "world-bank-wgi-2026-12-01",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -2215,10 +2417,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 83,
-    "active_count": 103,
-    "canonical_dataset_count": 103,
-    "current_consumer_relationship_count": 83,
+    "active_consumer_relationship_count": 97,
+    "active_count": 109,
+    "canonical_dataset_count": 109,
+    "current_consumer_relationship_count": 97,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,

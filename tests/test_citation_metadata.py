@@ -18,7 +18,7 @@ class CitationMetadataTests(unittest.TestCase):
         self.assertEqual(data["title"], "Data Registry")
         self.assertEqual(data["type"], "software")
         self.assertEqual(data["repository-code"], "https://github.com/DiogoRibeiro7/data")
-        self.assertEqual(data["license"], "MIT")
+        self.assertEqual(data["license"], "PolyForm-Noncommercial-1.0.0")
         self.assertEqual(
             data["authors"],
             [{"family-names": "Ribeiro", "given-names": "Diogo"}],
@@ -34,7 +34,10 @@ class CitationMetadataTests(unittest.TestCase):
             data["codeRepository"],
             "https://github.com/DiogoRibeiro7/data",
         )
-        self.assertEqual(data["license"], "https://spdx.org/licenses/MIT.html")
+        self.assertEqual(
+            data["license"],
+            "https://spdx.org/licenses/PolyForm-Noncommercial-1.0.0.html",
+        )
         self.assertEqual(
             data["author"],
             [{
@@ -52,10 +55,10 @@ class CitationMetadataTests(unittest.TestCase):
         self.assertIn("cite the **upstream dataset/publisher**", guide)
         self.assertIn("not a replacement for upstream attribution", guide)
 
-    def test_registry_citation_does_not_claim_dataset_mit_licensing(self) -> None:
+    def test_registry_citation_does_not_claim_the_tooling_licence_for_datasets(self) -> None:
         guide = (ROOT / "docs" / "CITATION.md").read_text(encoding="utf-8")
         self.assertIn(
-            "do not claim that all datasets in this repository are MIT-licensed",
+            "do not claim that the tooling licence covers the datasets in this repository",
             guide,
         )
 

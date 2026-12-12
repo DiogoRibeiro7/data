@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "dataset": "saez-zucman-us-wealth-2016",
+  "layer": "external",
+  "source_release": "Saez–Zucman main tables and figures workbook, 2016 QJE publication vintage; captured 2026-12-11",
+  "source_url": "https://gabriel-zucman.eu/uswealth/",
+  "files": [
+    {
+      "path": "raw/SaezZucman2015MainData.xlsx",
+      "url": "https://gabriel-zucman.eu/files/SaezZucman2015MainData.xlsx",
+      "bytes": 334847,
+      "sha256": "2657e90dcd7f246ba78d84e14ef150d7efc38965e02e3d474a29ac615b1faca5"
+    }
+  ]
+}

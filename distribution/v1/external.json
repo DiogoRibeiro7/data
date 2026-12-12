@@ -520,6 +520,34 @@
       "path": "external/ec-ameco-vintages-2011-2021"
     },
     {
+      "id": "ec-op79-portugal-adjustment-programme-2011",
+      "title": "European Commission, The Economic Adjustment Programme for Portugal (European Economy Occasional Papers 79, June 2011)",
+      "publisher": "European Commission, Directorate-General for Economic and Financial Affairs",
+      "source_url": "https://ec.europa.eu/economy_finance/publications/occasional_paper/2011/pdf/ocp79_en.pdf",
+      "license": {
+        "name": "Commission reuse policy (Commission Decision 2011/833/EU)",
+        "url": "https://commission.europa.eu/legal-notice_en"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/ec-op79-portugal-adjustment-programme-2011"
+    },
+    {
+      "id": "ec-op94-greece-second-adjustment-programme-2012",
+      "title": "European Commission, The Second Economic Adjustment Programme for Greece, March 2012 (European Economy Occasional Papers 94)",
+      "publisher": "European Commission, Directorate-General for Economic and Financial Affairs",
+      "source_url": "https://ec.europa.eu/economy_finance/publications/occasional_paper/2012/pdf/ocp94_en.pdf",
+      "license": {
+        "name": "Commission reuse policy (Commission Decision 2011/833/EU); colophon: reproduction authorised provided the source is acknowledged",
+        "url": "https://commission.europa.eu/legal-notice_en"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/ec-op94-greece-second-adjustment-programme-2012"
+    },
+    {
       "id": "ec-weekly-oil-bulletin",
       "title": "European Commission Weekly Oil Bulletin: consumer prices of petroleum products with and without taxes, EU member states, weekly from 2005",
       "publisher": "European Commission, Directorate-General for Energy",
@@ -555,6 +583,22 @@
         "terminal": false,
         "blocker_category": "authoritative-source-identity"
       }
+    },
+    {
+      "id": "ecb-euro-reference-rates",
+      "title": "ECB euro foreign exchange reference rates (EXR), daily",
+      "publisher": "European Central Bank",
+      "source_url": "https://data.ecb.europa.eu/data/datasets/EXR",
+      "license": {
+        "name": "ECB statistics reuse policy: free reuse of unmodified data with source citation",
+        "url": "https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html"
+      },
+      "redistribution": "allowed-with-attribution",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/wealth-ranking-choices"
+      ],
+      "path": "external/ecb-euro-reference-rates"
     },
     {
       "id": "ecb-portugal-mortgage-borrowing-cost",
@@ -1459,6 +1503,22 @@
       "path": "external/manifesto-project-2026a"
     },
     {
+      "id": "masselot-gasparrini-2023-eu-city-erf",
+      "title": "Temperature-related mortality exposure-response functions for 854 cities in Europe (Masselot and Gasparrini, version 2.0.0)",
+      "publisher": "London School of Hygiene & Tropical Medicine (Pierre Masselot, Antonio Gasparrini)",
+      "source_url": "https://zenodo.org/records/10288665",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "redistribution": "allowed-with-attribution",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/heat-cold-accounting-boundaries"
+      ],
+      "path": "external/masselot-gasparrini-2023-eu-city-erf"
+    },
+    {
       "id": "medium-crawlfeeds-corpus",
       "title": "Crawlfeeds Medium Articles Corpus",
       "publisher": "crawlfeeds",
@@ -2242,6 +2302,22 @@
       "path": "external/penn-world-table-10-01"
     },
     {
+      "id": "piketty-saez-zucman-us-dina-2022",
+      "title": "Piketty, Saez and Zucman: US Distributional National Accounts, February 2022 distributional tables",
+      "publisher": "Thomas Piketty, Emmanuel Saez and Gabriel Zucman",
+      "source_url": "https://gabriel-zucman.eu/usdina/",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/piketty-saez-zucman-us-dina-2022",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
       "id": "pnnl-tgw-wind-solar-plant-profiles",
       "title": "Hourly wind and solar generation profiles for every EIA 2020 plant in the CONUS, historical weather (TGW), v1.2.0",
       "publisher": "Pacific Northwest National Laboratory (PNNL)",
@@ -2394,6 +2470,22 @@
       "path": "external/reading-era5-country-energy-1979-2019"
     },
     {
+      "id": "realtime-inequality-us-wealth",
+      "title": "Realtime Inequality: monthly US aggregate wealth distribution by group",
+      "publisher": "Thomas Blanchet, Léonard Mouillet, Emmanuel Saez and Gabriel Zucman",
+      "source_url": "https://realtimeinequality.org/",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/realtime-inequality-us-wealth",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "dataset-vs-repository-licence-scope"
+      }
+    },
+    {
       "id": "repdem-basic-election-2026-10",
       "title": "REPDEM Basic and Election datasets, version 2026.10",
       "publisher": "Johan Hellström, Jonas Lindahl and Elsa Karlsson Gustafsson (REPDEM; DEMSCORE)",
@@ -2404,8 +2496,8 @@
       "consumers": [],
       "path": "external/repdem-basic-election-2026-10",
       "resolution": {
-        "review_status": "actionable",
-        "terminal": false,
+        "review_status": "terminal",
+        "terminal": true,
         "blocker_category": "redistribution-rights"
       }
     },
@@ -2464,6 +2556,22 @@
         "review_status": "actionable",
         "terminal": false,
         "blocker_category": "dataset-vs-repository-licence-scope"
+      }
+    },
+    {
+      "id": "saez-zucman-us-wealth-2016",
+      "title": "Saez and Zucman: US wealth inequality since 1913 (2016 publication vintage)",
+      "publisher": "Emmanuel Saez and Gabriel Zucman",
+      "source_url": "https://gabriel-zucman.eu/uswealth/",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/saez-zucman-us-wealth-2016",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
       }
     },
     {
@@ -2674,6 +2782,22 @@
         "terminal": false,
         "blocker_category": "redistribution-rights"
       }
+    },
+    {
+      "id": "ubs-global-wealth-report-2026",
+      "title": "UBS Global Wealth Report 2026: wealth per adult, top-30 average and median, and the composition of gross wealth",
+      "publisher": "UBS Switzerland AG",
+      "source_url": "https://www.ubs.com/content/dam/assets/wm/static/gwr/global-wealth-report-en-2026.pdf",
+      "license": {
+        "name": "UBS publication, all rights reserved",
+        "url": "https://www.ubs.com/global/en/legal.html"
+      },
+      "redistribution": "prohibited",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/wealth-ranking-choices"
+      ],
+      "path": "external/ubs-global-wealth-report-2026"
     },
     {
       "id": "ucdp-conflict-data",
@@ -2980,6 +3104,22 @@
         "portugal-living-standards-reassessment"
       ],
       "path": "external/world-bank-wdi-infant-mortality"
+    },
+    {
+      "id": "world-bank-wdi-wealth-ranking-conversions",
+      "title": "World Bank WDI: PPP conversion factors, official exchange rates and population by age, Europe and the United States, 2009-2025",
+      "publisher": "World Bank World Development Indicators (PPP: ICP; population: UN World Population Prospects)",
+      "source_url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
+      "license": {
+        "name": "World Bank WDI indicators CC BY 4.0, subject to data-provider exceptions",
+        "url": "https://data.worldbank.org/summary-terms-of-use"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/wealth-ranking-choices"
+      ],
+      "path": "external/world-bank-wdi-wealth-ranking-conversions"
     },
     {
       "id": "world-inequality-database-wealth-shares",

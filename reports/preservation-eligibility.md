@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **103**
-- Canonical byte-archive eligible: **103**
+- Canonical datasets: **109**
+- Canonical byte-archive eligible: **109**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **175**
+- External sources (metadata-only): **184**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -36,6 +36,7 @@ the recorded upstream licence/terms.
 | `ec-weekly-oil-bulletin-2026-12-08` | eligible | allowed | Commission reuse policy (Commission Decision 2011/833/EU), CC BY 4.0 |
 | `ecb-banking-concentration-2026-12-09` | eligible | allowed | ECB statistics reuse policy (attribution required) |
 | `ecb-distributional-wealth-accounts-2026-12-01` | eligible | allowed | ECB statistics reuse policy (attribution required) |
+| `ecb-euro-reference-rates-2025-year-end-2026-12-11` | eligible | allowed | ECB statistics reuse policy: free reuse of unmodified data with source citation |
 | `eia-860-generators-2025-2026-12-08` | eligible | allowed | U.S. federal government work (public domain) |
 | `eia-923-generation-2025-2026-12-08` | eligible | allowed | U.S. federal government work (public domain) |
 | `eia-state-electricity-data-2026-12-08` | eligible | allowed | U.S. federal government work (public domain) |
@@ -50,6 +51,7 @@ the recorded upstream licence/terms.
 | `eurostat-engel-basic-needs-2026-12-06` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-eu-convergence-education` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-europe-quality-of-life-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
+| `eurostat-farmland-tenure-prices-accounts-2026-12-11` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-food-vat-incidence` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-government-capital-subsectors-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-government-ppp-off-balance-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
@@ -112,13 +114,17 @@ the recorded upstream licence/terms.
 | `structural-break-ar1-benchmark-2026` | eligible | allowed | CC BY 4.0 |
 | `tennessee-project-star` | eligible | allowed | GPL-2 | GPL-3 (R package AER, GPL (>= 2)) |
 | `ucdp-ged-25-1` | eligible | allowed | CC BY 4.0 |
+| `uk-farmland-tenure-finance-insolvency-2026-12-11` | eligible | allowed | Open Government Licence v3.0 |
 | `unhcr-refugee-population-2024` | eligible | allowed | CC BY 4.0 |
+| `us-farmland-landlords-2026-12-11` | eligible | allowed | US Government work, public domain (17 U.S.C. 105) |
+| `us-farmland-tenure-debt-bankruptcy-2026-12-11` | eligible | allowed | US Government work, public domain (17 U.S.C. 105) |
 | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, including attribution and provider exceptions) |
 | `world-bank-portugal-gdp-history-2026-12-05` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, attribution required) |
 | `world-bank-wdi-deflators-cpi-productivity-2026-12-07` | eligible | allowed | CC BY 4.0 (WDI indicator-specific terms, original provider attribution required) |
 | `world-bank-wdi-european-paradox-2026-12-09` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, including attribution and provider exceptions) |
 | `world-bank-wdi-gdp-resilience-2026-11-26` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, including attribution and provider exceptions) |
 | `world-bank-wdi-innovation-convergence-2026-12-07` | eligible | allowed | CC BY 4.0 (WDI indicator-specific terms, original provider attribution required) |
+| `world-bank-wdi-wealth-ranking-conversions-2026-12-11` | eligible | allowed | World Bank WDI indicators CC BY 4.0, subject to data-provider exceptions |
 | `world-bank-wgi-2026-12-01` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, attribution required) |
 
 ## External sources

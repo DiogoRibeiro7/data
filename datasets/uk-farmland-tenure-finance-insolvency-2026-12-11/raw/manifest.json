@@ -1,0 +1,25 @@
+{
+  "files": [
+    {
+      "bytes": 57081,
+      "path": "raw/England_land_ownership_and_land_tenure_dataset_20260924.ods",
+      "retrieved_utc": "2026-12-11T16:28:29.636698+00:00",
+      "sha256": "a536dbe6cbf6f429ae97cd603fa71faf36e0d99ab397e413bfa5d8a31f967547",
+      "url": "https://assets.publishing.service.gov.uk/media/6ab3a480fe72ed1e2b02ef11/England_land_ownership_and_land_tenure_dataset_20260924.ods"
+    },
+    {
+      "bytes": 121556,
+      "path": "raw/fbs_balancesheetanalysis_machine_readable_2024_25.zip",
+      "retrieved_utc": "2026-12-11T16:28:29.691616+00:00",
+      "sha256": "db2b21f83e40a48d5f59cc3e31f962f3cd319c2c75b7798927bca51e3d41ceb2",
+      "url": "https://assets.publishing.service.gov.uk/media/69b7e808b84f01b2be53a27b/fbs_balancesheetanalysis_machine_readable_2024_25.zip"
+    },
+    {
+      "bytes": 396142,
+      "path": "raw/Data_Tables_in_Excel__xlsx__Format_-_Company_Insolvency_Statistics_October_2026.xlsx",
+      "retrieved_utc": "2026-12-11T16:28:29.779906+00:00",
+      "sha256": "eca4a309d023fc714d616188838f498807f967a0cd101cdcdeddbcd2542c201a",
+      "url": "https://assets.publishing.service.gov.uk/media/6af72f2a947e76cbe4c5c02f/Data_Tables_in_Excel__xlsx__Format_-_Company_Insolvency_Statistics_October_2026.xlsx"
+    }
+  ]
+}

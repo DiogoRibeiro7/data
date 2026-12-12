@@ -86,6 +86,12 @@ external/alfani-schifano-wealth-top10/capture-2026-12-09/** -text
 datasets/alfani-schifano-wealth-top10/raw/** -text
 datasets/eurostat-business-size-self-employment-2026-12-09/raw/** -text
 datasets/ecb-banking-concentration-2026-12-09/raw/** -text
+datasets/ecb-euro-reference-rates-2025-year-end-2026-12-11/raw/** -text
+datasets/world-bank-wdi-wealth-ranking-conversions-2026-12-11/raw/** -text
+datasets/eurostat-farmland-tenure-prices-accounts-2026-12-11/raw/** -text
+datasets/uk-farmland-tenure-finance-insolvency-2026-12-11/raw/** -text
+datasets/us-farmland-tenure-debt-bankruptcy-2026-12-11/raw/** -text
+datasets/us-farmland-landlords-2026-12-11/raw/** -text
 
 # Preserve exact reviewed US migration source bytes.
 datasets/census-state-population-vintage-2025/raw/** -text

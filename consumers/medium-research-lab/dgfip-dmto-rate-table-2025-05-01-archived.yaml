@@ -1,0 +1,25 @@
+schema_version: 1
+status: active
+
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+
+dataset_id: dgfip-dmto-rate-table-2025-05-01-archived
+
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: "fbc707f367109289a2373a6391800cb266578e83"
+
+path: datasets/dgfip-dmto-rate-table-2025-05-01-archived/raw/nid_11316_dmto_2025-05-01.pdf
+sha256: "9f13b0a2c76f2646701475bce62348a4b3c14872e44f669c362cdbc051299c6d"
+
+consumer_commit: "bde18582a35978a3b59b2497c7306d9a243bceb0"
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/blob/bde18582a35978a3b59b2497c7306d9a243bceb0/studies/economics/eu-tax-incidence/parts/property-transfer-duties/config.json
+
+notes: >
+  Study economics/eu-tax-incidence, Part 5 (property-transfer-duties, lab #47),
+  takes its treatment calendar from the DGFiP rate tables (config.json,
+  cohort_sources) and pins the SHA-256 of the table in config.json (rate_tables).
+  In registry mode analysis.py checks those bytes before running. Rerun in
+  registry mode at this registry commit, the analysis reproduced the runner's
+  results.json and figures byte for byte. The runner reads only the DVF aggregate.

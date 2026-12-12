@@ -1,0 +1,75 @@
+schema_version: 1
+id: eurostat-farmland-tenure-prices-accounts-2026-12-11
+title: 'Eurostat: farmland tenure, legal form, land prices and rents, and agricultural accounts, EU-27 and UK, retrieved
+  11 December 2026'
+description: 'Five Eurostat API responses kept byte for byte: agricultural area by tenure and by legal status of
+  the holding, farmland prices and rents, and selected items of the economic accounts for agriculture, for the EU-27
+  aggregate, each member state and, where published, the United Kingdom. National aggregates only.'
+domain:
+- economics
+- agriculture
+- land-ownership
+- eu
+source:
+  publisher: Eurostat (European Commission)
+  url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data
+  retrieved_at: '2026-12-11'
+  snapshot: Retrieved 2026-12-11 with scripts/acquire_farmland_aggregates.py eu; manifest SHA-256 29119ee2fe8449790068e479d236b487a40b52d3fb35d14bb4546dc4c4953632
+license:
+  name: Eurostat free re-use policy (Commission Decision 2011/833/EU)
+  url: https://ec.europa.eu/eurostat/help/copyright-notice
+  redistribution: allowed
+citation:
+  text: Eurostat, datasets ef_mp_tenure, ef_m_farmleg, apri_lprc, apri_lrnt and aact_eaa01, retrieved 11 December
+    2026.
+  url: https://ec.europa.eu/eurostat/data/database
+files:
+- path: raw/ef_mp_tenure.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: ae94cf4c13baf0e6a9616f415fd282656891b7b2a884770a9460dac10de059f5
+  source_updated: 2026-12-02T23:00:00+0100
+  notes: 'Utilised agricultural area and holdings by tenure and size class, 2005-2023. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ef_mp_tenure?format=JSON&lang=EN&statinfo=TOTAL&age=TOTAL&sex=T&farmtype=TOTAL&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=UK'
+- path: raw/ef_m_farmleg.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 84187b4c255b8720860f4b3708223119e6f4a5533ea200a042a53f72c736249e
+  source_updated: 2026-12-02T23:00:00+0100
+  notes: 'Area and holdings by legal status of the holding and size class, 2010-2023. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ef_m_farmleg?format=JSON&lang=EN&statinfo=TOTAL&farmtype=TOTAL&so_eur=TOTAL&unit=HA&unit=HLD&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=UK'
+- path: raw/apri_lprc.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 3d61f82f57d2deb7fb783ffb20940393547867fa184ac5139ccdde085ccbd861
+  source_updated: 2026-11-24T23:00:00+0100
+  notes: 'Agricultural land prices, euro per hectare, 2011-2024. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apri_lprc?format=JSON&lang=EN&unit=EUR_HA&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=UK'
+- path: raw/apri_lrnt.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 3ec61393dffc58a8162578caa36b0a9bab14c33c6b9313baf07604713e366c5c
+  source_updated: 2026-07-07T23:00:00+0200
+  notes: 'Agricultural land rents, euro per hectare and year, 2011-2024. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apri_lrnt?format=JSON&lang=EN&unit=EUR_HA&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=UK'
+- path: raw/aact_eaa01.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: ce580dd9ae98c379d87d2df61c198db490bfe0b27c3a338cec70f5a9098be2de
+  source_updated: 2026-11-24T23:00:00+0100
+  notes: 'Agricultural output, factor income, rents paid, interest paid and received and entrepreneurial income,
+    million euro, current prices. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/aact_eaa01?format=JSON&lang=EN&am_item=AM180000&am_item=AM320000&am_item=AM340000&am_item=AM350000&am_item=AM360000&am_item=AM370000&indic_agr=PRD_BP&unit=MIO_EUR&sinceTimePeriod=1990&geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&geo=UK'
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 29119ee2fe8449790068e479d236b487a40b52d3fb35d14bb4546dc4c4953632
+  notes: 'Retrieval record: URL, size, SHA-256 and time for every file.'
+lineage: []

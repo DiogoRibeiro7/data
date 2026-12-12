@@ -937,6 +937,90 @@
       "status": "active"
     },
     {
+      "consumer_commit": "bde18582a35978a3b59b2497c7306d9a243bceb0",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "dgfip-dmto-rate-table-2025-04-01-archived",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/bde18582a35978a3b59b2497c7306d9a243bceb0/studies/economics/eu-tax-incidence/parts/property-transfer-duties/config.json",
+      "path": "datasets/dgfip-dmto-rate-table-2025-04-01-archived/raw/nid_11316_dmto_2025-04-01.pdf",
+      "registry_commit": "fbc707f367109289a2373a6391800cb266578e83",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "1accf5f80ec0fe91d745bffabaabe5c72bb7406c4c68287e824835140244140e",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "bde18582a35978a3b59b2497c7306d9a243bceb0",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "dgfip-dmto-rate-table-2025-05-01-archived",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/bde18582a35978a3b59b2497c7306d9a243bceb0/studies/economics/eu-tax-incidence/parts/property-transfer-duties/config.json",
+      "path": "datasets/dgfip-dmto-rate-table-2025-05-01-archived/raw/nid_11316_dmto_2025-05-01.pdf",
+      "registry_commit": "fbc707f367109289a2373a6391800cb266578e83",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "9f13b0a2c76f2646701475bce62348a4b3c14872e44f669c362cdbc051299c6d",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "bde18582a35978a3b59b2497c7306d9a243bceb0",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "dgfip-dmto-rate-table-2025-06-01-archived",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/bde18582a35978a3b59b2497c7306d9a243bceb0/studies/economics/eu-tax-incidence/parts/property-transfer-duties/config.json",
+      "path": "datasets/dgfip-dmto-rate-table-2025-06-01-archived/raw/nid_11316_dmto_2025-06-01.pdf",
+      "registry_commit": "fbc707f367109289a2373a6391800cb266578e83",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "5fb944ec5e49d11d8169ca9aecf4b641bd60691135ca5e59660b09072f292b74",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "bde18582a35978a3b59b2497c7306d9a243bceb0",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "dgfip-dmto-rate-tables-2026-12-08",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/bde18582a35978a3b59b2497c7306d9a243bceb0/studies/economics/eu-tax-incidence/parts/property-transfer-duties/config.json",
+      "path": "datasets/dgfip-dmto-rate-tables-2026-12-08/raw/dmto_2026-02.pdf",
+      "registry_commit": "fbc707f367109289a2373a6391800cb266578e83",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "68b0f0d649b7a19e94af99808a37aba31ff3e81a105aacd2dbdd36eaa488957d",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "bde18582a35978a3b59b2497c7306d9a243bceb0",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "dgfip-dvf-residential-monthly-2026-10-12",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/tree/bde18582a35978a3b59b2497c7306d9a243bceb0/studies/economics/eu-tax-incidence/parts/property-transfer-duties",
+      "path": "datasets/dgfip-dvf-residential-monthly-2026-10-12/derived/dvf_residential_monthly.csv",
+      "registry_commit": "fbc707f367109289a2373a6391800cb266578e83",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "5b156b4de33fc6690a0028e9dd70f8b6867fcefe12acbeac41334dd341eaeb1a",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "ec-ameco-autumn-2026-2026-11-27",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/tree/d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9/studies/economics/eu-tax-incidence/parts/corporate-income-tax",
+      "path": "datasets/ec-ameco-autumn-2026-2026-11-27/raw/ameco0.zip",
+      "registry_commit": "0d0b467e3409a3f70abb858ff7159f1aaabbaf85",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "c7dabc8029bdc69fa56ca67963a83895bbcda0969849eb22b4ef6ec499341dbd",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "ec-weekly-oil-bulletin-2026-12-08",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/tree/d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9/studies/economics/eu-tax-incidence/parts/fuel-excise-pass-through",
+      "path": "datasets/ec-weekly-oil-bulletin-2026-12-08/raw/Weekly_Oil_Bulletin_Prices_History_maticni_4web.xlsx",
+      "registry_commit": "0d0b467e3409a3f70abb858ff7159f1aaabbaf85",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "3317ecfa4eae706f5f5a078ee14edf841db26536df06b21a9edf3d7d49918c93",
+      "status": "active"
+    },
+    {
       "consumer_commit": "f45a55a847ebcd2c84686eda2b77d3878aa525af",
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
@@ -946,6 +1030,18 @@
       "registry_commit": "ce3b7ef13c641df0fcdd5c2447df0e64c6801325",
       "registry_repository": "DiogoRibeiro7/data",
       "sha256": "5ef075a1af75b222815bdc71dcd51a1d22ebd4edc287887a84f1c739ae43c396",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "3ed65e759072b59cf9d62b77be1ba375404498d2",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "ecb-euro-reference-rates-2025-year-end-2026-12-11",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/3ed65e759072b59cf9d62b77be1ba375404498d2/studies/economics/wealth-ranking-choices/inputs.json",
+      "path": "datasets/ecb-euro-reference-rates-2025-year-end-2026-12-11/raw/exr-2025-12-15-to-2025-12-31.csv",
+      "registry_commit": "d88265c8dd15011d4bba234732017719a1bf9737",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "568329ce538bce561efaa519d9463fdc8ff84f9604bbcc7d831554045d84d974",
       "status": "active"
     },
     {
@@ -985,6 +1081,30 @@
       "status": "active"
     },
     {
+      "consumer_commit": "e1e1a20de7a255cb5b64c3570e2d731620ebb1bd",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-hicp-constant-tax-2026-12-08",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/tree/e1e1a20de7a255cb5b64c3570e2d731620ebb1bd/studies/economics/eu-tax-incidence/parts",
+      "path": "datasets/eurostat-hicp-constant-tax-2026-12-08/raw/prc_hicp_cind_1.json",
+      "registry_commit": "0c5ae37bbcaf4c647687e981531585b7f0f88da9",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "8bf656e45525e2bcd2a76f60776324428e1c4b501c497f863a161dc06efd7e38",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "f914a750ef1cdc4f998a1085ab1e6bb5fee8e66a",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-payroll-contribution-shift-2026-12-08",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/tree/f914a750ef1cdc4f998a1085ab1e6bb5fee8e66a/studies/economics/eu-tax-incidence/parts/payroll-contribution-shift",
+      "path": "datasets/eurostat-payroll-contribution-shift-2026-12-08/raw/lc_lci_r2_q.json",
+      "registry_commit": "0c5ae37bbcaf4c647687e981531585b7f0f88da9",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "45ebb92345492917b5f07be84b5d477c3efdb9adfb69a263744dc0783f69d44e",
+      "status": "active"
+    },
+    {
       "consumer_commit": "5b365c589c24efdc6715feaa4055fba38e41ad21",
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
@@ -994,6 +1114,54 @@
       "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
       "registry_repository": "DiogoRibeiro7/data",
       "sha256": "691b7d5c0482c0e31a90d9a0b0af04d7ccb581067bfe40b623b3f69f5b04b283",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-wages-house-prices-2026-12-07",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/tree/d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9/studies/economics/eu-tax-incidence/parts",
+      "path": "datasets/eurostat-wages-house-prices-2026-12-07/raw/earn_mw_cur.json",
+      "registry_commit": "e3593ffedffc3e27e94cf9866bc9bb449d03b1f1",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "8e6c490ed80e00194b4aa968208aa29e4688e1147a035343bcac78bcd8710e5e",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "oecd-corporate-tax-employer-ssc-2026-12-09",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/tree/d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9/studies/economics/eu-tax-incidence/parts/corporate-income-tax",
+      "path": "datasets/oecd-corporate-tax-employer-ssc-2026-12-09/raw/cit_combined_statutory_eu27.csv",
+      "registry_commit": "0c5ae37bbcaf4c647687e981531585b7f0f88da9",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "cdd1240dfe3142a3e0e5c5502f18dd8f8212338a6f7179e3d3b002e2d61605f0",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "3ed65e759072b59cf9d62b77be1ba375404498d2",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "oecd-household-distribution-sector-debt-2026-12-01",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/3ed65e759072b59cf9d62b77be1ba375404498d2/studies/economics/wealth-ranking-choices/inputs.json",
+      "path": "datasets/oecd-household-distribution-sector-debt-2026-12-01/raw/wealth_distribution.csv",
+      "registry_commit": "d88265c8dd15011d4bba234732017719a1bf9737",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "68cc5def69127beddc260c2344f7fdc9d211aebdb2d334038cd2598263c4fde7",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "3ed65e759072b59cf9d62b77be1ba375404498d2",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "world-bank-wdi-wealth-ranking-conversions-2026-12-11",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/3ed65e759072b59cf9d62b77be1ba375404498d2/studies/economics/wealth-ranking-choices/inputs.json",
+      "path": "datasets/world-bank-wdi-wealth-ranking-conversions-2026-12-11/raw/PA.NUS.PPP.json",
+      "registry_commit": "d88265c8dd15011d4bba234732017719a1bf9737",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "6c449ac61f2b59d05706c66098d225477e4116fa26254542d5bb2d6aba8b17e1",
       "status": "active"
     }
   ],

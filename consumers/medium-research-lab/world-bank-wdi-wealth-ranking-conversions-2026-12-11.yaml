@@ -1,0 +1,18 @@
+schema_version: 1
+status: active
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+dataset_id: world-bank-wdi-wealth-ranking-conversions-2026-12-11
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: d88265c8dd15011d4bba234732017719a1bf9737
+path: datasets/world-bank-wdi-wealth-ranking-conversions-2026-12-11/raw/PA.NUS.PPP.json
+sha256: 6c449ac61f2b59d05706c66098d225477e4116fa26254542d5bb2d6aba8b17e1
+consumer_commit: 3ed65e759072b59cf9d62b77be1ba375404498d2
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/blob/3ed65e759072b59cf9d62b77be1ba375404498d2/studies/economics/wealth-ranking-choices/inputs.json
+notes: Direct consumption of registry files. Study economics/wealth-ranking-choices, merged
+  in lab pull request 59, reads all nine World Bank WDI files of this dataset (PPP conversion
+  factors, official exchange rates and population by age and sex) and checks each SHA-256
+  pinned in the linked inputs.json before reading it. The path in this record is representative.
+  The study rerun on data main 603d01addfa950022dbfe0439c239a457197ae0f reproduced its results
+  byte for byte.

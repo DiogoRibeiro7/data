@@ -1,0 +1,27 @@
+schema_version: 1
+status: external-reference
+id: world-bank-wdi-wealth-ranking-conversions
+title: "World Bank WDI: PPP conversion factors, official exchange rates and population by age, Europe and the United States, 2009-2025"
+publisher: "World Bank World Development Indicators (PPP: ICP; population: UN World Population Prospects)"
+source_url: "https://data.worldbank.org/indicator/PA.NUS.PPP"
+license:
+  name: "World Bank WDI indicators CC BY 4.0, subject to data-provider exceptions"
+  url: "https://data.worldbank.org/summary-terms-of-use"
+redistribution: allowed
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: allowed
+  attribution_required: true
+  note: >-
+    Inputs for converting wealth per adult and per household between currency bases and
+    population units: PPP conversion factors for GDP (PA.NUS.PPP) and for private consumption
+    (PA.NUS.PRVT.PP), the official period-average exchange rate (PA.NUS.FCRF), and total,
+    female, male, 0-14 and 15-19 population (SP.POP.TOTL, SP.POP.TOTL.FE.IN, SP.POP.TOTL.MA.IN,
+    SP.POP.0014.TO, SP.POP.1519.FE.5Y, SP.POP.1519.MA.5Y) for the 20 European markets and the
+    United States that appear in the UBS Global Wealth Report 2026 tables, 2009-2025. Adults
+    aged 20 and over, the UBS population base, follow as total minus 0-14 minus 15-19. Shell
+    access to api.worldbank.org is refused from some environments, so the snapshot is acquired
+    in GitHub Actions. Euro-area exchange rates are reported in euro per US dollar.
+consumers:
+  - medium-research-lab/wealth-ranking-choices

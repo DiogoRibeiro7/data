@@ -204,6 +204,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "ecb-euro-reference-rates-2025-year-end-2026-12-11",
+      "license_name": "ECB statistics reuse policy: free reuse of unmodified data with source citation",
+      "metadata_path": "datasets/ecb-euro-reference-rates-2025-year-end-2026-12-11/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "ECB euro foreign exchange reference rates (EXR), daily (snapshot 2026-12-11)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "eia-860-generators-2025-2026-12-08",
       "license_name": "U.S. federal government work (public domain)",
       "metadata_path": "datasets/eia-860-generators-2025-2026-12-08/metadata.yaml",
@@ -327,6 +336,15 @@
       "reason": "canonical metadata explicitly permits redistribution",
       "redistribution": "allowed",
       "title": "Eurostat: income, prices, health, safety, climate, air, well-being, migration and tourism, EU 27, Norway, Switzerland and Iceland, 2005-2025 (population to 1 January 2026)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "eurostat-farmland-tenure-prices-accounts-2026-12-11",
+      "license_name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+      "metadata_path": "datasets/eurostat-farmland-tenure-prices-accounts-2026-12-11/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Eurostat: farmland tenure, legal form, land prices and rents, and agricultural accounts, EU-27 and UK, retrieved 11 December 2026"
     },
     {
       "byte_archive_eligibility": "eligible",
@@ -888,12 +906,39 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "uk-farmland-tenure-finance-insolvency-2026-12-11",
+      "license_name": "Open Government Licence v3.0",
+      "metadata_path": "datasets/uk-farmland-tenure-finance-insolvency-2026-12-11/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "UK: farmland tenure, farm balance sheets and company insolvencies by industry, retrieved 11 December 2026"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "unhcr-refugee-population-2024",
       "license_name": "CC BY 4.0",
       "metadata_path": "datasets/unhcr-refugee-population-2024/metadata.yaml",
       "reason": "canonical metadata explicitly permits redistribution",
       "redistribution": "allowed",
       "title": "UNHCR Refugee Population Statistics — Global Trends 2024"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "us-farmland-landlords-2026-12-11",
+      "license_name": "US Government work, public domain (17 U.S.C. 105)",
+      "metadata_path": "datasets/us-farmland-landlords-2026-12-11/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "US: who owns rented-out farmland, national totals of the 2014 and 2024 landlord surveys, retrieved 11 December 2026"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "us-farmland-tenure-debt-bankruptcy-2026-12-11",
+      "license_name": "US Government work, public domain (17 U.S.C. 105)",
+      "metadata_path": "datasets/us-farmland-tenure-debt-bankruptcy-2026-12-11/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "US: farmland tenure, farm sector debt and bankruptcy filings by chapter, retrieved 11 December 2026"
     },
     {
       "byte_archive_eligibility": "eligible",
@@ -948,6 +993,15 @@
       "reason": "canonical metadata explicitly permits redistribution",
       "redistribution": "allowed",
       "title": "World Bank WDI: innovation, R&D and patent activity in seven convergence economies, 1995–2024"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "world-bank-wdi-wealth-ranking-conversions-2026-12-11",
+      "license_name": "World Bank WDI indicators CC BY 4.0, subject to data-provider exceptions",
+      "metadata_path": "datasets/world-bank-wdi-wealth-ranking-conversions-2026-12-11/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "World Bank WDI: PPP conversion factors, official exchange rates and population by age, Europe and the United States, 2009-2025 (snapshot 2026-12-11)"
     },
     {
       "byte_archive_eligibility": "eligible",
@@ -1148,6 +1202,18 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "ec-op79-portugal-adjustment-programme-2011",
+      "metadata_path": "external/ec-op79-portugal-adjustment-programme-2011/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "ec-op94-greece-second-adjustment-programme-2012",
+      "metadata_path": "external/ec-op94-greece-second-adjustment-programme-2012/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "ec-weekly-oil-bulletin",
       "metadata_path": "external/ec-weekly-oil-bulletin/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1156,6 +1222,12 @@
       "byte_archive_eligibility": "metadata-only",
       "id": "ecb-distributional-wealth-accounts",
       "metadata_path": "external/ecb-distributional-wealth-accounts/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "ecb-euro-reference-rates",
+      "metadata_path": "external/ecb-euro-reference-rates/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -1484,6 +1556,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "masselot-gasparrini-2023-eu-city-erf",
+      "metadata_path": "external/masselot-gasparrini-2023-eu-city-erf/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "medium-crawlfeeds-corpus",
       "metadata_path": "external/medium-crawlfeeds-corpus/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1760,6 +1838,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "piketty-saez-zucman-us-dina-2022",
+      "metadata_path": "external/piketty-saez-zucman-us-dina-2022/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "pnnl-tgw-wind-solar-plant-profiles",
       "metadata_path": "external/pnnl-tgw-wind-solar-plant-profiles/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1814,6 +1898,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "realtime-inequality-us-wealth",
+      "metadata_path": "external/realtime-inequality-us-wealth/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "repdem-basic-election-2026-10",
       "metadata_path": "external/repdem-basic-election-2026-10/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1834,6 +1924,12 @@
       "byte_archive_eligibility": "metadata-only",
       "id": "ryan-held-yang-globalopinionqa-2024",
       "metadata_path": "external/ryan-held-yang-globalopinionqa-2024/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "saez-zucman-us-wealth-2016",
+      "metadata_path": "external/saez-zucman-us-wealth-2016/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -1900,6 +1996,12 @@
       "byte_archive_eligibility": "metadata-only",
       "id": "turing-change-point-dataset",
       "metadata_path": "external/turing-change-point-dataset/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "ubs-global-wealth-report-2026",
+      "metadata_path": "external/ubs-global-wealth-report-2026/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -2006,6 +2108,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "world-bank-wdi-wealth-ranking-conversions",
+      "metadata_path": "external/world-bank-wdi-wealth-ranking-conversions/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "world-inequality-database-wealth-shares",
       "metadata_path": "external/world-inequality-database-wealth-shares/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -2034,11 +2142,11 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 103,
-    "canonical_dataset_count": 103,
+    "canonical_byte_archive_eligible_count": 109,
+    "canonical_dataset_count": 109,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 175,
-    "external_source_count": 175,
+    "external_metadata_only_count": 184,
+    "external_source_count": 184,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }
