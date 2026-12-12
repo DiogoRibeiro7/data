@@ -39,3 +39,21 @@ Saez–Zucman/WID; do not assume that it is the original 2016 vintage.
 Compare later estimates and the original paper series before claiming
 replication. Do not create an active consumer relationship until a
 verified dependency exists.
+
+## Verified capture and private preservation (11 December 2026)
+
+[Evidence run 48873284636](https://github.com/DiogoRibeiro7/data/actions/runs/48873284636) succeeded.
+See the [capture receipt](capture-2026-12-11/receipt.json) for the
+observed HTTP metadata, retrieval timestamps, sizes, SHA-256 and
+worksheet inventories of both aggregate workbooks.
+
+The original main workbook is 334,847 bytes, SHA-256
+`2657e90dcd7f246ba78d84e14ef150d7efc38965e02e3d474a29ac615b1faca5`, with 27 worksheets.
+The separately identified [2022 DINA release](../piketty-saez-zucman-us-dina-2022/README.md)
+is not a revision of the same file. The two sources must remain distinct.
+
+The pin is a byte-identity check, not an observation-level validation
+or a public redistribution licence. The proposed private R2 backup uses
+the existing checksum-gated restricted preservation workflow. Neither
+workbook will enter public Git, the canonical mirror or the public API.
+No active research consumer is claimed at this stage.
