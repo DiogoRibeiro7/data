@@ -61,6 +61,46 @@ class WealthAccountingTests(unittest.TestCase):
         self.assertFalse(report["accounting_semantics_verified"])
         self.assertEqual(report["annual_chart_benchmarks"], {})
 
+    def test_group_discrepancy_keeps_aggregate_ratio_conditional(self) -> None:
+        main, population, metadata, periods = fixtures()
+        row = next(row for row in main["data"] if row["group"] == "Bottom 50%")
+        row["pop"] *= 1.1
+        report = validate(main, population, metadata, periods)
+        self.assertFalse(report["accounting_semantics_verified"])
+        self.assertFalse(report["population_checks_passed"])
+        self.assertTrue(report["aggregate_share_arithmetic_verified"])
+        self.assertEqual(report["benchmark_status"], "conditional-publisher-labelled-aggregate-share")
+        self.assertEqual(report["annual_chart_benchmarks"]["adult_equal_split"]["1978"]["rounded_percent"]["mean_monthly_shares"], 10.0)
+        self.assertEqual(report["population_fraction_diagnostics"], [
+            {"unit": "adult_equal_split", "group": "Bottom 50%", "months": 1, "above_nominal": 1}
+        ])
+        self.assertEqual(report["population_partition_diagnostics"], [
+            {"unit": "adult_equal_split", "parent": "Total", "months": 1}
+        ])
+
+    def test_deflator_discrepancy_blocks_conditional_benchmark(self) -> None:
+        main, population, metadata, periods = fixtures()
+        main["data"][0]["deflator"] *= 2
+        report = validate(main, population, metadata, periods)
+        self.assertFalse(report["aggregate_share_arithmetic_verified"])
+        self.assertEqual(report["benchmark_status"], "blocked")
+
+    def test_release_discrepancy_blocks_conditional_benchmark(self) -> None:
+        main, population, metadata, periods = fixtures()
+        metadata["data_reference_date"] = "1978-11-01"
+        report = validate(main, population, metadata, periods)
+        self.assertFalse(report["aggregate_share_arithmetic_verified"])
+        self.assertEqual(report["annual_chart_benchmarks"], {})
+
+    def test_mean_with_group_discrepancy_is_not_approved(self) -> None:
+        main, population, metadata, periods = fixtures("mean")
+        row = next(row for row in main["data"] if row["group"] == "Bottom 50%")
+        row["pop"] *= 1.1
+        report = validate(main, population, metadata, periods)
+        self.assertFalse(report["accounting_semantics_verified"])
+        self.assertFalse(report["aggregate_share_arithmetic_verified"])
+        self.assertEqual(report["annual_chart_benchmarks"], {})
+
     def test_accounting_failure_blocks_benchmarks(self) -> None:
         main, population, metadata, periods = fixtures()
         main["data"][0]["wealth"] *= 2
