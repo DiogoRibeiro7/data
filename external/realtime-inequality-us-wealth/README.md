@@ -44,3 +44,28 @@ mirror the underlying synthetic microfiles or any restricted inputs.
 
 See proposal [#427](https://github.com/DiogoRibeiro7/data/issues/427).
 No active consumer or canonical snapshot is declared.
+
+## Aggregate endpoint evidence (12 December 2026)
+
+The pinned [2022 export program](https://github.com/thomasblanchet/real-time-inequality/blob/afb59b6310edd3a4086691db4039f48ac9c53b65/programs/03-build-online-database.do)
+writes an aggregate online-database.csv with year, month, unit, group,
+population, deflator and wealth among its fields; it also writes a separate
+population/deflator export. The generated website directory is excluded
+from that replication repository. This is a schema clue, not proof
+that the current website uses the same files or format.
+
+The current [portal](https://realtimeinequality.org/) advertises monthly
+data through September 2026, updated 25 November 2026, and a separate
+current-day wealth projection. The new
+[capture workflow](../../.github/workflows/capture-realtime-inequality.yml)
+loads the official public page and identifies data responses used by the
+browser, without guessing a direct download URL. Its receipt records
+observed release labels, public URL paths (queries omitted), checksums,
+sizes and structural summaries. It runs without credentials, stores no
+source observations, and does not request the microdata archive.
+
+A receipt is not a storage approval: candidates still need to be identified
+as aggregate historical estimates rather than projections, re-fetched
+against their checksums, and checked for terms, population and wealth
+definitions. If the schema changed or a query is necessary, review the
+actual response and route before creating a pinned contract.
