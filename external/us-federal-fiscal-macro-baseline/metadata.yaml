@@ -1,0 +1,24 @@
+schema_version: 1
+status: external-reference
+id: us-federal-fiscal-macro-baseline
+title: "US federal fiscal and macroeconomic baseline: OMB historical tables, Treasury FY2026 actuals and selected federal agency time series via FRED"
+publisher: "US Office of Management and Budget; US Treasury; Council of Economic Advisers; Bureau of Economic Analysis; Bureau of Labor Statistics; Federal Reserve Board; FRED distribution"
+source_url: "https://www.whitehouse.gov/omb/information-resources/budget/historical-tables/"
+license:
+  name: "US government statistical data (17 USC 105); original-agency and FRED attribution"
+  url: "https://www.govinfo.gov/link/uscode/17/105"
+redistribution: allowed-with-attribution
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: allowed-with-attribution
+  attribution_required: true
+  note: >-
+    The record is restricted to the named federal government statistical tables,
+    Treasury API observations and selected official-agency FRED series with public-domain
+    citation-requested labels. It does not extend to other FRED data, third-party copyrighted
+    material, FRED branding or unrelated web content. Cite each original agency, series ID,
+    retrieval date and FRED where applicable. See the accompanying README for provenance,
+    vintage caveats and validation gates. Do not equate retrieval success with analytical readiness.
+consumers:
+  - medium-research-lab/us-tax-policy-counterfactuals
