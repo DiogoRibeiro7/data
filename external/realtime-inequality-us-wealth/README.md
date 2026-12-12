@@ -131,3 +131,41 @@ changed, it fails rather than substituting a later vintage. For the
 same inspection on a private R2 restore, run the script with
 `--source-dir <restored-folder> --output <receipt-folder>`.
 No raw observations, shares or source payloads are published.
+
+## Verified structural review and accounting validation
+
+[Structural run 48970193762](https://github.com/DiogoRibeiro7/data/actions/runs/48970193762)
+verified the three exact source pins. Its receipt (SHA-256
+`31ed91cc784e0d3b5ead5c6ae636e118bca4243aec7c013449191e30da44b502`)
+reports 29,232 records, 609 months, 16 groups and three unit codes
+(adult_equal_split, adult_households, working_age_equal_split), with
+no missing or nonnumeric wealth, repeated keys or invalid periods.
+All three units have 609 paired total/top 0.01% months.
+The separate population and deflator file contains 609 records;
+the release metadata reports reference date 2026-09-01 and generation
+date 2026-11-25.
+
+The [provider methodology](https://realtimeinequality.org/methodology/)
+defines net household wealth (assets less debts, including funded
+pensions; excluding vehicles and unfunded pensions), and distinguishes
+adults 20+, working-age adults and tax-defined households. The 2022
+export program computes grouped totals, but current field semantics
+must be tested rather than inherited from the earlier vintage.
+
+The [wealth-accounting workflow](../../.github/workflows/validate-realtime-inequality-wealth.yml)
+checks the full grid, population fractions, nested population identities,
+deflator consistency, and all seven nested wealth accounting identities
+for every month and unit. It tests the aggregate-value and population-weighted
+mean interpretations separately. The predeclared relative tolerance is
+1e-6; absolute allowances account for rounding at source. Only an unambiguous
+accounting result with no population or deflator diagnostics permits two
+rounded annual chart benchmarks, comparing mean monthly shares, ratio of
+annual sums, and December shares. It never silently selects the chart's
+population or annual aggregation convention. The historical splice and
+causal interpretation remain outside this check.
+
+The receipt contains diagnostic counts and two rounded annual benchmark
+summaries per unit, not raw source observations. A successful CI run is
+not an economic verification unless the receipt's accounting flag is true.
+For a private R2 restore, supply `--source-dir`; no credentials are used
+by PR jobs. Public redistribution remains unresolved.
