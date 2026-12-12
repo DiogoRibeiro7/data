@@ -13,8 +13,7 @@
   [Vitória SC SAD](https://vitoriasc.pt/wp-content/uploads/2025/10/ReC_SAD.pdf),
   [Rio Ave SAD](https://rioavefc.pt/wp-content/uploads/2026/02/Relatorio-e-Contas-RA-SAD-24.25_PUBLIC-merged.pdf).
   Verify complete source bytes, page numbers, fiscal boundaries and availability.
-  The latter two PDF endpoints were not retrievable in full during the initial
-  review. Do not represent their extracted snippets as verified source files.
+  At initial review the latter two PDFs could not be retrieved in full. See the [12 December evidence capture](evidence-2026-12-12.md) for updated page-level verification, additional sources and selected facts.
 
 The [RTP/Lusa report of 10 April 2026](https://www.rtp.pt/noticias/futebol-nacional/futebol-profissional-contribuiu-com-956-me-e-pagou-288-me-de-impostos-em-202425_d1732805) reports, citing the
 2024/25 yearbook, EUR 1,059m in first-division revenues, EUR 189m in
@@ -54,8 +53,7 @@ a particular visitor, or the marginal loss from removing a club.
 
 ## Status
 
-External source reference only; no source bytes or financial panel are
-committed. The registry has a separate [fixture-level financial returns
+External source reference only; no source PDF bytes or canonical financial panel are committed. A small selected factual observation register is retained for review. The registry has a separate [fixture-level financial returns
 record](../liga-portugal-match-financial-returns/README.md).
 Use exact primary sources and approved reuse terms before canonical storage
 or commercial publication. Do not invent missing amounts or attribute
