@@ -101,3 +101,4 @@ datasets/bea-state-regional-price-parities-2026-12-09/raw/** -text
 datasets/fhfa-state-all-transactions-hpi-2026-12-09/raw/** -text
 datasets/census-state-tax-collections-2025/raw/** -text
 datasets/taxmath-income-tax-v9/raw/** -text
+datasets/us-federal-fiscal-macro-baseline-2026-12-12/raw/** -text

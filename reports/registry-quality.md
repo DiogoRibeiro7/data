@@ -5,21 +5,21 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **116**
-- Canonical files: **940**
-- Files with verified SHA-256: **940**
-- Canonical datasets with complete licence metadata: **116**
+- Canonical datasets: **117**
+- Canonical files: **959**
+- Files with verified SHA-256: **959**
+- Canonical datasets with complete licence metadata: **117**
 
 ## External sources
 
-- External source records: **187**
-- Redistribution resolved / unresolved: **102 / 85**
+- External source records: **188**
+- Redistribution resolved / unresolved: **103 / 85**
 - Sources pinned to an immutable Git commit: **49**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **71**
-- Source usage references: **174**
+- Referenced consumer repositories: **72**
+- Source usage references: **175**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -83,6 +83,7 @@ External source usage annotations:
 - `medium-blog/wind-solar-droughts`
 - `medium-blog/wind-solar-elcc`
 - `medium-research-lab/eu-tax-incidence`
+- `medium-research-lab/us-tax-policy-counterfactuals`
 - `medium-research-lab/wealth-ranking-choices`
 - `medium-statistical-dynamics`
 - `perishable-inventory-decision-lab`
@@ -101,8 +102,8 @@ External source usage annotations:
 - Pinned contracts: **97 / 97**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **83**
-- Canonical datasets with zero active consumers: **33**
-- Canonical dataset adoption coverage: **72%**
+- Canonical datasets with zero active consumers: **34**
+- Canonical dataset adoption coverage: **71%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -118,10 +119,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **116**
-- Added since baseline: **114**
+- Current canonical datasets: **117**
+- Added since baseline: **115**
 - Added with active consumers: **81**
-- Added with exemptions: **36**
+- Added with exemptions: **37**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -232,6 +233,7 @@ Datasets added since baseline:
 - `unhcr-refugee-population-2024`
 - `us-farmland-landlords-2026-12-11`
 - `us-farmland-tenure-debt-bankruptcy-2026-12-11`
+- `us-federal-fiscal-macro-baseline-2026-12-12`
 - `world-bank-cwon-2024-gdp-resilience-2026-11-26`
 - `world-bank-portugal-gdp-history-2026-12-05`
 - `world-bank-wdi-deflators-cpi-productivity-2026-12-07`
@@ -277,6 +279,7 @@ Adoption exemptions:
 - `uk-farmland-tenure-finance-insolvency-2026-12-11`: Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `us-farmland-landlords-2026-12-11`: Acquired on 2026-12-11 for a descriptive study of who owns rented farmland. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `us-farmland-tenure-debt-bankruptcy-2026-12-11`: Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `us-federal-fiscal-macro-baseline-2026-12-12`: Acquired on 2026-12-12 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/c5c44faa460c4b7f5b466c3d0c638130beaf401e/acquisitions/contracts/us-federal-fiscal-macro-baseline-2026-12-12.json. medium-research-lab/us-tax-policy-counterfactuals switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `world-bank-wdi-european-paradox-2026-12-09`: Reviewed source promotion precedes the European Paradox curated input contract. Remove when the implemented consumer registers pinned source lineage and evidence.
 - `world-bank-wdi-innovation-convergence-2026-12-07`: Verified WDI innovation snapshot (proposal #366, run 47799793355, artifact 16051126469) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values.
 

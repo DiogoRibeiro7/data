@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **116**
-- Canonical byte-archive eligible: **116**
+- Canonical datasets: **117**
+- Canonical byte-archive eligible: **117**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **187**
+- External sources (metadata-only): **188**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -125,6 +125,7 @@ the recorded upstream licence/terms.
 | `unhcr-refugee-population-2024` | eligible | allowed | CC BY 4.0 |
 | `us-farmland-landlords-2026-12-11` | eligible | allowed | US Government work, public domain (17 U.S.C. 105) |
 | `us-farmland-tenure-debt-bankruptcy-2026-12-11` | eligible | allowed | US Government work, public domain (17 U.S.C. 105) |
+| `us-federal-fiscal-macro-baseline-2026-12-12` | eligible | allowed | US government statistical data (17 USC 105); original-agency and FRED attribution |
 | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, including attribution and provider exceptions) |
 | `world-bank-portugal-gdp-history-2026-12-05` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, attribution required) |
 | `world-bank-wdi-deflators-cpi-productivity-2026-12-07` | eligible | allowed | CC BY 4.0 (WDI indicator-specific terms, original provider attribution required) |

@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 116,
-    "dataset_count": 116,
-    "file_count": 940,
-    "verified_checksum_files": 940
+    "complete_license_datasets": 117,
+    "dataset_count": 117,
+    "file_count": 959,
+    "verified_checksum_files": 959
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -41,6 +41,7 @@
       "uk-farmland-tenure-finance-insolvency-2026-12-11",
       "us-farmland-landlords-2026-12-11",
       "us-farmland-tenure-debt-bankruptcy-2026-12-11",
+      "us-federal-fiscal-macro-baseline-2026-12-12",
       "world-bank-wdi-european-paradox-2026-12-09",
       "world-bank-wdi-innovation-convergence-2026-12-07"
     ],
@@ -129,7 +130,7 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 116,
+    "current_dataset_count": 117,
     "datasets_added_since_baseline": [
       "alfani-schifano-wealth-top10",
       "bea-state-regional-price-parities-2026-12-09",
@@ -237,6 +238,7 @@
       "unhcr-refugee-population-2024",
       "us-farmland-landlords-2026-12-11",
       "us-farmland-tenure-debt-bankruptcy-2026-12-11",
+      "us-federal-fiscal-macro-baseline-2026-12-12",
       "world-bank-cwon-2024-gdp-resilience-2026-11-26",
       "world-bank-portugal-gdp-history-2026-12-05",
       "world-bank-wdi-deflators-cpi-productivity-2026-12-07",
@@ -282,6 +284,7 @@
       "uk-farmland-tenure-finance-insolvency-2026-12-11": "Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "us-farmland-landlords-2026-12-11": "Acquired on 2026-12-11 for a descriptive study of who owns rented farmland. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "us-farmland-tenure-debt-bankruptcy-2026-12-11": "Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
+      "us-federal-fiscal-macro-baseline-2026-12-12": "Acquired on 2026-12-12 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/c5c44faa460c4b7f5b466c3d0c638130beaf401e/acquisitions/contracts/us-federal-fiscal-macro-baseline-2026-12-12.json. medium-research-lab/us-tax-policy-counterfactuals switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "world-bank-wdi-european-paradox-2026-12-09": "Reviewed source promotion precedes the European Paradox curated input contract. Remove when the implemented consumer registers pinned source lineage and evidence.",
       "world-bank-wdi-innovation-convergence-2026-12-07": "Verified WDI innovation snapshot (proposal #366, run 47799793355, artifact 16051126469) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values."
     },
@@ -309,9 +312,9 @@
       "medium-research-lab"
     ],
     "active_relationship_count": 97,
-    "canonical_dataset_adoption_coverage": 0.7155172413793104,
+    "canonical_dataset_adoption_coverage": 0.7094017094017094,
     "canonical_datasets_with_consumers": 83,
-    "canonical_datasets_without_consumers": 33,
+    "canonical_datasets_without_consumers": 34,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -430,6 +433,7 @@
       "uk-farmland-tenure-finance-insolvency-2026-12-11",
       "us-farmland-landlords-2026-12-11",
       "us-farmland-tenure-debt-bankruptcy-2026-12-11",
+      "us-federal-fiscal-macro-baseline-2026-12-12",
       "world-bank-wdi-european-paradox-2026-12-09"
     ],
     "deprecated_relationship_count": 0,
@@ -466,6 +470,7 @@
       "uk-farmland-tenure-finance-insolvency-2026-12-11",
       "us-farmland-landlords-2026-12-11",
       "us-farmland-tenure-debt-bankruptcy-2026-12-11",
+      "us-federal-fiscal-macro-baseline-2026-12-12",
       "world-bank-wdi-european-paradox-2026-12-09"
     ],
     "migration_applicable_relationship_count": 0,
@@ -482,13 +487,13 @@
   "external": {
     "pinned_immutable_identity_sources": 49,
     "redistribution": {
-      "resolved": 102,
+      "resolved": 103,
       "unresolved": 85
     },
-    "source_count": 187,
+    "source_count": 188,
     "source_usage": {
-      "consumer_count": 71,
-      "consumer_references": 174,
+      "consumer_count": 72,
+      "consumer_references": 175,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -552,6 +557,7 @@
         "medium-blog/wind-solar-droughts",
         "medium-blog/wind-solar-elcc",
         "medium-research-lab/eu-tax-incidence",
+        "medium-research-lab/us-tax-policy-counterfactuals",
         "medium-research-lab/wealth-ranking-choices",
         "medium-statistical-dynamics",
         "perishable-inventory-decision-lab",

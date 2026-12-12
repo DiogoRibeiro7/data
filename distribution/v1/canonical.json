@@ -2374,6 +2374,27 @@
       "path": "datasets/us-farmland-tenure-debt-bankruptcy-2026-12-11"
     },
     {
+      "id": "us-federal-fiscal-macro-baseline-2026-12-12",
+      "title": "US federal fiscal and macroeconomic baseline: OMB historical tables, Treasury FY2026 actuals and selected federal agency time series via FRED (snapshot 2026-12-12)",
+      "description": "Exact upstream files behind the external reference us-federal-fiscal-macro-baseline, downloaded on 2026-12-12 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 19 files.",
+      "domain": [
+        "economics",
+        "public-finance",
+        "united-states"
+      ],
+      "snapshot": "19 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/c5c44faa460c4b7f5b466c3d0c638130beaf401e/acquisitions/contracts/us-federal-fiscal-macro-baseline-2026-12-12.json",
+      "source": {
+        "publisher": "US Office of Management and Budget; US Treasury; Council of Economic Advisers; Bureau of Economic Analysis; Bureau of Labor Statistics; Federal Reserve Board; FRED distribution",
+        "url": "https://www.whitehouse.gov/omb/information-resources/budget/historical-tables/"
+      },
+      "license": {
+        "name": "US government statistical data (17 USC 105); original-agency and FRED attribution",
+        "url": "https://www.govinfo.gov/link/uscode/17/105",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/us-federal-fiscal-macro-baseline-2026-12-12"
+    },
+    {
       "id": "world-bank-cwon-2024-gdp-resilience-2026-11-26",
       "title": "World Bank CWON 2024: real wealth per capita and components, 33 requested countries, 1995–2020",
       "description": "5,821 non-null of 6,006 requested cells; 182 absent, three explicit nulls. Cyprus absent; Bulgaria 1995 total wealth, foreign assets and liabilities null. Bulgaria's 1996 total (192.0511 chained 2019 USD per capita) is an extreme baseline; report sensitivity without Bulgaria and with later starting years, never silently correct it. Original API responses and manifest.",

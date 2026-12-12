@@ -2399,6 +2399,21 @@
       "title": "US: farmland tenure, farm sector debt and bankruptcy filings by chapter, retrieved 11 December 2026"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "us-federal-fiscal-macro-baseline-2026-12-12",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "us-federal-fiscal-macro-baseline-2026-12-12",
+      "replacement_chain": [
+        "us-federal-fiscal-macro-baseline-2026-12-12"
+      ],
+      "status": "active",
+      "title": "US federal fiscal and macroeconomic baseline: OMB historical tables, Treasury FY2026 actuals and selected federal agency time series via FRED (snapshot 2026-12-12)"
+    },
+    {
       "active_consumer_count": 2,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -2523,8 +2538,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 97,
-    "active_count": 116,
-    "canonical_dataset_count": 116,
+    "active_count": 117,
+    "canonical_dataset_count": 117,
     "current_consumer_relationship_count": 97,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
