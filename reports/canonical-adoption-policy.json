@@ -122,6 +122,34 @@
     {
       "dataset_id": "us-farmland-landlords-2026-12-11",
       "rationale": "Acquired on 2026-12-11 for a descriptive study of who owns rented farmland. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads."
+    },
+    {
+      "dataset_id": "census-state-population-vintage-2025",
+      "rationale": "Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values."
+    },
+    {
+      "dataset_id": "census-state-population-vintage-2020",
+      "rationale": "Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values."
+    },
+    {
+      "dataset_id": "irs-soi-state-migration-2015-2024",
+      "rationale": "Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values."
+    },
+    {
+      "dataset_id": "bea-state-regional-price-parities-2026-12-09",
+      "rationale": "Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values."
+    },
+    {
+      "dataset_id": "fhfa-state-all-transactions-hpi-2026-12-09",
+      "rationale": "Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values."
+    },
+    {
+      "dataset_id": "census-state-tax-collections-2025",
+      "rationale": "Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values."
+    },
+    {
+      "dataset_id": "taxmath-income-tax-v9",
+      "rationale": "Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values."
     }
   ]
 }

@@ -1,0 +1,39 @@
+schema_version: 1
+id: census-state-population-vintage-2025
+title: US Census state population estimates and components, Vintage 2025
+description: Official estimates base at April 2020 and July estimates through 2025.
+  Separate natural change, domestic migration, international migration and residual;
+  the first period is a partial year.
+domain:
+- population
+- migration
+- united-states
+source:
+  publisher: US Census Bureau
+  url: https://www.census.gov/data/datasets/time-series/demo/popest/2020s-state-total.html
+  retrieved_at: '2026-12-09'
+  snapshot: US Census state population estimates and components, Vintage 2025; exact
+    acquisition receipt SHA-256 fb53aef75009bc526131648d72fcef2f9deb91c73b0ad2f63ae628c5c4f9ac34
+license:
+  name: U.S. federal government work (public domain)
+  url: https://www.census.gov/about/policies/citation.html
+  redistribution: allowed
+citation:
+  text: US Census Bureau. US Census state population estimates and components, Vintage
+    2025. Retrieved 2026-12-09.
+  url: https://www.census.gov/data/datasets/time-series/demo/popest/2020s-state-total.html
+files:
+- path: raw/NST-EST2025-ALLDATA.csv
+  role: raw
+  format: csv
+  sha256: 92188e29cb0a67dcf95afa7d6c47359409782f086478b70ea4128eb70e223ca9
+  notes: 'Exact acquisition bytes; source URL: https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/state/totals/NST-EST2025-ALLDATA.csv;
+    retrieved 2026-12-09T16:37:19.337461+00:00.'
+  row_count: 66
+- path: raw/manifest.json
+  role: raw
+  format: json
+  sha256: fb53aef75009bc526131648d72fcef2f9deb91c73b0ad2f63ae628c5c4f9ac34
+  notes: Registration receipt derived from pinned acquisition manifests; not an observation
+    file.
+lineage: []

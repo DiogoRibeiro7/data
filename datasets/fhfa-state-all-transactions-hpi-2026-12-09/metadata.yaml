@@ -1,0 +1,37 @@
+schema_version: 1
+id: fhfa-state-all-transactions-hpi-2026-12-09
+title: FHFA quarterly state all-transactions house price index, 2026-12-09
+description: Quarterly repeat-sales house price index; 2014–2024 state-quarter grid
+  verified. The index measures price changes, not cross-state absolute house prices.
+domain:
+- housing
+- prices
+- united-states
+source:
+  publisher: Federal Housing Finance Agency
+  url: https://www.fhfa.gov/data/house-price-index
+  retrieved_at: '2026-12-09'
+  snapshot: FHFA quarterly state all-transactions house price index, 2026-12-09; exact
+    acquisition receipt SHA-256 59175f7d54defb8a1f6bbe7dc27fa591008954af3825bbe76b217a7e3c42b6b9
+license:
+  name: U.S. federal government work (public domain)
+  url: https://www.fhfa.gov/about/fhfa-policies/website-privacy-policy
+  redistribution: allowed
+citation:
+  text: Federal Housing Finance Agency. FHFA quarterly state all-transactions house
+    price index, 2026-12-09. Retrieved 2026-12-09.
+  url: https://www.fhfa.gov/data/house-price-index
+files:
+- path: raw/hpi_at_state.csv
+  role: raw
+  format: csv
+  sha256: 1df21673c8bf7d9607711e7d05ff265daae4c8993f3c4ded5adfbd1a466501dd
+  notes: 'Exact acquisition bytes; source URL: https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_at_state.csv;
+    retrieved 2026-12-09T22:11:48.437656+00:00.'
+- path: raw/manifest.json
+  role: raw
+  format: json
+  sha256: 59175f7d54defb8a1f6bbe7dc27fa591008954af3825bbe76b217a7e3c42b6b9
+  notes: Registration receipt derived from pinned acquisition manifests; not an observation
+    file.
+lineage: []

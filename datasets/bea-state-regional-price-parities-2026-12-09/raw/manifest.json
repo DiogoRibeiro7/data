@@ -1,0 +1,35 @@
+{
+  "byte_preservation": "exact",
+  "dataset_id": "bea-state-regional-price-parities-2026-12-09",
+  "reviewed_at": "2026-12-10",
+  "source_files": [
+    {
+      "acquisition_run": 48417442847,
+      "artifact_id": 16340432256,
+      "original_manifest_sha256": "800f176dcee8e57b4c0100e91524c89ae6d37be924d554322afac5642db9a19f",
+      "source": {
+        "bytes": 39230,
+        "family": "bea",
+        "path": "SARPP.zip",
+        "retrieved_utc": "2026-12-09T22:11:48.189330+00:00",
+        "sha256": "38713c6224c4c26ae020ffecd4549b82dca84f43d34f93dfdb43f4070cf011da",
+        "url": "https://apps.bea.gov/regional/zip/SARPP.zip",
+        "validation": {
+          "archive_members": [
+            "SAIRPD_STATE_2008_2024.csv",
+            "SAIRPD__Footnotes.html",
+            "SAIRPD__definition.xml",
+            "SARPI_STATE_2008_2024.csv",
+            "SARPI__Footnotes.html",
+            "SARPI__definition.xml",
+            "SARPP_STATE_2008_2024.csv",
+            "SARPP__Footnotes.html",
+            "SARPP__definition.xml"
+          ],
+          "member": "SARPP_STATE_2008_2024.csv",
+          "validated_state_years": 561
+        }
+      }
+    }
+  ]
+}
