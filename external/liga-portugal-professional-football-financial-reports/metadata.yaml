@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "status": "external-reference",
+  "id": "liga-portugal-professional-football-financial-reports",
+  "title": "Portuguese professional football yearbooks and SAD financial statements",
+  "publisher": "Liga Portugal; individual sports companies; EY for earlier yearbooks",
+  "source_url": "https://www.ligaportugal.pt/press-releases/366/anuario-do-futebol-profissional-2024-25",
+  "storage": "authoritative-upstream",
+  "redistribution": "unresolved",
+  "usage": {
+    "storage": "project-local",
+    "redistribution": "unresolved",
+    "attribution_required": true,
+    "note": "Publications are candidate source documents for a season-by-entity financial panel. League totals and audited club disclosures have different consolidation, competition and accounting boundaries. No statement files are mirrored."
+  },
+  "resolution": {
+    "review_status": "actionable",
+    "last_reviewed": "2026-12-10",
+    "blocker_category": "redistribution-rights",
+    "blocker_summary": "Document-level reuse rights, exact source inventory and a harmonised club-season panel have not been established.",
+    "evidence": [
+      "https://www.ligaportugal.pt/press-releases/366/anuario-do-futebol-profissional-2024-25",
+      "https://www.ligaportugal.pt/press-releases/281/futebol-em-numeros",
+      "https://www.rtp.pt/noticias/futebol-nacional/futebol-profissional-contribuiu-com-956-me-e-pagou-288-me-de-impostos-em-202425_d1732805",
+      "https://rioavefc.pt/wp-content/uploads/2026/02/Relatorio-e-Contas-RA-SAD-24.25_PUBLIC-merged.pdf",
+      "https://vitoriasc.pt/wp-content/uploads/2025/10/ReC_SAD.pdf"
+    ],
+    "next_action": "Inventory yearbook and official SAD annual-report versions, resolve access and reuse terms, review exact source pages, then extract only verified figures with accounting definitions and immutable file fingerprints.",
+    "reviewer_note": "The 2024/25 yearbook release is confirmed; the detailed aggregate figures quoted by RTP/Lusa remain secondary-source evidence until reconciled to the yearbook. Two official smaller-club report URLs were located; their complete files were not retrieved.",
+    "terminal": false
+  }
+}
