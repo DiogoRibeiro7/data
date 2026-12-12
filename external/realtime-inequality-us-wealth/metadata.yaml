@@ -18,23 +18,26 @@ usage:
     microdata or current-day projections.
 resolution:
   review_status: actionable
-  last_reviewed: 2026-12-11
+  last_reviewed: 2026-12-12
   blocker_category: dataset-vs-repository-licence-scope
-  blocker_summary: The exact current website aggregate export and its file-specific redistribution basis have not been verified.
+  blocker_summary: The current aggregate export route and file identities are pinned; file-specific public redistribution permission remains unresolved.
   evidence:
     - "https://realtimeinequality.org/"
     - "https://realtimeinequality.org/methodology/"
     - "https://github.com/thomasblanchet/real-time-inequality"
     - "https://github.com/thomasblanchet/real-time-inequality/blob/main/LICENSE.txt"
     - "https://www.nber.org/papers/w30229"
+    - "https://github.com/DiogoRibeiro7/data/actions/runs/48956275908"
   reviewer_note: >-
-    The current site offers a download control and distinguishes historical
-    estimates from projections. The portal reported monthly estimates through
-    September 2026, updated 25 November 2026. This is a page-level release
-    label, not a byte-verified snapshot. The 2022 package licence alone does
-    not establish that a specific 2026 export is covered.
+    The official portal's network responses identify the November 25, 2026
+    release, with monthly estimates reported through September 2026. The
+    aggregate database, population/deflator and release metadata JSON files
+    have observed sizes and SHA-256 pins. Their nested JSON schemas and
+    observation coverage still need inspection. The 2022 package licence
+    alone does not establish that this release is covered.
   next_action: >-
-    Identify the official aggregate export route and exact vintage, inspect
-    the export's schema and terms, and obtain SHA-256 and size. Record
-    source-specific exclusions before canonical approval.
+    Preserve the three pinned public aggregate release files in private R2
+    for the owner's research only, inspect the nested schema and actual
+    observation coverage, and review file-specific licence scope before
+    canonical promotion. Exclude the labour and projection feeds.
   terminal: false

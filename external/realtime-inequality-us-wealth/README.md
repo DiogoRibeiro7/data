@@ -69,3 +69,41 @@ as aggregate historical estimates rather than projections, re-fetched
 against their checksums, and checked for terms, population and wealth
 definitions. If the schema changed or a query is necessary, review the
 actual response and route before creating a pinned contract.
+
+## Pinned aggregate release and private preservation (12 December 2026)
+
+[Capture run 48956275908](https://github.com/DiogoRibeiro7/data/actions/runs/48956275908) succeeded.
+The [original capture receipt](capture-2026-12-12/receipt.json)
+identifies six JSON resources, including the public historical database,
+population/deflator file, release metadata, separate labour data and
+current-day wealth projection.
+
+The selected [acquisition contract](../../acquisitions/contracts/realtime-inequality-us-wealth.json)
+pins only three resources:
+
+| File | Bytes | SHA-256 |
+| --- | ---: | --- |
+| raw/online-database.json | 12839211 | `6d07445f942b696135ac9d66c8a0c0b892a093fb8aefc9fc4b48b4ee34d2d60a` |
+| raw/online-database-popul-deflator.json | 90002 | `988a4f25a8d46ae6dd90864324f86617773a4c3fe856de57fd6070913e722476` |
+| raw/metadata.json | 108 | `e13ca01295a6359ba6822621e9bfd65b494470ea48dd4a234919d52d0c0ecf8c` |
+
+The release label is monthly data through September 2026, updated
+25 November 2026. The HTTP responses were captured on 12 December
+2026. The receipt confirms exact payload identities and top-level
+JSON keys; it does not yet verify the nested JSON schema, actual
+first/last observation, wealth units or top-percentile coverage.
+The false aggregate-schema flag is a limitation of the CSV-oriented
+capture classifier, not proof that the JSON lacks wealth data.
+
+The separate projection, labour database and methodology page payload
+are excluded from the preservation request. The main database may
+contain aggregate income series alongside wealth; preserve its original
+bytes rather than modifying the upstream source. No microdata is requested.
+
+Private R2 preservation is requested using the existing checksum-gated
+backup workflow, pending confirmation of the upload. The public registry
+contains only evidence and contracts; file-specific redistribution
+permission remains unresolved. Do not expose these bytes through the
+canonical mirror or public API. Next, inspect the nested JSON schema
+and release metadata, validate group/date/unit keys and wealth
+definitions, and independently reproduce the historical chart.
