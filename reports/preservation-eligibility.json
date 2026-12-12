@@ -1005,6 +1005,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "us-federal-fiscal-macro-baseline-2026-12-12",
+      "license_name": "US government statistical data (17 USC 105); original-agency and FRED attribution",
+      "metadata_path": "datasets/us-federal-fiscal-macro-baseline-2026-12-12/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "US federal fiscal and macroeconomic baseline: OMB historical tables, Treasury FY2026 actuals and selected federal agency time series via FRED (snapshot 2026-12-12)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "world-bank-cwon-2024-gdp-resilience-2026-11-26",
       "license_name": "CC BY 4.0 (World Bank dataset terms, including attribution and provider exceptions)",
       "metadata_path": "datasets/world-bank-cwon-2024-gdp-resilience-2026-11-26/metadata.yaml",
@@ -2153,6 +2162,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "us-federal-fiscal-macro-baseline",
+      "metadata_path": "external/us-federal-fiscal-macro-baseline/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "who-2015-free-sugars-guideline",
       "metadata_path": "external/who-2015-free-sugars-guideline/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -2223,11 +2238,11 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 116,
-    "canonical_dataset_count": 116,
+    "canonical_byte_archive_eligible_count": 117,
+    "canonical_dataset_count": 117,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 187,
-    "external_source_count": 187,
+    "external_metadata_only_count": 188,
+    "external_source_count": 188,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }
