@@ -191,6 +191,8 @@ def validate(
         raise ValueError("Incomplete group grid")
 
     scores: dict[str, Counter[str]] = {unit: Counter() for unit in UNITS}
+    fraction_discrepancies: dict[tuple[str, str], Counter[str]] = defaultdict(Counter)
+    partition_discrepancies: Counter[tuple[str, str]] = Counter()
     for (p, unit), rows in panel.items():
         reference = pop_by_month[p]
         total_pop = finite(rows["Total"]["pop"])
@@ -200,6 +202,10 @@ def validate(
             row = rows[group]
             if not close(finite(row["pop"]), total_pop * fraction, POP_ABS_TOL):
                 issues["group_population_fraction_mismatch"] += 1
+                fraction_discrepancies[(unit, group)]["months"] += 1
+                # Record direction counts without exporting population observations.
+                direction = "above_nominal" if finite(row["pop"]) > total_pop * fraction else "below_nominal"
+                fraction_discrepancies[(unit, group)][direction] += 1
             if not close(finite(row["deflator"]), finite(reference["deflator"]), 1e-8):
                 issues["deflator_mismatch"] += 1
         for parent, children in PARTITIONS.items():
@@ -209,11 +215,14 @@ def validate(
                 float(1 + len(children)),
             ):
                 issues["population_partition_mismatch"] += 1
+                partition_discrepancies[(unit, parent)] += 1
         for mode in ("aggregate", "mean"):
             scores[unit][mode] += accounting_matches(rows, mode)
         scores[unit]["identities"] += len(PARTITIONS)
         if finite(rows["Total"]["wealth"]) <= 0:
             issues["nonpositive_total_wealth"] += 1
+        if finite(rows["Top 0.01%"]["wealth"]) < 0:
+            issues["negative_top_wealth"] += 1
 
     modes: dict[str, Mode] = {}
     for unit, score in scores.items():
@@ -233,6 +242,23 @@ def validate(
     if not release_matches:
         issues["release_reference_date_mismatch"] += 1
         semantics = False
+    # Aggregate wealth ratios do not use group population weights. Keep the
+    # strict combined gate intact and distinguish an arithmetic-only result.
+    population_only = {"group_population_fraction_mismatch", "population_partition_mismatch"}
+    aggregate_share_arithmetic_verified = (
+        release_matches
+        and len(modes) == len(UNITS)
+        and all(mode == "aggregate" for mode in modes.values())
+        and set(issues) <= population_only
+    )
+    population_checks_passed = not any(
+        issues[name] for name in (*population_only, "total_population_mismatch")
+    )
+    benchmark_status = (
+        "accounting-checks-passed" if semantics else
+        "conditional-publisher-labelled-aggregate-share" if aggregate_share_arithmetic_verified else
+        "blocked"
+    )
     return {
         "grid": {"months": len(expected_months), "units": len(UNITS),
                  "groups": len(FRACTIONS), "rows": len(panel) * len(FRACTIONS)},
@@ -242,7 +268,20 @@ def validate(
         "identified_wealth_encoding": modes,
         "release_reference_matches": release_matches,
         "accounting_semantics_verified": semantics,
-        "annual_chart_benchmarks": annual_benchmarks(panel, modes) if semantics else {},
+        "population_checks_passed": population_checks_passed,
+        "population_fraction_diagnostics": [
+            {"unit": unit, "group": group, **dict(counts)}
+            for (unit, group), counts in sorted(fraction_discrepancies.items())
+        ],
+        "population_partition_diagnostics": [
+            {"unit": unit, "parent": parent, "months": count}
+            for (unit, parent), count in sorted(partition_discrepancies.items())
+        ],
+        "aggregate_share_arithmetic_verified": aggregate_share_arithmetic_verified,
+        "benchmark_status": benchmark_status,
+        "annual_chart_benchmarks": (
+            annual_benchmarks(panel, modes) if semantics or aggregate_share_arithmetic_verified else {}
+        ),
         "chart_splice_verified": False,
         "canonical_approval": False,
     }

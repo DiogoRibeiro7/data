@@ -169,3 +169,37 @@ summaries per unit, not raw source observations. A successful CI run is
 not an economic verification unless the receipt's accounting flag is true.
 For a private R2 restore, supply `--source-dir`; no credentials are used
 by PR jobs. Public redistribution remains unresolved.
+
+## Aggregate wealth accounting result and population diagnostics
+
+The [accounting run 48982143118](https://github.com/DiogoRibeiro7/data/actions/runs/48982143118)
+produced the [original receipt](capture-2026-12-12/wealth-accounting-receipt.json)
+(SHA-256 `92c774e05d0adebcebf817236e740600e56ea18b917f858774ccb9d6c74c906f`).
+For each of three population definitions, all 4,263 aggregate wealth
+identities passed and none passed under the mean-wealth interpretation.
+The combined validation gate remained false: 19,269 group-population
+fraction checks and 538 population partition checks failed. The
+total-population and deflator checks did not report discrepancies.
+No annual benchmarks were emitted in that run.
+
+The next accounting review retains the same tolerances and the strict
+combined flag. It profiles discrepancies by unit, group and direction,
+and by partition parent. It distinguishes a conditional arithmetic
+comparison of the publisher-labelled group's aggregate wealth to the
+same month's total from a fully validated percentile interpretation.
+The conditional calculation uses no group-population weights. It is
+blocked by any non-population-only diagnostic, ambiguous wealth
+encoding or failed wealth identity. No nominal percentile counts are
+substituted, no source values are corrected and no per-person wealth
+measure is approved. A label match does not establish that the group
+membership or weighting is correct. The original chart specifies an
+annual average and refers to adults; compare the adult equal-split
+mean of monthly shares first, retaining other conventions as
+sensitivity checks, not as alternatives to select for best fit.
+
+The three exact files have already been privately preserved
+([backup run 48969873326](https://github.com/DiogoRibeiro7/data/actions/runs/48969873326)).
+Use the existing private restoration contract, not live upstream
+downloads, for reproducible downstream research. All licences,
+publication restrictions and the unresolved historical splice remain
+unchanged.
