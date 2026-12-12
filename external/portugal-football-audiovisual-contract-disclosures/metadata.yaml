@@ -15,17 +15,19 @@
   },
   "resolution": {
     "review_status": "actionable",
-    "last_reviewed": "2026-12-10",
+    "last_reviewed": "2026-12-12",
     "blocker_category": "exact-snapshot-identity",
     "blocker_summary": "No verified dated contract-level inventory or harmonised domestic-rights series has been acquired; some terms are bundled or undisclosed.",
     "evidence": [
       "https://www.concorrencia.pt/index.php/pt/artigos/adc-emite-parecer-sobre-modelo-de-comercializacao-dos-direitos-audiovisuais-das-competicoes",
       "https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-b-2021-159869156",
       "https://media.slbenfica.pt/pt-pt/agora/noticias/2026/12/02/clube-benfica-discurso-presidente-rui-costa-conferencia-futebol-em-jogo-direitos-televisivos-museu",
-      "https://www.rtp.pt/noticias/economia/sporting-fechou-negocio-milionario-com-a-nos_v884555"
+      "https://www.rtp.pt/noticias/economia/sporting-fechou-negocio-milionario-com-a-nos_v884555",
+      "https://www.concorrencia.pt/sites/default/files/processos_e_decisoes/prc/decisoes/AdC-PRC_2013_02-Decisao-VNC-final-net.pdf",
+      "https://www.concorrencia.pt/sites/default/files/processos_e_decisoes/epr/Recomenda%C3%A7%C3%A3o%20relativa%20a%20altera%C3%A7%C3%B5es%20na%20comercializa%C3%A7%C3%A3o%20dos%20direitos%20de%20transmiss%C3%A3o%20televisiva%20e%20multim%C3%A9dia.pdf"
     ],
     "next_action": "Collect exact official issuer releases and regulatory records, record signature, effective dates, duration, parties, bundles, revisions and disclosed annual payments; check rights and provenance before curating. Keep commercial terms that are not public missing.",
-    "reviewer_note": "The 2026 law and regulator announcement establish the institutional framework. Contemporary reports identify contract packages with differing content, not directly comparable pure domestic-rights values.",
+    "reviewer_note": "AdC decision pp. 24 and 36 and subsequent recommendation p. 3 visually checked. ERC 2015 report Fig. 17 text inspected but page rendering failed; bundled contract amounts are provisional. No counterfactual effect or harmonised price series is verified.",
     "terminal": false
   }
 }
