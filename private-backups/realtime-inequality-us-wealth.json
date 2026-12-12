@@ -1,0 +1,5 @@
+{
+  "external_record": "realtime-inequality-us-wealth",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/data/9eda8251423682f8abedcc379137fb95040e7038/acquisitions/contracts/realtime-inequality-us-wealth.json",
+  "reason": "Preserve the three pinned publicly downloadable aggregate release JSON files for the owner's private research reproducibility. Public redistribution permission for the current export remains unresolved; no canonical mirror or public API publication. The projection and separate labour feed are excluded."
+}

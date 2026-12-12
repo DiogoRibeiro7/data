@@ -1,0 +1,104 @@
+{
+  "candidates": [
+    {
+      "aggregate_wealth_schema": false,
+      "bytes": 89589,
+      "content_type": "application/json",
+      "format": "json",
+      "gzip_file": false,
+      "last_modified": null,
+      "query_present": false,
+      "sha256": "c05c9a35258d4765602335e33574b4632829a3c7a5a7a5da71f2bad5c42380cd",
+      "top_level_keys": [
+        "__N_SSG",
+        "pageProps"
+      ],
+      "url_without_query": "https://realtimeinequality.org/_next/data/Qt6Io4Fj212_jPpw9d_4m/methodology.json"
+    },
+    {
+      "aggregate_wealth_schema": false,
+      "bytes": 90002,
+      "content_type": "application/json",
+      "format": "json",
+      "gzip_file": false,
+      "last_modified": "Wed, 25 Nov 2026 16:18:27 GMT",
+      "query_present": false,
+      "sha256": "988a4f25a8d46ae6dd90864324f86617773a4c3fe856de57fd6070913e722476",
+      "top_level_keys": [
+        "data"
+      ],
+      "url_without_query": "https://pub-718b8afebf4a450498e2111e3bbf4901.r2.dev/temp_data/online-database-popul-deflator.json"
+    },
+    {
+      "aggregate_wealth_schema": false,
+      "bytes": 2397492,
+      "content_type": "application/json",
+      "format": "json",
+      "gzip_file": false,
+      "last_modified": "Wed, 25 Nov 2026 16:18:25 GMT",
+      "query_present": false,
+      "sha256": "860ee04bb4bcc7d2275d711276ff57dff9d9bc361c709c5da02a969a0f75f0d6",
+      "top_level_keys": [
+        "data"
+      ],
+      "url_without_query": "https://pub-718b8afebf4a450498e2111e3bbf4901.r2.dev/temp_data/online-database-labor.json"
+    },
+    {
+      "aggregate_wealth_schema": false,
+      "bytes": 108,
+      "content_type": "application/json",
+      "format": "json",
+      "gzip_file": false,
+      "last_modified": "Wed, 25 Nov 2026 16:18:18 GMT",
+      "query_present": false,
+      "sha256": "e13ca01295a6359ba6822621e9bfd65b494470ea48dd4a234919d52d0c0ecf8c",
+      "top_level_keys": [
+        "data_reference_date",
+        "generated_at",
+        "update_id"
+      ],
+      "url_without_query": "https://pub-718b8afebf4a450498e2111e3bbf4901.r2.dev/temp_data/metadata.json"
+    },
+    {
+      "aggregate_wealth_schema": false,
+      "bytes": 12839211,
+      "content_type": "application/json",
+      "format": "json",
+      "gzip_file": false,
+      "last_modified": "Wed, 25 Nov 2026 16:18:30 GMT",
+      "query_present": false,
+      "sha256": "6d07445f942b696135ac9d66c8a0c0b892a093fb8aefc9fc4b48b4ee34d2d60a",
+      "top_level_keys": [
+        "data"
+      ],
+      "url_without_query": "https://pub-718b8afebf4a450498e2111e3bbf4901.r2.dev/temp_data/online-database.json"
+    },
+    {
+      "aggregate_wealth_schema": false,
+      "bytes": 13615,
+      "content_type": "application/json",
+      "format": "json",
+      "gzip_file": false,
+      "last_modified": "Sat, 12 Dec 2026 03:51:26 GMT",
+      "query_present": false,
+      "sha256": "6c80224bb0ce5d30a561d3effc752ec0bd7531fd7bb7fef9ff4ee68d0d4f0547",
+      "top_level_keys": [
+        "data",
+        "generated_at"
+      ],
+      "url_without_query": "https://pub-718b8afebf4a450498e2111e3bbf4901.r2.dev/projection/wealth_update.json"
+    }
+  ],
+  "canonical_approval": false,
+  "download_controls": 2,
+  "errors": [],
+  "historical_option_visible": false,
+  "purpose": "source-evidence-only",
+  "redistribution": "unresolved",
+  "release_labels": [
+    "Monthly data through September 2026 \u2014 updated 25 November 2026"
+  ],
+  "retrieved_at": "2026-12-12T09:12:23.299032+00:00",
+  "schema_version": 1,
+  "source_url": "https://realtimeinequality.org/"
+}
