@@ -794,6 +794,21 @@
       "title": "Alfani and Schifano: historical top 10% wealth shares, 1820-2010 (snapshot 2026-12-09)"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "bea-state-regional-price-parities-2026-12-09",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "bea-state-regional-price-parities-2026-12-09",
+      "replacement_chain": [
+        "bea-state-regional-price-parities-2026-12-09"
+      ],
+      "status": "active",
+      "title": "BEA regional price parities and real personal income, state archive, 2026-12-09"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -882,6 +897,51 @@
       ],
       "status": "active",
       "title": "Census ACS 1-year 2022 and 2023: median home value, rents, real estate taxes, rooms and tenure for all geographies"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "census-state-population-vintage-2020",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "census-state-population-vintage-2020",
+      "replacement_chain": [
+        "census-state-population-vintage-2020"
+      ],
+      "status": "active",
+      "title": "US Census state population evaluation estimates, Vintage 2020"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "census-state-population-vintage-2025",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "census-state-population-vintage-2025",
+      "replacement_chain": [
+        "census-state-population-vintage-2025"
+      ],
+      "status": "active",
+      "title": "US Census state population estimates and components, Vintage 2025"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "census-state-tax-collections-2025",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "census-state-tax-collections-2025",
+      "replacement_chain": [
+        "census-state-tax-collections-2025"
+      ],
+      "status": "active",
+      "title": "US Census historical state government tax collections, 2025 release"
     },
     {
       "active_consumer_count": 0,
@@ -1619,6 +1679,21 @@
       "title": "Eurostat: net earnings at low and average wages, statutory minimum wages and the house price index for the EU27 and member states, retrieved 7 December 2026"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "fhfa-state-all-transactions-hpi-2026-12-09",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "fhfa-state-all-transactions-hpi-2026-12-09",
+      "replacement_chain": [
+        "fhfa-state-all-transactions-hpi-2026-12-09"
+      ],
+      "status": "active",
+      "title": "FHFA quarterly state all-transactions house price index, 2026-12-09"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -1767,6 +1842,21 @@
       ],
       "status": "active",
       "title": "INE Portugal: median new-lease rents, 2025"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "irs-soi-state-migration-2015-2024",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "irs-soi-state-migration-2015-2024",
+      "replacement_chain": [
+        "irs-soi-state-migration-2015-2024"
+      ],
+      "status": "active",
+      "title": "IRS SOI state migration, filing-year pairs 2015–2016 to 2023–2024"
     },
     {
       "active_consumer_count": 0,
@@ -2204,6 +2294,21 @@
       "title": "Structural-break benchmark: simulated AR(1) series with a known break (13 scenarios, 100 replications each)"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "taxmath-income-tax-v9",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "taxmath-income-tax-v9",
+      "replacement_chain": [
+        "taxmath-income-tax-v9"
+      ],
+      "status": "active",
+      "title": "TaxMath income tax tables, version 9 (2026-11-26)"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -2418,8 +2523,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 97,
-    "active_count": 109,
-    "canonical_dataset_count": 109,
+    "active_count": 116,
+    "canonical_dataset_count": 116,
     "current_consumer_relationship_count": 97,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

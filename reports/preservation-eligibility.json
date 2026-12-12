@@ -42,6 +42,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "bea-state-regional-price-parities-2026-12-09",
+      "license_name": "U.S. federal government work (public domain)",
+      "metadata_path": "datasets/bea-state-regional-price-parities-2026-12-09/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "BEA regional price parities and real personal income, state archive, 2026-12-09"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "bls-cpi-rent-us-metros",
       "license_name": "U.S. Government work, public domain (17 U.S.C. 105)",
       "metadata_path": "datasets/bls-cpi-rent-us-metros/metadata.yaml",
@@ -93,6 +102,33 @@
       "reason": "canonical metadata explicitly permits redistribution",
       "redistribution": "allowed",
       "title": "Census ACS 1-year 2022 and 2023: median home value, rents, real estate taxes, rooms and tenure for all geographies"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "census-state-population-vintage-2020",
+      "license_name": "U.S. federal government work (public domain)",
+      "metadata_path": "datasets/census-state-population-vintage-2020/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "US Census state population evaluation estimates, Vintage 2020"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "census-state-population-vintage-2025",
+      "license_name": "U.S. federal government work (public domain)",
+      "metadata_path": "datasets/census-state-population-vintage-2025/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "US Census state population estimates and components, Vintage 2025"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "census-state-tax-collections-2025",
+      "license_name": "U.S. federal government work (public domain)",
+      "metadata_path": "datasets/census-state-tax-collections-2025/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "US Census historical state government tax collections, 2025 release"
     },
     {
       "byte_archive_eligibility": "eligible",
@@ -537,6 +573,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "fhfa-state-all-transactions-hpi-2026-12-09",
+      "license_name": "U.S. federal government work (public domain)",
+      "metadata_path": "datasets/fhfa-state-all-transactions-hpi-2026-12-09/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "FHFA quarterly state all-transactions house price index, 2026-12-09"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "frontier-model-price-anchors-2026-12-08",
       "license_name": "Facts from the cited sources with attribution to each; compilation under CC BY 4.0",
       "metadata_path": "datasets/frontier-model-price-anchors-2026-12-08/metadata.yaml",
@@ -624,6 +669,15 @@
       "reason": "canonical metadata explicitly permits redistribution",
       "redistribution": "allowed",
       "title": "INE Portugal: median new-lease rents, 2025"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "irs-soi-state-migration-2015-2024",
+      "license_name": "U.S. federal government work (public domain)",
+      "metadata_path": "datasets/irs-soi-state-migration-2015-2024/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "IRS SOI state migration, filing-year pairs 2015–2016 to 2023–2024"
     },
     {
       "byte_archive_eligibility": "eligible",
@@ -885,6 +939,15 @@
       "reason": "canonical metadata explicitly permits redistribution",
       "redistribution": "allowed",
       "title": "Structural-break benchmark: simulated AR(1) series with a known break (13 scenarios, 100 replications each)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "taxmath-income-tax-v9",
+      "license_name": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "metadata_path": "datasets/taxmath-income-tax-v9/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "TaxMath income tax tables, version 9 (2026-11-26)"
     },
     {
       "byte_archive_eligibility": "eligible",
@@ -2160,8 +2223,8 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 109,
-    "canonical_dataset_count": 109,
+    "canonical_byte_archive_eligible_count": 116,
+    "canonical_dataset_count": 116,
     "canonical_metadata_only_count": 0,
     "external_metadata_only_count": 187,
     "external_source_count": 187,

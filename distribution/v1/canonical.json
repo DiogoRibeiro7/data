@@ -23,6 +23,27 @@
       "path": "datasets/alfani-schifano-wealth-top10"
     },
     {
+      "id": "bea-state-regional-price-parities-2026-12-09",
+      "title": "BEA regional price parities and real personal income, state archive, 2026-12-09",
+      "description": "Original SARPP ZIP includes SARPP, SARPI and SAIRPD state tables and source documentation. RPP all-items coverage validated for 2014–2024. Review the real-income and rent rows separately.",
+      "domain": [
+        "prices",
+        "income",
+        "united-states"
+      ],
+      "snapshot": "BEA regional price parities and real personal income, state archive, 2026-12-09; exact acquisition receipt SHA-256 7502d73bf51158765c9c292b9cd9c7c99dc46b78fa2aa4d85c159cea1508996e",
+      "source": {
+        "publisher": "US Bureau of Economic Analysis",
+        "url": "https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area"
+      },
+      "license": {
+        "name": "U.S. federal government work (public domain)",
+        "url": "https://www.bea.gov/help/faq/147",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/bea-state-regional-price-parities-2026-12-09"
+    },
+    {
       "id": "bls-cpi-rent-us-metros",
       "title": "BLS consumer price index: rent of primary residence for the U.S. and 16 metropolitan areas, and all-items CPI-U",
       "description": "Eighteen responses kept byte for byte: the CPI-U index of rent of primary residence (not seasonally adjusted) for the U.S. city average and for sixteen metropolitan areas that also have an S&P CoreLogic Case-Shiller home price index, plus the all-items CPI-U. Retrieved from FRED's graph CSV endpoint, and from DBnomics for the two areas whose current BLS series FRED does not carry (Washington, and Los Angeles after 2017). Snapshotted because both services serve only the latest vintage. Metropolitan rent indices are published monthly, bimonthly, semiannually or annually depending on the area and period; each file keeps the frequency it was served in.",
@@ -152,6 +173,69 @@
         "redistribution": "allowed"
       },
       "path": "datasets/census-acs-housing-costs-msa"
+    },
+    {
+      "id": "census-state-population-vintage-2020",
+      "title": "US Census state population evaluation estimates, Vintage 2020",
+      "description": "Historical population and demographic components; retain the complete source CSV. For this study use 2015–2019 and do not splice incompatible Census bases into a change rate.",
+      "domain": [
+        "population",
+        "migration",
+        "united-states"
+      ],
+      "snapshot": "US Census state population evaluation estimates, Vintage 2020; exact acquisition receipt SHA-256 6abc4f3f4be040c790ac65743530f45fb42dc53e364c497530d2806fd914fd3a",
+      "source": {
+        "publisher": "US Census Bureau",
+        "url": "https://www.census.gov/programs-surveys/popest/technical-documentation/research/evaluation-estimates/2020-evaluation-estimates/2010s-state-total.html"
+      },
+      "license": {
+        "name": "U.S. federal government work (public domain)",
+        "url": "https://www.census.gov/about/policies/citation.html",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/census-state-population-vintage-2020"
+    },
+    {
+      "id": "census-state-population-vintage-2025",
+      "title": "US Census state population estimates and components, Vintage 2025",
+      "description": "Official estimates base at April 2020 and July estimates through 2025. Separate natural change, domestic migration, international migration and residual; the first period is a partial year.",
+      "domain": [
+        "population",
+        "migration",
+        "united-states"
+      ],
+      "snapshot": "US Census state population estimates and components, Vintage 2025; exact acquisition receipt SHA-256 fb53aef75009bc526131648d72fcef2f9deb91c73b0ad2f63ae628c5c4f9ac34",
+      "source": {
+        "publisher": "US Census Bureau",
+        "url": "https://www.census.gov/data/datasets/time-series/demo/popest/2020s-state-total.html"
+      },
+      "license": {
+        "name": "U.S. federal government work (public domain)",
+        "url": "https://www.census.gov/about/policies/citation.html",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/census-state-population-vintage-2025"
+    },
+    {
+      "id": "census-state-tax-collections-2025",
+      "title": "US Census historical state government tax collections, 2025 release",
+      "description": "Original STC historical workbook; workbook inventory and byte identity verified. State-government fiscal-year collections are not combined state-local taxes or household incidence. Review observation codes, nominal units and coverage before curation.",
+      "domain": [
+        "public-finance",
+        "taxation",
+        "united-states"
+      ],
+      "snapshot": "US Census historical state government tax collections, 2025 release; exact acquisition receipt SHA-256 4f61120b01fafcc93868b27e692482673c7338edf2db1466b0e3017887345788",
+      "source": {
+        "publisher": "US Census Bureau",
+        "url": "https://www.census.gov/programs-surveys/stc/data/datasets.html"
+      },
+      "license": {
+        "name": "U.S. federal government work (public domain)",
+        "url": "https://www.census.gov/about/policies/citation.html",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/census-state-tax-collections-2025"
     },
     {
       "id": "desnz-final-uk-ghg-emissions-1990-2024-by-source",
@@ -1239,6 +1323,27 @@
       "path": "datasets/eurostat-wages-house-prices-2026-12-07"
     },
     {
+      "id": "fhfa-state-all-transactions-hpi-2026-12-09",
+      "title": "FHFA quarterly state all-transactions house price index, 2026-12-09",
+      "description": "Quarterly repeat-sales house price index; 2014–2024 state-quarter grid verified. The index measures price changes, not cross-state absolute house prices.",
+      "domain": [
+        "housing",
+        "prices",
+        "united-states"
+      ],
+      "snapshot": "FHFA quarterly state all-transactions house price index, 2026-12-09; exact acquisition receipt SHA-256 59175f7d54defb8a1f6bbe7dc27fa591008954af3825bbe76b217a7e3c42b6b9",
+      "source": {
+        "publisher": "Federal Housing Finance Agency",
+        "url": "https://www.fhfa.gov/data/house-price-index"
+      },
+      "license": {
+        "name": "U.S. federal government work (public domain)",
+        "url": "https://www.fhfa.gov/about/fhfa-policies/website-privacy-policy",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/fhfa-state-all-transactions-hpi-2026-12-09"
+    },
+    {
       "id": "frontier-model-price-anchors-2026-12-08",
       "title": "Frontier AI models, 2025-2026: Artificial Analysis scores and costs of Google's Gemini models and peers, with capital-spending, training-run and trend-rate anchors",
       "description": "Two small tables compiled by hand on 8 December 2026, every row with its source. model_observations.csv holds the Artificial Analysis Intelligence Index score, cost per index task and token prices of Gemini 3 Pro, 3 Flash, 3.5 Flash, 4 Argon, 4 Carbon and 4 Neon and of GPT-6 Astra, as published on given dates. anchors.csv holds scalar figures used beside them - Alphabet's capital expenditure and guidance, the DeepSeek-V3 training run, Epoch AI's trend rates for prices, compute and training costs, and Artificial Analysis coding-agent costs. Compiled for the Medium-Blog study second-mover-cost.",
@@ -1450,6 +1555,27 @@
         "redistribution": "allowed"
       },
       "path": "datasets/ine-portugal-new-lease-rents"
+    },
+    {
+      "id": "irs-soi-state-migration-2015-2024",
+      "title": "IRS SOI state migration, filing-year pairs 2015–2016 to 2023–2024",
+      "description": "Public aggregate state inflow and outflow tables, plus state-level gross migration income and age breakdowns. Preserve suppression and aggregate rows. Matched-return coverage changed in 2022–2023. Filing years are not Census periods.",
+      "domain": [
+        "migration",
+        "income",
+        "united-states"
+      ],
+      "snapshot": "IRS SOI state migration, filing-year pairs 2015–2016 to 2023–2024; exact acquisition receipt SHA-256 8b842987f115557bfc6512bb8ae5bd30ab2652894c4991456fd44faf5bf79803",
+      "source": {
+        "publisher": "Internal Revenue Service, Statistics of Income",
+        "url": "https://www.irs.gov/statistics/soi-tax-stats-migration-data"
+      },
+      "license": {
+        "name": "U.S. federal government work (public domain)",
+        "url": "https://www.law.cornell.edu/uscode/text/17/105",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/irs-soi-state-migration-2015-2024"
     },
     {
       "id": "low-carbon-london-dtou-price-schedule-2013-2026-12-07",
@@ -2090,6 +2216,27 @@
         "redistribution": "allowed"
       },
       "path": "datasets/structural-break-ar1-benchmark-2026"
+    },
+    {
+      "id": "taxmath-income-tax-v9",
+      "title": "TaxMath income tax tables, version 9 (2026-11-26)",
+      "description": "Original jurisdiction, bracket and source CSVs with publisher release manifest. Single-filer schedules in nominal local currency; decimal rates. Use only relevant US state observations and review source citations and data statuses. The release starts in 2022, not 2014.",
+      "domain": [
+        "taxation",
+        "income",
+        "united-states"
+      ],
+      "snapshot": "TaxMath income tax tables, version 9 (2026-11-26); exact acquisition receipt SHA-256 aec5bd239132325151d070fccd5fa11e4c4222aba4c5b01e2865c56043be8826",
+      "source": {
+        "publisher": "TaxMath",
+        "url": "https://taxmath.org/data/v9/"
+      },
+      "license": {
+        "name": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/taxmath-income-tax-v9"
     },
     {
       "id": "tennessee-project-star",

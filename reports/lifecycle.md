@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **109**
-- Active: **109**
+- Canonical datasets: **116**
+- Active: **116**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -22,12 +22,16 @@ and the committed consumer catalog. Do not edit it by hand.
 | Dataset | Status | Direct replacement | Preferred dataset | Consumers | Migration needed |
 | --- | --- | --- | --- | ---: | ---: |
 | `alfani-schifano-wealth-top10` | active | -- | alfani-schifano-wealth-top10 | 0 | 0 |
+| `bea-state-regional-price-parities-2026-12-09` | active | -- | bea-state-regional-price-parities-2026-12-09 | 0 | 0 |
 | `bls-cpi-rent-us-metros` | active | -- | bls-cpi-rent-us-metros | 1 | 0 |
 | `bnetza-kraftwerksliste-2026-12-08` | active | -- | bnetza-kraftwerksliste-2026-12-08 | 0 | 0 |
 | `bnetza-onshore-wind-tenders-2026-12-06` | active | -- | bnetza-onshore-wind-tenders-2026-12-06 | 0 | 0 |
 | `boem-gulf-of-mexico-lease-sale-bids-2026-12-02` | active | -- | boem-gulf-of-mexico-lease-sale-bids-2026-12-02 | 1 | 0 |
 | `boem-offshore-wind-lease-sales-2026-12-06` | active | -- | boem-offshore-wind-lease-sales-2026-12-06 | 0 | 0 |
 | `census-acs-housing-costs-msa` | active | -- | census-acs-housing-costs-msa | 1 | 0 |
+| `census-state-population-vintage-2020` | active | -- | census-state-population-vintage-2020 | 0 | 0 |
+| `census-state-population-vintage-2025` | active | -- | census-state-population-vintage-2025 | 0 | 0 |
+| `census-state-tax-collections-2025` | active | -- | census-state-tax-collections-2025 | 0 | 0 |
 | `desnz-final-uk-ghg-emissions-1990-2024-by-source` | active | -- | desnz-final-uk-ghg-emissions-1990-2024-by-source | 0 | 0 |
 | `detroit-berlin-techno-heritage-2026-12-02` | active | -- | detroit-berlin-techno-heritage-2026-12-02 | 1 | 0 |
 | `dgfip-dmto-rate-table-2025-04-01-archived` | active | -- | dgfip-dmto-rate-table-2025-04-01-archived | 1 | 0 |
@@ -77,6 +81,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-unemployment-gross-debt-2026-12-08` | active | -- | eurostat-unemployment-gross-debt-2026-12-08 | 2 | 0 |
 | `eurostat-urban-audit-cities-fuas-2026-12-01` | active | -- | eurostat-urban-audit-cities-fuas-2026-12-01 | 1 | 0 |
 | `eurostat-wages-house-prices-2026-12-07` | active | -- | eurostat-wages-house-prices-2026-12-07 | 2 | 0 |
+| `fhfa-state-all-transactions-hpi-2026-12-09` | active | -- | fhfa-state-all-transactions-hpi-2026-12-09 | 0 | 0 |
 | `frontier-model-price-anchors-2026-12-08` | active | -- | frontier-model-price-anchors-2026-12-08 | 1 | 0 |
 | `geonames-cities15000-2026-12-07` | active | -- | geonames-cities15000-2026-12-07 | 0 | 0 |
 | `house-techno-origins-and-earnings-2026-12-01` | active | -- | house-techno-origins-and-earnings-2026-12-01 | 1 | 0 |
@@ -87,6 +92,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `ine-portugal-municipal-infrastructure-2026-12-01` | active | -- | ine-portugal-municipal-infrastructure-2026-12-01 | 1 | 0 |
 | `ine-portugal-municipal-population-2023` | active | -- | ine-portugal-municipal-population-2023 | 1 | 0 |
 | `ine-portugal-new-lease-rents` | active | -- | ine-portugal-new-lease-rents | 0 | 0 |
+| `irs-soi-state-migration-2015-2024` | active | -- | irs-soi-state-migration-2015-2024 | 0 | 0 |
 | `low-carbon-london-dtou-price-schedule-2013-2026-12-07` | active | -- | low-carbon-london-dtou-price-schedule-2013-2026-12-07 | 0 | 0 |
 | `maddison-project-database-2023` | active | -- | maddison-project-database-2023 | 0 | 0 |
 | `mastr-solar-units-extract-2026-10-01` | active | -- | mastr-solar-units-extract-2026-10-01 | 0 | 0 |
@@ -116,6 +122,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `shi-2026-ssb-adhd-study-estimates` | active | -- | shi-2026-ssb-adhd-study-estimates | 1 | 0 |
 | `sports-franchise-relocation-1950-2025` | active | -- | sports-franchise-relocation-1950-2025 | 1 | 0 |
 | `structural-break-ar1-benchmark-2026` | active | -- | structural-break-ar1-benchmark-2026 | 1 | 0 |
+| `taxmath-income-tax-v9` | active | -- | taxmath-income-tax-v9 | 0 | 0 |
 | `tennessee-project-star` | active | -- | tennessee-project-star | 1 | 0 |
 | `ucdp-ged-25-1` | active | -- | ucdp-ged-25-1 | 1 | 0 |
 | `uk-farmland-tenure-finance-insolvency-2026-12-11` | active | -- | uk-farmland-tenure-finance-insolvency-2026-12-11 | 0 | 0 |

@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **109**
-- Canonical byte-archive eligible: **109**
+- Canonical datasets: **116**
+- Canonical byte-archive eligible: **116**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **187**
 - Legacy packages (metadata-only): **2**
@@ -18,12 +18,16 @@ the recorded upstream licence/terms.
 | Dataset | Eligibility | Redistribution | Licence |
 | --- | --- | --- | --- |
 | `alfani-schifano-wealth-top10` | eligible | allowed | CC0 1.0 (DataverseNL release 1.2) |
+| `bea-state-regional-price-parities-2026-12-09` | eligible | allowed | U.S. federal government work (public domain) |
 | `bls-cpi-rent-us-metros` | eligible | allowed | U.S. Government work, public domain (17 U.S.C. 105) |
 | `bnetza-kraftwerksliste-2026-12-08` | eligible | allowed | Datenlizenz Deutschland – Namensnennung – Version 2.0 (the Bundesnetzagentur licenses its .xls, .xlsx and .csv data under it unless otherwise indicated) |
 | `bnetza-onshore-wind-tenders-2026-12-06` | eligible | allowed | Datenlizenz Deutschland – Namensnennung – Version 2.0 for the .xlsx statistics, Creative Commons Namensnennung-Keine Bearbeitung 4.0 (CC BY-ND 4.0) for the results page, both under the legal notice of the Bundesnetzagentur |
 | `boem-gulf-of-mexico-lease-sale-bids-2026-12-02` | eligible | allowed | U.S. federal government work (generally public domain) |
 | `boem-offshore-wind-lease-sales-2026-12-06` | eligible | allowed | U.S. federal government work (generally public domain) |
 | `census-acs-housing-costs-msa` | eligible | allowed | U.S. Government work, public domain (17 U.S.C. 105) |
+| `census-state-population-vintage-2020` | eligible | allowed | U.S. federal government work (public domain) |
+| `census-state-population-vintage-2025` | eligible | allowed | U.S. federal government work (public domain) |
+| `census-state-tax-collections-2025` | eligible | allowed | U.S. federal government work (public domain) |
 | `desnz-final-uk-ghg-emissions-1990-2024-by-source` | eligible | allowed | Open Government Licence v3.0 |
 | `detroit-berlin-techno-heritage-2026-12-02` | eligible | allowed | CC BY 4.0 |
 | `dgfip-dmto-rate-table-2025-04-01-archived` | eligible | allowed | Licence Ouverte / Open Licence 2.0 (Etalab), per the impots.gouv.fr legal notice |
@@ -73,6 +77,7 @@ the recorded upstream licence/terms.
 | `eurostat-unemployment-gross-debt-2026-12-08` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-urban-audit-cities-fuas-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-wages-house-prices-2026-12-07` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
+| `fhfa-state-all-transactions-hpi-2026-12-09` | eligible | allowed | U.S. federal government work (public domain) |
 | `frontier-model-price-anchors-2026-12-08` | eligible | allowed | Facts from the cited sources with attribution to each; compilation under CC BY 4.0 |
 | `geonames-cities15000-2026-12-07` | eligible | allowed | CC BY 4.0 |
 | `house-techno-origins-and-earnings-2026-12-01` | eligible | allowed | CC BY 4.0 |
@@ -83,6 +88,7 @@ the recorded upstream licence/terms.
 | `ine-portugal-municipal-infrastructure-2026-12-01` | eligible | allowed | CC BY 4.0 (INE statistical information) |
 | `ine-portugal-municipal-population-2023` | eligible | allowed | CC BY 4.0 (INE statistical information) |
 | `ine-portugal-new-lease-rents` | eligible | allowed | CC BY 4.0 (INE statistical information) |
+| `irs-soi-state-migration-2015-2024` | eligible | allowed | U.S. federal government work (public domain) |
 | `low-carbon-london-dtou-price-schedule-2013-2026-12-07` | eligible | allowed | CC BY 4.0 |
 | `maddison-project-database-2023` | eligible | allowed | CC BY 4.0 (Maddison Project Database 2023) |
 | `mastr-solar-units-extract-2026-10-01` | eligible | allowed | Datenlizenz Deutschland - Namensnennung - Version 2.0 (dl-de/by-2-0) |
@@ -112,6 +118,7 @@ the recorded upstream licence/terms.
 | `shi-2026-ssb-adhd-study-estimates` | eligible | allowed | CC BY 4.0 (article and attributed table transcription) |
 | `sports-franchise-relocation-1950-2025` | eligible | allowed | CC BY 4.0 |
 | `structural-break-ar1-benchmark-2026` | eligible | allowed | CC BY 4.0 |
+| `taxmath-income-tax-v9` | eligible | allowed | Creative Commons Attribution 4.0 International (CC BY 4.0) |
 | `tennessee-project-star` | eligible | allowed | GPL-2 | GPL-3 (R package AER, GPL (>= 2)) |
 | `ucdp-ged-25-1` | eligible | allowed | CC BY 4.0 |
 | `uk-farmland-tenure-finance-insolvency-2026-12-11` | eligible | allowed | Open Government Licence v3.0 |
