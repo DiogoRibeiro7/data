@@ -107,3 +107,27 @@ permission remains unresolved. Do not expose these bytes through the
 canonical mirror or public API. Next, inspect the nested JSON schema
 and release metadata, validate group/date/unit keys and wealth
 definitions, and independently reproduce the historical chart.
+
+## Pinned JSON structural review
+
+The [inspection workflow](../../.github/workflows/inspect-realtime-inequality-snapshot.yml)
+uses the existing immutable acquisition contract, verifies all three
+file lengths and SHA-256 hashes, rejects redirects and duplicate JSON
+keys, and reports nested field names, types and array dimensions.
+For recognized tabular encodings, the review reports candidate date/unit/group
+keys, missing and nonnumeric wealth, and paired total/top 0.01% monthly
+coverage against January 1976 through September 2026 (609 months).
+Net wealth may be negative; this is not automatically an error.
+
+Unknown layouts are explicitly labelled schema-mapping-required. A
+successful run means identity and structural review completed, not
+that the economic definitions or candidate grain have been validated.
+Do not calculate wealth shares or combine vintage series until the
+actual schema and total-versus-mean wealth definitions are confirmed.
+
+The PR workflow uses only the pinned public upstream URLs, has no
+secrets, and retains only a metadata receipt. If the live source has
+changed, it fails rather than substituting a later vintage. For the
+same inspection on a private R2 restore, run the script with
+`--source-dir <restored-folder> --output <receipt-folder>`.
+No raw observations, shares or source payloads are published.
