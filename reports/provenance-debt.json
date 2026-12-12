@@ -498,6 +498,38 @@
       "title": "IMPIC Portal BASE public housing works contracts and signed documents"
     },
     {
+      "age_days": 1,
+      "blocker_category": "authoritative-source-identity",
+      "blocker_summary": "The actual financial returns, access arrangements, historic coverage and release terms have not been obtained; the mandatory reporting obligation is verified.",
+      "evidence_count": 2,
+      "id": "liga-portugal-match-financial-returns",
+      "last_reviewed": "2026-12-10",
+      "layer": "external",
+      "next_action": "Find any legitimately public fixture-level financial release or approved access path; establish season coverage, definitions, licensing and exact source identity. If none is available, retain the gap rather than substitute attendance or listed ticket prices for receipts.",
+      "path": "external/liga-portugal-match-financial-returns/metadata.yaml",
+      "redistribution": "unresolved",
+      "review_status": "actionable",
+      "structured_evidence": true,
+      "terminal": false,
+      "title": "Liga Portugal match financial returns (Article 100, 2025/26 competition regulations)"
+    },
+    {
+      "age_days": 1,
+      "blocker_category": "redistribution-rights",
+      "blocker_summary": "Document-level reuse rights, exact source inventory and a harmonised club-season panel have not been established.",
+      "evidence_count": 5,
+      "id": "liga-portugal-professional-football-financial-reports",
+      "last_reviewed": "2026-12-10",
+      "layer": "external",
+      "next_action": "Inventory yearbook and official SAD annual-report versions, resolve access and reuse terms, review exact source pages, then extract only verified figures with accounting definitions and immutable file fingerprints.",
+      "path": "external/liga-portugal-professional-football-financial-reports/metadata.yaml",
+      "redistribution": "unresolved",
+      "review_status": "actionable",
+      "structured_evidence": true,
+      "terminal": false,
+      "title": "Portuguese professional football yearbooks and SAD financial statements"
+    },
+    {
       "age_days": 6,
       "blocker_category": "authoritative-source-identity",
       "blocker_summary": "The bytes are a CSV conversion of the lme4 data object made by Rdatasets, not the data/cbpp.rda file shipped in the lme4 source package; the two were not compared. A Laplace fit to the CSV reproduces lme4's published estimates to the fourth decimal.",
@@ -1170,6 +1202,22 @@
       "title": "Metro do Porto whole-network validations (2022–2024)"
     },
     {
+      "age_days": 1,
+      "blocker_category": "exact-snapshot-identity",
+      "blocker_summary": "No verified dated contract-level inventory or harmonised domestic-rights series has been acquired; some terms are bundled or undisclosed.",
+      "evidence_count": 4,
+      "id": "portugal-football-audiovisual-contract-disclosures",
+      "last_reviewed": "2026-12-10",
+      "layer": "external",
+      "next_action": "Collect exact official issuer releases and regulatory records, record signature, effective dates, duration, parties, bundles, revisions and disclosed annual payments; check rights and provenance before curating. Keep commercial terms that are not public missing.",
+      "path": "external/portugal-football-audiovisual-contract-disclosures/metadata.yaml",
+      "redistribution": "unresolved",
+      "review_status": "actionable",
+      "structured_evidence": true,
+      "terminal": false,
+      "title": "Portuguese football audiovisual rights contracts and market disclosures"
+    },
+    {
       "age_days": null,
       "blocker_category": null,
       "blocker_summary": "Structured resolution evidence not yet recorded.",
@@ -1572,21 +1620,21 @@
   ],
   "schema_version": 1,
   "summary": {
-    "actionable_count": 45,
+    "actionable_count": 48,
     "by_blocker_category": {
-      "authoritative-source-identity": 16,
+      "authoritative-source-identity": 17,
       "dataset-vs-repository-licence-scope": 5,
       "derived-lineage": 4,
-      "exact-snapshot-identity": 5,
+      "exact-snapshot-identity": 6,
       "historical-export-route": 1,
-      "redistribution-rights": 57,
+      "redistribution-rights": 58,
       "unstructured": 10
     },
-    "external_count": 96,
+    "external_count": 99,
     "legacy_count": 2,
-    "structured_count": 88,
+    "structured_count": 91,
     "terminal_count": 43,
-    "total_debt": 98,
+    "total_debt": 101,
     "unstructured_count": 10
   }
 }

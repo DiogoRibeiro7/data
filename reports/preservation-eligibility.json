@@ -1508,6 +1508,18 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "liga-portugal-match-financial-returns",
+      "metadata_path": "external/liga-portugal-match-financial-returns/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "liga-portugal-professional-football-financial-reports",
+      "metadata_path": "external/liga-portugal-professional-football-financial-reports/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "lme4-cbpp",
       "metadata_path": "external/lme4-cbpp/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1880,6 +1892,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "portugal-football-audiovisual-contract-disclosures",
+      "metadata_path": "external/portugal-football-audiovisual-contract-disclosures/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "princeton-wordnet-3-0",
       "metadata_path": "external/princeton-wordnet-3-0/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -2145,8 +2163,8 @@
     "canonical_byte_archive_eligible_count": 109,
     "canonical_dataset_count": 109,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 184,
-    "external_source_count": 184,
+    "external_metadata_only_count": 187,
+    "external_source_count": 187,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

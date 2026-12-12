@@ -3,23 +3,23 @@
 This file is generated deterministically from committed external and legacy metadata.
 Do not edit it by hand.
 
-- Total debt items: **98**
-- External records: **96**
+- Total debt items: **101**
+- External records: **99**
 - Legacy packages: **2**
-- Structured evidence: **88**
+- Structured evidence: **91**
 - Unstructured debt: **10**
-- Actionable: **45**
+- Actionable: **48**
 - Terminal: **43**
 - Age reference date: **2026-12-11**
 
 ## Blocker categories
 
-- `authoritative-source-identity`: **16**
+- `authoritative-source-identity`: **17**
 - `dataset-vs-repository-licence-scope`: **5**
 - `derived-lineage`: **4**
-- `exact-snapshot-identity`: **5**
+- `exact-snapshot-identity`: **6**
 - `historical-export-route`: **1**
-- `redistribution-rights`: **57**
+- `redistribution-rights`: **58**
 - `unstructured`: **10**
 
 ## Queue
@@ -57,6 +57,8 @@ Do not edit it by hand.
 | external | `ihru-housing-needs-2018` | terminal | IHRU publicly listed the rehousing-needs report, but the originally pinned PDF now relies on an archival capture and no applicable grant for mirroring the report or municipality-level transcription is verified. | 2026-10-31 | 41 | 2 | unresolved | Keep this historical baseline as a linked external source and reassess only if IHRU publishes applicable redistribution terms for the annex. |
 | external | `ihru-primeiro-direito-costs-2020` | terminal | The official programme execution report is public, but no report-specific permission to republish the PDF or transcribed benchmark tables as a canonical registry dataset has been verified. | 2026-10-31 | 41 | 1 | unresolved | Retain the provenance record only unless explicit reuse terms and verified current cost comparability justify canonical promotion. |
 | external | `impic-base-housing-works-contracts` | actionable | IMPIC's public-domain label applies to its published bulk contracts dataset, while the research project pins individual Portal BASE detail records and signed contract PDFs. Cross-scope rights and exact data identity have not been established for all downstream files. | 2026-10-31 | 41 | 3 | unresolved | Reconcile selected contract IDs and fields against a dated, hashed IMPIC dados.gov.pt bulk export and its published licence. Review signed PDFs separately; promote only licensed structured fields if a pinned consumer contract and reproducible extraction exist. |
+| external | `liga-portugal-match-financial-returns` | actionable | The actual financial returns, access arrangements, historic coverage and release terms have not been obtained; the mandatory reporting obligation is verified. | 2026-12-10 | 1 | 2 | unresolved | Find any legitimately public fixture-level financial release or approved access path; establish season coverage, definitions, licensing and exact source identity. If none is available, retain the gap rather than substitute attendance or listed ticket prices for receipts. |
+| external | `liga-portugal-professional-football-financial-reports` | actionable | Document-level reuse rights, exact source inventory and a harmonised club-season panel have not been established. | 2026-12-10 | 1 | 5 | unresolved | Inventory yearbook and official SAD annual-report versions, resolve access and reuse terms, review exact source pages, then extract only verified figures with accounting definitions and immutable file fingerprints. |
 | external | `lme4-cbpp` | actionable | The bytes are a CSV conversion of the lme4 data object made by Rdatasets, not the data/cbpp.rda file shipped in the lme4 source package; the two were not compared. A Laplace fit to the CSV reproduces lme4's published estimates to the fourth decimal. | 2026-12-05 | 6 | 2 | allowed | Compare the CSV with data(cbpp) from a pinned lme4 release before any canonical promotion. |
 | external | `lme4-toenail` | actionable | The bytes are a CSV conversion of the lme4 data object made by Rdatasets, not the data/toenail.rda file shipped in the lme4 source package; the two were not compared. | 2026-12-05 | 6 | 2 | allowed | Compare the CSV with data(toenail) from a pinned lme4 release, then decide whether to pin the CRAN mirror of lme4 instead. |
 | external | `m5-forecasting-accuracy` | terminal | The official Kaggle data page says "Subject to Competition Rules" and requires users to accept those rules before viewing or downloading files. This is not documented permission for the registry to redistribute the original retail observations. Canonical byte preservation therefore remains out of scope. | 2026-10-31 | 41 | 4 | unresolved | Keep acquisition user-initiated and local to the benchmark project. Revisit central redistribution only with an explicit rights grant for these competition files and a verified file-version and checksum record. |
@@ -99,6 +101,7 @@ Do not edit it by hand.
 | external | `porto-metro-gtfs-2026-09-07` | actionable | A historical Porto open-data catalog tagged this dataset CC0, but the current migrated listing did not expose a clearly linked licence for the exact 7 September 2026 ZIP; carryover of the old licence is unverified. | 2026-10-30 | 42 | 2 | unresolved | Verify the migrated portal's machine-readable licence metadata or obtain publisher confirmation for the dated ZIP before canonical promotion. |
 | external | `porto-metro-line-b-validations-2015` | terminal | The infographic attributes the original counts to Metro do Porto and is published by PÚBLICO, but no source-specific licence for republishing its chart or a dataset derived from its transcription has been identified. | 2026-10-30 | 42 | 1 | unresolved | Retain the metadata-only record unless Metro do Porto or PÚBLICO provides express reuse terms for the exact underlying table or chart. |
 | external | `porto-metro-network-validations-2022-2024` | terminal | The operator's public sustainability report contains the rounded figures, but no explicit permission for redistributing the transcribed series as canonical dataset bytes has been established for this report. | 2026-10-30 | 42 | 1 | unresolved | Maintain metadata-only status unless operator-specific dataset reuse terms covering the figures are established. |
+| external | `portugal-football-audiovisual-contract-disclosures` | actionable | No verified dated contract-level inventory or harmonised domestic-rights series has been acquired; some terms are bundled or undisclosed. | 2026-12-10 | 1 | 4 | unresolved | Collect exact official issuer releases and regulatory records, record signature, effective dates, duration, parties, bundles, revisions and disclosed annual payments; check rights and provenance before curating. Keep commercial terms that are not public missing. |
 | external | `reading-era5-country-energy-1979-2019` | — | Structured resolution evidence not yet recorded. | — | — | 0 | unresolved | Backfill structured resolution evidence. |
 | external | `realtime-inequality-us-wealth` | actionable | The exact current website aggregate export and its file-specific redistribution basis have not been verified. | 2026-12-11 | 0 | 5 | unresolved | Identify the official aggregate export route and exact vintage, inspect the export's schema and terms, and obtain SHA-256 and size. Record source-specific exclusions before canonical approval. |
 | external | `repdem-basic-election-2026-10` | terminal | Neither the REPDEM release page nor Demscore's REPDEM static-dataset page states a licence or terms of use. Both ask only for a citation, and Demscore's site is marked All Rights Reserved, so redistribution is not permitted without written permission from the authors. | 2026-12-10 | 1 | 3 | unresolved | If an article starts reading REPDEM, pin the exact files in its contract and keep a private R2 copy through private-backups/. Store the bytes in this registry only after the authors grant redistribution in writing. |

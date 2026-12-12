@@ -1361,6 +1361,38 @@
       "path": "external/lbnl-tracking-the-sun"
     },
     {
+      "id": "liga-portugal-match-financial-returns",
+      "title": "Liga Portugal match financial returns (Article 100, 2025/26 competition regulations)",
+      "publisher": "Liga Portuguesa de Futebol Profissional and reporting clubs",
+      "source_url": "https://ligaportugalstorage.blob.core.windows.net/backoffice/assets/Regulamento_das_competicoes_2025_26_a5c7fe7c6f.pdf",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/liga-portugal-match-financial-returns",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "authoritative-source-identity"
+      }
+    },
+    {
+      "id": "liga-portugal-professional-football-financial-reports",
+      "title": "Portuguese professional football yearbooks and SAD financial statements",
+      "publisher": "Liga Portugal; individual sports companies; EY for earlier yearbooks",
+      "source_url": "https://www.ligaportugal.pt/press-releases/366/anuario-do-futebol-profissional-2024-25",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/liga-portugal-professional-football-financial-reports",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
       "id": "lme4-cbpp",
       "title": "Contagious bovine pleuropneumonia in 15 Ethiopian herds (Lesnoff et al. 2004): 56 herd-periods of serological incidence, from the R package lme4 via a pinned Rdatasets CSV",
       "publisher": "Data from Lesnoff, Laval, Bonnet, Abdicho, Workalemahu, Kifle, Peyraud, Lancelot and Thiaucourt (2004); R package lme4 (Bates, Maechler, Bolker, Walker and others); CSV conversion by Rdatasets (Vincent Arel-Bundock)",
@@ -2420,6 +2452,22 @@
         "review_status": "terminal",
         "terminal": true,
         "blocker_category": "redistribution-rights"
+      }
+    },
+    {
+      "id": "portugal-football-audiovisual-contract-disclosures",
+      "title": "Portuguese football audiovisual rights contracts and market disclosures",
+      "publisher": "Autoridade da Concorrência; Liga Portugal; CMVM issuers and operators",
+      "source_url": "https://www.concorrencia.pt/index.php/pt/artigos/adc-emite-parecer-sobre-modelo-de-comercializacao-dos-direitos-audiovisuais-das-competicoes",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/portugal-football-audiovisual-contract-disclosures",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "exact-snapshot-identity"
       }
     },
     {
