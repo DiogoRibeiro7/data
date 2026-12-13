@@ -18,7 +18,7 @@ usage:
     to mirror the aggregate workbooks from their public availability.
 resolution:
   review_status: actionable
-  last_reviewed: 2026-12-11
+  last_reviewed: 2026-12-12
   blocker_category: redistribution-rights
   blocker_summary: File-specific redistribution permission for the published aggregate workbook has not been established.
   evidence:
@@ -31,7 +31,7 @@ resolution:
     SHA-256 were captured in workflow run 48873284636 on 2026-12-11. The published QJE article
     and later DINA series are not evidence of a licence for this workbook.
   next_action: >-
-    Preserve the pinned aggregate workbook in the owner's private R2 backup;
-    seek file-specific reuse terms or author permission before canonical
+    The pinned workbook is already preserved in private R2 (run 48950223571).
+    Seek file-specific reuse terms or author permission before canonical
     promotion. Keep the 2022 DINA workbook and WID release distinct.
   terminal: false

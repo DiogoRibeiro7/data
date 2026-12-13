@@ -28,3 +28,11 @@ backup is proposed solely for the owner's research reproducibility,
 with no canonical public copy. No microdata is included in the request.
 The 2022 release, historical 2016 estimates and live Realtime
 Inequality releases are separate sources. See [issue #427](https://github.com/DiogoRibeiro7/data/issues/427).
+
+## Private preservation confirmed
+
+[Backup run 48950223571](https://github.com/DiogoRibeiro7/data/actions/runs/48950223571)
+completed successfully on 12 December 2026 and stored this pinned workbook.
+See the [private wealth snapshot restoration guide](../../private-backups/README.md#us-wealth-research-snapshots).
+The byte-preservation step is complete; historical observation-level validation
+and file-specific public redistribution permission remain unresolved.

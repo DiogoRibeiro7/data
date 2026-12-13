@@ -28,16 +28,22 @@ resolution:
     - "https://github.com/thomasblanchet/real-time-inequality/blob/main/LICENSE.txt"
     - "https://www.nber.org/papers/w30229"
     - "https://github.com/DiogoRibeiro7/data/actions/runs/48956275908"
+    - "https://github.com/DiogoRibeiro7/data/actions/runs/48969873326"
+    - "https://github.com/DiogoRibeiro7/data/actions/runs/48970193762"
+    - "https://github.com/DiogoRibeiro7/data/actions/runs/49001195273"
   reviewer_note: >-
     The official portal's network responses identify the November 25, 2026
     release, with monthly estimates reported through September 2026. The
     aggregate database, population/deflator and release metadata JSON files
-    have observed sizes and SHA-256 pins. Their nested JSON schemas and
-    observation coverage still need inspection. The 2022 package licence
-    alone does not establish that this release is covered.
+    have verified private R2 backups. Structural review confirms 29,232
+    records across 609 months, 16 groups and three unit definitions.
+    All 12,789 aggregate wealth identities pass. Population fraction and
+    partition checks remain unresolved, so only conditional publisher-labelled
+    aggregate shares are supported. The 2022 package licence alone does
+    not establish that this release is covered.
   next_action: >-
-    Preserve the three pinned public aggregate release files in private R2
-    for the owner's research only, inspect the nested schema and actual
-    observation coverage, and review file-specific licence scope before
-    canonical promotion. Exclude the labour and projection feeds.
+    Use the already preserved private R2 snapshot for research restoration.
+    Resolve population semantics before approving percentile membership or
+    per-person measures; investigate file-specific licence scope before
+    any canonical promotion. Keep other vintages, labour and projections separate.
   terminal: false

@@ -57,3 +57,11 @@ or a public redistribution licence. The proposed private R2 backup uses
 the existing checksum-gated restricted preservation workflow. Neither
 workbook will enter public Git, the canonical mirror or the public API.
 No active research consumer is claimed at this stage.
+
+## Private preservation confirmed
+
+[Backup run 48950223571](https://github.com/DiogoRibeiro7/data/actions/runs/48950223571)
+completed successfully on 12 December 2026 and stored this pinned workbook.
+See the [private wealth snapshot restoration guide](../../private-backups/README.md#us-wealth-research-snapshots).
+The byte-preservation step is complete; historical observation-level validation
+and file-specific public redistribution permission remain unresolved.
