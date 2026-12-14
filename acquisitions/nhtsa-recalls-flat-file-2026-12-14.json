@@ -1,0 +1,11 @@
+{
+  "dataset_id": "nhtsa-recalls-flat-file-2026-12-14",
+  "external_record": "nhtsa-recalls-flat-file",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/data/7dd1381f9ee1e4654e42dd59eb76bbc45a6085ad/acquisitions/contracts/nhtsa-recalls-flat-file-2026-12-14.json",
+  "domain": [
+    "transport",
+    "safety",
+    "survival"
+  ],
+  "allow_revised": true
+}
