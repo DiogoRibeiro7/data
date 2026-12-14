@@ -1,0 +1,64 @@
+schema_version: 1
+status: external-reference
+id: uci-wine-quality-pmlb
+title: "UCI Wine Quality (red and white Vinho Verde), PMLB copies"
+publisher: "UCI Machine Learning Repository; P. Cortez, A. Cerdeira, F. Almeida, T. Matos and J. Reis (University of Minho and the Vinho Verde wine commission); tab-separated copies by the PMLB project"
+source_url: "https://archive.ics.uci.edu/dataset/186/wine+quality"
+doi: "10.24432/C56S3T"
+source_commit: "7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68"
+source_path: "datasets/wine_quality_red/wine_quality_red.tsv.gz, datasets/wine_quality_white/wine_quality_white.tsv.gz"
+license:
+  name: "CC BY 4.0"
+  url: "https://creativecommons.org/licenses/by/4.0/"
+redistribution: permitted-with-attribution
+storage: third-party-mirror
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: permitted-with-attribution
+  attribution_required: true
+  note: >-
+    1,599 red and 4,898 white wines, eleven physicochemical measurements and the sensory quality score
+    (median of at least three expert evaluations, 0 to 10; PMLB names it target). The tables contain 240
+    and 937 exact duplicate rows. Read from the PMLB repository at commit
+    7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68 through GitHub's Git LFS media endpoint; the SHA-256 below
+    equals the LFS object id. Cite Cortez, P., Cerdeira, A., Almeida, F., Matos, T. and Reis, J. (2009),
+    Modeling wine preferences by data mining from physicochemical properties, Decision Support Systems
+    47(4), 547-553, doi:10.1016/j.dss.2009.05.016; the dataset, UCI Machine Learning Repository,
+    doi:10.24432/C56S3T; and Romano et al. (2021), PMLB v1.0. No bytes are mirrored here. The copy kept
+    in nosql-databases-labs (record nosql-labs-wine-quality) is a different, unresolved copy and is not
+    used by this consumer.
+consumers:
+  - medium-blog/lgt-tabular
+resolution:
+  review_status: actionable
+  last_reviewed: 2026-12-11
+  blocker_category: derived-lineage
+  blocker_summary: >-
+    PMLB converted the UCI CSV files to tab-separated tables and renamed quality to target; the
+    conversion was not re-derived from the UCI files here.
+  evidence:
+    - "https://github.com/EpistasisLab/pmlb/tree/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/wine_quality_red"
+    - "https://github.com/EpistasisLab/pmlb/tree/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/wine_quality_white"
+    - "https://archive.ics.uci.edu/dataset/186/wine+quality"
+  next_action: >-
+    Re-derive both tables from winequality-red.csv and winequality-white.csv on UCI before any
+    canonical promotion.
+  terminal: false
+medium_blog:
+  contracts:
+    - folder: lgt-tabular
+      contract: data_sources/pmlb-wine-quality-lgt-tabular.json
+      branch: lgt-real-data
+      uses: >-
+        all twelve columns after removing exact duplicates, to test synthetic tabular generators
+        (real-data validation of Part 4 of Generative Modelling Beyond Neural Networks)
+  retrieved: "2026-12-11"
+  files:
+    - path: "raw/wine_quality_red.tsv.gz"
+      url: "https://media.githubusercontent.com/media/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/wine_quality_red/wine_quality_red.tsv.gz"
+      bytes: 23999
+      sha256: "6402396156d04f7269074f4e58fa40ad1147f9298179bf388962d6ef9f916824"
+    - path: "raw/wine_quality_white.tsv.gz"
+      url: "https://media.githubusercontent.com/media/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/wine_quality_white/wine_quality_white.tsv.gz"
+      bytes: 70816
+      sha256: "0d39f17afc3a1712bd6c460aa941aed7835b3feb142538adfdd31ddc2451d60d"

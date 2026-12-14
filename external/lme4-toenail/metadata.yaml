@@ -27,6 +27,7 @@ usage:
     mirrored here.
 consumers:
   - medium-blog/glmm-laplace-vs-quadrature
+  - medium-blog/lgt-bayesian-posterior
 resolution:
   review_status: actionable
   last_reviewed: 2026-12-05

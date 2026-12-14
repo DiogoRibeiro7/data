@@ -19,6 +19,12 @@ commit `b2c0d46` and checks each against a SHA-256 in its `digests.txt`. It
 compares a single PCA monitor with monitors that remove the operating point,
 leaving one run out at a time.
 
+`medium-blog/lgt-change-point` and `medium-blog/lgt-anomaly-detection` read the
+same 35 files with the same digests through `data_sources/skab-lgt-change-point.json`
+and `data_sources/skab-lgt-anomaly-detection.json`. They test change and anomaly
+detectors built on lifted Gaussian distances against labelled SKAB faults (real-data
+validation of Parts 3 and 9 of *Generative Modelling Beyond Neural Networks*).
+
 ## Licence and attribution
 
 The repository that contains the data is licensed GPL-3.0. Cite Katser and
