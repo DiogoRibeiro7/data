@@ -618,6 +618,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "gcat-satcat-2026-12-14",
+      "license_name": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "metadata_path": "datasets/gcat-satcat-2026-12-14/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "GCAT: General Catalog of Artificial Space Objects (Jonathan C. McDowell), Standard Satellite Catalog (snapshot 2026-12-14)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "geonames-cities15000-2026-12-07",
       "license_name": "CC BY 4.0",
       "metadata_path": "datasets/geonames-cities15000-2026-12-07/metadata.yaml",
@@ -1529,6 +1538,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "gcat-general-catalog-artificial-space-objects",
+      "metadata_path": "external/gcat-general-catalog-artificial-space-objects/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "geonames-cities",
       "metadata_path": "external/geonames-cities/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -2349,11 +2364,11 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 122,
-    "canonical_dataset_count": 122,
+    "canonical_byte_archive_eligible_count": 123,
+    "canonical_dataset_count": 123,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 199,
-    "external_source_count": 199,
+    "external_metadata_only_count": 200,
+    "external_source_count": 200,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }
