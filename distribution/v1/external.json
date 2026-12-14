@@ -1829,6 +1829,22 @@
       "path": "external/nhanes-celiac-diet-2009-2014"
     },
     {
+      "id": "nhtsa-recalls-flat-file",
+      "title": "NHTSA Office of Defects Investigation: safety recall campaigns, flat file",
+      "publisher": "National Highway Traffic Safety Administration (NHTSA), US Department of Transportation",
+      "source_url": "https://www.nhtsa.gov/nhtsa-datasets-and-apis",
+      "license": {
+        "name": "US public domain (work of the US federal government, 17 U.S.C. 105)",
+        "url": "https://www.usa.gov/publicdomain/label/1.0/"
+      },
+      "redistribution": "public-domain-federal-work",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/survival-analysis-for-data-scientists"
+      ],
+      "path": "external/nhtsa-recalls-flat-file"
+    },
+    {
       "id": "nltk-gutenberg-selections",
       "title": "Project Gutenberg Selections (NLTK corpus gutenberg): 18 public-domain books",
       "publisher": "NLTK Project (nltk_data), texts from Project Gutenberg",
