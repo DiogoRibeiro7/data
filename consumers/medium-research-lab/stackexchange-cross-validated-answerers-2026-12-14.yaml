@@ -1,0 +1,19 @@
+schema_version: 1
+status: active
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+dataset_id: stackexchange-cross-validated-answerers-2026-12-14
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: cec17d76e10eab962bd351f9267b5ee289aa302b
+path: datasets/stackexchange-cross-validated-answerers-2026-12-14/derived/risk_sets_time_varying.csv
+sha256: efdda38c697a5d8ca2a6f3a9704d78c62fc9463e2b51d5de5335e35c7931e43f
+consumer_commit: e148b290b64d477c95d35f0d7717b081c03879ef
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/blob/e148b290b64d477c95d35f0d7717b081c03879ef/studies/statistics/survival-analysis-for-data-scientists/parts/time-varying-immortal-time/inputs.json
+notes: Direct consumption of registry files. Study statistics/survival-analysis-for-data-scientists,
+  part time-varying-immortal-time, merged in lab pull request 74 and repinned on branch
+  research/survival-immortal-time-repin, reads all six aggregate files of this dataset (three
+  risk-set files, cohort totals, monthly activity and the profile) and checks each SHA-256 pinned
+  in the linked inputs.json before reading it. The path in this record is representative. The
+  study rerun on data main cec17d76e10eab962bd351f9267b5ee289aa302b reproduced its results byte
+  for byte, apart from the recorded registry commit.

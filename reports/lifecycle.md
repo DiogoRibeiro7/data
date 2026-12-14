@@ -8,8 +8,8 @@ and the committed consumer catalog. Do not edit it by hand.
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **100**
-- Current consumer relationships: **100**
+- Active consumer relationships: **102**
+- Current consumer relationships: **102**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -22,7 +22,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | Dataset | Status | Direct replacement | Preferred dataset | Consumers | Migration needed |
 | --- | --- | --- | --- | ---: | ---: |
 | `alfani-schifano-wealth-top10` | active | -- | alfani-schifano-wealth-top10 | 0 | 0 |
-| `backblaze-drive-stats-lifetimes-2026-12-14` | active | -- | backblaze-drive-stats-lifetimes-2026-12-14 | 0 | 0 |
+| `backblaze-drive-stats-lifetimes-2026-12-14` | active | -- | backblaze-drive-stats-lifetimes-2026-12-14 | 1 | 0 |
 | `bea-state-regional-price-parities-2026-12-09` | active | -- | bea-state-regional-price-parities-2026-12-09 | 0 | 0 |
 | `bls-cpi-rent-us-metros` | active | -- | bls-cpi-rent-us-metros | 1 | 0 |
 | `bnetza-kraftwerksliste-2026-12-08` | active | -- | bnetza-kraftwerksliste-2026-12-08 | 0 | 0 |
@@ -124,7 +124,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `sfdph-aids-cases-deaths-1980-2025-2026-12-04` | active | -- | sfdph-aids-cases-deaths-1980-2025-2026-12-04 | 1 | 0 |
 | `shi-2026-ssb-adhd-study-estimates` | active | -- | shi-2026-ssb-adhd-study-estimates | 1 | 0 |
 | `sports-franchise-relocation-1950-2025` | active | -- | sports-franchise-relocation-1950-2025 | 1 | 0 |
-| `stackexchange-cross-validated-answerers-2026-12-14` | active | -- | stackexchange-cross-validated-answerers-2026-12-14 | 0 | 0 |
+| `stackexchange-cross-validated-answerers-2026-12-14` | active | -- | stackexchange-cross-validated-answerers-2026-12-14 | 1 | 0 |
 | `structural-break-ar1-benchmark-2026` | active | -- | structural-break-ar1-benchmark-2026 | 1 | 0 |
 | `taxmath-income-tax-v9` | active | -- | taxmath-income-tax-v9 | 0 | 0 |
 | `tennessee-project-star` | active | -- | tennessee-project-star | 1 | 0 |
@@ -231,6 +231,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `world-bank-wdi-gdp-resilience-2026-11-26` | current | `world-bank-wdi-gdp-resilience-2026-11-26` | -- |
 | `medium-blog` | `world-bank-wdi-innovation-convergence-2026-12-07` | current | `world-bank-wdi-innovation-convergence-2026-12-07` | -- |
 | `medium-blog` | `world-bank-wgi-2026-12-01` | current | `world-bank-wgi-2026-12-01` | -- |
+| `medium-research-lab` | `backblaze-drive-stats-lifetimes-2026-12-14` | current | `backblaze-drive-stats-lifetimes-2026-12-14` | -- |
 | `medium-research-lab` | `dgfip-dmto-rate-table-2025-04-01-archived` | current | `dgfip-dmto-rate-table-2025-04-01-archived` | -- |
 | `medium-research-lab` | `dgfip-dmto-rate-table-2025-05-01-archived` | current | `dgfip-dmto-rate-table-2025-05-01-archived` | -- |
 | `medium-research-lab` | `dgfip-dmto-rate-table-2025-06-01-archived` | current | `dgfip-dmto-rate-table-2025-06-01-archived` | -- |
@@ -251,6 +252,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-research-lab` | `oecd-corporate-tax-employer-ssc-2026-12-09` | current | `oecd-corporate-tax-employer-ssc-2026-12-09` | -- |
 | `medium-research-lab` | `oecd-household-distribution-sector-debt-2026-12-01` | current | `oecd-household-distribution-sector-debt-2026-12-01` | -- |
 | `medium-research-lab` | `online-retail-ii` | current | `online-retail-ii` | -- |
+| `medium-research-lab` | `stackexchange-cross-validated-answerers-2026-12-14` | current | `stackexchange-cross-validated-answerers-2026-12-14` | -- |
 | `medium-research-lab` | `world-bank-wdi-wealth-ranking-conversions-2026-12-11` | current | `world-bank-wdi-wealth-ranking-conversions-2026-12-11` | -- |
 
 ## Semantics

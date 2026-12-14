@@ -635,6 +635,14 @@
     {
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "backblaze-drive-stats-lifetimes-2026-12-14",
+      "preferred_dataset_id": "backblaze-drive-stats-lifetimes-2026-12-14",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
       "dataset_id": "dgfip-dmto-rate-table-2025-04-01-archived",
       "preferred_dataset_id": "dgfip-dmto-rate-table-2025-04-01-archived",
       "rationale": null,
@@ -795,6 +803,14 @@
     {
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "stackexchange-cross-validated-answerers-2026-12-14",
+      "preferred_dataset_id": "stackexchange-cross-validated-answerers-2026-12-14",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
       "dataset_id": "world-bank-wdi-wealth-ranking-conversions-2026-12-11",
       "preferred_dataset_id": "world-bank-wdi-wealth-ranking-conversions-2026-12-11",
       "rationale": null,
@@ -818,7 +834,7 @@
       "title": "Alfani and Schifano: historical top 10% wealth shares, 1820-2010 (snapshot 2026-12-09)"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -2348,7 +2364,7 @@
       "title": "Franchise relocations and anti-relocation guardrails: US major leagues and European football, 1950-2025"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -2636,10 +2652,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 100,
+    "active_consumer_relationship_count": 102,
     "active_count": 122,
     "canonical_dataset_count": 122,
-    "current_consumer_relationship_count": 100,
+    "current_consumer_relationship_count": 102,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,

@@ -576,6 +576,13 @@
     "medium-research-lab": {
       "datasets": [
         {
+          "dataset_id": "backblaze-drive-stats-lifetimes-2026-12-14",
+          "path": "datasets/backblaze-drive-stats-lifetimes-2026-12-14/derived/drive_lifetimes_2026.csv",
+          "registry_commit": "1fa6c8462b1e9bceae86b77549a5821256e623cd",
+          "sha256": "8644d4cde1bbab52919225bdca7e84d9624148b1bb281633fa3adb57440bd7ba",
+          "status": "active"
+        },
+        {
           "dataset_id": "dgfip-dmto-rate-table-2025-04-01-archived",
           "path": "datasets/dgfip-dmto-rate-table-2025-04-01-archived/raw/nid_11316_dmto_2025-04-01.pdf",
           "registry_commit": "fbc707f367109289a2373a6391800cb266578e83",
@@ -716,6 +723,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "stackexchange-cross-validated-answerers-2026-12-14",
+          "path": "datasets/stackexchange-cross-validated-answerers-2026-12-14/derived/risk_sets_time_varying.csv",
+          "registry_commit": "cec17d76e10eab962bd351f9267b5ee289aa302b",
+          "sha256": "efdda38c697a5d8ca2a6f3a9704d78c62fc9463e2b51d5de5335e35c7931e43f",
+          "status": "active"
+        },
+        {
           "dataset_id": "world-bank-wdi-wealth-ranking-conversions-2026-12-11",
           "path": "datasets/world-bank-wdi-wealth-ranking-conversions-2026-12-11/raw/PA.NUS.PPP.json",
           "registry_commit": "d88265c8dd15011d4bba234732017719a1bf9737",
@@ -727,6 +741,18 @@
     }
   },
   "datasets": {
+    "backblaze-drive-stats-lifetimes-2026-12-14": {
+      "consumers": [
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/backblaze-drive-stats-lifetimes-2026-12-14/derived/drive_lifetimes_2026.csv",
+          "registry_commit": "1fa6c8462b1e9bceae86b77549a5821256e623cd",
+          "sha256": "8644d4cde1bbab52919225bdca7e84d9624148b1bb281633fa3adb57440bd7ba",
+          "status": "active"
+        }
+      ]
+    },
     "bls-cpi-rent-us-metros": {
       "consumers": [
         {
@@ -1715,6 +1741,18 @@
           "path": "datasets/sports-franchise-relocation-1950-2025/raw/relocations.csv",
           "registry_commit": "e5947191a31146aeb1fb60cc5a0c213baae05b4d",
           "sha256": "dc041a280e9a3cb3b9b99e4b1809beb31bd791ec14bd7616ea9fec9c256a6277",
+          "status": "active"
+        }
+      ]
+    },
+    "stackexchange-cross-validated-answerers-2026-12-14": {
+      "consumers": [
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/stackexchange-cross-validated-answerers-2026-12-14/derived/risk_sets_time_varying.csv",
+          "registry_commit": "cec17d76e10eab962bd351f9267b5ee289aa302b",
+          "sha256": "efdda38c697a5d8ca2a6f3a9704d78c62fc9463e2b51d5de5335e35c7931e43f",
           "status": "active"
         }
       ]
