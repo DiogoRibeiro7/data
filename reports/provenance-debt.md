@@ -3,12 +3,12 @@
 This file is generated deterministically from committed external and legacy metadata.
 Do not edit it by hand.
 
-- Total debt items: **101**
-- External records: **99**
+- Total debt items: **102**
+- External records: **100**
 - Legacy packages: **2**
-- Structured evidence: **91**
+- Structured evidence: **92**
 - Unstructured debt: **10**
-- Actionable: **48**
+- Actionable: **49**
 - Terminal: **43**
 - Age reference date: **2026-12-12**
 
@@ -16,7 +16,7 @@ Do not edit it by hand.
 
 - `authoritative-source-identity`: **17**
 - `dataset-vs-repository-licence-scope`: **5**
-- `derived-lineage`: **4**
+- `derived-lineage`: **5**
 - `exact-snapshot-identity`: **6**
 - `historical-export-route`: **1**
 - `redistribution-rights`: **58**
@@ -121,6 +121,7 @@ Do not edit it by hand.
 | external | `uci-secom` | actionable | The bytes come from pinned third-party GitHub copies; they were not compared byte for byte with a download from the UCI repository, which the retrieval environment could not reach. | 2026-12-05 | 7 | 2 | permitted-with-attribution | Compare both files with the UCI download (secom.zip) and record the publisher bytes or a match. |
 | external | `uci-sonar-mines-rocks` | actionable | PMLB converted the UCI files to one tab-separated table with a numeric target; the conversion was not re-derived from the UCI files here. | 2026-12-05 | 7 | 2 | permitted-with-attribution | Re-derive the table from the UCI files and confirm the target coding before any canonical promotion. |
 | external | `uci-spambase` | actionable | PMLB converted the UCI file to a tab-separated table with a header; the conversion was not re- derived from the UCI file here. | 2026-12-05 | 7 | 2 | permitted-with-attribution | Re-derive the table from spambase.data on UCI before any canonical promotion. |
+| external | `uci-wine-quality-pmlb` | actionable | PMLB converted the UCI CSV files to tab-separated tables and renamed quality to target; the conversion was not re-derived from the UCI files here. | 2026-12-11 | 1 | 3 | permitted-with-attribution | Re-derive both tables from winequality-red.csv and winequality-white.csv on UCI before any canonical promotion. |
 | external | `who-2015-free-sugars-guideline` | actionable | No explicit redistribution permission established for this source. Metadata only. | 2026-11-28 | 14 | 1 | unresolved | Verify source access and article-specific reuse terms before mirroring any bytes. |
 | external | `wolraich-1994-sucrose-diet-trial` | actionable | No explicit redistribution permission established for this source. Metadata only. | 2026-11-28 | 14 | 1 | unresolved | Verify source access and article-specific reuse terms before mirroring any bytes. |
 | external | `wolraich-1995-sugar-behaviour-meta-analysis` | actionable | No explicit redistribution permission established for this source. Metadata only. | 2026-11-28 | 14 | 1 | unresolved | Verify source access and article-specific reuse terms before mirroring any bytes. |

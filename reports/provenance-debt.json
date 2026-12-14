@@ -1522,6 +1522,22 @@
       "title": "UCI Spambase, PMLB copy"
     },
     {
+      "age_days": 1,
+      "blocker_category": "derived-lineage",
+      "blocker_summary": "PMLB converted the UCI CSV files to tab-separated tables and renamed quality to target; the conversion was not re-derived from the UCI files here.",
+      "evidence_count": 3,
+      "id": "uci-wine-quality-pmlb",
+      "last_reviewed": "2026-12-11",
+      "layer": "external",
+      "next_action": "Re-derive both tables from winequality-red.csv and winequality-white.csv on UCI before any canonical promotion.",
+      "path": "external/uci-wine-quality-pmlb/metadata.yaml",
+      "redistribution": "permitted-with-attribution",
+      "review_status": "actionable",
+      "structured_evidence": true,
+      "terminal": false,
+      "title": "UCI Wine Quality (red and white Vinho Verde), PMLB copies"
+    },
+    {
       "age_days": 14,
       "blocker_category": "redistribution-rights",
       "blocker_summary": "No explicit redistribution permission established for this source. Metadata only.",
@@ -1620,21 +1636,21 @@
   ],
   "schema_version": 1,
   "summary": {
-    "actionable_count": 48,
+    "actionable_count": 49,
     "by_blocker_category": {
       "authoritative-source-identity": 17,
       "dataset-vs-repository-licence-scope": 5,
-      "derived-lineage": 4,
+      "derived-lineage": 5,
       "exact-snapshot-identity": 6,
       "historical-export-route": 1,
       "redistribution-rights": 58,
       "unstructured": 10
     },
-    "external_count": 99,
+    "external_count": 100,
     "legacy_count": 2,
-    "structured_count": 91,
+    "structured_count": 92,
     "terminal_count": 43,
-    "total_debt": 101,
+    "total_debt": 102,
     "unstructured_count": 10
   }
 }

@@ -490,15 +490,15 @@
     "uncovered_datasets_without_consumers": []
   },
   "external": {
-    "pinned_immutable_identity_sources": 49,
+    "pinned_immutable_identity_sources": 50,
     "redistribution": {
-      "resolved": 104,
+      "resolved": 105,
       "unresolved": 85
     },
-    "source_count": 189,
+    "source_count": 190,
     "source_usage": {
-      "consumer_count": 73,
-      "consumer_references": 176,
+      "consumer_count": 77,
+      "consumer_references": 181,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -523,6 +523,10 @@
         "medium-blog/heat-cold-accounting-boundaries",
         "medium-blog/iberian-exception-prices",
         "medium-blog/letter-loops",
+        "medium-blog/lgt-anomaly-detection",
+        "medium-blog/lgt-bayesian-posterior",
+        "medium-blog/lgt-change-point",
+        "medium-blog/lgt-tabular",
         "medium-blog/llm-spending-centre",
         "medium-blog/long-horizon-stock-risk",
         "medium-blog/merit-order-effect",
@@ -588,13 +592,13 @@
     "by_blocker_category": {
       "authoritative-source-identity": 17,
       "dataset-vs-repository-licence-scope": 5,
-      "derived-lineage": 4,
+      "derived-lineage": 5,
       "exact-snapshot-identity": 6,
       "historical-export-route": 1,
       "redistribution-rights": 58
     },
     "external": {
-      "actionable": 48,
+      "actionable": 49,
       "terminal": 41
     },
     "legacy": {
@@ -603,7 +607,7 @@
     },
     "oldest_age_days": 68,
     "oldest_review_date": "2026-10-05",
-    "total_count": 101
+    "total_count": 102
   },
   "schema_version": 1,
   "snapshots": {
