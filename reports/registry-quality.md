@@ -12,14 +12,14 @@ It makes no live network requests.
 
 ## External sources
 
-- External source records: **190**
-- Redistribution resolved / unresolved: **105 / 85**
+- External source records: **191**
+- Redistribution resolved / unresolved: **106 / 85**
 - Sources pinned to an immutable Git commit: **50**
 
 External source usage annotations:
 
 - Referenced consumer repositories: **77**
-- Source usage references: **181**
+- Source usage references: **182**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`

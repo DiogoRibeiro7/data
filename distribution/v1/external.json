@@ -73,6 +73,22 @@
       }
     },
     {
+      "id": "backblaze-drive-stats",
+      "title": "Backblaze Drive Stats: one row per drive per day in Backblaze's data centres, model, capacity, failure flag and SMART attributes, April 2013 onwards",
+      "publisher": "Backblaze, Inc.",
+      "source_url": "https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data",
+      "license": {
+        "name": "Backblaze Drive Stats terms: free to use, cite Backblaze as the source, the user is responsible for its use, and the data itself may not be sold",
+        "url": "https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data"
+      },
+      "redistribution": "allowed-with-attribution",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/survival-analysis-for-data-scientists"
+      ],
+      "path": "external/backblaze-drive-stats"
+    },
+    {
       "id": "barro-lee-educational-attainment",
       "title": "Barro-Lee educational attainment: version 3 (1950-2015) and the long-run series of Education Matters (1870-2010), adults aged 25-64",
       "publisher": "Robert J. Barro and Jong-Wha Lee (barrolee.com, GitHub repository barrolee/BarroLeeDataSet)",

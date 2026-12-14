@@ -1,0 +1,118 @@
+name: Build and verify the Backblaze drive lifetimes
+
+# Reduces the 45 Backblaze Drive Stats zips (2013 to the second quarter of 2026, about 36 GB) to
+# one row per drive and checks the result against
+# datasets/backblaze-drive-stats-lifetimes-2026-12-14/derived. The zips are too large for this
+# registry or its private mirror (external reference backblaze-drive-stats), so each matrix job
+# downloads one zip to the runner's temporary directory, checks it against the pinned inventory in
+# external/backblaze-drive-stats/capture-2026-12-14/inventory.json, reduces it and deletes it.
+# A last job combines the partial results, compares them byte for byte with the stored files and
+# uploads what it built. Before the inventory and the derived files are committed, the run records
+# the observed sizes and SHA-256 for review instead of failing. No secret is used.
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/reduce_backblaze_drive_stats.py'
+      - 'tests/test_reduce_backblaze_drive_stats.py'
+      - 'datasets/backblaze-drive-stats-lifetimes-2026-12-14/**'
+      - 'external/backblaze-drive-stats/**'
+      - '.github/workflows/build-backblaze-drive-lifetimes.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-backblaze-drive-lifetimes-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  DATASET: datasets/backblaze-drive-stats-lifetimes-2026-12-14
+  INVENTORY: external/backblaze-drive-stats/capture-2026-12-14/inventory.json
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      zips: ${{ steps.matrix.outputs.zips }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Test the reduction offline
+        run: python -m unittest discover -s tests -p test_reduce_backblaze_drive_stats.py -v
+      - name: List the zips
+        id: matrix
+        run: echo "zips=$(python -I scripts/reduce_backblaze_drive_stats.py --print-matrix)" >> "$GITHUB_OUTPUT"
+
+  reduce:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: true
+      max-parallel: 12
+      matrix:
+        zip: ${{ fromJSON(needs.plan.outputs.zips) }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Download, check and reduce ${{ matrix.zip }}
+        shell: bash
+        env:
+          ZIP: ${{ matrix.zip }}
+        run: |
+          set -euo pipefail
+          url="$(python -I scripts/reduce_backblaze_drive_stats.py --print-url "$ZIP")"
+          curl --fail --silent --show-error --location --retry 5 --retry-delay 15 \
+            --output "$RUNNER_TEMP/$ZIP" "$url"
+          ls -l "$RUNNER_TEMP/$ZIP"
+          python -I scripts/reduce_backblaze_drive_stats.py --reduce-zip "$RUNNER_TEMP/$ZIP" \
+            --inventory "$INVENTORY" --output-dir "$RUNNER_TEMP/partial"
+          rm -f "$RUNNER_TEMP/$ZIP"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: partial-${{ matrix.zip }}
+          path: ${{ runner.temp }}/partial/
+          if-no-files-found: error
+          retention-days: 7
+
+  combine:
+    needs: reduce
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: partial-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/partials
+      - name: Combine and compare with the stored files
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -I scripts/reduce_backblaze_drive_stats.py --combine "$RUNNER_TEMP/partials" \
+            --inventory "$INVENTORY" --output-dir "$RUNNER_TEMP/built" --compare "$DATASET/derived"
+          sha256sum "$RUNNER_TEMP"/built/*
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: backblaze-drive-lifetimes
+          path: ${{ runner.temp }}/built/
+          if-no-files-found: warn
+          retention-days: 30
