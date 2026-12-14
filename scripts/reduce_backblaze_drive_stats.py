@@ -37,7 +37,6 @@ from __future__ import annotations
 import argparse
 import csv
 import hashlib
-import io
 import json
 import math
 import re
@@ -98,6 +97,8 @@ LIFETIMES = "drive_lifetimes_{year}.csv"
 DAILY = "daily_counts.csv"
 PROFILE = "drive_stats_profile.json"
 CHUNK = 1 << 20
+MAX_COLUMNS = 2000
+MAX_PROFILE_BYTES = 5_000_000
 
 # Positions in the per-drive state list used while reading a zip.
 M_FIRST, M_LAST, CAP, FIRST, LAST, DAYS, F_DATE, F_ROWS, P_FIRST, P_FIRST_D, P_LAST, P_LAST_D = range(12)
@@ -188,9 +189,13 @@ class ZipReduction:
     def skip(self, reason: str, count: int = 1) -> None:
         self.skipped[reason] = self.skipped.get(reason, 0) + count
 
-    def read_day(self, day: str, stream: io.BufferedIOBase) -> None:
-        header_line = stream.readline().decode("utf-8-sig").strip()
+    def read_day(self, day: str, lines: list[bytes]) -> None:
+        if not lines:
+            raise ValueError(f"{self.name} {day}: empty file")
+        header_line = lines[0].decode("utf-8-sig").strip()
         columns = [name.strip().lower() for name in header_line.split(",")]
+        if len(columns) > MAX_COLUMNS:
+            raise ValueError(f"{self.name} {day}: header has {len(columns)} columns")
         key = hashlib.sha256(",".join(columns).encode()).hexdigest()
         self.headers.setdefault(key, columns)
         self.header_days[key] = self.header_days.get(key, 0) + 1
@@ -204,8 +209,8 @@ class ZipReduction:
         today = day.encode()
         drives, models = self.drives, self.models
         seen = failures = 0
-        for line in stream:
-            parts = line.rstrip(b"\r\n").split(b",", last + 1)
+        for line in lines[1:]:
+            parts = line.split(b",", last + 1)
             if len(parts) <= last:
                 if line.strip():
                     self.skip("short_row")
@@ -259,8 +264,8 @@ class ZipReduction:
             if day == previous:
                 self.duplicate_dates.append(day)
             previous = day
-            with archive.open(info) as raw:
-                self.read_day(day, io.BufferedReader(raw, CHUNK))  # type: ignore[arg-type]
+            # splitlines() accepts LF, CRLF and CR endings alike.
+            self.read_day(day, archive.read(info).splitlines())
 
     def partial_rows(self) -> Iterator[dict[str, str]]:
         for serial in sorted(self.drives):
@@ -336,6 +341,7 @@ def reduce_zip(path: Path, output_dir: Path, inventory: Mapping[str, Mapping[str
         "skipped_rows": dict(sorted(reduction.skipped.items())),
         "drives": drives,
         "failure_rows": sum(day[2] for day in reduction.daily),
+        "days_without_drives": [day[0] for day in reduction.daily if day[1] == 0],
         "drives_with_model_change": len(reduction.models),
         "headers": {key: {"days": reduction.header_days[key], "columns": columns} for key, columns in reduction.headers.items()},
         "daily": [list(day) for day in reduction.daily],
@@ -487,6 +493,9 @@ def combine(partials: Path, output_dir: Path, inventory: Mapping[str, Mapping[st
         "files": files,
     }
     write_json(output_dir / PROFILE, profile)
+    size = (output_dir / PROFILE).stat().st_size
+    if size > MAX_PROFILE_BYTES:
+        raise ValueError(f"{PROFILE} is {size} bytes; something unexpected went into it")
     inventory_out = {
         "source": "https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data",
         "zips": [{"name": item["name"], "url": item["url"], "bytes": item["bytes"], "sha256": item["sha256"]} for item in sorted(profiles, key=lambda p: ZIPS.index(p["name"]))],
@@ -544,7 +553,8 @@ def main(argv: Sequence[str] | None = None) -> int:
         state = "matches its pin" if profile["pinned"] else "is NOT pinned yet"
         print(f"{profile['name']}: {profile['bytes']} bytes, SHA-256 {profile['sha256']} {state}; "
               f"{profile['daily_files']} days {profile['first_date']} to {profile['last_date']}, "
-              f"{profile['rows']} rows, {profile['drives']} drives, {profile['failure_rows']} failure rows")
+              f"{profile['rows']} rows, {profile['drives']} drives, {profile['failure_rows']} failure rows, "
+              f"{len(profile['headers'])} header variants, days without drives: {profile['days_without_drives']}")
         return 0
     stored = args.compare if args.compare is not None and args.compare.exists() else None
     profile = combine(args.combine, args.output_dir, inventory, require_pins=stored is not None)

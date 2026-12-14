@@ -33,10 +33,11 @@ def new_row(day: str, serial: str, model: str, cap: str, fail: str, poh: str) ->
     return f"{day},{serial},{model},{cap},{fail},phx1,0,1001,7,12,False,100,0,97,{poh},4"
 
 
-def make_zip(path: Path, days: dict[str, list[str]], header: str, folder: str, crlf: bool = False, bom: bool = False) -> None:
-    end = "\r\n" if crlf else "\n"
+def make_zip(path: Path, days: dict[str, list[str]], header: str, folder: str, crlf: bool = False, bom: bool = False,
+             cr_days: tuple[str, ...] = ()) -> None:
     with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED) as archive:
         for day, rows in days.items():
+            end = "\r" if day in cr_days else "\r\n" if crlf else "\n"
             text = ("﻿" if bom else "") + header + end + end.join(rows) + end
             archive.writestr(f"{folder}/{day}.csv", text)
             archive.writestr(f"__MACOSX/{folder}/._{day}.csv", "junk")
@@ -73,6 +74,7 @@ class ReductionTest(unittest.TestCase):
             },
             OLD_HEADER,
             "2013",
+            cr_days=("2013-04-11",),
         )
         make_zip(
             self.zips / "data_2014.zip",
