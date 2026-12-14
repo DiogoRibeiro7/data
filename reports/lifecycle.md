@@ -8,8 +8,8 @@ and the committed consumer catalog. Do not edit it by hand.
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **99**
-- Current consumer relationships: **99**
+- Active consumer relationships: **100**
+- Current consumer relationships: **100**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -51,7 +51,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `ember-european-wholesale-prices-2026-12-08` | active | -- | ember-european-wholesale-prices-2026-12-08 | 0 | 0 |
 | `ember-monthly-electricity-data-2026-12-08` | active | -- | ember-monthly-electricity-data-2026-12-08 | 0 | 0 |
 | `ember-yearly-electricity-data-2026-12-08` | active | -- | ember-yearly-electricity-data-2026-12-08 | 0 | 0 |
-| `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07` | active | -- | energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07 | 0 | 0 |
+| `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07` | active | -- | energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07 | 1 | 0 |
 | `ens-stamdataregister-vindkraftanlaeg-2026-12-08` | active | -- | ens-stamdataregister-vindkraftanlaeg-2026-12-08 | 0 | 0 |
 | `european-football-club-control-2026-27` | active | -- | european-football-club-control-2026-27 | 1 | 0 |
 | `eurostat-business-size-self-employment-2026-12-09` | active | -- | eurostat-business-size-self-employment-2026-12-09 | 2 | 0 |
@@ -167,6 +167,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `ec-ameco-autumn-2026-2026-11-27` | current | `ec-ameco-autumn-2026-2026-11-27` | -- |
 | `medium-blog` | `ec-cohesion-absorption-2026-12-01` | current | `ec-cohesion-absorption-2026-12-01` | -- |
 | `medium-blog` | `ecb-distributional-wealth-accounts-2026-12-01` | current | `ecb-distributional-wealth-accounts-2026-12-01` | -- |
+| `medium-blog` | `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07` | current | `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07` | -- |
 | `medium-blog` | `european-football-club-control-2026-27` | current | `european-football-club-control-2026-27` | -- |
 | `medium-blog` | `eurostat-debt-adjustment-incidence-2026-12-01` | current | `eurostat-debt-adjustment-incidence-2026-12-01` | -- |
 | `medium-blog` | `eurostat-engel-basic-needs-2026-12-06` | current | `eurostat-engel-basic-needs-2026-12-06` | -- |
