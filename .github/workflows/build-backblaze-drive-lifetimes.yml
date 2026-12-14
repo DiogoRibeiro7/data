@@ -9,16 +9,21 @@ name: Build and verify the Backblaze drive lifetimes
 # A last job combines the partial results, compares them byte for byte with the stored files and
 # uploads what it built. Before the inventory and the derived files are committed, the run records
 # the observed sizes and SHA-256 for review instead of failing. No secret is used.
+# Like acquire-snapshot.yml, a push to the acquisition branch runs it, and a pull request from that
+# branch does not run it a second time.
 
 on:
   workflow_dispatch:
-  pull_request:
-    paths:
+  push:
+    branches: ['acquire/backblaze-drive-stats']
+    paths: &paths
       - 'scripts/reduce_backblaze_drive_stats.py'
       - 'tests/test_reduce_backblaze_drive_stats.py'
       - 'datasets/backblaze-drive-stats-lifetimes-2026-12-14/**'
       - 'external/backblaze-drive-stats/**'
       - '.github/workflows/build-backblaze-drive-lifetimes.yml'
+  pull_request:
+    paths: *paths
 
 permissions:
   contents: read
@@ -33,6 +38,7 @@ env:
 
 jobs:
   plan:
+    if: github.event_name != 'pull_request' || github.head_ref != 'acquire/backblaze-drive-stats'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     outputs:
