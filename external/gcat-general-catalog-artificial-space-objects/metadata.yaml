@@ -1,0 +1,25 @@
+schema_version: 1
+status: external-reference
+id: gcat-general-catalog-artificial-space-objects
+title: "GCAT: General Catalog of Artificial Space Objects (Jonathan C. McDowell), Standard Satellite Catalog"
+publisher: "Jonathan C. McDowell, planet4589.org"
+source_url: "https://planet4589.org/space/gcat/"
+license:
+  name: "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+  url: "https://creativecommons.org/licenses/by/4.0/"
+redistribution: allowed-with-attribution
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: allowed-with-attribution
+  attribution_required: true
+  note: >-
+    One row per phase of every object in the US satellite catalog (payloads, rocket stages,
+    components and debris) with launch date, phase start and end dates, the event that ends
+    the phase, owner, bus, mass, dimensions and a canonical orbit. Cite as data from GCAT
+    (J. McDowell, planet4589.org/space/gcat). The catalogue is revised continuously: release
+    1.8.9 of 6 November 2026 with the data update of 13 December 2026 was current on the
+    acquisition date, so each snapshot is dated. Shell access to planet4589.org is not
+    available from every environment, so the snapshot is acquired in GitHub Actions.
+consumers:
+  - medium-research-lab/survival-analysis-for-data-scientists
