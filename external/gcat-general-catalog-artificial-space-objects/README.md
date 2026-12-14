@@ -1,6 +1,6 @@
 # GCAT: General Catalog of Artificial Space Objects
 
-Jonathan C. McDowell's catalogue of every artificial object tracked in space, the database behind Jonathan's Space Report. This record covers the Standard Satellite Catalog, one row per phase of each object in the US satellite catalog, in two files: `satcat` (catalog numbers below 70000) and `satcat100k` (Space Force catalog numbers from 100000, used for new objects once the five-digit numbers ran out).
+Jonathan C. McDowell's catalogue of every artificial object tracked in space, the database behind Jonathan's Space Report. This record covers the Standard Satellite Catalog, one row per phase of each object in the US satellite catalog, in two files: `satcat` (catalog numbers below 70000) and `satcat100k` (Space Force catalog numbers from 100000, used for new objects once the numbers below 70000 were used up).
 
 - Source: [GCAT](https://planet4589.org/space/gcat/), files [`tsv/cat/satcat.tsv`](https://planet4589.org/space/gcat/tsv/cat/satcat.tsv) and [`tsv/cat/satcat100k.tsv`](https://planet4589.org/space/gcat/tsv/cat/satcat100k.tsv), column descriptions in the [object catalog documentation](https://planet4589.org/space/gcat/web/cat/cols.html).
 - Snapshot: `datasets/gcat-satcat-2026-12-14` (release 1.8.9 of 6 November 2026, data update of 13 December 2026).
