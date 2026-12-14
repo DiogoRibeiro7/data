@@ -1129,6 +1129,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "97b16a6f8dab8695f383575dcd4e3571cb381c75",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "fdic-bankfind-institutions-failures-2026-12-11",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/97b16a6f8dab8695f383575dcd4e3571cb381c75/studies/statistics/survival-analysis-for-data-scientists/parts/left-truncation-banks/inputs.json",
+      "path": "datasets/fdic-bankfind-institutions-failures-2026-12-11/raw/failures.json",
+      "registry_commit": "14251e2c068fcf8cb3230dca5703deed47cdb927",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "98f8a869723c11698ed6600bb8fd1b9a40a48eb33a88fbbef8d5c2b7e9a39ab6",
+      "status": "active"
+    },
+    {
       "consumer_commit": "d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9",
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",

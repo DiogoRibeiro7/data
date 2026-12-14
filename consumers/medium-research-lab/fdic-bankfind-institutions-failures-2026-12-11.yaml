@@ -1,0 +1,18 @@
+schema_version: 1
+status: active
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+dataset_id: fdic-bankfind-institutions-failures-2026-12-11
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 14251e2c068fcf8cb3230dca5703deed47cdb927
+path: datasets/fdic-bankfind-institutions-failures-2026-12-11/raw/failures.json
+sha256: 98f8a869723c11698ed6600bb8fd1b9a40a48eb33a88fbbef8d5c2b7e9a39ab6
+consumer_commit: 97b16a6f8dab8695f383575dcd4e3571cb381c75
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/blob/97b16a6f8dab8695f383575dcd4e3571cb381c75/studies/statistics/survival-analysis-for-data-scientists/parts/left-truncation-banks/inputs.json
+notes: Direct consumption of registry files. Study statistics/survival-analysis-for-data-scientists,
+  part left-truncation-banks, merged in lab pull requests 70 and 71, reads all five files of this
+  dataset (four pages of the BankFind institutions file and the failure list) and checks each
+  SHA-256 pinned in the linked inputs.json before reading it. The path in this record is
+  representative. The study rerun on data main 14251e2c068fcf8cb3230dca5703deed47cdb927
+  reproduced its results byte for byte, apart from the recorded registry commit.

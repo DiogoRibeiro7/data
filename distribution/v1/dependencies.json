@@ -681,6 +681,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "fdic-bankfind-institutions-failures-2026-12-11",
+          "path": "datasets/fdic-bankfind-institutions-failures-2026-12-11/raw/failures.json",
+          "registry_commit": "14251e2c068fcf8cb3230dca5703deed47cdb927",
+          "sha256": "98f8a869723c11698ed6600bb8fd1b9a40a48eb33a88fbbef8d5c2b7e9a39ab6",
+          "status": "active"
+        },
+        {
           "dataset_id": "oecd-corporate-tax-employer-ssc-2026-12-09",
           "path": "datasets/oecd-corporate-tax-employer-ssc-2026-12-09/raw/cit_combined_statutory_eu27.csv",
           "registry_commit": "0c5ae37bbcaf4c647687e981531585b7f0f88da9",
@@ -1289,6 +1296,18 @@
           "path": "datasets/eurostat-wages-house-prices-2026-12-07/raw/earn_mw_cur.json",
           "registry_commit": "e3593ffedffc3e27e94cf9866bc9bb449d03b1f1",
           "sha256": "8e6c490ed80e00194b4aa968208aa29e4688e1147a035343bcac78bcd8710e5e",
+          "status": "active"
+        }
+      ]
+    },
+    "fdic-bankfind-institutions-failures-2026-12-11": {
+      "consumers": [
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/fdic-bankfind-institutions-failures-2026-12-11/raw/failures.json",
+          "registry_commit": "14251e2c068fcf8cb3230dca5703deed47cdb927",
+          "sha256": "98f8a869723c11698ed6600bb8fd1b9a40a48eb33a88fbbef8d5c2b7e9a39ab6",
           "status": "active"
         }
       ]
