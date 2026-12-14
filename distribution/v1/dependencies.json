@@ -695,6 +695,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "online-retail-ii",
+          "path": "datasets/online-retail-ii/raw/online_retail_II.xlsx",
+          "registry_commit": "9fd5349fe4ecdac9e80657aa0e697e8f1674fb2c",
+          "sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+          "status": "active"
+        },
+        {
           "dataset_id": "world-bank-wdi-wealth-ranking-conversions-2026-12-11",
           "path": "datasets/world-bank-wdi-wealth-ranking-conversions-2026-12-11/raw/PA.NUS.PPP.json",
           "registry_commit": "d88265c8dd15011d4bba234732017719a1bf9737",
@@ -1529,6 +1536,14 @@
           "consumer_repository": "DiogoRibeiro7/Medium-Blog",
           "path": "datasets/online-retail-ii/raw/online_retail_II.xlsx",
           "registry_commit": "e90eed21a474c0a54ab9bf658c01dbd778bf58f1",
+          "sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+          "status": "active"
+        },
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/online-retail-ii/raw/online_retail_II.xlsx",
+          "registry_commit": "9fd5349fe4ecdac9e80657aa0e697e8f1674fb2c",
           "sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
           "status": "active"
         }
