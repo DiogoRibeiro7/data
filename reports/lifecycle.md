@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **123**
-- Active: **123**
+- Canonical datasets: **122**
+- Active: **122**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -86,7 +86,6 @@ and the committed consumer catalog. Do not edit it by hand.
 | `fdic-bankfind-institutions-failures-2026-12-11` | active | -- | fdic-bankfind-institutions-failures-2026-12-11 | 1 | 0 |
 | `fhfa-state-all-transactions-hpi-2026-12-09` | active | -- | fhfa-state-all-transactions-hpi-2026-12-09 | 0 | 0 |
 | `frontier-model-price-anchors-2026-12-08` | active | -- | frontier-model-price-anchors-2026-12-08 | 1 | 0 |
-| `gcat-satcat-2026-12-14` | active | -- | gcat-satcat-2026-12-14 | 0 | 0 |
 | `geonames-cities15000-2026-12-07` | active | -- | geonames-cities15000-2026-12-07 | 0 | 0 |
 | `house-techno-origins-and-earnings-2026-12-01` | active | -- | house-techno-origins-and-earnings-2026-12-01 | 1 | 0 |
 | `ibiza-tourism-clubs-history-2026-12-02` | active | -- | ibiza-tourism-clubs-history-2026-12-02 | 1 | 0 |

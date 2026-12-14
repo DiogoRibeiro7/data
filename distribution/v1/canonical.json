@@ -1430,27 +1430,6 @@
       "path": "datasets/frontier-model-price-anchors-2026-12-08"
     },
     {
-      "id": "gcat-satcat-2026-12-14",
-      "title": "GCAT: General Catalog of Artificial Space Objects (Jonathan C. McDowell), Standard Satellite Catalog (snapshot 2026-12-14)",
-      "description": "Exact upstream files behind the external reference gcat-general-catalog-artificial-space-objects, downloaded on 2026-12-14 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
-      "domain": [
-        "space",
-        "reliability",
-        "survival"
-      ],
-      "snapshot": "1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/c51cdfb75cfdd6aa4a82cbc32b7af7718ddaa52b/acquisitions/contracts/gcat-satcat-2026-12-14.json",
-      "source": {
-        "publisher": "Jonathan C. McDowell, planet4589.org",
-        "url": "https://planet4589.org/space/gcat/"
-      },
-      "license": {
-        "name": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "redistribution": "allowed"
-      },
-      "path": "datasets/gcat-satcat-2026-12-14"
-    },
-    {
       "id": "geonames-cities15000-2026-12-07",
       "title": "GeoNames cities15000: populated places of 15,000 people or more, with coordinates, country, first-level division and population (snapshot 2026-12-07)",
       "description": "Exact upstream files behind the external reference geonames-cities, downloaded on 2026-12-07 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
