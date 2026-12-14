@@ -24,3 +24,8 @@ notes: >
   byte differs.
   Folder us-germany-gdp-gap reads finmark_share.csv and prices_cpi.csv through the
   same contract (Medium-Blog commit a3448f2), with the same byte check.
+  Folder lgt-financial-risk reads finmark_share.csv through its own contract,
+  data_sources/oecd-share-prices-lgt-financial-risk.json, pinned to the same registry
+  commit 4a7bae8 (Medium-Blog commit 305351e, tag lgt-financial-risk-v2), with the
+  same byte check, for the real-data backtest of Part 6 of Generative Modelling
+  Beyond Neural Networks.
