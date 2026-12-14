@@ -1,7 +1,9 @@
-"""Acquire review-only innovation indicators for economic convergence.
+"""Acquire review-only innovation indicators for comparative economic research.
 
-No canonical promotion, upstream refresh of existing datasets, or cloud writes.
-The separate provider manifests retain exact source bytes and missingness.
+The original convergence scope remains available by explicit request. The
+European Paradox scope requests only missing geographies. Neither scope
+promotes canonical snapshots or writes to cloud storage. Provider manifests
+retain exact source bytes, observation coverage and release evidence.
 """
 
 from __future__ import annotations
@@ -22,6 +24,21 @@ from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 COUNTRIES = ("CZE", "DEU", "ESP", "JPN", "POL", "PRT", "USA")
+EU27 = (
+    "AUT", "BEL", "BGR", "HRV", "CYP", "CZE", "DNK", "EST", "FIN",
+    "FRA", "DEU", "GRC", "HUN", "IRL", "ITA", "LVA", "LTU", "LUX",
+    "MLT", "NLD", "POL", "PRT", "ROU", "SVK", "SVN", "ESP", "SWE",
+)
+# These are complements of the original seven-country snapshots. OECD
+# MSTI does not expose separate Cyprus and Malta series in this selection;
+# the provider's fixed-membership EU27_2020 aggregate is retained separately.
+WDI_SUPPLEMENT = tuple(sorted((set(EU27) | {"CHN", "GBR", "EUU"}) - set(COUNTRIES)))
+OECD_SUPPLEMENT = tuple(sorted(
+    (set(EU27) | {"CHN", "GBR", "EU27_2020"}) - set(COUNTRIES) - {"CYP", "MLT"}
+))
+LEGACY_REQUIRED = ("PRT", "POL")
+SCOPES = ("convergence", "european-paradox")
+PREVIOUS_WDI_RELEASE = "2026-11-11"
 START, END = 1995, 2024
 YEARS = tuple(range(START, END + 1))
 WDI = {
@@ -81,10 +98,13 @@ def nonnegative(value: Any) -> float:
     return result
 
 
-def coverage(values: dict[tuple[str, int], float | None]) -> dict[str, Any]:
+def coverage(
+    values: dict[tuple[str, int], float | None],
+    countries: tuple[str, ...] = COUNTRIES,
+) -> dict[str, Any]:
     """Distinguish explicitly missing observations from absent keys and zeros."""
     counts: dict[str, Any] = {}
-    for country in COUNTRIES:
+    for country in countries:
         present = {t: v for (c, t), v in values.items() if c == country}
         observed = sorted(t for t, v in present.items() if v is not None)
         counts[country] = {
@@ -99,7 +119,11 @@ def coverage(values: dict[tuple[str, int], float | None]) -> dict[str, Any]:
     return counts
 
 
-def validate_wdi(raw: bytes, indicator: str) -> tuple[str, dict[str, Any]]:
+def validate_wdi(
+    raw: bytes, indicator: str, *,
+    countries: tuple[str, ...] = COUNTRIES,
+    required: tuple[str, ...] = LEGACY_REQUIRED,
+) -> tuple[str, dict[str, Any]]:
     """Validate WDI source, pagination, indicator, natural keys and observations."""
     payload = json.loads(raw)
     if not isinstance(payload, list) or len(payload) != 2:
@@ -120,14 +144,14 @@ def validate_wdi(raw: bytes, indicator: str) -> tuple[str, dict[str, Any]]:
         country = row["countryiso3code"]
         year = int(row["date"])
         key = (country, year)
-        if (row["indicator"]["id"] != indicator or country not in COUNTRIES
+        if (row["indicator"]["id"] != indicator or country not in countries
                 or year not in YEARS or key in values):
             raise ValueError(f"Unexpected or duplicate WDI row: {indicator}/{key}")
         value = row["value"]
         values[key] = None if value is None else nonnegative(value)
-    result = coverage(values)
-    if any(result[c]["observed"] == 0 for c in ("PRT", "POL")):
-        raise ValueError(f"No Portugal or Poland coverage: {indicator}")
+    result = coverage(values, countries)
+    if any(result[c]["observed"] == 0 for c in required):
+        raise ValueError(f"No required country coverage: {indicator}/{required}")
     return stamp, result
 
 
@@ -145,7 +169,11 @@ def validate_wdi_metadata(raw: bytes, indicator: str) -> dict[str, Any]:
     return {"name": row["name"], "source_organization": row["sourceOrganization"]}
 
 
-def validate_oecd(raw: bytes) -> dict[str, Any]:
+def validate_oecd(
+    raw: bytes, *,
+    countries: tuple[str, ...] = COUNTRIES,
+    required_countries: tuple[str, ...] = LEGACY_REQUIRED,
+) -> dict[str, Any]:
     """Validate one measure/country/year cell in the selected MSTI dataflow.
 
     Raw SDMX observation flags and the original labels remain in the CSV.
@@ -165,7 +193,7 @@ def validate_oecd(raw: bytes) -> dict[str, Any]:
     labels: dict[str, set[str]] = {measure: set() for measure in OECD_MEASURES}
     for row in reader:
         country, measure, year = row["REF_AREA"], row["MEASURE"], int(row["TIME_PERIOD"])
-        if (country not in COUNTRIES or measure not in OECD_MEASURES or year not in YEARS
+        if (country not in countries or measure not in OECD_MEASURES or year not in YEARS
                 or row["FREQ"] != "A" or row["UNIT_MEASURE"] != "PT_B1GQ"
                 or row["PRICE_BASE"] not in ("V", "_Z") or row["TRANSFORMATION"] != "_Z"):
             raise ValueError(f"Unexpected MSTI cell: {country}/{measure}/{year}")
@@ -194,10 +222,10 @@ def validate_oecd(raw: bytes) -> dict[str, Any]:
         raise ValueError("Empty or mixed-version MSTI response")
     if any(len(pairs) != 1 for pairs in dimension_pairs.values()):
         raise ValueError("Mixed price or transformation dimensions within an MSTI measure")
-    counts = {measure: coverage(values) for measure, values in by_measure.items()}
-    for measure, countries in counts.items():
-        if any(countries[c]["observed"] == 0 for c in ("PRT", "POL")):
-            raise ValueError(f"No Portugal or Poland coverage: {measure}")
+    counts = {measure: coverage(values, countries) for measure, values in by_measure.items()}
+    for measure, country_counts in counts.items():
+        if any(country_counts[c]["observed"] == 0 for c in required_countries):
+            raise ValueError(f"No required country coverage: {measure}/{required_countries}")
     return {
         "structure_id": next(iter(structures)),
         "measure_labels": {k: sorted(v) for k, v in labels.items()},
@@ -220,10 +248,14 @@ def save(folder: Path, filename: str, raw: bytes, info: dict[str, Any],
     }
 
 
-def acquire_wdi(folder: Path) -> list[dict[str, Any]]:
+def acquire_wdi(
+    folder: Path, *,
+    countries: tuple[str, ...] = COUNTRIES,
+    required: tuple[str, ...] = LEGACY_REQUIRED,
+) -> list[dict[str, Any]]:
     """Acquire each missing WDI indicator once, with its source metadata."""
     records: list[dict[str, Any]] = []
-    countries = ";".join(COUNTRIES)
+    country_key = ";".join(countries)
     stamps: set[str] = set()
     for indicator, measure in WDI.items():
         meta_url = f"{WB_BASE}/indicator/{indicator}?format=json&source=2"
@@ -233,9 +265,9 @@ def acquire_wdi(folder: Path) -> list[dict[str, Any]]:
                             indicator=indicator, **provider))
         query = urlencode({"format": "json", "source": 2, "date": f"{START}:{END}",
                            "per_page": 1000, "page": 1})
-        url = f"{WB_BASE}/country/{countries}/indicator/{indicator}?{query}"
+        url = f"{WB_BASE}/country/{country_key}/indicator/{indicator}?{query}"
         raw, info = fetch(url)
-        stamp, counts = validate_wdi(raw, indicator)
+        stamp, counts = validate_wdi(raw, indicator, countries=countries, required=required)
         stamps.add(stamp)
         records.append(save(folder, f"{indicator}.json", raw, info, indicator=indicator,
                             measure=measure, source_updated=stamp, coverage=counts, **provider))
@@ -244,45 +276,80 @@ def acquire_wdi(folder: Path) -> list[dict[str, Any]]:
     return records
 
 
-def acquire_oecd(folder: Path) -> list[dict[str, Any]]:
+def acquire_oecd(
+    folder: Path, *,
+    countries: tuple[str, ...] = COUNTRIES,
+    required: tuple[str, ...] = LEGACY_REQUIRED,
+) -> list[dict[str, Any]]:
     """Acquire the OECD GERD/BERD percent-GDP slice in one response."""
     # Match the version 1.3 Data Explorer GDP-percentage query. The two
     # trailing dimensions are left unfiltered; validation rejects mixed or
     # unsupported dimensions, rather than silently selecting a series.
-    key = "+".join(COUNTRIES) + ".A.B+G.PT_B1GQ.."
+    key = "+".join(countries) + ".A.B+G.PT_B1GQ.."
     query = urlencode({"startPeriod": START, "endPeriod": END,
                        "format": "csvfilewithlabels",
                        "dimensionAtObservation": "AllDimensions"})
     url = f"{OECD_BASE}/data/{OECD_FLOW}/{key}?{query}"
     raw, info = fetch(url)
-    checked = validate_oecd(raw)
+    checked = validate_oecd(raw, countries=countries, required_countries=required)
     return [save(folder, "msti_gerd_berd_pct_gdp.csv", raw, info,
                  dataset="DSD_MSTI@DF_MSTI", **checked)]
 
 
-def acquire(provider: str, output: Path) -> None:
+def acquire(provider: str, output: Path, *, scope: str = "convergence") -> None:
     """Publish a complete local candidate folder only after all checks pass."""
     if output.exists():
         raise FileExistsError(output)
     if provider not in {"wdi", "oecd"}:
         raise ValueError(f"Unknown provider: {provider}")
+    if scope not in SCOPES:
+        raise ValueError(f"Unknown acquisition scope: {scope}")
+    countries = COUNTRIES
+    if scope == "european-paradox":
+        countries = WDI_SUPPLEMENT if provider == "wdi" else OECD_SUPPLEMENT
     output.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(prefix=".innovation-candidate-", dir=output.parent) as tmp:
         stage = Path(tmp) / "snapshot"
         stage.mkdir()
-        files = acquire_wdi(stage) if provider == "wdi" else acquire_oecd(stage)
+        if scope == "convergence":
+            files = acquire_wdi(stage) if provider == "wdi" else acquire_oecd(stage)
+        elif provider == "wdi":
+            # The published EU aggregate may be absent for some WDI indicators.
+            # Require China; audit every other requested country's coverage.
+            files = acquire_wdi(stage, countries=countries, required=("CHN",))
+        else:
+            files = acquire_oecd(stage, countries=countries, required=("CHN", "EU27_2020"))
         manifest = {
             "schema_version": 1,
             "status": "candidate-not-canonical",
-            "proposal": "https://github.com/DiogoRibeiro7/data/issues/366",
+            "proposal": (
+                "https://github.com/DiogoRibeiro7/data/issues/366"
+                if scope == "convergence"
+                else "https://github.com/DiogoRibeiro7/medium-research-lab/pull/79"
+            ),
             "publisher": "World Bank" if provider == "wdi" else "OECD",
             "reuse_policy": WB_TERMS if provider == "wdi" else OECD_TERMS,
-            "countries": list(COUNTRIES),
+            "countries": list(countries),
+            "scope": scope,
             "start": START,
             "end": END,
             "files": files,
             "review_required": True,
         }
+        if scope == "european-paradox":
+            manifest["complements"] = (
+                "world-bank-wdi-innovation-convergence-2026-12-07"
+                if provider == "wdi" else "oecd-msti-innovation-convergence-2026-12-07"
+            )
+            if provider == "wdi":
+                stamps = {record["source_updated"] for record in files if "source_updated" in record}
+                manifest["previous_wdi_release"] = PREVIOUS_WDI_RELEASE
+                # A changed release is a valid candidate, not an accepted
+                # continuation of the earlier snapshot.
+                manifest["matches_previous_wdi_release"] = stamps == {PREVIOUS_WDI_RELEASE}
+            else:
+                manifest["omitted_msti_members"] = ["CYP", "MLT"]
+                manifest["vintage_review_required"] = True
         (stage / "manifest.json").write_text(
             json.dumps(manifest, indent=2, sort_keys=True) + "\n", encoding="utf-8"
         )
@@ -294,8 +361,9 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
     parser.add_argument("--provider", choices=("wdi", "oecd"), required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--scope", choices=SCOPES, default="convergence")
     args = parser.parse_args()
-    acquire(args.provider, args.output)
+    acquire(args.provider, args.output, scope=args.scope)
     print(f"Candidate saved to {args.output}; canonical review required.")
 
 

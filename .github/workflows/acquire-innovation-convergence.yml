@@ -1,7 +1,8 @@
-name: Acquire innovation convergence candidates
+name: Acquire innovation candidates
 
-# WDI was successfully acquired in run 47799793355 and is pinned in the
-# registry. Only the failed OECD provider is retried automatically on merge.
+# The original seven-country candidates are already canonical in the
+# registry. Main pushes now request only the disjoint European Paradox
+# supplements. The old scope remains available by explicit dispatch.
 on:
   push:
     branches: [main]
@@ -11,25 +12,36 @@ on:
   workflow_dispatch:
     inputs:
       provider:
-        description: Explicit provider for a deliberate new candidate acquisition
+        description: Explicit provider for a deliberate candidate acquisition
         type: choice
         options: [oecd, wdi]
         default: oecd
+        required: true
+      scope:
+        description: Missing European Paradox geographies or original convergence scope
+        type: choice
+        options: [european-paradox, convergence]
+        default: european-paradox
         required: true
 
 permissions:
   contents: read
 
 concurrency:
-  group: innovation-convergence-candidate
+  group: innovation-candidate-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   acquire:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        provider: ${{ fromJSON(github.event_name == 'push' && '["wdi","oecd"]' || format('["{0}"]', inputs.provider)) }}
     env:
-      PROVIDER: ${{ inputs.provider || 'oecd' }}
+      PROVIDER: ${{ matrix.provider }}
+      SCOPE: ${{ inputs.scope || 'european-paradox' }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -41,11 +53,11 @@ jobs:
         run: python -m unittest discover -s tests -p test_acquire_innovation_convergence.py -v
       - name: Retrieve and validate exact source responses
         run: |
-          python scripts/acquire_innovation_convergence.py --provider "$PROVIDER" --output "$RUNNER_TEMP/innovation/$PROVIDER"
-          cat "$RUNNER_TEMP/innovation/$PROVIDER/manifest.json"
+          python scripts/acquire_innovation_convergence.py --scope "$SCOPE" --provider "$PROVIDER" --output "$RUNNER_TEMP/innovation/$SCOPE/$PROVIDER"
+          cat "$RUNNER_TEMP/innovation/$SCOPE/$PROVIDER/manifest.json"
       - uses: actions/upload-artifact@v4
         with:
-          name: innovation-convergence-${{ env.PROVIDER }}-candidate
-          path: ${{ runner.temp }}/innovation/${{ env.PROVIDER }}/
+          name: innovation-${{ env.SCOPE }}-${{ env.PROVIDER }}-candidate
+          path: ${{ runner.temp }}/innovation/${{ env.SCOPE }}/${{ env.PROVIDER }}/
           if-no-files-found: error
           retention-days: 7

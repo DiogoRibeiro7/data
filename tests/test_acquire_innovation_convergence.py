@@ -91,6 +91,71 @@ class InnovationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Duplicate"):
             acq.validate_oecd(oecd(row + "\n"))
 
+    def test_supplement_is_disjoint_and_complete_for_wdi(self) -> None:
+        self.assertEqual(len(acq.EU27), 27)
+        self.assertEqual(len(acq.WDI_SUPPLEMENT), 25)
+        self.assertEqual(len(acq.OECD_SUPPLEMENT), 23)
+        self.assertFalse(set(acq.COUNTRIES) & set(acq.WDI_SUPPLEMENT))
+        self.assertFalse(set(acq.COUNTRIES) & set(acq.OECD_SUPPLEMENT))
+        self.assertEqual(set(acq.EU27) - (set(acq.COUNTRIES) | set(acq.WDI_SUPPLEMENT)), set())
+        self.assertEqual(
+            set(acq.EU27) - (set(acq.COUNTRIES) | set(acq.OECD_SUPPLEMENT)),
+            {"CYP", "MLT"},
+        )
+        self.assertTrue({"EUU", "CHN", "GBR"} <= set(acq.WDI_SUPPLEMENT))
+        self.assertTrue({"EU27_2020", "CHN", "GBR"} <= set(acq.OECD_SUPPLEMENT))
+
+    def test_wdi_supplement_retains_missing_eu_and_rejects_overlap(self) -> None:
+        indicator = "GB.XPD.RSDV.GD.ZS"
+        raw = wdi([("CHN", 2020, 2.4), ("EUU", 2020, None)])
+        _, counts = acq.validate_wdi(
+            raw, indicator, countries=acq.WDI_SUPPLEMENT, required=("CHN",)
+        )
+        self.assertEqual(counts["EUU"]["explicit_nulls"], 1)
+        self.assertEqual(counts["AUT"]["absent"], 30)
+        for bad in (
+            wdi([("CHN", 2020, 2.4), ("PRT", 2020, 1.5)]),
+            wdi([("EUU", 2020, 2.2)]),
+        ):
+            with self.assertRaises(ValueError):
+                acq.validate_wdi(
+                    bad, indicator, countries=acq.WDI_SUPPLEMENT, required=("CHN",)
+                )
+
+    def test_oecd_supplement_requires_both_primary_geographies(self) -> None:
+        raw = oecd().replace(b",PRT,", b",CHN,").replace(b",POL,", b",EU27_2020,")
+        with tempfile.TemporaryDirectory() as tmp:
+            with patch.object(acq, "fetch", return_value=(raw, {})) as fetch:
+                acq.acquire_oecd(
+                    Path(tmp), countries=acq.OECD_SUPPLEMENT, required=("CHN", "EU27_2020")
+                )
+            key = fetch.call_args.args[0].split("/")[-1].split(".A.")[0]
+            self.assertEqual(set(key.split("+")), set(acq.OECD_SUPPLEMENT))
+        with self.assertRaises(ValueError):
+            acq.validate_oecd(
+                raw.replace(b",EU27_2020,", b",AUT,"),
+                countries=acq.OECD_SUPPLEMENT,
+                required_countries=("CHN", "EU27_2020"),
+            )
+
+    def test_supplement_candidate_records_release_compatibility(self) -> None:
+        for release, compatible in (("2026-11-11", True), ("2026-12-13", False)):
+            with self.subTest(release=release), tempfile.TemporaryDirectory() as tmp:
+                output = Path(tmp) / "snapshot"
+
+                def fixture(folder: Path, **kwargs: object) -> list[dict]:
+                    self.assertEqual(kwargs["countries"], acq.WDI_SUPPLEMENT)
+                    self.assertEqual(kwargs["required"], ("CHN",))
+                    return [acq.save(folder, "test.json", b"{}", {}, source_updated=release)]
+
+                with patch.object(acq, "acquire_wdi", side_effect=fixture):
+                    acq.acquire("wdi", output, scope="european-paradox")
+                manifest = json.loads((output / "manifest.json").read_text())
+                self.assertEqual(manifest["matches_previous_wdi_release"], compatible)
+                self.assertTrue(manifest["review_required"])
+                self.assertEqual(manifest["countries"], list(acq.WDI_SUPPLEMENT))
+                self.assertEqual(manifest["status"], "candidate-not-canonical")
+
     def test_atomic_candidate_and_no_overwrite(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             output = Path(tmp) / "snapshot"
