@@ -106,13 +106,13 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **5**
-- Active canonical relationships: **100**
+- Active canonical relationships: **102**
 - Deprecated relationships: **0**
-- Pinned contracts: **100 / 100**
+- Pinned contracts: **102 / 102**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **85**
-- Canonical datasets with zero active consumers: **38**
-- Canonical dataset adoption coverage: **69%**
+- Canonical datasets with >=1 active consumer: **87**
+- Canonical datasets with zero active consumers: **36**
+- Canonical dataset adoption coverage: **71%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -130,8 +130,8 @@ Active consumers:
 - Baseline canonical datasets: **2**
 - Current canonical datasets: **123**
 - Added since baseline: **121**
-- Added with active consumers: **83**
-- Added with exemptions: **42**
+- Added with active consumers: **85**
+- Added with exemptions: **40**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -261,7 +261,6 @@ Datasets added since baseline:
 Adoption exemptions:
 
 - `alfani-schifano-wealth-top10`: Acquired on 2026-12-09 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/4020e92c9193e4aab528b2cb14ffe6c0b865d9c4/acquisitions/contracts/alfani-schifano-wealth-top10.json. its consumer switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
-- `backblaze-drive-stats-lifetimes-2026-12-14`: Built on 2026-12-14 by build-backblaze-drive-lifetimes.yml from the 45 Backblaze zips pinned in external/backblaze-drive-stats/capture-2026-12-14/inventory.json. medium-research-lab/survival-analysis-for-data-scientists Part 3 reads these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `bea-state-regional-price-parities-2026-12-09`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
 - `bnetza-kraftwerksliste-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/d170b186c1c83e9c8d1292fa46e5d2c48a7a5c40/data_sources/fossil-plant-closures.json. medium-blog/fossil-plant-closures switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `bnetza-onshore-wind-tenders-2026-12-06`: Stored on 2026-12-08 from the verified copies, downloaded on 2026-12-06, of the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/9691e527378f3a84c50d959ec41a027aafbd997a/data_sources/wind-auctions-winners-curse.json. medium-blog/wind-auctions-winners-curse switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
@@ -293,7 +292,6 @@ Adoption exemptions:
 - `oecd-msti-innovation-convergence-2026-12-07`: Verified OECD MSTI innovation snapshot (proposal #366, run 47836558991, artifact 16065863357) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values.
 - `open-meteo-era5-city-cells-2016-2025-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/wind-solar-elcc, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `parlgov-2024-v1`: Reviewed source registration precedes the source-specific Medium-Blog/electoral-fatigue-analysis adapter (merged panel contract PR #856). Remove this exemption when the implemented consumer registers exact canonical paths, SHA-256 values and the merged registry/consumer commits.
-- `stackexchange-cross-validated-answerers-2026-12-14`: Built on 2026-12-14 by build-stackexchange-answerers.yml from the Cross Validated archive pinned in external/stackexchange-data-dump/capture-2026-12-14. medium-research-lab/survival-analysis-for-data-scientists Part 4 reads these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `taxmath-income-tax-v9`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
 - `uk-farmland-tenure-finance-insolvency-2026-12-11`: Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `us-farmland-landlords-2026-12-11`: Acquired on 2026-12-11 for a descriptive study of who owns rented farmland. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.

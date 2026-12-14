@@ -8,7 +8,6 @@
   "canonical_expansion": {
     "added_datasets_exempted": [
       "alfani-schifano-wealth-top10",
-      "backblaze-drive-stats-lifetimes-2026-12-14",
       "bea-state-regional-price-parities-2026-12-09",
       "bnetza-kraftwerksliste-2026-12-08",
       "bnetza-onshore-wind-tenders-2026-12-06",
@@ -40,7 +39,6 @@
       "oecd-msti-innovation-convergence-2026-12-07",
       "open-meteo-era5-city-cells-2016-2025-2026-12-07",
       "parlgov-2024-v1",
-      "stackexchange-cross-validated-answerers-2026-12-14",
       "taxmath-income-tax-v9",
       "uk-farmland-tenure-finance-insolvency-2026-12-11",
       "us-farmland-landlords-2026-12-11",
@@ -51,6 +49,7 @@
       "world-bank-wdi-innovation-convergence-2026-12-07"
     ],
     "added_datasets_with_consumers": [
+      "backblaze-drive-stats-lifetimes-2026-12-14",
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
       "census-acs-housing-costs-msa",
@@ -124,6 +123,7 @@
       "sfdph-aids-cases-deaths-1980-2025-2026-12-04",
       "shi-2026-ssb-adhd-study-estimates",
       "sports-franchise-relocation-1950-2025",
+      "stackexchange-cross-validated-answerers-2026-12-14",
       "structural-break-ar1-benchmark-2026",
       "tennessee-project-star",
       "unhcr-refugee-population-2024",
@@ -264,7 +264,6 @@
     "datasets_removed_since_baseline": [],
     "exemptions": {
       "alfani-schifano-wealth-top10": "Acquired on 2026-12-09 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/4020e92c9193e4aab528b2cb14ffe6c0b865d9c4/acquisitions/contracts/alfani-schifano-wealth-top10.json. its consumer switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
-      "backblaze-drive-stats-lifetimes-2026-12-14": "Built on 2026-12-14 by build-backblaze-drive-lifetimes.yml from the 45 Backblaze zips pinned in external/backblaze-drive-stats/capture-2026-12-14/inventory.json. medium-research-lab/survival-analysis-for-data-scientists Part 3 reads these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "bea-state-regional-price-parities-2026-12-09": "Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.",
       "bnetza-kraftwerksliste-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/d170b186c1c83e9c8d1292fa46e5d2c48a7a5c40/data_sources/fossil-plant-closures.json. medium-blog/fossil-plant-closures switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "bnetza-onshore-wind-tenders-2026-12-06": "Stored on 2026-12-08 from the verified copies, downloaded on 2026-12-06, of the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/9691e527378f3a84c50d959ec41a027aafbd997a/data_sources/wind-auctions-winners-curse.json. medium-blog/wind-auctions-winners-curse switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
@@ -296,7 +295,6 @@
       "oecd-msti-innovation-convergence-2026-12-07": "Verified OECD MSTI innovation snapshot (proposal #366, run 47836558991, artifact 16065863357) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values.",
       "open-meteo-era5-city-cells-2016-2025-2026-12-07": "Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/wind-solar-elcc, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "parlgov-2024-v1": "Reviewed source registration precedes the source-specific Medium-Blog/electoral-fatigue-analysis adapter (merged panel contract PR #856). Remove this exemption when the implemented consumer registers exact canonical paths, SHA-256 values and the merged registry/consumer commits.",
-      "stackexchange-cross-validated-answerers-2026-12-14": "Built on 2026-12-14 by build-stackexchange-answerers.yml from the Cross Validated archive pinned in external/stackexchange-data-dump/capture-2026-12-14. medium-research-lab/survival-analysis-for-data-scientists Part 4 reads these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "taxmath-income-tax-v9": "Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.",
       "uk-farmland-tenure-finance-insolvency-2026-12-11": "Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "us-farmland-landlords-2026-12-11": "Acquired on 2026-12-11 for a descriptive study of who owns rented farmland. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
@@ -329,11 +327,12 @@
       "medium-blog",
       "medium-research-lab"
     ],
-    "active_relationship_count": 100,
-    "canonical_dataset_adoption_coverage": 0.6910569105691057,
-    "canonical_datasets_with_consumers": 85,
-    "canonical_datasets_without_consumers": 38,
+    "active_relationship_count": 102,
+    "canonical_dataset_adoption_coverage": 0.7073170731707317,
+    "canonical_datasets_with_consumers": 87,
+    "canonical_datasets_without_consumers": 36,
     "datasets_with_consumers": [
+      "backblaze-drive-stats-lifetimes-2026-12-14",
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
       "census-acs-housing-costs-msa",
@@ -408,6 +407,7 @@
       "sfdph-aids-cases-deaths-1980-2025-2026-12-04",
       "shi-2026-ssb-adhd-study-estimates",
       "sports-franchise-relocation-1950-2025",
+      "stackexchange-cross-validated-answerers-2026-12-14",
       "structural-break-ar1-benchmark-2026",
       "tennessee-project-star",
       "ucdp-ged-25-1",
@@ -422,7 +422,6 @@
     ],
     "datasets_without_consumers": [
       "alfani-schifano-wealth-top10",
-      "backblaze-drive-stats-lifetimes-2026-12-14",
       "bea-state-regional-price-parities-2026-12-09",
       "bnetza-kraftwerksliste-2026-12-08",
       "bnetza-onshore-wind-tenders-2026-12-06",
@@ -451,7 +450,6 @@
       "mastr-solar-units-extract-2026-10-01",
       "neso-tec-register-2026-12-04",
       "open-meteo-era5-city-cells-2016-2025-2026-12-07",
-      "stackexchange-cross-validated-answerers-2026-12-14",
       "taxmath-income-tax-v9",
       "uk-farmland-tenure-finance-insolvency-2026-12-11",
       "us-farmland-landlords-2026-12-11",
@@ -463,7 +461,6 @@
     "deprecated_relationship_count": 0,
     "exempted_datasets_without_consumers": [
       "alfani-schifano-wealth-top10",
-      "backblaze-drive-stats-lifetimes-2026-12-14",
       "bea-state-regional-price-parities-2026-12-09",
       "bnetza-kraftwerksliste-2026-12-08",
       "bnetza-onshore-wind-tenders-2026-12-06",
@@ -492,7 +489,6 @@
       "mastr-solar-units-extract-2026-10-01",
       "neso-tec-register-2026-12-04",
       "open-meteo-era5-city-cells-2016-2025-2026-12-07",
-      "stackexchange-cross-validated-answerers-2026-12-14",
       "taxmath-income-tax-v9",
       "uk-farmland-tenure-finance-insolvency-2026-12-11",
       "us-farmland-landlords-2026-12-11",
@@ -508,7 +504,7 @@
     "migration_planned_count": 0,
     "migration_required_count": 0,
     "migration_retained_count": 0,
-    "pinned_contract_count": 100,
+    "pinned_contract_count": 102,
     "pinned_contract_coverage": 1.0,
     "uncovered_datasets_without_consumers": []
   },
