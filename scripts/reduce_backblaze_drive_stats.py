@@ -11,7 +11,7 @@
 
 Backblaze publishes one CSV per day with one row per drive in its data centres,
 from April 2013, in zips of a year (2013 to 2015) or a quarter (from 2016). The
-45 zips up to the second quarter of 2026 add up to about 36 GB, more than this
+45 zips up to the second quarter of 2026 add up to about 35 GB, more than this
 registry or its private mirror can hold, so the registry pins them (external
 reference backblaze-drive-stats) without storing them. A GitHub Actions matrix
 reduces each zip separately and a last job combines the partial results.

@@ -20,7 +20,7 @@ usage:
     them power-on hours (SMART 9). The files come in zips of a year (2013 to 2015) or
     a quarter (from 2016), and the columns change over time, so every daily file is
     read by its own header. The 45 zips up to the second quarter of 2026 add up to
-    about 36 GB, which is more than this registry or its private mirror can hold, so
+    about 35 GB, which is more than this registry or its private mirror can hold, so
     they stay upstream. Their sizes and SHA-256 are pinned in
     capture-2026-12-14/inventory.json, and the workflow
     build-backblaze-drive-lifetimes.yml downloads, checks and reduces them to the

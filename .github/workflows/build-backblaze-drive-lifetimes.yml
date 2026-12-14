@@ -1,6 +1,6 @@
 name: Build and verify the Backblaze drive lifetimes
 
-# Reduces the 45 Backblaze Drive Stats zips (2013 to the second quarter of 2026, about 36 GB) to
+# Reduces the 45 Backblaze Drive Stats zips (2013 to the second quarter of 2026, about 35 GB) to
 # one row per drive and checks the result against
 # datasets/backblaze-drive-stats-lifetimes-2026-12-14/derived. The zips are too large for this
 # registry or its private mirror (external reference backblaze-drive-stats), so each matrix job

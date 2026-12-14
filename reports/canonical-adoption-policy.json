@@ -154,6 +154,10 @@
     {
       "dataset_id": "us-federal-fiscal-macro-baseline-2026-12-12",
       "rationale": "Acquired on 2026-12-12 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/c5c44faa460c4b7f5b466c3d0c638130beaf401e/acquisitions/contracts/us-federal-fiscal-macro-baseline-2026-12-12.json. medium-research-lab/us-tax-policy-counterfactuals switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
+    },
+    {
+      "dataset_id": "backblaze-drive-stats-lifetimes-2026-12-14",
+      "rationale": "Built on 2026-12-14 by build-backblaze-drive-lifetimes.yml from the 45 Backblaze zips pinned in external/backblaze-drive-stats/capture-2026-12-14/inventory.json. medium-research-lab/survival-analysis-for-data-scientists Part 3 reads these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
     }
   ]
 }

@@ -13,7 +13,7 @@ alone are responsible for how they use the data, and not to sell the data itself
 
 The 45 zips, from `data_2013.zip` to `data_Q2_2026.zip`, are downloaded from
 `https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/<name>`. Together they hold about
-36 GB, so they are not stored in this registry or its mirror. Their sizes and SHA-256 are pinned in
+35 GB, so they are not stored in this registry or its mirror. Their sizes and SHA-256 are pinned in
 [`capture-2026-12-14/inventory.json`](capture-2026-12-14/inventory.json), recorded by the first run
 of [`build-backblaze-drive-lifetimes.yml`](../../.github/workflows/build-backblaze-drive-lifetimes.yml)
 on 14 December 2026.

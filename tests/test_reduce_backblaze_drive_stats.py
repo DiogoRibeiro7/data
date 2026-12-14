@@ -1,6 +1,6 @@
 """Offline tests of the Backblaze Drive Stats reduction on synthetic zips.
 
-The real zips (about 36 GB) are not stored here; the workflow
+The real zips (about 35 GB) are not stored here; the workflow
 build-backblaze-drive-lifetimes.yml reduces them and checks the stored files.
 """
 from __future__ import annotations

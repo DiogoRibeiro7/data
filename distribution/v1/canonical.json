@@ -23,6 +23,29 @@
       "path": "datasets/alfani-schifano-wealth-top10"
     },
     {
+      "id": "backblaze-drive-stats-lifetimes-2026-12-14",
+      "title": "Backblaze Drive Stats reduced to one row per drive: first and last day seen, model, capacity, failure day and power-on hours, 512,600 drives, April 2013 to June 2026",
+      "description": "Reduction of the 45 Backblaze Drive Stats zips from data_2013.zip to data_Q2_2026.zip (about 35 GB, pinned by the external reference backblaze-drive-stats) to one row per serial number: 512,600 drives seen on 4,830 days from 2013-04-10 to 2026-06-30, 744,525,683 daily rows, of which 33,566 drives have a day with failure = 1. Each row has the model at the last observation (and every model string seen, for the drives whose string changed), the last positive capacity, the first and last day seen, the number of days with a row, the first day with failure = 1 and the number of such rows, and the power-on hours (SMART 9 raw) at the first and last observation that reported them, with their days. The rows are split into files by the year the drive was first seen. A second file counts drives and failures per day. The daily files are too large for this registry and are not stored here.",
+      "domain": [
+        "reliability",
+        "hardware",
+        "data-storage",
+        "survival-analysis",
+        "administrative-data"
+      ],
+      "snapshot": "The 45 zips data_2013.zip to data_Q2_2026.zip at https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/, pinned by size and SHA-256 in external/backblaze-drive-stats/capture-2026-12-14/inventory.json.",
+      "source": {
+        "publisher": "Backblaze, Inc.",
+        "url": "https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data"
+      },
+      "license": {
+        "name": "Backblaze Drive Stats terms: free to use, cite Backblaze as the source, the user is responsible for its use, and the data itself may not be sold",
+        "url": "https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/backblaze-drive-stats-lifetimes-2026-12-14"
+    },
+    {
       "id": "bea-state-regional-price-parities-2026-12-09",
       "title": "BEA regional price parities and real personal income, state archive, 2026-12-09",
       "description": "Original SARPP ZIP includes SARPP, SARPI and SAIRPD state tables and source documentation. RPP all-items coverage validated for 2014–2024. Review the real-income and rent rows separately.",
