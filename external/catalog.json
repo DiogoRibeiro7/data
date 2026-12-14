@@ -987,6 +987,22 @@
       }
     },
     {
+      "id": "fdic-bankfind-institutions-failures",
+      "title": "FDIC BankFind Suite: every FDIC-insured institution since 1934, and bank failures and assistance transactions",
+      "publisher": "Federal Deposit Insurance Corporation (FDIC), BankFind Suite API",
+      "source_url": "https://api.fdic.gov/banks/docs/",
+      "license": {
+        "name": "US public domain (U.S. Government Works), as recorded for the BankFind Suite API on data.gov",
+        "url": "https://www.usa.gov/publicdomain/label/1.0/"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/survival-analysis-for-data-scientists"
+      ],
+      "path": "external/fdic-bankfind-institutions-failures"
+    },
+    {
       "id": "fortune500-lists-cmusam",
       "title": "Fortune 500 lists 1955-2019: rank, company, revenue and profit (cmusam/fortune500)",
       "publisher": "Fortune magazine (lists); compiled into CSV files by the GitHub user cmusam from several sources",

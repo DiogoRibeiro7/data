@@ -5,21 +5,21 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **117**
-- Canonical files: **959**
-- Files with verified SHA-256: **959**
-- Canonical datasets with complete licence metadata: **117**
+- Canonical datasets: **118**
+- Canonical files: **964**
+- Files with verified SHA-256: **964**
+- Canonical datasets with complete licence metadata: **118**
 
 ## External sources
 
-- External source records: **188**
-- Redistribution resolved / unresolved: **103 / 85**
+- External source records: **189**
+- Redistribution resolved / unresolved: **104 / 85**
 - Sources pinned to an immutable Git commit: **49**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **72**
-- Source usage references: **175**
+- Referenced consumer repositories: **73**
+- Source usage references: **176**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -83,6 +83,7 @@ External source usage annotations:
 - `medium-blog/wind-solar-droughts`
 - `medium-blog/wind-solar-elcc`
 - `medium-research-lab/eu-tax-incidence`
+- `medium-research-lab/survival-analysis-for-data-scientists`
 - `medium-research-lab/us-tax-policy-counterfactuals`
 - `medium-research-lab/wealth-ranking-choices`
 - `medium-statistical-dynamics`
@@ -102,8 +103,8 @@ External source usage annotations:
 - Pinned contracts: **97 / 97**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **83**
-- Canonical datasets with zero active consumers: **34**
-- Canonical dataset adoption coverage: **71%**
+- Canonical datasets with zero active consumers: **35**
+- Canonical dataset adoption coverage: **70%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -119,10 +120,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **117**
-- Added since baseline: **115**
+- Current canonical datasets: **118**
+- Added since baseline: **116**
 - Added with active consumers: **81**
-- Added with exemptions: **37**
+- Added with exemptions: **38**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -187,6 +188,7 @@ Datasets added since baseline:
 - `eurostat-unemployment-gross-debt-2026-12-08`
 - `eurostat-urban-audit-cities-fuas-2026-12-01`
 - `eurostat-wages-house-prices-2026-12-07`
+- `fdic-bankfind-institutions-failures-2026-12-11`
 - `fhfa-state-all-transactions-hpi-2026-12-09`
 - `frontier-model-price-anchors-2026-12-08`
 - `geonames-cities15000-2026-12-07`
@@ -264,6 +266,7 @@ Adoption exemptions:
 - `ens-stamdataregister-vindkraftanlaeg-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/12e82b56cc0b195da6d3d5049d02353fb8bf0121/data_sources/wind-farm-ageing.json. medium-blog/wind-farm-ageing switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-farmland-tenure-prices-accounts-2026-12-11`: Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-power-sector-co2-crf1a1a-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eurostat-power-sector-co2-crf1a1a-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `fdic-bankfind-institutions-failures-2026-12-11`: Acquired on 2026-12-11 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/a3b8f2d9a0488d871f39646e1e5fa77ad65357cc/acquisitions/contracts/fdic-bankfind-institutions-failures-2026-12-11.json. medium-research-lab/survival-analysis-for-data-scientists switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `fhfa-state-all-transactions-hpi-2026-12-09`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
 - `geonames-cities15000-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/346d606647741ec3fb46b3c2bd0eb029161a5412/data_sources/geonames-cities15000.json. medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `ine-portugal-new-lease-rents`: Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.

@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **117**
-- Active: **117**
+- Canonical datasets: **118**
+- Active: **118**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -81,6 +81,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-unemployment-gross-debt-2026-12-08` | active | -- | eurostat-unemployment-gross-debt-2026-12-08 | 2 | 0 |
 | `eurostat-urban-audit-cities-fuas-2026-12-01` | active | -- | eurostat-urban-audit-cities-fuas-2026-12-01 | 1 | 0 |
 | `eurostat-wages-house-prices-2026-12-07` | active | -- | eurostat-wages-house-prices-2026-12-07 | 2 | 0 |
+| `fdic-bankfind-institutions-failures-2026-12-11` | active | -- | fdic-bankfind-institutions-failures-2026-12-11 | 0 | 0 |
 | `fhfa-state-all-transactions-hpi-2026-12-09` | active | -- | fhfa-state-all-transactions-hpi-2026-12-09 | 0 | 0 |
 | `frontier-model-price-anchors-2026-12-08` | active | -- | frontier-model-price-anchors-2026-12-08 | 1 | 0 |
 | `geonames-cities15000-2026-12-07` | active | -- | geonames-cities15000-2026-12-07 | 0 | 0 |
