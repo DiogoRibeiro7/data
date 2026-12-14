@@ -1,0 +1,60 @@
+{
+  "files": [
+    {
+      "bytes": 3981,
+      "path": "raw/RHORUSQ156N.csv",
+      "retrieved_utc": "2026-12-14T10:12:30.404736+00:00",
+      "sha256": "45716f45b19ed7b190b8355d3eb045f80e4f3e542b809c2fad13086e54b4d1bb",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RHORUSQ156N"
+    },
+    {
+      "bytes": 5951,
+      "path": "raw/HHMSDODNS.csv",
+      "retrieved_utc": "2026-12-14T10:12:32.643743+00:00",
+      "sha256": "4c0b1404c179a735cabad719bdf55ddd4f666bcd83ec5aeebb2ea25fb8f96d7e",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=HHMSDODNS"
+    },
+    {
+      "bytes": 1938,
+      "path": "raw/GDPA.csv",
+      "retrieved_utc": "2026-12-14T10:12:33.765202+00:00",
+      "sha256": "bfab3d233f383e8fa2e52eff0e3cc4e699c288326427ce851ad20abc99977a60",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPA"
+    },
+    {
+      "bytes": 2329,
+      "path": "raw/DRSFRMACBS.csv",
+      "retrieved_utc": "2026-12-14T10:12:35.137286+00:00",
+      "sha256": "603bb0d27e9022b002318d85d3385747c49d0679b58594ad735e95363b97d286",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRSFRMACBS"
+    },
+    {
+      "bytes": 1885,
+      "path": "raw/K1GTOTL1ES000.csv",
+      "retrieved_utc": "2026-12-14T10:12:36.218198+00:00",
+      "sha256": "1bb68ad4b48ddf6f94ea86631b4d5ed3c4643feccca1948ace17ff551515559a",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=K1GTOTL1ES000"
+    },
+    {
+      "bytes": 1938,
+      "path": "raw/K1PTOTL1ES000.csv",
+      "retrieved_utc": "2026-12-14T10:12:37.294862+00:00",
+      "sha256": "b0a24a4e8e5b21baddf14e2b5c3f13a6719d946ce175556953a7b60496d4beb8",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=K1PTOTL1ES000"
+    },
+    {
+      "bytes": 1771,
+      "path": "raw/FYPUGDA188S.csv",
+      "retrieved_utc": "2026-12-14T10:12:38.429839+00:00",
+      "sha256": "f3d31af4b6282c4e4ed03978e299acfe6a7ce9a886443132bce8e84aa6576bbc",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FYPUGDA188S"
+    },
+    {
+      "bytes": 895897,
+      "path": "raw/dfa.zip",
+      "retrieved_utc": "2026-12-14T10:12:39.801312+00:00",
+      "sha256": "1ad0370f9e4a49216892f8271f9011e4a821479c1e7d5ab484fa4c1d1ab1ce42",
+      "url": "https://www.federalreserve.gov/releases/z1/dataviz/download/zips/dfa.zip"
+    }
+  ]
+}
