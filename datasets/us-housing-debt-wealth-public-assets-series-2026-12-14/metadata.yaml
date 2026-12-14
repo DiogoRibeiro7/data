@@ -1,0 +1,86 @@
+schema_version: 1
+id: us-housing-debt-wealth-public-assets-series-2026-12-14
+title: 'US: homeownership, mortgage debt and arrears, wealth shares and public fixed assets, long series retrieved 14 December 2026'
+description: 'Long national series kept byte for byte: homeownership rate, household mortgage debt, annual GDP, mortgage delinquency, current-cost net stocks of government and private fixed assets and federal debt held by the public (FRED CSV files of US Government series), and the Federal Reserve Distributional Financial Accounts (shares and levels by wealth, income, age and other groups). Quarterly GDP is already in us-federal-fiscal-macro-baseline-2026-12-12. Published totals and shares only.'
+domain:
+- economics
+- housing
+- public-finance
+- wealth
+- us
+source:
+  publisher: 'US Census Bureau; Board of Governors of the Federal Reserve System; Bureau of Economic Analysis; Office of Management and Budget (distributed by FRED, Federal Reserve Bank of St. Louis)'
+  url: https://fred.stlouisfed.org/
+  retrieved_at: '2026-12-14'
+  snapshot: Retrieved 2026-12-14 with scripts/acquire_time_series_aggregates.py us; manifest SHA-256 7a0ab82e5b74fc930c8d86c0d92307d4e37c02ebde34ccd8231498790e3d94dd
+license:
+  name: 'US Government work, public domain (17 U.S.C. 105)'
+  url: https://www.law.cornell.edu/uscode/text/17/105
+  redistribution: allowed
+citation:
+  text: 'US Census Bureau, Federal Reserve Board, BEA and OMB series via FRED (Federal Reserve Bank of St. Louis); Federal Reserve Board, Distributional Financial Accounts, release of 9 December 2026. Retrieved 14 December 2026.'
+  url: https://www.federalreserve.gov/releases/z1/dataviz/dfa/
+files:
+- path: raw/RHORUSQ156N.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: 45716f45b19ed7b190b8355d3eb045f80e4f3e542b809c2fad13086e54b4d1bb
+  notes: 'FRED series RHORUSQ156N. URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=RHORUSQ156N'
+- path: raw/HHMSDODNS.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: 4c0b1404c179a735cabad719bdf55ddd4f666bcd83ec5aeebb2ea25fb8f96d7e
+  notes: 'FRED series HHMSDODNS. URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=HHMSDODNS'
+- path: raw/GDPA.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: bfab3d233f383e8fa2e52eff0e3cc4e699c288326427ce851ad20abc99977a60
+  notes: 'FRED series GDPA. URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPA'
+- path: raw/DRSFRMACBS.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: 603bb0d27e9022b002318d85d3385747c49d0679b58594ad735e95363b97d286
+  notes: 'FRED series DRSFRMACBS. URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRSFRMACBS'
+- path: raw/K1GTOTL1ES000.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: 1bb68ad4b48ddf6f94ea86631b4d5ed3c4643feccca1948ace17ff551515559a
+  notes: 'FRED series K1GTOTL1ES000. URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=K1GTOTL1ES000'
+- path: raw/K1PTOTL1ES000.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: b0a24a4e8e5b21baddf14e2b5c3f13a6719d946ce175556953a7b60496d4beb8
+  notes: 'FRED series K1PTOTL1ES000. URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=K1PTOTL1ES000'
+- path: raw/FYPUGDA188S.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: f3d31af4b6282c4e4ed03978e299acfe6a7ce9a886443132bce8e84aa6576bbc
+  notes: 'FRED series FYPUGDA188S. URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=FYPUGDA188S'
+- path: raw/dfa.zip
+  role: raw
+  format: zip
+  compression: null
+  sha256: 1ad0370f9e4a49216892f8271f9011e4a821479c1e7d5ab484fa4c1d1ab1ce42
+  notes: 'URL: https://www.federalreserve.gov/releases/z1/dataviz/download/zips/dfa.zip'
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 7a0ab82e5b74fc930c8d86c0d92307d4e37c02ebde34ccd8231498790e3d94dd
+  notes: 'Retrieval record: URL, size, SHA-256 and time of every file.'
+lineage: []

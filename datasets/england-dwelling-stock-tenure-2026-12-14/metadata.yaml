@@ -1,0 +1,35 @@
+schema_version: 1
+id: england-dwelling-stock-tenure-2026-12-14
+title: 'England: dwelling stock by tenure, historical series (Live Table 104), retrieved 14 December 2026'
+description: 'Ministry of Housing, Communities and Local Government Live Table 104: estimated dwelling stock by tenure in England, with tenure detail for 1961 and annually from 1969 to 2025. Kept byte for byte. National totals only.'
+domain:
+- economics
+- housing
+- uk
+source:
+  publisher: 'Ministry of Housing, Communities and Local Government'
+  url: https://www.gov.uk/government/statistical-data-sets/live-tables-on-dwelling-stock-including-vacants
+  retrieved_at: '2026-12-14'
+  snapshot: Retrieved 2026-12-14 with scripts/acquire_time_series_aggregates.py england; manifest SHA-256 efbc0b670ae49ab09c5e087b89d2fdbf9dd6daf8592a220e192ca8fc8f91414f
+license:
+  name: 'Open Government Licence v3.0'
+  url: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+  redistribution: allowed
+citation:
+  text: 'Ministry of Housing, Communities and Local Government, Live Table 104: dwelling stock by tenure, England (historical series), published 21 May 2026. Retrieved 14 December 2026.'
+  url: https://www.gov.uk/government/statistical-data-sets/live-tables-on-dwelling-stock-including-vacants
+files:
+- path: raw/LiveTable104.ods
+  role: raw
+  format: ods
+  compression: null
+  sha256: ecd02eb8e520e4fef7878bda35db002ca2360cb45112416db6619863b211a1fa
+  notes: 'URL: https://assets.publishing.service.gov.uk/media/6a0dcbcc40a9c699fd826eec/LiveTable104.ods'
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: efbc0b670ae49ab09c5e087b89d2fdbf9dd6daf8592a220e192ca8fc8f91414f
+  notes: 'Retrieval record: URL, size, SHA-256 and time of every file.'
+lineage: []
