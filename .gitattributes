@@ -109,3 +109,4 @@ datasets/us-federal-fiscal-macro-baseline-2026-12-12/raw/** -text
 # Preserve the exact bytes of the Backblaze drive lifetimes build.
 datasets/backblaze-drive-stats-lifetimes-2026-12-14/derived/** -text
 datasets/stackexchange-cross-validated-answerers-2026-12-14/derived/** -text
+datasets/gcat-satcat-2026-12-14/raw/** -text

@@ -1798,6 +1798,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "gcat-satcat-2026-12-14",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "gcat-satcat-2026-12-14",
+      "replacement_chain": [
+        "gcat-satcat-2026-12-14"
+      ],
+      "status": "active",
+      "title": "GCAT: General Catalog of Artificial Space Objects (Jonathan C. McDowell), Standard Satellite Catalog (snapshot 2026-12-14)"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "geonames-cities15000-2026-12-07",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -2653,8 +2668,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 102,
-    "active_count": 122,
-    "canonical_dataset_count": 122,
+    "active_count": 123,
+    "canonical_dataset_count": 123,
     "current_consumer_relationship_count": 102,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

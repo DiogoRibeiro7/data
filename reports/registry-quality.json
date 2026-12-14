@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 122,
-    "dataset_count": 122,
-    "file_count": 997,
-    "verified_checksum_files": 997
+    "complete_license_datasets": 123,
+    "dataset_count": 123,
+    "file_count": 999,
+    "verified_checksum_files": 999
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -28,6 +28,7 @@
       "eurostat-farmland-tenure-prices-accounts-2026-12-11",
       "eurostat-power-sector-co2-crf1a1a-2026-12-08",
       "fhfa-state-all-transactions-hpi-2026-12-09",
+      "gcat-satcat-2026-12-14",
       "geonames-cities15000-2026-12-07",
       "ine-portugal-new-lease-rents",
       "irs-soi-state-migration-2015-2024",
@@ -136,7 +137,7 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 122,
+    "current_dataset_count": 123,
     "datasets_added_since_baseline": [
       "alfani-schifano-wealth-top10",
       "backblaze-drive-stats-lifetimes-2026-12-14",
@@ -203,6 +204,7 @@
       "fdic-bankfind-institutions-failures-2026-12-11",
       "fhfa-state-all-transactions-hpi-2026-12-09",
       "frontier-model-price-anchors-2026-12-08",
+      "gcat-satcat-2026-12-14",
       "geonames-cities15000-2026-12-07",
       "house-techno-origins-and-earnings-2026-12-01",
       "ibiza-tourism-clubs-history-2026-12-02",
@@ -282,6 +284,7 @@
       "eurostat-farmland-tenure-prices-accounts-2026-12-11": "Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "eurostat-power-sector-co2-crf1a1a-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eurostat-power-sector-co2-crf1a1a-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "fhfa-state-all-transactions-hpi-2026-12-09": "Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.",
+      "gcat-satcat-2026-12-14": "Acquired on 2026-12-14 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/3b7a30265b7690895253c6652bf01ae5d434c6c3/acquisitions/contracts/gcat-satcat-2026-12-14.json. medium-research-lab/survival-analysis-for-data-scientists switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "geonames-cities15000-2026-12-07": "Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/346d606647741ec3fb46b3c2bd0eb029161a5412/data_sources/geonames-cities15000.json. medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "ine-portugal-new-lease-rents": "Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.",
       "irs-soi-state-migration-2015-2024": "Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.",
@@ -325,9 +328,9 @@
       "medium-research-lab"
     ],
     "active_relationship_count": 102,
-    "canonical_dataset_adoption_coverage": 0.7131147540983607,
+    "canonical_dataset_adoption_coverage": 0.7073170731707317,
     "canonical_datasets_with_consumers": 87,
-    "canonical_datasets_without_consumers": 35,
+    "canonical_datasets_without_consumers": 36,
     "datasets_with_consumers": [
       "backblaze-drive-stats-lifetimes-2026-12-14",
       "bls-cpi-rent-us-metros",
@@ -438,6 +441,7 @@
       "eurostat-farmland-tenure-prices-accounts-2026-12-11",
       "eurostat-power-sector-co2-crf1a1a-2026-12-08",
       "fhfa-state-all-transactions-hpi-2026-12-09",
+      "gcat-satcat-2026-12-14",
       "geonames-cities15000-2026-12-07",
       "ine-portugal-new-lease-rents",
       "irs-soi-state-migration-2015-2024",
@@ -476,6 +480,7 @@
       "eurostat-farmland-tenure-prices-accounts-2026-12-11",
       "eurostat-power-sector-co2-crf1a1a-2026-12-08",
       "fhfa-state-all-transactions-hpi-2026-12-09",
+      "gcat-satcat-2026-12-14",
       "geonames-cities15000-2026-12-07",
       "ine-portugal-new-lease-rents",
       "irs-soi-state-migration-2015-2024",
@@ -506,13 +511,13 @@
   "external": {
     "pinned_immutable_identity_sources": 54,
     "redistribution": {
-      "resolved": 115,
+      "resolved": 116,
       "unresolved": 85
     },
-    "source_count": 200,
+    "source_count": 201,
     "source_usage": {
       "consumer_count": 82,
-      "consumer_references": 189,
+      "consumer_references": 190,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",

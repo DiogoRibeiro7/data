@@ -1106,6 +1106,22 @@
       "path": "external/freddie-mac-pmms-fred"
     },
     {
+      "id": "gcat-general-catalog-artificial-space-objects",
+      "title": "GCAT: General Catalog of Artificial Space Objects (Jonathan C. McDowell), Standard Satellite Catalog",
+      "publisher": "Jonathan C. McDowell, planet4589.org",
+      "source_url": "https://planet4589.org/space/gcat/",
+      "license": {
+        "name": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "redistribution": "allowed-with-attribution",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/survival-analysis-for-data-scientists"
+      ],
+      "path": "external/gcat-general-catalog-artificial-space-objects"
+    },
+    {
       "id": "geonames-cities",
       "title": "GeoNames cities15000: populated places of 15,000 people or more, with coordinates, country, first-level division and population",
       "publisher": "GeoNames",

@@ -1,0 +1,12 @@
+{
+  "dataset_id": "gcat-satcat-2026-12-14",
+  "external_record": "gcat-general-catalog-artificial-space-objects",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/data/3b7a30265b7690895253c6652bf01ae5d434c6c3/acquisitions/contracts/gcat-satcat-2026-12-14.json",
+  "domain": [
+    "space",
+    "reliability",
+    "survival"
+  ],
+  "allow_revised": true,
+  "large_file_reviewed": true
+}
