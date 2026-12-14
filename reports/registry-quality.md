@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **121**
-- Canonical files: **991**
-- Files with verified SHA-256: **991**
-- Canonical datasets with complete licence metadata: **121**
+- Canonical datasets: **122**
+- Canonical files: **997**
+- Files with verified SHA-256: **997**
+- Canonical datasets with complete licence metadata: **122**
 
 ## External sources
 
@@ -111,7 +111,7 @@ External source usage annotations:
 - Pinned contracts: **100 / 100**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **85**
-- Canonical datasets with zero active consumers: **36**
+- Canonical datasets with zero active consumers: **37**
 - Canonical dataset adoption coverage: **70%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
@@ -128,10 +128,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **121**
-- Added since baseline: **119**
+- Current canonical datasets: **122**
+- Added since baseline: **120**
 - Added with active consumers: **83**
-- Added with exemptions: **40**
+- Added with exemptions: **41**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -238,6 +238,7 @@ Datasets added since baseline:
 - `sfdph-aids-cases-deaths-1980-2025-2026-12-04`
 - `shi-2026-ssb-adhd-study-estimates`
 - `sports-franchise-relocation-1950-2025`
+- `stackexchange-cross-validated-answerers-2026-12-14`
 - `structural-break-ar1-benchmark-2026`
 - `taxmath-income-tax-v9`
 - `tennessee-project-star`
@@ -290,6 +291,7 @@ Adoption exemptions:
 - `oecd-msti-innovation-convergence-2026-12-07`: Verified OECD MSTI innovation snapshot (proposal #366, run 47836558991, artifact 16065863357) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values.
 - `open-meteo-era5-city-cells-2016-2025-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/wind-solar-elcc, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `parlgov-2024-v1`: Reviewed source registration precedes the source-specific Medium-Blog/electoral-fatigue-analysis adapter (merged panel contract PR #856). Remove this exemption when the implemented consumer registers exact canonical paths, SHA-256 values and the merged registry/consumer commits.
+- `stackexchange-cross-validated-answerers-2026-12-14`: Built on 2026-12-14 by build-stackexchange-answerers.yml from the Cross Validated archive pinned in external/stackexchange-data-dump/capture-2026-12-14. medium-research-lab/survival-analysis-for-data-scientists Part 4 reads these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `taxmath-income-tax-v9`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
 - `uk-farmland-tenure-finance-insolvency-2026-12-11`: Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `us-farmland-landlords-2026-12-11`: Acquired on 2026-12-11 for a descriptive study of who owns rented farmland. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.

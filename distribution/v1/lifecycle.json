@@ -2348,6 +2348,21 @@
       "title": "Franchise relocations and anti-relocation guardrails: US major leagues and European football, 1950-2025"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "stackexchange-cross-validated-answerers-2026-12-14",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "stackexchange-cross-validated-answerers-2026-12-14",
+      "replacement_chain": [
+        "stackexchange-cross-validated-answerers-2026-12-14"
+      ],
+      "status": "active",
+      "title": "Cross Validated (stats.stackexchange.com) answerers, 2010 to 2024: daily risk sets of stopping answering by acceptance status, landmark tables, cohorts and monthly activity, aggregate counts only"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -2622,8 +2637,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 100,
-    "active_count": 121,
-    "canonical_dataset_count": 121,
+    "active_count": 122,
+    "canonical_dataset_count": 122,
     "current_consumer_relationship_count": 100,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

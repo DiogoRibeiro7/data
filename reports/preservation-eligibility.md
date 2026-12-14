@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **121**
-- Canonical byte-archive eligible: **121**
+- Canonical datasets: **122**
+- Canonical byte-archive eligible: **122**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **199**
 - Legacy packages (metadata-only): **2**
@@ -120,6 +120,7 @@ the recorded upstream licence/terms.
 | `sfdph-aids-cases-deaths-1980-2025-2026-12-04` | eligible | allowed | Public record of the City and County of San Francisco (facts), transcription under CC BY 4.0 |
 | `shi-2026-ssb-adhd-study-estimates` | eligible | allowed | CC BY 4.0 (article and attributed table transcription) |
 | `sports-franchise-relocation-1950-2025` | eligible | allowed | CC BY 4.0 |
+| `stackexchange-cross-validated-answerers-2026-12-14` | eligible | allowed | CC BY-SA 4.0 (the derived counts; the source content is CC BY-SA 2.5, 3.0 or 4.0 by contribution date) |
 | `structural-break-ar1-benchmark-2026` | eligible | allowed | CC BY 4.0 |
 | `taxmath-income-tax-v9` | eligible | allowed | Creative Commons Attribution 4.0 International (CC BY 4.0) |
 | `tennessee-project-star` | eligible | allowed | GPL-2 | GPL-3 (R package AER, GPL (>= 2)) |
