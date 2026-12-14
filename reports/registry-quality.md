@@ -102,12 +102,12 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **5**
-- Active canonical relationships: **99**
+- Active canonical relationships: **100**
 - Deprecated relationships: **0**
-- Pinned contracts: **99 / 99**
+- Pinned contracts: **100 / 100**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **84**
-- Canonical datasets with zero active consumers: **35**
+- Canonical datasets with >=1 active consumer: **85**
+- Canonical datasets with zero active consumers: **34**
 - Canonical dataset adoption coverage: **71%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
@@ -126,7 +126,7 @@ Active consumers:
 - Baseline canonical datasets: **2**
 - Current canonical datasets: **119**
 - Added since baseline: **117**
-- Added with active consumers: **82**
+- Added with active consumers: **83**
 - Added with exemptions: **38**
 - Uncovered canonical datasets: **0**
 

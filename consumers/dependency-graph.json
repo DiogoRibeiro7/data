@@ -151,6 +151,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07",
+          "path": "datasets/energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07/raw/ec/ec_power_fr_2016.json",
+          "registry_commit": "b384a21fb006bf0233bb7923277679c6c095225f",
+          "sha256": "3bcc85ec8bc897c5bf23d135e7645a0534a0bb146e72d06cd5354cf09b52dc9a",
+          "status": "active"
+        },
+        {
           "dataset_id": "european-football-club-control-2026-27",
           "path": "datasets/european-football-club-control-2026-27/raw/clubs.csv",
           "registry_commit": "34be2dd6c3b4417707b4738b4d4195bc4955ca79",
@@ -912,6 +919,18 @@
           "path": "datasets/ecb-euro-reference-rates-2025-year-end-2026-12-11/raw/exr-2025-12-15-to-2025-12-31.csv",
           "registry_commit": "d88265c8dd15011d4bba234732017719a1bf9737",
           "sha256": "568329ce538bce561efaa519d9463fdc8ff84f9604bbcc7d831554045d84d974",
+          "status": "active"
+        }
+      ]
+    },
+    "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07": {
+      "consumers": [
+        {
+          "consumer_id": "medium-blog",
+          "consumer_repository": "DiogoRibeiro7/Medium-Blog",
+          "path": "datasets/energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07/raw/ec/ec_power_fr_2016.json",
+          "registry_commit": "b384a21fb006bf0233bb7923277679c6c095225f",
+          "sha256": "3bcc85ec8bc897c5bf23d135e7645a0534a0bb146e72d06cd5354cf09b52dc9a",
           "status": "active"
         }
       ]
