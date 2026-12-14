@@ -1,0 +1,18 @@
+schema_version: 1
+status: active
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+dataset_id: backblaze-drive-stats-lifetimes-2026-12-14
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 1fa6c8462b1e9bceae86b77549a5821256e623cd
+path: datasets/backblaze-drive-stats-lifetimes-2026-12-14/derived/drive_lifetimes_2026.csv
+sha256: 8644d4cde1bbab52919225bdca7e84d9624148b1bb281633fa3adb57440bd7ba
+consumer_commit: 2c00f87a5b37daab4dd35194c4316e803f98c19e
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/blob/2c00f87a5b37daab4dd35194c4316e803f98c19e/studies/statistics/survival-analysis-for-data-scientists/parts/cox-proportional-hazards-drives/inputs.json
+notes: Direct consumption of registry files. Study statistics/survival-analysis-for-data-scientists,
+  part cox-proportional-hazards-drives, merged in lab pull requests 72 and 73, reads the 14 yearly
+  per-drive lifetime files of this dataset (2013 to 2026) and checks each SHA-256 pinned in the
+  linked inputs.json before reading it. The path in this record is representative. The study
+  rerun on data main 1fa6c8462b1e9bceae86b77549a5821256e623cd reproduced its results byte for
+  byte, apart from the recorded registry commit.
