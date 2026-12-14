@@ -1,0 +1,49 @@
+{
+  "title": "TaxMath tax tables",
+  "version": 9,
+  "released": "2026-11-26",
+  "documentation": "https://taxmath.org/data/",
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0 International",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Source: TaxMath (taxmath.org)"
+  },
+  "notes": "Rhode Island 2027: indexed brackets, the 1% surtax over $1,000,000, and the 2027 standard deduction and exemption (RI Division of Taxation ADV 2026-24).",
+  "files": [
+    {
+      "name": "income-tax.json",
+      "mediaType": "application/json",
+      "bytes": 605599,
+      "sha256": "431f81fe46ef549642483a8c73337b66c4650700539eada42dbd3d556bbbb82b"
+    },
+    {
+      "name": "income-tax-jurisdictions.csv",
+      "mediaType": "text/csv",
+      "bytes": 98076,
+      "rows": 327,
+      "sha256": "1b0c2cef837dcb25fac7a9850382935d1e380d218868a83b5b63290f2e7addca"
+    },
+    {
+      "name": "income-tax-brackets.csv",
+      "mediaType": "text/csv",
+      "bytes": 45514,
+      "rows": 1216,
+      "sha256": "3c482541a90919fab0d9a833d2b0f2c2cef414a1bbc09e6f1f99ecbe469bf49a"
+    },
+    {
+      "name": "income-tax-sources.csv",
+      "mediaType": "text/csv",
+      "bytes": 111132,
+      "rows": 711,
+      "sha256": "bc7df131ff9472c20fe4f00c3f264eaa65e39c6de5d572195fad9437d5482a51"
+    },
+    {
+      "name": "county-property-tax.csv",
+      "mediaType": "text/csv",
+      "bytes": 1178857,
+      "rows": 3144,
+      "sha256": "fb514799848c75b4920dbedac7231ec184e5df2e2c57badd8bdd8330defdef54"
+    }
+  ]
+}

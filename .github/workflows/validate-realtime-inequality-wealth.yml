@@ -1,0 +1,38 @@
+name: Validate Realtime Inequality wealth accounting
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/validate_realtime_inequality_wealth.py'
+      - 'scripts/inspect_realtime_inequality_snapshot.py'
+      - 'tests/test_validate_realtime_inequality_wealth.py'
+      - '.github/workflows/validate-realtime-inequality-wealth.yml'
+      - 'acquisitions/contracts/realtime-inequality-us-wealth.json'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Test wealth accounting offline
+        run: python -m unittest discover -s tests -p test_validate_realtime_inequality_wealth.py -v
+      - name: Verify the pinned release and wealth accounting
+        run: python scripts/validate_realtime_inequality_wealth.py --output "$RUNNER_TEMP/realtime-wealth-accounting"
+      - name: Retain validation receipt
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: realtime-inequality-wealth-validation
+          path: ${{ runner.temp }}/realtime-wealth-accounting/receipt.json
+          if-no-files-found: warn
+          retention-days: 30

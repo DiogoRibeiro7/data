@@ -1,0 +1,5 @@
+{
+  "external_record": "saez-zucman-us-wealth-2016",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/data/31fde510b25199a6275df13c0301d19bd61df8f2/acquisitions/contracts/saez-zucman-us-wealth-2016.json",
+  "reason": "Publicly downloadable aggregate research workbook with unresolved redistribution rights. Preserve the verified source bytes for the owner's private research reproduction; do not redistribute or publish through the canonical mirror or public API."
+}

@@ -1,0 +1,23 @@
+{
+  "byte_preservation": "exact",
+  "dataset_id": "fhfa-state-all-transactions-hpi-2026-12-09",
+  "reviewed_at": "2026-12-10",
+  "source_files": [
+    {
+      "acquisition_run": 48417442847,
+      "artifact_id": 16340432256,
+      "original_manifest_sha256": "800f176dcee8e57b4c0100e91524c89ae6d37be924d554322afac5642db9a19f",
+      "source": {
+        "bytes": 188900,
+        "family": "fhfa",
+        "path": "hpi_at_state.csv",
+        "retrieved_utc": "2026-12-09T22:11:48.437656+00:00",
+        "sha256": "1df21673c8bf7d9607711e7d05ff265daae4c8993f3c4ded5adfbd1a466501dd",
+        "url": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_at_state.csv",
+        "validation": {
+          "validated_state_quarters": 2244
+        }
+      }
+    }
+  ]
+}

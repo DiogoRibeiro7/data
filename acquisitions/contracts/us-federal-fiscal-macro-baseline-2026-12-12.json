@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "dataset": "us-federal-fiscal-macro-baseline-2026-12-12",
+  "layer": "external",
+  "source_release": "OMB FY2027 historical tables (actuals through FY2025); September 2026 Treasury actuals; official federal agency FRED latest-vintage native-frequency observations with fixed cutoffs through September 2026",
+  "source_url": "https://www.whitehouse.gov/omb/information-resources/budget/historical-tables/",
+  "files": [
+    {
+      "path": "raw/omb/hist_fy2027.zip",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/04/hist_fy2027.zip"
+    },
+    {
+      "path": "raw/treasury/debt_to_penny_2026-09-30.json",
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?filter=record_date:eq:2026-09-30&format=json&page%5Bsize%5D=10000"
+    },
+    {
+      "path": "raw/treasury/mts_table_2_2026-09-30.json",
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_2?filter=record_date:eq:2026-09-30&format=json&page%5Bsize%5D=10000"
+    },
+    {
+      "path": "raw/treasury/mts_table_3_2026-09-30.json",
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_3?filter=record_date:eq:2026-09-30&format=json&page%5Bsize%5D=10000"
+    },
+    {
+      "path": "raw/treasury/mts_table_5_2026-09-30.json",
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_5?filter=record_date:eq:2026-09-30&format=json&page%5Bsize%5D=10000"
+    },
+    {
+      "path": "raw/treasury/mts_table_6_2026-09-30.json",
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_6?filter=record_date:eq:2026-09-30&format=json&page%5Bsize%5D=10000"
+    },
+    {
+      "path": "raw/fred/FYGFDPUB.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FYGFDPUB&cosd=1939-01-01&coed=2025-09-30"
+    },
+    {
+      "path": "raw/fred/FYFR.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FYFR&cosd=1947-01-01&coed=2026-09-30"
+    },
+    {
+      "path": "raw/fred/FYONET.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FYONET&cosd=1947-01-01&coed=2026-09-30"
+    },
+    {
+      "path": "raw/fred/GDP.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDP&cosd=1947-01-01&coed=2026-09-30"
+    },
+    {
+      "path": "raw/fred/GDPC1.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1&cosd=1947-01-01&coed=2026-09-30"
+    },
+    {
+      "path": "raw/fred/GPDIC1.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GPDIC1&cosd=1947-01-01&coed=2026-09-30"
+    },
+    {
+      "path": "raw/fred/PCECC96.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCECC96&cosd=1947-01-01&coed=2026-09-30"
+    },
+    {
+      "path": "raw/fred/GDPDEF.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPDEF&cosd=1947-01-01&coed=2026-09-30"
+    },
+    {
+      "path": "raw/fred/W006RC1Q027SBEA.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=W006RC1Q027SBEA&cosd=1947-01-01&coed=2026-09-30"
+    },
+    {
+      "path": "raw/fred/A074RC1Q027SBEA.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A074RC1Q027SBEA&cosd=1947-01-01&coed=2026-09-30"
+    },
+    {
+      "path": "raw/fred/B075RC1Q027SBEA.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=B075RC1Q027SBEA&cosd=1947-01-01&coed=2026-09-30"
+    },
+    {
+      "path": "raw/fred/PAYEMS.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=1947-01-01&coed=2026-09-30"
+    },
+    {
+      "path": "raw/fred/FEDFUNDS.csv",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS&cosd=1947-01-01&coed=2026-09-30"
+    }
+  ]
+}

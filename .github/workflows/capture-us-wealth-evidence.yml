@@ -1,0 +1,37 @@
+name: Capture US wealth source evidence
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/capture_us_wealth_sources.py'
+      - 'tests/test_capture_us_wealth_sources.py'
+      - '.github/workflows/capture-us-wealth-evidence.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Test capture offline
+        run: python -m unittest discover -s tests -p test_capture_us_wealth_sources.py -v
+      - name: Capture aggregate workbook identities
+        if: github.event_name == 'workflow_dispatch'
+        run: python scripts/capture_us_wealth_sources.py --output "$RUNNER_TEMP/us-wealth-evidence"
+      - name: Retain receipt only
+        if: always() && github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v7
+        with:
+          name: us-wealth-source-evidence
+          path: ${{ runner.temp }}/us-wealth-evidence/receipt.json
+          if-no-files-found: warn
+          retention-days: 30

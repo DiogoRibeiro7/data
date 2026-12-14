@@ -1,0 +1,22 @@
+{
+  "byte_preservation": "exact",
+  "dataset_id": "census-state-population-vintage-2020",
+  "reviewed_at": "2026-12-10",
+  "source_files": [
+    {
+      "acquisition_run": 48374408904,
+      "artifact_id": 16318971536,
+      "original_manifest_sha256": "f0d7542db9468273f002200e1fafd14e69aebfd2cc8060a24fc0e13bca2336c9",
+      "source": {
+        "bytes": 81740,
+        "family": "census",
+        "path": "nst-est2020-alldata.csv",
+        "retrieved_utc": "2026-12-09T18:29:42.172837+00:00",
+        "rows": 57,
+        "sha256": "6e1289c0041f42b4238dd4e4fe7975b25816a7a40de9a5b70581821e6659c75c",
+        "url": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/national/totals/nst-est2020-alldata.csv",
+        "vintage": "2020-evaluation-estimates"
+      }
+    }
+  ]
+}

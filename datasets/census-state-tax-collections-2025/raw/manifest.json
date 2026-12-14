@@ -1,0 +1,27 @@
+{
+  "byte_preservation": "exact",
+  "dataset_id": "census-state-tax-collections-2025",
+  "reviewed_at": "2026-12-10",
+  "source_files": [
+    {
+      "acquisition_run": 48423473781,
+      "artifact_id": 16343012841,
+      "original_manifest_sha256": "a82cd71281a2e3bc161703abbae4924099fd116daa9564fdc34df2e58648d1b1",
+      "source": {
+        "bytes": 1054038,
+        "licence": "US government work (review source terms)",
+        "path": "STC-Historical-DB.xlsx",
+        "publisher": "US Census Bureau",
+        "retrieved_utc": "2026-12-09T22:45:10.169909+00:00",
+        "sha256": "bdf560cd3d8f5d817d59d68abe79d89f281d621c1ddb84519fef97c3b47da98c",
+        "url": "https://www2.census.gov/programs-surveys/stc/datasets/historical/STC-Historical-DB.xlsx",
+        "validation": {
+          "sheets": [
+            "STC_Historical_DB (2025)"
+          ],
+          "validation_scope": "workbook inventory only"
+        }
+      }
+    }
+  ]
+}

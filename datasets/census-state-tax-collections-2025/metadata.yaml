@@ -1,0 +1,39 @@
+schema_version: 1
+id: census-state-tax-collections-2025
+title: US Census historical state government tax collections, 2025 release
+description: Original STC historical workbook; workbook inventory and byte identity
+  verified. State-government fiscal-year collections are not combined state-local
+  taxes or household incidence. Review observation codes, nominal units and coverage
+  before curation.
+domain:
+- public-finance
+- taxation
+- united-states
+source:
+  publisher: US Census Bureau
+  url: https://www.census.gov/programs-surveys/stc/data/datasets.html
+  retrieved_at: '2026-12-09'
+  snapshot: US Census historical state government tax collections, 2025 release; exact
+    acquisition receipt SHA-256 4f61120b01fafcc93868b27e692482673c7338edf2db1466b0e3017887345788
+license:
+  name: U.S. federal government work (public domain)
+  url: https://www.census.gov/about/policies/citation.html
+  redistribution: allowed
+citation:
+  text: US Census Bureau. US Census historical state government tax collections, 2025
+    release. Retrieved 2026-12-09.
+  url: https://www.census.gov/programs-surveys/stc/data/datasets.html
+files:
+- path: raw/STC-Historical-DB.xlsx
+  role: raw
+  format: xlsx
+  sha256: bdf560cd3d8f5d817d59d68abe79d89f281d621c1ddb84519fef97c3b47da98c
+  notes: 'Exact acquisition bytes; source URL: https://www2.census.gov/programs-surveys/stc/datasets/historical/STC-Historical-DB.xlsx;
+    retrieved 2026-12-09T22:45:10.169909+00:00.'
+- path: raw/manifest.json
+  role: raw
+  format: json
+  sha256: 4f61120b01fafcc93868b27e692482673c7338edf2db1466b0e3017887345788
+  notes: Registration receipt derived from pinned acquisition manifests; not an observation
+    file.
+lineage: []
