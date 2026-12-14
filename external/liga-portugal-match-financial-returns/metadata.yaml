@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "status": "external-reference",
+  "id": "liga-portugal-match-financial-returns",
+  "title": "Liga Portugal match financial returns (Article 100, 2025/26 competition regulations)",
+  "publisher": "Liga Portuguesa de Futebol Profissional and reporting clubs",
+  "source_url": "https://ligaportugalstorage.blob.core.windows.net/backoffice/assets/Regulamento_das_competicoes_2025_26_a5c7fe7c6f.pdf",
+  "storage": "authoritative-upstream",
+  "redistribution": "unresolved",
+  "usage": {
+    "storage": "project-local",
+    "redistribution": "unresolved",
+    "attribution_required": true,
+    "note": "Regulations establish a reporting obligation for financial and attendance records by fixture. The cited URL is the regulation, not the underlying financial dataset. No raw returns, public API or download endpoint has been verified."
+  },
+  "resolution": {
+    "review_status": "actionable",
+    "last_reviewed": "2026-12-10",
+    "blocker_category": "authoritative-source-identity",
+    "blocker_summary": "The actual financial returns, access arrangements, historic coverage and release terms have not been obtained; the mandatory reporting obligation is verified.",
+    "evidence": [
+      "https://ligaportugalstorage.blob.core.windows.net/backoffice/assets/Regulamento_das_competicoes_2025_26_a5c7fe7c6f.pdf",
+      "https://www.ligaportugal.pt/"
+    ],
+    "next_action": "Find any legitimately public fixture-level financial release or approved access path; establish season coverage, definitions, licensing and exact source identity. If none is available, retain the gap rather than substitute attendance or listed ticket prices for receipts.",
+    "reviewer_note": "Articles 97 and 100 were inspected on the rendered pages 83–84 of the 2025/26 regulations. The obligation is not evidence that every return exists or is accessible to researchers.",
+    "terminal": false
+  }
+}

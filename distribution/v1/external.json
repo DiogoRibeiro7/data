@@ -987,6 +987,22 @@
       }
     },
     {
+      "id": "fdic-bankfind-institutions-failures",
+      "title": "FDIC BankFind Suite: every FDIC-insured institution since 1934, and bank failures and assistance transactions",
+      "publisher": "Federal Deposit Insurance Corporation (FDIC), BankFind Suite API",
+      "source_url": "https://api.fdic.gov/banks/docs/",
+      "license": {
+        "name": "US public domain (U.S. Government Works), as recorded for the BankFind Suite API on data.gov",
+        "url": "https://www.usa.gov/publicdomain/label/1.0/"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/survival-analysis-for-data-scientists"
+      ],
+      "path": "external/fdic-bankfind-institutions-failures"
+    },
+    {
       "id": "fortune500-lists-cmusam",
       "title": "Fortune 500 lists 1955-2019: rank, company, revenue and profit (cmusam/fortune500)",
       "publisher": "Fortune magazine (lists); compiled into CSV files by the GitHub user cmusam from several sources",
@@ -1361,6 +1377,38 @@
       "path": "external/lbnl-tracking-the-sun"
     },
     {
+      "id": "liga-portugal-match-financial-returns",
+      "title": "Liga Portugal match financial returns (Article 100, 2025/26 competition regulations)",
+      "publisher": "Liga Portuguesa de Futebol Profissional and reporting clubs",
+      "source_url": "https://ligaportugalstorage.blob.core.windows.net/backoffice/assets/Regulamento_das_competicoes_2025_26_a5c7fe7c6f.pdf",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/liga-portugal-match-financial-returns",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "authoritative-source-identity"
+      }
+    },
+    {
+      "id": "liga-portugal-professional-football-financial-reports",
+      "title": "Portuguese professional football yearbooks and SAD financial statements",
+      "publisher": "Liga Portugal; individual sports companies; EY for earlier yearbooks",
+      "source_url": "https://www.ligaportugal.pt/press-releases/366/anuario-do-futebol-profissional-2024-25",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/liga-portugal-professional-football-financial-reports",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
       "id": "lme4-cbpp",
       "title": "Contagious bovine pleuropneumonia in 15 Ethiopian herds (Lesnoff et al. 2004): 56 herd-periods of serological incidence, from the R package lme4 via a pinned Rdatasets CSV",
       "publisher": "Data from Lesnoff, Laval, Bonnet, Abdicho, Workalemahu, Kifle, Peyraud, Lancelot and Thiaucourt (2004); R package lme4 (Bates, Maechler, Bolker, Walker and others); CSV conversion by Rdatasets (Vincent Arel-Bundock)",
@@ -1501,6 +1549,22 @@
       "storage": "authoritative-upstream",
       "consumers": [],
       "path": "external/manifesto-project-2026a"
+    },
+    {
+      "id": "masselot-gasparrini-2023-eu-city-erf",
+      "title": "Temperature-related mortality exposure-response functions for 854 cities in Europe (Masselot and Gasparrini, version 2.0.0)",
+      "publisher": "London School of Hygiene & Tropical Medicine (Pierre Masselot, Antonio Gasparrini)",
+      "source_url": "https://zenodo.org/records/10288665",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "redistribution": "allowed-with-attribution",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/heat-cold-accounting-boundaries"
+      ],
+      "path": "external/masselot-gasparrini-2023-eu-city-erf"
     },
     {
       "id": "medium-crawlfeeds-corpus",
@@ -2286,6 +2350,22 @@
       "path": "external/penn-world-table-10-01"
     },
     {
+      "id": "piketty-saez-zucman-us-dina-2022",
+      "title": "Piketty, Saez and Zucman: US Distributional National Accounts, February 2022 distributional tables",
+      "publisher": "Thomas Piketty, Emmanuel Saez and Gabriel Zucman",
+      "source_url": "https://gabriel-zucman.eu/usdina/",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/piketty-saez-zucman-us-dina-2022",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
       "id": "pnnl-tgw-wind-solar-plant-profiles",
       "title": "Hourly wind and solar generation profiles for every EIA 2020 plant in the CONUS, historical weather (TGW), v1.2.0",
       "publisher": "Pacific Northwest National Laboratory (PNNL)",
@@ -2391,6 +2471,22 @@
       }
     },
     {
+      "id": "portugal-football-audiovisual-contract-disclosures",
+      "title": "Portuguese football audiovisual rights contracts and market disclosures",
+      "publisher": "Autoridade da Concorrência; Liga Portugal; CMVM issuers and operators",
+      "source_url": "https://www.concorrencia.pt/index.php/pt/artigos/adc-emite-parecer-sobre-modelo-de-comercializacao-dos-direitos-audiovisuais-das-competicoes",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/portugal-football-audiovisual-contract-disclosures",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "exact-snapshot-identity"
+      }
+    },
+    {
       "id": "princeton-wordnet-3-0",
       "title": "Princeton WordNet 3.0 (NLTK data package)",
       "publisher": "Princeton University; package distributed by the NLTK Project",
@@ -2436,6 +2532,22 @@
         "medium-blog/wind-solar-elcc"
       ],
       "path": "external/reading-era5-country-energy-1979-2019"
+    },
+    {
+      "id": "realtime-inequality-us-wealth",
+      "title": "Realtime Inequality: monthly US aggregate wealth distribution by group",
+      "publisher": "Thomas Blanchet, Léonard Mouillet, Emmanuel Saez and Gabriel Zucman",
+      "source_url": "https://realtimeinequality.org/",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/realtime-inequality-us-wealth",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "dataset-vs-repository-licence-scope"
+      }
     },
     {
       "id": "repdem-basic-election-2026-10",
@@ -2508,6 +2620,22 @@
         "review_status": "actionable",
         "terminal": false,
         "blocker_category": "dataset-vs-repository-licence-scope"
+      }
+    },
+    {
+      "id": "saez-zucman-us-wealth-2016",
+      "title": "Saez and Zucman: US wealth inequality since 1913 (2016 publication vintage)",
+      "publisher": "Emmanuel Saez and Gabriel Zucman",
+      "source_url": "https://gabriel-zucman.eu/uswealth/",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/saez-zucman-us-wealth-2016",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
       }
     },
     {
@@ -2940,6 +3068,22 @@
         "ds-projects-portfolio"
       ],
       "path": "external/upct-orange-postharvest-coatings-2025"
+    },
+    {
+      "id": "us-federal-fiscal-macro-baseline",
+      "title": "US federal fiscal and macroeconomic baseline: OMB historical tables, Treasury FY2026 actuals and selected federal agency time series via FRED",
+      "publisher": "US Office of Management and Budget; US Treasury; Council of Economic Advisers; Bureau of Economic Analysis; Bureau of Labor Statistics; Federal Reserve Board; FRED distribution",
+      "source_url": "https://www.whitehouse.gov/omb/information-resources/budget/historical-tables/",
+      "license": {
+        "name": "US government statistical data (17 USC 105); original-agency and FRED attribution",
+        "url": "https://www.govinfo.gov/link/uscode/17/105"
+      },
+      "redistribution": "allowed-with-attribution",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/us-tax-policy-counterfactuals"
+      ],
+      "path": "external/us-federal-fiscal-macro-baseline"
     },
     {
       "id": "who-2015-free-sugars-guideline",

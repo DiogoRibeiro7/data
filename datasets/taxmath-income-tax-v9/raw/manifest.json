@@ -1,0 +1,127 @@
+{
+  "byte_preservation": "exact",
+  "dataset_id": "taxmath-income-tax-v9",
+  "reviewed_at": "2026-12-10",
+  "source_files": [
+    {
+      "acquisition_run": 48423473781,
+      "artifact_id": 16343012841,
+      "original_manifest_sha256": "a82cd71281a2e3bc161703abbae4924099fd116daa9564fdc34df2e58648d1b1",
+      "source": {
+        "bytes": 98076,
+        "licence": "CC-BY-4.0",
+        "path": "income-tax-jurisdictions.csv",
+        "publisher": "TaxMath",
+        "retrieved_utc": "2026-12-09T22:45:10.469189+00:00",
+        "sha256": "1b0c2cef837dcb25fac7a9850382935d1e380d218868a83b5b63290f2e7addca",
+        "url": "https://taxmath.org/data/v9/income-tax-jurisdictions.csv",
+        "validation": {
+          "columns": [
+            "year",
+            "jurisdiction_id",
+            "country",
+            "level",
+            "name",
+            "data_status",
+            "verified_at",
+            "bracket_count",
+            "top_marginal_rate",
+            "standard_deduction_single",
+            "standard_deduction_phases_out",
+            "has_exemption_tiers",
+            "personal_credit",
+            "basic_personal_amount",
+            "capital_gains_treatment",
+            "corporate_rate",
+            "dividend_credit_eligible",
+            "dividend_credit_non_eligible",
+            "brackets_source_url",
+            "standard_deduction_source_url",
+            "exemption_source_url",
+            "personal_credit_source_url",
+            "capital_gains_source_url",
+            "corporate_rate_source_url",
+            "basic_personal_amount_source_url",
+            "dividend_credit_source_url",
+            "notes"
+          ],
+          "rows": 327,
+          "validation_scope": "published bytes and CSV shape"
+        }
+      }
+    },
+    {
+      "acquisition_run": 48423473781,
+      "artifact_id": 16343012841,
+      "original_manifest_sha256": "a82cd71281a2e3bc161703abbae4924099fd116daa9564fdc34df2e58648d1b1",
+      "source": {
+        "bytes": 45514,
+        "licence": "CC-BY-4.0",
+        "path": "income-tax-brackets.csv",
+        "publisher": "TaxMath",
+        "retrieved_utc": "2026-12-09T22:45:10.594138+00:00",
+        "sha256": "3c482541a90919fab0d9a833d2b0f2c2cef414a1bbc09e6f1f99ecbe469bf49a",
+        "url": "https://taxmath.org/data/v9/income-tax-brackets.csv",
+        "validation": {
+          "columns": [
+            "year",
+            "jurisdiction_id",
+            "schedule",
+            "bracket",
+            "min",
+            "max",
+            "rate"
+          ],
+          "rows": 1216,
+          "validation_scope": "published bytes and CSV shape"
+        }
+      }
+    },
+    {
+      "acquisition_run": 48423473781,
+      "artifact_id": 16343012841,
+      "original_manifest_sha256": "a82cd71281a2e3bc161703abbae4924099fd116daa9564fdc34df2e58648d1b1",
+      "source": {
+        "bytes": 111132,
+        "licence": "CC-BY-4.0",
+        "path": "income-tax-sources.csv",
+        "publisher": "TaxMath",
+        "retrieved_utc": "2026-12-09T22:45:10.722083+00:00",
+        "sha256": "bc7df131ff9472c20fe4f00c3f264eaa65e39c6de5d572195fad9437d5482a51",
+        "url": "https://taxmath.org/data/v9/income-tax-sources.csv",
+        "validation": {
+          "columns": [
+            "year",
+            "jurisdiction_id",
+            "covers",
+            "url",
+            "title",
+            "publisher_class",
+            "trust_tier",
+            "checked_at",
+            "basis"
+          ],
+          "rows": 711,
+          "validation_scope": "published bytes and CSV shape"
+        }
+      }
+    },
+    {
+      "acquisition_run": 48423473781,
+      "artifact_id": 16343012841,
+      "original_manifest_sha256": "a82cd71281a2e3bc161703abbae4924099fd116daa9564fdc34df2e58648d1b1",
+      "source": {
+        "bytes": 1563,
+        "licence": "CC-BY-4.0",
+        "path": "taxmath-v9-manifest.json",
+        "publisher": "TaxMath",
+        "retrieved_utc": "2026-12-09T22:45:10.334935+00:00",
+        "sha256": "d39a0c567344d8629d1dcfb4a60e01ba82433a456f6facaaf63e512070d3e9fd",
+        "url": "https://taxmath.org/data/v9/manifest.json",
+        "validation": {
+          "release": 9
+        }
+      }
+    }
+  ]
+}

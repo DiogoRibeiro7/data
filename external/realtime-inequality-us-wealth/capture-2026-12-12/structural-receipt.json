@@ -1,0 +1,267 @@
+{
+  "canonical_approval": false,
+  "dataset": "realtime-inequality-us-wealth",
+  "economic_semantics_verified": false,
+  "files": {
+    "raw/metadata.json": {
+      "bytes": 108,
+      "release_dates": {
+        "data_reference_date": "2026-09-01",
+        "generated_at": "2026-11-25"
+      },
+      "sha256": "e13ca01295a6359ba6822621e9bfd65b494470ea48dd4a234919d52d0c0ecf8c",
+      "shape": {
+        "fields": {
+          "data_reference_date": {
+            "type": "str"
+          },
+          "generated_at": {
+            "type": "str"
+          },
+          "update_id": {
+            "type": "str"
+          }
+        },
+        "key_count": 3,
+        "keys": [
+          "data_reference_date",
+          "generated_at",
+          "update_id"
+        ],
+        "type": "object"
+      }
+    },
+    "raw/online-database-popul-deflator.json": {
+      "bytes": 90002,
+      "sha256": "988a4f25a8d46ae6dd90864324f86617773a4c3fe856de57fd6070913e722476",
+      "shape": {
+        "fields": {
+          "data": {
+            "element_types": [
+              "dict"
+            ],
+            "first_element_shape": {
+              "fields": {
+                "deflator": {
+                  "type": "float"
+                },
+                "month": {
+                  "type": "int"
+                },
+                "pop_adults": {
+                  "type": "float"
+                },
+                "pop_households": {
+                  "type": "float"
+                },
+                "pop_working_age": {
+                  "type": "float"
+                },
+                "year": {
+                  "type": "int"
+                }
+              },
+              "key_count": 6,
+              "keys": [
+                "deflator",
+                "month",
+                "pop_adults",
+                "pop_households",
+                "pop_working_age",
+                "year"
+              ],
+              "type": "object"
+            },
+            "length": 609,
+            "type": "array"
+          }
+        },
+        "key_count": 1,
+        "keys": [
+          "data"
+        ],
+        "type": "object"
+      }
+    },
+    "raw/online-database.json": {
+      "bytes": 12839211,
+      "coverage": {
+        "candidate_key": [
+          "year",
+          "month",
+          "unit",
+          "group"
+        ],
+        "diagnostics": {},
+        "distinct_months": 609,
+        "economic_semantics_verified": false,
+        "encoding": "records",
+        "expected_months": 609,
+        "fields": {
+          "deflator": 29232,
+          "disposable_income": 29232,
+          "factor_income": 29232,
+          "group": 29232,
+          "month": 29232,
+          "pop": 29232,
+          "posttax_income": 29232,
+          "pretax_income": 29232,
+          "threshold_disposable_income": 29232,
+          "threshold_factor_income": 29232,
+          "threshold_posttax_income": 29232,
+          "threshold_pretax_income": 29232,
+          "threshold_wealth": 29232,
+          "unit": 29232,
+          "wealth": 29232,
+          "year": 29232
+        },
+        "first_month": "1976-01",
+        "group_labels": [
+          "Bottom 50%",
+          "Middle 40%",
+          "Top 0.00001%",
+          "Top 0.0001%",
+          "Top 0.0001%-0.00001%",
+          "Top 0.001%",
+          "Top 0.001%-0.0001%",
+          "Top 0.01%",
+          "Top 0.01%-0.001%",
+          "Top 0.1%",
+          "Top 0.1%-0.01%",
+          "Top 1%",
+          "Top 1%-0.1%",
+          "Top 10%",
+          "Top 10%-1%",
+          "Total"
+        ],
+        "last_month": "2026-09",
+        "months_outside_expected_range": 0,
+        "paired_coverage": [
+          {
+            "missing_paired_months": 0,
+            "paired_valid_months": 609,
+            "top_001_valid_months": 609,
+            "total_valid_months": 609,
+            "unit": "adult_equal_split"
+          },
+          {
+            "missing_paired_months": 0,
+            "paired_valid_months": 609,
+            "top_001_valid_months": 609,
+            "total_valid_months": 609,
+            "unit": "adult_households"
+          },
+          {
+            "missing_paired_months": 0,
+            "paired_valid_months": 609,
+            "top_001_valid_months": 609,
+            "total_valid_months": 609,
+            "unit": "working_age_equal_split"
+          }
+        ],
+        "recognized_wealth_rows": 29232,
+        "rows": 29232,
+        "status": "candidate-grain-profiled",
+        "unit_labels": [
+          "adult_equal_split",
+          "adult_households",
+          "working_age_equal_split"
+        ]
+      },
+      "sha256": "6d07445f942b696135ac9d66c8a0c0b892a093fb8aefc9fc4b48b4ee34d2d60a",
+      "shape": {
+        "fields": {
+          "data": {
+            "element_types": [
+              "dict"
+            ],
+            "first_element_shape": {
+              "fields": {
+                "deflator": {
+                  "type": "float"
+                },
+                "disposable_income": {
+                  "type": "float"
+                },
+                "factor_income": {
+                  "type": "float"
+                },
+                "group": {
+                  "type": "str"
+                },
+                "month": {
+                  "type": "int"
+                },
+                "pop": {
+                  "type": "float"
+                },
+                "posttax_income": {
+                  "type": "float"
+                },
+                "pretax_income": {
+                  "type": "float"
+                },
+                "threshold_disposable_income": {
+                  "type": "float"
+                },
+                "threshold_factor_income": {
+                  "type": "float"
+                },
+                "threshold_posttax_income": {
+                  "type": "float"
+                },
+                "threshold_pretax_income": {
+                  "type": "float"
+                },
+                "threshold_wealth": {
+                  "type": "float"
+                },
+                "unit": {
+                  "type": "str"
+                },
+                "wealth": {
+                  "type": "int"
+                },
+                "year": {
+                  "type": "int"
+                }
+              },
+              "key_count": 16,
+              "keys": [
+                "deflator",
+                "disposable_income",
+                "factor_income",
+                "group",
+                "month",
+                "pop",
+                "posttax_income",
+                "pretax_income",
+                "threshold_disposable_income",
+                "threshold_factor_income",
+                "threshold_posttax_income",
+                "threshold_pretax_income",
+                "threshold_wealth",
+                "unit",
+                "wealth",
+                "year"
+              ],
+              "type": "object"
+            },
+            "length": 29232,
+            "type": "array"
+          }
+        },
+        "key_count": 1,
+        "keys": [
+          "data"
+        ],
+        "type": "object"
+      }
+    }
+  },
+  "identity_verified": true,
+  "purpose": "pinned-json-structural-review",
+  "reviewed_at": "2026-12-12T11:44:30.106861+00:00",
+  "schema_version": 1,
+  "source": "pinned-upstream"
+}

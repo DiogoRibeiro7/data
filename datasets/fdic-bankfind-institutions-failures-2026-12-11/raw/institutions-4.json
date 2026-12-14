@@ -1,0 +1,1 @@
+{"meta":{"total":27839,"parameters":{"filters":"","fields":"CERT,NAME,STALP,ESTYMD,INSDATE,INSDROPDATE,ENDEFYMD,EFFDATE,ACTIVE,INACTIVE,INSFDIC,CHANGEC1,BKCLASS,REGAGNT,INSAGNT1,NEWCERT,ULTCERT","limit":"10000","offset":"30000"},"index":{"name":"institutions_20261211100007","createTimestamp":"2026-12-11T13:06:45Z"}},"data":[],"totals":{"count":27839}}

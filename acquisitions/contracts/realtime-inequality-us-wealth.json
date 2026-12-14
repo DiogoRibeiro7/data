@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "dataset": "realtime-inequality-us-wealth",
+  "layer": "external",
+  "source_release": "Realtime Inequality official portal release labelled monthly data through September 2026, updated 25 November 2026; captured 2026-12-12",
+  "source_url": "https://realtimeinequality.org/",
+  "files": [
+    {
+      "path": "raw/online-database.json",
+      "url": "https://pub-718b8afebf4a450498e2111e3bbf4901.r2.dev/temp_data/online-database.json",
+      "bytes": 12839211,
+      "sha256": "6d07445f942b696135ac9d66c8a0c0b892a093fb8aefc9fc4b48b4ee34d2d60a"
+    },
+    {
+      "path": "raw/online-database-popul-deflator.json",
+      "url": "https://pub-718b8afebf4a450498e2111e3bbf4901.r2.dev/temp_data/online-database-popul-deflator.json",
+      "bytes": 90002,
+      "sha256": "988a4f25a8d46ae6dd90864324f86617773a4c3fe856de57fd6070913e722476"
+    },
+    {
+      "path": "raw/metadata.json",
+      "url": "https://pub-718b8afebf4a450498e2111e3bbf4901.r2.dev/temp_data/metadata.json",
+      "bytes": 108,
+      "sha256": "e13ca01295a6359ba6822621e9bfd65b494470ea48dd4a234919d52d0c0ecf8c"
+    }
+  ]
+}

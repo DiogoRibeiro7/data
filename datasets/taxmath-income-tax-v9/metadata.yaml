@@ -1,0 +1,59 @@
+schema_version: 1
+id: taxmath-income-tax-v9
+title: TaxMath income tax tables, version 9 (2026-11-26)
+description: Original jurisdiction, bracket and source CSVs with publisher release
+  manifest. Single-filer schedules in nominal local currency; decimal rates. Use only
+  relevant US state observations and review source citations and data statuses. The
+  release starts in 2022, not 2014.
+domain:
+- taxation
+- income
+- united-states
+source:
+  publisher: TaxMath
+  url: https://taxmath.org/data/v9/
+  retrieved_at: '2026-12-09'
+  snapshot: TaxMath income tax tables, version 9 (2026-11-26); exact acquisition receipt
+    SHA-256 aec5bd239132325151d070fccd5fa11e4c4222aba4c5b01e2865c56043be8826
+license:
+  name: Creative Commons Attribution 4.0 International (CC BY 4.0)
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistribution: allowed
+citation:
+  text: 'TaxMath. TaxMath tax tables, version 9 (2026-11-26). Source: TaxMath (taxmath.org).'
+  url: https://taxmath.org/data/v9/
+files:
+- path: raw/income-tax-jurisdictions.csv
+  role: raw
+  format: csv
+  sha256: 1b0c2cef837dcb25fac7a9850382935d1e380d218868a83b5b63290f2e7addca
+  notes: 'Exact acquisition bytes; source URL: https://taxmath.org/data/v9/income-tax-jurisdictions.csv;
+    retrieved 2026-12-09T22:45:10.469189+00:00.'
+  row_count: 327
+- path: raw/income-tax-brackets.csv
+  role: raw
+  format: csv
+  sha256: 3c482541a90919fab0d9a833d2b0f2c2cef414a1bbc09e6f1f99ecbe469bf49a
+  notes: 'Exact acquisition bytes; source URL: https://taxmath.org/data/v9/income-tax-brackets.csv;
+    retrieved 2026-12-09T22:45:10.594138+00:00.'
+  row_count: 1216
+- path: raw/income-tax-sources.csv
+  role: raw
+  format: csv
+  sha256: bc7df131ff9472c20fe4f00c3f264eaa65e39c6de5d572195fad9437d5482a51
+  notes: 'Exact acquisition bytes; source URL: https://taxmath.org/data/v9/income-tax-sources.csv;
+    retrieved 2026-12-09T22:45:10.722083+00:00.'
+  row_count: 711
+- path: raw/taxmath-v9-manifest.json
+  role: raw
+  format: json
+  sha256: d39a0c567344d8629d1dcfb4a60e01ba82433a456f6facaaf63e512070d3e9fd
+  notes: 'Exact acquisition bytes; source URL: https://taxmath.org/data/v9/manifest.json;
+    retrieved 2026-12-09T22:45:10.334935+00:00.'
+- path: raw/manifest.json
+  role: raw
+  format: json
+  sha256: aec5bd239132325151d070fccd5fa11e4c4222aba4c5b01e2865c56043be8826
+  notes: Registration receipt derived from pinned acquisition manifests; not an observation
+    file.
+lineage: []

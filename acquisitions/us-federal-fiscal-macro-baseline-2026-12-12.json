@@ -1,0 +1,11 @@
+{
+  "dataset_id": "us-federal-fiscal-macro-baseline-2026-12-12",
+  "external_record": "us-federal-fiscal-macro-baseline",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/data/c5c44faa460c4b7f5b466c3d0c638130beaf401e/acquisitions/contracts/us-federal-fiscal-macro-baseline-2026-12-12.json",
+  "domain": [
+    "economics",
+    "public-finance",
+    "united-states"
+  ],
+  "allow_revised": true
+}

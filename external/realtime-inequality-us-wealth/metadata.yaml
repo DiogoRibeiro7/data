@@ -1,0 +1,49 @@
+schema_version: 1
+status: external-reference
+id: realtime-inequality-us-wealth
+title: "Realtime Inequality: monthly US aggregate wealth distribution by group"
+publisher: "Thomas Blanchet, Léonard Mouillet, Emmanuel Saez and Gabriel Zucman"
+source_url: "https://realtimeinequality.org/"
+redistribution: unresolved
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: unresolved
+  attribution_required: true
+  note: >-
+    The 2022 replication package licenses its databases and tables CC BY 4.0
+    and software under modified BSD. Its source-specific exceptions and the
+    licence scope for current website exports must be reviewed independently.
+    Acquire aggregate historical estimates only, not restricted input
+    microdata or current-day projections.
+resolution:
+  review_status: actionable
+  last_reviewed: 2026-12-12
+  blocker_category: dataset-vs-repository-licence-scope
+  blocker_summary: The current aggregate export route and file identities are pinned; file-specific public redistribution permission remains unresolved.
+  evidence:
+    - "https://realtimeinequality.org/"
+    - "https://realtimeinequality.org/methodology/"
+    - "https://github.com/thomasblanchet/real-time-inequality"
+    - "https://github.com/thomasblanchet/real-time-inequality/blob/main/LICENSE.txt"
+    - "https://www.nber.org/papers/w30229"
+    - "https://github.com/DiogoRibeiro7/data/actions/runs/48956275908"
+    - "https://github.com/DiogoRibeiro7/data/actions/runs/48969873326"
+    - "https://github.com/DiogoRibeiro7/data/actions/runs/48970193762"
+    - "https://github.com/DiogoRibeiro7/data/actions/runs/49001195273"
+  reviewer_note: >-
+    The official portal's network responses identify the November 25, 2026
+    release, with monthly estimates reported through September 2026. The
+    aggregate database, population/deflator and release metadata JSON files
+    have verified private R2 backups. Structural review confirms 29,232
+    records across 609 months, 16 groups and three unit definitions.
+    All 12,789 aggregate wealth identities pass. Population fraction and
+    partition checks remain unresolved, so only conditional publisher-labelled
+    aggregate shares are supported. The 2022 package licence alone does
+    not establish that this release is covered.
+  next_action: >-
+    Use the already preserved private R2 snapshot for research restoration.
+    Resolve population semantics before approving percentile membership or
+    per-person measures; investigate file-specific licence scope before
+    any canonical promotion. Keep other vintages, labour and projections separate.
+  terminal: false

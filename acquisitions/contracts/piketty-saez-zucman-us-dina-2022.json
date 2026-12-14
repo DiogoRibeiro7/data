@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "dataset": "piketty-saez-zucman-us-dina-2022",
+  "layer": "external",
+  "source_release": "US Distributional National Accounts Tables II, February 2022 vintage; captured 2026-12-11",
+  "source_url": "https://gabriel-zucman.eu/usdina/",
+  "files": [
+    {
+      "path": "raw/PSZ2022AppendixTablesII(Distrib).xlsx",
+      "url": "https://gabriel-zucman.eu/files/PSZ2022AppendixTablesII%28Distrib%29.xlsx",
+      "bytes": 5166777,
+      "sha256": "6f71ce01a9990ebeaf6c7f173be3d803ff3266591ef64a82f41663e9e16e679e"
+    }
+  ]
+}
