@@ -4,7 +4,7 @@ Bormann, P., Aursand, P., Dilib, F., Manral, S. and Dischington, P. (2020). *FOR
 
 ## Consumer contract
 
-`Medium-Blog/lgt-pde-solutions` downloads the two files listed in `metadata.yaml` through `data_sources/force-2020-lgt-pde-solutions.json`, checks each SHA-256, cuts the deep resistivity log into 64-sample windows and rebuilds every table at each run (real-data validation of Part 8 of *Generative Modelling Beyond Neural Networks*).
+`Medium-Blog/lgt-pde-solutions` downloads the two files listed in `metadata.yaml` through `data_sources/force-2020-lgt-pde-solutions.json`, checks each SHA-256, cuts the deep resistivity log into 64-sample windows and rebuilds every table at each run (real-data validation of Part 8 of *Generative Modelling Beyond Neural Networks*). `Medium-Blog/lgt-comparative-assessment` reads the same files through `data_sources/force-2020-lgt-comparative-assessment.json` and uses eight logs of individual depth samples for the real-data run of the Part 12 benchmark.
 
 ## Why the bytes are not mirrored
 

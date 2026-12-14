@@ -27,6 +27,7 @@ usage:
 consumers:
   - medium-blog/lgt-regularisation
   - medium-blog/lgt-representation-geometry
+  - medium-blog/lgt-comparative-assessment
 resolution:
   review_status: actionable
   last_reviewed: 2026-12-14
@@ -49,6 +50,10 @@ medium_blog:
       contract: data_sources/california-housing-lgt-representation-geometry.json
       branch: lgt-real-data-2
       uses: the same features, for the real-data validation of Part 11
+    - folder: lgt-comparative-assessment
+      contract: data_sources/california-housing-lgt-comparative-assessment.json
+      branch: research/lgt-comparative-real-data
+      uses: the same eight features, as one of three real populations for the ten-family comparative benchmark of Part 12
   retrieved: "2026-12-14"
   files:
     - path: "raw/housing.csv"

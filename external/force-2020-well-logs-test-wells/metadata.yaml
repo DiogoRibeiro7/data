@@ -27,6 +27,7 @@ usage:
     are mirrored here.
 consumers:
   - medium-blog/lgt-pde-solutions
+  - medium-blog/lgt-comparative-assessment
 resolution:
   review_status: actionable
   last_reviewed: 2026-12-14
@@ -47,6 +48,10 @@ medium_blog:
       contract: data_sources/force-2020-lgt-pde-solutions.json
       branch: lgt-real-data-2
       uses: deep resistivity (RDEP) in 64-sample windows, as real conductivity profiles for the real-data validation of Part 8 of Generative Modelling Beyond Neural Networks
+    - folder: lgt-comparative-assessment
+      contract: data_sources/force-2020-lgt-comparative-assessment.json
+      branch: research/lgt-comparative-real-data
+      uses: bulk density, neutron porosity, gamma ray, sonic, log deep and medium resistivity, caliper and photoelectric factor of individual depth samples, as one of three real populations for the ten-family comparative benchmark of Part 12
   retrieved: "2026-12-14"
   files:
     - path: "raw/leaderboard_test_features.csv"
