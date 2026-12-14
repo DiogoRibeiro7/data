@@ -1,0 +1,36 @@
+schema_version: 1
+id: gcat-satcat-2026-12-14
+title: 'GCAT: General Catalog of Artificial Space Objects (Jonathan C. McDowell), Standard Satellite Catalog
+  (snapshot 2026-12-14)'
+description: Exact upstream files behind the external reference gcat-general-catalog-artificial-space-objects,
+  downloaded on 2026-12-14 in GitHub Actions and checked against the consumer contract, so consumers read
+  immutable bytes instead of the live host. 2 files.
+domain:
+- space
+- reliability
+- survival
+source:
+  publisher: Jonathan C. McDowell, planet4589.org
+  url: https://planet4589.org/space/gcat/
+  retrieved_at: '2026-12-14'
+  snapshot: 2 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/3b7a30265b7690895253c6652bf01ae5d434c6c3/acquisitions/contracts/gcat-satcat-2026-12-14.json
+license:
+  name: Creative Commons Attribution 4.0 International (CC BY 4.0)
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistribution: allowed
+files:
+- path: raw/satcat.tsv
+  role: raw
+  format: tsv
+  compression: null
+  sha256: 92a042d02897057a2ba4a1822127086606d7947570129c7167f00cf215da233c
+  notes: 'Exact upstream file, 19,300,966 bytes. URL: https://planet4589.org/space/gcat/tsv/cat/satcat.tsv
+    Differs from the consumer''s earlier pin None.'
+- path: raw/satcat100k.tsv
+  role: raw
+  format: tsv
+  compression: null
+  sha256: b39dc09e6026a4604070dd538bae224bd878c943aa19b91258d7f6c2efc86b08
+  notes: 'Exact upstream file, 471,360 bytes. URL: https://planet4589.org/space/gcat/tsv/cat/satcat100k.tsv
+    Differs from the consumer''s earlier pin None.'
+lineage: []

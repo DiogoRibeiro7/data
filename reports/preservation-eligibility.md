@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **122**
-- Canonical byte-archive eligible: **122**
+- Canonical datasets: **123**
+- Canonical byte-archive eligible: **123**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **199**
+- External sources (metadata-only): **200**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -82,6 +82,7 @@ the recorded upstream licence/terms.
 | `fdic-bankfind-institutions-failures-2026-12-11` | eligible | allowed | US public domain (U.S. Government Works), as recorded for the BankFind Suite API on data.gov |
 | `fhfa-state-all-transactions-hpi-2026-12-09` | eligible | allowed | U.S. federal government work (public domain) |
 | `frontier-model-price-anchors-2026-12-08` | eligible | allowed | Facts from the cited sources with attribution to each; compilation under CC BY 4.0 |
+| `gcat-satcat-2026-12-14` | eligible | allowed | Creative Commons Attribution 4.0 International (CC BY 4.0) |
 | `geonames-cities15000-2026-12-07` | eligible | allowed | CC BY 4.0 |
 | `house-techno-origins-and-earnings-2026-12-01` | eligible | allowed | CC BY 4.0 |
 | `ibiza-tourism-clubs-history-2026-12-02` | eligible | allowed | CC BY 4.0 |

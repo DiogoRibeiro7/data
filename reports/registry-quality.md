@@ -5,21 +5,21 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **122**
-- Canonical files: **997**
-- Files with verified SHA-256: **997**
-- Canonical datasets with complete licence metadata: **122**
+- Canonical datasets: **123**
+- Canonical files: **999**
+- Files with verified SHA-256: **999**
+- Canonical datasets with complete licence metadata: **123**
 
 ## External sources
 
-- External source records: **199**
-- Redistribution resolved / unresolved: **114 / 85**
+- External source records: **200**
+- Redistribution resolved / unresolved: **115 / 85**
 - Sources pinned to an immutable Git commit: **54**
 
 External source usage annotations:
 
 - Referenced consumer repositories: **81**
-- Source usage references: **188**
+- Source usage references: **189**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -111,8 +111,8 @@ External source usage annotations:
 - Pinned contracts: **100 / 100**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **85**
-- Canonical datasets with zero active consumers: **37**
-- Canonical dataset adoption coverage: **70%**
+- Canonical datasets with zero active consumers: **38**
+- Canonical dataset adoption coverage: **69%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -128,10 +128,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **122**
-- Added since baseline: **120**
+- Current canonical datasets: **123**
+- Added since baseline: **121**
 - Added with active consumers: **83**
-- Added with exemptions: **41**
+- Added with exemptions: **42**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -201,6 +201,7 @@ Datasets added since baseline:
 - `fdic-bankfind-institutions-failures-2026-12-11`
 - `fhfa-state-all-transactions-hpi-2026-12-09`
 - `frontier-model-price-anchors-2026-12-08`
+- `gcat-satcat-2026-12-14`
 - `geonames-cities15000-2026-12-07`
 - `house-techno-origins-and-earnings-2026-12-01`
 - `ibiza-tourism-clubs-history-2026-12-02`
@@ -281,6 +282,7 @@ Adoption exemptions:
 - `eurostat-farmland-tenure-prices-accounts-2026-12-11`: Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-power-sector-co2-crf1a1a-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eurostat-power-sector-co2-crf1a1a-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `fhfa-state-all-transactions-hpi-2026-12-09`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
+- `gcat-satcat-2026-12-14`: Acquired on 2026-12-14 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/3b7a30265b7690895253c6652bf01ae5d434c6c3/acquisitions/contracts/gcat-satcat-2026-12-14.json. medium-research-lab/survival-analysis-for-data-scientists switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `geonames-cities15000-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/346d606647741ec3fb46b3c2bd0eb029161a5412/data_sources/geonames-cities15000.json. medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `ine-portugal-new-lease-rents`: Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.
 - `irs-soi-state-migration-2015-2024`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
