@@ -1,0 +1,49 @@
+schema_version: 1
+status: external-reference
+id: rdatasets-faithful
+title: "Old Faithful geyser: 272 eruptions, duration and waiting time, from the R datasets package via a pinned Rdatasets CSV"
+publisher: "Data from Azzalini and Bowman (1990) and Härdle (1991), as shipped in the R datasets package (R Core Team); CSV conversion by Rdatasets (Vincent Arel-Bundock)"
+source_url: "https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/faithful.html"
+source_commit: "1dcc2bf5f955cc1224a3e1307256e1fe86b68dae"
+source_path: "csv/datasets/faithful.csv"
+license:
+  name: "GPL-2 | GPL-3 (R datasets package)"
+  url: "https://www.r-project.org/Licenses/"
+redistribution: allowed
+storage: third-party-mirror
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: allowed
+  attribution_required: true
+  note: >-
+    Columns rownames, eruptions (eruption time, minutes) and waiting (waiting time to the next
+    eruption, minutes); 272 rows. Read from the Rdatasets repository at commit 1dcc2bf5f955cc1224a3e1307256e1fe86b68dae, checked
+    against the SHA-256 below and rebuilt at each run. Cite Azzalini, A. and Bowman, A. W. (1990), A look
+    at some data on the Old Faithful geyser, Applied Statistics 39(3), 357-365, and Härdle, W. (1991),
+    Smoothing Techniques with Implementation in S, Springer. No bytes are mirrored here.
+consumers:
+  - medium-blog/lgt-foundations
+resolution:
+  review_status: actionable
+  last_reviewed: 2026-12-14
+  blocker_category: authoritative-source-identity
+  blocker_summary: >-
+    The bytes are the Rdatasets CSV conversion of the R data object, not a file shipped with R; the two
+    were not compared.
+  evidence:
+    - "https://github.com/vincentarelbundock/Rdatasets/blob/1dcc2bf5f955cc1224a3e1307256e1fe86b68dae/csv/datasets/faithful.csv"
+  next_action: >-
+    Compare the CSV with data(faithful) from a pinned R release before any canonical promotion.
+  terminal: false
+medium_blog:
+  contracts:
+    - folder: lgt-foundations
+      contract: data_sources/rdatasets-faithful-lgt-foundations.json
+      branch: lgt-real-data-2
+      uses: both columns, as a two-dimensional target for the real-data validation of Part 1 of Generative Modelling Beyond Neural Networks
+  retrieved: "2026-12-14"
+  files:
+    - path: "raw/faithful.csv"
+      url: "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/1dcc2bf5f955cc1224a3e1307256e1fe86b68dae/csv/datasets/faithful.csv"
+      bytes: 3260
+      sha256: "5043db1e2c51c8e8fd67e0868c768ae589770cc76ad0ac0c5b7afd1fca31fc57"

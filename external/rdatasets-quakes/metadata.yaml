@@ -1,0 +1,49 @@
+schema_version: 1
+status: external-reference
+id: rdatasets-quakes
+title: "Locations of 1,000 seismic events near Fiji since 1964, from the R datasets package via a pinned Rdatasets CSV"
+publisher: "Data from Dr John Woodhouse, Department of Geophysics, Harvard University (one of the Harvard PRIM-H project data sets), as shipped in the R datasets package (R Core Team); CSV conversion by Rdatasets (Vincent Arel-Bundock)"
+source_url: "https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/quakes.html"
+source_commit: "1dcc2bf5f955cc1224a3e1307256e1fe86b68dae"
+source_path: "csv/datasets/quakes.csv"
+license:
+  name: "GPL-2 | GPL-3 (R datasets package)"
+  url: "https://www.r-project.org/Licenses/"
+redistribution: allowed
+storage: third-party-mirror
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: allowed
+  attribution_required: true
+  note: >-
+    Columns rownames, lat, long, depth (km), mag (Richter magnitude) and stations (number reporting);
+    1,000 events of magnitude above 4.0 in a cube around Fiji since 1964. Read from the Rdatasets
+    repository at commit 1dcc2bf5f955cc1224a3e1307256e1fe86b68dae, checked against the SHA-256 below and rebuilt at each run.
+    Cite the R datasets documentation (Harvard PRIM-H project, Dr John Woodhouse). No bytes are mirrored
+    here.
+consumers:
+  - medium-blog/lgt-foundations
+resolution:
+  review_status: actionable
+  last_reviewed: 2026-12-14
+  blocker_category: authoritative-source-identity
+  blocker_summary: >-
+    The bytes are the Rdatasets CSV conversion of the R data object, not a file shipped with R; the two
+    were not compared.
+  evidence:
+    - "https://github.com/vincentarelbundock/Rdatasets/blob/1dcc2bf5f955cc1224a3e1307256e1fe86b68dae/csv/datasets/quakes.csv"
+  next_action: >-
+    Compare the CSV with data(quakes) from a pinned R release before any canonical promotion.
+  terminal: false
+medium_blog:
+  contracts:
+    - folder: lgt-foundations
+      contract: data_sources/rdatasets-quakes-lgt-foundations.json
+      branch: lgt-real-data-2
+      uses: latitude and longitude, as a two-dimensional target for the real-data validation of Part 1 of Generative Modelling Beyond Neural Networks
+  retrieved: "2026-12-14"
+  files:
+    - path: "raw/quakes.csv"
+      url: "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/1dcc2bf5f955cc1224a3e1307256e1fe86b68dae/csv/datasets/quakes.csv"
+      bytes: 27956
+      sha256: "d674b6fb1a18dd004d44a987713f8d44b1ebe0a206f18a5f505e169c7f683926"
