@@ -50,11 +50,15 @@ jobs:
       - name: Test the aggregation offline
         run: python -m unittest discover -s tests -p test_aggregate_stackexchange_answerers.py -v
       - name: Download and check the site archive
+        timeout-minutes: 25
         shell: bash
         run: |
           set -euo pipefail
           url="$(python -I scripts/aggregate_stackexchange_answerers.py --print-url)"
-          curl --fail --silent --show-error --location --retry 5 --retry-delay 20 \
+          # The Internet Archive sometimes serves a stalled node: abort below 200 kB/s for a
+          # minute and retry, which usually lands on another node.
+          curl --fail --silent --show-error --location --retry 5 --retry-delay 20 --retry-all-errors \
+            --speed-limit 200000 --speed-time 60 \
             --output "$RUNNER_TEMP/site.7z" "$url"
           python -I scripts/aggregate_stackexchange_answerers.py --check-archive "$RUNNER_TEMP/site.7z" \
             --inventory "$INVENTORY" --observed "$RUNNER_TEMP/observed.json"
