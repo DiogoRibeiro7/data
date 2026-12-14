@@ -779,6 +779,14 @@
     {
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "gcat-satcat-2026-12-14",
+      "preferred_dataset_id": "gcat-satcat-2026-12-14",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
       "dataset_id": "oecd-corporate-tax-employer-ssc-2026-12-09",
       "preferred_dataset_id": "oecd-corporate-tax-employer-ssc-2026-12-09",
       "rationale": null,
@@ -1794,7 +1802,7 @@
       "title": "Frontier AI models, 2025-2026: Artificial Analysis scores and costs of Google's Gemini models and peers, with capital-spending, training-run and trend-rate anchors"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -2667,10 +2675,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 102,
+    "active_consumer_relationship_count": 103,
     "active_count": 123,
     "canonical_dataset_count": 123,
-    "current_consumer_relationship_count": 102,
+    "current_consumer_relationship_count": 103,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,
