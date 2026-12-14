@@ -1,0 +1,57 @@
+schema_version: 1
+status: external-reference
+id: california-housing-handson-ml2
+title: "California housing, 1990 census block groups (Pace and Barry 1997): 20,640 rows, copy in Géron's handson-ml2 repository"
+publisher: "Data from R. Kelley Pace and Ronald Barry (1997), built from the 1990 US Census; copy with 207 missing total_bedrooms values and an added ocean_proximity column by Aurélien Géron (handson-ml2)"
+source_url: "https://github.com/ageron/handson-ml2"
+source_commit: "7b7e23e7267356f8355580877eff98c43cda1bd0"
+source_path: "datasets/housing/housing.csv"
+license:
+  name: "1990 US Census data (public domain); copy in an Apache-2.0 repository"
+  url: "https://github.com/ageron/handson-ml2/blob/7b7e23e7267356f8355580877eff98c43cda1bd0/LICENSE"
+redistribution: allowed
+storage: third-party-mirror
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: allowed
+  attribution_required: true
+  note: >-
+    Columns longitude, latitude, housing_median_age, total_rooms, total_bedrooms (207 missing),
+    population, households, median_income (tens of thousands of dollars, top-coded at 15.0001),
+    median_house_value (top-coded at 500,001) and ocean_proximity; 20,640 block groups. Géron's copy
+    removes 207 total_bedrooms values on purpose and adds ocean_proximity; it is not the StatLib file.
+    Read from the repository at commit 7b7e23e7267356f8355580877eff98c43cda1bd0, checked against the SHA-256 below and rebuilt at each
+    run. Cite Pace, R. K. and Barry, R. (1997), Sparse spatial autoregressions, Statistics and
+    Probability Letters 33(3), 291-297, and Géron, A., Hands-On Machine Learning (2nd edition, 2019).
+    No bytes are mirrored here.
+consumers:
+  - medium-blog/lgt-regularisation
+  - medium-blog/lgt-representation-geometry
+resolution:
+  review_status: actionable
+  last_reviewed: 2026-12-14
+  blocker_category: derived-lineage
+  blocker_summary: >-
+    Géron's copy changes the StatLib file (missing bedroom counts, an added column); the shared columns
+    were not compared with the StatLib or scikit-learn versions.
+  evidence:
+    - "https://github.com/ageron/handson-ml2/blob/7b7e23e7267356f8355580877eff98c43cda1bd0/datasets/housing/README.md"
+  next_action: >-
+    Compare the shared columns with the StatLib cal_housing file before any canonical promotion.
+  terminal: false
+medium_blog:
+  contracts:
+    - folder: lgt-regularisation
+      contract: data_sources/california-housing-lgt-regularisation.json
+      branch: lgt-real-data-2
+      uses: longitude and latitude, and six log-transformed or plain block-group features, for the real-data validation of Part 10 of Generative Modelling Beyond Neural Networks
+    - folder: lgt-representation-geometry
+      contract: data_sources/california-housing-lgt-representation-geometry.json
+      branch: lgt-real-data-2
+      uses: the same features, for the real-data validation of Part 11
+  retrieved: "2026-12-14"
+  files:
+    - path: "raw/housing.csv"
+      url: "https://raw.githubusercontent.com/ageron/handson-ml2/7b7e23e7267356f8355580877eff98c43cda1bd0/datasets/housing/housing.csv"
+      bytes: 1423529
+      sha256: "8a3727f4cf54ac1a327f69b1d5b4db54c5834ea81c6e4efc0d163300022a685e"
