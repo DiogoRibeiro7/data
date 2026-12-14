@@ -510,13 +510,13 @@
   "external": {
     "pinned_immutable_identity_sources": 54,
     "redistribution": {
-      "resolved": 114,
+      "resolved": 115,
       "unresolved": 85
     },
-    "source_count": 199,
+    "source_count": 200,
     "source_usage": {
-      "consumer_count": 81,
-      "consumer_references": 188,
+      "consumer_count": 82,
+      "consumer_references": 189,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -588,6 +588,7 @@
         "medium-blog/wind-solar-droughts",
         "medium-blog/wind-solar-elcc",
         "medium-research-lab/eu-tax-incidence",
+        "medium-research-lab/food-intolerance-risk-perception",
         "medium-research-lab/survival-analysis-for-data-scientists",
         "medium-research-lab/us-tax-policy-counterfactuals",
         "medium-research-lab/wealth-ranking-choices",
