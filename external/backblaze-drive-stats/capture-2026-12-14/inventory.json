@@ -1,0 +1,275 @@
+{
+  "source": "https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data",
+  "zips": [
+    {
+      "bytes": 80983520,
+      "name": "data_2013.zip",
+      "sha256": "7f5a53e79b16e695b4b034955806bb3bb194534b169f6eca460dfd3dc48096fe",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_2013.zip"
+    },
+    {
+      "bytes": 587751755,
+      "name": "data_2014.zip",
+      "sha256": "a16ae31ab9b5ac73fcd64554e4d4d49cdbcd2a22bcae73bcebcf0426ce859ef5",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_2014.zip"
+    },
+    {
+      "bytes": 843026671,
+      "name": "data_2015.zip",
+      "sha256": "141fdec3c8bce5523ce652a775ddcfead7066a403596fc1113a07319f0054c9a",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_2015.zip"
+    },
+    {
+      "bytes": 270281914,
+      "name": "data_Q1_2016.zip",
+      "sha256": "768bd8e2e95564012b1467c0f9c23e8c591526ca79a2c6cdadf707cbd8850699",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q1_2016.zip"
+    },
+    {
+      "bytes": 292369418,
+      "name": "data_Q2_2016.zip",
+      "sha256": "c2f0855fe979698a5c6b5643f76394254f57fbd1659cdb1efcd056bd9a592ab2",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q2_2016.zip"
+    },
+    {
+      "bytes": 322384270,
+      "name": "data_Q3_2016.zip",
+      "sha256": "70d0531317b3a8215adacefc78250cc50a87fe867f5293dbc14f75f0a1927607",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q3_2016.zip"
+    },
+    {
+      "bytes": 337175346,
+      "name": "data_Q4_2016.zip",
+      "sha256": "46de02b23ab6f93e30c8651582961cced35a304180b5b321c043c78eff6f3044",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q4_2016.zip"
+    },
+    {
+      "bytes": 339084144,
+      "name": "data_Q1_2017.zip",
+      "sha256": "2e3ea1892ee5bba4c4bfdb5af3eac50c35c3b6e43251daa4e04a5be48920ffe1",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q1_2017.zip"
+    },
+    {
+      "bytes": 387036146,
+      "name": "data_Q2_2017.zip",
+      "sha256": "6508b491f54323e18cc67e32a5c04c3dcbe8d0fb014b5918718875eff9d03dc8",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q2_2017.zip"
+    },
+    {
+      "bytes": 426033491,
+      "name": "data_Q3_2017.zip",
+      "sha256": "943e7349684fc6daddc1e089ea8d6d5a75b220e1903fedc0190d5ee64af568f6",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q3_2017.zip"
+    },
+    {
+      "bytes": 455636340,
+      "name": "data_Q4_2017.zip",
+      "sha256": "de2ebb7b69e2b5f7bf441056210cb02058b7c1b06c907e627f2335800402eb1d",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q4_2017.zip"
+    },
+    {
+      "bytes": 507437557,
+      "name": "data_Q1_2018.zip",
+      "sha256": "c33a2fb54b6bb65412611e4656f5100a21c4bee86e5ecc4e52b223aab0474d5e",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q1_2018.zip"
+    },
+    {
+      "bytes": 527461011,
+      "name": "data_Q2_2018.zip",
+      "sha256": "4933a4363f79d4b9ee18a827613ced04571bb3b674f07738f420bd1f64f0cd55",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q2_2018.zip"
+    },
+    {
+      "bytes": 535379672,
+      "name": "data_Q3_2018.zip",
+      "sha256": "7ef11ee1a22c97780222d4c7e6e4031ba6d333f0071ccc9784989428f2d6bcec",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q3_2018.zip"
+    },
+    {
+      "bytes": 547622458,
+      "name": "data_Q4_2018.zip",
+      "sha256": "f8321945117e52f104bef61021a32e00c55d7c18757e22e2a0cee4361685948f",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q4_2018.zip"
+    },
+    {
+      "bytes": 567789964,
+      "name": "data_Q1_2019.zip",
+      "sha256": "8155007cd36b3ce7e836a7e1a52c80f74fb53b436d7380bf2ff95d3c05a5c8f8",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q1_2019.zip"
+    },
+    {
+      "bytes": 574522473,
+      "name": "data_Q2_2019.zip",
+      "sha256": "af9c4c61c0723b1fe7b3d2426763232bb7bf6c238dd2e279a9a1539d3440a963",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q2_2019.zip"
+    },
+    {
+      "bytes": 600893581,
+      "name": "data_Q3_2019.zip",
+      "sha256": "53de1c8d32da5dfb0f6de3317b01af4b72630ff618d10a3781c322cc433ebd1d",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q3_2019.zip"
+    },
+    {
+      "bytes": 645485182,
+      "name": "data_Q4_2019.zip",
+      "sha256": "fadd2af8fd488881fa56e13d4c6522380460ff4fb9bf23c9aa7970c81c77c66a",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q4_2019.zip"
+    },
+    {
+      "bytes": 690000072,
+      "name": "data_Q1_2020.zip",
+      "sha256": "11aa4a67da9ede4b005093d77a4e79a0d2b663fc437384df843d3771342f0fa2",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q1_2020.zip"
+    },
+    {
+      "bytes": 749304173,
+      "name": "data_Q2_2020.zip",
+      "sha256": "6bb65a6d8de146b3b0f1b68c55790df44083b5cc7c75490f231a30bf3d7ef374",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q2_2020.zip"
+    },
+    {
+      "bytes": 809739697,
+      "name": "data_Q3_2020.zip",
+      "sha256": "7e9f7d0e4944cc560b83b0d4252384b7427bae9ddbf9187af531476f5aa23519",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q3_2020.zip"
+    },
+    {
+      "bytes": 866123519,
+      "name": "data_Q4_2020.zip",
+      "sha256": "7822c824c600ea403a9b79e05824bb55b8bb547ddb27e9b368aeed3d0b7ffbb9",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q4_2020.zip"
+    },
+    {
+      "bytes": 889786067,
+      "name": "data_Q1_2021.zip",
+      "sha256": "4a45e454f503a9fa1d06ccb7a6dbd5ce071bf7b39e5915d2effb179c9a65a6c2",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q1_2021.zip"
+    },
+    {
+      "bytes": 908205847,
+      "name": "data_Q2_2021.zip",
+      "sha256": "a4c151f837a630ee86880a047761957203505b87e5b962262f35f4e99910c836",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q2_2021.zip"
+    },
+    {
+      "bytes": 972603644,
+      "name": "data_Q3_2021.zip",
+      "sha256": "01670ff560a2d3a50de9b74075f2d73ac4796735df9239f4eb92678c2b20f2fb",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q3_2021.zip"
+    },
+    {
+      "bytes": 1031929194,
+      "name": "data_Q4_2021.zip",
+      "sha256": "e8753f153054823237f50a7abbae0d39f057122b12aec60f2b34278c602e749e",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q4_2021.zip"
+    },
+    {
+      "bytes": 1064968390,
+      "name": "data_Q1_2022.zip",
+      "sha256": "ec32f53fe86e5d03abf1b719e4cd258cba709eed0f0b552e96bf0da31bcfe0e2",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q1_2022.zip"
+    },
+    {
+      "bytes": 1103613198,
+      "name": "data_Q2_2022.zip",
+      "sha256": "3bb99d706eefb1e75796583822477f99919cc1f76ce651c6171ebc04f6c1b0ca",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q2_2022.zip"
+    },
+    {
+      "bytes": 792884358,
+      "name": "data_Q3_2022.zip",
+      "sha256": "2fc497f65a95b76777fb6680cf88a8c261116b30e70aa25eef45e81208293888",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q3_2022.zip"
+    },
+    {
+      "bytes": 821370492,
+      "name": "data_Q4_2022.zip",
+      "sha256": "d89203d0906ca13860988e66320812f004eddb7afe816060849de9fbf2517ea1",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q4_2022.zip"
+    },
+    {
+      "bytes": 819095135,
+      "name": "data_Q1_2023.zip",
+      "sha256": "d7d01c961bd1a956f36e383aabb901f97f6046e9213177800ddbc0c6241ff0d6",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q1_2023.zip"
+    },
+    {
+      "bytes": 859566204,
+      "name": "data_Q2_2023.zip",
+      "sha256": "cd43df47416fed6d358da090b3cab8f96dfbb7bcba70ea983d43b663005462f3",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q2_2023.zip"
+    },
+    {
+      "bytes": 983387372,
+      "name": "data_Q3_2023.zip",
+      "sha256": "340666d789b7f5941a4389b53ff9a795af92f4ccf2e65ab0e1752c741230d8f6",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q3_2023.zip"
+    },
+    {
+      "bytes": 1010626705,
+      "name": "data_Q4_2023.zip",
+      "sha256": "57bc4b5a981a6500362e074e8ded121b31154b6dce51e0f2f21dab9d2b854164",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q4_2023.zip"
+    },
+    {
+      "bytes": 1006502769,
+      "name": "data_Q1_2024.zip",
+      "sha256": "a7882f8788f1b9f42e85949db167b53fc1287b5108fdf3e1f0507143486d9d5b",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q1_2024.zip"
+    },
+    {
+      "bytes": 1020665037,
+      "name": "data_Q2_2024.zip",
+      "sha256": "3fb91aeb4f6e19ea5be53ba87d1e077a250f4fc476c3b42a4973432cd4d54155",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q2_2024.zip"
+    },
+    {
+      "bytes": 1049339634,
+      "name": "data_Q3_2024.zip",
+      "sha256": "cafd7860ba9a07cc1bcbe5d4fe779db9e219592fd0b92a1336dc3efd40458c7c",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q3_2024.zip"
+    },
+    {
+      "bytes": 1066033183,
+      "name": "data_Q4_2024.zip",
+      "sha256": "5bbaab6be27a49b0edef76300fbbd0f1fdf58cec932cc797840976a8c7daaab4",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q4_2024.zip"
+    },
+    {
+      "bytes": 1020483699,
+      "name": "data_Q1_2025.zip",
+      "sha256": "7a230565f72fdb3882c05fdcfab361c801e9a545ba18543899fc7618174171ec",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q1_2025.zip"
+    },
+    {
+      "bytes": 1067562257,
+      "name": "data_Q2_2025.zip",
+      "sha256": "cb2e7a2354e5691ac0660302d59ab807bf40a8d436701448bf2a92c7dad0fc09",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q2_2025.zip"
+    },
+    {
+      "bytes": 1111587745,
+      "name": "data_Q3_2025.zip",
+      "sha256": "0c8962e8efef6eba5ebe6f17f561265fef07df68c88fe3c65d4225159c54528c",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q3_2025.zip"
+    },
+    {
+      "bytes": 1157851346,
+      "name": "data_Q4_2025.zip",
+      "sha256": "57d0667cc03f23f16ded693e1e83e1ed28b7ea42d54b88d221734f5926030cb5",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q4_2025.zip"
+    },
+    {
+      "bytes": 1312921361,
+      "name": "data_Q1_2026.zip",
+      "sha256": "cad66574292b89bae8ec8370dbb5e90d2e0b45d61341502708df328fdb15ed5c",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q1_2026.zip"
+    },
+    {
+      "bytes": 2092757685,
+      "name": "data_Q2_2026.zip",
+      "sha256": "b30be47290580c1aee9a5155afadc97c26e36220722bc5ee689108e949c74acc",
+      "url": "https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q2_2026.zip"
+    }
+  ]
+}
