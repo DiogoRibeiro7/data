@@ -2953,6 +2953,22 @@
       }
     },
     {
+      "id": "stackexchange-data-dump",
+      "title": "Stack Exchange data dump: posts, votes, comments, badges and users of every Stack Exchange site, community re-upload of the 2025-12-31 release",
+      "publisher": "Stack Exchange, Inc. and the contributors to each site; community re-upload on the Internet Archive",
+      "source_url": "https://archive.org/details/stackexchange_20251231",
+      "license": {
+        "name": "CC BY-SA (2.5, 3.0 or 4.0 by contribution date); attribute the site and the contributors",
+        "url": "https://stackoverflow.com/help/licensing"
+      },
+      "redistribution": "allowed-with-attribution",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/survival-analysis-for-data-scientists"
+      ],
+      "path": "external/stackexchange-data-dump"
+    },
+    {
       "id": "thirty-agents-stored-results",
       "title": "thirty-agents (Fareed Khan, 2026): stored per-item results of thirty AI agent architectures, each run beside its simplest design on 5 to 30 items of public data",
       "publisher": "Fareed Khan, FareedKhan-dev/thirty-agents on GitHub",

@@ -2162,6 +2162,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "stackexchange-data-dump",
+      "metadata_path": "external/stackexchange-data-dump/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "thirty-agents-stored-results",
       "metadata_path": "external/thirty-agents-stored-results/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -2337,8 +2343,8 @@
     "canonical_byte_archive_eligible_count": 121,
     "canonical_dataset_count": 121,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 198,
-    "external_source_count": 198,
+    "external_metadata_only_count": 199,
+    "external_source_count": 199,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

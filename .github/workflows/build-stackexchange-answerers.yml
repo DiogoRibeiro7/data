@@ -1,0 +1,110 @@
+name: Build and verify the Stack Exchange answerer risk sets
+
+# Downloads one site of the Stack Exchange data dump (stats.stackexchange.com from the community
+# re-upload of the 2025-12-31 release on the Internet Archive, CC BY-SA), checks it against the
+# size, MD5 and SHA-1 published by the Internet Archive and the SHA-256 pinned in
+# external/stackexchange-data-dump/capture-2026-12-14, extracts Posts.xml and Votes.xml to the
+# runner's temporary directory and aggregates them into daily risk-set counts. No row per user is
+# written. The run compares the result byte for byte with
+# datasets/stackexchange-cross-validated-answerers-2026-12-14/derived. Before the derived files
+# exist, a push to the acquisition branch commits the first build and the observed SHA-256 to the
+# branch for review, as acquire-snapshot.yml does. Every later run must reproduce the committed bytes.
+# A pull request from the acquisition branch does not run it a second time. No secret is used.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ['acquire/stackexchange-answerers']
+    paths: &paths
+      - 'scripts/aggregate_stackexchange_answerers.py'
+      - 'tests/test_aggregate_stackexchange_answerers.py'
+      - 'datasets/stackexchange-cross-validated-answerers-2026-12-14/**'
+      - 'external/stackexchange-data-dump/**'
+      - '.github/workflows/build-stackexchange-answerers.yml'
+  pull_request:
+    paths: *paths
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-stackexchange-answerers-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  DATASET: datasets/stackexchange-cross-validated-answerers-2026-12-14
+  INVENTORY: external/stackexchange-data-dump/capture-2026-12-14/stats.stackexchange.com.json
+
+jobs:
+  build:
+    if: github.event_name != 'pull_request' || github.head_ref != 'acquire/stackexchange-answerers'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Test the aggregation offline
+        run: python -m unittest discover -s tests -p test_aggregate_stackexchange_answerers.py -v
+      - name: Download and check the site archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          url="$(python -I scripts/aggregate_stackexchange_answerers.py --print-url)"
+          curl --fail --silent --show-error --location --retry 5 --retry-delay 20 \
+            --output "$RUNNER_TEMP/site.7z" "$url"
+          python -I scripts/aggregate_stackexchange_answerers.py --check-archive "$RUNNER_TEMP/site.7z" \
+            --inventory "$INVENTORY" --observed "$RUNNER_TEMP/observed.json"
+      - name: Extract Posts.xml and Votes.xml
+        shell: bash
+        run: |
+          set -euo pipefail
+          command -v 7z >/dev/null || { sudo apt-get update -q && sudo apt-get install -y -q p7zip-full; }
+          mkdir -p "$RUNNER_TEMP/site"
+          7z l "$RUNNER_TEMP/site.7z"
+          7z e -y -o"$RUNNER_TEMP/site" "$RUNNER_TEMP/site.7z" Posts.xml Votes.xml
+          rm -f "$RUNNER_TEMP/site.7z"
+          ls -l "$RUNNER_TEMP/site"
+      - name: Aggregate and compare with the stored files
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -I scripts/aggregate_stackexchange_answerers.py --posts "$RUNNER_TEMP/site/Posts.xml" \
+            --votes "$RUNNER_TEMP/site/Votes.xml" --output-dir "$RUNNER_TEMP/built" --compare "$DATASET/derived"
+          rm -rf "$RUNNER_TEMP/site"
+          sha256sum "$RUNNER_TEMP"/built/*
+      - name: Commit the first build to the acquisition branch
+        if: github.event_name == 'push' && github.ref_name == 'acquire/stackexchange-answerers'
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -e "$DATASET/derived" ]; then
+            echo "Stored files exist; the run above compared them."
+            exit 0
+          fi
+          mkdir -p "$DATASET/derived"
+          cp "$RUNNER_TEMP"/built/* "$DATASET/derived/"
+          python -I - "$INVENTORY" "$RUNNER_TEMP/observed.json" <<'PY'
+          import json, sys
+          path, observed = sys.argv[1], json.load(open(sys.argv[2]))
+          pins = json.load(open(path))
+          for key in ("bytes", "md5", "sha1"):
+              assert pins[key] == observed[key], key
+          pins["sha256"] = observed["sha256"]
+          open(path, "w").write(json.dumps(pins, indent=2, sort_keys=True) + "\n")
+          PY
+          git config user.name "Diogo Ribeiro"
+          git config user.email "diogo_dj@hotmail.com"
+          git add "$DATASET/derived" "$INVENTORY"
+          git commit -m "Store the first Stack Exchange answerer build and the archive's SHA-256"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: stackexchange-answerers
+          path: ${{ runner.temp }}/built/
+          if-no-files-found: warn
+          retention-days: 30
