@@ -1242,6 +1242,44 @@
       }
     },
     {
+      "id": "imf-investment-capital-stock-icsd",
+      "title": "IMF Investment and Capital Stock Dataset (ICSD): general government and private capital stock, percent of GDP",
+      "publisher": "International Monetary Fund, Fiscal Affairs Department",
+      "source_url": "https://data.imf.org/en/datasets/IMF.FAD:ICSD",
+      "license": {
+        "name": "IMF Copyright and Usage terms for Data; dataset marked All Rights Reserved",
+        "url": "https://www.imf.org/en/About/copyright-and-terms"
+      },
+      "redistribution": "not-allowed-without-permission",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/imf-investment-capital-stock-icsd",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
+      "id": "imf-public-finances-modern-history-gross-debt",
+      "title": "IMF Public Finances in Modern History: gross public debt, percent of GDP (DataMapper indicator d)",
+      "publisher": "International Monetary Fund, Fiscal Affairs Department",
+      "source_url": "https://www.imf.org/external/datamapper/datasets/FPP",
+      "license": {
+        "name": "IMF Copyright and Usage terms for Data",
+        "url": "https://www.imf.org/en/About/copyright-and-terms"
+      },
+      "redistribution": "not-allowed-without-permission",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/imf-public-finances-modern-history-gross-debt",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
       "id": "imhof-wallimann-bid-rigging-tenders",
       "title": "Swiss, Japanese (Okinawa) and Italian tender data for detecting bid-rigging coalitions",
       "publisher": "Hannes Wallimann (Mendeley Data)",
@@ -1343,6 +1381,25 @@
       "storage": "authoritative-upstream-pinned-historical-snapshot",
       "consumers": [],
       "path": "external/jhu-csse-covid19"
+    },
+    {
+      "id": "jorda-schularick-taylor-macrohistory-r6",
+      "title": "Jorda-Schularick-Taylor Macrohistory Database, release 6",
+      "publisher": "Oscar Jorda, Moritz Schularick and Alan M. Taylor",
+      "source_url": "https://www.macrohistory.net/database/",
+      "license": {
+        "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      },
+      "redistribution": "non-commercial-share-alike",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/jorda-schularick-taylor-macrohistory-r6",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
     },
     {
       "id": "lbnl-queued-up-interconnection-queues",

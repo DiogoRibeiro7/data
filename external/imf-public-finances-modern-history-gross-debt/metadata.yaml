@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "status": "external-reference",
+  "id": "imf-public-finances-modern-history-gross-debt",
+  "title": "IMF Public Finances in Modern History: gross public debt, percent of GDP (DataMapper indicator d)",
+  "publisher": "International Monetary Fund, Fiscal Affairs Department",
+  "source_url": "https://www.imf.org/external/datamapper/datasets/FPP",
+  "redistribution": "not-allowed-without-permission",
+  "storage": "authoritative-upstream",
+  "license": {
+    "name": "IMF Copyright and Usage terms for Data",
+    "url": "https://www.imf.org/en/About/copyright-and-terms"
+  },
+  "usage": {
+    "storage": "consumer-downloads-and-verifies",
+    "redistribution": "Not redistributed here. IMF terms allow downloading, derivative works and publication with attribution, but commercial reuse needs permission from copyright@imf.org.",
+    "attribution_required": true,
+    "note": "Verified file: https://www.imf.org/external/datamapper/api/v1/d/USA/GBR/FRA/DEU/ITA/ESP/PRT/GRC/IRL/NLD (207940 bytes, SHA-256 f35913f6506e9353eab4a1fb9103b10f11d79ffcc52d6f632b9123ac971a7809). The API returns all 151 countries whatever countries are requested. Two downloads on 2026-12-14 returned identical bytes. Requests with a browser User-Agent header were refused (HTTP 403), so the request sends none. Annual series; coverage starts in 1800 for the UK and 1929 for the US and ends in 2024."
+  },
+  "resolution": {
+    "review_status": "actionable",
+    "last_reviewed": "2026-12-14",
+    "blocker_category": "redistribution-rights",
+    "blocker_summary": "Not redistributed here. IMF terms allow downloading, derivative works and publication with attribution, but commercial reuse needs permission from copyright@imf.org.",
+    "evidence": [
+      "https://www.imf.org/en/About/copyright-and-terms",
+      "https://www.imf.org/external/datamapper/datasets/FPP"
+    ],
+    "next_action": "Request permission from copyright@imf.org before any commercial publication that uses figures derived from this series, or replace it with an openly licensed source.",
+    "terminal": false
+  }
+}
