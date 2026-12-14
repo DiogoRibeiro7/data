@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **118**
-- Active: **118**
+- Canonical datasets: **119**
+- Active: **119**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -22,6 +22,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | Dataset | Status | Direct replacement | Preferred dataset | Consumers | Migration needed |
 | --- | --- | --- | --- | ---: | ---: |
 | `alfani-schifano-wealth-top10` | active | -- | alfani-schifano-wealth-top10 | 0 | 0 |
+| `backblaze-drive-stats-lifetimes-2026-12-14` | active | -- | backblaze-drive-stats-lifetimes-2026-12-14 | 0 | 0 |
 | `bea-state-regional-price-parities-2026-12-09` | active | -- | bea-state-regional-price-parities-2026-12-09 | 0 | 0 |
 | `bls-cpi-rent-us-metros` | active | -- | bls-cpi-rent-us-metros | 1 | 0 |
 | `bnetza-kraftwerksliste-2026-12-08` | active | -- | bnetza-kraftwerksliste-2026-12-08 | 0 | 0 |

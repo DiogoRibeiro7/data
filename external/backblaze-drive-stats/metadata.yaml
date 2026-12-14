@@ -1,0 +1,30 @@
+schema_version: 1
+status: external-reference
+id: backblaze-drive-stats
+title: "Backblaze Drive Stats: one row per drive per day in Backblaze's data centres, model, capacity, failure flag and SMART attributes, April 2013 onwards"
+publisher: "Backblaze, Inc."
+source_url: "https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data"
+license:
+  name: "Backblaze Drive Stats terms: free to use, cite Backblaze as the source, the user is responsible for its use, and the data itself may not be sold"
+  url: "https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data"
+redistribution: allowed-with-attribution
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: allowed-with-attribution
+  attribution_required: true
+  note: >-
+    Backblaze publishes one CSV per day with one row per drive in its data centres:
+    date, serial number, model, capacity in bytes, a failure flag that is 1 on the
+    last day of a drive that failed, and raw and normalised SMART attributes, among
+    them power-on hours (SMART 9). The files come in zips of a year (2013 to 2015) or
+    a quarter (from 2016), and the columns change over time, so every daily file is
+    read by its own header. The 45 zips up to the second quarter of 2026 add up to
+    about 35 GB, which is more than this registry or its private mirror can hold, so
+    they stay upstream. Their sizes and SHA-256 are pinned in
+    capture-2026-12-14/inventory.json, and the workflow
+    build-backblaze-drive-lifetimes.yml downloads, checks and reduces them to the
+    per-drive dataset backblaze-drive-stats-lifetimes-2026-12-14. Backblaze asks to be
+    cited as the source and does not allow the data itself to be sold.
+consumers:
+  - medium-research-lab/survival-analysis-for-data-scientists

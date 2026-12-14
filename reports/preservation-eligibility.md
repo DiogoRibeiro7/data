@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **118**
-- Canonical byte-archive eligible: **118**
+- Canonical datasets: **119**
+- Canonical byte-archive eligible: **119**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **190**
+- External sources (metadata-only): **191**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -18,6 +18,7 @@ the recorded upstream licence/terms.
 | Dataset | Eligibility | Redistribution | Licence |
 | --- | --- | --- | --- |
 | `alfani-schifano-wealth-top10` | eligible | allowed | CC0 1.0 (DataverseNL release 1.2) |
+| `backblaze-drive-stats-lifetimes-2026-12-14` | eligible | allowed | Backblaze Drive Stats terms: free to use, cite Backblaze as the source, the user is responsible for its use, and the data itself may not be sold |
 | `bea-state-regional-price-parities-2026-12-09` | eligible | allowed | U.S. federal government work (public domain) |
 | `bls-cpi-rent-us-metros` | eligible | allowed | U.S. Government work, public domain (17 U.S.C. 105) |
 | `bnetza-kraftwerksliste-2026-12-08` | eligible | allowed | Datenlizenz Deutschland – Namensnennung – Version 2.0 (the Bundesnetzagentur licenses its .xls, .xlsx and .csv data under it unless otherwise indicated) |
