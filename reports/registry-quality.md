@@ -107,13 +107,13 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **5**
-- Active canonical relationships: **102**
+- Active canonical relationships: **103**
 - Deprecated relationships: **0**
-- Pinned contracts: **102 / 102**
+- Pinned contracts: **103 / 103**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **87**
-- Canonical datasets with zero active consumers: **37**
-- Canonical dataset adoption coverage: **70%**
+- Canonical datasets with >=1 active consumer: **88**
+- Canonical datasets with zero active consumers: **36**
+- Canonical dataset adoption coverage: **71%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -131,8 +131,8 @@ Active consumers:
 - Baseline canonical datasets: **2**
 - Current canonical datasets: **124**
 - Added since baseline: **122**
-- Added with active consumers: **85**
-- Added with exemptions: **41**
+- Added with active consumers: **86**
+- Added with exemptions: **40**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -283,7 +283,6 @@ Adoption exemptions:
 - `eurostat-farmland-tenure-prices-accounts-2026-12-11`: Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-power-sector-co2-crf1a1a-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eurostat-power-sector-co2-crf1a1a-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `fhfa-state-all-transactions-hpi-2026-12-09`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
-- `gcat-satcat-2026-12-14`: Acquired on 2026-12-14 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/3b7a30265b7690895253c6652bf01ae5d434c6c3/acquisitions/contracts/gcat-satcat-2026-12-14.json. medium-research-lab/survival-analysis-for-data-scientists switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `geonames-cities15000-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/346d606647741ec3fb46b3c2bd0eb029161a5412/data_sources/geonames-cities15000.json. medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `ine-portugal-new-lease-rents`: Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.
 - `irs-soi-state-migration-2015-2024`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.

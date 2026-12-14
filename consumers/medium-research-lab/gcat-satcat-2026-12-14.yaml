@@ -1,0 +1,19 @@
+schema_version: 1
+status: active
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+dataset_id: gcat-satcat-2026-12-14
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 7198114cc251e576f84040fd13fc3fb556f818cd
+path: datasets/gcat-satcat-2026-12-14/raw/satcat.tsv
+sha256: 92a042d02897057a2ba4a1822127086606d7947570129c7167f00cf215da233c
+consumer_commit: fe45daf2bde25fe21cd5e5d8ba954d1b26d7f3fc
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/blob/fe45daf2bde25fe21cd5e5d8ba954d1b26d7f3fc/studies/statistics/survival-analysis-for-data-scientists/parts/parametric-aft-starlink/inputs.json
+notes: Direct consumption of registry files. Study statistics/survival-analysis-for-data-scientists,
+  part parametric-aft-starlink, merged in lab pull request 78 and repinned on branch
+  research/survival-parametric-starlink-repin, reads both files of this dataset (satcat.tsv and
+  satcat100k.tsv) and checks each SHA-256 pinned in the linked inputs.json before reading it. The
+  path in this record is representative. The study rerun on data main
+  7198114cc251e576f84040fd13fc3fb556f818cd reproduced its results byte for byte, apart from the
+  recorded registry commit.

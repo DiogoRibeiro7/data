@@ -8,8 +8,8 @@ and the committed consumer catalog. Do not edit it by hand.
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **102**
-- Current consumer relationships: **102**
+- Active consumer relationships: **103**
+- Current consumer relationships: **103**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -86,7 +86,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `fdic-bankfind-institutions-failures-2026-12-11` | active | -- | fdic-bankfind-institutions-failures-2026-12-11 | 1 | 0 |
 | `fhfa-state-all-transactions-hpi-2026-12-09` | active | -- | fhfa-state-all-transactions-hpi-2026-12-09 | 0 | 0 |
 | `frontier-model-price-anchors-2026-12-08` | active | -- | frontier-model-price-anchors-2026-12-08 | 1 | 0 |
-| `gcat-satcat-2026-12-14` | active | -- | gcat-satcat-2026-12-14 | 0 | 0 |
+| `gcat-satcat-2026-12-14` | active | -- | gcat-satcat-2026-12-14 | 1 | 0 |
 | `geonames-cities15000-2026-12-07` | active | -- | geonames-cities15000-2026-12-07 | 0 | 0 |
 | `house-techno-origins-and-earnings-2026-12-01` | active | -- | house-techno-origins-and-earnings-2026-12-01 | 1 | 0 |
 | `ibiza-tourism-clubs-history-2026-12-02` | active | -- | ibiza-tourism-clubs-history-2026-12-02 | 1 | 0 |
@@ -251,6 +251,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-research-lab` | `eurostat-unemployment-gross-debt-2026-12-08` | current | `eurostat-unemployment-gross-debt-2026-12-08` | -- |
 | `medium-research-lab` | `eurostat-wages-house-prices-2026-12-07` | current | `eurostat-wages-house-prices-2026-12-07` | -- |
 | `medium-research-lab` | `fdic-bankfind-institutions-failures-2026-12-11` | current | `fdic-bankfind-institutions-failures-2026-12-11` | -- |
+| `medium-research-lab` | `gcat-satcat-2026-12-14` | current | `gcat-satcat-2026-12-14` | -- |
 | `medium-research-lab` | `oecd-corporate-tax-employer-ssc-2026-12-09` | current | `oecd-corporate-tax-employer-ssc-2026-12-09` | -- |
 | `medium-research-lab` | `oecd-household-distribution-sector-debt-2026-12-01` | current | `oecd-household-distribution-sector-debt-2026-12-01` | -- |
 | `medium-research-lab` | `online-retail-ii` | current | `online-retail-ii` | -- |
