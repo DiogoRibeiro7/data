@@ -321,6 +321,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "england-dwelling-stock-tenure-2026-12-14",
+      "license_name": "Open Government Licence v3.0",
+      "metadata_path": "datasets/england-dwelling-stock-tenure-2026-12-14/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "England: dwelling stock by tenure, historical series (Live Table 104), retrieved 14 December 2026"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "ens-stamdataregister-vindkraftanlaeg-2026-12-08",
       "license_name": "Terms of ens.dk: material other than images may be copied free of charge, with Energistyrelsen named as the source and without altering its content",
       "metadata_path": "datasets/ens-stamdataregister-vindkraftanlaeg-2026-12-08/metadata.yaml",
@@ -1032,6 +1041,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "us-housing-debt-wealth-public-assets-series-2026-12-14",
+      "license_name": "US Government work, public domain (17 U.S.C. 105)",
+      "metadata_path": "datasets/us-housing-debt-wealth-public-assets-series-2026-12-14/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "US: homeownership, mortgage debt and arrears, wealth shares and public fixed assets, long series retrieved 14 December 2026"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "world-bank-cwon-2024-gdp-resilience-2026-11-26",
       "license_name": "CC BY 4.0 (World Bank dataset terms, including attribution and provider exceptions)",
       "metadata_path": "datasets/world-bank-cwon-2024-gdp-resilience-2026-11-26/metadata.yaml",
@@ -1556,6 +1574,18 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "imf-investment-capital-stock-icsd",
+      "metadata_path": "external/imf-investment-capital-stock-icsd/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "imf-public-finances-modern-history-gross-debt",
+      "metadata_path": "external/imf-public-finances-modern-history-gross-debt/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "imhof-wallimann-bid-rigging-tenders",
       "metadata_path": "external/imhof-wallimann-bid-rigging-tenders/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1594,6 +1624,12 @@
       "byte_archive_eligibility": "metadata-only",
       "id": "jhu-csse-covid19",
       "metadata_path": "external/jhu-csse-covid19/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "jorda-schularick-taylor-macrohistory-r6",
+      "metadata_path": "external/jorda-schularick-taylor-macrohistory-r6/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -2274,11 +2310,11 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 119,
-    "canonical_dataset_count": 119,
+    "canonical_byte_archive_eligible_count": 121,
+    "canonical_dataset_count": 121,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 191,
-    "external_source_count": 191,
+    "external_metadata_only_count": 194,
+    "external_source_count": 194,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

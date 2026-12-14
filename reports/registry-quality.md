@@ -5,15 +5,15 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **119**
-- Canonical files: **980**
-- Files with verified SHA-256: **980**
-- Canonical datasets with complete licence metadata: **119**
+- Canonical datasets: **121**
+- Canonical files: **991**
+- Files with verified SHA-256: **991**
+- Canonical datasets with complete licence metadata: **121**
 
 ## External sources
 
-- External source records: **191**
-- Redistribution resolved / unresolved: **106 / 85**
+- External source records: **194**
+- Redistribution resolved / unresolved: **109 / 85**
 - Sources pinned to an immutable Git commit: **50**
 
 External source usage annotations:
@@ -107,8 +107,8 @@ External source usage annotations:
 - Pinned contracts: **100 / 100**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **85**
-- Canonical datasets with zero active consumers: **34**
-- Canonical dataset adoption coverage: **71%**
+- Canonical datasets with zero active consumers: **36**
+- Canonical dataset adoption coverage: **70%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -124,10 +124,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **119**
-- Added since baseline: **117**
+- Current canonical datasets: **121**
+- Added since baseline: **119**
 - Added with active consumers: **83**
-- Added with exemptions: **38**
+- Added with exemptions: **40**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -164,6 +164,7 @@ Datasets added since baseline:
 - `ember-monthly-electricity-data-2026-12-08`
 - `ember-yearly-electricity-data-2026-12-08`
 - `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07`
+- `england-dwelling-stock-tenure-2026-12-14`
 - `ens-stamdataregister-vindkraftanlaeg-2026-12-08`
 - `european-football-club-control-2026-27`
 - `eurostat-business-size-self-employment-2026-12-09`
@@ -241,6 +242,7 @@ Datasets added since baseline:
 - `us-farmland-landlords-2026-12-11`
 - `us-farmland-tenure-debt-bankruptcy-2026-12-11`
 - `us-federal-fiscal-macro-baseline-2026-12-12`
+- `us-housing-debt-wealth-public-assets-series-2026-12-14`
 - `world-bank-cwon-2024-gdp-resilience-2026-11-26`
 - `world-bank-portugal-gdp-history-2026-12-05`
 - `world-bank-wdi-deflators-cpi-productivity-2026-12-07`
@@ -269,6 +271,7 @@ Adoption exemptions:
 - `ember-monthly-electricity-data-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/7e7962d3caed09b787d1dd7388665b6c0058c607/acquisitions/contracts/ember-monthly-electricity-data-2026-12-08.json. medium-blog/iberian-exception-prices switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `ember-yearly-electricity-data-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/ember-yearly-electricity-data-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/model-swap-tails, medium-blog/post-cutoff-forecasting, medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `england-dwelling-stock-tenure-2026-12-14`: Acquired on 2026-12-14 for pre-registered cointegration tests of long published series. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `ens-stamdataregister-vindkraftanlaeg-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/12e82b56cc0b195da6d3d5049d02353fb8bf0121/data_sources/wind-farm-ageing.json. medium-blog/wind-farm-ageing switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-farmland-tenure-prices-accounts-2026-12-11`: Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-power-sector-co2-crf1a1a-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eurostat-power-sector-co2-crf1a1a-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
@@ -288,6 +291,7 @@ Adoption exemptions:
 - `us-farmland-landlords-2026-12-11`: Acquired on 2026-12-11 for a descriptive study of who owns rented farmland. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `us-farmland-tenure-debt-bankruptcy-2026-12-11`: Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `us-federal-fiscal-macro-baseline-2026-12-12`: Acquired on 2026-12-12 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/c5c44faa460c4b7f5b466c3d0c638130beaf401e/acquisitions/contracts/us-federal-fiscal-macro-baseline-2026-12-12.json. medium-research-lab/us-tax-policy-counterfactuals switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `us-housing-debt-wealth-public-assets-series-2026-12-14`: Acquired on 2026-12-14 for pre-registered cointegration tests of long published series. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `world-bank-wdi-european-paradox-2026-12-09`: Reviewed source promotion precedes the European Paradox curated input contract. Remove when the implemented consumer registers pinned source lineage and evidence.
 - `world-bank-wdi-innovation-convergence-2026-12-07`: Verified WDI innovation snapshot (proposal #366, run 47799793355, artifact 16051126469) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values.
 
@@ -298,11 +302,11 @@ Adoption exemptions:
 
 ## Provenance and licensing debt
 
-- Total debt items: **102**
-- External actionable / terminal: **49 / 41**
+- Total debt items: **105**
+- External actionable / terminal: **52 / 41**
 - Legacy actionable / terminal: **0 / 2**
 - Oldest review date: **2026-10-05**
-- Oldest deterministic debt age (days): **68**
+- Oldest deterministic debt age (days): **70**
 
 Debt by blocker category:
 
@@ -311,7 +315,7 @@ Debt by blocker category:
 - `derived-lineage`: **5**
 - `exact-snapshot-identity`: **6**
 - `historical-export-route`: **1**
-- `redistribution-rights`: **58**
+- `redistribution-rights`: **61**
 
 ## Generated catalog freshness
 

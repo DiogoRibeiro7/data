@@ -698,6 +698,27 @@
       "path": "datasets/energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07"
     },
     {
+      "id": "england-dwelling-stock-tenure-2026-12-14",
+      "title": "England: dwelling stock by tenure, historical series (Live Table 104), retrieved 14 December 2026",
+      "description": "Ministry of Housing, Communities and Local Government Live Table 104: estimated dwelling stock by tenure in England, with tenure detail for 1961 and annually from 1969 to 2025. Kept byte for byte. National totals only.",
+      "domain": [
+        "economics",
+        "housing",
+        "uk"
+      ],
+      "snapshot": "Retrieved 2026-12-14 with scripts/acquire_time_series_aggregates.py england; manifest SHA-256 efbc0b670ae49ab09c5e087b89d2fdbf9dd6daf8592a220e192ca8fc8f91414f",
+      "source": {
+        "publisher": "Ministry of Housing, Communities and Local Government",
+        "url": "https://www.gov.uk/government/statistical-data-sets/live-tables-on-dwelling-stock-including-vacants"
+      },
+      "license": {
+        "name": "Open Government Licence v3.0",
+        "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/england-dwelling-stock-tenure-2026-12-14"
+    },
+    {
       "id": "ens-stamdataregister-vindkraftanlaeg-2026-12-08",
       "title": "Energistyrelsen (Danish Energy Agency), Stamdataregister for vindkraftanlæg: master data register of wind turbines, current and decommissioned turbines with production (snapshot 2026-12-08)",
       "description": "Exact upstream files behind the external reference ens-stamdataregister-vindkraftanlaeg, downloaded on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 3 files.",
@@ -2437,6 +2458,29 @@
         "redistribution": "allowed"
       },
       "path": "datasets/us-federal-fiscal-macro-baseline-2026-12-12"
+    },
+    {
+      "id": "us-housing-debt-wealth-public-assets-series-2026-12-14",
+      "title": "US: homeownership, mortgage debt and arrears, wealth shares and public fixed assets, long series retrieved 14 December 2026",
+      "description": "Long national series kept byte for byte: homeownership rate, household mortgage debt, annual GDP, mortgage delinquency, current-cost net stocks of government and private fixed assets and federal debt held by the public (FRED CSV files of US Government series), and the Federal Reserve Distributional Financial Accounts (shares and levels by wealth, income, age and other groups). Quarterly GDP is already in us-federal-fiscal-macro-baseline-2026-12-12. Published totals and shares only.",
+      "domain": [
+        "economics",
+        "housing",
+        "public-finance",
+        "wealth",
+        "us"
+      ],
+      "snapshot": "Retrieved 2026-12-14 with scripts/acquire_time_series_aggregates.py us; manifest SHA-256 7a0ab82e5b74fc930c8d86c0d92307d4e37c02ebde34ccd8231498790e3d94dd",
+      "source": {
+        "publisher": "US Census Bureau; Board of Governors of the Federal Reserve System; Bureau of Economic Analysis; Office of Management and Budget (distributed by FRED, Federal Reserve Bank of St. Louis)",
+        "url": "https://fred.stlouisfed.org/"
+      },
+      "license": {
+        "name": "US Government work, public domain (17 U.S.C. 105)",
+        "url": "https://www.law.cornell.edu/uscode/text/17/105",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/us-housing-debt-wealth-public-assets-series-2026-12-14"
     },
     {
       "id": "world-bank-cwon-2024-gdp-resilience-2026-11-26",

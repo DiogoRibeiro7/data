@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 119,
-    "dataset_count": 119,
-    "file_count": 980,
-    "verified_checksum_files": 980
+    "complete_license_datasets": 121,
+    "dataset_count": 121,
+    "file_count": 991,
+    "verified_checksum_files": 991
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -24,6 +24,7 @@
       "ember-monthly-electricity-data-2026-12-08",
       "ember-yearly-electricity-data-2026-12-08",
       "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07",
+      "england-dwelling-stock-tenure-2026-12-14",
       "ens-stamdataregister-vindkraftanlaeg-2026-12-08",
       "eurostat-farmland-tenure-prices-accounts-2026-12-11",
       "eurostat-power-sector-co2-crf1a1a-2026-12-08",
@@ -43,6 +44,7 @@
       "us-farmland-landlords-2026-12-11",
       "us-farmland-tenure-debt-bankruptcy-2026-12-11",
       "us-federal-fiscal-macro-baseline-2026-12-12",
+      "us-housing-debt-wealth-public-assets-series-2026-12-14",
       "world-bank-wdi-european-paradox-2026-12-09",
       "world-bank-wdi-innovation-convergence-2026-12-07"
     ],
@@ -133,7 +135,7 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 119,
+    "current_dataset_count": 121,
     "datasets_added_since_baseline": [
       "alfani-schifano-wealth-top10",
       "backblaze-drive-stats-lifetimes-2026-12-14",
@@ -167,6 +169,7 @@
       "ember-monthly-electricity-data-2026-12-08",
       "ember-yearly-electricity-data-2026-12-08",
       "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07",
+      "england-dwelling-stock-tenure-2026-12-14",
       "ens-stamdataregister-vindkraftanlaeg-2026-12-08",
       "european-football-club-control-2026-27",
       "eurostat-business-size-self-employment-2026-12-09",
@@ -244,6 +247,7 @@
       "us-farmland-landlords-2026-12-11",
       "us-farmland-tenure-debt-bankruptcy-2026-12-11",
       "us-federal-fiscal-macro-baseline-2026-12-12",
+      "us-housing-debt-wealth-public-assets-series-2026-12-14",
       "world-bank-cwon-2024-gdp-resilience-2026-11-26",
       "world-bank-portugal-gdp-history-2026-12-05",
       "world-bank-wdi-deflators-cpi-productivity-2026-12-07",
@@ -272,6 +276,7 @@
       "ember-monthly-electricity-data-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/7e7962d3caed09b787d1dd7388665b6c0058c607/acquisitions/contracts/ember-monthly-electricity-data-2026-12-08.json. medium-blog/iberian-exception-prices switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "ember-yearly-electricity-data-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/ember-yearly-electricity-data-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07": "Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/model-swap-tails, medium-blog/post-cutoff-forecasting, medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
+      "england-dwelling-stock-tenure-2026-12-14": "Acquired on 2026-12-14 for pre-registered cointegration tests of long published series. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "ens-stamdataregister-vindkraftanlaeg-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/12e82b56cc0b195da6d3d5049d02353fb8bf0121/data_sources/wind-farm-ageing.json. medium-blog/wind-farm-ageing switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "eurostat-farmland-tenure-prices-accounts-2026-12-11": "Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "eurostat-power-sector-co2-crf1a1a-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eurostat-power-sector-co2-crf1a1a-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
@@ -291,6 +296,7 @@
       "us-farmland-landlords-2026-12-11": "Acquired on 2026-12-11 for a descriptive study of who owns rented farmland. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "us-farmland-tenure-debt-bankruptcy-2026-12-11": "Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "us-federal-fiscal-macro-baseline-2026-12-12": "Acquired on 2026-12-12 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/c5c44faa460c4b7f5b466c3d0c638130beaf401e/acquisitions/contracts/us-federal-fiscal-macro-baseline-2026-12-12.json. medium-research-lab/us-tax-policy-counterfactuals switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
+      "us-housing-debt-wealth-public-assets-series-2026-12-14": "Acquired on 2026-12-14 for pre-registered cointegration tests of long published series. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "world-bank-wdi-european-paradox-2026-12-09": "Reviewed source promotion precedes the European Paradox curated input contract. Remove when the implemented consumer registers pinned source lineage and evidence.",
       "world-bank-wdi-innovation-convergence-2026-12-07": "Verified WDI innovation snapshot (proposal #366, run 47799793355, artifact 16051126469) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values."
     },
@@ -318,9 +324,9 @@
       "medium-research-lab"
     ],
     "active_relationship_count": 100,
-    "canonical_dataset_adoption_coverage": 0.7142857142857143,
+    "canonical_dataset_adoption_coverage": 0.7024793388429752,
     "canonical_datasets_with_consumers": 85,
-    "canonical_datasets_without_consumers": 34,
+    "canonical_datasets_without_consumers": 36,
     "datasets_with_consumers": [
       "bls-cpi-rent-us-metros",
       "boem-gulf-of-mexico-lease-sale-bids-2026-12-02",
@@ -425,6 +431,7 @@
       "ember-european-wholesale-prices-2026-12-08",
       "ember-monthly-electricity-data-2026-12-08",
       "ember-yearly-electricity-data-2026-12-08",
+      "england-dwelling-stock-tenure-2026-12-14",
       "ens-stamdataregister-vindkraftanlaeg-2026-12-08",
       "eurostat-farmland-tenure-prices-accounts-2026-12-11",
       "eurostat-power-sector-co2-crf1a1a-2026-12-08",
@@ -442,6 +449,7 @@
       "us-farmland-landlords-2026-12-11",
       "us-farmland-tenure-debt-bankruptcy-2026-12-11",
       "us-federal-fiscal-macro-baseline-2026-12-12",
+      "us-housing-debt-wealth-public-assets-series-2026-12-14",
       "world-bank-wdi-european-paradox-2026-12-09"
     ],
     "deprecated_relationship_count": 0,
@@ -462,6 +470,7 @@
       "ember-european-wholesale-prices-2026-12-08",
       "ember-monthly-electricity-data-2026-12-08",
       "ember-yearly-electricity-data-2026-12-08",
+      "england-dwelling-stock-tenure-2026-12-14",
       "ens-stamdataregister-vindkraftanlaeg-2026-12-08",
       "eurostat-farmland-tenure-prices-accounts-2026-12-11",
       "eurostat-power-sector-co2-crf1a1a-2026-12-08",
@@ -479,6 +488,7 @@
       "us-farmland-landlords-2026-12-11",
       "us-farmland-tenure-debt-bankruptcy-2026-12-11",
       "us-federal-fiscal-macro-baseline-2026-12-12",
+      "us-housing-debt-wealth-public-assets-series-2026-12-14",
       "world-bank-wdi-european-paradox-2026-12-09"
     ],
     "migration_applicable_relationship_count": 0,
@@ -495,10 +505,10 @@
   "external": {
     "pinned_immutable_identity_sources": 50,
     "redistribution": {
-      "resolved": 106,
+      "resolved": 109,
       "unresolved": 85
     },
-    "source_count": 191,
+    "source_count": 194,
     "source_usage": {
       "consumer_count": 77,
       "consumer_references": 182,
@@ -598,19 +608,19 @@
       "derived-lineage": 5,
       "exact-snapshot-identity": 6,
       "historical-export-route": 1,
-      "redistribution-rights": 58
+      "redistribution-rights": 61
     },
     "external": {
-      "actionable": 49,
+      "actionable": 52,
       "terminal": 41
     },
     "legacy": {
       "actionable": 0,
       "terminal": 2
     },
-    "oldest_age_days": 68,
+    "oldest_age_days": 70,
     "oldest_review_date": "2026-10-05",
-    "total_count": 102
+    "total_count": 105
   },
   "schema_version": 1,
   "snapshots": {

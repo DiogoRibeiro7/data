@@ -1287,6 +1287,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "england-dwelling-stock-tenure-2026-12-14",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "england-dwelling-stock-tenure-2026-12-14",
+      "replacement_chain": [
+        "england-dwelling-stock-tenure-2026-12-14"
+      ],
+      "status": "active",
+      "title": "England: dwelling stock by tenure, historical series (Live Table 104), retrieved 14 December 2026"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "ens-stamdataregister-vindkraftanlaeg-2026-12-08",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -2468,6 +2483,21 @@
       "title": "US federal fiscal and macroeconomic baseline: OMB historical tables, Treasury FY2026 actuals and selected federal agency time series via FRED (snapshot 2026-12-12)"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "us-housing-debt-wealth-public-assets-series-2026-12-14",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "us-housing-debt-wealth-public-assets-series-2026-12-14",
+      "replacement_chain": [
+        "us-housing-debt-wealth-public-assets-series-2026-12-14"
+      ],
+      "status": "active",
+      "title": "US: homeownership, mortgage debt and arrears, wealth shares and public fixed assets, long series retrieved 14 December 2026"
+    },
+    {
       "active_consumer_count": 2,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -2592,8 +2622,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 100,
-    "active_count": 119,
-    "canonical_dataset_count": 119,
+    "active_count": 121,
+    "canonical_dataset_count": 121,
     "current_consumer_relationship_count": 100,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **119**
-- Active: **119**
+- Canonical datasets: **121**
+- Active: **121**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -53,6 +53,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `ember-monthly-electricity-data-2026-12-08` | active | -- | ember-monthly-electricity-data-2026-12-08 | 0 | 0 |
 | `ember-yearly-electricity-data-2026-12-08` | active | -- | ember-yearly-electricity-data-2026-12-08 | 0 | 0 |
 | `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07` | active | -- | energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07 | 1 | 0 |
+| `england-dwelling-stock-tenure-2026-12-14` | active | -- | england-dwelling-stock-tenure-2026-12-14 | 0 | 0 |
 | `ens-stamdataregister-vindkraftanlaeg-2026-12-08` | active | -- | ens-stamdataregister-vindkraftanlaeg-2026-12-08 | 0 | 0 |
 | `european-football-club-control-2026-27` | active | -- | european-football-club-control-2026-27 | 1 | 0 |
 | `eurostat-business-size-self-employment-2026-12-09` | active | -- | eurostat-business-size-self-employment-2026-12-09 | 2 | 0 |
@@ -132,6 +133,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `us-farmland-landlords-2026-12-11` | active | -- | us-farmland-landlords-2026-12-11 | 0 | 0 |
 | `us-farmland-tenure-debt-bankruptcy-2026-12-11` | active | -- | us-farmland-tenure-debt-bankruptcy-2026-12-11 | 0 | 0 |
 | `us-federal-fiscal-macro-baseline-2026-12-12` | active | -- | us-federal-fiscal-macro-baseline-2026-12-12 | 0 | 0 |
+| `us-housing-debt-wealth-public-assets-series-2026-12-14` | active | -- | us-housing-debt-wealth-public-assets-series-2026-12-14 | 0 | 0 |
 | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | active | -- | world-bank-cwon-2024-gdp-resilience-2026-11-26 | 2 | 0 |
 | `world-bank-portugal-gdp-history-2026-12-05` | active | -- | world-bank-portugal-gdp-history-2026-12-05 | 1 | 0 |
 | `world-bank-wdi-deflators-cpi-productivity-2026-12-07` | active | -- | world-bank-wdi-deflators-cpi-productivity-2026-12-07 | 1 | 0 |
