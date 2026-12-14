@@ -12,14 +12,14 @@ It makes no live network requests.
 
 ## External sources
 
-- External source records: **200**
-- Redistribution resolved / unresolved: **115 / 85**
+- External source records: **201**
+- Redistribution resolved / unresolved: **116 / 85**
 - Sources pinned to an immutable Git commit: **54**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **81**
-- Source usage references: **189**
+- Referenced consumer repositories: **82**
+- Source usage references: **190**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -91,6 +91,7 @@ External source usage annotations:
 - `medium-blog/wind-solar-droughts`
 - `medium-blog/wind-solar-elcc`
 - `medium-research-lab/eu-tax-incidence`
+- `medium-research-lab/food-intolerance-risk-perception`
 - `medium-research-lab/survival-analysis-for-data-scientists`
 - `medium-research-lab/us-tax-policy-counterfactuals`
 - `medium-research-lab/wealth-ranking-choices`

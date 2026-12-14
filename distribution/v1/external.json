@@ -1813,6 +1813,22 @@
       "path": "external/neso-tec-register"
     },
     {
+      "id": "nhanes-celiac-diet-2009-2014",
+      "title": "NHANES 2009-2014 coeliac disease serology, gluten-free diet and survey design",
+      "publisher": "CDC National Center for Health Statistics (NCHS)",
+      "source_url": "https://wwwn.cdc.gov/nchs/nhanes/",
+      "license": {
+        "name": "NCHS Data User Agreement: statistical reporting and analysis only; confidentiality safeguards apply",
+        "url": "https://www.cdc.gov/nchs/policy/data-user-agreement.html"
+      },
+      "redistribution": "restricted-use",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/food-intolerance-risk-perception"
+      ],
+      "path": "external/nhanes-celiac-diet-2009-2014"
+    },
+    {
       "id": "nltk-gutenberg-selections",
       "title": "Project Gutenberg Selections (NLTK corpus gutenberg): 18 public-domain books",
       "publisher": "NLTK Project (nltk_data), texts from Project Gutenberg",
