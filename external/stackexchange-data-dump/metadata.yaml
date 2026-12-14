@@ -1,0 +1,29 @@
+schema_version: 1
+status: external-reference
+id: stackexchange-data-dump
+title: "Stack Exchange data dump: posts, votes, comments, badges and users of every Stack Exchange site, community re-upload of the 2025-12-31 release"
+publisher: "Stack Exchange, Inc. and the contributors to each site; community re-upload on the Internet Archive"
+source_url: "https://archive.org/details/stackexchange_20251231"
+license:
+  name: "CC BY-SA (2.5, 3.0 or 4.0 by contribution date); attribute the site and the contributors"
+  url: "https://stackoverflow.com/help/licensing"
+redistribution: allowed-with-attribution
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: aggregates-only
+  attribution_required: true
+  note: >-
+    Each site of the Stack Exchange network is one 7z archive of XML files (Posts, Votes,
+    Comments, Badges, Users, PostHistory, PostLinks, Tags). The content is licensed CC BY-SA,
+    version 2.5, 3.0 or 4.0 depending on the date of each contribution. Since July 2024 the
+    official dumps are downloaded from a logged-in account under additional terms, so this
+    record uses the community re-upload of the 2025-12-31 release on the Internet Archive,
+    which carries the content under its CC BY-SA licences. The community notes that the
+    2025-06-30 release contained watermark entries and that none had been identified in the
+    2025-12-31 release when it was uploaded. The archives stay upstream. Their size, MD5 and
+    SHA-1 come from the Internet Archive's metadata and their SHA-256 from the first build, in
+    capture-2026-12-14. User-level records are personal data, so the registry keeps only
+    aggregate counts derived from them (dataset stackexchange-cross-validated-answerers-2026-12-14).
+consumers:
+  - medium-research-lab/survival-analysis-for-data-scientists

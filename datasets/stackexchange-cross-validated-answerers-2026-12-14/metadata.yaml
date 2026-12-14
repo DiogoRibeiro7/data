@@ -1,0 +1,114 @@
+schema_version: 1
+id: stackexchange-cross-validated-answerers-2026-12-14
+title: 'Cross Validated (stats.stackexchange.com) answerers, 2010 to 2024: daily risk sets of stopping answering by acceptance status,
+  landmark tables, cohorts and monthly activity, aggregate counts only'
+description: "Aggregate counts from the Cross Validated site of the Stack Exchange data dump (community re-upload of the 2025-12-31 release, CC BY-SA). 28,536 users whose first answer was posted by 2024-12-31 are followed from that day. A user stopped answering on the day of their last answer when that day is on or before 2024-12-31, so that the dump shows at least a year without an answer after it, and is censored on 2024-12-31 otherwise. The exposure is the first day on which one of their answers was accepted by another user (vote type 1), as a time-varying covariate and as the naive ever-accepted classification. The tables are the sufficient statistics of Cox models with that one binary covariate, stratified or not by the year of first answer, and of landmark analyses. No row per user is stored, because user-level records are personal data."
+domain:
+- online-communities
+- question-and-answer-sites
+- survival-analysis
+- user-retention
+source:
+  publisher: Stack Exchange, Inc. and the Cross Validated contributors (community re-upload on the Internet Archive)
+  url: https://archive.org/details/stackexchange_20251231
+  retrieved_at: '2026-12-14'
+  snapshot: 'stats.stackexchange.com.7z from the 2025-12-31 release, 632,337,093 bytes, pinned in
+    external/stackexchange-data-dump/capture-2026-12-14/stats.stackexchange.com.json'
+license:
+  name: CC BY-SA 4.0 (the derived counts; the source content is CC BY-SA 2.5, 3.0 or 4.0 by contribution date)
+  url: https://creativecommons.org/licenses/by-sa/4.0/
+  redistribution: allowed
+citation:
+  text: Cross Validated contributors, Stack Exchange data dump 2025-12-31 (community re-upload, CC BY-SA); aggregate risk sets by
+    D. Ribeiro, DiogoRibeiro7/data dataset stackexchange-cross-validated-answerers-2026-12-14.
+  url: https://archive.org/details/stackexchange_20251231
+files:
+- path: derived/risk_sets_time_varying.csv
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: efdda38c697a5d8ca2a6f3a9704d78c62fc9463e2b51d5de5335e35c7931e43f
+  row_count: 92287
+  column_count: 5
+  notes: "For each year of first answer (cohort), each day since the first answer (day 1 is the day of the first answer) and each acceptance status at that day (accepted = 1 once an answer by the user has been accepted by another user on an earlier day), the answerers at risk and the number whose last answer was that day. Rows with nobody at risk are left out."
+- path: derived/risk_sets_ever_accepted.csv
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: 3c86de87a93b04cadbaae3f9e0fa00326a0c594ba0db7e44fab152fb28b72dee
+  row_count: 92292
+  column_count: 5
+  notes: "Same as the time-varying table, with each answerer classified once by whether any answer was accepted by another user up to 2024-12-31, including acceptances after the last answer (the naive classification)."
+- path: derived/risk_sets_landmark.csv
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: 80dee81f680cdc890a786e5cf9012455c98b3c2f870af92bb5da26a7d5deae39
+  row_count: 14608
+  column_count: 5
+  notes: "For landmarks of 7, 30, 90 and 365 days after the first answer, the answerers still answering at the landmark, classified by an acceptance on or before the landmark day: at risk and stopping on each day after the landmark, up to 1,826 days."
+- path: derived/cohorts.csv
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: c90a3f8d979f2783aff6be427479d25eb41ea226af42f8538733f30dd0982bee
+  row_count: 16
+  column_count: 14
+  notes: "One row per year of first answer: answerers, those who stopped by 2024-12-31, single-answer answerers, answers, days followed, ever accepted, accepted before and after stopping, days before the first acceptance (immortal in the naive classification) and answerers still answering at each landmark."
+- path: derived/monthly_activity.csv
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: 1d80401101ab8d19f061ff2ec3ccf2ba053dcfdafa200e86feaf2da884f7c323
+  row_count: 191
+  column_count: 5
+  notes: "Questions, answers, acceptances and new answerers per calendar month, July 2010 to December 2025 (a few migrated posts carry earlier dates)."
+- path: derived/answerers_profile.json
+  role: derived
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 4bfc1033753e1ae94baf7f17bbcdd630b2f08291075e97c5316028e82119832b
+  notes: "Parameters (site, dump, follow-up end, landmarks), totals, skipped rows, the distribution of answers per answerer and the row counts of the other files, written by the same run."
+lineage:
+- output: derived/risk_sets_time_varying.csv
+  inputs:
+  - https://archive.org/download/stackexchange_20251231/stackexchange_20251231/stats.stackexchange.com.7z
+  transformation: "Check the archive against its pinned size, MD5, SHA-1 and SHA-256, extract Posts.xml and Votes.xml, and for each answerer keep in memory only the days of the first and last answer and of the first acceptance by another user. Answers without an owner and self-accepted answers are left out of the exposure. Count answerers at risk and stopping by day, cohort and status, with LF line endings and sorted rows. No user-level row is written."
+  code: scripts/aggregate_stackexchange_answerers.py
+  version: 1.0 (2026-12-14)
+- output: derived/risk_sets_ever_accepted.csv
+  inputs:
+  - https://archive.org/download/stackexchange_20251231/stackexchange_20251231/stats.stackexchange.com.7z
+  transformation: "Check the archive against its pinned size, MD5, SHA-1 and SHA-256, extract Posts.xml and Votes.xml, and for each answerer keep in memory only the days of the first and last answer and of the first acceptance by another user. Answers without an owner and self-accepted answers are left out of the exposure. Count answerers at risk and stopping by day, cohort and status, with LF line endings and sorted rows. No user-level row is written."
+  code: scripts/aggregate_stackexchange_answerers.py
+  version: 1.0 (2026-12-14)
+- output: derived/risk_sets_landmark.csv
+  inputs:
+  - https://archive.org/download/stackexchange_20251231/stackexchange_20251231/stats.stackexchange.com.7z
+  transformation: "Check the archive against its pinned size, MD5, SHA-1 and SHA-256, extract Posts.xml and Votes.xml, and for each answerer keep in memory only the days of the first and last answer and of the first acceptance by another user. Answers without an owner and self-accepted answers are left out of the exposure. Count answerers at risk and stopping by day, cohort and status, with LF line endings and sorted rows. No user-level row is written."
+  code: scripts/aggregate_stackexchange_answerers.py
+  version: 1.0 (2026-12-14)
+- output: derived/cohorts.csv
+  inputs:
+  - https://archive.org/download/stackexchange_20251231/stackexchange_20251231/stats.stackexchange.com.7z
+  transformation: "Check the archive against its pinned size, MD5, SHA-1 and SHA-256, extract Posts.xml and Votes.xml, and for each answerer keep in memory only the days of the first and last answer and of the first acceptance by another user. Answers without an owner and self-accepted answers are left out of the exposure. Count answerers at risk and stopping by day, cohort and status, with LF line endings and sorted rows. No user-level row is written."
+  code: scripts/aggregate_stackexchange_answerers.py
+  version: 1.0 (2026-12-14)
+- output: derived/monthly_activity.csv
+  inputs:
+  - https://archive.org/download/stackexchange_20251231/stackexchange_20251231/stats.stackexchange.com.7z
+  transformation: "Check the archive against its pinned size, MD5, SHA-1 and SHA-256, extract Posts.xml and Votes.xml, and for each answerer keep in memory only the days of the first and last answer and of the first acceptance by another user. Answers without an owner and self-accepted answers are left out of the exposure. Count answerers at risk and stopping by day, cohort and status, with LF line endings and sorted rows. No user-level row is written."
+  code: scripts/aggregate_stackexchange_answerers.py
+  version: 1.0 (2026-12-14)
+- output: derived/answerers_profile.json
+  inputs:
+  - https://archive.org/download/stackexchange_20251231/stackexchange_20251231/stats.stackexchange.com.7z
+  transformation: "Check the archive against its pinned size, MD5, SHA-1 and SHA-256, extract Posts.xml and Votes.xml, and for each answerer keep in memory only the days of the first and last answer and of the first acceptance by another user. Answers without an owner and self-accepted answers are left out of the exposure. Count answerers at risk and stopping by day, cohort and status, with LF line endings and sorted rows. No user-level row is written."
+  code: scripts/aggregate_stackexchange_answerers.py
+  version: 1.0 (2026-12-14)

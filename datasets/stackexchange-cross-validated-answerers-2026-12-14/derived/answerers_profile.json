@@ -1,0 +1,56 @@
+{
+  "acceptances": 73549,
+  "answerers_followed": 28536,
+  "answerers_in_dump": 28848,
+  "answers_per_answerer": {
+    "1": 18440,
+    "10-19": 972,
+    "100+": 266,
+    "2": 3584,
+    "20-49": 674,
+    "3-4": 2470,
+    "5-9": 1871,
+    "50-99": 259
+  },
+  "dump": "stackexchange_20251231",
+  "dump_end": "2025-12-31",
+  "files": {
+    "cohorts.csv": 16,
+    "monthly_activity.csv": 191,
+    "risk_sets_ever_accepted.csv": 92292,
+    "risk_sets_landmark.csv": 14608,
+    "risk_sets_time_varying.csv": 92287
+  },
+  "follow_up_end": "2024-12-31",
+  "landmark_horizon_days": 1826,
+  "landmarks": [
+    7,
+    30,
+    90,
+    365
+  ],
+  "last_post_day": "2025-12-31",
+  "script": "scripts/aggregate_stackexchange_answerers.py",
+  "self_accepted": 3485,
+  "site": "stats.stackexchange.com",
+  "skipped": {
+    "acceptance_not_on_owned_answer": 1298,
+    "answer_without_owner": 2820
+  },
+  "totals": {
+    "accepted_after_stopping": 3267,
+    "accepted_before_stopping": 4276,
+    "answerers": 28536,
+    "answers": 215297,
+    "at_landmark_30": 7362,
+    "at_landmark_365": 4796,
+    "at_landmark_7": 8317,
+    "at_landmark_90": 6505,
+    "ever_accepted": 7543,
+    "immortal_days": 971477,
+    "person_days": 7508789,
+    "single_answer": 18440,
+    "stopped": 28110
+  },
+  "version": "1.0 (2026-12-14)"
+}

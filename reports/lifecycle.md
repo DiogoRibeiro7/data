@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **121**
-- Active: **121**
+- Canonical datasets: **122**
+- Active: **122**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -124,6 +124,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `sfdph-aids-cases-deaths-1980-2025-2026-12-04` | active | -- | sfdph-aids-cases-deaths-1980-2025-2026-12-04 | 1 | 0 |
 | `shi-2026-ssb-adhd-study-estimates` | active | -- | shi-2026-ssb-adhd-study-estimates | 1 | 0 |
 | `sports-franchise-relocation-1950-2025` | active | -- | sports-franchise-relocation-1950-2025 | 1 | 0 |
+| `stackexchange-cross-validated-answerers-2026-12-14` | active | -- | stackexchange-cross-validated-answerers-2026-12-14 | 0 | 0 |
 | `structural-break-ar1-benchmark-2026` | active | -- | structural-break-ar1-benchmark-2026 | 1 | 0 |
 | `taxmath-income-tax-v9` | active | -- | taxmath-income-tax-v9 | 0 | 0 |
 | `tennessee-project-star` | active | -- | tennessee-project-star | 1 | 0 |

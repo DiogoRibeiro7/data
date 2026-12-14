@@ -2260,6 +2260,28 @@
       "path": "datasets/sports-franchise-relocation-1950-2025"
     },
     {
+      "id": "stackexchange-cross-validated-answerers-2026-12-14",
+      "title": "Cross Validated (stats.stackexchange.com) answerers, 2010 to 2024: daily risk sets of stopping answering by acceptance status, landmark tables, cohorts and monthly activity, aggregate counts only",
+      "description": "Aggregate counts from the Cross Validated site of the Stack Exchange data dump (community re-upload of the 2025-12-31 release, CC BY-SA). 28,536 users whose first answer was posted by 2024-12-31 are followed from that day. A user stopped answering on the day of their last answer when that day is on or before 2024-12-31, so that the dump shows at least a year without an answer after it, and is censored on 2024-12-31 otherwise. The exposure is the first day on which one of their answers was accepted by another user (vote type 1), as a time-varying covariate and as the naive ever-accepted classification. The tables are the sufficient statistics of Cox models with that one binary covariate, stratified or not by the year of first answer, and of landmark analyses. No row per user is stored, because user-level records are personal data.",
+      "domain": [
+        "online-communities",
+        "question-and-answer-sites",
+        "survival-analysis",
+        "user-retention"
+      ],
+      "snapshot": "stats.stackexchange.com.7z from the 2025-12-31 release, 632,337,093 bytes, pinned in external/stackexchange-data-dump/capture-2026-12-14/stats.stackexchange.com.json",
+      "source": {
+        "publisher": "Stack Exchange, Inc. and the Cross Validated contributors (community re-upload on the Internet Archive)",
+        "url": "https://archive.org/details/stackexchange_20251231"
+      },
+      "license": {
+        "name": "CC BY-SA 4.0 (the derived counts; the source content is CC BY-SA 2.5, 3.0 or 4.0 by contribution date)",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/stackexchange-cross-validated-answerers-2026-12-14"
+    },
+    {
       "id": "structural-break-ar1-benchmark-2026",
       "title": "Structural-break benchmark: simulated AR(1) series with a known break (13 scenarios, 100 replications each)",
       "description": "Synthetic benchmark with ground truth for testing forecasting methods and break detectors. 1,300 series of 301 observations from an AR(1) process around a level (persistence 0.6, unit innovation variance before any break), one row per series, in 13 scenarios: no break; a level shift of 0.5, 1 or 2 innovation standard deviations at index 120, 220 or 270; the innovation standard deviation doubling at 220 or 270; persistence rising from 0.6 to 0.9 at 220. A second file gives the ground truth and the seed of every scenario. The rows are the first 100 replications of each scenario of the simulation study in Medium-Blog/research-in-data-science, rounded to 8 decimals.",

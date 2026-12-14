@@ -960,6 +960,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "stackexchange-cross-validated-answerers-2026-12-14",
+      "license_name": "CC BY-SA 4.0 (the derived counts; the source content is CC BY-SA 2.5, 3.0 or 4.0 by contribution date)",
+      "metadata_path": "datasets/stackexchange-cross-validated-answerers-2026-12-14/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Cross Validated (stats.stackexchange.com) answerers, 2010 to 2024: daily risk sets of stopping answering by acceptance status, landmark tables, cohorts and monthly activity, aggregate counts only"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "structural-break-ar1-benchmark-2026",
       "license_name": "CC BY 4.0",
       "metadata_path": "datasets/structural-break-ar1-benchmark-2026/metadata.yaml",
@@ -2162,6 +2171,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "stackexchange-data-dump",
+      "metadata_path": "external/stackexchange-data-dump/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "thirty-agents-stored-results",
       "metadata_path": "external/thirty-agents-stored-results/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -2334,11 +2349,11 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 121,
-    "canonical_dataset_count": 121,
+    "canonical_byte_archive_eligible_count": 122,
+    "canonical_dataset_count": 122,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 198,
-    "external_source_count": 198,
+    "external_metadata_only_count": 199,
+    "external_source_count": 199,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }
