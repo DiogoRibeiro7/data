@@ -38,7 +38,7 @@ resolution:
 medium_blog:
   contracts:
     - folder: lgt-foundations
-      contract: data_sources/rdatasets-lgt-foundations.json
+      contract: data_sources/rdatasets-quakes-lgt-foundations.json
       branch: lgt-real-data-2
       uses: latitude and longitude, as a two-dimensional target for the real-data validation of Part 1 of Generative Modelling Beyond Neural Networks
   retrieved: "2026-12-14"

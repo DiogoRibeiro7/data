@@ -4,7 +4,7 @@
 
 ## Consumer contract
 
-`Medium-Blog/lgt-foundations` downloads the file listed in `metadata.yaml` through `data_sources/rdatasets-lgt-foundations.json`, checks the SHA-256 and rebuilds every table at each run (real-data validation of Part 1 of *Generative Modelling Beyond Neural Networks*).
+`Medium-Blog/lgt-foundations` downloads the file listed in `metadata.yaml` through `data_sources/rdatasets-quakes-lgt-foundations.json`, checks the SHA-256 and rebuilds every table at each run (real-data validation of Part 1 of *Generative Modelling Beyond Neural Networks*).
 
 ## Why the bytes are not mirrored
 
