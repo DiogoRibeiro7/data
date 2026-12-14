@@ -3,20 +3,20 @@
 This file is generated deterministically from committed external and legacy metadata.
 Do not edit it by hand.
 
-- Total debt items: **105**
-- External records: **103**
+- Total debt items: **109**
+- External records: **107**
 - Legacy packages: **2**
-- Structured evidence: **95**
+- Structured evidence: **99**
 - Unstructured debt: **10**
-- Actionable: **52**
+- Actionable: **56**
 - Terminal: **43**
 - Age reference date: **2026-12-14**
 
 ## Blocker categories
 
-- `authoritative-source-identity`: **17**
+- `authoritative-source-identity`: **19**
 - `dataset-vs-repository-licence-scope`: **5**
-- `derived-lineage`: **5**
+- `derived-lineage`: **7**
 - `exact-snapshot-identity`: **6**
 - `historical-export-route`: **1**
 - `redistribution-rights`: **61**
@@ -31,6 +31,7 @@ Do not edit it by hand.
 | external | `anes-time-series-cumulative-1948-2016` | terminal | The bytes come from a third-party R package rather than from ANES, whose download needs a registration; the package's copy matches the 2016 release in size and variables but was not compared byte for byte with an ANES download. | 2026-11-28 | 16 | 2 | unresolved | Keep the pinned mirror for the consumer; compare it with a registered ANES download before any canonical promotion or a move to a newer release. |
 | external | `barro-lee-educational-attainment` | actionable | The repository's MIT licence file and the site's "All rights reserved" footer disagree, so it is not clear that the data files may be mirrored. | 2026-11-25 | 19 | 2 | unresolved | Keep the consumer pinned to the repository commit with checksums; ask the authors whether the MIT licence covers the data before mirroring bytes. |
 | external | `beir-benchmark-subsets` | actionable | BEIR disclaims any licence to the datasets it packages, NFCorpus is restricted to academic use, and ArguAna and FiQA-2018 state no licence, so the zips are not mirrored. | 2026-12-07 | 7 | 5 | unresolved | Keep consumers pinned to the UKP zips with MD5 and SHA-256 checks; mirror nothing unless the original publishers of ArguAna and FiQA-2018 state terms that allow it. |
+| external | `california-housing-handson-ml2` | actionable | Géron's copy changes the StatLib file (missing bedroom counts, an added column); the shared columns were not compared with the StatLib or scikit-learn versions. | 2026-12-14 | 0 | 1 | allowed | Compare the shared columns with the StatLib cal_housing file before any canonical promotion. |
 | external | `ceer-benchmarking-quality-of-supply` | — | Structured resolution evidence not yet recorded. | — | — | 0 | unresolved | Backfill structured resolution evidence. |
 | external | `cfp-social-security-execution-2023-2025` | terminal | CFP publicly provides the underlying XLSX annexes, but no source-specific licence authorizing central republication of these workbooks or the normalized extraction has been established. | 2026-10-31 | 44 | 2 | unresolved | Keep this as an external reference unless explicit applicable reuse terms are established for the source annexes and their derived tables. |
 | external | `cge-social-security-accounts-2013-2025` | terminal | Ministry of Finance CGE tables are publicly downloadable, but no source-specific terms authorizing republication of the thirteen Excel workbooks as canonical dataset bytes have been established. | 2026-10-31 | 44 | 2 | unresolved | Retain authoritative upstream links and downstream checksum evidence; reconsider promotion only after explicit reuse and pinned snapshot checks. |
@@ -46,6 +47,7 @@ Do not edit it by hand.
 | external | `eurostat-multicountry-housing-tax-covariates` | actionable | No raw response files, SHA-256 checksums or extraction timestamps have been pinned for these cross-country Eurostat consumer requests. Eurostat's API publishes current datasets, not immutable historical API versions. | 2026-11-10 | 34 | 8 | allowed | Capture the exact query, geography, dataset code and DOI, response timestamp, Eurostat update metadata, data/structure dimensions, raw JSON SHA-256, observation status flags, and transformation revision for each selected series. Verify exact response dimensions and unique series keys in downstream regression tests before considering a canonical snapshot. |
 | external | `eurotoptech-happiness-taxes-europe` | actionable | The upstream page is a live recomputation with no versioned export, so the 22 November 2026 values exist only as the consumer's transcription and its digest. The site's terms on reuse of research pages were not reviewed, so redistribution of the transcribed values is unresolved. | 2026-11-22 | 22 | 3 | unresolved | Capture the page in a web archive and record the capture URL, or obtain a dated export from Euro Top Tech; review the terms of service for reuse of the published aggregates. |
 | external | `farsad-naeimi-2020-sugar-adhd-review` | actionable | No explicit redistribution permission established for this source. Metadata only. | 2026-11-28 | 16 | 1 | unresolved | Verify source access and article-specific reuse terms before mirroring any bytes. |
+| external | `force-2020-well-logs-test-wells` | actionable | The competition files are cleaned and partially despiked versions of the government LAS files; the CSV files in the repository were not compared with the LAS files on Zenodo. | 2026-12-14 | 0 | 2 | permitted-with-attribution | Compare RDEP in the two CSV files with the corresponding LAS curves on Zenodo before any canonical promotion. |
 | external | `fortune500-lists-cmusam` | actionable | The repository has no licence file and the rankings are Fortune's, so the files are not mirrored. | 2026-12-08 | 6 | 2 | unresolved | Keep consumers pinned to the upstream commit with size and SHA-256 checks; mirror nothing unless the repository gains a licence and Fortune's terms allow it. |
 | external | `gpp-sima-orange-wholesale-quotations` | terminal | GPP permits partial reproduction of public information under conditions, but its published legal notice does not explicitly establish permission to mirror an entire SIMA wholesale-market CSV export in this registry. | 2026-11-06 | 38 | 4 | unresolved | Continue linking to GPP and the consumer's pinned snapshot. Revisit central mirroring only if GPP publishes explicit reuse terms covering complete SIMA CSV exports or grants the necessary permission. |
 | external | `hillstrom-minethatdata-email-experiment-2008` | terminal | Kevin Hillstrom publicly invited download and analysis of the 2008 competition CSV, but an explicit grant to redistribute its full underlying data from a central public repository was not located. A Kaggle uploader's description or licence cannot independently prove that the original dataset owner granted downstream sublicensing rights. | 2026-10-31 | 44 | 3 | unresolved | Continue upstream-on-demand acquisition in the research project. Revisit canonical preservation only with documented owner permission for the exact source file and a verified SHA-256 snapshot. |
@@ -105,6 +107,8 @@ Do not edit it by hand.
 | external | `porto-metro-line-b-validations-2015` | terminal | The infographic attributes the original counts to Metro do Porto and is published by PÚBLICO, but no source-specific licence for republishing its chart or a dataset derived from its transcription has been identified. | 2026-10-30 | 45 | 1 | unresolved | Retain the metadata-only record unless Metro do Porto or PÚBLICO provides express reuse terms for the exact underlying table or chart. |
 | external | `porto-metro-network-validations-2022-2024` | terminal | The operator's public sustainability report contains the rounded figures, but no explicit permission for redistributing the transcribed series as canonical dataset bytes has been established for this report. | 2026-10-30 | 45 | 1 | unresolved | Maintain metadata-only status unless operator-specific dataset reuse terms covering the figures are established. |
 | external | `portugal-football-audiovisual-contract-disclosures` | actionable | No verified dated contract-level inventory or harmonised domestic-rights series has been acquired; some terms are bundled or undisclosed. | 2026-12-10 | 4 | 4 | unresolved | Collect exact official issuer releases and regulatory records, record signature, effective dates, duration, parties, bundles, revisions and disclosed annual payments; check rights and provenance before curating. Keep commercial terms that are not public missing. |
+| external | `rdatasets-faithful` | actionable | The bytes are the Rdatasets CSV conversion of the R data object, not a file shipped with R; the two were not compared. | 2026-12-14 | 0 | 1 | allowed | Compare the CSV with data(faithful) from a pinned R release before any canonical promotion. |
+| external | `rdatasets-quakes` | actionable | The bytes are the Rdatasets CSV conversion of the R data object, not a file shipped with R; the two were not compared. | 2026-12-14 | 0 | 1 | allowed | Compare the CSV with data(quakes) from a pinned R release before any canonical promotion. |
 | external | `reading-era5-country-energy-1979-2019` | — | Structured resolution evidence not yet recorded. | — | — | 0 | unresolved | Backfill structured resolution evidence. |
 | external | `realtime-inequality-us-wealth` | actionable | The current aggregate export route and file identities are pinned; file-specific public redistribution permission remains unresolved. | 2026-12-12 | 2 | 9 | unresolved | Use the already preserved private R2 snapshot for research restoration. Resolve population semantics before approving percentile membership or per-person measures; investigate file-specific licence scope before any canonical promotion. Keep other vintages, labour and projections separate. |
 | external | `repdem-basic-election-2026-10` | terminal | Neither the REPDEM release page nor Demscore's REPDEM static-dataset page states a licence or terms of use. Both ask only for a citation, and Demscore's site is marked All Rights Reserved, so redistribution is not permitted without written permission from the authors. | 2026-12-10 | 4 | 3 | unresolved | If an article starts reading REPDEM, pin the exact files in its contract and keep a private R2 copy through private-backups/. Store the bytes in this registry only after the authors grant redistribution in writing. |

@@ -236,6 +236,28 @@
       "path": "external/boem-offshore-wind-lease-sales"
     },
     {
+      "id": "california-housing-handson-ml2",
+      "title": "California housing, 1990 census block groups (Pace and Barry 1997): 20,640 rows, copy in Géron's handson-ml2 repository",
+      "publisher": "Data from R. Kelley Pace and Ronald Barry (1997), built from the 1990 US Census; copy with 207 missing total_bedrooms values and an added ocean_proximity column by Aurélien Géron (handson-ml2)",
+      "source_url": "https://github.com/ageron/handson-ml2",
+      "license": {
+        "name": "1990 US Census data (public domain); copy in an Apache-2.0 repository",
+        "url": "https://github.com/ageron/handson-ml2/blob/7b7e23e7267356f8355580877eff98c43cda1bd0/LICENSE"
+      },
+      "redistribution": "allowed",
+      "storage": "third-party-mirror",
+      "consumers": [
+        "medium-blog/lgt-regularisation",
+        "medium-blog/lgt-representation-geometry"
+      ],
+      "path": "external/california-housing-handson-ml2",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "derived-lineage"
+      }
+    },
+    {
       "id": "ceer-benchmarking-quality-of-supply",
       "title": "CEER benchmarking reports on the quality of electricity supply: national unplanned SAIDI with and without exceptional events",
       "publisher": "Council of European Energy Regulators (CEER), with the Energy Community Regulatory Board for the 7th report",
@@ -1017,6 +1039,27 @@
         "medium-research-lab/survival-analysis-for-data-scientists"
       ],
       "path": "external/fdic-bankfind-institutions-failures"
+    },
+    {
+      "id": "force-2020-well-logs-test-wells",
+      "title": "FORCE 2020 well logs, Norwegian continental shelf: the 20 test wells of the lithology competition (leaderboard and hidden sets)",
+      "publisher": "Bormann, Aursand, Dilib, Manral and Dischington (FORCE 2020 machine learning competition); original well logs from the Norwegian government (Norwegian Offshore Directorate)",
+      "source_url": "https://github.com/bolgebrygg/Force-2020-Machine-Learning-competition",
+      "license": {
+        "name": "NLOD 2.0 (original well logs); CC BY 4.0 (Zenodo record)",
+        "url": "https://data.norge.no/nlod/en/2.0"
+      },
+      "redistribution": "permitted-with-attribution",
+      "storage": "third-party-mirror",
+      "consumers": [
+        "medium-blog/lgt-pde-solutions"
+      ],
+      "path": "external/force-2020-well-logs-test-wells",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "derived-lineage"
+      }
     },
     {
       "id": "fortune500-lists-cmusam",
@@ -2590,6 +2633,48 @@
       "storage": "authoritative-upstream",
       "consumers": [],
       "path": "external/r-base-example-datasets"
+    },
+    {
+      "id": "rdatasets-faithful",
+      "title": "Old Faithful geyser: 272 eruptions, duration and waiting time, from the R datasets package via a pinned Rdatasets CSV",
+      "publisher": "Data from Azzalini and Bowman (1990) and Härdle (1991), as shipped in the R datasets package (R Core Team); CSV conversion by Rdatasets (Vincent Arel-Bundock)",
+      "source_url": "https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/faithful.html",
+      "license": {
+        "name": "GPL-2 | GPL-3 (R datasets package)",
+        "url": "https://www.r-project.org/Licenses/"
+      },
+      "redistribution": "allowed",
+      "storage": "third-party-mirror",
+      "consumers": [
+        "medium-blog/lgt-foundations"
+      ],
+      "path": "external/rdatasets-faithful",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "authoritative-source-identity"
+      }
+    },
+    {
+      "id": "rdatasets-quakes",
+      "title": "Locations of 1,000 seismic events near Fiji since 1964, from the R datasets package via a pinned Rdatasets CSV",
+      "publisher": "Data from Dr John Woodhouse, Department of Geophysics, Harvard University (one of the Harvard PRIM-H project data sets), as shipped in the R datasets package (R Core Team); CSV conversion by Rdatasets (Vincent Arel-Bundock)",
+      "source_url": "https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/quakes.html",
+      "license": {
+        "name": "GPL-2 | GPL-3 (R datasets package)",
+        "url": "https://www.r-project.org/Licenses/"
+      },
+      "redistribution": "allowed",
+      "storage": "third-party-mirror",
+      "consumers": [
+        "medium-blog/lgt-foundations"
+      ],
+      "path": "external/rdatasets-quakes",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "authoritative-source-identity"
+      }
     },
     {
       "id": "reading-era5-country-energy-1979-2019",

@@ -12,14 +12,14 @@ It makes no live network requests.
 
 ## External sources
 
-- External source records: **194**
-- Redistribution resolved / unresolved: **109 / 85**
-- Sources pinned to an immutable Git commit: **50**
+- External source records: **198**
+- Redistribution resolved / unresolved: **113 / 85**
+- Sources pinned to an immutable Git commit: **54**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **77**
-- Source usage references: **182**
+- Referenced consumer repositories: **81**
+- Source usage references: **187**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -47,6 +47,10 @@ External source usage annotations:
 - `medium-blog/lgt-anomaly-detection`
 - `medium-blog/lgt-bayesian-posterior`
 - `medium-blog/lgt-change-point`
+- `medium-blog/lgt-foundations`
+- `medium-blog/lgt-pde-solutions`
+- `medium-blog/lgt-regularisation`
+- `medium-blog/lgt-representation-geometry`
 - `medium-blog/lgt-tabular`
 - `medium-blog/llm-spending-centre`
 - `medium-blog/long-horizon-stock-risk`
@@ -302,17 +306,17 @@ Adoption exemptions:
 
 ## Provenance and licensing debt
 
-- Total debt items: **105**
-- External actionable / terminal: **52 / 41**
+- Total debt items: **109**
+- External actionable / terminal: **56 / 41**
 - Legacy actionable / terminal: **0 / 2**
 - Oldest review date: **2026-10-05**
 - Oldest deterministic debt age (days): **70**
 
 Debt by blocker category:
 
-- `authoritative-source-identity`: **17**
+- `authoritative-source-identity`: **19**
 - `dataset-vs-repository-licence-scope`: **5**
-- `derived-lineage`: **5**
+- `derived-lineage`: **7**
 - `exact-snapshot-identity`: **6**
 - `historical-export-route`: **1**
 - `redistribution-rights`: **61**

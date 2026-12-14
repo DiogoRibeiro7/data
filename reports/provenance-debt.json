@@ -82,6 +82,22 @@
       "title": "BEIR benchmark zips for SciFact, NFCorpus, ArguAna, SCIDOCS and FiQA-2018"
     },
     {
+      "age_days": 0,
+      "blocker_category": "derived-lineage",
+      "blocker_summary": "Géron's copy changes the StatLib file (missing bedroom counts, an added column); the shared columns were not compared with the StatLib or scikit-learn versions.",
+      "evidence_count": 1,
+      "id": "california-housing-handson-ml2",
+      "last_reviewed": "2026-12-14",
+      "layer": "external",
+      "next_action": "Compare the shared columns with the StatLib cal_housing file before any canonical promotion.",
+      "path": "external/california-housing-handson-ml2/metadata.yaml",
+      "redistribution": "allowed",
+      "review_status": "actionable",
+      "structured_evidence": true,
+      "terminal": false,
+      "title": "California housing, 1990 census block groups (Pace and Barry 1997): 20,640 rows, copy in Géron's handson-ml2 repository"
+    },
+    {
       "age_days": null,
       "blocker_category": null,
       "blocker_summary": "Structured resolution evidence not yet recorded.",
@@ -320,6 +336,22 @@
       "structured_evidence": true,
       "terminal": false,
       "title": "Farsad-Naeimi et al. (2020): sugar and ADHD observational evidence"
+    },
+    {
+      "age_days": 0,
+      "blocker_category": "derived-lineage",
+      "blocker_summary": "The competition files are cleaned and partially despiked versions of the government LAS files; the CSV files in the repository were not compared with the LAS files on Zenodo.",
+      "evidence_count": 2,
+      "id": "force-2020-well-logs-test-wells",
+      "last_reviewed": "2026-12-14",
+      "layer": "external",
+      "next_action": "Compare RDEP in the two CSV files with the corresponding LAS curves on Zenodo before any canonical promotion.",
+      "path": "external/force-2020-well-logs-test-wells/metadata.yaml",
+      "redistribution": "permitted-with-attribution",
+      "review_status": "actionable",
+      "structured_evidence": true,
+      "terminal": false,
+      "title": "FORCE 2020 well logs, Norwegian continental shelf: the 20 test wells of the lithology competition (leaderboard and hidden sets)"
     },
     {
       "age_days": 6,
@@ -1266,6 +1298,38 @@
       "title": "Portuguese football audiovisual rights contracts and market disclosures"
     },
     {
+      "age_days": 0,
+      "blocker_category": "authoritative-source-identity",
+      "blocker_summary": "The bytes are the Rdatasets CSV conversion of the R data object, not a file shipped with R; the two were not compared.",
+      "evidence_count": 1,
+      "id": "rdatasets-faithful",
+      "last_reviewed": "2026-12-14",
+      "layer": "external",
+      "next_action": "Compare the CSV with data(faithful) from a pinned R release before any canonical promotion.",
+      "path": "external/rdatasets-faithful/metadata.yaml",
+      "redistribution": "allowed",
+      "review_status": "actionable",
+      "structured_evidence": true,
+      "terminal": false,
+      "title": "Old Faithful geyser: 272 eruptions, duration and waiting time, from the R datasets package via a pinned Rdatasets CSV"
+    },
+    {
+      "age_days": 0,
+      "blocker_category": "authoritative-source-identity",
+      "blocker_summary": "The bytes are the Rdatasets CSV conversion of the R data object, not a file shipped with R; the two were not compared.",
+      "evidence_count": 1,
+      "id": "rdatasets-quakes",
+      "last_reviewed": "2026-12-14",
+      "layer": "external",
+      "next_action": "Compare the CSV with data(quakes) from a pinned R release before any canonical promotion.",
+      "path": "external/rdatasets-quakes/metadata.yaml",
+      "redistribution": "allowed",
+      "review_status": "actionable",
+      "structured_evidence": true,
+      "terminal": false,
+      "title": "Locations of 1,000 seismic events near Fiji since 1964, from the R datasets package via a pinned Rdatasets CSV"
+    },
+    {
       "age_days": null,
       "blocker_category": null,
       "blocker_summary": "Structured resolution evidence not yet recorded.",
@@ -1684,21 +1748,21 @@
   ],
   "schema_version": 1,
   "summary": {
-    "actionable_count": 52,
+    "actionable_count": 56,
     "by_blocker_category": {
-      "authoritative-source-identity": 17,
+      "authoritative-source-identity": 19,
       "dataset-vs-repository-licence-scope": 5,
-      "derived-lineage": 5,
+      "derived-lineage": 7,
       "exact-snapshot-identity": 6,
       "historical-export-route": 1,
       "redistribution-rights": 61,
       "unstructured": 10
     },
-    "external_count": 103,
+    "external_count": 107,
     "legacy_count": 2,
-    "structured_count": 95,
+    "structured_count": 99,
     "terminal_count": 43,
-    "total_debt": 105,
+    "total_debt": 109,
     "unstructured_count": 10
   }
 }

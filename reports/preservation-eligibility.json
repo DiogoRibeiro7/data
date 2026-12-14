@@ -1208,6 +1208,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "california-housing-handson-ml2",
+      "metadata_path": "external/california-housing-handson-ml2/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "ceer-benchmarking-quality-of-supply",
       "metadata_path": "external/ceer-benchmarking-quality-of-supply/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1486,6 +1492,12 @@
       "byte_archive_eligibility": "metadata-only",
       "id": "fdic-bankfind-institutions-failures",
       "metadata_path": "external/fdic-bankfind-institutions-failures/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "force-2020-well-logs-test-wells",
+      "metadata_path": "external/force-2020-well-logs-test-wells/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -2048,6 +2060,18 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "rdatasets-faithful",
+      "metadata_path": "external/rdatasets-faithful/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "rdatasets-quakes",
+      "metadata_path": "external/rdatasets-quakes/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "reading-era5-country-energy-1979-2019",
       "metadata_path": "external/reading-era5-country-energy-1979-2019/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -2313,8 +2337,8 @@
     "canonical_byte_archive_eligible_count": 121,
     "canonical_dataset_count": 121,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 194,
-    "external_source_count": 194,
+    "external_metadata_only_count": 198,
+    "external_source_count": 198,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }
