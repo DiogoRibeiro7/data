@@ -8,7 +8,9 @@ name: Build and verify the Backblaze drive lifetimes
 # external/backblaze-drive-stats/capture-2026-12-14/inventory.json, reduces it and deletes it.
 # A last job combines the partial results, compares them byte for byte with the stored files and
 # uploads what it built. Before the inventory and the derived files are committed, the run records
-# the observed sizes and SHA-256 for review instead of failing. No secret is used.
+# the observed sizes and SHA-256 for review instead of failing, and on a push to the acquisition
+# branch it commits that first build (files and inventory) to the branch for review, as
+# acquire-snapshot.yml does. Every later run must reproduce the committed bytes. No secret is used.
 # Like acquire-snapshot.yml, a push to the acquisition branch runs it, and a pull request from that
 # branch does not run it a second time.
 
@@ -96,10 +98,10 @@ jobs:
     needs: reduce
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v7
-        with:
-          persist-credentials: false
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
@@ -115,6 +117,24 @@ jobs:
           python -I scripts/reduce_backblaze_drive_stats.py --combine "$RUNNER_TEMP/partials" \
             --inventory "$INVENTORY" --output-dir "$RUNNER_TEMP/built" --compare "$DATASET/derived"
           sha256sum "$RUNNER_TEMP"/built/*
+      - name: Commit the first build to the acquisition branch
+        if: github.event_name == 'push' && github.ref_name == 'acquire/backblaze-drive-stats'
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -e "$DATASET/derived" ] || [ -e "$INVENTORY" ]; then
+            echo "Stored files exist; the run above compared them."
+            exit 0
+          fi
+          mkdir -p "$DATASET/derived" "$(dirname "$INVENTORY")"
+          cp "$RUNNER_TEMP"/built/inventory-observed.json "$INVENTORY"
+          find "$RUNNER_TEMP/built" -maxdepth 1 -type f ! -name inventory-observed.json \
+            -exec cp {} "$DATASET/derived/" \;
+          git config user.name "Diogo Ribeiro"
+          git config user.email "diogo_dj@hotmail.com"
+          git add "$DATASET/derived" "$INVENTORY"
+          git commit -m "Store the first Backblaze drive lifetimes build and the zip inventory"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
       - uses: actions/upload-artifact@v7
         if: always()
         with:

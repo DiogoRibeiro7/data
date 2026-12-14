@@ -103,3 +103,6 @@ datasets/fhfa-state-all-transactions-hpi-2026-12-09/raw/** -text
 datasets/census-state-tax-collections-2025/raw/** -text
 datasets/taxmath-income-tax-v9/raw/** -text
 datasets/us-federal-fiscal-macro-baseline-2026-12-12/raw/** -text
+
+# Preserve the exact bytes of the Backblaze drive lifetimes build.
+datasets/backblaze-drive-stats-lifetimes-2026-12-14/derived/** -text
