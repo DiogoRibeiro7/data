@@ -18,8 +18,8 @@ It makes no live network requests.
 
 External source usage annotations:
 
-- Referenced consumer repositories: **82**
-- Source usage references: **190**
+- Referenced consumer repositories: **83**
+- Source usage references: **193**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -47,6 +47,7 @@ External source usage annotations:
 - `medium-blog/lgt-anomaly-detection`
 - `medium-blog/lgt-bayesian-posterior`
 - `medium-blog/lgt-change-point`
+- `medium-blog/lgt-comparative-assessment`
 - `medium-blog/lgt-foundations`
 - `medium-blog/lgt-pde-solutions`
 - `medium-blog/lgt-regularisation`
