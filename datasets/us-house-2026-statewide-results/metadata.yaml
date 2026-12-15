@@ -1,0 +1,59 @@
+schema_version: 1
+id: us-house-2026-statewide-results
+title: 'U.S. House elections of 3 November 2026: statewide two-party vote and seats, 37 states with three or more seats'
+description: One row per state for the 37 states with three or more House seats. Democratic and Republican
+  statewide House vote totals and the seats each party won, in two snapshots taken during the count, 17 November
+  2026 (unofficial, partial in California and New York) and 15 December 2026 (after certification in the states
+  checked). Transcribed by hand from the Wikipedia page on each state's 2026 House elections, with the
+  certification status of each state where it was checked against an official or press source.
+domain:
+- elections
+- us-house
+- redistricting
+- political-science
+source:
+  publisher: Diogo Ribeiro (transcription of state results published on Wikipedia, checked against official sources where noted per row)
+  url: https://github.com/DiogoRibeiro7/data/tree/main/datasets/us-house-2026-statewide-results
+  retrieved_at: '2026-12-15'
+  snapshot: Two hand transcriptions, 2026-11-17 (unofficial count) and 2026-12-15 (final count; certification
+    status recorded per state). Texas checked against the Secretary of State county-by-county canvass;
+    certification dates of California, Georgia, South Carolina, Utah and Tennessee found in official or press
+    sources, and the scheduled or statutory dates for Oklahoma and Florida; the other states not checked.
+license:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistribution: allowed
+citation:
+  text: 'Ribeiro, D. (2026). U.S. House elections of 3 November 2026: statewide two-party vote and seats, 37
+    states. DiogoRibeiro7/data, dataset us-house-2026-statewide-results. CC BY 4.0.'
+files:
+- path: raw/statewide_2026-12-15.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: bf0c2e8ba7700fcdf0b31a2513d5941c5682508ad65a51dc71bb11b623dbe01c
+  row_count: 37
+  column_count: 10
+  notes: Final count as published on 15 December 2026. Louisiana's votes are the 3 November open primary;
+    its two December runoffs are counted in the seats. Use this file for analysis.
+- path: raw/national_2026-12-15.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: b2d6aff4486f89b25a10188d0f76f498ea8732853d12d506da37e0e88be08173
+  row_count: 1
+  column_count: 6
+  notes: National House vote, all 50 states, as tabulated on the Wikipedia page from The Green Papers with 99.5%
+    of the vote declared on 5 December 2026. Not checked against official totals; the Clerk of the House
+    publishes the official statistics in 2027.
+- path: raw/statewide_2026-11-17_unofficial.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 44a775892be1fdb5437cb5ffacf4f31d60f59602c11bb80a1230437621742e91
+  row_count: 37
+  column_count: 8
+  notes: Unofficial snapshot kept for provenance of the first draft of the Medium-Blog companion. Known errors
+    corrected in the 15 December file - South Carolina's Democratic total repeats Missouri's, Maryland's totals
+    exceed the ballots cast in the state, and Washington, New Mexico and Oregon have no vote totals.
+lineage: []

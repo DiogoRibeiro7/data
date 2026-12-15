@@ -1,0 +1,36 @@
+schema_version: 1
+id: us-house-map-drawers-1972-2026
+title: 'Who drew each U.S. House map, 1972-2026: party control of congressional redistricting by plan'
+description: One row per congressional plan in every state with five or more House seats, 1972-2026, plus Utah's
+  2026 plan. For each plan, the first and last election it was used, who controlled the drawing (Republican,
+  Democratic, court, commission or split government), a confidence level and a note on the evidence. R or D
+  means one party could enact the plan without the other (trifecta, or a legislature able to override a veto or
+  not subject to one). Hand-coded from legislative and court histories.
+domain:
+- elections
+- us-house
+- redistricting
+- political-science
+source:
+  publisher: Diogo Ribeiro (hand coding from legislative and court histories; evidence noted per row)
+  url: https://github.com/DiogoRibeiro7/data/tree/main/datasets/us-house-map-drawers-1972-2026
+  retrieved_at: '2026-11-17'
+  snapshot: Author coding completed on 17 November 2026; 90 plans coded with high confidence, 41 medium, 34 low
+    (mostly 1970s and 1980s plans).
+license:
+  name: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistribution: allowed
+citation:
+  text: 'Ribeiro, D. (2026). Who drew each U.S. House map, 1972-2026. DiogoRibeiro7/data, dataset
+    us-house-map-drawers-1972-2026. CC BY 4.0.'
+files:
+- path: raw/map_drawers.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 56f52a8488ecb7050c4f586f9cf8bdc71f1c921df835b2d770f987fd63496931
+  row_count: 165
+  column_count: 6
+  notes: Coding judgements, one per plan; the confidence column flags the ones a reviewer should check first.
+lineage: []

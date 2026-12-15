@@ -1,0 +1,38 @@
+state_po,dem_votes,rep_votes,dem_seats,rep_seats,other_seats,pending_seats,certification,source,note
+TX,5169219,4606430,14,24,0,0,canvassed; totals match the Secretary of State county-by-county canvass,"Wikipedia, '2026 United States House of Representatives elections in Texas', infobox, retrieved 2026-12-15",SOS canvass via openelections-data-tx 2026/20261103__tx__general__county.csv (commit b04b739): DEM 5041391 plus 127828 for the TX-12 Democrat whose rows carry no party label; REP 4606430
+GA,2344946,1826683,5,9,0,0,certified 2026-11-20 (Secretary of State),"Wikipedia, '2026 United States House of Representatives elections in Georgia', infobox, retrieved 2026-12-15",
+TN,896349,1095798,1,8,0,0,"certified (all contests except governor, per Tennessee Lookout 2026-12-11)","Wikipedia, '2026 United States House of Representatives elections in Tennessee', infobox, retrieved 2026-12-15",
+OK,454743,644286,0,5,0,0,state and federal certification set for 2026-11-10 (State Election Board),"Wikipedia, '2026 United States House of Representatives elections in Oklahoma', infobox, retrieved 2026-12-15",
+OH,2373288,2205956,8,7,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in Ohio', infobox, retrieved 2026-12-15",
+MI,2534125,2108297,9,4,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in Michigan', infobox, retrieved 2026-12-15",
+FL,3868278,4041906,8,20,0,0,statutory certification 2026-11-17 (Elections Canvassing Commission),"Wikipedia, '2026 United States House of Representatives elections in Florida', infobox, retrieved 2026-12-15",
+NC,2397783,1758700,11,3,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in North Carolina', infobox, retrieved 2026-12-15",page's statewide table gives 2397767 D and 1758691 R; infobox used
+SC,978431,1031280,2,5,0,0,certified 2026-11-11 after recounts (SC Daily Gazette),"Wikipedia, '2026 United States House of Representatives elections in South Carolina', infobox, retrieved 2026-12-15",the 2026-11-17 snapshot carried Missouri's Democratic total (1008238) by mistake
+LA,645894,789509,1,5,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in Louisiana', infobox, retrieved 2026-12-15","votes are the 3 Nov open primary, all candidates by party; LA-5 and LA-6 decided in the 12 Dec runoffs (Republican wins)"
+UT,491225,485346,1,3,0,0,certified 2026-11-23 (State Board of Canvassers),"Wikipedia, '2026 United States House of Representatives elections in Utah', infobox, retrieved 2026-12-15",court-drawn map
+MO,1011886,1024151,3,5,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in Missouri', infobox, retrieved 2026-12-15",page's statewide table still gives 1008238 D and 1022982 R; infobox used
+CA,8940675,3817468,48,4,0,0,"certified 2026-12-11 (Secretary of State, Statement of Vote)","Wikipedia, '2026 United States House of Representatives elections in California', infobox, retrieved 2026-12-15",top-two primary system; same-party contests contribute votes to one party only
+AL,764046,915319,2,5,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in Alabama', infobox, retrieved 2026-12-15",
+NY,3878975,2310091,20,6,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in New York', infobox, retrieved 2026-12-15",fusion lines summed by party
+PA,2832651,2148885,11,6,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in Pennsylvania', infobox, retrieved 2026-12-15",
+IN,996768,926490,3,6,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in Indiana', infobox, retrieved 2026-12-15",
+IL,2650582,1539199,14,3,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in Illinois', infobox, retrieved 2026-12-15",
+MD,1566918,651280,7,1,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in Maryland', infobox, retrieved 2026-12-15","the 2026-11-17 snapshot (1741049 D, 738800 R) exceeded the ballots counted on Question 3 (2176629); the 15 Dec figures do not"
+VA,2156844,1436524,8,3,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in Virginia', infobox, retrieved 2026-12-15",
+WI,1454885,1106269,4,4,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in Wisconsin', infobox, retrieved 2026-12-15",
+MN,1575244,1214983,5,3,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in Minnesota', infobox, retrieved 2026-12-15",
+AZ,1394467,1116624,5,4,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in Arizona', infobox, retrieved 2026-12-15",
+CO,1608744,969169,7,1,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in Colorado', infobox, retrieved 2026-12-15",
+NJ,1877726,1030557,11,1,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in New Jersey', infobox, retrieved 2026-12-15",
+MA,1850587,519477,9,0,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in Massachusetts', infobox, retrieved 2026-12-15",MA-1 had no Republican nominee
+KY,622448,765230,2,4,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in Kentucky', infobox, retrieved 2026-12-15",
+IA,669151,651142,3,1,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in Iowa', infobox, retrieved 2026-12-15",
+KS,532613,552548,1,3,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in Kansas', infobox, retrieved 2026-12-15",
+CT,807959,460679,5,0,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in Connecticut', infobox, retrieved 2026-12-15",
+MS,454212,496251,1,3,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in Mississippi', infobox, retrieved 2026-12-15",
+AR,349872,513912,0,4,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in Arkansas', infobox, retrieved 2026-12-15",
+NV,621724,432390,4,0,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in Nevada', infobox, retrieved 2026-12-15",
+NE,318197,408900,1,2,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in Nebraska', infobox, retrieved 2026-12-15",
+WA,2013806,1159963,8,2,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in Washington', infobox, retrieved 2026-12-15",top-two primary system
+NM,445149,277632,3,0,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in New Mexico', infobox, retrieved 2026-12-15",
+OR,1099604,757204,5,1,0,0,not checked,"Wikipedia, '2026 United States House of Representatives elections in Oregon', infobox, retrieved 2026-12-15",
