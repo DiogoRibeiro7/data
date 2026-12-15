@@ -1,0 +1,19 @@
+schema_version: 1
+status: active
+
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+
+dataset_id: us-house-2026-statewide-results
+
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: "4db3630ffc3c30b8aca7bd72fc79a2cd16f84aff"
+
+path: datasets/us-house-2026-statewide-results/raw/statewide_2026-12-15.csv
+sha256: "bf0c2e8ba7700fcdf0b31a2513d5941c5682508ad65a51dc71bb11b623dbe01c"
+
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/house-votes-seats-certified-2026/data_sources/us-house-2026-statewide-results.json
+
+notes: >
+  Folder house-votes-seats-gerrymandering reads all three raw files of the dataset: the 15 December 2026 final count (named here), the national vote and the 17 November unofficial count, which it uses only to report what moved. Medium-Blog records the registry commit, URL, size and SHA-256 of each file in data_sources/us-house-2026-statewide-results.json; fetch.py downloads them at every run and stops if any byte differs.

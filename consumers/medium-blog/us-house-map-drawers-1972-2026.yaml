@@ -1,0 +1,19 @@
+schema_version: 1
+status: active
+
+consumer_id: medium-blog
+consumer_repository: DiogoRibeiro7/Medium-Blog
+
+dataset_id: us-house-map-drawers-1972-2026
+
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: "4db3630ffc3c30b8aca7bd72fc79a2cd16f84aff"
+
+path: datasets/us-house-map-drawers-1972-2026/raw/map_drawers.csv
+sha256: "56f52a8488ecb7050c4f586f9cf8bdc71f1c921df835b2d770f987fd63496931"
+
+evidence_url: https://github.com/DiogoRibeiro7/Medium-Blog/blob/house-votes-seats-certified-2026/data_sources/us-house-map-drawers-1972-2026.json
+
+notes: >
+  Folder house-votes-seats-gerrymandering joins the map-drawer codes to its state-by-election panel; fetch.py downloads the file at the pinned registry commit and stops if any byte differs.
