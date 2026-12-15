@@ -29,6 +29,7 @@ usage:
     used by this consumer.
 consumers:
   - medium-blog/lgt-tabular
+  - medium-blog/lgt-comparative-assessment
 resolution:
   review_status: actionable
   last_reviewed: 2026-12-11
@@ -52,6 +53,12 @@ medium_blog:
       uses: >-
         all twelve columns after removing exact duplicates, to test synthetic tabular generators
         (real-data validation of Part 4 of Generative Modelling Beyond Neural Networks)
+    - folder: lgt-comparative-assessment
+      contract: data_sources/pmlb-wine-quality-lgt-comparative-assessment.json
+      branch: research/lgt-comparative-real-data
+      uses: >-
+        eight physicochemical columns of the white wines after removing exact duplicates, as one of
+        three real populations for the ten-family comparative benchmark of Part 12
   retrieved: "2026-12-11"
   files:
     - path: "raw/wine_quality_red.tsv.gz"

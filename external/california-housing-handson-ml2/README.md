@@ -4,7 +4,7 @@ Pace, R. K. and Barry, R. (1997). Sparse spatial autoregressions. *Statistics an
 
 ## Consumer contract
 
-`Medium-Blog/lgt-regularisation` and `Medium-Blog/lgt-representation-geometry` download the file listed in `metadata.yaml` through their `data_sources/california-housing-*.json` contracts, check the SHA-256 and rebuild every table at each run (real-data validation of Parts 10 and 11 of *Generative Modelling Beyond Neural Networks*).
+`Medium-Blog/lgt-regularisation` and `Medium-Blog/lgt-representation-geometry` download the file listed in `metadata.yaml` through their `data_sources/california-housing-*.json` contracts, check the SHA-256 and rebuild every table at each run (real-data validation of Parts 10 and 11 of *Generative Modelling Beyond Neural Networks*). `Medium-Blog/lgt-comparative-assessment` reads the same file through `data_sources/california-housing-lgt-comparative-assessment.json` for the real-data run of the Part 12 benchmark.
 
 ## Why the bytes are not mirrored
 
