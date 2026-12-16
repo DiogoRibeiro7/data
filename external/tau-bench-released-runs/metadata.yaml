@@ -1,0 +1,33 @@
+schema_version: 1
+status: external-reference
+id: tau-bench-released-runs
+title: "τ-bench and τ²-bench released agent runs (Sierra Research): 6,428 pass or fail outcomes of six models on customer-service tasks, four or eight runs per task"
+publisher: "Sierra Research, sierra-research/tau-bench and sierra-research/tau2-bench on GitHub"
+source_url: "https://github.com/sierra-research/tau2-bench"
+source_commit: "57e54143025bec219b5726884651c98eede202e2"
+source_path: "data/tau2/results/final/ (tau2-bench), historical_trajectories/ (tau-bench at 59a200c6d575d595120f1cb70fea53cef0632f6b)"
+license:
+  name: "MIT (both repositories)"
+  url: "https://github.com/sierra-research/tau2-bench/blob/57e54143025bec219b5726884651c98eede202e2/LICENSE"
+redistribution: allowed
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: allowed
+  attribution_required: true
+  note: >-
+    The consumer reads 16 JSON files of full agent trajectories, about 440 MB: four from
+    sierra-research/tau-bench at commit 59a200c6d575d595120f1cb70fea53cef0632f6b (GPT-4o and Claude 3.5 Sonnet,
+    airline and retail, 1,980 runs) and twelve from sierra-research/tau2-bench at commit
+    57e54143025bec219b5726884651c98eede202e2 (Claude 3.7 Sonnet, GPT-4.1, GPT-4.1-mini and o4-mini, airline,
+    retail and telecom, June 2025 task sets, 4,448 runs). It keeps one row per run with the task, the repeat,
+    the reward and, for tau2-bench, the dollar cost of the agent and of the simulated user. No bytes are
+    mirrored here. Credit Sierra Research, the tau-bench paper (arXiv:2406.12045) and the tau2-bench paper
+    (arXiv:2506.07982).
+consumers:
+  - medium-blog/agent-eval-runs
+  - medium-blog/agent-adaptive-reruns
+medium_blog:
+  folder: agent-eval-runs
+  table: "agent-eval-runs/data/runs.csv (6,428 rows, rebuilt and compared by fetch_data.py --check)"
+  sha256_runs_csv: "0693a1a7491abf667793bd41b57724eeaed36da91a4c8fc2bea7528f31e91da2"
