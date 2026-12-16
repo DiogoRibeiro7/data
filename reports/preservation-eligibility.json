@@ -2327,6 +2327,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "ucl-tcwall-heat-transfer",
+      "metadata_path": "external/ucl-tcwall-heat-transfer/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "un-igme-child-mortality-2026",
       "metadata_path": "external/un-igme-child-mortality-2026/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -2448,8 +2454,8 @@
     "canonical_byte_archive_eligible_count": 128,
     "canonical_dataset_count": 128,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 206,
-    "external_source_count": 206,
+    "external_metadata_only_count": 207,
+    "external_source_count": 207,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }
