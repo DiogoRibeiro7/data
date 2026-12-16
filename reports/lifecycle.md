@@ -8,8 +8,8 @@ and the committed consumer catalog. Do not edit it by hand.
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **103**
-- Current consumer relationships: **103**
+- Active consumer relationships: **106**
+- Current consumer relationships: **106**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -74,7 +74,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-payroll-contribution-shift-2026-12-08` | active | -- | eurostat-payroll-contribution-shift-2026-12-08 | 1 | 0 |
 | `eurostat-portugal-births-age-groups-2026-12-02` | active | -- | eurostat-portugal-births-age-groups-2026-12-02 | 1 | 0 |
 | `eurostat-portugal-government-finance-2026-12-01` | active | -- | eurostat-portugal-government-finance-2026-12-01 | 1 | 0 |
-| `eurostat-portugal-population-revision-2026-12-05` | active | -- | eurostat-portugal-population-revision-2026-12-05 | 1 | 0 |
+| `eurostat-portugal-population-revision-2026-12-05` | active | -- | eurostat-portugal-population-revision-2026-12-05 | 2 | 0 |
 | `eurostat-power-sector-co2-crf1a1a-2026-12-08` | active | -- | eurostat-power-sector-co2-crf1a1a-2026-12-08 | 0 | 0 |
 | `eurostat-regional-employment-pt-2026-12-01` | active | -- | eurostat-regional-employment-pt-2026-12-01 | 1 | 0 |
 | `eurostat-rrf-government-flows-2026-12-01` | active | -- | eurostat-rrf-government-flows-2026-12-01 | 1 | 0 |
@@ -98,7 +98,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `ine-portugal-new-lease-rents` | active | -- | ine-portugal-new-lease-rents | 0 | 0 |
 | `irs-soi-state-migration-2015-2024` | active | -- | irs-soi-state-migration-2015-2024 | 0 | 0 |
 | `low-carbon-london-dtou-price-schedule-2013-2026-12-07` | active | -- | low-carbon-london-dtou-price-schedule-2013-2026-12-07 | 0 | 0 |
-| `maddison-project-database-2023` | active | -- | maddison-project-database-2023 | 0 | 0 |
+| `maddison-project-database-2023` | active | -- | maddison-project-database-2023 | 1 | 0 |
 | `mastr-solar-units-extract-2026-10-01` | active | -- | mastr-solar-units-extract-2026-10-01 | 0 | 0 |
 | `neso-tec-register-2026-12-04` | active | -- | neso-tec-register-2026-12-04 | 0 | 0 |
 | `new-york-dance-clubs-1977-2018-2026-12-03` | active | -- | new-york-dance-clubs-1977-2018-2026-12-03 | 1 | 0 |
@@ -134,7 +134,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `uk-farmland-tenure-finance-insolvency-2026-12-11` | active | -- | uk-farmland-tenure-finance-insolvency-2026-12-11 | 0 | 0 |
 | `un-wpp-2024-total-population-indicators-2026-12-16` | active | -- | un-wpp-2024-total-population-indicators-2026-12-16 | 0 | 0 |
 | `un-wpp-archive-revisions-1992-2002-2026-12-16` | active | -- | un-wpp-archive-revisions-1992-2002-2026-12-16 | 0 | 0 |
-| `un-wpp-europe-tidy-2026-12-16` | active | -- | un-wpp-europe-tidy-2026-12-16 | 0 | 0 |
+| `un-wpp-europe-tidy-2026-12-16` | active | -- | un-wpp-europe-tidy-2026-12-16 | 1 | 0 |
 | `un-wpp-revisions-2010-2019-r-tables-2026-12-16` | active | -- | un-wpp-revisions-2010-2019-r-tables-2026-12-16 | 0 | 0 |
 | `unhcr-refugee-population-2024` | active | -- | unhcr-refugee-population-2024 | 1 | 0 |
 | `us-farmland-landlords-2026-12-11` | active | -- | us-farmland-landlords-2026-12-11 | 0 | 0 |
@@ -252,14 +252,17 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-research-lab` | `eurostat-government-spending-gdp-2026-11-28` | current | `eurostat-government-spending-gdp-2026-11-28` | -- |
 | `medium-research-lab` | `eurostat-hicp-constant-tax-2026-12-08` | current | `eurostat-hicp-constant-tax-2026-12-08` | -- |
 | `medium-research-lab` | `eurostat-payroll-contribution-shift-2026-12-08` | current | `eurostat-payroll-contribution-shift-2026-12-08` | -- |
+| `medium-research-lab` | `eurostat-portugal-population-revision-2026-12-05` | current | `eurostat-portugal-population-revision-2026-12-05` | -- |
 | `medium-research-lab` | `eurostat-unemployment-gross-debt-2026-12-08` | current | `eurostat-unemployment-gross-debt-2026-12-08` | -- |
 | `medium-research-lab` | `eurostat-wages-house-prices-2026-12-07` | current | `eurostat-wages-house-prices-2026-12-07` | -- |
 | `medium-research-lab` | `fdic-bankfind-institutions-failures-2026-12-11` | current | `fdic-bankfind-institutions-failures-2026-12-11` | -- |
 | `medium-research-lab` | `gcat-satcat-2026-12-14` | current | `gcat-satcat-2026-12-14` | -- |
+| `medium-research-lab` | `maddison-project-database-2023` | current | `maddison-project-database-2023` | -- |
 | `medium-research-lab` | `oecd-corporate-tax-employer-ssc-2026-12-09` | current | `oecd-corporate-tax-employer-ssc-2026-12-09` | -- |
 | `medium-research-lab` | `oecd-household-distribution-sector-debt-2026-12-01` | current | `oecd-household-distribution-sector-debt-2026-12-01` | -- |
 | `medium-research-lab` | `online-retail-ii` | current | `online-retail-ii` | -- |
 | `medium-research-lab` | `stackexchange-cross-validated-answerers-2026-12-14` | current | `stackexchange-cross-validated-answerers-2026-12-14` | -- |
+| `medium-research-lab` | `un-wpp-europe-tidy-2026-12-16` | current | `un-wpp-europe-tidy-2026-12-16` | -- |
 | `medium-research-lab` | `world-bank-wdi-wealth-ranking-conversions-2026-12-11` | current | `world-bank-wdi-wealth-ranking-conversions-2026-12-11` | -- |
 
 ## Semantics
