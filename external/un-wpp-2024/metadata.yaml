@@ -1,0 +1,22 @@
+schema_version: 1
+status: external-reference
+id: un-wpp-2024
+title: "UN World Population Prospects 2024: total population by variant and demographic indicators"
+publisher: "United Nations, Department of Economic and Social Affairs, Population Division"
+source_url: "https://population.un.org/wpp/downloads?folder=Standard%20Projections&group=CSV%20format"
+license:
+  name: "CC BY 3.0 IGO"
+  url: "https://creativecommons.org/licenses/by/3.0/igo/"
+redistribution: allowed
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: allowed
+  attribution_required: true
+  note: >-
+    Annual estimates for 1950 to 2023 and projections for 2024 to 2100: total population by sex
+    for every variant, with the 80 and 95 per cent prediction intervals, and the demographic
+    indicators (births, deaths, net migration, fertility, life expectancy) of the medium
+    variant. The interim update of 19 January 2026 changes Togo only and is not included.
+consumers:
+  - medium-research-lab/population-forecast-backtest

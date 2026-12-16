@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "dataset": "un-wpp-2024-total-population-indicators-2026-12-16",
+  "layer": "external",
+  "source_release": "World Population Prospects 2024, standard projections, CSV format",
+  "source_url": "https://population.un.org/wpp/downloads?folder=Standard%20Projections&group=CSV%20format",
+  "files": [
+    {
+      "path": "raw/WPP2024_Demographic_Indicators_Medium.csv.gz",
+      "url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz"
+    },
+    {
+      "path": "raw/WPP2024_TotalPopulationBySex.csv.gz",
+      "url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_TotalPopulationBySex.csv.gz"
+    }
+  ]
+}
