@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 126,
-    "dataset_count": 126,
-    "file_count": 1046,
-    "verified_checksum_files": 1046
+    "complete_license_datasets": 127,
+    "dataset_count": 127,
+    "file_count": 1049,
+    "verified_checksum_files": 1049
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -42,6 +42,7 @@
       "uk-farmland-tenure-finance-insolvency-2026-12-11",
       "un-wpp-2024-total-population-indicators-2026-12-16",
       "un-wpp-archive-revisions-1992-2002-2026-12-16",
+      "un-wpp-europe-tidy-2026-12-16",
       "un-wpp-revisions-2010-2019-r-tables-2026-12-16",
       "us-farmland-landlords-2026-12-11",
       "us-farmland-tenure-debt-bankruptcy-2026-12-11",
@@ -140,7 +141,7 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 126,
+    "current_dataset_count": 127,
     "datasets_added_since_baseline": [
       "alfani-schifano-wealth-top10",
       "backblaze-drive-stats-lifetimes-2026-12-14",
@@ -252,6 +253,7 @@
       "uk-farmland-tenure-finance-insolvency-2026-12-11",
       "un-wpp-2024-total-population-indicators-2026-12-16",
       "un-wpp-archive-revisions-1992-2002-2026-12-16",
+      "un-wpp-europe-tidy-2026-12-16",
       "un-wpp-revisions-2010-2019-r-tables-2026-12-16",
       "unhcr-refugee-population-2024",
       "us-farmland-landlords-2026-12-11",
@@ -304,6 +306,7 @@
       "uk-farmland-tenure-finance-insolvency-2026-12-11": "Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "un-wpp-2024-total-population-indicators-2026-12-16": "Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-2024-total-population-indicators-2026-12-16.json. medium-research-lab/population-forecast-backtest switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "un-wpp-archive-revisions-1992-2002-2026-12-16": "Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-archive-revisions-1992-2002-2026-12-16.json. medium-research-lab/population-forecast-backtest switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
+      "un-wpp-europe-tidy-2026-12-16": "Derived on 2026-12-16 from three snapshots acquired the same day. medium-research-lab/population-forecast-backtest reads it. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "un-wpp-revisions-2010-2019-r-tables-2026-12-16": "Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-revisions-2010-2019-r-tables-2026-12-16.json. medium-research-lab/population-forecast-backtest switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "us-farmland-landlords-2026-12-11": "Acquired on 2026-12-11 for a descriptive study of who owns rented farmland. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "us-farmland-tenure-debt-bankruptcy-2026-12-11": "Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
@@ -336,9 +339,9 @@
       "medium-research-lab"
     ],
     "active_relationship_count": 103,
-    "canonical_dataset_adoption_coverage": 0.6984126984126984,
+    "canonical_dataset_adoption_coverage": 0.6929133858267716,
     "canonical_datasets_with_consumers": 88,
-    "canonical_datasets_without_consumers": 38,
+    "canonical_datasets_without_consumers": 39,
     "datasets_with_consumers": [
       "backblaze-drive-stats-lifetimes-2026-12-14",
       "bls-cpi-rent-us-metros",
@@ -462,6 +465,7 @@
       "uk-farmland-tenure-finance-insolvency-2026-12-11",
       "un-wpp-2024-total-population-indicators-2026-12-16",
       "un-wpp-archive-revisions-1992-2002-2026-12-16",
+      "un-wpp-europe-tidy-2026-12-16",
       "un-wpp-revisions-2010-2019-r-tables-2026-12-16",
       "us-farmland-landlords-2026-12-11",
       "us-farmland-tenure-debt-bankruptcy-2026-12-11",
@@ -503,6 +507,7 @@
       "uk-farmland-tenure-finance-insolvency-2026-12-11",
       "un-wpp-2024-total-population-indicators-2026-12-16",
       "un-wpp-archive-revisions-1992-2002-2026-12-16",
+      "un-wpp-europe-tidy-2026-12-16",
       "un-wpp-revisions-2010-2019-r-tables-2026-12-16",
       "us-farmland-landlords-2026-12-11",
       "us-farmland-tenure-debt-bankruptcy-2026-12-11",

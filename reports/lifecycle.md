@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **126**
-- Active: **126**
+- Canonical datasets: **127**
+- Active: **127**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -133,6 +133,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `uk-farmland-tenure-finance-insolvency-2026-12-11` | active | -- | uk-farmland-tenure-finance-insolvency-2026-12-11 | 0 | 0 |
 | `un-wpp-2024-total-population-indicators-2026-12-16` | active | -- | un-wpp-2024-total-population-indicators-2026-12-16 | 0 | 0 |
 | `un-wpp-archive-revisions-1992-2002-2026-12-16` | active | -- | un-wpp-archive-revisions-1992-2002-2026-12-16 | 0 | 0 |
+| `un-wpp-europe-tidy-2026-12-16` | active | -- | un-wpp-europe-tidy-2026-12-16 | 0 | 0 |
 | `un-wpp-revisions-2010-2019-r-tables-2026-12-16` | active | -- | un-wpp-revisions-2010-2019-r-tables-2026-12-16 | 0 | 0 |
 | `unhcr-refugee-population-2024` | active | -- | unhcr-refugee-population-2024 | 1 | 0 |
 | `us-farmland-landlords-2026-12-11` | active | -- | us-farmland-landlords-2026-12-11 | 0 | 0 |

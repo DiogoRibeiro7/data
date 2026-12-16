@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **126**
-- Canonical files: **1046**
-- Files with verified SHA-256: **1046**
-- Canonical datasets with complete licence metadata: **126**
+- Canonical datasets: **127**
+- Canonical files: **1049**
+- Files with verified SHA-256: **1049**
+- Canonical datasets with complete licence metadata: **127**
 
 ## External sources
 
@@ -114,8 +114,8 @@ External source usage annotations:
 - Pinned contracts: **103 / 103**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **88**
-- Canonical datasets with zero active consumers: **38**
-- Canonical dataset adoption coverage: **70%**
+- Canonical datasets with zero active consumers: **39**
+- Canonical dataset adoption coverage: **69%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -131,10 +131,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **126**
-- Added since baseline: **124**
+- Current canonical datasets: **127**
+- Added since baseline: **125**
 - Added with active consumers: **86**
-- Added with exemptions: **42**
+- Added with exemptions: **43**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -249,6 +249,7 @@ Datasets added since baseline:
 - `uk-farmland-tenure-finance-insolvency-2026-12-11`
 - `un-wpp-2024-total-population-indicators-2026-12-16`
 - `un-wpp-archive-revisions-1992-2002-2026-12-16`
+- `un-wpp-europe-tidy-2026-12-16`
 - `un-wpp-revisions-2010-2019-r-tables-2026-12-16`
 - `unhcr-refugee-population-2024`
 - `us-farmland-landlords-2026-12-11`
@@ -301,6 +302,7 @@ Adoption exemptions:
 - `uk-farmland-tenure-finance-insolvency-2026-12-11`: Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `un-wpp-2024-total-population-indicators-2026-12-16`: Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-2024-total-population-indicators-2026-12-16.json. medium-research-lab/population-forecast-backtest switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `un-wpp-archive-revisions-1992-2002-2026-12-16`: Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-archive-revisions-1992-2002-2026-12-16.json. medium-research-lab/population-forecast-backtest switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `un-wpp-europe-tidy-2026-12-16`: Derived on 2026-12-16 from three snapshots acquired the same day. medium-research-lab/population-forecast-backtest reads it. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `un-wpp-revisions-2010-2019-r-tables-2026-12-16`: Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-revisions-2010-2019-r-tables-2026-12-16.json. medium-research-lab/population-forecast-backtest switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `us-farmland-landlords-2026-12-11`: Acquired on 2026-12-11 for a descriptive study of who owns rented farmland. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `us-farmland-tenure-debt-bankruptcy-2026-12-11`: Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
