@@ -1,0 +1,26 @@
+schema_version: 1
+status: external-reference
+id: nhtsa-recalls-flat-file
+title: "NHTSA Office of Defects Investigation: safety recall campaigns, flat file"
+publisher: "National Highway Traffic Safety Administration (NHTSA), US Department of Transportation"
+source_url: "https://www.nhtsa.gov/nhtsa-datasets-and-apis"
+license:
+  name: "US public domain (work of the US federal government, 17 U.S.C. 105)"
+  url: "https://www.usa.gov/publicdomain/label/1.0/"
+redistribution: public-domain-federal-work
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: public-domain-federal-work
+  attribution_required: false
+  note: >-
+    One record per recall campaign and affected make, model and model year, for vehicles,
+    equipment, tires and child seats, with the campaign number, manufacturer, component,
+    dates of the defect report and of owner notification, the number of units potentially
+    affected and text describing the defect, consequence and remedy. NHTSA publishes the
+    flat file in two zip archives, campaigns before and from 2010, with a data dictionary
+    (RCL.txt), and updates them daily, so each snapshot is dated. Shell access to
+    static.nhtsa.gov is not available from every environment, so the snapshot is acquired
+    in GitHub Actions.
+consumers:
+  - medium-research-lab/survival-analysis-for-data-scientists

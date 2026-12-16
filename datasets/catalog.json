@@ -1773,6 +1773,27 @@
       "path": "datasets/new-york-dance-clubs-1977-2018-2026-12-03"
     },
     {
+      "id": "nhtsa-recalls-flat-file-2026-12-14",
+      "title": "NHTSA Office of Defects Investigation: safety recall campaigns, flat file (snapshot 2026-12-14)",
+      "description": "Exact upstream files behind the external reference nhtsa-recalls-flat-file, downloaded on 2026-12-14 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 3 files.",
+      "domain": [
+        "transport",
+        "safety",
+        "survival"
+      ],
+      "snapshot": "3 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/7dd1381f9ee1e4654e42dd59eb76bbc45a6085ad/acquisitions/contracts/nhtsa-recalls-flat-file-2026-12-14.json",
+      "source": {
+        "publisher": "National Highway Traffic Safety Administration (NHTSA), US Department of Transportation",
+        "url": "https://www.nhtsa.gov/nhtsa-datasets-and-apis"
+      },
+      "license": {
+        "name": "US public domain (work of the US federal government, 17 U.S.C. 105)",
+        "url": "https://www.usa.gov/publicdomain/label/1.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/nhtsa-recalls-flat-file-2026-12-14"
+    },
+    {
       "id": "nypd-murders-1939-2017-2026-12-03",
       "title": "New York City murders, 1939-2017: the NYPD historical murder count table",
       "description": "The table of annual murder counts, rates per 100,000 and population basis printed in the NYPD press release of 5 January 2018 on the fewest annual murders in the modern era. Transcribed by hand because the publication portal could not be reached from the compiling environment. The NYPD notes that the statistics are preliminary and subject to revision.",

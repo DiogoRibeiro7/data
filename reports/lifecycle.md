@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **123**
-- Active: **123**
+- Canonical datasets: **124**
+- Active: **124**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -102,6 +102,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `mastr-solar-units-extract-2026-10-01` | active | -- | mastr-solar-units-extract-2026-10-01 | 0 | 0 |
 | `neso-tec-register-2026-12-04` | active | -- | neso-tec-register-2026-12-04 | 0 | 0 |
 | `new-york-dance-clubs-1977-2018-2026-12-03` | active | -- | new-york-dance-clubs-1977-2018-2026-12-03 | 1 | 0 |
+| `nhtsa-recalls-flat-file-2026-12-14` | active | -- | nhtsa-recalls-flat-file-2026-12-14 | 0 | 0 |
 | `nypd-murders-1939-2017-2026-12-03` | active | -- | nypd-murders-1939-2017-2026-12-03 | 1 | 0 |
 | `oecd-corporate-tax-employer-ssc-2026-12-09` | active | -- | oecd-corporate-tax-employer-ssc-2026-12-09 | 1 | 0 |
 | `oecd-household-balance-sheets-usa-deu-2026-12-04` | active | -- | oecd-household-balance-sheets-usa-deu-2026-12-04 | 1 | 0 |
