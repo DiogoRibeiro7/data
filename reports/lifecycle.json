@@ -1011,6 +1011,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "cps-linked-labour-flows-2026-12-16",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "cps-linked-labour-flows-2026-12-16",
+      "replacement_chain": [
+        "cps-linked-labour-flows-2026-12-16"
+      ],
+      "status": "active",
+      "title": "US Current Population Survey, January 2024 to September 2026: labour force transitions of persons linked across months (employed, unemployed, not in the labour force), monthly and three-month flows, four-month paths, stocks and linkage rates, aggregate counts only"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "desnz-final-uk-ghg-emissions-1990-2024-by-source",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -2706,8 +2721,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 103,
-    "active_count": 125,
-    "canonical_dataset_count": 125,
+    "active_count": 126,
+    "canonical_dataset_count": 126,
     "current_consumer_relationship_count": 103,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

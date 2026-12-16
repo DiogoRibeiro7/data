@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **125**
-- Canonical byte-archive eligible: **125**
+- Canonical datasets: **126**
+- Canonical byte-archive eligible: **126**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **204**
+- External sources (metadata-only): **205**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -29,6 +29,7 @@ the recorded upstream licence/terms.
 | `census-state-population-vintage-2020` | eligible | allowed | U.S. federal government work (public domain) |
 | `census-state-population-vintage-2025` | eligible | allowed | U.S. federal government work (public domain) |
 | `census-state-tax-collections-2025` | eligible | allowed | U.S. federal government work (public domain) |
+| `cps-linked-labour-flows-2026-12-16` | eligible | allowed | US public domain (work of the US federal government, 17 U.S.C. 105) |
 | `desnz-final-uk-ghg-emissions-1990-2024-by-source` | eligible | allowed | Open Government Licence v3.0 |
 | `detroit-berlin-techno-heritage-2026-12-02` | eligible | allowed | CC BY 4.0 |
 | `dgfip-dmto-rate-table-2025-04-01-archived` | eligible | allowed | Licence Ouverte / Open Licence 2.0 (Etalab), per the impots.gouv.fr legal notice |

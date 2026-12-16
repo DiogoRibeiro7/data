@@ -5,21 +5,21 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **125**
-- Canonical files: **1003**
-- Files with verified SHA-256: **1003**
-- Canonical datasets with complete licence metadata: **125**
+- Canonical datasets: **126**
+- Canonical files: **1009**
+- Files with verified SHA-256: **1009**
+- Canonical datasets with complete licence metadata: **126**
 
 ## External sources
 
-- External source records: **204**
-- Redistribution resolved / unresolved: **119 / 85**
+- External source records: **205**
+- Redistribution resolved / unresolved: **120 / 85**
 - Sources pinned to an immutable Git commit: **55**
 
 External source usage annotations:
 
 - Referenced consumer repositories: **85**
-- Source usage references: **197**
+- Source usage references: **198**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -115,7 +115,7 @@ External source usage annotations:
 - Pinned contracts: **103 / 103**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **88**
-- Canonical datasets with zero active consumers: **37**
+- Canonical datasets with zero active consumers: **38**
 - Canonical dataset adoption coverage: **70%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
@@ -132,10 +132,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **125**
-- Added since baseline: **123**
+- Current canonical datasets: **126**
+- Added since baseline: **124**
 - Added with active consumers: **86**
-- Added with exemptions: **41**
+- Added with exemptions: **42**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -152,6 +152,7 @@ Datasets added since baseline:
 - `census-state-population-vintage-2020`
 - `census-state-population-vintage-2025`
 - `census-state-tax-collections-2025`
+- `cps-linked-labour-flows-2026-12-16`
 - `desnz-final-uk-ghg-emissions-1990-2024-by-source`
 - `detroit-berlin-techno-heritage-2026-12-02`
 - `dgfip-dmto-rate-table-2025-04-01-archived`
@@ -274,6 +275,7 @@ Adoption exemptions:
 - `census-state-population-vintage-2020`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
 - `census-state-population-vintage-2025`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
 - `census-state-tax-collections-2025`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
+- `cps-linked-labour-flows-2026-12-16`: Built on 2026-12-16 by build-cps-labour-flows.yml from the 32 CPS basic monthly files pinned in external/census-cps-basic-monthly/capture-2026-12-16/inventory.json. medium-research-lab/survival-analysis-for-data-scientists Part 7 reads these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `desnz-final-uk-ghg-emissions-1990-2024-by-source`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/desnz-final-uk-ghg-emissions-1990-2024-by-source.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eia-860-generators-2025-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/d170b186c1c83e9c8d1292fa46e5d2c48a7a5c40/data_sources/fossil-plant-closures.json. medium-blog/fossil-plant-closures, medium-blog/wind-farm-ageing switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eia-923-generation-2025-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/12e82b56cc0b195da6d3d5049d02353fb8bf0121/data_sources/wind-farm-ageing.json. medium-blog/wind-farm-ageing switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
