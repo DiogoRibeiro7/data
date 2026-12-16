@@ -890,6 +890,22 @@
       "path": "external/eurostat-inward-fats-ict"
     },
     {
+      "id": "eurostat-labour-market-transitions",
+      "title": "Eurostat labour market transitions, quarterly data (lfsi_long_q): flows between employment, unemployment and outside the labour force from the EU Labour Force Survey",
+      "publisher": "Eurostat (European Commission), from the EU Labour Force Survey",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_long_q/default/table",
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/survival-analysis-for-data-scientists"
+      ],
+      "path": "external/eurostat-labour-market-transitions"
+    },
+    {
       "id": "eurostat-multicountry-housing-tax-covariates",
       "title": "Eurostat cross-country housing-cost, tenure and tax-account covariates",
       "publisher": "Eurostat (European Commission)",

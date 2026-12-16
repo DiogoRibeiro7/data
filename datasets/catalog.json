@@ -1078,6 +1078,27 @@
       "path": "datasets/eurostat-income-consumption-wealth-2026-12-01"
     },
     {
+      "id": "eurostat-lfsi-long-q-2026-12-16",
+      "title": "Eurostat labour market transitions, quarterly data (lfsi_long_q): flows between employment, unemployment and outside the labour force from the EU Labour Force Survey (snapshot 2026-12-16)",
+      "description": "Exact upstream files behind the external reference eurostat-labour-market-transitions, downloaded on 2026-12-16 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
+      "domain": [
+        "labour-market",
+        "europe",
+        "survival"
+      ],
+      "snapshot": "1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/2a0ab753312f86c5d43fc5999bf5d39d2bb6659f/acquisitions/contracts/eurostat-lfsi-long-q-2026-12-16.json",
+      "source": {
+        "publisher": "Eurostat (European Commission), from the EU Labour Force Survey",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_long_q/default/table"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-lfsi-long-q-2026-12-16"
+    },
+    {
       "id": "eurostat-material-use",
       "title": "Eurostat: EU material use, material footprint, circularity and waste treatment, with GDP, construction and population, 2000-2025",
       "description": "Ten Eurostat API responses, kept byte for byte, that measure how much material the EU and its member states use and where it goes: domestic material consumption by material group, the material footprint in raw material equivalents (also by final use), the circular material use rate, the material-flow data behind Eurostat's Sankey diagram, waste treatment by type, and GDP, construction output and population for the same countries. Snapshotted because Eurostat's API serves only the current vintage of each dataset.\n",

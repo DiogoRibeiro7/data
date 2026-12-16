@@ -5,21 +5,21 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **124**
-- Canonical files: **1002**
-- Files with verified SHA-256: **1002**
-- Canonical datasets with complete licence metadata: **124**
+- Canonical datasets: **125**
+- Canonical files: **1003**
+- Files with verified SHA-256: **1003**
+- Canonical datasets with complete licence metadata: **125**
 
 ## External sources
 
-- External source records: **203**
-- Redistribution resolved / unresolved: **118 / 85**
+- External source records: **204**
+- Redistribution resolved / unresolved: **119 / 85**
 - Sources pinned to an immutable Git commit: **55**
 
 External source usage annotations:
 
 - Referenced consumer repositories: **85**
-- Source usage references: **196**
+- Source usage references: **197**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -115,8 +115,8 @@ External source usage annotations:
 - Pinned contracts: **103 / 103**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **88**
-- Canonical datasets with zero active consumers: **36**
-- Canonical dataset adoption coverage: **71%**
+- Canonical datasets with zero active consumers: **37**
+- Canonical dataset adoption coverage: **70%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -132,10 +132,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **124**
-- Added since baseline: **122**
+- Current canonical datasets: **125**
+- Added since baseline: **123**
 - Added with active consumers: **86**
-- Added with exemptions: **40**
+- Added with exemptions: **41**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -189,6 +189,7 @@ Datasets added since baseline:
 - `eurostat-government-subsector-accounts-2026-12-01`
 - `eurostat-hicp-constant-tax-2026-12-08`
 - `eurostat-income-consumption-wealth-2026-12-01`
+- `eurostat-lfsi-long-q-2026-12-16`
 - `eurostat-material-use`
 - `eurostat-payroll-contribution-shift-2026-12-08`
 - `eurostat-portugal-births-age-groups-2026-12-02`
@@ -284,6 +285,7 @@ Adoption exemptions:
 - `england-dwelling-stock-tenure-2026-12-14`: Acquired on 2026-12-14 for pre-registered cointegration tests of long published series. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `ens-stamdataregister-vindkraftanlaeg-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/12e82b56cc0b195da6d3d5049d02353fb8bf0121/data_sources/wind-farm-ageing.json. medium-blog/wind-farm-ageing switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-farmland-tenure-prices-accounts-2026-12-11`: Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `eurostat-lfsi-long-q-2026-12-16`: Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/2a0ab753312f86c5d43fc5999bf5d39d2bb6659f/acquisitions/contracts/eurostat-lfsi-long-q-2026-12-16.json. medium-research-lab/survival-analysis-for-data-scientists switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-power-sector-co2-crf1a1a-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eurostat-power-sector-co2-crf1a1a-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `fhfa-state-all-transactions-hpi-2026-12-09`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
 - `geonames-cities15000-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/346d606647741ec3fb46b3c2bd0eb029161a5412/data_sources/geonames-cities15000.json. medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.

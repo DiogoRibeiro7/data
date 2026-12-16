@@ -474,6 +474,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "eurostat-lfsi-long-q-2026-12-16",
+      "license_name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+      "metadata_path": "datasets/eurostat-lfsi-long-q-2026-12-16/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Eurostat labour market transitions, quarterly data (lfsi_long_q): flows between employment, unemployment and outside the labour force from the EU Labour Force Survey (snapshot 2026-12-16)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "eurostat-material-use",
       "license_name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
       "metadata_path": "datasets/eurostat-material-use/metadata.yaml",
@@ -1469,6 +1478,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "eurostat-labour-market-transitions",
+      "metadata_path": "external/eurostat-labour-market-transitions/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "eurostat-multicountry-housing-tax-covariates",
       "metadata_path": "external/eurostat-multicountry-housing-tax-covariates/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -2391,11 +2406,11 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 124,
-    "canonical_dataset_count": 124,
+    "canonical_byte_archive_eligible_count": 125,
+    "canonical_dataset_count": 125,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 203,
-    "external_source_count": 203,
+    "external_metadata_only_count": 204,
+    "external_source_count": 204,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

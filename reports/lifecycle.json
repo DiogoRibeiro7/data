@@ -1562,6 +1562,21 @@
       "title": "Eurostat: joint distribution of income, consumption and wealth (propensity to consume and resource shares by quantile), 2010, 2015, 2020"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eurostat-lfsi-long-q-2026-12-16",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-lfsi-long-q-2026-12-16",
+      "replacement_chain": [
+        "eurostat-lfsi-long-q-2026-12-16"
+      ],
+      "status": "active",
+      "title": "Eurostat labour market transitions, quarterly data (lfsi_long_q): flows between employment, unemployment and outside the labour force from the EU Labour Force Survey (snapshot 2026-12-16)"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -2691,8 +2706,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 103,
-    "active_count": 124,
-    "canonical_dataset_count": 124,
+    "active_count": 125,
+    "canonical_dataset_count": 125,
     "current_consumer_relationship_count": 103,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

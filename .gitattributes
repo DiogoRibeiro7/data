@@ -111,3 +111,4 @@ datasets/backblaze-drive-stats-lifetimes-2026-12-14/derived/** -text
 datasets/stackexchange-cross-validated-answerers-2026-12-14/derived/** -text
 datasets/gcat-satcat-2026-12-14/raw/** -text
 datasets/nhtsa-recalls-flat-file-2026-12-14/raw/** -text
+datasets/eurostat-lfsi-long-q-2026-12-16/raw/** -text
