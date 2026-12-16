@@ -2414,6 +2414,69 @@
       "path": "datasets/uk-farmland-tenure-finance-insolvency-2026-12-11"
     },
     {
+      "id": "un-wpp-2024-total-population-indicators-2026-12-16",
+      "title": "UN World Population Prospects 2024: total population by variant and demographic indicators (snapshot 2026-12-16)",
+      "description": "Exact upstream files behind the external reference un-wpp-2024, downloaded on 2026-12-16 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 2 files.",
+      "domain": [
+        "demography",
+        "population",
+        "forecasting"
+      ],
+      "snapshot": "2 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-2024-total-population-indicators-2026-12-16.json",
+      "source": {
+        "publisher": "United Nations, Department of Economic and Social Affairs, Population Division",
+        "url": "https://population.un.org/wpp/downloads?folder=Standard%20Projections&group=CSV%20format"
+      },
+      "license": {
+        "name": "CC BY 3.0 IGO",
+        "url": "https://creativecommons.org/licenses/by/3.0/igo/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/un-wpp-2024-total-population-indicators-2026-12-16"
+    },
+    {
+      "id": "un-wpp-archive-revisions-1992-2002-2026-12-16",
+      "title": "UN World Population Prospects: archived 1992 to 2002 Revisions (snapshot 2026-12-16)",
+      "description": "Exact upstream files behind the external reference un-wpp-archive-revisions, downloaded on 2026-12-16 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 6 files.",
+      "domain": [
+        "demography",
+        "population",
+        "forecasting"
+      ],
+      "snapshot": "6 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-archive-revisions-1992-2002-2026-12-16.json",
+      "source": {
+        "publisher": "United Nations, Department of Economic and Social Affairs, Population Division",
+        "url": "https://population.un.org/wpp/downloads?folder=Archive&group=Standard%20Projections"
+      },
+      "license": {
+        "name": "CC BY 3.0 IGO",
+        "url": "https://creativecommons.org/licenses/by/3.0/igo/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/un-wpp-archive-revisions-1992-2002-2026-12-16"
+    },
+    {
+      "id": "un-wpp-revisions-2010-2019-r-tables-2026-12-16",
+      "title": "UN World Population Prospects 2010 to 2019 Revisions as packaged in the R packages wpp2010 to wpp2019 (snapshot 2026-12-16)",
+      "description": "Exact upstream files behind the external reference un-wpp-r-packages, downloaded on 2026-12-16 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 39 files.",
+      "domain": [
+        "demography",
+        "population",
+        "forecasting"
+      ],
+      "snapshot": "39 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-revisions-2010-2019-r-tables-2026-12-16.json",
+      "source": {
+        "publisher": "United Nations Population Division; packaged by Hana Sevcikova and others (CRAN)",
+        "url": "https://cran.r-project.org/package=wpp2019"
+      },
+      "license": {
+        "name": "Data CC BY 3.0 IGO (UN); packages wpp2010 to wpp2017 GPL (>= 2), wpp2019 CC BY 3.0 IGO",
+        "url": "https://creativecommons.org/licenses/by/3.0/igo/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/un-wpp-revisions-2010-2019-r-tables-2026-12-16"
+    },
+    {
       "id": "unhcr-refugee-population-2024",
       "title": "UNHCR Refugee Population Statistics — Global Trends 2024",
       "description": "Versioned population table from the refugees R package release 2024.12.0, representing the UNHCR Refugee Population Statistics Database through the Global Trends 2024 update.\n",

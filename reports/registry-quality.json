@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 123,
-    "dataset_count": 123,
-    "file_count": 999,
-    "verified_checksum_files": 999
+    "complete_license_datasets": 126,
+    "dataset_count": 126,
+    "file_count": 1046,
+    "verified_checksum_files": 1046
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -40,6 +40,9 @@
       "parlgov-2024-v1",
       "taxmath-income-tax-v9",
       "uk-farmland-tenure-finance-insolvency-2026-12-11",
+      "un-wpp-2024-total-population-indicators-2026-12-16",
+      "un-wpp-archive-revisions-1992-2002-2026-12-16",
+      "un-wpp-revisions-2010-2019-r-tables-2026-12-16",
       "us-farmland-landlords-2026-12-11",
       "us-farmland-tenure-debt-bankruptcy-2026-12-11",
       "us-federal-fiscal-macro-baseline-2026-12-12",
@@ -137,7 +140,7 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 123,
+    "current_dataset_count": 126,
     "datasets_added_since_baseline": [
       "alfani-schifano-wealth-top10",
       "backblaze-drive-stats-lifetimes-2026-12-14",
@@ -247,6 +250,9 @@
       "taxmath-income-tax-v9",
       "tennessee-project-star",
       "uk-farmland-tenure-finance-insolvency-2026-12-11",
+      "un-wpp-2024-total-population-indicators-2026-12-16",
+      "un-wpp-archive-revisions-1992-2002-2026-12-16",
+      "un-wpp-revisions-2010-2019-r-tables-2026-12-16",
       "unhcr-refugee-population-2024",
       "us-farmland-landlords-2026-12-11",
       "us-farmland-tenure-debt-bankruptcy-2026-12-11",
@@ -296,6 +302,9 @@
       "parlgov-2024-v1": "Reviewed source registration precedes the source-specific Medium-Blog/electoral-fatigue-analysis adapter (merged panel contract PR #856). Remove this exemption when the implemented consumer registers exact canonical paths, SHA-256 values and the merged registry/consumer commits.",
       "taxmath-income-tax-v9": "Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.",
       "uk-farmland-tenure-finance-insolvency-2026-12-11": "Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
+      "un-wpp-2024-total-population-indicators-2026-12-16": "Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-2024-total-population-indicators-2026-12-16.json. medium-research-lab/population-forecast-backtest switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
+      "un-wpp-archive-revisions-1992-2002-2026-12-16": "Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-archive-revisions-1992-2002-2026-12-16.json. medium-research-lab/population-forecast-backtest switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
+      "un-wpp-revisions-2010-2019-r-tables-2026-12-16": "Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-revisions-2010-2019-r-tables-2026-12-16.json. medium-research-lab/population-forecast-backtest switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "us-farmland-landlords-2026-12-11": "Acquired on 2026-12-11 for a descriptive study of who owns rented farmland. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "us-farmland-tenure-debt-bankruptcy-2026-12-11": "Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "us-federal-fiscal-macro-baseline-2026-12-12": "Acquired on 2026-12-12 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/c5c44faa460c4b7f5b466c3d0c638130beaf401e/acquisitions/contracts/us-federal-fiscal-macro-baseline-2026-12-12.json. medium-research-lab/us-tax-policy-counterfactuals switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
@@ -327,9 +336,9 @@
       "medium-research-lab"
     ],
     "active_relationship_count": 103,
-    "canonical_dataset_adoption_coverage": 0.7154471544715447,
+    "canonical_dataset_adoption_coverage": 0.6984126984126984,
     "canonical_datasets_with_consumers": 88,
-    "canonical_datasets_without_consumers": 35,
+    "canonical_datasets_without_consumers": 38,
     "datasets_with_consumers": [
       "backblaze-drive-stats-lifetimes-2026-12-14",
       "bls-cpi-rent-us-metros",
@@ -451,6 +460,9 @@
       "open-meteo-era5-city-cells-2016-2025-2026-12-07",
       "taxmath-income-tax-v9",
       "uk-farmland-tenure-finance-insolvency-2026-12-11",
+      "un-wpp-2024-total-population-indicators-2026-12-16",
+      "un-wpp-archive-revisions-1992-2002-2026-12-16",
+      "un-wpp-revisions-2010-2019-r-tables-2026-12-16",
       "us-farmland-landlords-2026-12-11",
       "us-farmland-tenure-debt-bankruptcy-2026-12-11",
       "us-federal-fiscal-macro-baseline-2026-12-12",
@@ -489,6 +501,9 @@
       "open-meteo-era5-city-cells-2016-2025-2026-12-07",
       "taxmath-income-tax-v9",
       "uk-farmland-tenure-finance-insolvency-2026-12-11",
+      "un-wpp-2024-total-population-indicators-2026-12-16",
+      "un-wpp-archive-revisions-1992-2002-2026-12-16",
+      "un-wpp-revisions-2010-2019-r-tables-2026-12-16",
       "us-farmland-landlords-2026-12-11",
       "us-farmland-tenure-debt-bankruptcy-2026-12-11",
       "us-federal-fiscal-macro-baseline-2026-12-12",
@@ -509,13 +524,13 @@
   "external": {
     "pinned_immutable_identity_sources": 54,
     "redistribution": {
-      "resolved": 116,
+      "resolved": 119,
       "unresolved": 85
     },
-    "source_count": 201,
+    "source_count": 204,
     "source_usage": {
-      "consumer_count": 83,
-      "consumer_references": 193,
+      "consumer_count": 84,
+      "consumer_references": 196,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -589,6 +604,7 @@
         "medium-blog/wind-solar-elcc",
         "medium-research-lab/eu-tax-incidence",
         "medium-research-lab/food-intolerance-risk-perception",
+        "medium-research-lab/population-forecast-backtest",
         "medium-research-lab/survival-analysis-for-data-scientists",
         "medium-research-lab/us-tax-policy-counterfactuals",
         "medium-research-lab/wealth-ranking-choices",

@@ -3256,6 +3256,54 @@
       "path": "external/un-igme-child-mortality-2026"
     },
     {
+      "id": "un-wpp-2024",
+      "title": "UN World Population Prospects 2024: total population by variant and demographic indicators",
+      "publisher": "United Nations, Department of Economic and Social Affairs, Population Division",
+      "source_url": "https://population.un.org/wpp/downloads?folder=Standard%20Projections&group=CSV%20format",
+      "license": {
+        "name": "CC BY 3.0 IGO",
+        "url": "https://creativecommons.org/licenses/by/3.0/igo/"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/population-forecast-backtest"
+      ],
+      "path": "external/un-wpp-2024"
+    },
+    {
+      "id": "un-wpp-archive-revisions",
+      "title": "UN World Population Prospects: archived 1992 to 2002 Revisions",
+      "publisher": "United Nations, Department of Economic and Social Affairs, Population Division",
+      "source_url": "https://population.un.org/wpp/downloads?folder=Archive&group=Standard%20Projections",
+      "license": {
+        "name": "CC BY 3.0 IGO",
+        "url": "https://creativecommons.org/licenses/by/3.0/igo/"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/population-forecast-backtest"
+      ],
+      "path": "external/un-wpp-archive-revisions"
+    },
+    {
+      "id": "un-wpp-r-packages",
+      "title": "UN World Population Prospects 2010 to 2019 Revisions as packaged in the R packages wpp2010 to wpp2019",
+      "publisher": "United Nations Population Division; packaged by Hana Sevcikova and others (CRAN)",
+      "source_url": "https://cran.r-project.org/package=wpp2019",
+      "license": {
+        "name": "Data CC BY 3.0 IGO (UN); packages wpp2010 to wpp2017 GPL (>= 2), wpp2019 CC BY 3.0 IGO",
+        "url": "https://creativecommons.org/licenses/by/3.0/igo/"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/population-forecast-backtest"
+      ],
+      "path": "external/un-wpp-r-packages"
+    },
+    {
       "id": "unhcr-refugee-statistics",
       "title": "UNHCR Refugee Population Statistics",
       "publisher": "UNHCR",

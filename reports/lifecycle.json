@@ -2477,6 +2477,51 @@
       "title": "UK: farmland tenure, farm balance sheets and company insolvencies by industry, retrieved 11 December 2026"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "un-wpp-2024-total-population-indicators-2026-12-16",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "un-wpp-2024-total-population-indicators-2026-12-16",
+      "replacement_chain": [
+        "un-wpp-2024-total-population-indicators-2026-12-16"
+      ],
+      "status": "active",
+      "title": "UN World Population Prospects 2024: total population by variant and demographic indicators (snapshot 2026-12-16)"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "un-wpp-archive-revisions-1992-2002-2026-12-16",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "un-wpp-archive-revisions-1992-2002-2026-12-16",
+      "replacement_chain": [
+        "un-wpp-archive-revisions-1992-2002-2026-12-16"
+      ],
+      "status": "active",
+      "title": "UN World Population Prospects: archived 1992 to 2002 Revisions (snapshot 2026-12-16)"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "un-wpp-revisions-2010-2019-r-tables-2026-12-16",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "un-wpp-revisions-2010-2019-r-tables-2026-12-16",
+      "replacement_chain": [
+        "un-wpp-revisions-2010-2019-r-tables-2026-12-16"
+      ],
+      "status": "active",
+      "title": "UN World Population Prospects 2010 to 2019 Revisions as packaged in the R packages wpp2010 to wpp2019 (snapshot 2026-12-16)"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -2676,8 +2721,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 103,
-    "active_count": 123,
-    "canonical_dataset_count": 123,
+    "active_count": 126,
+    "canonical_dataset_count": 126,
     "current_consumer_relationship_count": 103,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

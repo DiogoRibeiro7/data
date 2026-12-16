@@ -1023,6 +1023,33 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "un-wpp-2024-total-population-indicators-2026-12-16",
+      "license_name": "CC BY 3.0 IGO",
+      "metadata_path": "datasets/un-wpp-2024-total-population-indicators-2026-12-16/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "UN World Population Prospects 2024: total population by variant and demographic indicators (snapshot 2026-12-16)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "un-wpp-archive-revisions-1992-2002-2026-12-16",
+      "license_name": "CC BY 3.0 IGO",
+      "metadata_path": "datasets/un-wpp-archive-revisions-1992-2002-2026-12-16/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "UN World Population Prospects: archived 1992 to 2002 Revisions (snapshot 2026-12-16)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "un-wpp-revisions-2010-2019-r-tables-2026-12-16",
+      "license_name": "Data CC BY 3.0 IGO (UN); packages wpp2010 to wpp2017 GPL (>= 2), wpp2019 CC BY 3.0 IGO",
+      "metadata_path": "datasets/un-wpp-revisions-2010-2019-r-tables-2026-12-16/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "UN World Population Prospects 2010 to 2019 Revisions as packaged in the R packages wpp2010 to wpp2019 (snapshot 2026-12-16)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "unhcr-refugee-population-2024",
       "license_name": "CC BY 4.0",
       "metadata_path": "datasets/unhcr-refugee-population-2024/metadata.yaml",
@@ -2276,6 +2303,24 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "un-wpp-2024",
+      "metadata_path": "external/un-wpp-2024/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "un-wpp-archive-revisions",
+      "metadata_path": "external/un-wpp-archive-revisions/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "un-wpp-r-packages",
+      "metadata_path": "external/un-wpp-r-packages/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "unhcr-refugee-statistics",
       "metadata_path": "external/unhcr-refugee-statistics/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -2370,11 +2415,11 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 123,
-    "canonical_dataset_count": 123,
+    "canonical_byte_archive_eligible_count": 126,
+    "canonical_dataset_count": 126,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 201,
-    "external_source_count": 201,
+    "external_metadata_only_count": 204,
+    "external_source_count": 204,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }
