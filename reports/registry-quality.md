@@ -12,14 +12,14 @@ It makes no live network requests.
 
 ## External sources
 
-- External source records: **202**
-- Redistribution resolved / unresolved: **117 / 85**
-- Sources pinned to an immutable Git commit: **54**
+- External source records: **203**
+- Redistribution resolved / unresolved: **118 / 85**
+- Sources pinned to an immutable Git commit: **55**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **83**
-- Source usage references: **194**
+- Referenced consumer repositories: **85**
+- Source usage references: **196**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -27,7 +27,9 @@ External source usage annotations:
 - `displacement-risk-lab-dynamodb`
 - `ds-projects-portfolio`
 - `empirical-analysis-r`
+- `medium-blog/agent-adaptive-reruns`
 - `medium-blog/agent-equivalence-tests`
+- `medium-blog/agent-eval-runs`
 - `medium-blog/airline-operations-optimization`
 - `medium-blog/battery-predict-then-optimise`
 - `medium-blog/carbon-pricing-power-emissions`

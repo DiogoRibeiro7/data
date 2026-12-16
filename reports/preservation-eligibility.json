@@ -2213,6 +2213,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "tau-bench-released-runs",
+      "metadata_path": "external/tau-bench-released-runs/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "thirty-agents-stored-results",
       "metadata_path": "external/thirty-agents-stored-results/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -2388,8 +2394,8 @@
     "canonical_byte_archive_eligible_count": 124,
     "canonical_dataset_count": 124,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 202,
-    "external_source_count": 202,
+    "external_metadata_only_count": 203,
+    "external_source_count": 203,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

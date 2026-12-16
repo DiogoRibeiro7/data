@@ -512,15 +512,15 @@
     "uncovered_datasets_without_consumers": []
   },
   "external": {
-    "pinned_immutable_identity_sources": 54,
+    "pinned_immutable_identity_sources": 55,
     "redistribution": {
-      "resolved": 117,
+      "resolved": 118,
       "unresolved": 85
     },
-    "source_count": 202,
+    "source_count": 203,
     "source_usage": {
-      "consumer_count": 83,
-      "consumer_references": 194,
+      "consumer_count": 85,
+      "consumer_references": 196,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -528,7 +528,9 @@
         "displacement-risk-lab-dynamodb",
         "ds-projects-portfolio",
         "empirical-analysis-r",
+        "medium-blog/agent-adaptive-reruns",
         "medium-blog/agent-equivalence-tests",
+        "medium-blog/agent-eval-runs",
         "medium-blog/airline-operations-optimization",
         "medium-blog/battery-predict-then-optimise",
         "medium-blog/carbon-pricing-power-emissions",
