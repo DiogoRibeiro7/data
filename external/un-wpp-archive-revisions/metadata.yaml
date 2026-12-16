@@ -1,0 +1,26 @@
+schema_version: 1
+status: external-reference
+id: un-wpp-archive-revisions
+title: "UN World Population Prospects: archived 1992 to 2002 Revisions"
+publisher: "United Nations, Department of Economic and Social Affairs, Population Division"
+source_url: "https://population.un.org/wpp/downloads?folder=Archive&group=Standard%20Projections"
+license:
+  name: "CC BY 3.0 IGO"
+  url: "https://creativecommons.org/licenses/by/3.0/igo/"
+redistribution: allowed
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: allowed
+  attribution_required: true
+  note: >-
+    The superseded revisions as the Population Division serves them, one zip per revision:
+    Excel files for 1992, 1994 and 1996 (no CSV is published) and CSV files for 1998, 2000 and
+    2002 (no Excel zip is published for 1998). Each holds the estimates from 1950 and the
+    projection variants printed at the time, so a forecast can be compared with later
+    estimates using only what was known at its own date. The 2004, 2006 and 2008 archives are
+    above the registry's review size (about 49 MB each) and are not mirrored. File names and
+    country lists change from one revision to the next. Shell access to population.un.org is
+    refused from some environments, so the snapshot is acquired in GitHub Actions.
+consumers:
+  - medium-research-lab/population-forecast-backtest

@@ -1,0 +1,94 @@
+schema_version: 1
+id: un-wpp-europe-tidy-2026-12-16
+title: European population in twelve revisions of the UN World Population Prospects, 1992 to 2024
+description: One tidy table of the estimates and projections that the United Nations published for 40
+  European countries in twelve revisions, so that old projections can be scored with the history known
+  at their own date, plus the annual variants and the components of change of WPP 2024. Built from three
+  stored snapshots by scripts/build_un_wpp_europe_tidy.py; no value is interpolated or adjusted. Serbia,
+  Montenegro and Kosovo have no comparable entry before 2010, and the 1992 Revision has no separate entry
+  for the successor states of the Soviet Union (except the Baltic states), Czechoslovakia and Yugoslavia.
+domain:
+- demography
+- population
+- forecasting
+source:
+  publisher: United Nations, Department of Economic and Social Affairs, Population Division; tidied by
+    Diogo Ribeiro
+  url: https://population.un.org/wpp/
+  retrieved_at: '2026-12-16'
+  snapshot: Derived from un-wpp-archive-revisions-1992-2002-2026-12-16, un-wpp-revisions-2010-2019-r-tables-2026-12-16,
+    un-wpp-2024-total-population-indicators-2026-12-16
+license:
+  name: CC BY 3.0 IGO
+  url: https://creativecommons.org/licenses/by/3.0/igo/
+  redistribution: allowed
+citation:
+  text: United Nations, Department of Economic and Social Affairs, Population Division. World Population
+    Prospects, Revisions 1992 to 2024. Tidy European table by D. Ribeiro, DiogoRibeiro7/data, dataset
+    un-wpp-europe-tidy-2026-12-16.
+  url: https://population.un.org/wpp/
+files:
+- path: derived/population_by_revision.csv
+  role: derived
+  format: csv
+  encoding: utf-8
+  sha256: 4426f6314428412c67ed0c98cd0e049ee0b021d67efa9443c3cfb0dd5ead0d26
+  row_count: 30703
+  column_count: 7
+  notes: 'Total population in thousands at multiples of five years, by revision (1992, 1994, 1996, 1998,
+    2000, 2002, 2010, 2012, 2015, 2017, 2019, 2024) and variant: estimate, medium, high and low (1992
+    to 2002 and 2024), lower80, upper80, lower95 and upper95 (2012 to 2024). "estimate" marks years up
+    to the last five-year estimate of the revision; for 2019 that includes 2020, published in June 2019
+    and therefore a projection in substance.'
+- path: derived/wpp2024_annual.csv
+  role: derived
+  format: csv
+  encoding: utf-8
+  sha256: 272dd4303478dfe0a5e991444a2d738c40e69ca86aef1486123eae450d1553e6
+  row_count: 58400
+  column_count: 4
+  notes: WPP 2024 mid-year population in thousands, annual, every published variant; "estimate" is the
+    medium variant up to 2023.
+- path: derived/wpp2024_components.csv
+  role: derived
+  format: csv
+  encoding: utf-8
+  sha256: 2cd642b1d593e3187f1193893643ae15f41ab1ebe62eeac74b6b1e79b51137dd
+  row_count: 6080
+  column_count: 9
+  notes: WPP 2024 births, deaths and net migration in thousands, population at 1 January and 1 July, total
+    fertility and life expectancy at birth, annual, estimates to 2023 and medium variant after.
+lineage:
+- output: derived/population_by_revision.csv
+  inputs:
+  - datasets/un-wpp-archive-revisions-1992-2002-2026-12-16/raw/WPP1992-Excel-files.zip
+  - datasets/un-wpp-archive-revisions-1992-2002-2026-12-16/raw/WPP1994-Excel-files.zip
+  - datasets/un-wpp-archive-revisions-1992-2002-2026-12-16/raw/WPP1996-Excel-files.zip
+  - datasets/un-wpp-archive-revisions-1992-2002-2026-12-16/raw/WPP1998-CSV-data.zip
+  - datasets/un-wpp-archive-revisions-1992-2002-2026-12-16/raw/WPP2000-CSV-data.zip
+  - datasets/un-wpp-archive-revisions-1992-2002-2026-12-16/raw/WPP2002-CSV-data.zip
+  - datasets/un-wpp-revisions-2010-2019-r-tables-2026-12-16/raw/wpp2010/
+  - datasets/un-wpp-revisions-2010-2019-r-tables-2026-12-16/raw/wpp2012/
+  - datasets/un-wpp-revisions-2010-2019-r-tables-2026-12-16/raw/wpp2015/
+  - datasets/un-wpp-revisions-2010-2019-r-tables-2026-12-16/raw/wpp2017/
+  - datasets/un-wpp-revisions-2010-2019-r-tables-2026-12-16/raw/wpp2019/
+  - datasets/un-wpp-2024-total-population-indicators-2026-12-16/raw/WPP2024_TotalPopulationBySex.csv.gz
+  transformation: Check every input against its SHA-256, keep 40 European countries by UN code and multiples
+    of five years, take totals for both sexes (1992 to 2002, 2024) or sum both sexes and all age groups
+    (2010 to 2019), label years up to the last five-year estimate of each revision as estimate, stop on
+    duplicates or non-positive values, and write sorted rows with LF line endings.
+  code: scripts/build_un_wpp_europe_tidy.py
+  version: 1.0 (2026-12-16)
+- output: derived/wpp2024_annual.csv
+  inputs:
+  - datasets/un-wpp-2024-total-population-indicators-2026-12-16/raw/WPP2024_TotalPopulationBySex.csv.gz
+  transformation: Keep the same countries, every year and variant; relabel the medium variant up to 2023
+    as estimate.
+  code: scripts/build_un_wpp_europe_tidy.py
+  version: 1.0 (2026-12-16)
+- output: derived/wpp2024_components.csv
+  inputs:
+  - datasets/un-wpp-2024-total-population-indicators-2026-12-16/raw/WPP2024_Demographic_Indicators_Medium.csv.gz
+  transformation: Keep the same countries and nine columns of the medium-variant indicators; values unchanged.
+  code: scripts/build_un_wpp_europe_tidy.py
+  version: 1.0 (2026-12-16)

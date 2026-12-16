@@ -166,6 +166,22 @@
     {
       "dataset_id": "nhtsa-recalls-flat-file-2026-12-14",
       "rationale": "Acquired on 2026-12-14 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/7dd1381f9ee1e4654e42dd59eb76bbc45a6085ad/acquisitions/contracts/nhtsa-recalls-flat-file-2026-12-14.json. medium-research-lab/survival-analysis-for-data-scientists switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
+    },
+    {
+      "dataset_id": "un-wpp-2024-total-population-indicators-2026-12-16",
+      "rationale": "Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-2024-total-population-indicators-2026-12-16.json. medium-research-lab/population-forecast-backtest switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
+    },
+    {
+      "dataset_id": "un-wpp-archive-revisions-1992-2002-2026-12-16",
+      "rationale": "Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-archive-revisions-1992-2002-2026-12-16.json. medium-research-lab/population-forecast-backtest switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
+    },
+    {
+      "dataset_id": "un-wpp-revisions-2010-2019-r-tables-2026-12-16",
+      "rationale": "Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-revisions-2010-2019-r-tables-2026-12-16.json. medium-research-lab/population-forecast-backtest switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
+    },
+    {
+      "dataset_id": "un-wpp-europe-tidy-2026-12-16",
+      "rationale": "Derived on 2026-12-16 from three snapshots acquired the same day. medium-research-lab/population-forecast-backtest reads it. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
     }
   ]
 }

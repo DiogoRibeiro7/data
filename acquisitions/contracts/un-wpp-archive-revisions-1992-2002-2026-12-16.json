@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "dataset": "un-wpp-archive-revisions-1992-2002-2026-12-16",
+  "layer": "external",
+  "source_release": "World Population Prospects, 1992, 1994, 1996, 1998, 2000 and 2002 Revisions, archive files as served by the Population Division",
+  "source_url": "https://population.un.org/wpp/downloads?folder=Archive&group=Standard%20Projections",
+  "files": [
+    {
+      "path": "raw/WPP1992-Excel-files.zip",
+      "url": "https://population.un.org/wpp/assets/Excel%20Files/5_Archive/WPP1992-Excel-files.zip"
+    },
+    {
+      "path": "raw/WPP1994-Excel-files.zip",
+      "url": "https://population.un.org/wpp/assets/Excel%20Files/5_Archive/WPP1994-Excel-files.zip"
+    },
+    {
+      "path": "raw/WPP1996-Excel-files.zip",
+      "url": "https://population.un.org/wpp/assets/Excel%20Files/5_Archive/WPP1996-Excel-files.zip"
+    },
+    {
+      "path": "raw/WPP1998-CSV-data.zip",
+      "url": "https://population.un.org/wpp/assets/Excel%20Files/5_Archive/WPP1998-CSV-data.zip"
+    },
+    {
+      "path": "raw/WPP2000-CSV-data.zip",
+      "url": "https://population.un.org/wpp/assets/Excel%20Files/5_Archive/WPP2000-CSV-data.zip"
+    },
+    {
+      "path": "raw/WPP2002-CSV-data.zip",
+      "url": "https://population.un.org/wpp/assets/Excel%20Files/5_Archive/WPP2002-CSV-data.zip"
+    }
+  ]
+}
