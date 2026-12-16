@@ -1,0 +1,19 @@
+schema_version: 1
+status: active
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+dataset_id: un-wpp-europe-tidy-2026-12-16
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 2a486a24f5c19fc8ed3ef7499c3624c0fd8a42fd
+path: datasets/un-wpp-europe-tidy-2026-12-16/derived/population_by_revision.csv
+sha256: 4426f6314428412c67ed0c98cd0e049ee0b021d67efa9443c3cfb0dd5ead0d26
+consumer_commit: 76dfe9d885688cc17867465eb31c83a20c774d20
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/blob/76dfe9d885688cc17867465eb31c83a20c774d20/studies/statistics/population-forecast-backtest/inputs.json
+notes: Direct consumption of registry files. Study statistics/population-forecast-backtest, merged
+  in lab pull request 87, reads the three derived files of this dataset
+  (population_by_revision.csv, wpp2024_annual.csv and wpp2024_components.csv) to backtest time
+  series models against the UN projections. The path in this record is representative. It checks
+  the SHA-256 pinned in the linked inputs.json before reading. The pinned registry commit is part
+  of the history of data main since pull request 456. The three raw un-wpp snapshots are the
+  lineage of these files and are not read by the study.
