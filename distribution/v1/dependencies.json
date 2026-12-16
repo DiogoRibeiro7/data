@@ -702,6 +702,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "gcat-satcat-2026-12-14",
+          "path": "datasets/gcat-satcat-2026-12-14/raw/satcat.tsv",
+          "registry_commit": "7198114cc251e576f84040fd13fc3fb556f818cd",
+          "sha256": "92a042d02897057a2ba4a1822127086606d7947570129c7167f00cf215da233c",
+          "status": "active"
+        },
+        {
           "dataset_id": "oecd-corporate-tax-employer-ssc-2026-12-09",
           "path": "datasets/oecd-corporate-tax-employer-ssc-2026-12-09/raw/cit_combined_statutory_eu27.csv",
           "registry_commit": "0c5ae37bbcaf4c647687e981531585b7f0f88da9",
@@ -1365,6 +1372,18 @@
           "path": "datasets/frontier-model-price-anchors-2026-12-08/raw/model_observations.csv",
           "registry_commit": "2e89661924398d20b3f161d955cebc589f7feda9",
           "sha256": "1a73bc1361f8e4c2967c3ea3ca6c3fc5ffd316b431ba046400fea5462d9f2f8b",
+          "status": "active"
+        }
+      ]
+    },
+    "gcat-satcat-2026-12-14": {
+      "consumers": [
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/gcat-satcat-2026-12-14/raw/satcat.tsv",
+          "registry_commit": "7198114cc251e576f84040fd13fc3fb556f818cd",
+          "sha256": "92a042d02897057a2ba4a1822127086606d7947570129c7167f00cf215da233c",
           "status": "active"
         }
       ]
