@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "dataset": "eurostat-lfsi-long-q-2026-12-16",
+  "layer": "external",
+  "source_release": "Eurostat lfsi_long_q, labour market transitions - quarterly data, dataset updated 2026-12-10, 2003-Q2 to 2026-Q3",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_long_q/default/table",
+  "files": [
+    {
+      "path": "raw/lfsi_long_q.json",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_long_q?format=JSON&lang=en",
+      "bytes": 6133805,
+      "sha256": "6c3064229abb5c7e96d3a6c9758f857877d1f5e135fc00819a51ce5cd308d513"
+    }
+  ]
+}

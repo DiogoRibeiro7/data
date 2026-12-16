@@ -1,0 +1,25 @@
+schema_version: 1
+status: external-reference
+id: eurostat-labour-market-transitions
+title: 'Eurostat labour market transitions, quarterly data (lfsi_long_q): flows between employment, unemployment and outside
+  the labour force from the EU Labour Force Survey'
+publisher: Eurostat (European Commission), from the EU Labour Force Survey
+source_url: https://ec.europa.eu/eurostat/databrowser/view/lfsi_long_q/default/table
+license:
+  name: Eurostat free re-use policy (Commission Decision 2011/833/EU)
+  url: https://ec.europa.eu/eurostat/help/copyright-notice
+redistribution: allowed
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: allowed
+  attribution_required: true
+  note: One JSON-stat 2.0 response of 6,133,805 bytes for the whole dataset (updated 2026-12-10T23:00:00+0100), with the nine
+    transitions between employment, unemployment and outside the labour force between two consecutive quarters, in
+    thousands of persons and as a percentage of the initial status, seasonally adjusted and unadjusted, by sex, for
+    EU27_2020, the euro area, the member states, Iceland, Norway, Switzerland, the United Kingdom and four candidate
+    countries, from 2003-Q2 to 2026-Q3 where available. The flows come from persons interviewed in two consecutive
+    quarters and are calibrated by Eurostat. The EU-LFS microdata are not public. The API serves only the current
+    vintage, so the response is stored as a dataset snapshot.
+consumers:
+- medium-research-lab/survival-analysis-for-data-scientists
