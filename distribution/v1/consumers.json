@@ -1177,6 +1177,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "e7ccdd6b48a251a2636e3cb2e4fb1e9438b09066",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "nhtsa-recalls-flat-file-2026-12-14",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/e7ccdd6b48a251a2636e3cb2e4fb1e9438b09066/studies/statistics/survival-analysis-for-data-scientists/parts/recurrent-recalls/inputs.json",
+      "path": "datasets/nhtsa-recalls-flat-file-2026-12-14/raw/FLAT_RCL_POST_2010.zip",
+      "registry_commit": "851aee775776f3d678622a3eb97dfc13580d70d9",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "c77b67ed1eb3dfb4cea94e572bf8bdf31af7ffa1c7de73e9e41e8599eb48f4c9",
+      "status": "active"
+    },
+    {
       "consumer_commit": "d50e0044ccb26a71b7e82c95f3385e7f0d73d2c9",
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",

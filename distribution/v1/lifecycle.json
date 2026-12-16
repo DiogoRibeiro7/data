@@ -787,6 +787,14 @@
     {
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "nhtsa-recalls-flat-file-2026-12-14",
+      "preferred_dataset_id": "nhtsa-recalls-flat-file-2026-12-14",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
       "dataset_id": "oecd-corporate-tax-employer-ssc-2026-12-09",
       "preferred_dataset_id": "oecd-corporate-tax-employer-ssc-2026-12-09",
       "rationale": null,
@@ -2042,7 +2050,7 @@
       "title": "New York dance clubs, 1977-2018: venues and parties, policing and real estate events, and reported figures"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -2690,10 +2698,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 103,
+    "active_consumer_relationship_count": 104,
     "active_count": 124,
     "canonical_dataset_count": 124,
-    "current_consumer_relationship_count": 103,
+    "current_consumer_relationship_count": 104,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,
