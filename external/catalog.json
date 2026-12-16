@@ -247,6 +247,7 @@
       "redistribution": "allowed",
       "storage": "third-party-mirror",
       "consumers": [
+        "medium-blog/lgt-comparative-assessment",
         "medium-blog/lgt-regularisation",
         "medium-blog/lgt-representation-geometry"
       ],
@@ -1052,6 +1053,7 @@
       "redistribution": "permitted-with-attribution",
       "storage": "third-party-mirror",
       "consumers": [
+        "medium-blog/lgt-comparative-assessment",
         "medium-blog/lgt-pde-solutions"
       ],
       "path": "external/force-2020-well-logs-test-wells",
@@ -3243,6 +3245,7 @@
       "redistribution": "permitted-with-attribution",
       "storage": "third-party-mirror",
       "consumers": [
+        "medium-blog/lgt-comparative-assessment",
         "medium-blog/lgt-tabular"
       ],
       "path": "external/uci-wine-quality-pmlb",

@@ -519,8 +519,8 @@
     },
     "source_count": 202,
     "source_usage": {
-      "consumer_count": 82,
-      "consumer_references": 191,
+      "consumer_count": 83,
+      "consumer_references": 194,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -548,6 +548,7 @@
         "medium-blog/lgt-anomaly-detection",
         "medium-blog/lgt-bayesian-posterior",
         "medium-blog/lgt-change-point",
+        "medium-blog/lgt-comparative-assessment",
         "medium-blog/lgt-foundations",
         "medium-blog/lgt-pde-solutions",
         "medium-blog/lgt-regularisation",
