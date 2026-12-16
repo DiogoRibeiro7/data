@@ -762,6 +762,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "nhtsa-recalls-flat-file-2026-12-14",
+      "license_name": "US public domain (work of the US federal government, 17 U.S.C. 105)",
+      "metadata_path": "datasets/nhtsa-recalls-flat-file-2026-12-14/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "NHTSA Office of Defects Investigation: safety recall campaigns, flat file (snapshot 2026-12-14)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "nypd-murders-1939-2017-2026-12-03",
       "license_name": "Public record of the City of New York (facts), transcription under CC BY 4.0",
       "metadata_path": "datasets/nypd-murders-1939-2017-2026-12-03/metadata.yaml",
@@ -1826,6 +1835,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "nhtsa-recalls-flat-file",
+      "metadata_path": "external/nhtsa-recalls-flat-file/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "nltk-gutenberg-selections",
       "metadata_path": "external/nltk-gutenberg-selections/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -2234,6 +2249,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "tau-bench-released-runs",
+      "metadata_path": "external/tau-bench-released-runs/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "thirty-agents-stored-results",
       "metadata_path": "external/thirty-agents-stored-results/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -2424,11 +2445,11 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 127,
-    "canonical_dataset_count": 127,
+    "canonical_byte_archive_eligible_count": 128,
+    "canonical_dataset_count": 128,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 204,
-    "external_source_count": 204,
+    "external_metadata_only_count": 206,
+    "external_source_count": 206,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

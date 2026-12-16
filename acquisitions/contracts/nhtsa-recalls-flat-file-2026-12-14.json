@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "dataset": "nhtsa-recalls-flat-file-2026-12-14",
+  "layer": "external",
+  "source_release": "NHTSA recalls flat files (campaigns before and from 2010) and data dictionary, as served on the acquisition date; NHTSA updates them daily",
+  "source_url": "https://www.nhtsa.gov/nhtsa-datasets-and-apis",
+  "files": [
+    {
+      "path": "raw/FLAT_RCL_PRE_2010.zip",
+      "url": "https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_PRE_2010.zip"
+    },
+    {
+      "path": "raw/FLAT_RCL_POST_2010.zip",
+      "url": "https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip"
+    },
+    {
+      "path": "raw/RCL.txt",
+      "url": "https://static.nhtsa.gov/odi/ffdd/rcl/RCL.txt"
+    }
+  ]
+}

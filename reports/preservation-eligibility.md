@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **127**
-- Canonical byte-archive eligible: **127**
+- Canonical datasets: **128**
+- Canonical byte-archive eligible: **128**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **204**
+- External sources (metadata-only): **206**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -98,6 +98,7 @@ the recorded upstream licence/terms.
 | `mastr-solar-units-extract-2026-10-01` | eligible | allowed | Datenlizenz Deutschland - Namensnennung - Version 2.0 (dl-de/by-2-0) |
 | `neso-tec-register-2026-12-04` | eligible | allowed | NESO Open Data Licence |
 | `new-york-dance-clubs-1977-2018-2026-12-03` | eligible | allowed | CC BY 4.0 |
+| `nhtsa-recalls-flat-file-2026-12-14` | eligible | allowed | US public domain (work of the US federal government, 17 U.S.C. 105) |
 | `nypd-murders-1939-2017-2026-12-03` | eligible | allowed | Public record of the City of New York (facts), transcription under CC BY 4.0 |
 | `oecd-corporate-tax-employer-ssc-2026-12-09` | eligible | allowed | OECD terms and conditions (re-use with attribution) |
 | `oecd-household-balance-sheets-usa-deu-2026-12-04` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |

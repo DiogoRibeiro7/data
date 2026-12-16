@@ -1,0 +1,42 @@
+schema_version: 1
+id: nhtsa-recalls-flat-file-2026-12-14
+title: 'NHTSA Office of Defects Investigation: safety recall campaigns, flat file (snapshot 2026-12-14)'
+description: Exact upstream files behind the external reference nhtsa-recalls-flat-file, downloaded on
+  2026-12-14 in GitHub Actions and checked against the consumer contract, so consumers read immutable
+  bytes instead of the live host. 3 files.
+domain:
+- transport
+- safety
+- survival
+source:
+  publisher: National Highway Traffic Safety Administration (NHTSA), US Department of Transportation
+  url: https://www.nhtsa.gov/nhtsa-datasets-and-apis
+  retrieved_at: '2026-12-14'
+  snapshot: 3 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/7dd1381f9ee1e4654e42dd59eb76bbc45a6085ad/acquisitions/contracts/nhtsa-recalls-flat-file-2026-12-14.json
+license:
+  name: US public domain (work of the US federal government, 17 U.S.C. 105)
+  url: https://www.usa.gov/publicdomain/label/1.0/
+  redistribution: allowed
+files:
+- path: raw/FLAT_RCL_PRE_2010.zip
+  role: raw
+  format: zip
+  compression: zip
+  sha256: bb024f7c8ad872decf55dfd8bcd48f3e71996cce887d2f28d6689fe18a6409bb
+  notes: 'Exact upstream file, 7,375,814 bytes. URL: https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_PRE_2010.zip
+    Differs from the consumer''s earlier pin None.'
+- path: raw/FLAT_RCL_POST_2010.zip
+  role: raw
+  format: zip
+  compression: zip
+  sha256: c77b67ed1eb3dfb4cea94e572bf8bdf31af7ffa1c7de73e9e41e8599eb48f4c9
+  notes: 'Exact upstream file, 15,133,036 bytes. URL: https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip
+    Differs from the consumer''s earlier pin None.'
+- path: raw/RCL.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: 3438cc7e4131efa401dfe6437dbe035607e092c129155dfb411d459d58802203
+  notes: 'Exact upstream file, 3,053 bytes. URL: https://static.nhtsa.gov/odi/ffdd/rcl/RCL.txt Differs
+    from the consumer''s earlier pin None.'
+lineage: []

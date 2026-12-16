@@ -5,21 +5,21 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **127**
-- Canonical files: **1049**
-- Files with verified SHA-256: **1049**
-- Canonical datasets with complete licence metadata: **127**
+- Canonical datasets: **128**
+- Canonical files: **1052**
+- Files with verified SHA-256: **1052**
+- Canonical datasets with complete licence metadata: **128**
 
 ## External sources
 
-- External source records: **204**
-- Redistribution resolved / unresolved: **119 / 85**
-- Sources pinned to an immutable Git commit: **54**
+- External source records: **206**
+- Redistribution resolved / unresolved: **121 / 85**
+- Sources pinned to an immutable Git commit: **55**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **84**
-- Source usage references: **196**
+- Referenced consumer repositories: **86**
+- Source usage references: **199**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -27,7 +27,9 @@ External source usage annotations:
 - `displacement-risk-lab-dynamodb`
 - `ds-projects-portfolio`
 - `empirical-analysis-r`
+- `medium-blog/agent-adaptive-reruns`
 - `medium-blog/agent-equivalence-tests`
+- `medium-blog/agent-eval-runs`
 - `medium-blog/airline-operations-optimization`
 - `medium-blog/battery-predict-then-optimise`
 - `medium-blog/carbon-pricing-power-emissions`
@@ -114,7 +116,7 @@ External source usage annotations:
 - Pinned contracts: **103 / 103**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **88**
-- Canonical datasets with zero active consumers: **39**
+- Canonical datasets with zero active consumers: **40**
 - Canonical dataset adoption coverage: **69%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
@@ -131,10 +133,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **127**
-- Added since baseline: **125**
+- Current canonical datasets: **128**
+- Added since baseline: **126**
 - Added with active consumers: **86**
-- Added with exemptions: **43**
+- Added with exemptions: **44**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -220,6 +222,7 @@ Datasets added since baseline:
 - `mastr-solar-units-extract-2026-10-01`
 - `neso-tec-register-2026-12-04`
 - `new-york-dance-clubs-1977-2018-2026-12-03`
+- `nhtsa-recalls-flat-file-2026-12-14`
 - `nypd-murders-1939-2017-2026-12-03`
 - `oecd-corporate-tax-employer-ssc-2026-12-09`
 - `oecd-household-balance-sheets-usa-deu-2026-12-04`
@@ -295,6 +298,7 @@ Adoption exemptions:
 - `maddison-project-database-2023`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/28bd6dcb2b9d424b300d9d9520d696aeb683a9fc/acquisitions/contracts/maddison-project-database-2023.json. portugal-living-standards-reassessment, medium-blog/growth-finite-world, medium-blog/estado-novo-legacy switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `mastr-solar-units-extract-2026-10-01`: Extracted on 2026-12-08 from the Marktstammdatenregister export of 1 October 2026 and listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/bb9e82fcf499cf8c1458522fdb5e7f31b28fbe43/data_sources/rooftop-solar-diffusion.json. medium-blog/rooftop-solar-diffusion reads these files. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `neso-tec-register-2026-12-04`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/47dbadc0a0c9952d4cf6093b387238ccd2e7c851/data_sources/neso-tec-register.json. medium-blog/queue-competing-risks switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `nhtsa-recalls-flat-file-2026-12-14`: Acquired on 2026-12-14 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/7dd1381f9ee1e4654e42dd59eb76bbc45a6085ad/acquisitions/contracts/nhtsa-recalls-flat-file-2026-12-14.json. medium-research-lab/survival-analysis-for-data-scientists switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `oecd-msti-innovation-convergence-2026-12-07`: Verified OECD MSTI innovation snapshot (proposal #366, run 47836558991, artifact 16065863357) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values.
 - `open-meteo-era5-city-cells-2016-2025-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/wind-solar-elcc, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `parlgov-2024-v1`: Reviewed source registration precedes the source-specific Medium-Blog/electoral-fatigue-analysis adapter (merged panel contract PR #856). Remove this exemption when the implemented consumer registers exact canonical paths, SHA-256 values and the merged registry/consumer commits.

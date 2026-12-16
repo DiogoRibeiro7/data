@@ -1831,6 +1831,22 @@
       "path": "external/nhanes-celiac-diet-2009-2014"
     },
     {
+      "id": "nhtsa-recalls-flat-file",
+      "title": "NHTSA Office of Defects Investigation: safety recall campaigns, flat file",
+      "publisher": "National Highway Traffic Safety Administration (NHTSA), US Department of Transportation",
+      "source_url": "https://www.nhtsa.gov/nhtsa-datasets-and-apis",
+      "license": {
+        "name": "US public domain (work of the US federal government, 17 U.S.C. 105)",
+        "url": "https://www.usa.gov/publicdomain/label/1.0/"
+      },
+      "redistribution": "public-domain-federal-work",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/survival-analysis-for-data-scientists"
+      ],
+      "path": "external/nhtsa-recalls-flat-file"
+    },
+    {
       "id": "nltk-gutenberg-selections",
       "title": "Project Gutenberg Selections (NLTK corpus gutenberg): 18 public-domain books",
       "publisher": "NLTK Project (nltk_data), texts from Project Gutenberg",
@@ -3001,6 +3017,23 @@
         "medium-research-lab/survival-analysis-for-data-scientists"
       ],
       "path": "external/stackexchange-data-dump"
+    },
+    {
+      "id": "tau-bench-released-runs",
+      "title": "τ-bench and τ²-bench released agent runs (Sierra Research): 6,428 pass or fail outcomes of six models on customer-service tasks, four or eight runs per task",
+      "publisher": "Sierra Research, sierra-research/tau-bench and sierra-research/tau2-bench on GitHub",
+      "source_url": "https://github.com/sierra-research/tau2-bench",
+      "license": {
+        "name": "MIT (both repositories)",
+        "url": "https://github.com/sierra-research/tau2-bench/blob/57e54143025bec219b5726884651c98eede202e2/LICENSE"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-blog/agent-adaptive-reruns",
+        "medium-blog/agent-eval-runs"
+      ],
+      "path": "external/tau-bench-released-runs"
     },
     {
       "id": "thirty-agents-stored-results",
