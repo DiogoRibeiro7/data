@@ -723,6 +723,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "nhtsa-recalls-flat-file-2026-12-14",
+          "path": "datasets/nhtsa-recalls-flat-file-2026-12-14/raw/FLAT_RCL_POST_2010.zip",
+          "registry_commit": "851aee775776f3d678622a3eb97dfc13580d70d9",
+          "sha256": "c77b67ed1eb3dfb4cea94e572bf8bdf31af7ffa1c7de73e9e41e8599eb48f4c9",
+          "status": "active"
+        },
+        {
           "dataset_id": "oecd-corporate-tax-employer-ssc-2026-12-09",
           "path": "datasets/oecd-corporate-tax-employer-ssc-2026-12-09/raw/cit_combined_statutory_eu27.csv",
           "registry_commit": "0c5ae37bbcaf4c647687e981531585b7f0f88da9",
@@ -1521,6 +1528,18 @@
           "path": "datasets/new-york-dance-clubs-1977-2018-2026-12-03/raw/venues.csv",
           "registry_commit": "83ac6af93292f7520abaeb4c4d637ae31295fad3",
           "sha256": "8f78b9926ca4fa80d38e3cc992cb177dd5c93dc849e89e7f0573b4d089f66dfb",
+          "status": "active"
+        }
+      ]
+    },
+    "nhtsa-recalls-flat-file-2026-12-14": {
+      "consumers": [
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/nhtsa-recalls-flat-file-2026-12-14/raw/FLAT_RCL_POST_2010.zip",
+          "registry_commit": "851aee775776f3d678622a3eb97dfc13580d70d9",
+          "sha256": "c77b67ed1eb3dfb4cea94e572bf8bdf31af7ffa1c7de73e9e41e8599eb48f4c9",
           "status": "active"
         }
       ]

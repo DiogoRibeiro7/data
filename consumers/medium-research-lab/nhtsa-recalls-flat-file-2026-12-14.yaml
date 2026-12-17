@@ -1,0 +1,19 @@
+schema_version: 1
+status: active
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+dataset_id: nhtsa-recalls-flat-file-2026-12-14
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 851aee775776f3d678622a3eb97dfc13580d70d9
+path: datasets/nhtsa-recalls-flat-file-2026-12-14/raw/FLAT_RCL_POST_2010.zip
+sha256: c77b67ed1eb3dfb4cea94e572bf8bdf31af7ffa1c7de73e9e41e8599eb48f4c9
+consumer_commit: e7ccdd6b48a251a2636e3cb2e4fb1e9438b09066
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/blob/e7ccdd6b48a251a2636e3cb2e4fb1e9438b09066/studies/statistics/survival-analysis-for-data-scientists/parts/recurrent-recalls/inputs.json
+notes: Direct consumption of registry files. Study statistics/survival-analysis-for-data-scientists,
+  part recurrent-recalls, merged in lab pull request 85 and repinned on branch
+  research/survival-recurrent-recalls-repin, reads all three files of this dataset
+  (FLAT_RCL_PRE_2010.zip, FLAT_RCL_POST_2010.zip and RCL.txt) and checks each SHA-256 pinned in the
+  linked inputs.json before reading it. The path in this record is representative. The study rerun
+  on data main 851aee775776f3d678622a3eb97dfc13580d70d9 reproduced its results byte for byte, apart
+  from the recorded registry commit.
