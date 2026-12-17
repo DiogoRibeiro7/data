@@ -1,0 +1,67 @@
+schema_version: 1
+id: world-bank-wdi-european-paradox-innovation-2026-12-14
+title: 'World Bank WDI: European Paradox innovation supplement, 1995–2024'
+description: 25 additional geographies including China, UK and EUU; 3,000 records, 2,656 observed, 344
+  explicit nulls, no absent keys. R&D expenditure, researchers, resident and nonresident patent applications.
+  EUU patent observations are all null. Four identical indicator metadata files are referenced from the
+  original snapshot, not duplicated.
+domain:
+- economics
+- innovation
+- research-and-development
+- economic-growth
+source:
+  publisher: World Bank (UNESCO Institute for Statistics; WIPO)
+  url: https://databank.worldbank.org/source/world-development-indicators
+  retrieved_at: '2026-12-14'
+  snapshot: WDI source 2, observation lastupdated 2026-11-11; matches original snapshot; acquisition run
+    49343417713, artifact 16784468943; manifest SHA-256 dffcca6da7264d7528ae9ce8e76aed5c68b9d2efb1f0dab843a85f5f1b8f9501
+license:
+  name: CC BY 4.0 (WDI indicator-specific terms; original provider attribution required)
+  url: https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets
+  redistribution: allowed
+citation:
+  text: 'World Bank (UNESCO Institute for Statistics; WIPO). World Bank WDI: European Paradox innovation
+    supplement, 1995–2024. Retrieved 2026-12-14; retain original-provider attribution.'
+  url: https://databank.worldbank.org/source/world-development-indicators
+files:
+- path: raw/GB.XPD.RSDV.GD.ZS.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: d0350672d5c631a578e51a3c79484da9b70c5569a941f504a8161d031e841c61
+  notes: 'Exact source bytes; 173950 bytes; retrieved 2026-12-14T17:07:04.364285+00:00; URL: https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;DNK;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;LTU;LUX;LVA;MLT;NLD;ROU;SVK;SVN;SWE/indicator/GB.XPD.RSDV.GD.ZS?format=json&source=2&date=1995%3A2024&per_page=1000&page=1'
+  source_updated: '2026-11-11'
+- path: raw/IP.PAT.NRES.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: fa395ad28aafa883184dbad1083432d31c2348ea204990c18ae0575bd8f64967
+  notes: 'Exact source bytes; 155908 bytes; retrieved 2026-12-14T17:07:07.592056+00:00; URL: https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;DNK;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;LTU;LUX;LVA;MLT;NLD;ROU;SVK;SVN;SWE/indicator/IP.PAT.NRES?format=json&source=2&date=1995%3A2024&per_page=1000&page=1'
+  source_updated: '2026-11-11'
+- path: raw/IP.PAT.RESD.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 0fc23076e4c1438927453fa02d593400c654ab7b76f4136f26be1863995ac4a5
+  notes: 'Exact source bytes; 154067 bytes; retrieved 2026-12-14T17:07:06.914214+00:00; URL: https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;DNK;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;LTU;LUX;LVA;MLT;NLD;ROU;SVK;SVN;SWE/indicator/IP.PAT.RESD?format=json&source=2&date=1995%3A2024&per_page=1000&page=1'
+  source_updated: '2026-11-11'
+- path: raw/SP.POP.SCIE.RD.P6.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 7accc6546a247ac07c30579cb49dc1b730ddfc36f2ecccac35cc753a48b8d786
+  notes: 'Exact source bytes; 169686 bytes; retrieved 2026-12-14T17:07:05.978514+00:00; URL: https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;DNK;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;LTU;LUX;LVA;MLT;NLD;ROU;SVK;SVN;SWE/indicator/SP.POP.SCIE.RD.P6?format=json&source=2&date=1995%3A2024&per_page=1000&page=1'
+  source_updated: '2026-11-11'
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: dffcca6da7264d7528ae9ce8e76aed5c68b9d2efb1f0dab843a85f5f1b8f9501
+  notes: Original acquisition manifest; candidate status is historical provenance.
+lineage: []

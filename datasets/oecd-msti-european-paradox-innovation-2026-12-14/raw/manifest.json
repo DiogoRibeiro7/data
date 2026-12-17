@@ -1,0 +1,506 @@
+{
+  "complements": "oecd-msti-innovation-convergence-2026-12-07",
+  "countries": [
+    "AUT",
+    "BEL",
+    "BGR",
+    "CHN",
+    "DNK",
+    "EST",
+    "EU27_2020",
+    "FIN",
+    "FRA",
+    "GBR",
+    "GRC",
+    "HRV",
+    "HUN",
+    "IRL",
+    "ITA",
+    "LTU",
+    "LUX",
+    "LVA",
+    "NLD",
+    "ROU",
+    "SVK",
+    "SVN",
+    "SWE"
+  ],
+  "end": 2024,
+  "files": [
+    {
+      "bytes": 376116,
+      "content_type": "application/vnd.sdmx.data+csv; version=2; charset=utf-8; labels=name",
+      "coverage": {
+        "B": {
+          "AUT": {
+            "absent": 7,
+            "explicit_nulls": 0,
+            "first_observed": 1998,
+            "last_observed": 2024,
+            "observed": 23,
+            "records": 23,
+            "requested": 30
+          },
+          "BEL": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "BGR": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "CHN": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "DNK": {
+            "absent": 1,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 29,
+            "records": 29,
+            "requested": 30
+          },
+          "EST": {
+            "absent": 3,
+            "explicit_nulls": 0,
+            "first_observed": 1998,
+            "last_observed": 2024,
+            "observed": 27,
+            "records": 27,
+            "requested": 30
+          },
+          "EU27_2020": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "FIN": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "FRA": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "GBR": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "GRC": {
+            "absent": 1,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 29,
+            "records": 29,
+            "requested": 30
+          },
+          "HRV": {
+            "absent": 7,
+            "explicit_nulls": 0,
+            "first_observed": 2002,
+            "last_observed": 2024,
+            "observed": 23,
+            "records": 23,
+            "requested": 30
+          },
+          "HUN": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "IRL": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "ITA": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "LTU": {
+            "absent": 1,
+            "explicit_nulls": 0,
+            "first_observed": 1996,
+            "last_observed": 2024,
+            "observed": 29,
+            "records": 29,
+            "requested": 30
+          },
+          "LUX": {
+            "absent": 7,
+            "explicit_nulls": 0,
+            "first_observed": 2000,
+            "last_observed": 2024,
+            "observed": 23,
+            "records": 23,
+            "requested": 30
+          },
+          "LVA": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "NLD": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "ROU": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "SVK": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "SVN": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "SWE": {
+            "absent": 4,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 26,
+            "records": 26,
+            "requested": 30
+          }
+        },
+        "G": {
+          "AUT": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "BEL": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "BGR": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "CHN": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "DNK": {
+            "absent": 1,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 29,
+            "records": 29,
+            "requested": 30
+          },
+          "EST": {
+            "absent": 3,
+            "explicit_nulls": 0,
+            "first_observed": 1998,
+            "last_observed": 2024,
+            "observed": 27,
+            "records": 27,
+            "requested": 30
+          },
+          "EU27_2020": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "FIN": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "FRA": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "GBR": {
+            "absent": 1,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2023,
+            "observed": 29,
+            "records": 29,
+            "requested": 30
+          },
+          "GRC": {
+            "absent": 4,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 26,
+            "records": 26,
+            "requested": 30
+          },
+          "HRV": {
+            "absent": 7,
+            "explicit_nulls": 0,
+            "first_observed": 2002,
+            "last_observed": 2024,
+            "observed": 23,
+            "records": 23,
+            "requested": 30
+          },
+          "HUN": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "IRL": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "ITA": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "LTU": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "LUX": {
+            "absent": 7,
+            "explicit_nulls": 0,
+            "first_observed": 2000,
+            "last_observed": 2024,
+            "observed": 23,
+            "records": 23,
+            "requested": 30
+          },
+          "LVA": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "NLD": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "ROU": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "SVK": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "SVN": {
+            "absent": 0,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 30,
+            "records": 30,
+            "requested": 30
+          },
+          "SWE": {
+            "absent": 4,
+            "explicit_nulls": 0,
+            "first_observed": 1995,
+            "last_observed": 2024,
+            "observed": 26,
+            "records": 26,
+            "requested": 30
+          }
+        }
+      },
+      "dataset": "DSD_MSTI@DF_MSTI",
+      "http_etag": null,
+      "http_last_modified": "2023-11-14",
+      "measure_labels": {
+        "B": [
+          "Business Enterprise Expenditure on R&D (BERD)"
+        ],
+        "G": [
+          "Gross Domestic Expenditure on R&D (GERD)"
+        ]
+      },
+      "observation_status_counts": {
+        "(blank)": 1006,
+        "B": 67,
+        "D": 42,
+        "E": 164,
+        "P": 43
+      },
+      "path": "msti_gerd_berd_pct_gdp.csv",
+      "price_base_transformation": {
+        "B": [
+          [
+            "_Z",
+            "_Z"
+          ]
+        ],
+        "G": [
+          [
+            "_Z",
+            "_Z"
+          ]
+        ]
+      },
+      "response_url": "https://sdmx.oecd.org/public/rest/data/OECD.STI.STP,DSD_MSTI@DF_MSTI,1.3/AUT+BEL+BGR+CHN+DNK+EST+EU27_2020+FIN+FRA+GBR+GRC+HRV+HUN+IRL+ITA+LTU+LUX+LVA+NLD+ROU+SVK+SVN+SWE.A.B+G.PT_B1GQ..?startPeriod=1995&endPeriod=2024&format=csvfilewithlabels&dimensionAtObservation=AllDimensions",
+      "retrieved_utc": "2026-12-14T17:06:54.776143+00:00",
+      "sha256": "ef4444f6d81917cc6286448535ab1ff4dba74f8b977d6df93c7fe4d2807e9adb",
+      "structure_id": "OECD.STI.STP:DSD_MSTI@DF_MSTI(1.3)",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.STI.STP,DSD_MSTI@DF_MSTI,1.3/AUT+BEL+BGR+CHN+DNK+EST+EU27_2020+FIN+FRA+GBR+GRC+HRV+HUN+IRL+ITA+LTU+LUX+LVA+NLD+ROU+SVK+SVN+SWE.A.B+G.PT_B1GQ..?startPeriod=1995&endPeriod=2024&format=csvfilewithlabels&dimensionAtObservation=AllDimensions"
+    }
+  ],
+  "omitted_msti_members": [
+    "CYP",
+    "MLT"
+  ],
+  "proposal": "https://github.com/DiogoRibeiro7/medium-research-lab/pull/79",
+  "publisher": "OECD",
+  "reuse_policy": "https://www.oecd.org/en/about/terms-conditions.html",
+  "review_required": true,
+  "schema_version": 1,
+  "scope": "european-paradox",
+  "start": 1995,
+  "status": "candidate-not-canonical",
+  "vintage_review_required": true
+}
