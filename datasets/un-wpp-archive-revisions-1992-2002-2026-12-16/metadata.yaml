@@ -1,0 +1,63 @@
+schema_version: 1
+id: un-wpp-archive-revisions-1992-2002-2026-12-16
+title: 'UN World Population Prospects: archived 1992 to 2002 Revisions (snapshot 2026-12-16)'
+description: Exact upstream files behind the external reference un-wpp-archive-revisions, downloaded on
+  2026-12-16 in GitHub Actions and checked against the consumer contract, so consumers read immutable
+  bytes instead of the live host. 6 files.
+domain:
+- demography
+- population
+- forecasting
+source:
+  publisher: United Nations, Department of Economic and Social Affairs, Population Division
+  url: https://population.un.org/wpp/downloads?folder=Archive&group=Standard%20Projections
+  retrieved_at: '2026-12-16'
+  snapshot: 6 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-archive-revisions-1992-2002-2026-12-16.json
+license:
+  name: CC BY 3.0 IGO
+  url: https://creativecommons.org/licenses/by/3.0/igo/
+  redistribution: allowed
+files:
+- path: raw/WPP1992-Excel-files.zip
+  role: raw
+  format: zip
+  compression: zip
+  sha256: 396c7c51221cf054bd8b348e8580f3d7329885f153f9c1fd55f11d64e7e03a49
+  notes: 'Exact upstream file, 4,153,420 bytes. URL: https://population.un.org/wpp/assets/Excel%20Files/5_Archive/WPP1992-Excel-files.zip
+    Differs from the consumer''s earlier pin None.'
+- path: raw/WPP1994-Excel-files.zip
+  role: raw
+  format: zip
+  compression: zip
+  sha256: 45c437e8ac2e450f4c8db614efcd85772515a975b0e60ce5e83d1a0a9c63da14
+  notes: 'Exact upstream file, 2,777,984 bytes. URL: https://population.un.org/wpp/assets/Excel%20Files/5_Archive/WPP1994-Excel-files.zip
+    Differs from the consumer''s earlier pin None.'
+- path: raw/WPP1996-Excel-files.zip
+  role: raw
+  format: zip
+  compression: zip
+  sha256: 472c9209592150e753f931cfcbc4577cd598bb0f074cfc5f66dedad0211c82f8
+  notes: 'Exact upstream file, 6,681,834 bytes. URL: https://population.un.org/wpp/assets/Excel%20Files/5_Archive/WPP1996-Excel-files.zip
+    Differs from the consumer''s earlier pin None.'
+- path: raw/WPP1998-CSV-data.zip
+  role: raw
+  format: zip
+  compression: zip
+  sha256: 2004b8a217acd70bafbd01c877d4ebe0b8b7a7ae3841b71fbca9b59fa8eafd89
+  notes: 'Exact upstream file, 10,179,012 bytes. URL: https://population.un.org/wpp/assets/Excel%20Files/5_Archive/WPP1998-CSV-data.zip
+    Differs from the consumer''s earlier pin None.'
+- path: raw/WPP2000-CSV-data.zip
+  role: raw
+  format: zip
+  compression: zip
+  sha256: 141a94b3e1746bed1ea712ba636e99aeeef4af47c26fd119eb3856d8f9d61daa
+  notes: 'Exact upstream file, 14,056,801 bytes. URL: https://population.un.org/wpp/assets/Excel%20Files/5_Archive/WPP2000-CSV-data.zip
+    Differs from the consumer''s earlier pin None.'
+- path: raw/WPP2002-CSV-data.zip
+  role: raw
+  format: zip
+  compression: zip
+  sha256: 9ed02c5aa2cd6e66b0a407fe53cb332371e538a8bed736500eeb9a9c4c33783c
+  notes: 'Exact upstream file, 13,456,679 bytes. URL: https://population.un.org/wpp/assets/Excel%20Files/5_Archive/WPP2002-CSV-data.zip
+    Differs from the consumer''s earlier pin None.'
+lineage: []

@@ -1,0 +1,256 @@
+schema_version: 1
+id: un-wpp-revisions-2010-2019-r-tables-2026-12-16
+title: UN World Population Prospects 2010 to 2019 Revisions as packaged in the R packages wpp2010 to wpp2019
+  (snapshot 2026-12-16)
+description: Exact upstream files behind the external reference un-wpp-r-packages, downloaded on 2026-12-16
+  in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead
+  of the live host. 39 files.
+domain:
+- demography
+- population
+- forecasting
+source:
+  publisher: United Nations Population Division; packaged by Hana Sevcikova and others (CRAN)
+  url: https://cran.r-project.org/package=wpp2019
+  retrieved_at: '2026-12-16'
+  snapshot: 39 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-revisions-2010-2019-r-tables-2026-12-16.json
+license:
+  name: Data CC BY 3.0 IGO (UN); packages wpp2010 to wpp2017 GPL (>= 2), wpp2019 CC BY 3.0 IGO
+  url: https://creativecommons.org/licenses/by/3.0/igo/
+  redistribution: allowed
+files:
+- path: raw/wpp2010/popF.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: 333e54abec300ba02ad314fc4e350ac5ca3691dc2c6ffd0eb66c9f5ccc7dc3a6
+  notes: 'Exact upstream file, 1,033,823 bytes. URL: https://raw.githubusercontent.com/cran/wpp2010/8f44579d808d5438b509c1655dd2d62b73015837/data/popF.txt'
+- path: raw/wpp2010/popM.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: 745e70e6c069b5363655e52d33d5bc0463be23ea774770f9b31c4549c4b31367
+  notes: 'Exact upstream file, 1,028,113 bytes. URL: https://raw.githubusercontent.com/cran/wpp2010/8f44579d808d5438b509c1655dd2d62b73015837/data/popM.txt'
+- path: raw/wpp2010/DESCRIPTION
+  role: raw
+  format: bin
+  compression: null
+  sha256: 6e1ea5a51cfe58603f5d95873f0dfda13bbc4de908e8bf13c06e289755dee19c
+  notes: 'Exact upstream file, 469 bytes. URL: https://raw.githubusercontent.com/cran/wpp2010/8f44579d808d5438b509c1655dd2d62b73015837/DESCRIPTION'
+- path: raw/wpp2012/popF.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: bb40bd06818edc2839b810e573385b68b4b24ab621ddff407d7035a3453e0aed
+  notes: 'Exact upstream file, 595,143 bytes. URL: https://raw.githubusercontent.com/cran/wpp2012/d041dbb7dd5cdb877825b41b3daa02f2e7fa6049/data/popF.txt'
+- path: raw/wpp2012/popM.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: e994e5898efd4445053f3d4e76b3b538d18ed3ede11083f629bf20fa637b7ab2
+  notes: 'Exact upstream file, 591,670 bytes. URL: https://raw.githubusercontent.com/cran/wpp2012/d041dbb7dd5cdb877825b41b3daa02f2e7fa6049/data/popM.txt'
+- path: raw/wpp2012/popFprojMed.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: bb39aa936c3576c3116759686a3178174c39c006141e7d39c7020d8052cb8a75
+  notes: 'Exact upstream file, 824,841 bytes. URL: https://raw.githubusercontent.com/cran/wpp2012/d041dbb7dd5cdb877825b41b3daa02f2e7fa6049/data/popFprojMed.txt'
+- path: raw/wpp2012/popMprojMed.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: 949f5a57528cfb2737edfab21c9646eb649c244fdd0360f4d90e51883913626e
+  notes: 'Exact upstream file, 820,662 bytes. URL: https://raw.githubusercontent.com/cran/wpp2012/d041dbb7dd5cdb877825b41b3daa02f2e7fa6049/data/popMprojMed.txt'
+- path: raw/wpp2012/popproj80l.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: 3c1e965070df4e08ed864d5876e2fc01446c8e2713e4996066606ad43de69d02
+  notes: 'Exact upstream file, 30,166 bytes. URL: https://raw.githubusercontent.com/cran/wpp2012/d041dbb7dd5cdb877825b41b3daa02f2e7fa6049/data/popproj80l.txt'
+- path: raw/wpp2012/popproj80u.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: c70300a1abbc1147a717486a741572b8b9718c6feef14bf44fe7fc03001f1067
+  notes: 'Exact upstream file, 30,802 bytes. URL: https://raw.githubusercontent.com/cran/wpp2012/d041dbb7dd5cdb877825b41b3daa02f2e7fa6049/data/popproj80u.txt'
+- path: raw/wpp2012/popproj95l.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: 040eb71d72278b18753417835ebb06cd799334a1bb48d781d86a578e06112a19
+  notes: 'Exact upstream file, 31,373 bytes. URL: https://raw.githubusercontent.com/cran/wpp2012/d041dbb7dd5cdb877825b41b3daa02f2e7fa6049/data/popproj95l.txt'
+- path: raw/wpp2012/popproj95u.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: 6ac4d232b29b3fdcaa65d0650d8c51b79580bd102f8760f22bedec6413671e8f
+  notes: 'Exact upstream file, 32,328 bytes. URL: https://raw.githubusercontent.com/cran/wpp2012/d041dbb7dd5cdb877825b41b3daa02f2e7fa6049/data/popproj95u.txt'
+- path: raw/wpp2012/DESCRIPTION
+  role: raw
+  format: bin
+  compression: null
+  sha256: 33cbd1b4b3f72fdcf682633fd9473de8d8efc60dde7fae06c290bd803ac22372
+  notes: 'Exact upstream file, 609 bytes. URL: https://raw.githubusercontent.com/cran/wpp2012/d041dbb7dd5cdb877825b41b3daa02f2e7fa6049/DESCRIPTION'
+- path: raw/wpp2015/popF.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: 2406f5816458f5b0345f38a17cfbc70b00fdb08b7bd764e11377fd4ba8dcbb6b
+  notes: 'Exact upstream file, 649,832 bytes. URL: https://raw.githubusercontent.com/cran/wpp2015/2cc6b451b99aba58b429b857f5f512f3e0239e25/data/popF.txt'
+- path: raw/wpp2015/popM.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: 5175c6689ad65f0365faacaeb7ad63b4fe799f00007f38f414dc82576faa4291
+  notes: 'Exact upstream file, 645,942 bytes. URL: https://raw.githubusercontent.com/cran/wpp2015/2cc6b451b99aba58b429b857f5f512f3e0239e25/data/popM.txt'
+- path: raw/wpp2015/popFprojMed.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: ea378e5605c5cf832303959094acda37d030cea176f3941f8385c068d1d68623
+  notes: 'Exact upstream file, 809,117 bytes. URL: https://raw.githubusercontent.com/cran/wpp2015/2cc6b451b99aba58b429b857f5f512f3e0239e25/data/popFprojMed.txt'
+- path: raw/wpp2015/popMprojMed.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: 510b9b5497cce30a2c672016efc87357cc1dbd01eb94b8a6de2264ca58373363
+  notes: 'Exact upstream file, 805,410 bytes. URL: https://raw.githubusercontent.com/cran/wpp2015/2cc6b451b99aba58b429b857f5f512f3e0239e25/data/popMprojMed.txt'
+- path: raw/wpp2015/popproj80l.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: a9fbdc79bb3d1e1eacf1e96f77f17b2b648b85ba8f58e0049e1bd66cf2f0227b
+  notes: 'Exact upstream file, 31,099 bytes. URL: https://raw.githubusercontent.com/cran/wpp2015/2cc6b451b99aba58b429b857f5f512f3e0239e25/data/popproj80l.txt'
+- path: raw/wpp2015/popproj80u.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: 87aa95ac8572987116a56ab1d96634e84859edfbe1f58385bff5cb95dec8c2ae
+  notes: 'Exact upstream file, 31,622 bytes. URL: https://raw.githubusercontent.com/cran/wpp2015/2cc6b451b99aba58b429b857f5f512f3e0239e25/data/popproj80u.txt'
+- path: raw/wpp2015/popproj95l.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: 0517b67a7ae52ed6dfe0ed437dbe5537ba334442a49d0b38a846eae7e0514526
+  notes: 'Exact upstream file, 30,926 bytes. URL: https://raw.githubusercontent.com/cran/wpp2015/2cc6b451b99aba58b429b857f5f512f3e0239e25/data/popproj95l.txt'
+- path: raw/wpp2015/popproj95u.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: 2965e814eb4eeb3d42771ce90894cd15c667765b6b849ac90151046df061a426
+  notes: 'Exact upstream file, 31,757 bytes. URL: https://raw.githubusercontent.com/cran/wpp2015/2cc6b451b99aba58b429b857f5f512f3e0239e25/data/popproj95u.txt'
+- path: raw/wpp2015/DESCRIPTION
+  role: raw
+  format: bin
+  compression: null
+  sha256: 1f6313c9eb58297407f5c7e76f482cb31bfd458fdc456446b2b4defe2db5caa1
+  notes: 'Exact upstream file, 738 bytes. URL: https://raw.githubusercontent.com/cran/wpp2015/2cc6b451b99aba58b429b857f5f512f3e0239e25/DESCRIPTION'
+- path: raw/wpp2017/popF.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: 45b308a9cbb7b0a38a30053b974966a02262c0db01b9c7896006b5af2330e0e1
+  notes: 'Exact upstream file, 625,183 bytes. URL: https://raw.githubusercontent.com/cran/wpp2017/391e4b09a612b5f6c583ad282080fa2182993175/data/popF.txt'
+- path: raw/wpp2017/popM.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: 91735fbcf6502fa79a1e3f9101709959c8319fafb41f37227b6c182d6d364db0
+  notes: 'Exact upstream file, 622,737 bytes. URL: https://raw.githubusercontent.com/cran/wpp2017/391e4b09a612b5f6c583ad282080fa2182993175/data/popM.txt'
+- path: raw/wpp2017/popFprojMed.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: 55b6366f059b3ebe1dcf6ac6f9909b765ff428b527cde9dc3ca35271b2970f17
+  notes: 'Exact upstream file, 805,423 bytes. URL: https://raw.githubusercontent.com/cran/wpp2017/391e4b09a612b5f6c583ad282080fa2182993175/data/popFprojMed.txt'
+- path: raw/wpp2017/popMprojMed.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: 6a38992d184a25f04fc4ac7203c08f949df977e9fd557c33a77e24dd47901ea1
+  notes: 'Exact upstream file, 801,676 bytes. URL: https://raw.githubusercontent.com/cran/wpp2017/391e4b09a612b5f6c583ad282080fa2182993175/data/popMprojMed.txt'
+- path: raw/wpp2017/popproj80l.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: 91cdb263f2ce8efde8dc58773da0b50a36847f7a0b3280071a210e2ef89f7151
+  notes: 'Exact upstream file, 50,316 bytes. URL: https://raw.githubusercontent.com/cran/wpp2017/391e4b09a612b5f6c583ad282080fa2182993175/data/popproj80l.txt'
+- path: raw/wpp2017/popproj80u.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: 81649e396f49c73073b5a04fc48c2057d02e7043feb06812c9823527267ba6fc
+  notes: 'Exact upstream file, 50,768 bytes. URL: https://raw.githubusercontent.com/cran/wpp2017/391e4b09a612b5f6c583ad282080fa2182993175/data/popproj80u.txt'
+- path: raw/wpp2017/popproj95l.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: e1b3e300b367a76570f493f96fc8b922d7cfbaaf3df59f9238cdc70423f48cde
+  notes: 'Exact upstream file, 50,127 bytes. URL: https://raw.githubusercontent.com/cran/wpp2017/391e4b09a612b5f6c583ad282080fa2182993175/data/popproj95l.txt'
+- path: raw/wpp2017/popproj95u.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: b74a44b6288b9b0fd0b312a55156ba98f0bfa65be42c5a301e0d0848d440cea5
+  notes: 'Exact upstream file, 50,887 bytes. URL: https://raw.githubusercontent.com/cran/wpp2017/391e4b09a612b5f6c583ad282080fa2182993175/data/popproj95u.txt'
+- path: raw/wpp2017/DESCRIPTION
+  role: raw
+  format: bin
+  compression: null
+  sha256: 08e5d6ae431b4f64df5c7af974e448a634bd19e211f68fc092bea65e3d1eead3
+  notes: 'Exact upstream file, 473 bytes. URL: https://raw.githubusercontent.com/cran/wpp2017/391e4b09a612b5f6c583ad282080fa2182993175/DESCRIPTION'
+- path: raw/wpp2019/popF.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: 5ddbfbd2bb9fd0d314ccf54ad1d9ecbd2a676c2f3bd5258ff902da4938a1cf89
+  notes: 'Exact upstream file, 692,310 bytes. URL: https://raw.githubusercontent.com/cran/wpp2019/a1693cc46274ad5905bd93327e988f91692fb4da/data/popF.txt'
+- path: raw/wpp2019/popM.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: b2e643e8929424309176c5a21b0d18eeba2ade375d2b2270fefb3e233176e8e0
+  notes: 'Exact upstream file, 687,860 bytes. URL: https://raw.githubusercontent.com/cran/wpp2019/a1693cc46274ad5905bd93327e988f91692fb4da/data/popM.txt'
+- path: raw/wpp2019/popFprojMed.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: cea3623f0732002c896bf5c2213a983f09298d7bec7d4cabf4159434559bdb48
+  notes: 'Exact upstream file, 779,699 bytes. URL: https://raw.githubusercontent.com/cran/wpp2019/a1693cc46274ad5905bd93327e988f91692fb4da/data/popFprojMed.txt'
+- path: raw/wpp2019/popMprojMed.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: 5b5f2e10be738ceba198903b5140b9a2761171869cc87a95556c401b3acff98f
+  notes: 'Exact upstream file, 776,744 bytes. URL: https://raw.githubusercontent.com/cran/wpp2019/a1693cc46274ad5905bd93327e988f91692fb4da/data/popMprojMed.txt'
+- path: raw/wpp2019/popproj80l.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: ba95b81887d40d08e3a397caca84ac438908e6bfe116958e93907f03fb725c1f
+  notes: 'Exact upstream file, 46,149 bytes. URL: https://raw.githubusercontent.com/cran/wpp2019/a1693cc46274ad5905bd93327e988f91692fb4da/data/popproj80l.txt'
+- path: raw/wpp2019/popproj80u.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: fa5c383d28c95f554978e35b1fcc6c861bf83a5c329eee85c6c2c64beefa8b58
+  notes: 'Exact upstream file, 46,597 bytes. URL: https://raw.githubusercontent.com/cran/wpp2019/a1693cc46274ad5905bd93327e988f91692fb4da/data/popproj80u.txt'
+- path: raw/wpp2019/popproj95l.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: 4992382996f344ee21c06b2f46f6f9eed9f9c1dfd13f1eff9174809ae7b4cc85
+  notes: 'Exact upstream file, 46,081 bytes. URL: https://raw.githubusercontent.com/cran/wpp2019/a1693cc46274ad5905bd93327e988f91692fb4da/data/popproj95l.txt'
+- path: raw/wpp2019/popproj95u.txt
+  role: raw
+  format: txt
+  compression: null
+  sha256: 2b1f6b172181c46871671143e80822d026e1b8df3cf356e4bf81d82fcdf9be48
+  notes: 'Exact upstream file, 46,677 bytes. URL: https://raw.githubusercontent.com/cran/wpp2019/a1693cc46274ad5905bd93327e988f91692fb4da/data/popproj95u.txt'
+- path: raw/wpp2019/DESCRIPTION
+  role: raw
+  format: bin
+  compression: null
+  sha256: 12a4b77d3540869596ff09e0f63fb70dccf7022065df6c960fbdfc774d628e96
+  notes: 'Exact upstream file, 477 bytes. URL: https://raw.githubusercontent.com/cran/wpp2019/a1693cc46274ad5905bd93327e988f91692fb4da/DESCRIPTION'
+lineage: []
