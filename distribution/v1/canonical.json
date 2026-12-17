@@ -2031,6 +2031,28 @@
       "path": "datasets/oecd-minimum-to-mean-median-wages-2026-12-07"
     },
     {
+      "id": "oecd-msti-european-paradox-innovation-2026-12-14",
+      "title": "OECD MSTI: European Paradox R&D expenditure supplement, 1995–2024",
+      "description": "23 additional geographies including China, UK and EU27_2020; 1,322 observed of 1,380 requested cells, 58 absent, no explicit nulls. GERD and BERD as percentages of GDP; China and EU27_2020 have complete 30-year series for both measures. Cyprus and Malta are not separately requested.",
+      "domain": [
+        "economics",
+        "innovation",
+        "research-and-development",
+        "economic-growth"
+      ],
+      "snapshot": "SDMX dataflow DSD_MSTI@DF_MSTI version 1.3; vintage comparability requires review; acquisition run 49343417713, artifact 16787120102; manifest SHA-256 fd9a2b96a4193c86fc8d8a7b48945dc38311ed280395e3d8d06bd13e2f1e4591",
+      "source": {
+        "publisher": "OECD, joint OECD/Eurostat R&D statistics collection",
+        "url": "https://www.oecd.org/en/data/datasets/main-science-and-technology-indicators.html"
+      },
+      "license": {
+        "name": "OECD terms section 3 (Data), reuse with attribution subject to source-specific restrictions",
+        "url": "https://www.oecd.org/en/about/terms-conditions.html",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/oecd-msti-european-paradox-innovation-2026-12-14"
+    },
+    {
       "id": "oecd-msti-innovation-convergence-2026-12-07",
       "title": "OECD MSTI: gross domestic and business enterprise R&D expenditure (% of GDP), seven convergence economies, 1995–2024",
       "description": "One labelled SDMX-CSV response for GERD and BERD, seven countries and 30 annual observations per measure and country (420 observed cells; no absent keys or explicit nulls). Retains all original SDMX observation flags, labels and CRLF line endings. BERD refers to business-performed research, not business-financed research.",
@@ -2821,6 +2843,28 @@
         "redistribution": "allowed"
       },
       "path": "datasets/world-bank-wdi-european-paradox-2026-12-09"
+    },
+    {
+      "id": "world-bank-wdi-european-paradox-innovation-2026-12-14",
+      "title": "World Bank WDI: European Paradox innovation supplement, 1995–2024",
+      "description": "25 additional geographies including China, UK and EUU; 3,000 records, 2,656 observed, 344 explicit nulls, no absent keys. R&D expenditure, researchers, resident and nonresident patent applications. EUU patent observations are all null. Four identical indicator metadata files are referenced from the original snapshot, not duplicated.",
+      "domain": [
+        "economics",
+        "innovation",
+        "research-and-development",
+        "economic-growth"
+      ],
+      "snapshot": "WDI source 2, observation lastupdated 2026-11-11; matches original snapshot; acquisition run 49343417713, artifact 16784468943; manifest SHA-256 dffcca6da7264d7528ae9ce8e76aed5c68b9d2efb1f0dab843a85f5f1b8f9501",
+      "source": {
+        "publisher": "World Bank (UNESCO Institute for Statistics; WIPO)",
+        "url": "https://databank.worldbank.org/source/world-development-indicators"
+      },
+      "license": {
+        "name": "CC BY 4.0 (WDI indicator-specific terms; original provider attribution required)",
+        "url": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/world-bank-wdi-european-paradox-innovation-2026-12-14"
     },
     {
       "id": "world-bank-wdi-gdp-resilience-2026-11-26",
