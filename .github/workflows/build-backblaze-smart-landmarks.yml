@@ -1,0 +1,94 @@
+name: Build and verify the Backblaze SMART landmarks
+
+# Extracts the drives in service on 1 January 2024 and 1 January 2025, with their
+# SMART readings, from the two Backblaze Drive Stats zips that hold those days
+# (data_Q1_2024.zip and data_Q1_2025.zip, about 1 GB each), and checks the result against
+# datasets/backblaze-smart-landmarks-2026-12-17/derived. The zips are pinned by size and
+# SHA-256 in external/backblaze-drive-stats/capture-2026-12-14/inventory.json and are not
+# stored here: the job downloads each zip to the runner's temporary directory, checks it
+# against the pin, extracts the landmark day and deletes it. Every later run must reproduce
+# the stored files (the gzip files after decompression). On a push to the acquisition branch,
+# when the stored files do not exist yet, the run commits its first build to that branch for
+# review, as acquire-snapshot.yml does. No secret is used.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ['acquire/backblaze-smart-landmarks']
+    paths: &paths
+      - 'scripts/build_backblaze_smart_landmarks.py'
+      - 'tests/test_build_backblaze_smart_landmarks.py'
+      - 'datasets/backblaze-smart-landmarks-2026-12-17/**'
+      - 'external/backblaze-drive-stats/capture-2026-12-14/inventory.json'
+      - '.github/workflows/build-backblaze-smart-landmarks.yml'
+  pull_request:
+    paths: *paths
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-backblaze-smart-landmarks-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  DATASET: datasets/backblaze-smart-landmarks-2026-12-17
+  INVENTORY: external/backblaze-drive-stats/capture-2026-12-14/inventory.json
+
+jobs:
+  build:
+    if: github.event_name != 'pull_request' || github.head_ref != 'acquire/backblaze-smart-landmarks'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Test the extraction offline
+        run: python -m unittest discover -s tests -p test_build_backblaze_smart_landmarks.py -v
+      - name: Download, check and extract the landmark days
+        shell: bash
+        run: |
+          set -euo pipefail
+          for zip in $(python -I scripts/build_backblaze_smart_landmarks.py --print-zips); do
+            url="$(python -I scripts/build_backblaze_smart_landmarks.py --print-url "$zip")"
+            curl --fail --silent --show-error --location --retry 5 --retry-delay 15 \
+              --output "$RUNNER_TEMP/$zip" "$url"
+            ls -l "$RUNNER_TEMP/$zip"
+            python -I scripts/build_backblaze_smart_landmarks.py --snapshot "$RUNNER_TEMP/$zip" \
+              --inventory "$INVENTORY" --output-dir "$RUNNER_TEMP/built"
+            rm -f "$RUNNER_TEMP/$zip"
+          done
+      - name: Write the profile and compare with the stored files
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -I scripts/build_backblaze_smart_landmarks.py --finish "$RUNNER_TEMP/built" \
+            --compare "$DATASET/derived"
+          sha256sum "$RUNNER_TEMP"/built/*
+      - name: Commit the first build to the acquisition branch
+        if: github.event_name == 'push' && github.ref_name == 'acquire/backblaze-smart-landmarks'
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -e "$DATASET/derived" ]; then
+            echo "Stored files exist; the run above compared them."
+            exit 0
+          fi
+          mkdir -p "$DATASET/derived"
+          cp "$RUNNER_TEMP"/built/* "$DATASET/derived/"
+          git config user.name "Diogo Ribeiro"
+          git config user.email "diogo_dj@hotmail.com"
+          git add "$DATASET/derived"
+          git commit -m "Store the first Backblaze SMART landmarks build"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: backblaze-smart-landmarks
+          path: ${{ runner.temp }}/built/
+          if-no-files-found: warn
+          retention-days: 30
