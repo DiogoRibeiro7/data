@@ -1,0 +1,17 @@
+schema_version: 1
+status: active
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+dataset_id: eurostat-bd-9bd-sz-cl-r2-2026-12-17
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: fa4cf9ad4ffcef7e46110edcf91e147ee10aa9be
+path: datasets/eurostat-bd-9bd-sz-cl-r2-2026-12-17/raw/bd_9bd_sz_cl_r2_cohorts.json
+sha256: a1cd4758dc894117c384a273ddfccb4d4bd19d1c3d5fda8165828737a2baf3e6
+consumer_commit: db77e79bd240c268e064ee1dcf7f7304d563e862
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/blob/db77e79bd240c268e064ee1dcf7f7304d563e862/studies/statistics/survival-analysis-for-data-scientists/parts/frailty-business-demography/inputs.json
+notes: Direct consumption of registry files. Study statistics/survival-analysis-for-data-scientists,
+  part frailty-business-demography, merged in lab pull request 93 and repinned on branch
+  research/survival-frailty-business-demography-repin, reads this JSON-stat file and checks the SHA-256
+  pinned in the linked inputs.json before reading. The study rerun on data main fa4cf9ad4ffcef7e46110edcf91e147ee10aa9be reproduced
+  its results byte for byte, apart from the recorded registry commit.
