@@ -2309,6 +2309,21 @@
       "title": "OECD: statutory minimum wage relative to the mean and the median earnings of full-time employees, all reporting countries, 1960–2025, retrieved 7 December 2026"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "oecd-msti-european-paradox-innovation-2026-12-14",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "oecd-msti-european-paradox-innovation-2026-12-14",
+      "replacement_chain": [
+        "oecd-msti-european-paradox-innovation-2026-12-14"
+      ],
+      "status": "active",
+      "title": "OECD MSTI: European Paradox R&D expenditure supplement, 1995–2024"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -2849,6 +2864,21 @@
       "title": "World Bank WDI: real PPP output and consumption, employment, age composition, inequality and life expectancy, 1995–2025"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "world-bank-wdi-european-paradox-innovation-2026-12-14",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "world-bank-wdi-european-paradox-innovation-2026-12-14",
+      "replacement_chain": [
+        "world-bank-wdi-european-paradox-innovation-2026-12-14"
+      ],
+      "status": "active",
+      "title": "World Bank WDI: European Paradox innovation supplement, 1995–2024"
+    },
+    {
       "active_consumer_count": 2,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -2913,8 +2943,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 112,
-    "active_count": 134,
-    "canonical_dataset_count": 134,
+    "active_count": 136,
+    "canonical_dataset_count": 136,
     "current_consumer_relationship_count": 112,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

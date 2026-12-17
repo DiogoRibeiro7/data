@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **134**
-- Canonical byte-archive eligible: **134**
+- Canonical datasets: **136**
+- Canonical byte-archive eligible: **136**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **211**
 - Legacy packages (metadata-only): **2**
@@ -111,6 +111,7 @@ the recorded upstream licence/terms.
 | `oecd-household-distribution-sector-debt-2026-12-01` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
 | `oecd-migration-employment-portugal-2026-12-05` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
 | `oecd-minimum-to-mean-median-wages-2026-12-07` | eligible | allowed | OECD terms and conditions (re-use with attribution) |
+| `oecd-msti-european-paradox-innovation-2026-12-14` | eligible | allowed | OECD terms section 3 (Data), reuse with attribution subject to source-specific restrictions |
 | `oecd-msti-innovation-convergence-2026-12-07` | eligible | allowed | OECD Terms and Conditions, section 3 (Data): reuse and redistribution with attribution, subject to source-specific restrictions |
 | `oecd-share-prices-bond-yields-cpi` | eligible | allowed | Creative Commons Attribution 4.0 International (OECD open-access policy, July 2024) |
 | `oecd-trade-union-density-eu12-2026-12-02` | eligible | allowed | OECD Terms and Conditions, section 3 (Data): distribution for any purpose with attribution |
@@ -147,6 +148,7 @@ the recorded upstream licence/terms.
 | `world-bank-portugal-gdp-history-2026-12-05` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, attribution required) |
 | `world-bank-wdi-deflators-cpi-productivity-2026-12-07` | eligible | allowed | CC BY 4.0 (WDI indicator-specific terms, original provider attribution required) |
 | `world-bank-wdi-european-paradox-2026-12-09` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, including attribution and provider exceptions) |
+| `world-bank-wdi-european-paradox-innovation-2026-12-14` | eligible | allowed | CC BY 4.0 (WDI indicator-specific terms; original provider attribution required) |
 | `world-bank-wdi-gdp-resilience-2026-11-26` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, including attribution and provider exceptions) |
 | `world-bank-wdi-innovation-convergence-2026-12-07` | eligible | allowed | CC BY 4.0 (WDI indicator-specific terms, original provider attribution required) |
 | `world-bank-wdi-wealth-ranking-conversions-2026-12-11` | eligible | allowed | World Bank WDI indicators CC BY 4.0, subject to data-provider exceptions |

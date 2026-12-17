@@ -176,6 +176,14 @@
       "rationale": "Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-revisions-2010-2019-r-tables-2026-12-16.json. It is a raw input of un-wpp-europe-tidy-2026-12-16, built by scripts/build_un_wpp_europe_tidy.py, and that derived dataset is the one medium-research-lab/population-forecast-backtest reads. No project reads this snapshot directly. Remove this exemption when consumers/ records a project that does."
     },
     {
+      "dataset_id": "world-bank-wdi-european-paradox-innovation-2026-12-14",
+      "rationale": "Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation."
+    },
+    {
+      "dataset_id": "oecd-msti-european-paradox-innovation-2026-12-14",
+      "rationale": "Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation."
+    },
+    {
       "dataset_id": "backblaze-smart-landmarks-2026-12-17",
       "rationale": "Built on 2026-12-17 by build-backblaze-smart-landmarks.yml from data_Q1_2024.zip and data_Q1_2025.zip, pinned in external/backblaze-drive-stats/capture-2026-12-14/inventory.json. medium-research-lab/survival-analysis-for-data-scientists Part 9 reads these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
     }
