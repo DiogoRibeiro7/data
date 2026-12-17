@@ -1,0 +1,10 @@
+{
+  "dataset_id": "census-bds-2023-firm-age-2026-12-17",
+  "external_record": "census-business-dynamics-statistics",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/data/0865d819bf005d552511b756e91c19b2a6d69c19/acquisitions/contracts/census-bds-2023-firm-age-2026-12-17.json",
+  "domain": [
+    "business-demography",
+    "survival"
+  ],
+  "allow_revised": true
+}
