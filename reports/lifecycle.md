@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **130**
-- Active: **130**
+- Canonical datasets: **132**
+- Active: **132**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -30,6 +30,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `boem-gulf-of-mexico-lease-sale-bids-2026-12-02` | active | -- | boem-gulf-of-mexico-lease-sale-bids-2026-12-02 | 1 | 0 |
 | `boem-offshore-wind-lease-sales-2026-12-06` | active | -- | boem-offshore-wind-lease-sales-2026-12-06 | 0 | 0 |
 | `census-acs-housing-costs-msa` | active | -- | census-acs-housing-costs-msa | 1 | 0 |
+| `census-bds-2023-firm-age-2026-12-17` | active | -- | census-bds-2023-firm-age-2026-12-17 | 0 | 0 |
 | `census-state-population-vintage-2020` | active | -- | census-state-population-vintage-2020 | 0 | 0 |
 | `census-state-population-vintage-2025` | active | -- | census-state-population-vintage-2025 | 0 | 0 |
 | `census-state-tax-collections-2025` | active | -- | census-state-tax-collections-2025 | 0 | 0 |
@@ -57,6 +58,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `england-dwelling-stock-tenure-2026-12-14` | active | -- | england-dwelling-stock-tenure-2026-12-14 | 0 | 0 |
 | `ens-stamdataregister-vindkraftanlaeg-2026-12-08` | active | -- | ens-stamdataregister-vindkraftanlaeg-2026-12-08 | 0 | 0 |
 | `european-football-club-control-2026-27` | active | -- | european-football-club-control-2026-27 | 1 | 0 |
+| `eurostat-bd-9bd-sz-cl-r2-2026-12-17` | active | -- | eurostat-bd-9bd-sz-cl-r2-2026-12-17 | 0 | 0 |
 | `eurostat-business-size-self-employment-2026-12-09` | active | -- | eurostat-business-size-self-employment-2026-12-09 | 2 | 0 |
 | `eurostat-debt-adjustment-incidence-2026-12-01` | active | -- | eurostat-debt-adjustment-incidence-2026-12-01 | 3 | 0 |
 | `eurostat-engel-basic-needs-2026-12-06` | active | -- | eurostat-engel-basic-needs-2026-12-06 | 1 | 0 |

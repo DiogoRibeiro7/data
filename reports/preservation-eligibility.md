@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **130**
-- Canonical byte-archive eligible: **130**
+- Canonical datasets: **132**
+- Canonical byte-archive eligible: **132**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **209**
+- External sources (metadata-only): **211**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -26,6 +26,7 @@ the recorded upstream licence/terms.
 | `boem-gulf-of-mexico-lease-sale-bids-2026-12-02` | eligible | allowed | U.S. federal government work (generally public domain) |
 | `boem-offshore-wind-lease-sales-2026-12-06` | eligible | allowed | U.S. federal government work (generally public domain) |
 | `census-acs-housing-costs-msa` | eligible | allowed | U.S. Government work, public domain (17 U.S.C. 105) |
+| `census-bds-2023-firm-age-2026-12-17` | eligible | allowed | US public domain (work of the US federal government, 17 U.S.C. 105) |
 | `census-state-population-vintage-2020` | eligible | allowed | U.S. federal government work (public domain) |
 | `census-state-population-vintage-2025` | eligible | allowed | U.S. federal government work (public domain) |
 | `census-state-tax-collections-2025` | eligible | allowed | U.S. federal government work (public domain) |
@@ -53,6 +54,7 @@ the recorded upstream licence/terms.
 | `england-dwelling-stock-tenure-2026-12-14` | eligible | allowed | Open Government Licence v3.0 |
 | `ens-stamdataregister-vindkraftanlaeg-2026-12-08` | eligible | allowed | Terms of ens.dk: material other than images may be copied free of charge, with Energistyrelsen named as the source and without altering its content |
 | `european-football-club-control-2026-27` | eligible | allowed | CC BY 4.0 |
+| `eurostat-bd-9bd-sz-cl-r2-2026-12-17` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-business-size-self-employment-2026-12-09` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-debt-adjustment-incidence-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-engel-basic-needs-2026-12-06` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |

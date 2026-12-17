@@ -114,6 +114,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "census-bds-2023-firm-age-2026-12-17",
+      "license_name": "US public domain (work of the US federal government, 17 U.S.C. 105)",
+      "metadata_path": "datasets/census-bds-2023-firm-age-2026-12-17/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "US Census Bureau, Business Dynamics Statistics (BDS), 2023 release: firms, employment and firm deaths by firm age, 1978 to 2023, national, by sector and by state (snapshot 2026-12-17)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "census-state-population-vintage-2020",
       "license_name": "U.S. federal government work (public domain)",
       "metadata_path": "datasets/census-state-population-vintage-2020/metadata.yaml",
@@ -354,6 +363,15 @@
       "reason": "canonical metadata explicitly permits redistribution",
       "redistribution": "allowed",
       "title": "Who controls Europe's first-division football clubs, 2026/27: big five leagues and Liga Portugal"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "eurostat-bd-9bd-sz-cl-r2-2026-12-17",
+      "license_name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+      "metadata_path": "datasets/eurostat-bd-9bd-sz-cl-r2-2026-12-17/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Eurostat business demography by size class and NACE Rev. 2 activity (bd_9bd_sz_cl_r2, 2004-2020): enterprise births and the number of each birth cohort still active one to five years later (snapshot 2026-12-17)"
     },
     {
       "byte_archive_eligibility": "eligible",
@@ -1301,6 +1319,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "census-business-dynamics-statistics",
+      "metadata_path": "external/census-business-dynamics-statistics/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "census-cps-basic-monthly",
       "metadata_path": "external/census-cps-basic-monthly/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1513,6 +1537,12 @@
       "byte_archive_eligibility": "metadata-only",
       "id": "ercot-public-reports",
       "metadata_path": "external/ercot-public-reports/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "eurostat-business-demography",
+      "metadata_path": "external/eurostat-business-demography/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -2481,11 +2511,11 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 130,
-    "canonical_dataset_count": 130,
+    "canonical_byte_archive_eligible_count": 132,
+    "canonical_dataset_count": 132,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 209,
-    "external_source_count": 209,
+    "external_metadata_only_count": 211,
+    "external_source_count": 211,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

@@ -1,0 +1,30 @@
+schema_version: 1
+id: eurostat-bd-9bd-sz-cl-r2-2026-12-17
+title: 'Eurostat business demography by size class and NACE Rev. 2 activity (bd_9bd_sz_cl_r2, 2004-2020):
+  enterprise births and the number of each birth cohort still active one to five years later (snapshot
+  2026-12-17)'
+description: Exact upstream files behind the external reference eurostat-business-demography, downloaded
+  on 2026-12-17 in GitHub Actions and checked against the consumer contract, so consumers read immutable
+  bytes instead of the live host. 1 files.
+domain:
+- business-demography
+- survival
+source:
+  publisher: Eurostat (European Commission), from the national business registers (structural business
+    statistics)
+  url: https://ec.europa.eu/eurostat/databrowser/view/bd_9bd_sz_cl_r2/default/table
+  retrieved_at: '2026-12-17'
+  snapshot: 1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/0865d819bf005d552511b756e91c19b2a6d69c19/acquisitions/contracts/eurostat-bd-9bd-sz-cl-r2-2026-12-17.json
+license:
+  name: Eurostat free re-use policy (Commission Decision 2011/833/EU)
+  url: https://ec.europa.eu/eurostat/help/copyright-notice
+  redistribution: allowed
+files:
+- path: raw/bd_9bd_sz_cl_r2_cohorts.json
+  role: raw
+  format: json
+  compression: null
+  sha256: a1cd4758dc894117c384a273ddfccb4d4bd19d1c3d5fda8165828737a2baf3e6
+  source_updated: '2024-01-10T23:00:00+0100'
+  notes: 'Exact upstream file, 456,364 bytes. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bd_9bd_sz_cl_r2?format=JSON&lang=en&sizeclas=TOTAL&indic_sb=V11920&indic_sb=V11941&indic_sb=V11942&indic_sb=V11943&indic_sb=V11944&indic_sb=V11945&nace_r2=B&nace_r2=C&nace_r2=D&nace_r2=E&nace_r2=F&nace_r2=G&nace_r2=H&nace_r2=I&nace_r2=J&nace_r2=K&nace_r2=L&nace_r2=M&nace_r2=N&nace_r2=B-N_X_K642'
+lineage: []
