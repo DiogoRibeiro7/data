@@ -1,0 +1,19 @@
+schema_version: 1
+status: active
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+dataset_id: cps-linked-labour-flows-2026-12-16
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: e7e9247645d903483c956abe781244437186ca01
+path: datasets/cps-linked-labour-flows-2026-12-16/derived/four_month_paths.csv
+sha256: 867b45728927df30763247a21486810a02055a2d8e4ca8636e2d0dca7be56202
+consumer_commit: ace35677c1c70f6ff1cb488ef3d14db41db614fd
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/blob/ace35677c1c70f6ff1cb488ef3d14db41db614fd/studies/statistics/survival-analysis-for-data-scientists/parts/multi-state-labour-flows/inputs.json
+notes: Direct consumption of registry files. Study statistics/survival-analysis-for-data-scientists,
+  part multi-state-labour-flows, merged in lab pull request 91 and repinned on branch
+  research/survival-multi-state-labour-flows-repin, reads all six files of this dataset
+  (monthly_flows.csv, quarterly_flows.csv, four_month_paths.csv, stocks.csv, linkage.csv and
+  cps_flows_profile.json) and checks each SHA-256 pinned in the linked inputs.json before reading it.
+  The path in this record is representative. The study rerun on data main e7e9247645d903483c956abe781244437186ca01 reproduced its
+  results byte for byte, apart from the recorded registry commit.
