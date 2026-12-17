@@ -174,6 +174,18 @@
     {
       "dataset_id": "un-wpp-revisions-2010-2019-r-tables-2026-12-16",
       "rationale": "Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-revisions-2010-2019-r-tables-2026-12-16.json. It is a raw input of un-wpp-europe-tidy-2026-12-16, built by scripts/build_un_wpp_europe_tidy.py, and that derived dataset is the one medium-research-lab/population-forecast-backtest reads. No project reads this snapshot directly. Remove this exemption when consumers/ records a project that does."
+    },
+    {
+      "dataset_id": "census-bds-2023-firm-age-2026-12-17",
+      "rationale": "Acquired on 2026-12-17 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/0865d819bf005d552511b756e91c19b2a6d69c19/acquisitions/contracts/census-bds-2023-firm-age-2026-12-17.json. medium-research-lab/survival-analysis-for-data-scientists switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
+    },
+    {
+      "dataset_id": "eurostat-bd-9bd-sz-cl-r2-2026-12-17",
+      "rationale": "Acquired on 2026-12-17 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/0865d819bf005d552511b756e91c19b2a6d69c19/acquisitions/contracts/eurostat-bd-9bd-sz-cl-r2-2026-12-17.json. medium-research-lab/survival-analysis-for-data-scientists switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
+    },
+    {
+      "dataset_id": "eurostat-bd-9fh-sz-cl-r2-2026-12-17",
+      "rationale": "Acquired on 2026-12-17 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/6e16ac341ff791625277c4fa99fdc1e30bd172d5/acquisitions/contracts/eurostat-bd-9fh-sz-cl-r2-2026-12-17.json. medium-research-lab/survival-analysis-for-data-scientists switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
     }
   ]
 }

@@ -5,21 +5,21 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **130**
-- Canonical files: **1059**
-- Files with verified SHA-256: **1059**
-- Canonical datasets with complete licence metadata: **130**
+- Canonical datasets: **133**
+- Canonical files: **1064**
+- Files with verified SHA-256: **1064**
+- Canonical datasets with complete licence metadata: **133**
 
 ## External sources
 
-- External source records: **209**
-- Redistribution resolved / unresolved: **123 / 86**
+- External source records: **211**
+- Redistribution resolved / unresolved: **125 / 86**
 - Sources pinned to an immutable Git commit: **55**
 
 External source usage annotations:
 
 - Referenced consumer repositories: **86**
-- Source usage references: **201**
+- Source usage references: **203**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -116,8 +116,8 @@ External source usage annotations:
 - Pinned contracts: **109 / 109**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **93**
-- Canonical datasets with zero active consumers: **37**
-- Canonical dataset adoption coverage: **72%**
+- Canonical datasets with zero active consumers: **40**
+- Canonical dataset adoption coverage: **70%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -133,10 +133,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **130**
-- Added since baseline: **128**
+- Current canonical datasets: **133**
+- Added since baseline: **131**
 - Added with active consumers: **91**
-- Added with exemptions: **42**
+- Added with exemptions: **45**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -150,6 +150,7 @@ Datasets added since baseline:
 - `boem-gulf-of-mexico-lease-sale-bids-2026-12-02`
 - `boem-offshore-wind-lease-sales-2026-12-06`
 - `census-acs-housing-costs-msa`
+- `census-bds-2023-firm-age-2026-12-17`
 - `census-state-population-vintage-2020`
 - `census-state-population-vintage-2025`
 - `census-state-tax-collections-2025`
@@ -177,6 +178,8 @@ Datasets added since baseline:
 - `england-dwelling-stock-tenure-2026-12-14`
 - `ens-stamdataregister-vindkraftanlaeg-2026-12-08`
 - `european-football-club-control-2026-27`
+- `eurostat-bd-9bd-sz-cl-r2-2026-12-17`
+- `eurostat-bd-9fh-sz-cl-r2-2026-12-17`
 - `eurostat-business-size-self-employment-2026-12-09`
 - `eurostat-debt-adjustment-incidence-2026-12-01`
 - `eurostat-engel-basic-needs-2026-12-06`
@@ -277,6 +280,7 @@ Adoption exemptions:
 - `bnetza-kraftwerksliste-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/d170b186c1c83e9c8d1292fa46e5d2c48a7a5c40/data_sources/fossil-plant-closures.json. medium-blog/fossil-plant-closures switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `bnetza-onshore-wind-tenders-2026-12-06`: Stored on 2026-12-08 from the verified copies, downloaded on 2026-12-06, of the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/9691e527378f3a84c50d959ec41a027aafbd997a/data_sources/wind-auctions-winners-curse.json. medium-blog/wind-auctions-winners-curse switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `boem-offshore-wind-lease-sales-2026-12-06`: Stored on 2026-12-08 from the verified copies, downloaded on 2026-12-06, of the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/9691e527378f3a84c50d959ec41a027aafbd997a/data_sources/wind-auctions-winners-curse.json. medium-blog/wind-auctions-winners-curse switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `census-bds-2023-firm-age-2026-12-17`: Acquired on 2026-12-17 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/0865d819bf005d552511b756e91c19b2a6d69c19/acquisitions/contracts/census-bds-2023-firm-age-2026-12-17.json. medium-research-lab/survival-analysis-for-data-scientists switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `census-state-population-vintage-2020`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
 - `census-state-population-vintage-2025`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
 - `census-state-tax-collections-2025`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
@@ -290,6 +294,8 @@ Adoption exemptions:
 - `energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/model-swap-tails, medium-blog/post-cutoff-forecasting, medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `england-dwelling-stock-tenure-2026-12-14`: Acquired on 2026-12-14 for pre-registered cointegration tests of long published series. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `ens-stamdataregister-vindkraftanlaeg-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/12e82b56cc0b195da6d3d5049d02353fb8bf0121/data_sources/wind-farm-ageing.json. medium-blog/wind-farm-ageing switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `eurostat-bd-9bd-sz-cl-r2-2026-12-17`: Acquired on 2026-12-17 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/0865d819bf005d552511b756e91c19b2a6d69c19/acquisitions/contracts/eurostat-bd-9bd-sz-cl-r2-2026-12-17.json. medium-research-lab/survival-analysis-for-data-scientists switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `eurostat-bd-9fh-sz-cl-r2-2026-12-17`: Acquired on 2026-12-17 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/6e16ac341ff791625277c4fa99fdc1e30bd172d5/acquisitions/contracts/eurostat-bd-9fh-sz-cl-r2-2026-12-17.json. medium-research-lab/survival-analysis-for-data-scientists switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-farmland-tenure-prices-accounts-2026-12-11`: Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-power-sector-co2-crf1a1a-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eurostat-power-sector-co2-crf1a1a-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `fhfa-state-all-transactions-hpi-2026-12-09`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.

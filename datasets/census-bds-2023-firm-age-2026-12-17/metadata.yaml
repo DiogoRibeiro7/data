@@ -1,0 +1,45 @@
+schema_version: 1
+id: census-bds-2023-firm-age-2026-12-17
+title: 'US Census Bureau, Business Dynamics Statistics (BDS), 2023 release: firms, employment and firm
+  deaths by firm age, 1978 to 2023, national, by sector and by state (snapshot 2026-12-17)'
+description: Exact upstream files behind the external reference census-business-dynamics-statistics, downloaded
+  on 2026-12-17 in GitHub Actions and checked against the consumer contract, so consumers read immutable
+  bytes instead of the live host. 3 files.
+domain:
+- business-demography
+- survival
+source:
+  publisher: US Census Bureau, from the Longitudinal Business Database
+  url: https://www.census.gov/programs-surveys/bds.html
+  retrieved_at: '2026-12-17'
+  snapshot: 3 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/0865d819bf005d552511b756e91c19b2a6d69c19/acquisitions/contracts/census-bds-2023-firm-age-2026-12-17.json
+license:
+  name: US public domain (work of the US federal government, 17 U.S.C. 105)
+  url: https://www.usa.gov/publicdomain/label/1.0/
+  redistribution: allowed
+files:
+- path: raw/bds2023_fa.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 52a36e61791aacfaedc0466a4d9b8c1c94a8b0dfbe05e967840119bf6d5695a1
+  notes: 'Exact upstream file, 86,502 bytes. URL: https://www2.census.gov/programs-surveys/bds/tables/time-series/2023/bds2023_fa.csv
+    No earlier pin: the host is not reachable outside GitHub Actions here, so the acquisition run recorded the size
+    and SHA-256.'
+- path: raw/bds2023_sec_fa.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: 07f3b6c3e34add284c1e5b900605eb6d45b4c22420cc4670ee0a9e0d94661755
+  notes: 'Exact upstream file, 1,463,735 bytes. URL: https://www2.census.gov/programs-surveys/bds/tables/time-series/2023/bds2023_sec_fa.csv
+    No earlier pin: the host is not reachable outside GitHub Actions here, so the acquisition run recorded the size
+    and SHA-256.'
+- path: raw/bds2023_st_fa.csv
+  role: raw
+  format: csv
+  compression: null
+  sha256: adb23fccea76d1cbcc27291b43054f366151f146174979c11b9eeadedd9c679b
+  notes: 'Exact upstream file, 3,776,488 bytes. URL: https://www2.census.gov/programs-surveys/bds/tables/time-series/2023/bds2023_st_fa.csv
+    No earlier pin: the host is not reachable outside GitHub Actions here, so the acquisition run recorded the size
+    and SHA-256.'
+lineage: []

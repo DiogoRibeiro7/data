@@ -1,0 +1,10 @@
+{
+  "dataset_id": "eurostat-bd-9bd-sz-cl-r2-2026-12-17",
+  "external_record": "eurostat-business-demography",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/data/0865d819bf005d552511b756e91c19b2a6d69c19/acquisitions/contracts/eurostat-bd-9bd-sz-cl-r2-2026-12-17.json",
+  "domain": [
+    "business-demography",
+    "survival"
+  ],
+  "allow_revised": true
+}

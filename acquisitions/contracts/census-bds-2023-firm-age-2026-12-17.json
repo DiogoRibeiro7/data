@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "dataset": "census-bds-2023-firm-age-2026-12-17",
+  "layer": "external",
+  "source_release": "US Census Bureau, Business Dynamics Statistics, 2023 release (1978-2023), firm age tables: national, by sector and by state; files dated 2025-09-25. Sizes and SHA-256 are recorded by the acquisition run because the files cannot be fetched outside GitHub Actions.",
+  "source_url": "https://www.census.gov/data/tables/time-series/adrm/bds-firm-establishment-characteristics.html",
+  "files": [
+    {"path": "raw/bds2023_fa.csv", "url": "https://www2.census.gov/programs-surveys/bds/tables/time-series/2023/bds2023_fa.csv", "bytes": null, "sha256": null},
+    {"path": "raw/bds2023_sec_fa.csv", "url": "https://www2.census.gov/programs-surveys/bds/tables/time-series/2023/bds2023_sec_fa.csv", "bytes": null, "sha256": null},
+    {"path": "raw/bds2023_st_fa.csv", "url": "https://www2.census.gov/programs-surveys/bds/tables/time-series/2023/bds2023_st_fa.csv", "bytes": null, "sha256": null}
+  ]
+}
