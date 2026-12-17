@@ -111,13 +111,13 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **5**
-- Active canonical relationships: **107**
+- Active canonical relationships: **109**
 - Deprecated relationships: **0**
-- Pinned contracts: **107 / 107**
+- Pinned contracts: **109 / 109**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **91**
-- Canonical datasets with zero active consumers: **42**
-- Canonical dataset adoption coverage: **68%**
+- Canonical datasets with >=1 active consumer: **93**
+- Canonical datasets with zero active consumers: **40**
+- Canonical dataset adoption coverage: **70%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -135,8 +135,8 @@ Active consumers:
 - Baseline canonical datasets: **2**
 - Current canonical datasets: **133**
 - Added since baseline: **131**
-- Added with active consumers: **89**
-- Added with exemptions: **47**
+- Added with active consumers: **91**
+- Added with exemptions: **45**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -284,7 +284,6 @@ Adoption exemptions:
 - `census-state-population-vintage-2020`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
 - `census-state-population-vintage-2025`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
 - `census-state-tax-collections-2025`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
-- `cps-linked-labour-flows-2026-12-16`: Built on 2026-12-16 by build-cps-labour-flows.yml from the 32 CPS basic monthly files pinned in external/census-cps-basic-monthly/capture-2026-12-16/inventory.json. medium-research-lab/survival-analysis-for-data-scientists Part 7 reads these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `desnz-final-uk-ghg-emissions-1990-2024-by-source`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/desnz-final-uk-ghg-emissions-1990-2024-by-source.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eia-860-generators-2025-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/d170b186c1c83e9c8d1292fa46e5d2c48a7a5c40/data_sources/fossil-plant-closures.json. medium-blog/fossil-plant-closures, medium-blog/wind-farm-ageing switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eia-923-generation-2025-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/12e82b56cc0b195da6d3d5049d02353fb8bf0121/data_sources/wind-farm-ageing.json. medium-blog/wind-farm-ageing switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
@@ -298,7 +297,6 @@ Adoption exemptions:
 - `eurostat-bd-9bd-sz-cl-r2-2026-12-17`: Acquired on 2026-12-17 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/0865d819bf005d552511b756e91c19b2a6d69c19/acquisitions/contracts/eurostat-bd-9bd-sz-cl-r2-2026-12-17.json. medium-research-lab/survival-analysis-for-data-scientists switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-bd-9fh-sz-cl-r2-2026-12-17`: Acquired on 2026-12-17 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/6e16ac341ff791625277c4fa99fdc1e30bd172d5/acquisitions/contracts/eurostat-bd-9fh-sz-cl-r2-2026-12-17.json. medium-research-lab/survival-analysis-for-data-scientists switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-farmland-tenure-prices-accounts-2026-12-11`: Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
-- `eurostat-lfsi-long-q-2026-12-16`: Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/2a0ab753312f86c5d43fc5999bf5d39d2bb6659f/acquisitions/contracts/eurostat-lfsi-long-q-2026-12-16.json. medium-research-lab/survival-analysis-for-data-scientists switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-power-sector-co2-crf1a1a-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eurostat-power-sector-co2-crf1a1a-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `fhfa-state-all-transactions-hpi-2026-12-09`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
 - `geonames-cities15000-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/346d606647741ec3fb46b3c2bd0eb029161a5412/data_sources/geonames-cities15000.json. medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.

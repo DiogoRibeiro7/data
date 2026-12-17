@@ -583,6 +583,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "cps-linked-labour-flows-2026-12-16",
+          "path": "datasets/cps-linked-labour-flows-2026-12-16/derived/four_month_paths.csv",
+          "registry_commit": "e7e9247645d903483c956abe781244437186ca01",
+          "sha256": "867b45728927df30763247a21486810a02055a2d8e4ca8636e2d0dca7be56202",
+          "status": "active"
+        },
+        {
           "dataset_id": "dgfip-dmto-rate-table-2025-04-01-archived",
           "path": "datasets/dgfip-dmto-rate-table-2025-04-01-archived/raw/nid_11316_dmto_2025-04-01.pdf",
           "registry_commit": "fbc707f367109289a2373a6391800cb266578e83",
@@ -671,6 +678,13 @@
           "path": "datasets/eurostat-hicp-constant-tax-2026-12-08/raw/prc_hicp_cind_1.json",
           "registry_commit": "0c5ae37bbcaf4c647687e981531585b7f0f88da9",
           "sha256": "8bf656e45525e2bcd2a76f60776324428e1c4b501c497f863a161dc06efd7e38",
+          "status": "active"
+        },
+        {
+          "dataset_id": "eurostat-lfsi-long-q-2026-12-16",
+          "path": "datasets/eurostat-lfsi-long-q-2026-12-16/raw/lfsi_long_q.json",
+          "registry_commit": "e7e9247645d903483c956abe781244437186ca01",
+          "sha256": "6c3064229abb5c7e96d3a6c9758f857877d1f5e135fc00819a51ce5cd308d513",
           "status": "active"
         },
         {
@@ -820,6 +834,18 @@
           "path": "datasets/census-acs-housing-costs-msa/raw/acsdt1y2023-b25077.dat",
           "registry_commit": "547c25d42b5607c6c29fc60918b8fb74b42d5b2e",
           "sha256": "c39987ce683bc4ac8d5831ac9fb67cbcdfaa9bbb81193bc3af4582ad97353723",
+          "status": "active"
+        }
+      ]
+    },
+    "cps-linked-labour-flows-2026-12-16": {
+      "consumers": [
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/cps-linked-labour-flows-2026-12-16/derived/four_month_paths.csv",
+          "registry_commit": "e7e9247645d903483c956abe781244437186ca01",
+          "sha256": "867b45728927df30763247a21486810a02055a2d8e4ca8636e2d0dca7be56202",
           "status": "active"
         }
       ]
@@ -1200,6 +1226,18 @@
           "path": "datasets/eurostat-income-consumption-wealth-2026-12-01/raw/icw_sr_10.json",
           "registry_commit": "9ab77217ba0778ba82bbb1f2b50f490535a1b645",
           "sha256": "d10c86e514cc2b90ef3012cbc443fdf6a3538b2db7c0890bdef8a4112b4bee26",
+          "status": "active"
+        }
+      ]
+    },
+    "eurostat-lfsi-long-q-2026-12-16": {
+      "consumers": [
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/eurostat-lfsi-long-q-2026-12-16/raw/lfsi_long_q.json",
+          "registry_commit": "e7e9247645d903483c956abe781244437186ca01",
+          "sha256": "6c3064229abb5c7e96d3a6c9758f857877d1f5e135fc00819a51ce5cd308d513",
           "status": "active"
         }
       ]

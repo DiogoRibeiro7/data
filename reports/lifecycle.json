@@ -643,6 +643,14 @@
     {
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "cps-linked-labour-flows-2026-12-16",
+      "preferred_dataset_id": "cps-linked-labour-flows-2026-12-16",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
       "dataset_id": "dgfip-dmto-rate-table-2025-04-01-archived",
       "preferred_dataset_id": "dgfip-dmto-rate-table-2025-04-01-archived",
       "rationale": null,
@@ -741,6 +749,14 @@
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
       "dataset_id": "eurostat-hicp-constant-tax-2026-12-08",
       "preferred_dataset_id": "eurostat-hicp-constant-tax-2026-12-08",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-lfsi-long-q-2026-12-16",
+      "preferred_dataset_id": "eurostat-lfsi-long-q-2026-12-16",
       "rationale": null,
       "status": "current"
     },
@@ -1054,7 +1070,7 @@
       "title": "US Census historical state government tax collections, 2025 release"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -1654,7 +1670,7 @@
       "title": "Eurostat: joint distribution of income, consumption and wealth (propensity to consume and resource shares by quantile), 2010, 2015, 2020"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -2857,10 +2873,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 107,
+    "active_consumer_relationship_count": 109,
     "active_count": 133,
     "canonical_dataset_count": 133,
-    "current_consumer_relationship_count": 107,
+    "current_consumer_relationship_count": 109,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,

@@ -961,6 +961,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "ace35677c1c70f6ff1cb488ef3d14db41db614fd",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "cps-linked-labour-flows-2026-12-16",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/ace35677c1c70f6ff1cb488ef3d14db41db614fd/studies/statistics/survival-analysis-for-data-scientists/parts/multi-state-labour-flows/inputs.json",
+      "path": "datasets/cps-linked-labour-flows-2026-12-16/derived/four_month_paths.csv",
+      "registry_commit": "e7e9247645d903483c956abe781244437186ca01",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "867b45728927df30763247a21486810a02055a2d8e4ca8636e2d0dca7be56202",
+      "status": "active"
+    },
+    {
       "consumer_commit": "bde18582a35978a3b59b2497c7306d9a243bceb0",
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
@@ -1114,6 +1126,18 @@
       "registry_commit": "0c5ae37bbcaf4c647687e981531585b7f0f88da9",
       "registry_repository": "DiogoRibeiro7/data",
       "sha256": "8bf656e45525e2bcd2a76f60776324428e1c4b501c497f863a161dc06efd7e38",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "ace35677c1c70f6ff1cb488ef3d14db41db614fd",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-lfsi-long-q-2026-12-16",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/ace35677c1c70f6ff1cb488ef3d14db41db614fd/studies/statistics/survival-analysis-for-data-scientists/parts/multi-state-labour-flows/inputs.json",
+      "path": "datasets/eurostat-lfsi-long-q-2026-12-16/raw/lfsi_long_q.json",
+      "registry_commit": "e7e9247645d903483c956abe781244437186ca01",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "6c3064229abb5c7e96d3a6c9758f857877d1f5e135fc00819a51ce5cd308d513",
       "status": "active"
     },
     {

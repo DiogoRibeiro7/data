@@ -8,8 +8,8 @@ and the committed consumer catalog. Do not edit it by hand.
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **107**
-- Current consumer relationships: **107**
+- Active consumer relationships: **109**
+- Current consumer relationships: **109**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -34,7 +34,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `census-state-population-vintage-2020` | active | -- | census-state-population-vintage-2020 | 0 | 0 |
 | `census-state-population-vintage-2025` | active | -- | census-state-population-vintage-2025 | 0 | 0 |
 | `census-state-tax-collections-2025` | active | -- | census-state-tax-collections-2025 | 0 | 0 |
-| `cps-linked-labour-flows-2026-12-16` | active | -- | cps-linked-labour-flows-2026-12-16 | 0 | 0 |
+| `cps-linked-labour-flows-2026-12-16` | active | -- | cps-linked-labour-flows-2026-12-16 | 1 | 0 |
 | `desnz-final-uk-ghg-emissions-1990-2024-by-source` | active | -- | desnz-final-uk-ghg-emissions-1990-2024-by-source | 0 | 0 |
 | `detroit-berlin-techno-heritage-2026-12-02` | active | -- | detroit-berlin-techno-heritage-2026-12-02 | 1 | 0 |
 | `dgfip-dmto-rate-table-2025-04-01-archived` | active | -- | dgfip-dmto-rate-table-2025-04-01-archived | 1 | 0 |
@@ -74,7 +74,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-government-subsector-accounts-2026-12-01` | active | -- | eurostat-government-subsector-accounts-2026-12-01 | 1 | 0 |
 | `eurostat-hicp-constant-tax-2026-12-08` | active | -- | eurostat-hicp-constant-tax-2026-12-08 | 1 | 0 |
 | `eurostat-income-consumption-wealth-2026-12-01` | active | -- | eurostat-income-consumption-wealth-2026-12-01 | 1 | 0 |
-| `eurostat-lfsi-long-q-2026-12-16` | active | -- | eurostat-lfsi-long-q-2026-12-16 | 0 | 0 |
+| `eurostat-lfsi-long-q-2026-12-16` | active | -- | eurostat-lfsi-long-q-2026-12-16 | 1 | 0 |
 | `eurostat-material-use` | active | -- | eurostat-material-use | 1 | 0 |
 | `eurostat-payroll-contribution-shift-2026-12-08` | active | -- | eurostat-payroll-contribution-shift-2026-12-08 | 1 | 0 |
 | `eurostat-portugal-births-age-groups-2026-12-02` | active | -- | eurostat-portugal-births-age-groups-2026-12-02 | 1 | 0 |
@@ -243,6 +243,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `world-bank-wdi-innovation-convergence-2026-12-07` | current | `world-bank-wdi-innovation-convergence-2026-12-07` | -- |
 | `medium-blog` | `world-bank-wgi-2026-12-01` | current | `world-bank-wgi-2026-12-01` | -- |
 | `medium-research-lab` | `backblaze-drive-stats-lifetimes-2026-12-14` | current | `backblaze-drive-stats-lifetimes-2026-12-14` | -- |
+| `medium-research-lab` | `cps-linked-labour-flows-2026-12-16` | current | `cps-linked-labour-flows-2026-12-16` | -- |
 | `medium-research-lab` | `dgfip-dmto-rate-table-2025-04-01-archived` | current | `dgfip-dmto-rate-table-2025-04-01-archived` | -- |
 | `medium-research-lab` | `dgfip-dmto-rate-table-2025-05-01-archived` | current | `dgfip-dmto-rate-table-2025-05-01-archived` | -- |
 | `medium-research-lab` | `dgfip-dmto-rate-table-2025-06-01-archived` | current | `dgfip-dmto-rate-table-2025-06-01-archived` | -- |
@@ -256,6 +257,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-research-lab` | `eurostat-debt-adjustment-incidence-2026-12-01` | current | `eurostat-debt-adjustment-incidence-2026-12-01` | -- |
 | `medium-research-lab` | `eurostat-government-spending-gdp-2026-11-28` | current | `eurostat-government-spending-gdp-2026-11-28` | -- |
 | `medium-research-lab` | `eurostat-hicp-constant-tax-2026-12-08` | current | `eurostat-hicp-constant-tax-2026-12-08` | -- |
+| `medium-research-lab` | `eurostat-lfsi-long-q-2026-12-16` | current | `eurostat-lfsi-long-q-2026-12-16` | -- |
 | `medium-research-lab` | `eurostat-payroll-contribution-shift-2026-12-08` | current | `eurostat-payroll-contribution-shift-2026-12-08` | -- |
 | `medium-research-lab` | `eurostat-portugal-population-revision-2026-12-05` | current | `eurostat-portugal-population-revision-2026-12-05` | -- |
 | `medium-research-lab` | `eurostat-unemployment-gross-debt-2026-12-08` | current | `eurostat-unemployment-gross-debt-2026-12-08` | -- |

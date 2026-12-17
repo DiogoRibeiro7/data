@@ -1,0 +1,17 @@
+schema_version: 1
+status: active
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+dataset_id: eurostat-lfsi-long-q-2026-12-16
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: e7e9247645d903483c956abe781244437186ca01
+path: datasets/eurostat-lfsi-long-q-2026-12-16/raw/lfsi_long_q.json
+sha256: 6c3064229abb5c7e96d3a6c9758f857877d1f5e135fc00819a51ce5cd308d513
+consumer_commit: ace35677c1c70f6ff1cb488ef3d14db41db614fd
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/blob/ace35677c1c70f6ff1cb488ef3d14db41db614fd/studies/statistics/survival-analysis-for-data-scientists/parts/multi-state-labour-flows/inputs.json
+notes: Direct consumption of registry files. Study statistics/survival-analysis-for-data-scientists,
+  part multi-state-labour-flows, merged in lab pull request 91 and repinned on branch
+  research/survival-multi-state-labour-flows-repin, reads this JSON-stat file and checks the SHA-256
+  pinned in the linked inputs.json before reading it. The study rerun on data main e7e9247645d903483c956abe781244437186ca01 reproduced
+  its results byte for byte, apart from the recorded registry commit.
