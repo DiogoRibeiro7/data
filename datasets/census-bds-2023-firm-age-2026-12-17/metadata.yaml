@@ -24,19 +24,22 @@ files:
   compression: null
   sha256: 52a36e61791aacfaedc0466a4d9b8c1c94a8b0dfbe05e967840119bf6d5695a1
   notes: 'Exact upstream file, 86,502 bytes. URL: https://www2.census.gov/programs-surveys/bds/tables/time-series/2023/bds2023_fa.csv
-    Differs from the consumer''s earlier pin None.'
+    No earlier pin: the host is not reachable outside GitHub Actions here, so the acquisition run recorded the size
+    and SHA-256.'
 - path: raw/bds2023_sec_fa.csv
   role: raw
   format: csv
   compression: null
   sha256: 07f3b6c3e34add284c1e5b900605eb6d45b4c22420cc4670ee0a9e0d94661755
   notes: 'Exact upstream file, 1,463,735 bytes. URL: https://www2.census.gov/programs-surveys/bds/tables/time-series/2023/bds2023_sec_fa.csv
-    Differs from the consumer''s earlier pin None.'
+    No earlier pin: the host is not reachable outside GitHub Actions here, so the acquisition run recorded the size
+    and SHA-256.'
 - path: raw/bds2023_st_fa.csv
   role: raw
   format: csv
   compression: null
   sha256: adb23fccea76d1cbcc27291b43054f366151f146174979c11b9eeadedd9c679b
   notes: 'Exact upstream file, 3,776,488 bytes. URL: https://www2.census.gov/programs-surveys/bds/tables/time-series/2023/bds2023_st_fa.csv
-    Differs from the consumer''s earlier pin None.'
+    No earlier pin: the host is not reachable outside GitHub Actions here, so the acquisition run recorded the size
+    and SHA-256.'
 lineage: []

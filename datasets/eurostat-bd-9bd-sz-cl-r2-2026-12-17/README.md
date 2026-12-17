@@ -13,3 +13,9 @@ Consumers used to download these files from the live host, which can change or r
 ## Consumers
 
 `medium-research-lab/survival-analysis-for-data-scientists`, through the contract named in `metadata.yaml`. See `consumers/`.
+
+## Data notes
+
+- One JSON-stat 2.0 response: dimensions `freq`, `indic_sb` (`V11920` births in t, `V11941` to `V11945` enterprises born in t-1 to t-5 still active in t), `sizeclas` (`TOTAL`), `nace_r2` (sections B to N and `B-N_X_K642`), `geo` (40 codes) and `time` (2004 to 2020). 32,855 values are present.
+- A cohort born in year c is followed through `V11920` in c and `V1194k` in c+k. 3,102 country, section and cohort combinations have births and all five survivor counts. In 103 of them a survivor count is higher than the one before, which reactivations and late registrations can produce.
+- Status flags mark provisional values (`p`), breaks (`b`), estimates (`e`), differing definitions (`d`), low reliability (`u`) and confidential cells (`C`).
