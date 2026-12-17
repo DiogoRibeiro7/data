@@ -1,0 +1,24 @@
+schema_version: 1
+status: external-reference
+id: eurostat-business-demography
+title: 'Eurostat business demography by size class and NACE Rev. 2 activity (bd_9bd_sz_cl_r2, 2004-2020): enterprise births
+  and the number of each birth cohort still active one to five years later'
+publisher: Eurostat (European Commission), from the national business registers (structural business statistics)
+source_url: https://ec.europa.eu/eurostat/databrowser/view/bd_9bd_sz_cl_r2/default/table
+license:
+  name: Eurostat free re-use policy (Commission Decision 2011/833/EU)
+  url: https://ec.europa.eu/eurostat/help/copyright-notice
+redistribution: allowed
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: allowed
+  attribution_required: true
+  note: One JSON-stat 2.0 response of 456,364 bytes from the final vintage of the table (updated 2024-01-10), filtered to
+    the size class total, the NACE sections B to N and the business economy except holding companies (B-N_X_K642), and
+    six indicators, births of enterprises in t (V11920) and enterprises newly born in t-1 to t-5 having survived to t
+    (V11941 to V11945), for the EU aggregates, the member states, Iceland, Norway, Switzerland, the United Kingdom and
+    four candidate countries, 2004 to 2020. The table was discontinued after the 2021 change in the business statistics
+    regulation (its successor is bd_size), so the snapshot is stable.
+consumers:
+- medium-research-lab/survival-analysis-for-data-scientists

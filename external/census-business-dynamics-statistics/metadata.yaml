@@ -1,0 +1,24 @@
+schema_version: 1
+status: external-reference
+id: census-business-dynamics-statistics
+title: 'US Census Bureau, Business Dynamics Statistics (BDS), 2023 release: firms, employment and firm deaths by firm age,
+  1978 to 2023, national, by sector and by state'
+publisher: US Census Bureau, from the Longitudinal Business Database
+source_url: https://www.census.gov/programs-surveys/bds.html
+license:
+  name: US public domain (work of the US federal government, 17 U.S.C. 105)
+  url: https://www.usa.gov/publicdomain/label/1.0/
+redistribution: public-domain-federal-work
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: public-domain-federal-work
+  attribution_required: false
+  note: Three CSV tables of the 2023 release, firm age (bds2023_fa.csv), firm age by sector (bds2023_sec_fa.csv) and firm
+    age by state (bds2023_st_fa.csv), dated 2025-09-25, with firm counts, employment, establishment and job flows and
+    firm deaths by year and firm age class (0, 1, 2, 3, 4, 5, 6 to 10, 11 to 15, 16 to 20, 21 to 25, 26 and over, left
+    censored). The tables are aggregates of the confidential Longitudinal Business Database with noise added by the
+    Census Bureau. The files cannot be fetched outside GitHub Actions here, so their sizes and SHA-256 are recorded
+    by the acquisition run.
+consumers:
+- medium-research-lab/survival-analysis-for-data-scientists
