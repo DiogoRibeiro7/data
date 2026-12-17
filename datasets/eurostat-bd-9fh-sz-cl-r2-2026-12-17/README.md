@@ -13,3 +13,9 @@ Consumers used to download these files from the live host, which can change or r
 ## Consumers
 
 `medium-research-lab/survival-analysis-for-data-scientists`, through the contract named in `metadata.yaml`. See `consumers/`.
+
+## Data notes
+
+- One JSON-stat 2.0 response from the employer table: dimensions `freq`, `indic_sb` (`V11920` employer births in t, `V11941` to `V11945` of those still active employers in t+1 to t+5), `sizeclas` (`TOTAL`), `nace_r2` (sections B to N and `B-N_X_K642`), `geo` (33 codes) and `time` (2004 to 2020). 24,557 values are present.
+- An employer birth is the birth of an enterprise with at least one employee, or a former non-employer that takes on its first employee. 2,082 single-country combinations of section and cohort have births and all five survivor counts. In 21 of them a survivor count is higher than the one before.
+- Status flags as in the all-enterprise table: provisional (`p`), break (`b`), estimate (`e`), differing definition (`d`), low reliability (`u`) and confidential (`C`).
