@@ -1,0 +1,63 @@
+name: Register reviewed European Paradox innovation snapshots
+
+# One review branch only. No provider requests, secrets or writes to main.
+on:
+  push:
+    branches: [register/european-paradox-innovation-2026-12-14]
+    paths:
+      - scripts/promote_reviewed_innovation.py
+      - tests/test_promote_reviewed_innovation.py
+      - .github/workflows/register-reviewed-innovation.yml
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: register-reviewed-european-paradox-innovation
+  cancel-in-progress: false
+
+jobs:
+  register:
+    if: github.ref == 'refs/heads/register/european-paradox-innovation-2026-12-14'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Install existing registry dependencies
+        run: |
+          python -m pip install -r requirements-dev.txt
+          python -m pip install -e .
+      - name: Validate registration logic offline
+        run: python -m unittest discover -s tests -p test_promote_reviewed_innovation.py -v
+      - name: Retrieve retained acquisition artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          gh run download 49343417713 --name innovation-european-paradox-wdi-candidate --dir "$RUNNER_TEMP/reviewed-wdi"
+          gh run download 49343417713 --name innovation-european-paradox-oecd-candidate --dir "$RUNNER_TEMP/reviewed-oecd"
+      - name: Verify and stage reviewed snapshots
+        run: |
+          python scripts/promote_reviewed_innovation.py --wdi "$RUNNER_TEMP/reviewed-wdi" --oecd "$RUNNER_TEMP/reviewed-oecd"
+          python scripts/source_vintage.py --check
+      - name: Regenerate and validate in workspace
+        run: |
+          python scripts/regenerate_all.py
+          python -m unittest discover -s tests -v
+          python scripts/validate_repository.py
+      - name: Commit only canonical inputs to review branch
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .gitattributes reports/canonical-adoption-policy.json \
+            datasets/world-bank-wdi-european-paradox-innovation-2026-12-14 \
+            datasets/oecd-msti-european-paradox-innovation-2026-12-14
+          git diff --cached --stat
+          git commit -m "Register exact reviewed European Paradox innovation supplements"
+          git push origin HEAD:refs/heads/register/european-paradox-innovation-2026-12-14
