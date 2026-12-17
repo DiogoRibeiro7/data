@@ -375,6 +375,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "eurostat-bd-9fh-sz-cl-r2-2026-12-17",
+      "license_name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+      "metadata_path": "datasets/eurostat-bd-9fh-sz-cl-r2-2026-12-17/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Eurostat business demography by size class and NACE Rev. 2 activity (bd_9bd_sz_cl_r2, 2004-2020): enterprise births and the number of each birth cohort still active one to five years later (snapshot 2026-12-17)"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "eurostat-business-size-self-employment-2026-12-09",
       "license_name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
       "metadata_path": "datasets/eurostat-business-size-self-employment-2026-12-09/metadata.yaml",
@@ -2511,8 +2520,8 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 132,
-    "canonical_dataset_count": 132,
+    "canonical_byte_archive_eligible_count": 133,
+    "canonical_dataset_count": 133,
     "canonical_metadata_only_count": 0,
     "external_metadata_only_count": 211,
     "external_source_count": 211,

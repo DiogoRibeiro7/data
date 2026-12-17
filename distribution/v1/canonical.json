@@ -825,6 +825,26 @@
       "path": "datasets/eurostat-bd-9bd-sz-cl-r2-2026-12-17"
     },
     {
+      "id": "eurostat-bd-9fh-sz-cl-r2-2026-12-17",
+      "title": "Eurostat business demography by size class and NACE Rev. 2 activity (bd_9bd_sz_cl_r2, 2004-2020): enterprise births and the number of each birth cohort still active one to five years later (snapshot 2026-12-17)",
+      "description": "Exact upstream files behind the external reference eurostat-business-demography, downloaded on 2026-12-17 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
+      "domain": [
+        "business-demography",
+        "survival"
+      ],
+      "snapshot": "1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/6e16ac341ff791625277c4fa99fdc1e30bd172d5/acquisitions/contracts/eurostat-bd-9fh-sz-cl-r2-2026-12-17.json",
+      "source": {
+        "publisher": "Eurostat (European Commission), from the national business registers (structural business statistics)",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/bd_9bd_sz_cl_r2/default/table"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-bd-9fh-sz-cl-r2-2026-12-17"
+    },
+    {
       "id": "eurostat-business-size-self-employment-2026-12-09",
       "title": "Eurostat: structural business statistics by employment size class (2008-2020 and from 2021), LFS self-employment and employment by NACE section, and population aged 15-64, EU-27, retrieved 9 December 2026",
       "description": "Eight Eurostat API responses kept byte for byte: the four structural business statistics tables by employment size class for 2008 to 2020 (industry, construction, distributive trades, services), the size-class table compiled from 2021 under the European business statistics regulation, Labour Force Survey self-employment with and without employees and employment by NACE section, and population aged 15 to 64, for the 27 member states. Snapshotted for a study of market concentration and the owners of their own work, because no registry snapshot holds business statistics by size class or self-employment by industry, and the API serves only the current vintage.\n",

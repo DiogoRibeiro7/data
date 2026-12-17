@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **132**
-- Canonical files: **1063**
-- Files with verified SHA-256: **1063**
-- Canonical datasets with complete licence metadata: **132**
+- Canonical datasets: **133**
+- Canonical files: **1064**
+- Files with verified SHA-256: **1064**
+- Canonical datasets with complete licence metadata: **133**
 
 ## External sources
 
@@ -116,8 +116,8 @@ External source usage annotations:
 - Pinned contracts: **107 / 107**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **91**
-- Canonical datasets with zero active consumers: **41**
-- Canonical dataset adoption coverage: **69%**
+- Canonical datasets with zero active consumers: **42**
+- Canonical dataset adoption coverage: **68%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -133,10 +133,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **132**
-- Added since baseline: **130**
+- Current canonical datasets: **133**
+- Added since baseline: **131**
 - Added with active consumers: **89**
-- Added with exemptions: **46**
+- Added with exemptions: **47**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -179,6 +179,7 @@ Datasets added since baseline:
 - `ens-stamdataregister-vindkraftanlaeg-2026-12-08`
 - `european-football-club-control-2026-27`
 - `eurostat-bd-9bd-sz-cl-r2-2026-12-17`
+- `eurostat-bd-9fh-sz-cl-r2-2026-12-17`
 - `eurostat-business-size-self-employment-2026-12-09`
 - `eurostat-debt-adjustment-incidence-2026-12-01`
 - `eurostat-engel-basic-needs-2026-12-06`
@@ -295,6 +296,7 @@ Adoption exemptions:
 - `england-dwelling-stock-tenure-2026-12-14`: Acquired on 2026-12-14 for pre-registered cointegration tests of long published series. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `ens-stamdataregister-vindkraftanlaeg-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/12e82b56cc0b195da6d3d5049d02353fb8bf0121/data_sources/wind-farm-ageing.json. medium-blog/wind-farm-ageing switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-bd-9bd-sz-cl-r2-2026-12-17`: Acquired on 2026-12-17 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/0865d819bf005d552511b756e91c19b2a6d69c19/acquisitions/contracts/eurostat-bd-9bd-sz-cl-r2-2026-12-17.json. medium-research-lab/survival-analysis-for-data-scientists switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `eurostat-bd-9fh-sz-cl-r2-2026-12-17`: Acquired on 2026-12-17 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/6e16ac341ff791625277c4fa99fdc1e30bd172d5/acquisitions/contracts/eurostat-bd-9fh-sz-cl-r2-2026-12-17.json. medium-research-lab/survival-analysis-for-data-scientists switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-farmland-tenure-prices-accounts-2026-12-11`: Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-lfsi-long-q-2026-12-16`: Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/2a0ab753312f86c5d43fc5999bf5d39d2bb6659f/acquisitions/contracts/eurostat-lfsi-long-q-2026-12-16.json. medium-research-lab/survival-analysis-for-data-scientists switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-power-sector-co2-crf1a1a-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eurostat-power-sector-co2-crf1a1a-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.

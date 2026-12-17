@@ -1429,6 +1429,21 @@
       "title": "Eurostat business demography by size class and NACE Rev. 2 activity (bd_9bd_sz_cl_r2, 2004-2020): enterprise births and the number of each birth cohort still active one to five years later (snapshot 2026-12-17)"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eurostat-bd-9fh-sz-cl-r2-2026-12-17",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-bd-9fh-sz-cl-r2-2026-12-17",
+      "replacement_chain": [
+        "eurostat-bd-9fh-sz-cl-r2-2026-12-17"
+      ],
+      "status": "active",
+      "title": "Eurostat business demography by size class and NACE Rev. 2 activity (bd_9bd_sz_cl_r2, 2004-2020): enterprise births and the number of each birth cohort still active one to five years later (snapshot 2026-12-17)"
+    },
+    {
       "active_consumer_count": 2,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -2843,8 +2858,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 107,
-    "active_count": 132,
-    "canonical_dataset_count": 132,
+    "active_count": 133,
+    "canonical_dataset_count": 133,
     "current_consumer_relationship_count": 107,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
