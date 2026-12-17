@@ -186,6 +186,10 @@
     {
       "dataset_id": "eurostat-bd-9fh-sz-cl-r2-2026-12-17",
       "rationale": "Acquired on 2026-12-17 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/6e16ac341ff791625277c4fa99fdc1e30bd172d5/acquisitions/contracts/eurostat-bd-9fh-sz-cl-r2-2026-12-17.json. medium-research-lab/survival-analysis-for-data-scientists switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
+    },
+    {
+      "dataset_id": "backblaze-smart-landmarks-2026-12-17",
+      "rationale": "Built on 2026-12-17 by build-backblaze-smart-landmarks.yml from data_Q1_2024.zip and data_Q1_2025.zip, pinned in external/backblaze-drive-stats/capture-2026-12-14/inventory.json. medium-research-lab/survival-analysis-for-data-scientists Part 9 reads these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
     }
   ]
 }

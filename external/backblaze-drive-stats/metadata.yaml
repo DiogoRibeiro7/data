@@ -24,7 +24,9 @@ usage:
     they stay upstream. Their sizes and SHA-256 are pinned in
     capture-2026-12-14/inventory.json, and the workflow
     build-backblaze-drive-lifetimes.yml downloads, checks and reduces them to the
-    per-drive dataset backblaze-drive-stats-lifetimes-2026-12-14. Backblaze asks to be
+    per-drive dataset backblaze-drive-stats-lifetimes-2026-12-14, and
+    build-backblaze-smart-landmarks.yml extracts the drives and SMART readings of
+    1 January 2024 and 1 January 2025 to backblaze-smart-landmarks-2026-12-17. Backblaze asks to be
     cited as the source and does not allow the data itself to be sold.
 consumers:
   - medium-research-lab/survival-analysis-for-data-scientists

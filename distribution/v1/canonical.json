@@ -46,6 +46,29 @@
       "path": "datasets/backblaze-drive-stats-lifetimes-2026-12-14"
     },
     {
+      "id": "backblaze-smart-landmarks-2026-12-17",
+      "title": "Backblaze Drive Stats on two landmark days, 1 January 2024 and 1 January 2025: every drive in service with its model, capacity, location and 27 raw SMART attributes, 274,660 and 304,957 drives",
+      "description": "The daily Backblaze Drive Stats rows of 1 January 2024 (from data_Q1_2024.zip) and 1 January 2025 (from data_Q1_2025.zip), one row per drive, with the model, capacity, the failure flag of that day, the data centre fields (datacenter, cluster_id, vault_id, pod_id) and the raw values of 27 SMART attributes (1, 3, 4, 5, 7, 9, 10, 12, 183, 184, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 240, 241 and 242). The two zips are pinned by the external reference backblaze-drive-stats and are not stored here. The days are landmarks for survival models: what was known about each drive that day, to be joined by serial number with the first failure day and the last day seen in backblaze-drive-stats-lifetimes-2026-12-14. A profile records the zips, the daily files, counts and how many drives report each attribute.",
+      "domain": [
+        "reliability",
+        "hardware",
+        "data-storage",
+        "survival-analysis",
+        "machine-learning"
+      ],
+      "snapshot": "data_Q1_2024.zip and data_Q1_2025.zip at https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/, pinned by size and SHA-256 in external/backblaze-drive-stats/capture-2026-12-14/inventory.json.",
+      "source": {
+        "publisher": "Backblaze, Inc.",
+        "url": "https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data"
+      },
+      "license": {
+        "name": "Backblaze Drive Stats terms: free to use, cite Backblaze as the source, the user is responsible for its use, and the data itself may not be sold",
+        "url": "https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/backblaze-smart-landmarks-2026-12-17"
+    },
+    {
       "id": "bea-state-regional-price-parities-2026-12-09",
       "title": "BEA regional price parities and real personal income, state archive, 2026-12-09",
       "description": "Original SARPP ZIP includes SARPP, SARPI and SAIRPD state tables and source documentation. RPP all-items coverage validated for 2014–2024. Review the real-income and rent rows separately.",

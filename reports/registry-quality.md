@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **133**
-- Canonical files: **1064**
-- Files with verified SHA-256: **1064**
-- Canonical datasets with complete licence metadata: **133**
+- Canonical datasets: **134**
+- Canonical files: **1067**
+- Files with verified SHA-256: **1067**
+- Canonical datasets with complete licence metadata: **134**
 
 ## External sources
 
@@ -116,8 +116,8 @@ External source usage annotations:
 - Pinned contracts: **109 / 109**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **93**
-- Canonical datasets with zero active consumers: **40**
-- Canonical dataset adoption coverage: **70%**
+- Canonical datasets with zero active consumers: **41**
+- Canonical dataset adoption coverage: **69%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -133,16 +133,17 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **133**
-- Added since baseline: **131**
+- Current canonical datasets: **134**
+- Added since baseline: **132**
 - Added with active consumers: **91**
-- Added with exemptions: **45**
+- Added with exemptions: **46**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
 
 - `alfani-schifano-wealth-top10`
 - `backblaze-drive-stats-lifetimes-2026-12-14`
+- `backblaze-smart-landmarks-2026-12-17`
 - `bea-state-regional-price-parities-2026-12-09`
 - `bls-cpi-rent-us-metros`
 - `bnetza-kraftwerksliste-2026-12-08`
@@ -276,6 +277,7 @@ Datasets added since baseline:
 Adoption exemptions:
 
 - `alfani-schifano-wealth-top10`: Acquired on 2026-12-09 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/4020e92c9193e4aab528b2cb14ffe6c0b865d9c4/acquisitions/contracts/alfani-schifano-wealth-top10.json. its consumer switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `backblaze-smart-landmarks-2026-12-17`: Built on 2026-12-17 by build-backblaze-smart-landmarks.yml from data_Q1_2024.zip and data_Q1_2025.zip, pinned in external/backblaze-drive-stats/capture-2026-12-14/inventory.json. medium-research-lab/survival-analysis-for-data-scientists Part 9 reads these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `bea-state-regional-price-parities-2026-12-09`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
 - `bnetza-kraftwerksliste-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/d170b186c1c83e9c8d1292fa46e5d2c48a7a5c40/data_sources/fossil-plant-closures.json. medium-blog/fossil-plant-closures switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `bnetza-onshore-wind-tenders-2026-12-06`: Stored on 2026-12-08 from the verified copies, downloaded on 2026-12-06, of the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/9691e527378f3a84c50d959ec41a027aafbd997a/data_sources/wind-auctions-winners-curse.json. medium-blog/wind-auctions-winners-curse switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.

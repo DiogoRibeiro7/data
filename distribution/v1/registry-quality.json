@@ -1,13 +1,14 @@
 {
   "canonical": {
-    "complete_license_datasets": 133,
-    "dataset_count": 133,
-    "file_count": 1064,
-    "verified_checksum_files": 1064
+    "complete_license_datasets": 134,
+    "dataset_count": 134,
+    "file_count": 1067,
+    "verified_checksum_files": 1067
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
       "alfani-schifano-wealth-top10",
+      "backblaze-smart-landmarks-2026-12-17",
       "bea-state-regional-price-parities-2026-12-09",
       "bnetza-kraftwerksliste-2026-12-08",
       "bnetza-onshore-wind-tenders-2026-12-06",
@@ -148,10 +149,11 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 133,
+    "current_dataset_count": 134,
     "datasets_added_since_baseline": [
       "alfani-schifano-wealth-top10",
       "backblaze-drive-stats-lifetimes-2026-12-14",
+      "backblaze-smart-landmarks-2026-12-17",
       "bea-state-regional-price-parities-2026-12-09",
       "bls-cpi-rent-us-metros",
       "bnetza-kraftwerksliste-2026-12-08",
@@ -285,6 +287,7 @@
     "datasets_removed_since_baseline": [],
     "exemptions": {
       "alfani-schifano-wealth-top10": "Acquired on 2026-12-09 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/4020e92c9193e4aab528b2cb14ffe6c0b865d9c4/acquisitions/contracts/alfani-schifano-wealth-top10.json. its consumer switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
+      "backblaze-smart-landmarks-2026-12-17": "Built on 2026-12-17 by build-backblaze-smart-landmarks.yml from data_Q1_2024.zip and data_Q1_2025.zip, pinned in external/backblaze-drive-stats/capture-2026-12-14/inventory.json. medium-research-lab/survival-analysis-for-data-scientists Part 9 reads these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "bea-state-regional-price-parities-2026-12-09": "Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.",
       "bnetza-kraftwerksliste-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/d170b186c1c83e9c8d1292fa46e5d2c48a7a5c40/data_sources/fossil-plant-closures.json. medium-blog/fossil-plant-closures switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "bnetza-onshore-wind-tenders-2026-12-06": "Stored on 2026-12-08 from the verified copies, downloaded on 2026-12-06, of the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/9691e527378f3a84c50d959ec41a027aafbd997a/data_sources/wind-auctions-winners-curse.json. medium-blog/wind-auctions-winners-curse switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
@@ -354,9 +357,9 @@
       "medium-research-lab"
     ],
     "active_relationship_count": 109,
-    "canonical_dataset_adoption_coverage": 0.6992481203007519,
+    "canonical_dataset_adoption_coverage": 0.6940298507462687,
     "canonical_datasets_with_consumers": 93,
-    "canonical_datasets_without_consumers": 40,
+    "canonical_datasets_without_consumers": 41,
     "datasets_with_consumers": [
       "backblaze-drive-stats-lifetimes-2026-12-14",
       "bls-cpi-rent-us-metros",
@@ -454,6 +457,7 @@
     ],
     "datasets_without_consumers": [
       "alfani-schifano-wealth-top10",
+      "backblaze-smart-landmarks-2026-12-17",
       "bea-state-regional-price-parities-2026-12-09",
       "bnetza-kraftwerksliste-2026-12-08",
       "bnetza-onshore-wind-tenders-2026-12-06",
@@ -497,6 +501,7 @@
     "deprecated_relationship_count": 0,
     "exempted_datasets_without_consumers": [
       "alfani-schifano-wealth-top10",
+      "backblaze-smart-landmarks-2026-12-17",
       "bea-state-regional-price-parities-2026-12-09",
       "bnetza-kraftwerksliste-2026-12-08",
       "bnetza-onshore-wind-tenders-2026-12-06",

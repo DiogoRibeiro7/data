@@ -51,6 +51,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "backblaze-smart-landmarks-2026-12-17",
+      "license_name": "Backblaze Drive Stats terms: free to use, cite Backblaze as the source, the user is responsible for its use, and the data itself may not be sold",
+      "metadata_path": "datasets/backblaze-smart-landmarks-2026-12-17/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Backblaze Drive Stats on two landmark days, 1 January 2024 and 1 January 2025: every drive in service with its model, capacity, location and 27 raw SMART attributes, 274,660 and 304,957 drives"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "bea-state-regional-price-parities-2026-12-09",
       "license_name": "U.S. federal government work (public domain)",
       "metadata_path": "datasets/bea-state-regional-price-parities-2026-12-09/metadata.yaml",
@@ -2520,8 +2529,8 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 133,
-    "canonical_dataset_count": 133,
+    "canonical_byte_archive_eligible_count": 134,
+    "canonical_dataset_count": 134,
     "canonical_metadata_only_count": 0,
     "external_metadata_only_count": 211,
     "external_source_count": 211,
