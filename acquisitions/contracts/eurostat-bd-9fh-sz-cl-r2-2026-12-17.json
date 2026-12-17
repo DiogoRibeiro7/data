@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "dataset": "eurostat-bd-9fh-sz-cl-r2-2026-12-17",
+  "layer": "external",
+  "source_release": "Eurostat bd_9fh_sz_cl_r2, employer business demography by size class and NACE Rev. 2 activity (2004-2020), final vintage updated 2024-01-10; size class total, NACE sections B to N and B-N_X_K642, employer births and survivors 1 to 5 years after birth",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/bd_9fh_sz_cl_r2/default/table",
+  "files": [
+    {
+      "path": "raw/bd_9fh_sz_cl_r2_cohorts.json",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/bd_9fh_sz_cl_r2?format=JSON&lang=en&sizeclas=TOTAL&indic_sb=V11920&indic_sb=V11941&indic_sb=V11942&indic_sb=V11943&indic_sb=V11944&indic_sb=V11945&nace_r2=B&nace_r2=C&nace_r2=D&nace_r2=E&nace_r2=F&nace_r2=G&nace_r2=H&nace_r2=I&nace_r2=J&nace_r2=K&nace_r2=L&nace_r2=M&nace_r2=N&nace_r2=B-N_X_K642",
+      "bytes": 331873,
+      "sha256": "5039f90c907fc8cb333a42f8934da6c374d7573a0dee279d9d07fd7a9ecbbe54"
+    }
+  ]
+}

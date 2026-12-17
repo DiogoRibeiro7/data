@@ -19,6 +19,8 @@ usage:
     six indicators, births of enterprises in t (V11920) and enterprises newly born in t-1 to t-5 having survived to t
     (V11941 to V11945), for the EU aggregates, the member states, Iceland, Norway, Switzerland, the United Kingdom and
     four candidate countries, 2004 to 2020. The table was discontinued after the 2021 change in the business statistics
-    regulation (its successor is bd_size), so the snapshot is stable.
+    regulation (its successor is bd_size), so the snapshot is stable. A second response of 331,873 bytes holds the same
+    filter from the employer table bd_9fh_sz_cl_r2, where births and survivals count enterprises with at least one
+    employee.
 consumers:
 - medium-research-lab/survival-analysis-for-data-scientists

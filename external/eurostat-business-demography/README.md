@@ -4,6 +4,7 @@ Business demography statistics count, for each country, sector and size class, t
 
 - Source: [Eurostat, bd_9bd_sz_cl_r2](https://ec.europa.eu/eurostat/databrowser/view/bd_9bd_sz_cl_r2/default/table), business demography by size class and NACE Rev. 2 activity (2004-2020), and its [metadata](https://ec.europa.eu/eurostat/cache/metadata/en/bd_sims.htm).
 - Snapshot: `datasets/eurostat-bd-9bd-sz-cl-r2-2026-12-17`, one filtered JSON-stat response (size class total, NACE sections B to N and B-N_X_K642, births and survivors after one to five years).
+- Snapshot: `datasets/eurostat-bd-9fh-sz-cl-r2-2026-12-17`, the same filter from the employer table [bd_9fh_sz_cl_r2](https://ec.europa.eu/eurostat/databrowser/view/bd_9fh_sz_cl_r2/default/table), where an employer birth is the birth of an enterprise with at least one employee, including a former non-employer that takes on its first employee.
 
 ## Rights
 
