@@ -1,0 +1,11 @@
+{
+  "dataset_id": "un-wpp-2024-total-population-indicators-2026-12-16",
+  "external_record": "un-wpp-2024",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-2024-total-population-indicators-2026-12-16.json",
+  "domain": [
+    "demography",
+    "population",
+    "forecasting"
+  ],
+  "allow_revised": true
+}

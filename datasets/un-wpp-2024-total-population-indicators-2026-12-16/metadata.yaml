@@ -1,0 +1,36 @@
+schema_version: 1
+id: un-wpp-2024-total-population-indicators-2026-12-16
+title: 'UN World Population Prospects 2024: total population by variant and demographic indicators (snapshot
+  2026-12-16)'
+description: Exact upstream files behind the external reference un-wpp-2024, downloaded on 2026-12-16
+  in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead
+  of the live host. 2 files.
+domain:
+- demography
+- population
+- forecasting
+source:
+  publisher: United Nations, Department of Economic and Social Affairs, Population Division
+  url: https://population.un.org/wpp/downloads?folder=Standard%20Projections&group=CSV%20format
+  retrieved_at: '2026-12-16'
+  snapshot: 2 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-2024-total-population-indicators-2026-12-16.json
+license:
+  name: CC BY 3.0 IGO
+  url: https://creativecommons.org/licenses/by/3.0/igo/
+  redistribution: allowed
+files:
+- path: raw/WPP2024_Demographic_Indicators_Medium.csv.gz
+  role: raw
+  format: gz
+  compression: null
+  sha256: 286ac36bb1415e2e1ade03acfef0a29f0e4c087e2f78e38c48f50c5df89082bc
+  notes: 'Exact upstream file, 16,557,272 bytes. URL: https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz
+    Differs from the consumer''s earlier pin None.'
+- path: raw/WPP2024_TotalPopulationBySex.csv.gz
+  role: raw
+  format: gz
+  compression: null
+  sha256: 66b84489fd7875b62de9b40d960b803b8c8439367c98deab89c2f770970925b9
+  notes: 'Exact upstream file, 16,980,593 bytes. URL: https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_TotalPopulationBySex.csv.gz
+    Differs from the consumer''s earlier pin None.'
+lineage: []

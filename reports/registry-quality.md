@@ -5,21 +5,21 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **126**
-- Canonical files: **1009**
-- Files with verified SHA-256: **1009**
-- Canonical datasets with complete licence metadata: **126**
+- Canonical datasets: **130**
+- Canonical files: **1059**
+- Files with verified SHA-256: **1059**
+- Canonical datasets with complete licence metadata: **130**
 
 ## External sources
 
-- External source records: **205**
-- Redistribution resolved / unresolved: **120 / 85**
+- External source records: **209**
+- Redistribution resolved / unresolved: **123 / 86**
 - Sources pinned to an immutable Git commit: **55**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **85**
-- Source usage references: **198**
+- Referenced consumer repositories: **86**
+- Source usage references: **201**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -95,6 +95,7 @@ External source usage annotations:
 - `medium-blog/wind-solar-elcc`
 - `medium-research-lab/eu-tax-incidence`
 - `medium-research-lab/food-intolerance-risk-perception`
+- `medium-research-lab/population-forecast-backtest`
 - `medium-research-lab/survival-analysis-for-data-scientists`
 - `medium-research-lab/us-tax-policy-counterfactuals`
 - `medium-research-lab/wealth-ranking-choices`
@@ -110,13 +111,13 @@ External source usage annotations:
 ## Canonical consumer adoption
 
 - Active consumer repositories: **5**
-- Active canonical relationships: **104**
+- Active canonical relationships: **107**
 - Deprecated relationships: **0**
-- Pinned contracts: **104 / 104**
+- Pinned contracts: **107 / 107**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **89**
-- Canonical datasets with zero active consumers: **37**
-- Canonical dataset adoption coverage: **71%**
+- Canonical datasets with >=1 active consumer: **91**
+- Canonical datasets with zero active consumers: **39**
+- Canonical dataset adoption coverage: **70%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -132,10 +133,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **126**
-- Added since baseline: **124**
-- Added with active consumers: **87**
-- Added with exemptions: **41**
+- Current canonical datasets: **130**
+- Added since baseline: **128**
+- Added with active consumers: **89**
+- Added with exemptions: **44**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -251,6 +252,10 @@ Datasets added since baseline:
 - `taxmath-income-tax-v9`
 - `tennessee-project-star`
 - `uk-farmland-tenure-finance-insolvency-2026-12-11`
+- `un-wpp-2024-total-population-indicators-2026-12-16`
+- `un-wpp-archive-revisions-1992-2002-2026-12-16`
+- `un-wpp-europe-tidy-2026-12-16`
+- `un-wpp-revisions-2010-2019-r-tables-2026-12-16`
 - `unhcr-refugee-population-2024`
 - `us-farmland-landlords-2026-12-11`
 - `us-farmland-tenure-debt-bankruptcy-2026-12-11`
@@ -302,6 +307,9 @@ Adoption exemptions:
 - `parlgov-2024-v1`: Reviewed source registration precedes the source-specific Medium-Blog/electoral-fatigue-analysis adapter (merged panel contract PR #856). Remove this exemption when the implemented consumer registers exact canonical paths, SHA-256 values and the merged registry/consumer commits.
 - `taxmath-income-tax-v9`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
 - `uk-farmland-tenure-finance-insolvency-2026-12-11`: Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `un-wpp-2024-total-population-indicators-2026-12-16`: Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-2024-total-population-indicators-2026-12-16.json. It is a raw input of un-wpp-europe-tidy-2026-12-16, built by scripts/build_un_wpp_europe_tidy.py, and that derived dataset is the one medium-research-lab/population-forecast-backtest reads. No project reads this snapshot directly. Remove this exemption when consumers/ records a project that does.
+- `un-wpp-archive-revisions-1992-2002-2026-12-16`: Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-archive-revisions-1992-2002-2026-12-16.json. It is a raw input of un-wpp-europe-tidy-2026-12-16, built by scripts/build_un_wpp_europe_tidy.py, and that derived dataset is the one medium-research-lab/population-forecast-backtest reads. No project reads this snapshot directly. Remove this exemption when consumers/ records a project that does.
+- `un-wpp-revisions-2010-2019-r-tables-2026-12-16`: Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-revisions-2010-2019-r-tables-2026-12-16.json. It is a raw input of un-wpp-europe-tidy-2026-12-16, built by scripts/build_un_wpp_europe_tidy.py, and that derived dataset is the one medium-research-lab/population-forecast-backtest reads. No project reads this snapshot directly. Remove this exemption when consumers/ records a project that does.
 - `us-farmland-landlords-2026-12-11`: Acquired on 2026-12-11 for a descriptive study of who owns rented farmland. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `us-farmland-tenure-debt-bankruptcy-2026-12-11`: Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `us-federal-fiscal-macro-baseline-2026-12-12`: Acquired on 2026-12-12 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/c5c44faa460c4b7f5b466c3d0c638130beaf401e/acquisitions/contracts/us-federal-fiscal-macro-baseline-2026-12-12.json. medium-research-lab/us-tax-policy-counterfactuals switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
@@ -316,11 +324,11 @@ Adoption exemptions:
 
 ## Provenance and licensing debt
 
-- Total debt items: **109**
-- External actionable / terminal: **56 / 41**
+- Total debt items: **110**
+- External actionable / terminal: **57 / 41**
 - Legacy actionable / terminal: **0 / 2**
 - Oldest review date: **2026-10-05**
-- Oldest deterministic debt age (days): **70**
+- Oldest deterministic debt age (days): **72**
 
 Debt by blocker category:
 
@@ -329,7 +337,7 @@ Debt by blocker category:
 - `derived-lineage`: **7**
 - `exact-snapshot-identity`: **6**
 - `historical-export-route`: **1**
-- `redistribution-rights`: **61**
+- `redistribution-rights`: **62**
 
 ## Generated catalog freshness
 

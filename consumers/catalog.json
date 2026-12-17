@@ -1129,6 +1129,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "76dfe9d885688cc17867465eb31c83a20c774d20",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-portugal-population-revision-2026-12-05",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/76dfe9d885688cc17867465eb31c83a20c774d20/studies/statistics/population-forecast-backtest/inputs.json",
+      "path": "datasets/eurostat-portugal-population-revision-2026-12-05/raw/demo_gind_pt.json",
+      "registry_commit": "2a486a24f5c19fc8ed3ef7499c3624c0fd8a42fd",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "a4742ba511fcbc141d1d907bcda1ee0b276496eb5745f32b57e7ed87ed6ecbde",
+      "status": "active"
+    },
+    {
       "consumer_commit": "5b365c589c24efdc6715feaa4055fba38e41ad21",
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
@@ -1174,6 +1186,18 @@
       "registry_commit": "7198114cc251e576f84040fd13fc3fb556f818cd",
       "registry_repository": "DiogoRibeiro7/data",
       "sha256": "92a042d02897057a2ba4a1822127086606d7947570129c7167f00cf215da233c",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "76dfe9d885688cc17867465eb31c83a20c774d20",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "maddison-project-database-2023",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/76dfe9d885688cc17867465eb31c83a20c774d20/studies/statistics/population-forecast-backtest/inputs.json",
+      "path": "datasets/maddison-project-database-2023/raw/mpd2023_web.xlsx",
+      "registry_commit": "2a486a24f5c19fc8ed3ef7499c3624c0fd8a42fd",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "ecc5916ca12789b983fc4be437f8a354bbf4291323605324ac3e0aea4c57cbb6",
       "status": "active"
     },
     {
@@ -1234,6 +1258,18 @@
       "registry_commit": "cec17d76e10eab962bd351f9267b5ee289aa302b",
       "registry_repository": "DiogoRibeiro7/data",
       "sha256": "efdda38c697a5d8ca2a6f3a9704d78c62fc9463e2b51d5de5335e35c7931e43f",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "76dfe9d885688cc17867465eb31c83a20c774d20",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "un-wpp-europe-tidy-2026-12-16",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/76dfe9d885688cc17867465eb31c83a20c774d20/studies/statistics/population-forecast-backtest/inputs.json",
+      "path": "datasets/un-wpp-europe-tidy-2026-12-16/derived/population_by_revision.csv",
+      "registry_commit": "2a486a24f5c19fc8ed3ef7499c3624c0fd8a42fd",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "4426f6314428412c67ed0c98cd0e049ee0b021d67efa9443c3cfb0dd5ead0d26",
       "status": "active"
     },
     {

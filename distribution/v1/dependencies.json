@@ -681,6 +681,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "eurostat-portugal-population-revision-2026-12-05",
+          "path": "datasets/eurostat-portugal-population-revision-2026-12-05/raw/demo_gind_pt.json",
+          "registry_commit": "2a486a24f5c19fc8ed3ef7499c3624c0fd8a42fd",
+          "sha256": "a4742ba511fcbc141d1d907bcda1ee0b276496eb5745f32b57e7ed87ed6ecbde",
+          "status": "active"
+        },
+        {
           "dataset_id": "eurostat-unemployment-gross-debt-2026-12-08",
           "path": "datasets/eurostat-unemployment-gross-debt-2026-12-08/raw/lfsa_urgan.json",
           "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
@@ -706,6 +713,13 @@
           "path": "datasets/gcat-satcat-2026-12-14/raw/satcat.tsv",
           "registry_commit": "7198114cc251e576f84040fd13fc3fb556f818cd",
           "sha256": "92a042d02897057a2ba4a1822127086606d7947570129c7167f00cf215da233c",
+          "status": "active"
+        },
+        {
+          "dataset_id": "maddison-project-database-2023",
+          "path": "datasets/maddison-project-database-2023/raw/mpd2023_web.xlsx",
+          "registry_commit": "2a486a24f5c19fc8ed3ef7499c3624c0fd8a42fd",
+          "sha256": "ecc5916ca12789b983fc4be437f8a354bbf4291323605324ac3e0aea4c57cbb6",
           "status": "active"
         },
         {
@@ -741,6 +755,13 @@
           "path": "datasets/stackexchange-cross-validated-answerers-2026-12-14/derived/risk_sets_time_varying.csv",
           "registry_commit": "cec17d76e10eab962bd351f9267b5ee289aa302b",
           "sha256": "efdda38c697a5d8ca2a6f3a9704d78c62fc9463e2b51d5de5335e35c7931e43f",
+          "status": "active"
+        },
+        {
+          "dataset_id": "un-wpp-europe-tidy-2026-12-16",
+          "path": "datasets/un-wpp-europe-tidy-2026-12-16/derived/population_by_revision.csv",
+          "registry_commit": "2a486a24f5c19fc8ed3ef7499c3624c0fd8a42fd",
+          "sha256": "4426f6314428412c67ed0c98cd0e049ee0b021d67efa9443c3cfb0dd5ead0d26",
           "status": "active"
         },
         {
@@ -1240,6 +1261,14 @@
           "registry_commit": "4cc241bb7dbe0f9bb9ba752faac351393315d189",
           "sha256": "0aa17deafb53dda9ea7c73f8a8f22b06503b5c0bec9ae9f97c146a98b22a48f9",
           "status": "active"
+        },
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/eurostat-portugal-population-revision-2026-12-05/raw/demo_gind_pt.json",
+          "registry_commit": "2a486a24f5c19fc8ed3ef7499c3624c0fd8a42fd",
+          "sha256": "a4742ba511fcbc141d1d907bcda1ee0b276496eb5745f32b57e7ed87ed6ecbde",
+          "status": "active"
         }
       ]
     },
@@ -1475,6 +1504,18 @@
           "path": "datasets/ine-portugal-municipal-population-2023/raw/population_2023.json",
           "registry_commit": "76691b864e8eb3caebeace2a93b3de60638c2408",
           "sha256": "fd066a308c7f4e355365e1274a582d8a95121238bd2cd1b5353d2b8cba819f34",
+          "status": "active"
+        }
+      ]
+    },
+    "maddison-project-database-2023": {
+      "consumers": [
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/maddison-project-database-2023/raw/mpd2023_web.xlsx",
+          "registry_commit": "2a486a24f5c19fc8ed3ef7499c3624c0fd8a42fd",
+          "sha256": "ecc5916ca12789b983fc4be437f8a354bbf4291323605324ac3e0aea4c57cbb6",
           "status": "active"
         }
       ]
@@ -1827,6 +1868,18 @@
           "path": "datasets/ucdp-ged-25-1/raw/ged251-csv.zip",
           "registry_commit": "24d66b6f78d3bcfa8ddc2cc77b5d84d2b9a6e3c5",
           "sha256": "e256f1fb20a579d8b2f910e5bae212f486d3002adaa2e4359ace740c737da05d",
+          "status": "active"
+        }
+      ]
+    },
+    "un-wpp-europe-tidy-2026-12-16": {
+      "consumers": [
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/un-wpp-europe-tidy-2026-12-16/derived/population_by_revision.csv",
+          "registry_commit": "2a486a24f5c19fc8ed3ef7499c3624c0fd8a42fd",
+          "sha256": "4426f6314428412c67ed0c98cd0e049ee0b021d67efa9443c3cfb0dd5ead0d26",
           "status": "active"
         }
       ]

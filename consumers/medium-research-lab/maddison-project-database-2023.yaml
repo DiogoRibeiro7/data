@@ -1,0 +1,16 @@
+schema_version: 1
+status: active
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+dataset_id: maddison-project-database-2023
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 2a486a24f5c19fc8ed3ef7499c3624c0fd8a42fd
+path: datasets/maddison-project-database-2023/raw/mpd2023_web.xlsx
+sha256: ecc5916ca12789b983fc4be437f8a354bbf4291323605324ac3e0aea4c57cbb6
+consumer_commit: 76dfe9d885688cc17867465eb31c83a20c774d20
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/blob/76dfe9d885688cc17867465eb31c83a20c774d20/studies/statistics/population-forecast-backtest/inputs.json
+notes: Direct consumption of registry files. Study statistics/population-forecast-backtest, merged
+  in lab pull request 87, reads the Maddison workbook for the annual population behind the 75-year
+  test. It checks the SHA-256 pinned in the linked inputs.json before reading. The pinned registry
+  commit is part of the history of data main since pull request 456.

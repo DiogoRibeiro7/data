@@ -3305,6 +3305,22 @@
       }
     },
     {
+      "id": "ucl-tcwall-heat-transfer",
+      "title": "Measurement of heat flux and temperature on a solid wall in an environmental chamber (TCWall)",
+      "publisher": "Valentina Marincioni and H. Altamirano; UCL Discovery",
+      "source_url": "https://discovery.ucl.ac.uk/id/eprint/1527422/",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/ucl-tcwall-heat-transfer",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
       "id": "un-igme-child-mortality-2026",
       "title": "UN IGME child, infant, neonatal and under-five mortality estimates, 2026 release",
       "publisher": "United Nations Inter-agency Group for Child Mortality Estimation (UN IGME); UNICEF Data",
@@ -3319,6 +3335,54 @@
         "portugal-living-standards-reassessment"
       ],
       "path": "external/un-igme-child-mortality-2026"
+    },
+    {
+      "id": "un-wpp-2024",
+      "title": "UN World Population Prospects 2024: total population by variant and demographic indicators",
+      "publisher": "United Nations, Department of Economic and Social Affairs, Population Division",
+      "source_url": "https://population.un.org/wpp/downloads?folder=Standard%20Projections&group=CSV%20format",
+      "license": {
+        "name": "CC BY 3.0 IGO",
+        "url": "https://creativecommons.org/licenses/by/3.0/igo/"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/population-forecast-backtest"
+      ],
+      "path": "external/un-wpp-2024"
+    },
+    {
+      "id": "un-wpp-archive-revisions",
+      "title": "UN World Population Prospects: archived 1992 to 2002 Revisions",
+      "publisher": "United Nations, Department of Economic and Social Affairs, Population Division",
+      "source_url": "https://population.un.org/wpp/downloads?folder=Archive&group=Standard%20Projections",
+      "license": {
+        "name": "CC BY 3.0 IGO",
+        "url": "https://creativecommons.org/licenses/by/3.0/igo/"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/population-forecast-backtest"
+      ],
+      "path": "external/un-wpp-archive-revisions"
+    },
+    {
+      "id": "un-wpp-r-packages",
+      "title": "UN World Population Prospects 2010 to 2019 Revisions as packaged in the R packages wpp2010 to wpp2019",
+      "publisher": "United Nations Population Division; packaged by Hana Sevcikova and others (CRAN)",
+      "source_url": "https://cran.r-project.org/package=wpp2019",
+      "license": {
+        "name": "Data CC BY 3.0 IGO (UN); packages wpp2010 to wpp2017 GPL (>= 2), wpp2019 CC BY 3.0 IGO",
+        "url": "https://creativecommons.org/licenses/by/3.0/igo/"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/population-forecast-backtest"
+      ],
+      "path": "external/un-wpp-r-packages"
     },
     {
       "id": "unhcr-refugee-statistics",

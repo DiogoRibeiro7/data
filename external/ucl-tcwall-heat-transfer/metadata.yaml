@@ -1,0 +1,40 @@
+schema_version: 1
+status: external-reference
+id: ucl-tcwall-heat-transfer
+title: "Measurement of heat flux and temperature on a solid wall in an environmental chamber (TCWall)"
+publisher: "Valentina Marincioni and H. Altamirano; UCL Discovery"
+source_url: "https://discovery.ucl.ac.uk/id/eprint/1527422/"
+source_path: "DataTCWall.csv"
+redistribution: unresolved
+storage: authoritative-upstream
+usage:
+  storage: authoritative-upstream
+  redistribution: unresolved
+  attribution_required: true
+  note: >-
+    The UCL repository makes the CSV openly accessible and specifies the
+    associated publication for citation. The retrieved file (16 December 2026)
+    is 37139 bytes; SHA-256:
+    a67d15d293d6b3f9bea229fe83e8d379ae6c9503516a8411149d9cdfb6e0538c.
+    No source bytes are mirrored. The intended downstream study in
+    medium-research-lab will use a verified offline input; raw access must
+    remain subject to the applicable rights.
+consumers: []
+resolution:
+  review_status: actionable
+  last_reviewed: 2026-12-16
+  blocker_category: redistribution-rights
+  blocker_summary: >-
+    The dataset landing page identifies the source as open access but
+    does not establish a dataset-specific licence permitting onward
+    redistribution. The accompanying article's licence does not by itself
+    demonstrate the licence applicable to the CSV.
+  evidence:
+    - "https://discovery.ucl.ac.uk/id/eprint/1527422/"
+    - "https://discovery.ucl.ac.uk/id/eprint/1527422/1/DataTCWall.csv"
+    - "https://doi.org/10.1016/j.enbuild.2016.10.043"
+  next_action: >-
+    Retain the source as an external reference. Review applicable published
+    data terms before any canonical mirroring; keep research runs offline
+    with a verified input supplied through the shared data platform.
+  terminal: false

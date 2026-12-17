@@ -1,0 +1,17 @@
+schema_version: 1
+status: active
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+dataset_id: eurostat-portugal-population-revision-2026-12-05
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 2a486a24f5c19fc8ed3ef7499c3624c0fd8a42fd
+path: datasets/eurostat-portugal-population-revision-2026-12-05/raw/demo_gind_pt.json
+sha256: a4742ba511fcbc141d1d907bcda1ee0b276496eb5745f32b57e7ed87ed6ecbde
+consumer_commit: 76dfe9d885688cc17867465eb31c83a20c774d20
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/blob/76dfe9d885688cc17867465eb31c83a20c774d20/studies/statistics/population-forecast-backtest/inputs.json
+notes: Direct consumption of registry files. Study statistics/population-forecast-backtest, merged
+  in lab pull request 87, reads demo_gind_pt.json for Portugal's revised official population. It
+  checks the SHA-256 pinned in the linked inputs.json before reading. The pinned registry commit
+  is part of the history of data main since pull request 456. Independent of the medium-blog
+  record for this dataset.

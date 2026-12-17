@@ -755,6 +755,14 @@
     {
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-portugal-population-revision-2026-12-05",
+      "preferred_dataset_id": "eurostat-portugal-population-revision-2026-12-05",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
       "dataset_id": "eurostat-unemployment-gross-debt-2026-12-08",
       "preferred_dataset_id": "eurostat-unemployment-gross-debt-2026-12-08",
       "rationale": null,
@@ -781,6 +789,14 @@
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
       "dataset_id": "gcat-satcat-2026-12-14",
       "preferred_dataset_id": "gcat-satcat-2026-12-14",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "maddison-project-database-2023",
+      "preferred_dataset_id": "maddison-project-database-2023",
       "rationale": null,
       "status": "current"
     },
@@ -821,6 +837,14 @@
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
       "dataset_id": "stackexchange-cross-validated-answerers-2026-12-14",
       "preferred_dataset_id": "stackexchange-cross-validated-answerers-2026-12-14",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "un-wpp-europe-tidy-2026-12-16",
+      "preferred_dataset_id": "un-wpp-europe-tidy-2026-12-16",
       "rationale": null,
       "status": "current"
     },
@@ -1660,7 +1684,7 @@
       "title": "Eurostat Portugal general government debt, deficit, interest, GDP and bond yields (snapshot 2026-12-01)"
     },
     {
-      "active_consumer_count": 1,
+      "active_consumer_count": 2,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -2020,7 +2044,7 @@
       "title": "Low Carbon London smart-meter readings: half-hourly electricity use of 5,566 London households, November 2011 to February 2014, with the 2013 dynamic time-of-use price schedule (snapshot 2026-12-07)"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -2530,6 +2554,66 @@
       "title": "UK: farmland tenure, farm balance sheets and company insolvencies by industry, retrieved 11 December 2026"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "un-wpp-2024-total-population-indicators-2026-12-16",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "un-wpp-2024-total-population-indicators-2026-12-16",
+      "replacement_chain": [
+        "un-wpp-2024-total-population-indicators-2026-12-16"
+      ],
+      "status": "active",
+      "title": "UN World Population Prospects 2024: total population by variant and demographic indicators (snapshot 2026-12-16)"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "un-wpp-archive-revisions-1992-2002-2026-12-16",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "un-wpp-archive-revisions-1992-2002-2026-12-16",
+      "replacement_chain": [
+        "un-wpp-archive-revisions-1992-2002-2026-12-16"
+      ],
+      "status": "active",
+      "title": "UN World Population Prospects: archived 1992 to 2002 Revisions (snapshot 2026-12-16)"
+    },
+    {
+      "active_consumer_count": 1,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "un-wpp-europe-tidy-2026-12-16",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "un-wpp-europe-tidy-2026-12-16",
+      "replacement_chain": [
+        "un-wpp-europe-tidy-2026-12-16"
+      ],
+      "status": "active",
+      "title": "European population in twelve revisions of the UN World Population Prospects, 1992 to 2024"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "un-wpp-revisions-2010-2019-r-tables-2026-12-16",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "un-wpp-revisions-2010-2019-r-tables-2026-12-16",
+      "replacement_chain": [
+        "un-wpp-revisions-2010-2019-r-tables-2026-12-16"
+      ],
+      "status": "active",
+      "title": "UN World Population Prospects 2010 to 2019 Revisions as packaged in the R packages wpp2010 to wpp2019 (snapshot 2026-12-16)"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -2728,10 +2812,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 104,
-    "active_count": 126,
-    "canonical_dataset_count": 126,
-    "current_consumer_relationship_count": 104,
+    "active_consumer_relationship_count": 107,
+    "active_count": 130,
+    "canonical_dataset_count": 130,
+    "current_consumer_relationship_count": 107,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,

@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **126**
-- Canonical byte-archive eligible: **126**
+- Canonical datasets: **130**
+- Canonical byte-archive eligible: **130**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **205**
+- External sources (metadata-only): **209**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -130,6 +130,10 @@ the recorded upstream licence/terms.
 | `tennessee-project-star` | eligible | allowed | GPL-2 | GPL-3 (R package AER, GPL (>= 2)) |
 | `ucdp-ged-25-1` | eligible | allowed | CC BY 4.0 |
 | `uk-farmland-tenure-finance-insolvency-2026-12-11` | eligible | allowed | Open Government Licence v3.0 |
+| `un-wpp-2024-total-population-indicators-2026-12-16` | eligible | allowed | CC BY 3.0 IGO |
+| `un-wpp-archive-revisions-1992-2002-2026-12-16` | eligible | allowed | CC BY 3.0 IGO |
+| `un-wpp-europe-tidy-2026-12-16` | eligible | allowed | CC BY 3.0 IGO |
+| `un-wpp-revisions-2010-2019-r-tables-2026-12-16` | eligible | allowed | Data CC BY 3.0 IGO (UN); packages wpp2010 to wpp2017 GPL (>= 2), wpp2019 CC BY 3.0 IGO |
 | `unhcr-refugee-population-2024` | eligible | allowed | CC BY 4.0 |
 | `us-farmland-landlords-2026-12-11` | eligible | allowed | US Government work, public domain (17 U.S.C. 105) |
 | `us-farmland-tenure-debt-bankruptcy-2026-12-11` | eligible | allowed | US Government work, public domain (17 U.S.C. 105) |
