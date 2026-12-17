@@ -1,0 +1,29 @@
+schema_version: 1
+id: eurostat-lfsi-long-q-2026-12-16
+title: 'Eurostat labour market transitions, quarterly data (lfsi_long_q): flows between employment, unemployment
+  and outside the labour force from the EU Labour Force Survey (snapshot 2026-12-16)'
+description: Exact upstream files behind the external reference eurostat-labour-market-transitions, downloaded
+  on 2026-12-16 in GitHub Actions and checked against the consumer contract, so consumers read immutable
+  bytes instead of the live host. 1 files.
+domain:
+- labour-market
+- europe
+- survival
+source:
+  publisher: Eurostat (European Commission), from the EU Labour Force Survey
+  url: https://ec.europa.eu/eurostat/databrowser/view/lfsi_long_q/default/table
+  retrieved_at: '2026-12-16'
+  snapshot: 1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/2a0ab753312f86c5d43fc5999bf5d39d2bb6659f/acquisitions/contracts/eurostat-lfsi-long-q-2026-12-16.json
+license:
+  name: Eurostat free re-use policy (Commission Decision 2011/833/EU)
+  url: https://ec.europa.eu/eurostat/help/copyright-notice
+  redistribution: allowed
+files:
+- path: raw/lfsi_long_q.json
+  role: raw
+  format: json
+  compression: null
+  sha256: 6c3064229abb5c7e96d3a6c9758f857877d1f5e135fc00819a51ce5cd308d513
+  source_updated: '2026-12-10T23:00:00+0100'
+  notes: 'Exact upstream file, 6,133,805 bytes. URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_long_q?format=JSON&lang=en'
+lineage: []

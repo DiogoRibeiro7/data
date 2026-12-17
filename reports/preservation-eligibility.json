@@ -141,6 +141,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "cps-linked-labour-flows-2026-12-16",
+      "license_name": "US public domain (work of the US federal government, 17 U.S.C. 105)",
+      "metadata_path": "datasets/cps-linked-labour-flows-2026-12-16/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "US Current Population Survey, January 2024 to September 2026: labour force transitions of persons linked across months (employed, unemployed, not in the labour force), monthly and three-month flows, four-month paths, stocks and linkage rates, aggregate counts only"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "desnz-final-uk-ghg-emissions-1990-2024-by-source",
       "license_name": "Open Government Licence v3.0",
       "metadata_path": "datasets/desnz-final-uk-ghg-emissions-1990-2024-by-source/metadata.yaml",
@@ -471,6 +480,15 @@
       "reason": "canonical metadata explicitly permits redistribution",
       "redistribution": "allowed",
       "title": "Eurostat: joint distribution of income, consumption and wealth (propensity to consume and resource shares by quantile), 2010, 2015, 2020"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
+      "id": "eurostat-lfsi-long-q-2026-12-16",
+      "license_name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+      "metadata_path": "datasets/eurostat-lfsi-long-q-2026-12-16/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "Eurostat labour market transitions, quarterly data (lfsi_long_q): flows between employment, unemployment and outside the labour force from the EU Labour Force Survey (snapshot 2026-12-16)"
     },
     {
       "byte_archive_eligibility": "eligible",
@@ -1283,6 +1301,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "census-cps-basic-monthly",
+      "metadata_path": "external/census-cps-basic-monthly/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "cfp-social-security-execution-2023-2025",
       "metadata_path": "external/cfp-social-security-execution-2023-2025/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1501,6 +1525,12 @@
       "byte_archive_eligibility": "metadata-only",
       "id": "eurostat-inward-fats-ict",
       "metadata_path": "external/eurostat-inward-fats-ict/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "eurostat-labour-market-transitions",
+      "metadata_path": "external/eurostat-labour-market-transitions/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -2451,11 +2481,11 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 128,
-    "canonical_dataset_count": 128,
+    "canonical_byte_archive_eligible_count": 130,
+    "canonical_dataset_count": 130,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 207,
-    "external_source_count": 207,
+    "external_metadata_only_count": 209,
+    "external_source_count": 209,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

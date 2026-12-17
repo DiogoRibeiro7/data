@@ -261,6 +261,28 @@
       "path": "datasets/census-state-tax-collections-2025"
     },
     {
+      "id": "cps-linked-labour-flows-2026-12-16",
+      "title": "US Current Population Survey, January 2024 to September 2026: labour force transitions of persons linked across months (employed, unemployed, not in the labour force), monthly and three-month flows, four-month paths, stocks and linkage rates, aggregate counts only",
+      "description": "Aggregate counts from the Census Bureau's basic monthly CPS public-use files, January 2024 to September 2026 (October 2025 was not collected). Adult civilians aged 16 and over in interviewed households are linked across months by household identifiers and line number, and a link is kept when sex matches and age moves by -1 to +2 years. The tables count 1,594,923 consistent one-month links, 452,334 three-month links and 387,087 complete four-month paths by month, month in sample, sex and age band, with the duration of unemployment for one-month links out of unemployment, plus 2,508,652 person-months of stocks. They are the sufficient statistics of discrete-time multi-state (Markov and second-order) models of moves between employment, unemployment and outside the labour force. No row per person is stored.",
+      "domain": [
+        "labour-market",
+        "united-states",
+        "survival-analysis",
+        "multi-state-models"
+      ],
+      "snapshot": "The 32 files jan24pub.csv to sep26pub.csv (no oct25pub.csv) under https://www2.census.gov/programs-surveys/cps/datasets/, pinned by size and SHA-256 in external/census-cps-basic-monthly/capture-2026-12-16/inventory.json.",
+      "source": {
+        "publisher": "US Census Bureau, for the Bureau of Labor Statistics",
+        "url": "https://www.census.gov/data/datasets/time-series/demo/cps/cps-basic.html"
+      },
+      "license": {
+        "name": "US public domain (work of the US federal government, 17 U.S.C. 105)",
+        "url": "https://www.usa.gov/publicdomain/label/1.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/cps-linked-labour-flows-2026-12-16"
+    },
+    {
       "id": "desnz-final-uk-ghg-emissions-1990-2024-by-source",
       "title": "Final UK greenhouse gas emissions statistics, 1990 to 2024: dataset of emissions by source (DESNZ, published 5 February 2026, updated 31 March 2026) (snapshot 2026-12-08)",
       "description": "Exact upstream files behind the external reference desnz-final-uk-greenhouse-gas-emissions, downloaded on 2026-12-08 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
@@ -1076,6 +1098,27 @@
         "redistribution": "allowed"
       },
       "path": "datasets/eurostat-income-consumption-wealth-2026-12-01"
+    },
+    {
+      "id": "eurostat-lfsi-long-q-2026-12-16",
+      "title": "Eurostat labour market transitions, quarterly data (lfsi_long_q): flows between employment, unemployment and outside the labour force from the EU Labour Force Survey (snapshot 2026-12-16)",
+      "description": "Exact upstream files behind the external reference eurostat-labour-market-transitions, downloaded on 2026-12-16 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
+      "domain": [
+        "labour-market",
+        "europe",
+        "survival"
+      ],
+      "snapshot": "1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/2a0ab753312f86c5d43fc5999bf5d39d2bb6659f/acquisitions/contracts/eurostat-lfsi-long-q-2026-12-16.json",
+      "source": {
+        "publisher": "Eurostat (European Commission), from the EU Labour Force Survey",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_long_q/default/table"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-lfsi-long-q-2026-12-16"
     },
     {
       "id": "eurostat-material-use",

@@ -275,6 +275,22 @@
       "path": "external/ceer-benchmarking-quality-of-supply"
     },
     {
+      "id": "census-cps-basic-monthly",
+      "title": "US Current Population Survey, basic monthly public-use microdata files (Census Bureau for the Bureau of Labor Statistics), CSV, January 2024 to September 2026",
+      "publisher": "US Census Bureau, for the Bureau of Labor Statistics",
+      "source_url": "https://www.census.gov/data/datasets/time-series/demo/cps/cps-basic.html",
+      "license": {
+        "name": "US public domain (work of the US federal government, 17 U.S.C. 105)",
+        "url": "https://www.usa.gov/publicdomain/label/1.0/"
+      },
+      "redistribution": "public-domain-federal-work",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/survival-analysis-for-data-scientists"
+      ],
+      "path": "external/census-cps-basic-monthly"
+    },
+    {
       "id": "cfp-social-security-execution-2023-2025",
       "title": "CFP Social Security execution and FEFSS transfer annexes (2023–2025)",
       "publisher": "Conselho das Finanças Públicas (CFP)",
@@ -888,6 +904,22 @@
         "medium-blog/uk-innovation-ownership"
       ],
       "path": "external/eurostat-inward-fats-ict"
+    },
+    {
+      "id": "eurostat-labour-market-transitions",
+      "title": "Eurostat labour market transitions, quarterly data (lfsi_long_q): flows between employment, unemployment and outside the labour force from the EU Labour Force Survey",
+      "publisher": "Eurostat (European Commission), from the EU Labour Force Survey",
+      "source_url": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_long_q/default/table",
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/survival-analysis-for-data-scientists"
+      ],
+      "path": "external/eurostat-labour-market-transitions"
     },
     {
       "id": "eurostat-multicountry-housing-tax-covariates",

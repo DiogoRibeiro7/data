@@ -1,0 +1,203 @@
+{
+  "capture": "2026-12-16",
+  "directory": "https://www2.census.gov/programs-surveys/cps/datasets/",
+  "files": [
+    {
+      "bytes": 121914518,
+      "name": "jan24pub.csv",
+      "sha256": "df2ffa2fc312e548cef6652e71d08deb4cffb49bc6de42636a53c2a126330f6b",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/jan24pub.csv"
+    },
+    {
+      "bytes": 122350888,
+      "name": "feb24pub.csv",
+      "sha256": "4096ae72cb4efd0716d6bdb0bf36b84e3001bc989b45142e8158dd29b133ded5",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/feb24pub.csv"
+    },
+    {
+      "bytes": 118889255,
+      "name": "mar24pub.csv",
+      "sha256": "b0cd897654990765141d0c7b9e5bfd854b8fbfeef17afceea3c9e12048f4e37c",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/mar24pub.csv"
+    },
+    {
+      "bytes": 122376359,
+      "name": "apr24pub.csv",
+      "sha256": "dc2d05a145b6443ccf54669e72e0ae80f3c251201d8e07eb1c5cca76eb012d23",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/apr24pub.csv"
+    },
+    {
+      "bytes": 121993073,
+      "name": "may24pub.csv",
+      "sha256": "52325ed744400255dd60318bb363fc5fc534e92afed1b2e7e16e52068f631f95",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/may24pub.csv"
+    },
+    {
+      "bytes": 122188904,
+      "name": "jun24pub.csv",
+      "sha256": "021c42c1f3db984a91f57036e82fb2b1465d9f1140bb115b4fcac324530c4e58",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/jun24pub.csv"
+    },
+    {
+      "bytes": 122733202,
+      "name": "jul24pub.csv",
+      "sha256": "f014f71bf767b06436dc960687d7c9928bc1858a5e192947ddbd9ea98a1d08fe",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/jul24pub.csv"
+    },
+    {
+      "bytes": 123868037,
+      "name": "aug24pub.csv",
+      "sha256": "290baa9e5dd184908bba421c92be2c2709145bf403e6c85c4205c9e5ff5c3eb1",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/aug24pub.csv"
+    },
+    {
+      "bytes": 123127982,
+      "name": "sep24pub.csv",
+      "sha256": "e3edd475e1a0198fba986053602270cd760b44a8b8f1c42c76d52a202e5acf18",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/sep24pub.csv"
+    },
+    {
+      "bytes": 122905720,
+      "name": "oct24pub.csv",
+      "sha256": "2d73a1b45ea281c0d1bfd723980e39e0c15dfc2e0dcd567da5e8320e78e11392",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/oct24pub.csv"
+    },
+    {
+      "bytes": 123083696,
+      "name": "nov24pub.csv",
+      "sha256": "23e5f8977d4cb0dfb5ae97653841cc2a0f690446c056941c30598394cf141553",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/nov24pub.csv"
+    },
+    {
+      "bytes": 123069050,
+      "name": "dec24pub.csv",
+      "sha256": "1594b15a7f36d126d04c2f5111f1f3406bc8d7497dd8fdc5b51a656f19841ea8",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/dec24pub.csv"
+    },
+    {
+      "bytes": 121656259,
+      "name": "jan25pub.csv",
+      "sha256": "870aa4edb3b37b6b9b1a9e8d4faddbcf0a7228d81be46dd2551108d058800a6e",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/jan25pub.csv"
+    },
+    {
+      "bytes": 120765367,
+      "name": "feb25pub.csv",
+      "sha256": "5594f0c9eb551b9388fdc440ea43c7a90955d9d80b1e16ec8dab8974cb65e3da",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/feb25pub.csv"
+    },
+    {
+      "bytes": 117815465,
+      "name": "mar25pub.csv",
+      "sha256": "c7ad5dad0e4955a73494eebce7a8379a7ae8ffe9c7869e7d29088394208418e2",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/mar25pub.csv"
+    },
+    {
+      "bytes": 119215747,
+      "name": "apr25pub.csv",
+      "sha256": "baa0aa5d30b1295ad0dd3fed3efcb43c6a26a81e99469b90a90e28f8b61464cd",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/apr25pub.csv"
+    },
+    {
+      "bytes": 118914115,
+      "name": "may25pub.csv",
+      "sha256": "1d4acadbaf202e1a7ca52af4565d18f113e5177d781956cc2fa5c11d7dde8880",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/may25pub.csv"
+    },
+    {
+      "bytes": 118185175,
+      "name": "jun25pub.csv",
+      "sha256": "7fb4c13bdc053ae35d22f4af6b0080769588e569aedd2a23725c82e809d0ac8f",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/jun25pub.csv"
+    },
+    {
+      "bytes": 117433261,
+      "name": "jul25pub.csv",
+      "sha256": "595d9465b3ba6f2e441c38ec027a15d9ad2204ff53dc5cb59b0d4ea6440e7236",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/jul25pub.csv"
+    },
+    {
+      "bytes": 121092969,
+      "name": "aug25pub.csv",
+      "sha256": "0d4fd26bc1272dc174eb53b4e19c48adc4de70addab1140351fb33791093e762",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/aug25pub.csv"
+    },
+    {
+      "bytes": 120406251,
+      "name": "sep25pub.csv",
+      "sha256": "38373d1e321237edb9d1bc158ab1e4475246992d75537f7f3afd85091547db11",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/sep25pub.csv"
+    },
+    {
+      "bytes": 114965564,
+      "name": "nov25pub.csv",
+      "sha256": "d2892720226bc62596b4aa55b1676b075125755bd312282c412d8cf56a4a3afa",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/nov25pub.csv"
+    },
+    {
+      "bytes": 114867212,
+      "name": "dec25pub.csv",
+      "sha256": "b1a3866649643553bde9fc6d7ac24d64c51c8de5f3a41df0e6cc29f658279576",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/dec25pub.csv"
+    },
+    {
+      "bytes": 114488513,
+      "name": "jan26pub.csv",
+      "sha256": "a9dc6359757148073c237a093d56e8fae67632c87edf2f4f1faff206d13d26c7",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/jan26pub.csv"
+    },
+    {
+      "bytes": 116294293,
+      "name": "feb26pub.csv",
+      "sha256": "d81001c5e4e30f1dccf81c4a1881ce0b3d805b54c339c5e2248998cf183f044a",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/feb26pub.csv"
+    },
+    {
+      "bytes": 113702231,
+      "name": "mar26pub.csv",
+      "sha256": "ebd30697c75b04e13504b19d6c5ca6a5597e1aa96ff2697a07edac7c975a9e9d",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/mar26pub.csv"
+    },
+    {
+      "bytes": 116423173,
+      "name": "apr26pub.csv",
+      "sha256": "0957899d52d8aa1fa99fb60c473a5b162c9900c15e5896df3dfa42c85d9b7fcc",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/apr26pub.csv"
+    },
+    {
+      "bytes": 116970821,
+      "name": "may26pub.csv",
+      "sha256": "9e8a8f5c019d376df332b50c6cdadd79f0f0225667022566cf85f1f6d6d7f886",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/may26pub.csv"
+    },
+    {
+      "bytes": 115706160,
+      "name": "jun26pub.csv",
+      "sha256": "0b547c2d3e4f41a902d3a6dc8f3a170c8249851c8c8ad15a228fd7873dff4c18",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/jun26pub.csv"
+    },
+    {
+      "bytes": 114607190,
+      "name": "jul26pub.csv",
+      "sha256": "e74e97a550eae30fe3353b39cd7a344bf6b98ed57f254ae49d9f2b841be0b45a",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/jul26pub.csv"
+    },
+    {
+      "bytes": 115976863,
+      "name": "aug26pub.csv",
+      "sha256": "a5eaedf74664aecc1ad15df14ef609891b6b2cab5b68a85246515f51dbba7e8f",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/aug26pub.csv"
+    },
+    {
+      "bytes": 115133407,
+      "name": "sep26pub.csv",
+      "sha256": "c8d02cbaff1a0d63544a97d322ff6708641fab2ea2aa3d9a5720d74f0aa27dd6",
+      "url": "https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/sep26pub.csv"
+    }
+  ],
+  "not_collected": [
+    "2025-10"
+  ],
+  "note": "Sizes and SHA-256 are recorded by the first run of build-cps-labour-flows.yml; every later run must match them.",
+  "source": "US Census Bureau, Current Population Survey basic monthly public-use files, CSV"
+}

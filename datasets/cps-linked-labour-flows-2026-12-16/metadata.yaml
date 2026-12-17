@@ -1,0 +1,300 @@
+schema_version: 1
+id: cps-linked-labour-flows-2026-12-16
+title: 'US Current Population Survey, January 2024 to September 2026: labour force transitions of persons linked across months (employed,
+  unemployed, not in the labour force), monthly and three-month flows, four-month paths, stocks and linkage rates, aggregate counts only'
+description: "Aggregate counts from the Census Bureau's basic monthly CPS public-use files, January 2024 to September 2026 (October 2025 was not collected). Adult civilians aged 16 and over in interviewed households are linked across months by household identifiers and line number, and a link is kept when sex matches and age moves by -1 to +2 years. The tables count 1,594,923 consistent one-month links, 452,334 three-month links and 387,087 complete four-month paths by month, month in sample, sex and age band, with the duration of unemployment for one-month links out of unemployment, plus 2,508,652 person-months of stocks. They are the sufficient statistics of discrete-time multi-state (Markov and second-order) models of moves between employment, unemployment and outside the labour force. No row per person is stored."
+domain:
+- labour-market
+- united-states
+- survival-analysis
+- multi-state-models
+source:
+  publisher: US Census Bureau, for the Bureau of Labor Statistics
+  url: https://www.census.gov/data/datasets/time-series/demo/cps/cps-basic.html
+  retrieved_at: '2026-12-16'
+  snapshot: 'The 32 files jan24pub.csv to sep26pub.csv (no oct25pub.csv) under https://www2.census.gov/programs-surveys/cps/datasets/, pinned
+    by size and SHA-256 in external/census-cps-basic-monthly/capture-2026-12-16/inventory.json.'
+license:
+  name: US public domain (work of the US federal government, 17 U.S.C. 105)
+  url: https://www.usa.gov/publicdomain/label/1.0/
+  redistribution: allowed
+citation:
+  text: US Census Bureau, Current Population Survey basic monthly public-use files, January 2024 to September 2026; linked flow counts
+    by D. Ribeiro, DiogoRibeiro7/data dataset cps-linked-labour-flows-2026-12-16.
+  url: https://www.census.gov/data/datasets/time-series/demo/cps/cps-basic.html
+files:
+- path: derived/monthly_flows.csv
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: 18c486a2f89d60eaedea56aa60d14486418413bc2bb09c76608968723cbc023a
+  row_count: 27024
+  column_count: 10
+  notes: "Persons linked consistently from one month to the next (month in sample 1-3 and 5-7 in the origin month), by origin month, month in sample, sex, age band in the origin month, origin state, unemployment duration band for persons unemployed in the origin month ('-' otherwise), and destination state: persons, the sum of the composite weight PWCMPWGT in the origin month and the sum of the longitudinal weight PWLGWGT in the destination month. Weights have four decimals."
+- path: derived/quarterly_flows.csv
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: f003e6201f7dd52bb436f710b6ea9355ee133464a900d89412309bb3c34a190e
+  row_count: 5515
+  column_count: 8
+  notes: "Persons linked consistently from month in sample 1 to 4 or 5 to 8, three months apart, by origin month, month in sample, sex, age band, origin and destination state: persons and the sum of PWCMPWGT in the origin month."
+- path: derived/four_month_paths.csv
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: 867b45728927df30763247a21486810a02055a2d8e4ca8636e2d0dca7be56202
+  row_count: 17719
+  column_count: 7
+  notes: "Persons linked consistently through all four months of a rotation block (months in sample 1 to 4 or 5 to 8), by first month, first month in sample, sex, age band in the first month and the sequence of their four states (for example EEUE): persons and the sum of PWCMPWGT in the first month."
+- path: derived/stocks.csv
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: 66de5b051701c0b8b555dbc68788bfbccd72b34be937968746f52d53e7c99fbd
+  row_count: 9099
+  column_count: 7
+  notes: "Every eligible person, by month, month in sample, sex, age band and state: persons and the sum of PWCMPWGT."
+- path: derived/linkage.csv
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: c7bfd6c77d70b137000d7b25d762cbf3b5c756f9d4a4c8f513eeaec7d37c029a
+  row_count: 236
+  column_count: 6
+  notes: "For each origin month, lag (1 or 3 months) and month in sample: persons eligible for a link, persons with a record carrying the same identifiers and the expected month in sample, and links that are consistent in sex and age."
+- path: derived/cps_flows_profile.json
+  role: derived
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 5e93199da16579b680c40207ca1e966d1f8fe28b010c3e0532605bb5939aa370
+  notes: "Parameters (window, months not collected, universe, state definitions, consistency rule), the records read and kept in each file with the reasons for leaving records out, the row counts of the other files and totals, written by the same run."
+lineage:
+- output: derived/monthly_flows.csv
+  inputs:
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/jan24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/feb24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/mar24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/apr24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/may24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/jun24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/jul24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/aug24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/sep24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/oct24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/nov24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/dec24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/jan25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/feb25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/mar25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/apr25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/may25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/jun25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/jul25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/aug25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/sep25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/nov25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/dec25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/jan26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/feb26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/mar26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/apr26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/may26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/jun26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/jul26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/aug26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/sep26pub.csv
+  transformation: "Check each file against its pinned size and SHA-256, keep adult civilians aged 16 and over in interviewed households with a labour force recode, drop identifiers that occur twice in a month, link persons by HRHHID, HRHHID2 and PULINENO to the record with the expected month in sample one and three months later, keep links with the same sex and an age change of -1 to +2 years, and count persons and sum weights by cell, with LF line endings and sorted rows. No person-level row is written."
+  code: scripts/aggregate_cps_labour_flows.py
+  version: 1.0 (2026-12-16)
+- output: derived/quarterly_flows.csv
+  inputs:
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/jan24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/feb24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/mar24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/apr24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/may24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/jun24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/jul24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/aug24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/sep24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/oct24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/nov24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/dec24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/jan25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/feb25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/mar25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/apr25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/may25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/jun25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/jul25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/aug25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/sep25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/nov25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/dec25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/jan26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/feb26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/mar26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/apr26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/may26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/jun26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/jul26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/aug26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/sep26pub.csv
+  transformation: "Check each file against its pinned size and SHA-256, keep adult civilians aged 16 and over in interviewed households with a labour force recode, drop identifiers that occur twice in a month, link persons by HRHHID, HRHHID2 and PULINENO to the record with the expected month in sample one and three months later, keep links with the same sex and an age change of -1 to +2 years, and count persons and sum weights by cell, with LF line endings and sorted rows. No person-level row is written."
+  code: scripts/aggregate_cps_labour_flows.py
+  version: 1.0 (2026-12-16)
+- output: derived/four_month_paths.csv
+  inputs:
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/jan24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/feb24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/mar24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/apr24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/may24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/jun24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/jul24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/aug24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/sep24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/oct24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/nov24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/dec24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/jan25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/feb25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/mar25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/apr25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/may25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/jun25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/jul25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/aug25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/sep25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/nov25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/dec25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/jan26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/feb26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/mar26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/apr26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/may26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/jun26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/jul26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/aug26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/sep26pub.csv
+  transformation: "Check each file against its pinned size and SHA-256, keep adult civilians aged 16 and over in interviewed households with a labour force recode, drop identifiers that occur twice in a month, link persons by HRHHID, HRHHID2 and PULINENO to the record with the expected month in sample one and three months later, keep links with the same sex and an age change of -1 to +2 years, and count persons and sum weights by cell, with LF line endings and sorted rows. No person-level row is written."
+  code: scripts/aggregate_cps_labour_flows.py
+  version: 1.0 (2026-12-16)
+- output: derived/stocks.csv
+  inputs:
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/jan24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/feb24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/mar24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/apr24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/may24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/jun24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/jul24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/aug24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/sep24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/oct24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/nov24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/dec24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/jan25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/feb25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/mar25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/apr25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/may25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/jun25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/jul25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/aug25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/sep25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/nov25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/dec25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/jan26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/feb26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/mar26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/apr26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/may26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/jun26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/jul26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/aug26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/sep26pub.csv
+  transformation: "Check each file against its pinned size and SHA-256, keep adult civilians aged 16 and over in interviewed households with a labour force recode, drop identifiers that occur twice in a month, link persons by HRHHID, HRHHID2 and PULINENO to the record with the expected month in sample one and three months later, keep links with the same sex and an age change of -1 to +2 years, and count persons and sum weights by cell, with LF line endings and sorted rows. No person-level row is written."
+  code: scripts/aggregate_cps_labour_flows.py
+  version: 1.0 (2026-12-16)
+- output: derived/linkage.csv
+  inputs:
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/jan24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/feb24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/mar24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/apr24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/may24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/jun24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/jul24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/aug24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/sep24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/oct24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/nov24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/dec24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/jan25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/feb25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/mar25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/apr25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/may25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/jun25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/jul25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/aug25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/sep25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/nov25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/dec25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/jan26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/feb26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/mar26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/apr26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/may26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/jun26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/jul26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/aug26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/sep26pub.csv
+  transformation: "Check each file against its pinned size and SHA-256, keep adult civilians aged 16 and over in interviewed households with a labour force recode, drop identifiers that occur twice in a month, link persons by HRHHID, HRHHID2 and PULINENO to the record with the expected month in sample one and three months later, keep links with the same sex and an age change of -1 to +2 years, and count persons and sum weights by cell, with LF line endings and sorted rows. No person-level row is written."
+  code: scripts/aggregate_cps_labour_flows.py
+  version: 1.0 (2026-12-16)
+- output: derived/cps_flows_profile.json
+  inputs:
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/jan24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/feb24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/mar24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/apr24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/may24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/jun24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/jul24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/aug24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/sep24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/oct24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/nov24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2024/basic/dec24pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/jan25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/feb25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/mar25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/apr25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/may25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/jun25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/jul25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/aug25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/sep25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/nov25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2025/basic/dec25pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/jan26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/feb26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/mar26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/apr26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/may26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/jun26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/jul26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/aug26pub.csv
+  - https://www2.census.gov/programs-surveys/cps/datasets/2026/basic/sep26pub.csv
+  transformation: "Check each file against its pinned size and SHA-256, keep adult civilians aged 16 and over in interviewed households with a labour force recode, drop identifiers that occur twice in a month, link persons by HRHHID, HRHHID2 and PULINENO to the record with the expected month in sample one and three months later, keep links with the same sex and an age change of -1 to +2 years, and count persons and sum weights by cell, with LF line endings and sorted rows. No person-level row is written."
+  code: scripts/aggregate_cps_labour_flows.py
+  version: 1.0 (2026-12-16)

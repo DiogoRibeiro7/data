@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **128**
-- Canonical byte-archive eligible: **128**
+- Canonical datasets: **130**
+- Canonical byte-archive eligible: **130**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **207**
+- External sources (metadata-only): **209**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -29,6 +29,7 @@ the recorded upstream licence/terms.
 | `census-state-population-vintage-2020` | eligible | allowed | U.S. federal government work (public domain) |
 | `census-state-population-vintage-2025` | eligible | allowed | U.S. federal government work (public domain) |
 | `census-state-tax-collections-2025` | eligible | allowed | U.S. federal government work (public domain) |
+| `cps-linked-labour-flows-2026-12-16` | eligible | allowed | US public domain (work of the US federal government, 17 U.S.C. 105) |
 | `desnz-final-uk-ghg-emissions-1990-2024-by-source` | eligible | allowed | Open Government Licence v3.0 |
 | `detroit-berlin-techno-heritage-2026-12-02` | eligible | allowed | CC BY 4.0 |
 | `dgfip-dmto-rate-table-2025-04-01-archived` | eligible | allowed | Licence Ouverte / Open Licence 2.0 (Etalab), per the impots.gouv.fr legal notice |
@@ -66,6 +67,7 @@ the recorded upstream licence/terms.
 | `eurostat-government-subsector-accounts-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-hicp-constant-tax-2026-12-08` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-income-consumption-wealth-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
+| `eurostat-lfsi-long-q-2026-12-16` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-material-use` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-payroll-contribution-shift-2026-12-08` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-portugal-births-age-groups-2026-12-02` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |

@@ -1,0 +1,29 @@
+schema_version: 1
+status: external-reference
+id: census-cps-basic-monthly
+title: 'US Current Population Survey, basic monthly public-use microdata files (Census Bureau for the Bureau of Labor
+  Statistics), CSV, January 2024 to September 2026'
+publisher: US Census Bureau, for the Bureau of Labor Statistics
+source_url: https://www.census.gov/data/datasets/time-series/demo/cps/cps-basic.html
+license:
+  name: US public domain (work of the US federal government, 17 U.S.C. 105)
+  url: https://www.usa.gov/publicdomain/label/1.0/
+redistribution: public-domain-federal-work
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: aggregates-only
+  attribution_required: false
+  note: >-
+    One CSV file per month (about 115 MB) with one record per person in the roughly 60,000 sampled
+    households: household and line identifiers, month in sample, age, sex, labour force status,
+    duration of unemployment and the survey weights, among about 390 variables. The files are
+    public-use files prepared by the Census Bureau for release, but each row describes one
+    person, so the registry keeps only aggregate counts derived from them (dataset
+    cps-linked-labour-flows-2026-12-16). The files stay upstream. Their names and URLs are in
+    capture-2026-12-16, and their sizes and SHA-256 are recorded there by the first build.
+    October 2025 was not collected because of the federal government shutdown. Census
+    re-posted most 2024 and 2025 files in September 2025, so a later revision changes the pins
+    and needs a new capture.
+consumers:
+- medium-research-lab/survival-analysis-for-data-scientists

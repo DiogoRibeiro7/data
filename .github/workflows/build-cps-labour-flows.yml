@@ -1,0 +1,112 @@
+name: Build and verify the CPS linked labour force flows
+
+# Downloads the Census Bureau's basic monthly CPS public-use files (CSV, US public domain),
+# January 2024 to September 2026 without October 2025, which was not collected. Each file is
+# checked against the size and SHA-256 pinned in external/census-cps-basic-monthly/capture-2026-12-16
+# (the first run records them). The files stay in the runner's temporary directory. The run links
+# persons across months and writes counts of labour force transitions, compared byte for byte with
+# datasets/cps-linked-labour-flows-2026-12-16/derived. No row per person is written. Before the
+# derived files exist, a push to the acquisition branch commits the first build and the observed
+# sizes and SHA-256 to the branch for review, as acquire-snapshot.yml does. Every later run must
+# reproduce the committed bytes. A pull request from the acquisition branch does not run it a
+# second time. No secret is used.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ['acquire/cps-labour-flows']
+    paths: &paths
+      - 'scripts/aggregate_cps_labour_flows.py'
+      - 'tests/test_aggregate_cps_labour_flows.py'
+      - 'datasets/cps-linked-labour-flows-2026-12-16/**'
+      - 'external/census-cps-basic-monthly/**'
+      - '.github/workflows/build-cps-labour-flows.yml'
+  pull_request:
+    paths: *paths
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-cps-labour-flows-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  DATASET: datasets/cps-linked-labour-flows-2026-12-16
+  INVENTORY: external/census-cps-basic-monthly/capture-2026-12-16/inventory.json
+
+jobs:
+  build:
+    if: github.event_name != 'pull_request' || github.head_ref != 'acquire/cps-labour-flows'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Test the aggregation offline
+        run: python -m unittest discover -s tests -p test_aggregate_cps_labour_flows.py -v
+      - name: Download the public-use files
+        timeout-minutes: 90
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/cps"
+          python -I scripts/aggregate_cps_labour_flows.py --print-urls | while read -r name url; do
+            curl --fail --silent --show-error --location --retry 5 --retry-delay 20 --retry-all-errors \
+              --speed-limit 200000 --speed-time 60 \
+              --user-agent "DiogoRibeiro7-data-registry (dfr@esmad.ipp.pt)" \
+              --output "$RUNNER_TEMP/cps/$name" "$url"
+            echo "$name $(stat -c %s "$RUNNER_TEMP/cps/$name")"
+          done
+      - name: Check the files against their pins
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -I scripts/aggregate_cps_labour_flows.py --check-files "$RUNNER_TEMP/cps" \
+            --inventory "$INVENTORY" --observed "$RUNNER_TEMP/observed.json"
+      - name: Link months and compare with the stored files
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -I scripts/aggregate_cps_labour_flows.py --input-dir "$RUNNER_TEMP/cps" \
+            --output-dir "$RUNNER_TEMP/built" --compare "$DATASET/derived"
+          rm -rf "$RUNNER_TEMP/cps"
+          sha256sum "$RUNNER_TEMP"/built/*
+      - name: Commit the first build to the acquisition branch
+        if: github.event_name == 'push' && github.ref_name == 'acquire/cps-labour-flows'
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -e "$DATASET/derived" ]; then
+            echo "Stored files exist; the run above compared them."
+            exit 0
+          fi
+          mkdir -p "$DATASET/derived"
+          cp "$RUNNER_TEMP"/built/* "$DATASET/derived/"
+          python -I - "$INVENTORY" "$RUNNER_TEMP/observed.json" <<'PY'
+          import json, sys
+          path, observed = sys.argv[1], json.load(open(sys.argv[2]))
+          inventory = json.load(open(path))
+          seen = {entry["name"]: entry for entry in observed["files"]}
+          for entry in inventory["files"]:
+              for key in ("bytes", "sha256"):
+                  assert entry[key] in (None, seen[entry["name"]][key]), (entry["name"], key)
+                  entry[key] = seen[entry["name"]][key]
+          open(path, "w").write(json.dumps(inventory, indent=2, sort_keys=True) + "\n")
+          PY
+          git config user.name "Diogo Ribeiro"
+          git config user.email "diogo_dj@hotmail.com"
+          git add "$DATASET/derived" "$INVENTORY"
+          git commit -m "Store the first CPS linked-flow build and the files' sizes and SHA-256"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: cps-labour-flows
+          path: ${{ runner.temp }}/built/
+          if-no-files-found: warn
+          retention-days: 30

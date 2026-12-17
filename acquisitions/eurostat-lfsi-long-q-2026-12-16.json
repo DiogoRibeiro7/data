@@ -1,0 +1,11 @@
+{
+  "dataset_id": "eurostat-lfsi-long-q-2026-12-16",
+  "external_record": "eurostat-labour-market-transitions",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/data/2a0ab753312f86c5d43fc5999bf5d39d2bb6659f/acquisitions/contracts/eurostat-lfsi-long-q-2026-12-16.json",
+  "domain": [
+    "labour-market",
+    "europe",
+    "survival"
+  ],
+  "allow_revised": true
+}

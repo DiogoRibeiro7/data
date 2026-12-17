@@ -1,0 +1,387 @@
+{
+  "consistency": "same PESEX and a change in PRTAGE of -1 to +2 years, or both ages 80 or over",
+  "files": [
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 80923,
+      "file": "jan24pub.csv",
+      "month": "2024-01",
+      "not_adult_civilian": 17003,
+      "not_interviewed": 27667,
+      "out_of_universe": 1209,
+      "records": 126802,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 81159,
+      "file": "feb24pub.csv",
+      "month": "2024-02",
+      "not_adult_civilian": 16902,
+      "not_interviewed": 27534,
+      "out_of_universe": 1189,
+      "records": 126784,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 77992,
+      "file": "mar24pub.csv",
+      "month": "2024-03",
+      "not_adult_civilian": 16149,
+      "not_interviewed": 29270,
+      "out_of_universe": 1170,
+      "records": 124581,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 81074,
+      "file": "apr24pub.csv",
+      "month": "2024-04",
+      "not_adult_civilian": 16930,
+      "not_interviewed": 27605,
+      "out_of_universe": 1241,
+      "records": 126850,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 81519,
+      "file": "may24pub.csv",
+      "month": "2024-05",
+      "not_adult_civilian": 16952,
+      "not_interviewed": 27164,
+      "out_of_universe": 1310,
+      "records": 126945,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 80730,
+      "file": "jun24pub.csv",
+      "month": "2024-06",
+      "not_adult_civilian": 16701,
+      "not_interviewed": 27415,
+      "out_of_universe": 1266,
+      "records": 126112,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 81234,
+      "file": "jul24pub.csv",
+      "month": "2024-07",
+      "not_adult_civilian": 16618,
+      "not_interviewed": 27020,
+      "out_of_universe": 1286,
+      "records": 126158,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 82017,
+      "file": "aug24pub.csv",
+      "month": "2024-08",
+      "not_adult_civilian": 16961,
+      "not_interviewed": 26743,
+      "out_of_universe": 1310,
+      "records": 127031,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 81435,
+      "file": "sep24pub.csv",
+      "month": "2024-09",
+      "not_adult_civilian": 16750,
+      "not_interviewed": 27169,
+      "out_of_universe": 1236,
+      "records": 126590,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 81249,
+      "file": "oct24pub.csv",
+      "month": "2024-10",
+      "not_adult_civilian": 16533,
+      "not_interviewed": 27342,
+      "out_of_universe": 1263,
+      "records": 126387,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 81086,
+      "file": "nov24pub.csv",
+      "month": "2024-11",
+      "not_adult_civilian": 16735,
+      "not_interviewed": 27623,
+      "out_of_universe": 1242,
+      "records": 126686,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 80787,
+      "file": "dec24pub.csv",
+      "month": "2024-12",
+      "not_adult_civilian": 16916,
+      "not_interviewed": 27761,
+      "out_of_universe": 1279,
+      "records": 126743,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 80078,
+      "file": "jan25pub.csv",
+      "month": "2025-01",
+      "not_adult_civilian": 16374,
+      "not_interviewed": 27974,
+      "out_of_universe": 1274,
+      "records": 125700,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 79232,
+      "file": "feb25pub.csv",
+      "month": "2025-02",
+      "not_adult_civilian": 16349,
+      "not_interviewed": 28223,
+      "out_of_universe": 1224,
+      "records": 125028,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 76745,
+      "file": "mar25pub.csv",
+      "month": "2025-03",
+      "not_adult_civilian": 15701,
+      "not_interviewed": 29294,
+      "out_of_universe": 1203,
+      "records": 122943,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 78404,
+      "file": "apr25pub.csv",
+      "month": "2025-04",
+      "not_adult_civilian": 15774,
+      "not_interviewed": 28344,
+      "out_of_universe": 1180,
+      "records": 123702,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 77942,
+      "file": "may25pub.csv",
+      "month": "2025-05",
+      "not_adult_civilian": 15915,
+      "not_interviewed": 28434,
+      "out_of_universe": 1170,
+      "records": 123461,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 77386,
+      "file": "jun25pub.csv",
+      "month": "2025-06",
+      "not_adult_civilian": 15771,
+      "not_interviewed": 28617,
+      "out_of_universe": 1134,
+      "records": 122908,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 77190,
+      "file": "jul25pub.csv",
+      "month": "2025-07",
+      "not_adult_civilian": 15305,
+      "not_interviewed": 28617,
+      "out_of_universe": 1140,
+      "records": 122252,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 80377,
+      "file": "aug25pub.csv",
+      "month": "2025-08",
+      "not_adult_civilian": 16167,
+      "not_interviewed": 27398,
+      "out_of_universe": 1196,
+      "records": 125138,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 79737,
+      "file": "sep25pub.csv",
+      "month": "2025-09",
+      "not_adult_civilian": 16038,
+      "not_interviewed": 27792,
+      "out_of_universe": 1160,
+      "records": 124727,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 74615,
+      "file": "nov25pub.csv",
+      "month": "2025-11",
+      "not_adult_civilian": 14608,
+      "not_interviewed": 31424,
+      "out_of_universe": 1076,
+      "records": 121723,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 74732,
+      "file": "dec25pub.csv",
+      "month": "2025-12",
+      "not_adult_civilian": 14577,
+      "not_interviewed": 31005,
+      "out_of_universe": 1057,
+      "records": 121371,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 74510,
+      "file": "jan26pub.csv",
+      "month": "2026-01",
+      "not_adult_civilian": 14715,
+      "not_interviewed": 30871,
+      "out_of_universe": 1072,
+      "records": 121168,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 76132,
+      "file": "feb26pub.csv",
+      "month": "2026-02",
+      "not_adult_civilian": 15094,
+      "not_interviewed": 30016,
+      "out_of_universe": 1085,
+      "records": 122327,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 73712,
+      "file": "mar26pub.csv",
+      "month": "2026-03",
+      "not_adult_civilian": 14596,
+      "not_interviewed": 31172,
+      "out_of_universe": 1011,
+      "records": 120491,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 76571,
+      "file": "apr26pub.csv",
+      "month": "2026-04",
+      "not_adult_civilian": 14997,
+      "not_interviewed": 29578,
+      "out_of_universe": 1070,
+      "records": 122216,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 77171,
+      "file": "may26pub.csv",
+      "month": "2026-05",
+      "not_adult_civilian": 14994,
+      "not_interviewed": 29095,
+      "out_of_universe": 1078,
+      "records": 122338,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 76176,
+      "file": "jun26pub.csv",
+      "month": "2026-06",
+      "not_adult_civilian": 14689,
+      "not_interviewed": 29674,
+      "out_of_universe": 1079,
+      "records": 121618,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 75196,
+      "file": "jul26pub.csv",
+      "month": "2026-07",
+      "not_adult_civilian": 14427,
+      "not_interviewed": 30211,
+      "out_of_universe": 1096,
+      "records": 120930,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 76063,
+      "file": "aug26pub.csv",
+      "month": "2026-08",
+      "not_adult_civilian": 14831,
+      "not_interviewed": 29736,
+      "out_of_universe": 1161,
+      "records": 121791,
+      "weights": "four implied decimals"
+    },
+    {
+      "duplicate_identifiers": 0,
+      "eligible": 75478,
+      "file": "sep26pub.csv",
+      "month": "2026-09",
+      "not_adult_civilian": 14704,
+      "not_interviewed": 29981,
+      "out_of_universe": 1117,
+      "records": 121280,
+      "weights": "four implied decimals"
+    }
+  ],
+  "first_month": "2024-01",
+  "last_month": "2026-09",
+  "not_collected": [
+    "2025-10"
+  ],
+  "row_counts": {
+    "four_month_paths.csv": 17719,
+    "linkage.csv": 236,
+    "monthly_flows.csv": 27024,
+    "quarterly_flows.csv": 5515,
+    "stocks.csv": 9099
+  },
+  "source": "US Census Bureau, Current Population Survey basic monthly public-use files (CSV)",
+  "states": {
+    "E": "PEMLR 1-2",
+    "N": "PEMLR 5-7",
+    "U": "PEMLR 3-4"
+  },
+  "totals": {
+    "eligible_person_months": 2508652,
+    "four_month_paths": 387087,
+    "monthly_eligible": 1763889,
+    "monthly_found": 1602943,
+    "monthly_links": 1594923,
+    "quarterly_eligible": 539465,
+    "quarterly_found": 459323,
+    "quarterly_links": 452334
+  },
+  "universe": "adult civilians (PRPERTYP 2) aged 16 and over in interviewed households, PEMLR 1-7",
+  "version": "1.0 (2026-12-16)"
+}
