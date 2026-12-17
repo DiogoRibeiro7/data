@@ -1,0 +1,1071 @@
+{
+  "complements": "world-bank-wdi-innovation-convergence-2026-12-07",
+  "countries": [
+    "AUT",
+    "BEL",
+    "BGR",
+    "CHN",
+    "CYP",
+    "DNK",
+    "EST",
+    "EUU",
+    "FIN",
+    "FRA",
+    "GBR",
+    "GRC",
+    "HRV",
+    "HUN",
+    "IRL",
+    "ITA",
+    "LTU",
+    "LUX",
+    "LVA",
+    "MLT",
+    "NLD",
+    "ROU",
+    "SVK",
+    "SVN",
+    "SWE"
+  ],
+  "end": 2024,
+  "files": [
+    {
+      "bytes": 873,
+      "content_type": "application/json;charset=utf-8",
+      "http_etag": null,
+      "http_last_modified": "Mon, 14 Dec 2026 17:06:54 GMT",
+      "indicator": "GB.XPD.RSDV.GD.ZS",
+      "name": "Research and development expenditure (% of GDP)",
+      "path": "GB.XPD.RSDV.GD.ZS.metadata.json",
+      "response_url": "https://api.worldbank.org/v2/indicator/GB.XPD.RSDV.GD.ZS?format=json&source=2",
+      "retrieved_utc": "2026-12-14T17:06:54.273296+00:00",
+      "sha256": "8b86f8208807c1ba1fa83a27f753bc5e59e7fbec115a22aabf574d2449fe22ae",
+      "source_organization": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources/bulk, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02",
+      "url": "https://api.worldbank.org/v2/indicator/GB.XPD.RSDV.GD.ZS?format=json&source=2"
+    },
+    {
+      "bytes": 173950,
+      "content_type": "application/json;charset=utf-8",
+      "coverage": {
+        "AUT": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "BEL": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "BGR": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "CHN": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "CYP": {
+          "absent": 0,
+          "explicit_nulls": 4,
+          "first_observed": 1998,
+          "last_observed": 2023,
+          "observed": 26,
+          "records": 30,
+          "requested": 30
+        },
+        "DNK": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "EST": {
+          "absent": 0,
+          "explicit_nulls": 4,
+          "first_observed": 1998,
+          "last_observed": 2023,
+          "observed": 26,
+          "records": 30,
+          "requested": 30
+        },
+        "EUU": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "FIN": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "FRA": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "GBR": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "GRC": {
+          "absent": 0,
+          "explicit_nulls": 6,
+          "first_observed": 1997,
+          "last_observed": 2023,
+          "observed": 24,
+          "records": 30,
+          "requested": 30
+        },
+        "HRV": {
+          "absent": 0,
+          "explicit_nulls": 5,
+          "first_observed": 1999,
+          "last_observed": 2023,
+          "observed": 25,
+          "records": 30,
+          "requested": 30
+        },
+        "HUN": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "IRL": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "ITA": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "LTU": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "LUX": {
+          "absent": 0,
+          "explicit_nulls": 8,
+          "first_observed": 2000,
+          "last_observed": 2023,
+          "observed": 22,
+          "records": 30,
+          "requested": 30
+        },
+        "LVA": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "MLT": {
+          "absent": 0,
+          "explicit_nulls": 8,
+          "first_observed": 2002,
+          "last_observed": 2023,
+          "observed": 22,
+          "records": 30,
+          "requested": 30
+        },
+        "NLD": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "ROU": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "SVK": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "SVN": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "SWE": {
+          "absent": 0,
+          "explicit_nulls": 6,
+          "first_observed": 1997,
+          "last_observed": 2023,
+          "observed": 24,
+          "records": 30,
+          "requested": 30
+        }
+      },
+      "http_etag": null,
+      "http_last_modified": "Mon, 14 Dec 2026 17:07:04 GMT",
+      "indicator": "GB.XPD.RSDV.GD.ZS",
+      "measure": "GERD (% of GDP)",
+      "name": "Research and development expenditure (% of GDP)",
+      "path": "GB.XPD.RSDV.GD.ZS.json",
+      "response_url": "https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;DNK;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;LTU;LUX;LVA;MLT;NLD;ROU;SVK;SVN;SWE/indicator/GB.XPD.RSDV.GD.ZS?format=json&source=2&date=1995%3A2024&per_page=1000&page=1",
+      "retrieved_utc": "2026-12-14T17:07:04.364285+00:00",
+      "sha256": "d0350672d5c631a578e51a3c79484da9b70c5569a941f504a8161d031e841c61",
+      "source_organization": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources/bulk, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02",
+      "source_updated": "2026-11-11",
+      "url": "https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;DNK;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;LTU;LUX;LVA;MLT;NLD;ROU;SVK;SVN;SWE/indicator/GB.XPD.RSDV.GD.ZS?format=json&source=2&date=1995%3A2024&per_page=1000&page=1"
+    },
+    {
+      "bytes": 874,
+      "content_type": "application/json;charset=utf-8",
+      "http_etag": null,
+      "http_last_modified": "Mon, 14 Dec 2026 17:07:04 GMT",
+      "indicator": "SP.POP.SCIE.RD.P6",
+      "name": "Researchers in R&D (per million people)",
+      "path": "SP.POP.SCIE.RD.P6.metadata.json",
+      "response_url": "https://api.worldbank.org/v2/indicator/SP.POP.SCIE.RD.P6?format=json&source=2",
+      "retrieved_utc": "2026-12-14T17:07:04.963971+00:00",
+      "sha256": "08eb4cad05cde99e4cfe51d15023abd82e6f096c8f5b70eb8c141d6c59ea3f25",
+      "source_organization": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources/bulk, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02",
+      "url": "https://api.worldbank.org/v2/indicator/SP.POP.SCIE.RD.P6?format=json&source=2"
+    },
+    {
+      "bytes": 169686,
+      "content_type": "application/json;charset=utf-8",
+      "coverage": {
+        "AUT": {
+          "absent": 0,
+          "explicit_nulls": 8,
+          "first_observed": 1998,
+          "last_observed": 2023,
+          "observed": 22,
+          "records": 30,
+          "requested": 30
+        },
+        "BEL": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "BGR": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "CHN": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "CYP": {
+          "absent": 0,
+          "explicit_nulls": 4,
+          "first_observed": 1998,
+          "last_observed": 2023,
+          "observed": 26,
+          "records": 30,
+          "requested": 30
+        },
+        "DNK": {
+          "absent": 0,
+          "explicit_nulls": 4,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 26,
+          "records": 30,
+          "requested": 30
+        },
+        "EST": {
+          "absent": 0,
+          "explicit_nulls": 4,
+          "first_observed": 1998,
+          "last_observed": 2023,
+          "observed": 26,
+          "records": 30,
+          "requested": 30
+        },
+        "EUU": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "FIN": {
+          "absent": 0,
+          "explicit_nulls": 10,
+          "first_observed": 2004,
+          "last_observed": 2023,
+          "observed": 20,
+          "records": 30,
+          "requested": 30
+        },
+        "FRA": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "GBR": {
+          "absent": 0,
+          "explicit_nulls": 8,
+          "first_observed": 1996,
+          "last_observed": 2017,
+          "observed": 22,
+          "records": 30,
+          "requested": 30
+        },
+        "GRC": {
+          "absent": 0,
+          "explicit_nulls": 10,
+          "first_observed": 1997,
+          "last_observed": 2023,
+          "observed": 20,
+          "records": 30,
+          "requested": 30
+        },
+        "HRV": {
+          "absent": 0,
+          "explicit_nulls": 4,
+          "first_observed": 1998,
+          "last_observed": 2023,
+          "observed": 26,
+          "records": 30,
+          "requested": 30
+        },
+        "HUN": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "IRL": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "ITA": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "LTU": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "LUX": {
+          "absent": 0,
+          "explicit_nulls": 8,
+          "first_observed": 2000,
+          "last_observed": 2023,
+          "observed": 22,
+          "records": 30,
+          "requested": 30
+        },
+        "LVA": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "MLT": {
+          "absent": 0,
+          "explicit_nulls": 8,
+          "first_observed": 2002,
+          "last_observed": 2023,
+          "observed": 22,
+          "records": 30,
+          "requested": 30
+        },
+        "NLD": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "ROU": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "SVK": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "SVN": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "SWE": {
+          "absent": 0,
+          "explicit_nulls": 6,
+          "first_observed": 1997,
+          "last_observed": 2023,
+          "observed": 24,
+          "records": 30,
+          "requested": 30
+        }
+      },
+      "http_etag": null,
+      "http_last_modified": "Mon, 14 Dec 2026 17:07:05 GMT",
+      "indicator": "SP.POP.SCIE.RD.P6",
+      "measure": "Researchers (FTE per million people)",
+      "name": "Researchers in R&D (per million people)",
+      "path": "SP.POP.SCIE.RD.P6.json",
+      "response_url": "https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;DNK;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;LTU;LUX;LVA;MLT;NLD;ROU;SVK;SVN;SWE/indicator/SP.POP.SCIE.RD.P6?format=json&source=2&date=1995%3A2024&per_page=1000&page=1",
+      "retrieved_utc": "2026-12-14T17:07:05.978514+00:00",
+      "sha256": "7accc6546a247ac07c30579cb49dc1b730ddfc36f2ecccac35cc753a48b8d786",
+      "source_organization": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources/bulk, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02",
+      "source_updated": "2026-11-11",
+      "url": "https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;DNK;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;LTU;LUX;LVA;MLT;NLD;ROU;SVK;SVN;SWE/indicator/SP.POP.SCIE.RD.P6?format=json&source=2&date=1995%3A2024&per_page=1000&page=1"
+    },
+    {
+      "bytes": 907,
+      "content_type": "application/json;charset=utf-8",
+      "http_etag": null,
+      "http_last_modified": "Mon, 14 Dec 2026 17:07:06 GMT",
+      "indicator": "IP.PAT.RESD",
+      "name": "Patent applications, residents",
+      "path": "IP.PAT.RESD.metadata.json",
+      "response_url": "https://api.worldbank.org/v2/indicator/IP.PAT.RESD?format=json&source=2",
+      "retrieved_utc": "2026-12-14T17:07:06.237295+00:00",
+      "sha256": "9232b94c638bd64284deaa06e543bec5b9624045b47a9cbc9e396a02ae9c94e0",
+      "source_organization": "WIPO Patent Report: Statistics on Worldwide Patent Activity, World Intellectual Property Organization (WIPO), note: The International Bureau of WIPO assumes no responsibility with respect to the transformation of these data.",
+      "url": "https://api.worldbank.org/v2/indicator/IP.PAT.RESD?format=json&source=2"
+    },
+    {
+      "bytes": 154067,
+      "content_type": "application/json;charset=utf-8",
+      "coverage": {
+        "AUT": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "BEL": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "BGR": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "CHN": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "CYP": {
+          "absent": 0,
+          "explicit_nulls": 10,
+          "first_observed": 2003,
+          "last_observed": 2024,
+          "observed": 20,
+          "records": 30,
+          "requested": 30
+        },
+        "DNK": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "EST": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "EUU": {
+          "absent": 0,
+          "explicit_nulls": 30,
+          "first_observed": null,
+          "last_observed": null,
+          "observed": 0,
+          "records": 30,
+          "requested": 30
+        },
+        "FIN": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "FRA": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "GBR": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "GRC": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "HRV": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "HUN": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "IRL": {
+          "absent": 0,
+          "explicit_nulls": 21,
+          "first_observed": 2016,
+          "last_observed": 2024,
+          "observed": 9,
+          "records": 30,
+          "requested": 30
+        },
+        "ITA": {
+          "absent": 0,
+          "explicit_nulls": 10,
+          "first_observed": 1996,
+          "last_observed": 2024,
+          "observed": 20,
+          "records": 30,
+          "requested": 30
+        },
+        "LTU": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "LUX": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "LVA": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "MLT": {
+          "absent": 0,
+          "explicit_nulls": 4,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 26,
+          "records": 30,
+          "requested": 30
+        },
+        "NLD": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "ROU": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "SVK": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "SVN": {
+          "absent": 0,
+          "explicit_nulls": 7,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 23,
+          "records": 30,
+          "requested": 30
+        },
+        "SWE": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        }
+      },
+      "http_etag": null,
+      "http_last_modified": "Mon, 14 Dec 2026 17:07:06 GMT",
+      "indicator": "IP.PAT.RESD",
+      "measure": "Resident patent applications",
+      "name": "Patent applications, residents",
+      "path": "IP.PAT.RESD.json",
+      "response_url": "https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;DNK;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;LTU;LUX;LVA;MLT;NLD;ROU;SVK;SVN;SWE/indicator/IP.PAT.RESD?format=json&source=2&date=1995%3A2024&per_page=1000&page=1",
+      "retrieved_utc": "2026-12-14T17:07:06.914214+00:00",
+      "sha256": "0fc23076e4c1438927453fa02d593400c654ab7b76f4136f26be1863995ac4a5",
+      "source_organization": "WIPO Patent Report: Statistics on Worldwide Patent Activity, World Intellectual Property Organization (WIPO), note: The International Bureau of WIPO assumes no responsibility with respect to the transformation of these data.",
+      "source_updated": "2026-11-11",
+      "url": "https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;DNK;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;LTU;LUX;LVA;MLT;NLD;ROU;SVK;SVN;SWE/indicator/IP.PAT.RESD?format=json&source=2&date=1995%3A2024&per_page=1000&page=1"
+    },
+    {
+      "bytes": 910,
+      "content_type": "application/json;charset=utf-8",
+      "http_etag": null,
+      "http_last_modified": "Sun, 13 Dec 2026 18:43:19 GMT",
+      "indicator": "IP.PAT.NRES",
+      "name": "Patent applications, nonresidents",
+      "path": "IP.PAT.NRES.metadata.json",
+      "response_url": "https://api.worldbank.org/v2/indicator/IP.PAT.NRES?format=json&source=2",
+      "retrieved_utc": "2026-12-14T17:07:07.067623+00:00",
+      "sha256": "70a5e692468f10f31f831d5ec50bcccd2340d5d6fc189217d4ff3ed2021763d9",
+      "source_organization": "WIPO Patent Report: Statistics on Worldwide Patent Activity, World Intellectual Property Organization (WIPO), note: The International Bureau of WIPO assumes no responsibility with respect to the transformation of these data.",
+      "url": "https://api.worldbank.org/v2/indicator/IP.PAT.NRES?format=json&source=2"
+    },
+    {
+      "bytes": 155908,
+      "content_type": "application/json;charset=utf-8",
+      "coverage": {
+        "AUT": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "BEL": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "BGR": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "CHN": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "CYP": {
+          "absent": 0,
+          "explicit_nulls": 13,
+          "first_observed": 2003,
+          "last_observed": 2022,
+          "observed": 17,
+          "records": 30,
+          "requested": 30
+        },
+        "DNK": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "EST": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "EUU": {
+          "absent": 0,
+          "explicit_nulls": 30,
+          "first_observed": null,
+          "last_observed": null,
+          "observed": 0,
+          "records": 30,
+          "requested": 30
+        },
+        "FIN": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "FRA": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "GBR": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "GRC": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "HRV": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "HUN": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "IRL": {
+          "absent": 0,
+          "explicit_nulls": 21,
+          "first_observed": 2016,
+          "last_observed": 2024,
+          "observed": 9,
+          "records": 30,
+          "requested": 30
+        },
+        "ITA": {
+          "absent": 0,
+          "explicit_nulls": 10,
+          "first_observed": 1996,
+          "last_observed": 2024,
+          "observed": 20,
+          "records": 30,
+          "requested": 30
+        },
+        "LTU": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "LUX": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "LVA": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "MLT": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "NLD": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "ROU": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "SVK": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "SVN": {
+          "absent": 0,
+          "explicit_nulls": 7,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 23,
+          "records": 30,
+          "requested": 30
+        },
+        "SWE": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        }
+      },
+      "http_etag": null,
+      "http_last_modified": "Mon, 14 Dec 2026 17:07:07 GMT",
+      "indicator": "IP.PAT.NRES",
+      "measure": "Nonresident patent applications",
+      "name": "Patent applications, nonresidents",
+      "path": "IP.PAT.NRES.json",
+      "response_url": "https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;DNK;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;LTU;LUX;LVA;MLT;NLD;ROU;SVK;SVN;SWE/indicator/IP.PAT.NRES?format=json&source=2&date=1995%3A2024&per_page=1000&page=1",
+      "retrieved_utc": "2026-12-14T17:07:07.592056+00:00",
+      "sha256": "fa395ad28aafa883184dbad1083432d31c2348ea204990c18ae0575bd8f64967",
+      "source_organization": "WIPO Patent Report: Statistics on Worldwide Patent Activity, World Intellectual Property Organization (WIPO), note: The International Bureau of WIPO assumes no responsibility with respect to the transformation of these data.",
+      "source_updated": "2026-11-11",
+      "url": "https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;DNK;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;LTU;LUX;LVA;MLT;NLD;ROU;SVK;SVN;SWE/indicator/IP.PAT.NRES?format=json&source=2&date=1995%3A2024&per_page=1000&page=1"
+    }
+  ],
+  "matches_previous_wdi_release": true,
+  "previous_wdi_release": "2026-11-11",
+  "proposal": "https://github.com/DiogoRibeiro7/medium-research-lab/pull/79",
+  "publisher": "World Bank",
+  "reuse_policy": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets",
+  "review_required": true,
+  "schema_version": 1,
+  "scope": "european-paradox",
+  "start": 1995,
+  "status": "candidate-not-canonical"
+}
