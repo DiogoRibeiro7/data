@@ -643,6 +643,14 @@
     {
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "census-bds-2023-firm-age-2026-12-17",
+      "preferred_dataset_id": "census-bds-2023-firm-age-2026-12-17",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
       "dataset_id": "cps-linked-labour-flows-2026-12-16",
       "preferred_dataset_id": "cps-linked-labour-flows-2026-12-16",
       "rationale": null,
@@ -717,6 +725,22 @@
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
       "dataset_id": "ecb-euro-reference-rates-2025-year-end-2026-12-11",
       "preferred_dataset_id": "ecb-euro-reference-rates-2025-year-end-2026-12-11",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-bd-9bd-sz-cl-r2-2026-12-17",
+      "preferred_dataset_id": "eurostat-bd-9bd-sz-cl-r2-2026-12-17",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-bd-9fh-sz-cl-r2-2026-12-17",
+      "preferred_dataset_id": "eurostat-bd-9fh-sz-cl-r2-2026-12-17",
       "rationale": null,
       "status": "current"
     },
@@ -1010,7 +1034,7 @@
       "title": "Census ACS 1-year 2022 and 2023: median home value, rents, real estate taxes, rooms and tenure for all geographies"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -1430,7 +1454,7 @@
       "title": "Who controls Europe's first-division football clubs, 2026/27: big five leagues and Liga Portugal"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -1445,7 +1469,7 @@
       "title": "Eurostat business demography by size class and NACE Rev. 2 activity (bd_9bd_sz_cl_r2, 2004-2020): enterprise births and the number of each birth cohort still active one to five years later (snapshot 2026-12-17)"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -2873,10 +2897,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 109,
+    "active_consumer_relationship_count": 112,
     "active_count": 133,
     "canonical_dataset_count": 133,
-    "current_consumer_relationship_count": 109,
+    "current_consumer_relationship_count": 112,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,
