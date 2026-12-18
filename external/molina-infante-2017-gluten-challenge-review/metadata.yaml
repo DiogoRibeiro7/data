@@ -1,0 +1,29 @@
+schema_version: 1
+status: external-reference
+id: molina-infante-2017-gluten-challenge-review
+title: 'Molina-Infante and Carroccio (2017): review of blinded gluten challenges'
+publisher: Molina-Infante J, Carroccio A; Clinical Gastroenterology and Hepatology
+source_url: https://doi.org/10.1016/j.cgh.2016.08.007
+doi: 10.1016/j.cgh.2016.08.007
+redistribution: unresolved
+storage: authoritative-upstream
+usage:
+  storage: authoritative-upstream
+  redistribution: unresolved
+  attribution_required: true
+  note: Ten double-blind placebo-controlled gluten challenge trials, 1,312 adults. Gluten-specific
+    symptoms in 38 of 231 presumptive patients (16%). Nocebo response in 40% of them. Read from
+    the abstract. Doses, foods, durations and definitions differ between trials. The 16% is a
+    share of selected patients and not a population prevalence.
+consumers:
+  - medium-research-lab/food-intolerance-risk-perception
+resolution:
+  review_status: actionable
+  last_reviewed: '2026-12-18'
+  blocker_category: redistribution-rights
+  blocker_summary: No explicit redistribution permission established for this source. Metadata
+    and cited aggregates only.
+  evidence:
+    - https://pubmed.ncbi.nlm.nih.gov/27523634/
+  next_action: Verify article-specific reuse terms before mirroring any bytes.
+  terminal: false

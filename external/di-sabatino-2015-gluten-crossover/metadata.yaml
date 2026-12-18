@@ -1,0 +1,29 @@
+schema_version: 1
+status: external-reference
+id: di-sabatino-2015-gluten-crossover
+title: 'Di Sabatino et al. (2015): low-dose gluten crossover in suspected non-coeliac gluten sensitivity'
+publisher: Di Sabatino A, Volta U, Salvatore C and colleagues; Clinical Gastroenterology and Hepatology
+source_url: https://doi.org/10.1016/j.cgh.2015.01.029
+doi: 10.1016/j.cgh.2015.01.029
+redistribution: unresolved
+storage: authoritative-upstream
+usage:
+  storage: authoritative-upstream
+  redistribution: unresolved
+  attribution_required: true
+  note: Double-blind crossover, 61 randomised and 59 completers. One week each of gluten 4.375
+    g/day and rice starch. Mean difference in overall score 12.2 (SD 50.4). Three of 59 above
+    the threshold of the mean plus two SD (113). Read from the accepted manuscript. Its text gives
+    median scores of 48 and 34 (P = 0.034) and its Table 2 gives 50 and 33.
+consumers:
+  - medium-research-lab/food-intolerance-risk-perception
+resolution:
+  review_status: actionable
+  last_reviewed: '2026-12-18'
+  blocker_category: redistribution-rights
+  blocker_summary: No explicit redistribution permission established for this source. Metadata
+    and cited aggregates only.
+  evidence:
+    - https://pubmed.ncbi.nlm.nih.gov/25701700/
+  next_action: Verify article-specific reuse terms before mirroring any bytes.
+  terminal: false

@@ -1,0 +1,23 @@
+schema_version: 1
+status: external-reference
+id: gupta-2019-us-adult-food-allergy-survey
+title: 'Gupta et al. (2019): prevalence and severity of food allergies among US adults'
+publisher: Gupta RS, Warren CM, Smith BM and colleagues; JAMA Network Open
+source_url: https://doi.org/10.1001/jamanetworkopen.2018.5630
+doi: 10.1001/jamanetworkopen.2018.5630
+license:
+  name: CC BY, as stated in the article
+  url: https://doi.org/10.1001/jamanetworkopen.2018.5630
+redistribution: allowed-with-attribution
+storage: authoritative-upstream
+usage:
+  storage: authoritative-upstream
+  redistribution: allowed-with-attribution
+  attribution_required: true
+  note: Survey of 40,443 US adults, October 2015 to September 2016. Self-reported food allergy
+    19.0% (95% CI 18.5 to 19.5), symptoms consistent with IgE-mediated allergy 10.8% (10.4 to
+    11.1), physician diagnosis among the latter 47.5% (45.8 to 49.3). Read from the article. No
+    oral food challenges. Completion rates 51.2% in the probability panel and 5.5% in the non-probability
+    panel.
+consumers:
+  - medium-research-lab/food-intolerance-risk-perception
