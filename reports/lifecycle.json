@@ -933,6 +933,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "backblaze-smart-landmarks-2026-12-17",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "backblaze-smart-landmarks-2026-12-17",
+      "replacement_chain": [
+        "backblaze-smart-landmarks-2026-12-17"
+      ],
+      "status": "active",
+      "title": "Backblaze Drive Stats on two landmark days, 1 January 2024 and 1 January 2025: every drive in service with its model, capacity, location and 27 raw SMART attributes, 274,660 and 304,957 drives"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "bea-state-regional-price-parities-2026-12-09",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -2928,8 +2943,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 112,
-    "active_count": 135,
-    "canonical_dataset_count": 135,
+    "active_count": 136,
+    "canonical_dataset_count": 136,
     "current_consumer_relationship_count": 112,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

@@ -1,0 +1,80 @@
+schema_version: 1
+id: backblaze-smart-landmarks-2026-12-17
+title: 'Backblaze Drive Stats on two landmark days, 1 January 2024 and 1 January 2025: every drive in service with its model,
+  capacity, location and 27 raw SMART attributes, 274,660 and 304,957 drives'
+description: "The daily Backblaze Drive Stats rows of 1 January 2024 (from data_Q1_2024.zip) and 1 January 2025 (from data_Q1_2025.zip),
+  one row per drive, with the model, capacity, the failure flag of that day, the data centre fields (datacenter, cluster_id, vault_id,
+  pod_id) and the raw values of 27 SMART attributes (1, 3, 4, 5, 7, 9, 10, 12, 183, 184, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 240, 241 and 242). The two zips are pinned by the external reference backblaze-drive-stats
+  and are not stored here. The days are landmarks for survival models: what was known about each drive that day, to be joined by serial
+  number with the first failure day and the last day seen in backblaze-drive-stats-lifetimes-2026-12-14. A profile records the zips,
+  the daily files, counts and how many drives report each attribute."
+domain:
+- reliability
+- hardware
+- data-storage
+- survival-analysis
+- machine-learning
+source:
+  publisher: Backblaze, Inc.
+  url: https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data
+  retrieved_at: '2026-12-17'
+  snapshot: 'data_Q1_2024.zip and data_Q1_2025.zip at https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/, pinned by size and SHA-256 in
+    external/backblaze-drive-stats/capture-2026-12-14/inventory.json.'
+license:
+  name: 'Backblaze Drive Stats terms: free to use, cite Backblaze as the source, the user is responsible for its use, and the data
+    itself may not be sold'
+  url: https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data
+  redistribution: allowed
+citation:
+  text: Backblaze, Hard Drive Data and Stats (Drive Stats), daily files of 1 January 2024 and 1 January 2025; landmark extraction by
+    D. Ribeiro, DiogoRibeiro7/data dataset backblaze-smart-landmarks-2026-12-17.
+  url: https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data
+files:
+- path: derived/smart_landmark_2024-01-01.csv.gz
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: gzip
+  sha256: cf8f77ba3eb35baa5acfb614c91c31545cf0cb62274a91e63de01cfccd983bfe
+  row_count: 274660
+  column_count: 35
+  notes: "Every drive with a row on 2024-01-01, sorted by serial number. The uncompressed CSV has SHA-256
+    a79187600de0d015c715d3d51232116850225557e9cdaa14b1c55c25ed8a077a."
+- path: derived/smart_landmark_2025-01-01.csv.gz
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: gzip
+  sha256: bcb8526d3e95135253bb51f23463c63b17b783d0787aed9611606665644c3fa8
+  row_count: 304957
+  column_count: 35
+  notes: "Every drive with a row on 2025-01-01, sorted by serial number. The uncompressed CSV has SHA-256
+    f1c72629a6debc702d938b0502002779e40979b1815cdde72a28024d53fee7ea."
+- path: derived/smart_landmarks_profile.json
+  role: derived
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 71ef10ebc5ee9c647145936a092fa114a57c7573e67a4184f3e83400669d2189
+  notes: "The two zips (size, SHA-256), the daily files (name, size, CRC-32), their headers, counts of rows, drives, duplicates and
+    failures, the drives reporting each SMART attribute and the SHA-256 of each uncompressed CSV, written by the same run."
+lineage:
+- output: derived/smart_landmark_2024-01-01.csv.gz
+  inputs:
+  - https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q1_2024.zip
+  transformation: "Check the zip against its pinned size and SHA-256, read the daily file of the landmark day by its own header, and write one row per serial number (the first row when a serial number appears twice): model, capacity (blank when not positive), the failure flag of that day, datacenter, cluster_id, vault_id and pod_id, and the raw values of SMART attributes 1, 3, 4, 5, 7, 9, 10, 12, 183, 184, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 240, 241 and 242, as exact integers, blank when not reported or not an integer. Rows sorted by serial number, LF line endings, gzip with a zero timestamp and no file name."
+  code: scripts/build_backblaze_smart_landmarks.py
+  version: 1.0 (2026-12-17)
+- output: derived/smart_landmark_2025-01-01.csv.gz
+  inputs:
+  - https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q1_2025.zip
+  transformation: "Check the zip against its pinned size and SHA-256, read the daily file of the landmark day by its own header, and write one row per serial number (the first row when a serial number appears twice): model, capacity (blank when not positive), the failure flag of that day, datacenter, cluster_id, vault_id and pod_id, and the raw values of SMART attributes 1, 3, 4, 5, 7, 9, 10, 12, 183, 184, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 240, 241 and 242, as exact integers, blank when not reported or not an integer. Rows sorted by serial number, LF line endings, gzip with a zero timestamp and no file name."
+  code: scripts/build_backblaze_smart_landmarks.py
+  version: 1.0 (2026-12-17)
+- output: derived/smart_landmarks_profile.json
+  inputs:
+  - https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q1_2024.zip
+  - https://f001.backblazeb2.com/file/Backblaze-Hard-Drive-Data/data_Q1_2025.zip
+  transformation: "Identities of the two zips and daily files, counts and attribute coverage of the extraction, written by the same run."
+  code: scripts/build_backblaze_smart_landmarks.py
+  version: 1.0 (2026-12-17)

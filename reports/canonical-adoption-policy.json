@@ -182,6 +182,10 @@
     {
       "dataset_id": "oecd-msti-european-paradox-innovation-2026-12-14",
       "rationale": "Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation."
+    },
+    {
+      "dataset_id": "backblaze-smart-landmarks-2026-12-17",
+      "rationale": "Built on 2026-12-17 by build-backblaze-smart-landmarks.yml from data_Q1_2024.zip and data_Q1_2025.zip, pinned in external/backblaze-drive-stats/capture-2026-12-14/inventory.json. medium-research-lab/survival-analysis-for-data-scientists Part 9 reads these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
     }
   ]
 }
