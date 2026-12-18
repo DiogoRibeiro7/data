@@ -1,8 +1,8 @@
 name: Acquire innovation candidates
 
-# The original seven-country candidates are already canonical in the
-# registry. Main pushes now request only the disjoint European Paradox
-# supplements. The old scope remains available by explicit dispatch.
+# R&D, researcher and domestic patent snapshots are already canonical.
+# Main pushes now request only the new publication and triadic family
+# indicators. Historical scopes remain available by explicit dispatch.
 on:
   push:
     branches: [main]
@@ -18,10 +18,10 @@ on:
         default: oecd
         required: true
       scope:
-        description: Missing European Paradox geographies or original convergence scope
+        description: Research acquisition scope
         type: choice
-        options: [european-paradox, convergence]
-        default: european-paradox
+        options: [european-paradox-output, european-paradox, convergence]
+        default: european-paradox-output
         required: true
 
 permissions:
@@ -41,7 +41,7 @@ jobs:
         provider: ${{ fromJSON(github.event_name == 'push' && '["wdi","oecd"]' || format('["{0}"]', inputs.provider)) }}
     env:
       PROVIDER: ${{ matrix.provider }}
-      SCOPE: ${{ inputs.scope || 'european-paradox' }}
+      SCOPE: ${{ inputs.scope || 'european-paradox-output' }}
     steps:
       - uses: actions/checkout@v7
         with:

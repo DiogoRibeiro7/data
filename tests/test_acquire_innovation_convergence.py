@@ -156,6 +156,57 @@ class InnovationTests(unittest.TestCase):
                 self.assertEqual(manifest["countries"], list(acq.WDI_SUPPLEMENT))
                 self.assertEqual(manifest["status"], "candidate-not-canonical")
 
+    def test_output_scope_requests_new_indicators_only(self) -> None:
+        self.assertEqual(len(acq.WDI_OUTPUT_COUNTRIES), 32)
+        self.assertEqual(len(acq.OECD_OUTPUT_COUNTRIES), 30)
+        self.assertEqual(set(acq.WDI_PUBLICATIONS), {"IP.JRN.ARTC.SC"})
+        self.assertFalse(set(acq.WDI_PUBLICATIONS) & set(acq.WDI))
+        with tempfile.TemporaryDirectory() as tmp:
+            output = Path(tmp) / "snapshot"
+
+            def fixture(folder: Path, **kwargs: object) -> list[dict]:
+                self.assertEqual(kwargs["countries"], acq.WDI_OUTPUT_COUNTRIES)
+                self.assertEqual(kwargs["indicators"], acq.WDI_PUBLICATIONS)
+                self.assertEqual(kwargs["required"], ("CHN", "USA", "PRT"))
+                return [acq.save(folder, "test.json", b"{}", {}, source_updated="2026-11-11")]
+
+            with patch.object(acq, "acquire_wdi", side_effect=fixture):
+                acq.acquire("wdi", output, scope="european-paradox-output")
+            manifest = json.loads((output / "manifest.json").read_text())
+            self.assertTrue(manifest["vintage_review_required"])
+            self.assertEqual(manifest["status"], "candidate-not-canonical")
+            self.assertNotIn("complements", manifest)
+
+    def test_triadic_selection_and_fractional_counts(self) -> None:
+        header = (
+            "STRUCTURE_ID,REF_AREA,FREQ,MEASURE,UNIT_MEASURE,PRICE_BASE,"
+            "TRANSFORMATION,TIME_PERIOD,OBS_VALUE,UNIT_MULT,OBS_STATUS,Measure\n"
+        )
+        rows = [
+            f"OECD.STI.STP:DSD_MSTI@DF_MSTI(1.3),{c},A,P_TRIAD,PATN,_Z,_Z,"
+            "2020,1.25,0,E,Triadic patent families"
+            for c in ("CHN", "USA", "PRT")
+        ]
+        raw = (header + "\n".join(rows) + "\n").encode()
+        checked = acq.validate_triadic(raw)
+        self.assertEqual(checked["coverage"]["CHN"]["observed"], 1)
+        self.assertEqual(checked["coverage"]["EU27_2020"]["absent"], 30)
+        self.assertEqual(checked["observation_status_counts"], {"E": 3})
+        with tempfile.TemporaryDirectory() as tmp:
+            with patch.object(acq, "fetch", return_value=(raw, {})) as fetch:
+                records = acq.acquire_triadic(Path(tmp))
+            self.assertIn(".A.P_TRIAD.PATN._Z._Z?", fetch.call_args.args[0])
+            self.assertEqual(records[0]["path"], "msti_triadic_patent_families.csv")
+        for bad in (
+            raw + (rows[0] + "\n").encode(),
+            raw.replace(b",PATN,", b",PT_B1GQ,"),
+            raw.replace(b",_Z,_Z,", b",_Z,G1,"),
+            raw.replace(b",1.25,", b",-1,"),
+            raw.replace(b",USA,", b",AUT,"),
+        ):
+            with self.assertRaises(ValueError):
+                acq.validate_triadic(bad)
+
     def test_atomic_candidate_and_no_overwrite(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             output = Path(tmp) / "snapshot"
