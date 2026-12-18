@@ -8,8 +8,8 @@ and the committed consumer catalog. Do not edit it by hand.
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **112**
-- Current consumer relationships: **112**
+- Active consumer relationships: **113**
+- Current consumer relationships: **113**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -23,7 +23,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | --- | --- | --- | --- | ---: | ---: |
 | `alfani-schifano-wealth-top10` | active | -- | alfani-schifano-wealth-top10 | 0 | 0 |
 | `backblaze-drive-stats-lifetimes-2026-12-14` | active | -- | backblaze-drive-stats-lifetimes-2026-12-14 | 1 | 0 |
-| `backblaze-smart-landmarks-2026-12-17` | active | -- | backblaze-smart-landmarks-2026-12-17 | 0 | 0 |
+| `backblaze-smart-landmarks-2026-12-17` | active | -- | backblaze-smart-landmarks-2026-12-17 | 1 | 0 |
 | `bea-state-regional-price-parities-2026-12-09` | active | -- | bea-state-regional-price-parities-2026-12-09 | 0 | 0 |
 | `bls-cpi-rent-us-metros` | active | -- | bls-cpi-rent-us-metros | 1 | 0 |
 | `bnetza-kraftwerksliste-2026-12-08` | active | -- | bnetza-kraftwerksliste-2026-12-08 | 0 | 0 |
@@ -246,6 +246,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-blog` | `world-bank-wdi-innovation-convergence-2026-12-07` | current | `world-bank-wdi-innovation-convergence-2026-12-07` | -- |
 | `medium-blog` | `world-bank-wgi-2026-12-01` | current | `world-bank-wgi-2026-12-01` | -- |
 | `medium-research-lab` | `backblaze-drive-stats-lifetimes-2026-12-14` | current | `backblaze-drive-stats-lifetimes-2026-12-14` | -- |
+| `medium-research-lab` | `backblaze-smart-landmarks-2026-12-17` | current | `backblaze-smart-landmarks-2026-12-17` | -- |
 | `medium-research-lab` | `census-bds-2023-firm-age-2026-12-17` | current | `census-bds-2023-firm-age-2026-12-17` | -- |
 | `medium-research-lab` | `cps-linked-labour-flows-2026-12-16` | current | `cps-linked-labour-flows-2026-12-16` | -- |
 | `medium-research-lab` | `dgfip-dmto-rate-table-2025-04-01-archived` | current | `dgfip-dmto-rate-table-2025-04-01-archived` | -- |

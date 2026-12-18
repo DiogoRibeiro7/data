@@ -583,6 +583,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "backblaze-smart-landmarks-2026-12-17",
+          "path": "datasets/backblaze-smart-landmarks-2026-12-17/derived/smart_landmark_2024-01-01.csv.gz",
+          "registry_commit": "f5b24ad67329d501fb75b66e63943122313d14e1",
+          "sha256": "cf8f77ba3eb35baa5acfb614c91c31545cf0cb62274a91e63de01cfccd983bfe",
+          "status": "active"
+        },
+        {
           "dataset_id": "census-bds-2023-firm-age-2026-12-17",
           "path": "datasets/census-bds-2023-firm-age-2026-12-17/raw/bds2023_fa.csv",
           "registry_commit": "fa4cf9ad4ffcef7e46110edcf91e147ee10aa9be",
@@ -819,6 +826,18 @@
           "path": "datasets/backblaze-drive-stats-lifetimes-2026-12-14/derived/drive_lifetimes_2026.csv",
           "registry_commit": "1fa6c8462b1e9bceae86b77549a5821256e623cd",
           "sha256": "8644d4cde1bbab52919225bdca7e84d9624148b1bb281633fa3adb57440bd7ba",
+          "status": "active"
+        }
+      ]
+    },
+    "backblaze-smart-landmarks-2026-12-17": {
+      "consumers": [
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/backblaze-smart-landmarks-2026-12-17/derived/smart_landmark_2024-01-01.csv.gz",
+          "registry_commit": "f5b24ad67329d501fb75b66e63943122313d14e1",
+          "sha256": "cf8f77ba3eb35baa5acfb614c91c31545cf0cb62274a91e63de01cfccd983bfe",
           "status": "active"
         }
       ]

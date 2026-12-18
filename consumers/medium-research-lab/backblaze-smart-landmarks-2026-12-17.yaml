@@ -1,0 +1,18 @@
+schema_version: 1
+status: active
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+dataset_id: backblaze-smart-landmarks-2026-12-17
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: f5b24ad67329d501fb75b66e63943122313d14e1
+path: datasets/backblaze-smart-landmarks-2026-12-17/derived/smart_landmark_2024-01-01.csv.gz
+sha256: cf8f77ba3eb35baa5acfb614c91c31545cf0cb62274a91e63de01cfccd983bfe
+consumer_commit: 208ea2847f724a6c98a70e639faed5965ee18c0d
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/blob/208ea2847f724a6c98a70e639faed5965ee18c0d/studies/statistics/survival-analysis-for-data-scientists/parts/survival-ml-smart-landmarks/inputs.json
+notes: Direct consumption of registry files. Study statistics/survival-analysis-for-data-scientists,
+  part survival-ml-smart-landmarks, merged in lab pull request 96 and repinned on branch
+  research/survival-ml-smart-landmarks-repin, reads this file and smart_landmark_2025-01-01.csv.gz
+  (SHA-256 bcb8526d3e95135253bb51f23463c63b17b783d0787aed9611606665644c3fa8) and checks the SHA-256
+  pinned in the linked inputs.json before reading. The study rerun on data main f5b24ad67329d501fb75b66e63943122313d14e1 reproduced
+  its results byte for byte, apart from the recorded registry commit.
