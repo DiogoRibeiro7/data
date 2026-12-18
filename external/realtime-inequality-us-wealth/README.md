@@ -27,9 +27,35 @@ The [replication licence](https://github.com/thomasblanchet/real-time-inequality
 specifies CC BY 4.0 for databases and tables, and modified BSD for
 software. The [replication README](https://github.com/thomasblanchet/real-time-inequality)
 documents source-specific restrictions, including IRS and IPUMS inputs.
-The exact current aggregate export and its licence scope still need
-verification. Keep redistribution unresolved pending review. Do not
-mirror the underlying synthetic microfiles or any restricted inputs.
+The [website export review](#website-export-review) distinguishes this
+package from the verified November 2026 snapshot. Keep redistribution
+unresolved. Do not mirror synthetic microfiles or restricted inputs.
+
+## Website export review
+
+On 18 December 2026 we followed the [portal methodology](https://www.realtimeinequality.org/methodology/)
+to the authors' [replication package](https://github.com/thomasblanchet/real-time-inequality/blob/afb59b6310edd3a4086691db4039f48ac9c53b65/README.md#L324).
+Its [licence](https://github.com/thomasblanchet/real-time-inequality/blob/afb59b6310edd3a4086691db4039f48ac9c53b65/LICENSE.txt#L1-L11)
+assigns CC BY 4.0 to databases and tables and modified BSD to software.
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) allows commercial
+reuse of covered material subject to its conditions, including credit,
+a licence link and an indication of changes.
+
+The 2022 [export script](https://github.com/thomasblanchet/real-time-inequality/blob/afb59b6310edd3a4086691db4039f48ac9c53b65/programs/03-build-online-database.do#L82-L161)
+names nine groups plus the total and writes two CSV files. The [November
+2026 release](capture-2026-12-12/structural-receipt.json) has 16 groups
+and the [contract](../../acquisitions/contracts/realtime-inequality-us-wealth.json)
+pins three JSON files. The script has no corresponding metadata export.
+The CSV and JSON files share two filename stems. The format change alone
+cannot establish licence scope. The review found no release notice
+extending the package terms to those three files.
+
+The script also assigns fixed fractions of total population to the groups
+it defines. Its grouping stops at the top 0.01%. It cannot explain the
+2026 partition discrepancies at the top 0.001%. Keep the [population
+diagnostics](capture-2026-12-12/wealth-population-diagnostics-receipt.json)
+in force and use the [file review](../../private-backups/README.md#us-wealth-file-review)
+when assessing proposed outputs.
 
 ## Acquisition and validation
 

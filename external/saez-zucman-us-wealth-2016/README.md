@@ -63,5 +63,8 @@ No active research consumer is claimed at this stage.
 [Backup run 48950223571](https://github.com/DiogoRibeiro7/data/actions/runs/48950223571)
 completed successfully on 12 December 2026 and stored this pinned workbook.
 See the [private wealth snapshot restoration guide](../../private-backups/README.md#us-wealth-research-snapshots).
-The byte-preservation step is complete; historical observation-level validation
-and file-specific public redistribution permission remain unresolved.
+The [December 2026 review](../../private-backups/README.md#us-wealth-file-review)
+confirmed 100 observed annual shares for 1913–2012 in the family tax unit
+series. The authors list the main workbook separately from the paper and
+replication archive. The reviewed download page gives no express terms for
+redistributing `SaezZucman2015MainData.xlsx`. Keep the workbook private.

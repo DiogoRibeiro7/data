@@ -18,21 +18,24 @@ usage:
     Preserve the verified workbook for private research reproduction only.
 resolution:
   review_status: actionable
-  last_reviewed: 2026-12-12
+  last_reviewed: 2026-12-18
   blocker_category: redistribution-rights
   blocker_summary: File-specific public redistribution permission for the February 2022 aggregate workbook has not been established.
   evidence:
     - "https://gabriel-zucman.eu/usdina/"
     - "https://doi.org/10.1093/qje/qjx043"
     - "https://github.com/DiogoRibeiro7/data/actions/runs/48873284636"
+    - "https://github.com/thomasblanchet/real-time-inequality/blob/afb59b6310edd3a4086691db4039f48ac9c53b65/programs/01-import-dina-macro.do#L19"
+    - "https://github.com/DiogoRibeiro7/medium-research-lab/blob/fa9038e02d4ed91cdbdf24f3e06430d01e328475/studies/economics/comparative-gilded-age/parts/us-wealth-concentration/historical-benchmark-review.md#annual-comparison-results"
   reviewer_note: >-
     The author page identifies Tables II as the distributional series in
     the February 2022 release. Workflow run 48873284636 captured the
     exact XLSX identity and worksheet names including the wealth section.
-    Public download access is not explicit public redistribution permission.
+    The private comparison verified the wealth-ranked equal-split adult series
+    through 2019. The 2022 replication package's macro import names an
+    aggregate workbook and does not identify this distributional workbook.
   next_action: >-
     The checksum-pinned workbook is already preserved in private R2
-    (run 48950223571). Seek explicit reuse terms before canonical promotion;
-    inspect worksheet definitions and statistical units before
-    comparing to other wealth series.
+    (run 48950223571). Check any reuse grant against the February 2022
+    PSZ2022AppendixTablesII(Distrib).xlsx file and intended use before promotion.
   terminal: false
