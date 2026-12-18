@@ -560,13 +560,13 @@
   "external": {
     "pinned_immutable_identity_sources": 55,
     "redistribution": {
-      "resolved": 125,
-      "unresolved": 86
+      "resolved": 126,
+      "unresolved": 93
     },
-    "source_count": 211,
+    "source_count": 219,
     "source_usage": {
       "consumer_count": 86,
-      "consumer_references": 203,
+      "consumer_references": 211,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -672,19 +672,19 @@
       "derived-lineage": 7,
       "exact-snapshot-identity": 6,
       "historical-export-route": 1,
-      "redistribution-rights": 62
+      "redistribution-rights": 69
     },
     "external": {
-      "actionable": 57,
+      "actionable": 64,
       "terminal": 41
     },
     "legacy": {
       "actionable": 0,
       "terminal": 2
     },
-    "oldest_age_days": 72,
+    "oldest_age_days": 74,
     "oldest_review_date": "2026-10-05",
-    "total_count": 110
+    "total_count": 117
   },
   "schema_version": 1,
   "snapshots": {

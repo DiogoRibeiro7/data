@@ -12,14 +12,14 @@ It makes no live network requests.
 
 ## External sources
 
-- External source records: **211**
-- Redistribution resolved / unresolved: **125 / 86**
+- External source records: **219**
+- Redistribution resolved / unresolved: **126 / 93**
 - Sources pinned to an immutable Git commit: **55**
 
 External source usage annotations:
 
 - Referenced consumer repositories: **86**
-- Source usage references: **203**
+- Source usage references: **211**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -331,11 +331,11 @@ Adoption exemptions:
 
 ## Provenance and licensing debt
 
-- Total debt items: **110**
-- External actionable / terminal: **57 / 41**
+- Total debt items: **117**
+- External actionable / terminal: **64 / 41**
 - Legacy actionable / terminal: **0 / 2**
 - Oldest review date: **2026-10-05**
-- Oldest deterministic debt age (days): **72**
+- Oldest deterministic debt age (days): **74**
 
 Debt by blocker category:
 
@@ -344,7 +344,7 @@ Debt by blocker category:
 - `derived-lineage`: **7**
 - `exact-snapshot-identity`: **6**
 - `historical-export-route`: **1**
-- `redistribution-rights`: **62**
+- `redistribution-rights`: **69**
 
 ## Generated catalog freshness
 

@@ -1403,6 +1403,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "de-graaf-2024-gluten-expectancy-trial",
+      "metadata_path": "external/de-graaf-2024-gluten-expectancy-trial/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "de-ruyter-2012-drink-trial",
       "metadata_path": "external/de-ruyter-2012-drink-trial/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1447,6 +1453,12 @@
       "byte_archive_eligibility": "metadata-only",
       "id": "dgt-caop-2025-municipal-register",
       "metadata_path": "external/dgt-caop-2025-municipal-register/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "di-sabatino-2015-gluten-crossover",
+      "metadata_path": "external/di-sabatino-2015-gluten-crossover/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -1703,6 +1715,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "gupta-2019-us-adult-food-allergy-survey",
+      "metadata_path": "external/gupta-2019-us-adult-food-allergy-survey/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "hillstrom-minethatdata-email-experiment-2008",
       "metadata_path": "external/hillstrom-minethatdata-email-experiment-2008/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1811,6 +1829,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "karimzadhagh-2026-coeliac-prevalence-review",
+      "metadata_path": "external/karimzadhagh-2026-coeliac-prevalence-review/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "lbnl-queued-up-interconnection-queues",
       "metadata_path": "external/lbnl-queued-up-interconnection-queues/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1915,6 +1939,12 @@
       "byte_archive_eligibility": "metadata-only",
       "id": "mlmrev-contraception",
       "metadata_path": "external/mlmrev-contraception/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "molina-infante-2017-gluten-challenge-review",
+      "metadata_path": "external/molina-infante-2017-gluten-challenge-review/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -2303,14 +2333,32 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "sheppard-2022-coeliac-serology-accuracy",
+      "metadata_path": "external/sheppard-2022-coeliac-serology-accuracy/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "shiller-sp-composite-monthly",
       "metadata_path": "external/shiller-sp-composite-monthly/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "shine-2026-nutrition-influencer-audit",
+      "metadata_path": "external/shine-2026-nutrition-influencer-audit/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "skab-skoltech-anomaly-benchmark-v0-9",
       "metadata_path": "external/skab-skoltech-anomaly-benchmark-v0-9/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "skodje-2018-fructan-gluten-crossover",
+      "metadata_path": "external/skodje-2018-fructan-gluten-crossover/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -2550,8 +2598,8 @@
     "canonical_byte_archive_eligible_count": 136,
     "canonical_dataset_count": 136,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 211,
-    "external_source_count": 211,
+    "external_metadata_only_count": 219,
+    "external_source_count": 219,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

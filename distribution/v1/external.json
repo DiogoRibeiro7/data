@@ -412,6 +412,24 @@
       }
     },
     {
+      "id": "de-graaf-2024-gluten-expectancy-trial",
+      "title": "de Graaf et al. (2024): expectancy and actual gluten intake in non-coeliac gluten sensitivity",
+      "publisher": "de Graaf MCG, Lawton CL, Croden F and colleagues; The Lancet Gastroenterology & Hepatology",
+      "source_url": "https://doi.org/10.1016/S2468-1253(23)00317-5",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/food-intolerance-risk-perception"
+      ],
+      "path": "external/de-graaf-2024-gluten-expectancy-trial",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
       "id": "de-ruyter-2012-drink-trial",
       "title": "de Ruyter et al. (2012): beverage substitution and body weight in children",
       "publisher": "de Ruyter JC, Olthof MR, Seidell JC, Katan MB; New England Journal of Medicine",
@@ -542,6 +560,24 @@
         "empirical-analysis-r"
       ],
       "path": "external/dgt-caop-2025-municipal-register"
+    },
+    {
+      "id": "di-sabatino-2015-gluten-crossover",
+      "title": "Di Sabatino et al. (2015): low-dose gluten crossover in suspected non-coeliac gluten sensitivity",
+      "publisher": "Di Sabatino A, Volta U, Salvatore C and colleagues; Clinical Gastroenterology and Hepatology",
+      "source_url": "https://doi.org/10.1016/j.cgh.2015.01.029",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/food-intolerance-risk-perception"
+      ],
+      "path": "external/di-sabatino-2015-gluten-crossover",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
     },
     {
       "id": "eaglei-recorded-electricity-outages",
@@ -1239,6 +1275,22 @@
       }
     },
     {
+      "id": "gupta-2019-us-adult-food-allergy-survey",
+      "title": "Gupta et al. (2019): prevalence and severity of food allergies among US adults",
+      "publisher": "Gupta RS, Warren CM, Smith BM and colleagues; JAMA Network Open",
+      "source_url": "https://doi.org/10.1001/jamanetworkopen.2018.5630",
+      "license": {
+        "name": "CC BY, as stated in the article",
+        "url": "https://doi.org/10.1001/jamanetworkopen.2018.5630"
+      },
+      "redistribution": "allowed-with-attribution",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/food-intolerance-risk-perception"
+      ],
+      "path": "external/gupta-2019-us-adult-food-allergy-survey"
+    },
+    {
       "id": "hillstrom-minethatdata-email-experiment-2008",
       "title": "MineThatData 2008 Hillstrom randomized email marketing experiment",
       "publisher": "Kevin Hillstrom / MineThatData (Kaggle copy uploaded by bofulee)",
@@ -1536,6 +1588,24 @@
       "storage": "authoritative-upstream",
       "consumers": [],
       "path": "external/jorda-schularick-taylor-macrohistory-r6",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
+      "id": "karimzadhagh-2026-coeliac-prevalence-review",
+      "title": "Karimzadhagh et al. (2026): global prevalence of coeliac disease in the general population",
+      "publisher": "Karimzadhagh S and colleagues; Gastroenterology",
+      "source_url": "https://doi.org/10.1053/j.gastro.2026.07.028",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/food-intolerance-risk-perception"
+      ],
+      "path": "external/karimzadhagh-2026-coeliac-prevalence-review",
       "resolution": {
         "review_status": "actionable",
         "terminal": false,
@@ -1860,6 +1930,24 @@
         "review_status": "actionable",
         "terminal": false,
         "blocker_category": "authoritative-source-identity"
+      }
+    },
+    {
+      "id": "molina-infante-2017-gluten-challenge-review",
+      "title": "Molina-Infante and Carroccio (2017): review of blinded gluten challenges",
+      "publisher": "Molina-Infante J, Carroccio A; Clinical Gastroenterology and Hepatology",
+      "source_url": "https://doi.org/10.1016/j.cgh.2016.08.007",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/food-intolerance-risk-perception"
+      ],
+      "path": "external/molina-infante-2017-gluten-challenge-review",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
       }
     },
     {
@@ -2952,6 +3040,24 @@
       }
     },
     {
+      "id": "sheppard-2022-coeliac-serology-accuracy",
+      "title": "Sheppard et al. (2022): accuracy of serological tests for coeliac disease",
+      "publisher": "Sheppard AL, Elwenspoek MMC, Scott LJ and colleagues; Alimentary Pharmacology & Therapeutics",
+      "source_url": "https://doi.org/10.1111/apt.16729",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/food-intolerance-risk-perception"
+      ],
+      "path": "external/sheppard-2022-coeliac-serology-accuracy",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
       "id": "shiller-sp-composite-monthly",
       "title": "Robert Shiller's monthly S&P Composite series (price, dividends, earnings, CPI, CAPE) from 1871, Datahub mirror",
       "publisher": "Robert J. Shiller (Yale University); mirrored by Datahub as datasets/s-and-p-500",
@@ -2970,6 +3076,24 @@
       "path": "external/shiller-sp-composite-monthly"
     },
     {
+      "id": "shine-2026-nutrition-influencer-audit",
+      "title": "Shine et al. (2026): content analysis of nutrition posts by macro- and mega-influencers",
+      "publisher": "Shine D, Knight-Agarwal C, O'Neil M, Fujita M, Minehan M; JMIR Formative Research",
+      "source_url": "https://doi.org/10.2196/95982",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/food-intolerance-risk-perception"
+      ],
+      "path": "external/shine-2026-nutrition-influencer-audit",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
+    },
+    {
       "id": "skab-skoltech-anomaly-benchmark-v0-9",
       "title": "Skoltech Anomaly Benchmark (SKAB) v0.9: eight sensors of a pump-driven water-circulation testbed at 1 Hz, 35 runs with labelled anomalies",
       "publisher": "Iurii D. Katser and Vyacheslav O. Kozitsin (Skoltech), distributed on GitHub and Kaggle",
@@ -2986,6 +3110,24 @@
         "medium-blog/pca-monitoring-pumps"
       ],
       "path": "external/skab-skoltech-anomaly-benchmark-v0-9"
+    },
+    {
+      "id": "skodje-2018-fructan-gluten-crossover",
+      "title": "Skodje et al. (2018): blinded fructan, gluten and placebo crossover",
+      "publisher": "Skodje GI, Sarna VK, Minelle IH and colleagues; Gastroenterology",
+      "source_url": "https://doi.org/10.1053/j.gastro.2017.10.040",
+      "license": null,
+      "redistribution": "unresolved",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/food-intolerance-risk-perception"
+      ],
+      "path": "external/skodje-2018-fructan-gluten-crossover",
+      "resolution": {
+        "review_status": "actionable",
+        "terminal": false,
+        "blocker_category": "redistribution-rights"
+      }
     },
     {
       "id": "snap-cit-hepph",
