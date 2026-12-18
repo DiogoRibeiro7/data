@@ -1,0 +1,31 @@
+schema_version: 1
+status: external-reference
+id: shine-2026-nutrition-influencer-audit
+title: 'Shine et al. (2026): content analysis of nutrition posts by macro- and mega-influencers'
+publisher: Shine D, Knight-Agarwal C, O'Neil M, Fujita M, Minehan M; JMIR Formative Research
+source_url: https://doi.org/10.2196/95982
+doi: 10.2196/95982
+redistribution: unresolved
+storage: authoritative-upstream
+usage:
+  storage: authoritative-upstream
+  redistribution: unresolved
+  attribution_required: true
+  note: Ten posts drawn at random from each of 100 selected Instagram and TikTok accounts, March
+    2024 to March 2025, from 37,364 collected. 785 classified as misinformation, 47 neutral, 168
+    high quality. 24 accounts with verifiable nutrition qualifications. Read from the article
+    except its final section. Accounts were nominated or searched and then ranked by followers,
+    so this is not a platform sample. Rates by qualification are not reported and the authors
+    do not release the posts.
+consumers:
+  - medium-research-lab/food-intolerance-risk-perception
+resolution:
+  review_status: actionable
+  last_reviewed: '2026-12-18'
+  blocker_category: redistribution-rights
+  blocker_summary: No explicit redistribution permission established for this source. Metadata
+    and cited aggregates only.
+  evidence:
+    - https://formative.jmir.org/2026/1/e95982
+  next_action: Verify article-specific reuse terms before mirroring any bytes.
+  terminal: false

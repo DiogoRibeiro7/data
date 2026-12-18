@@ -1,0 +1,29 @@
+schema_version: 1
+status: external-reference
+id: sheppard-2022-coeliac-serology-accuracy
+title: 'Sheppard et al. (2022): accuracy of serological tests for coeliac disease'
+publisher: Sheppard AL, Elwenspoek MMC, Scott LJ and colleagues; Alimentary Pharmacology & Therapeutics
+source_url: https://doi.org/10.1111/apt.16729
+doi: 10.1111/apt.16729
+redistribution: unresolved
+storage: authoritative-upstream
+usage:
+  storage: authoritative-upstream
+  redistribution: unresolved
+  attribution_required: true
+  note: 'Systematic review of 113 studies with 28,338 participants. IgA anti-tissue transglutaminase
+    in adults (5 studies): sensitivity 90.7% (95% CI 87.3 to 93.2), specificity 87.4% (84.4 to
+    90.0). Read from the abstract. All studies were in secondary care, so the specificity does
+    not describe screening of the general population.'
+consumers:
+  - medium-research-lab/food-intolerance-risk-perception
+resolution:
+  review_status: actionable
+  last_reviewed: '2026-12-18'
+  blocker_category: redistribution-rights
+  blocker_summary: No explicit redistribution permission established for this source. Metadata
+    and cited aggregates only.
+  evidence:
+    - https://pubmed.ncbi.nlm.nih.gov/35043426/
+  next_action: Verify article-specific reuse terms before mirroring any bytes.
+  terminal: false

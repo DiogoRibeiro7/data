@@ -1,0 +1,33 @@
+schema_version: 1
+status: external-reference
+id: de-graaf-2024-gluten-expectancy-trial
+title: 'de Graaf et al. (2024): expectancy and actual gluten intake in non-coeliac gluten sensitivity'
+publisher: de Graaf MCG, Lawton CL, Croden F and colleagues; The Lancet Gastroenterology & Hepatology
+source_url: https://doi.org/10.1016/S2468-1253(23)00317-5
+doi: 10.1016/S2468-1253(23)00317-5
+redistribution: unresolved
+storage: authoritative-upstream
+usage:
+  storage: authoritative-upstream
+  redistribution: unresolved
+  attribution_required: true
+  note: 'Randomised 2x2 trial, 83 people analysed. Mean overall gut symptoms in mm on a 100 mm
+    scale (95% CI): expected and ate gluten 16.6 (13.1 to 20.0), expected gluten and ate none
+    11.7 (8.3 to 15.1), expected none and ate gluten 6.9 (3.5 to 10.4), expected none and ate
+    none 7.4 (4.2 to 10.7). Read from the abstract in the University of Leeds repository. A correction
+    is indexed (PMID 38340757) and its text has not been read. Public and baking-industry funding.'
+consumers:
+  - medium-research-lab/food-intolerance-risk-perception
+resolution:
+  review_status: actionable
+  last_reviewed: '2026-12-18'
+  blocker_category: redistribution-rights
+  blocker_summary: No explicit redistribution permission established for this source. Metadata
+    and cited aggregates only.
+  evidence:
+    - https://pubmed.ncbi.nlm.nih.gov/38040019/
+    - https://pubmed.ncbi.nlm.nih.gov/38340757/
+    - https://eprints.whiterose.ac.uk/206505/
+  next_action: Read the correction and confirm the four group means. Verify article-specific reuse
+    terms before mirroring any bytes.
+  terminal: false
