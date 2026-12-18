@@ -18,7 +18,7 @@ usage:
     to mirror the aggregate workbooks from their public availability.
 resolution:
   review_status: actionable
-  last_reviewed: 2026-12-12
+  last_reviewed: 2026-12-18
   blocker_category: redistribution-rights
   blocker_summary: File-specific redistribution permission for the published aggregate workbook has not been established.
   evidence:
@@ -26,12 +26,15 @@ resolution:
     - "https://doi.org/10.1093/qje/qjw004"
     - "https://gabriel-zucman.eu/usdina/"
     - "https://github.com/DiogoRibeiro7/data/actions/runs/48873284636"
+    - "https://github.com/DiogoRibeiro7/medium-research-lab/blob/fa9038e02d4ed91cdbdf24f3e06430d01e328475/studies/economics/comparative-gilded-age/parts/us-wealth-concentration/historical-benchmark-review.md#annual-comparison-results"
   reviewer_note: >-
     The author page links the workbook directly. Its file identity, worksheet inventory and
-    SHA-256 were captured in workflow run 48873284636 on 2026-12-11. The published QJE article
-    and later DINA series are not evidence of a licence for this workbook.
+    SHA-256 were captured in workflow run 48873284636 on 2026-12-11. The private
+    comparison verified the family tax unit series for 1913–2012. The reviewed
+    download page lists the main workbook separately from the article and
+    replication archive without specifying terms for redistributing the workbook.
   next_action: >-
     The pinned workbook is already preserved in private R2 (run 48950223571).
-    Seek file-specific reuse terms or author permission before canonical
-    promotion. Keep the 2022 DINA workbook and WID release distinct.
+    Check that any reuse grant covers SaezZucman2015MainData.xlsx and the
+    intended use before promotion. Keep the DINA and WID releases distinct.
   terminal: false
