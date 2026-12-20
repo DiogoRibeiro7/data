@@ -643,6 +643,14 @@
     {
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "backblaze-smart-landmarks-2026-12-17",
+      "preferred_dataset_id": "backblaze-smart-landmarks-2026-12-17",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
       "dataset_id": "census-bds-2023-firm-age-2026-12-17",
       "preferred_dataset_id": "census-bds-2023-firm-age-2026-12-17",
       "rationale": null,
@@ -929,7 +937,7 @@
       "title": "Backblaze Drive Stats reduced to one row per drive: first and last day seen, model, capacity, failure day and power-on hours, 512,600 drives, April 2013 to June 2026"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -2942,10 +2950,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 112,
+    "active_consumer_relationship_count": 113,
     "active_count": 136,
     "canonical_dataset_count": 136,
-    "current_consumer_relationship_count": 112,
+    "current_consumer_relationship_count": 113,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,

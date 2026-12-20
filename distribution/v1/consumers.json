@@ -961,6 +961,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "208ea2847f724a6c98a70e639faed5965ee18c0d",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "backblaze-smart-landmarks-2026-12-17",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/208ea2847f724a6c98a70e639faed5965ee18c0d/studies/statistics/survival-analysis-for-data-scientists/parts/survival-ml-smart-landmarks/inputs.json",
+      "path": "datasets/backblaze-smart-landmarks-2026-12-17/derived/smart_landmark_2024-01-01.csv.gz",
+      "registry_commit": "f5b24ad67329d501fb75b66e63943122313d14e1",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "cf8f77ba3eb35baa5acfb614c91c31545cf0cb62274a91e63de01cfccd983bfe",
+      "status": "active"
+    },
+    {
       "consumer_commit": "db77e79bd240c268e064ee1dcf7f7304d563e862",
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
