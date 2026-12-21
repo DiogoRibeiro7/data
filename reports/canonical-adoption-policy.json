@@ -182,6 +182,14 @@
     {
       "dataset_id": "oecd-msti-european-paradox-innovation-2026-12-14",
       "rationale": "Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation."
+    },
+    {
+      "dataset_id": "world-bank-wdi-european-paradox-publications-2026-12-21",
+      "rationale": "Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation."
+    },
+    {
+      "dataset_id": "oecd-msti-european-paradox-triadic-patents-2026-12-21",
+      "rationale": "Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation."
     }
   ]
 }

@@ -1,0 +1,48 @@
+schema_version: 1
+id: world-bank-wdi-european-paradox-publications-2026-12-21
+title: 'World Bank WDI: scientific and technical journal articles, 1995–2024'
+description: 32 geographies including the EU aggregate; 960 records, 896 observed and 64 explicit nulls,
+  no absent keys. All geographies have annual observations in 1996–2023. Fractional science and engineering
+  publication counts.
+domain:
+- economics
+- innovation
+- research-and-development
+source:
+  publisher: World Bank (National Science Foundation, Science and Engineering Indicators)
+  url: https://data.worldbank.org/indicator/IP.JRN.ARTC.SC
+  retrieved_at: '2026-12-21'
+  snapshot: WDI source 2, observation lastupdated 2026-12-16; acquisition run 50771006362, artifact 17424309540;
+    manifest SHA-256 523b32a7c666bc4e472bdc8fd43ee3e3b90444d9ad4d722ac31def944d3e3127
+license:
+  name: CC BY 4.0 (WDI indicator-specific terms; NSF attribution required)
+  url: https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets
+  redistribution: allowed
+citation:
+  text: 'World Bank (National Science Foundation, Science and Engineering Indicators). World Bank WDI:
+    scientific and technical journal articles, 1995–2024. Retrieved 2026-12-21.'
+  url: https://data.worldbank.org/indicator/IP.JRN.ARTC.SC
+files:
+- path: raw/IP.JRN.ARTC.SC.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 88025b6fa63ab2ce8c149876d9dd0a0d3aa77c1ca194ce28c7016f9b4e1cf523
+  notes: 'Exact source bytes; 214069 bytes; retrieved 2026-12-21T09:34:05.056662+00:00; URL: https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;CZE;DEU;DNK;ESP;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;JPN;LTU;LUX;LVA;MLT;NLD;POL;PRT;ROU;SVK;SVN;SWE;USA/indicator/IP.JRN.ARTC.SC?format=json&source=2&date=1995%3A2024&per_page=1000&page=1'
+  source_updated: '2026-12-16'
+- path: raw/IP.JRN.ARTC.SC.metadata.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 7fc25e97b9857f8b30ba0bfe3c4f6b066021c338c340b967953edbf4101c6618
+  notes: 'Exact source bytes; 650 bytes; retrieved 2026-12-21T09:34:03.801972+00:00; URL: https://api.worldbank.org/v2/indicator/IP.JRN.ARTC.SC?format=json&source=2'
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 523b32a7c666bc4e472bdc8fd43ee3e3b90444d9ad4d722ac31def944d3e3127
+  notes: Original acquisition manifest; candidate status is historical provenance.
+lineage: []

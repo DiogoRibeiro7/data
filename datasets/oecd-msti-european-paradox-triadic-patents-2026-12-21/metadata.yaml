@@ -1,0 +1,40 @@
+schema_version: 1
+id: oecd-msti-european-paradox-triadic-patents-2026-12-21
+title: 'OECD MSTI: triadic patent families by inventor residence, 1995–2024'
+description: '30 geographies including EU27_2020; 870 observed of 900 requested cells, 30 absent, no explicit
+  nulls. All requested geographies have observations in 1995–2023. Primary flags: 780 blank, 30 B, 60
+  E.'
+domain:
+- economics
+- innovation
+- research-and-development
+source:
+  publisher: OECD, Main Science and Technology Indicators
+  url: https://www.oecd.org/en/data/indicators/triadic-patent-families.html
+  retrieved_at: '2026-12-21'
+  snapshot: SDMX dataflow DSD_MSTI@DF_MSTI version 1.3; observation vintage not established by HTTP headers;
+    acquisition run 50771006362, artifact 17424598708; manifest SHA-256 ec22b3f0660ec47fc0c7024ef374df54bd23914c16bc2516707bff466040bc11
+license:
+  name: OECD terms section 3 (Data), reuse with attribution subject to additional restrictions
+  url: https://www.oecd.org/en/about/terms-conditions.html
+  redistribution: allowed
+citation:
+  text: 'OECD, Main Science and Technology Indicators. OECD MSTI: triadic patent families by inventor
+    residence, 1995–2024. Retrieved 2026-12-21.'
+  url: https://www.oecd.org/en/data/indicators/triadic-patent-families.html
+files:
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: ec22b3f0660ec47fc0c7024ef374df54bd23914c16bc2516707bff466040bc11
+  notes: Original acquisition manifest; candidate status is historical provenance.
+- path: raw/msti_triadic_patent_families.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: 866dccb6ba9ccd68dfd3c4850e58505901c98f2d59d4ac730eaa3d2bdf6243ce
+  notes: 'Exact source bytes; 218847 bytes; retrieved 2026-12-21T09:33:54.683458+00:00; URL: https://sdmx.oecd.org/public/rest/data/OECD.STI.STP,DSD_MSTI@DF_MSTI,1.3/AUT+BEL+BGR+CHN+CZE+DEU+DNK+ESP+EST+EU27_2020+FIN+FRA+GBR+GRC+HRV+HUN+IRL+ITA+JPN+LTU+LUX+LVA+NLD+POL+PRT+ROU+SVK+SVN+SWE+USA.A.P_TRIAD.PATN._Z._Z?startPeriod=1995&endPeriod=2024&format=csvfilewithlabels&dimensionAtObservation=AllDimensions'
+lineage: []
