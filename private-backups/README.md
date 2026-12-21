@@ -70,9 +70,10 @@ verified all five files against the [pinned contracts](https://github.com/DiogoR
 and reproduced the private report byte for byte. This records a research
 use of the backups. It creates no canonical consumer contract.
 
-The 18 December review distinguishes the files used for estimates from
-those checked to identify the release. Redistribution remains unresolved
-for each file.
+The [21 December code review](../external/realtime-inequality-us-wealth/README.md#october-2026-replication-code)
+identified a writer for all three JSON filenames. Its saved end month
+predates the archived release. Redistribution remains unresolved for
+each file below.
 
 | Archived file | Role in the comparison | Evidence still needed for redistribution |
 | --- | --- | --- |

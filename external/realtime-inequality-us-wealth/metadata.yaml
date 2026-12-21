@@ -11,19 +11,24 @@ usage:
   redistribution: unresolved
   attribution_required: true
   note: >-
-    The 2022 replication package licenses its databases and tables CC BY 4.0
+    The linked replication package licenses its databases and tables CC BY 4.0
     and software under modified BSD. Its source-specific exceptions and the
     licence scope for current website exports must be reviewed independently.
     Acquire aggregate historical estimates only, not restricted input
     microdata or current-day projections.
 resolution:
   review_status: actionable
-  last_reviewed: 2026-12-18
+  last_reviewed: 2026-12-21
   blocker_category: dataset-vs-repository-licence-scope
-  blocker_summary: The current aggregate export route and file identities are pinned; file-specific public redistribution permission remains unresolved.
+  blocker_summary: The archive and output schema are identified. The release-specific build and scope of redistribution remain unresolved.
   evidence:
     - "https://realtimeinequality.org/"
     - "https://realtimeinequality.org/methodology/"
+    - "https://github.com/leonmouillet/real-time-inequality/blob/977f2192adf28f5bd75c3e507b8705b664bbf54f/LICENSE.txt#L1-L11"
+    - "https://github.com/leonmouillet/real-time-inequality/blob/977f2192adf28f5bd75c3e507b8705b664bbf54f/programs/00-setup.do#L33-L47"
+    - "https://github.com/leonmouillet/real-time-inequality/blob/977f2192adf28f5bd75c3e507b8705b664bbf54f/programs/03-tabulate-wealth.do#L124-L135"
+    - "https://github.com/leonmouillet/real-time-inequality/blob/977f2192adf28f5bd75c3e507b8705b664bbf54f/programs/03-build-online-database.do#L310-L348"
+    - "https://github.com/leonmouillet/real-time-inequality/blob/977f2192adf28f5bd75c3e507b8705b664bbf54f/programs/03-build-website-payload.py#L240-L275"
     - "https://github.com/thomasblanchet/real-time-inequality"
     - "https://github.com/thomasblanchet/real-time-inequality/blob/afb59b6310edd3a4086691db4039f48ac9c53b65/LICENSE.txt#L1-L11"
     - "https://github.com/thomasblanchet/real-time-inequality/blob/afb59b6310edd3a4086691db4039f48ac9c53b65/programs/03-build-online-database.do#L82-L161"
@@ -41,12 +46,13 @@ resolution:
     records across 609 months, 16 groups and three unit definitions.
     All 12,789 aggregate wealth identities pass. Population fraction and
     partition checks remain unresolved, so only conditional publisher-labelled
-    aggregate shares are supported. The 2022 script defines nine groups
-    plus the total and exports two CSV files. Its licence and export code
-    do not establish coverage of the three November 2026 JSON files.
+    aggregate shares are supported. The October 2026 code linked from the
+    portal produces the three JSON filenames and 16 group labels. It averages
+    population across concepts for shared groups. The saved end month is
+    June 2026, earlier than the September observation in the archive.
   next_action: >-
     Use the already preserved private R2 snapshot for research restoration.
-    Check release-specific terms for the main database, population/deflator
-    and metadata files. Verify the 16-group population method before using
-    per-person measures. Keep labour and projection feeds separate.
+    Check the build identity and terms covering the November JSON release.
+    Compare wealth-specific counts before the reshape with the shared
+    counts in the export. Keep labour and projection feeds separate.
   terminal: false

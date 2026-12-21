@@ -6,7 +6,7 @@
 US distributional income and wealth estimates beginning in January 1976.
 See the [methodology](https://realtimeinequality.org/methodology/),
 [working paper](https://www.nber.org/papers/w30229) and
-[2022 replication package](https://github.com/thomasblanchet/real-time-inequality).
+[replication package linked by the portal](https://github.com/leonmouillet/real-time-inequality/blob/977f2192adf28f5bd75c3e507b8705b664bbf54f/README.md).
 
 The portal offers group, population, wealth-definition and frequency
 options. Preserve their original dimensions, including any total group,
@@ -23,7 +23,7 @@ any export or establish its actual contents.
 
 ## Reuse decision
 
-The [replication licence](https://github.com/thomasblanchet/real-time-inequality/blob/main/LICENSE.txt)
+The [2022 package licence](https://github.com/thomasblanchet/real-time-inequality/blob/afb59b6310edd3a4086691db4039f48ac9c53b65/LICENSE.txt)
 specifies CC BY 4.0 for databases and tables, and modified BSD for
 software. The [replication README](https://github.com/thomasblanchet/real-time-inequality)
 documents source-specific restrictions, including IRS and IPUMS inputs.
@@ -32,6 +32,62 @@ package from the verified November 2026 snapshot. Keep redistribution
 unresolved. Do not mirror synthetic microfiles or restricted inputs.
 
 ## Website export review
+
+### October 2026 replication code
+
+On 21 December 2026 the [methodology page without www](https://realtimeinequality.org/methodology/)
+linked to `leonmouillet/real-time-inequality`. We reviewed
+[commit 977f219](https://github.com/leonmouillet/real-time-inequality/commit/977f2192adf28f5bd75c3e507b8705b664bbf54f)
+from 29 October. This is a closer match to the [archived release](capture-2026-12-12/structural-receipt.json)
+than the 2022 code reviewed below.
+
+| Archived object | Evidence in the newer code |
+| --- | --- |
+| `online-database.json` | [Main groups](https://github.com/leonmouillet/real-time-inequality/blob/977f2192adf28f5bd75c3e507b8705b664bbf54f/programs/03-build-online-database.do#L42-L114) and [wealth-only bands](https://github.com/leonmouillet/real-time-inequality/blob/977f2192adf28f5bd75c3e507b8705b664bbf54f/programs/03-build-online-database.do#L301-L354) account for all 16 labels. The payload builder [writes records under data](https://github.com/leonmouillet/real-time-inequality/blob/977f2192adf28f5bd75c3e507b8705b664bbf54f/programs/03-build-website-payload.py#L107-L113). |
+| `online-database-popul-deflator.json` | The [companion export](https://github.com/leonmouillet/real-time-inequality/blob/977f2192adf28f5bd75c3e507b8705b664bbf54f/programs/03-build-online-database.do#L446-L457) contains year, month, three population totals and the deflator. [Both CSVs become JSON](https://github.com/leonmouillet/real-time-inequality/blob/977f2192adf28f5bd75c3e507b8705b664bbf54f/programs/03-build-website-payload.py#L240-L249). |
+| `metadata.json` | The [writer](https://github.com/leonmouillet/real-time-inequality/blob/977f2192adf28f5bd75c3e507b8705b664bbf54f/programs/03-build-website-payload.py#L270-L275) supplies the reference date, generation date and update ID. |
+
+The [saved configuration](https://github.com/leonmouillet/real-time-inequality/blob/977f2192adf28f5bd75c3e507b8705b664bbf54f/programs/00-setup.do#L33-L47)
+ends in June 2026. The preserved release ends in September and was
+generated on 25 November. The [builder checks the last month](https://github.com/leonmouillet/real-time-inequality/blob/977f2192adf28f5bd75c3e507b8705b664bbf54f/programs/03-build-website-payload.py#L87-L103).
+The checked-in settings therefore cannot reproduce this release as they
+stand. The [package licence](https://github.com/leonmouillet/real-time-inequality/blob/977f2192adf28f5bd75c3e507b8705b664bbf54f/LICENSE.txt#L1-L11)
+identifies CC BY 4.0 for databases and tables. We have no release record
+tying these three hashes to that commit, configuration and licence.
+Keep the file-specific reuse decision open.
+
+### Why population checks can differ from wealth checks
+
+The [wealth tabulation](https://github.com/leonmouillet/real-time-inequality/blob/977f2192adf28f5bd75c3e507b8705b664bbf54f/programs/03-tabulate-wealth.do#L124-L135)
+and [income tabulations](https://github.com/leonmouillet/real-time-inequality/blob/977f2192adf28f5bd75c3e507b8705b664bbf54f/programs/03-tabulate-income.do#L89-L99)
+assign whole weighted records to cells by the midpoint of each record's
+rank interval. A record spanning a cutoff can make the cell population
+differ from a nominal percentile fraction. Different rankings can put
+different records at the cutoff.
+
+The [group calculation](https://github.com/leonmouillet/real-time-inequality/blob/977f2192adf28f5bd75c3e507b8705b664bbf54f/programs/03-build-online-database.do#L64-L92)
+forms each concept's aggregate using its own population. Only later does
+the [reshape](https://github.com/leonmouillet/real-time-inequality/blob/977f2192adf28f5bd75c3e507b8705b664bbf54f/programs/03-build-online-database.do#L310-L348)
+average `pop` across the available concepts for the same group, unit and
+month. For a complete shared group this averages four income counts
+and one wealth count. The two children of the top 0.001% group are
+wealth-only. Their counts sum to the parent's **wealth** count, while
+its exported count can differ.
+
+For example, suppose a synthetic parent has a wealth count of 100 and
+four income counts of 105. The exported mean is 104. Wealth-only child
+counts of 90 and 10 add to 100. The population residual is four even
+when the children's wealth adds exactly to the parent's wealth. At the
+top 0.01% split both children and the parent share the same five concepts,
+so averaging preserves an additive partition when each concept adds up.
+
+This mechanism predicts the location of the [recorded partition failures](capture-2026-12-12/wealth-population-diagnostics-receipt.json).
+It cannot establish their exact magnitudes or frequencies without the
+pre-reshape counts for the archived build. Retain the original diagnostics
+and thresholds. Never use the shared count to reweight aggregate wealth
+or infer verified wealth-group membership.
+
+### Earlier package review
 
 On 18 December 2026 we followed the [portal methodology](https://www.realtimeinequality.org/methodology/)
 to the authors' [replication package](https://github.com/thomasblanchet/real-time-inequality/blob/afb59b6310edd3a4086691db4039f48ac9c53b65/README.md#L324).
