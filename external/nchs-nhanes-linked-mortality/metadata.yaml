@@ -1,0 +1,29 @@
+schema_version: 1
+status: external-reference
+id: nchs-nhanes-linked-mortality
+title: 'NHANES 1999-2000 to 2017-2018 demographics, smoking and medical conditions public-use files (SAS transport) and
+  the NCHS 2019 public-use linked mortality files for the same cycles'
+publisher: National Center for Health Statistics, Centers for Disease Control and Prevention
+source_url: https://www.cdc.gov/nchs/data-linkage/mortality-public.htm
+license:
+  name: US public domain (work of the US federal government, 17 U.S.C. 105), under the NCHS data use agreement
+  url: https://www.cdc.gov/nchs/policy/data-user-agreement.html
+redistribution: public-domain-federal-work
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: aggregates-only
+  attribution_required: true
+  note: >-
+    Forty files: for each of the ten two-year cycles of the continuous National Health and
+    Nutrition Examination Survey from 1999-2000 to 2017-2018, the demographics and sample weights
+    (DEMO), smoking (SMQ) and medical conditions (MCQ) files, and the public-use linked mortality
+    file that follows adult participants to death or to 31 December 2019. Each row describes one
+    survey participant, and the NCHS data use agreement forbids any attempt to identify a
+    participant, so the registry keeps only aggregate person-year cells derived from them (dataset
+    nhanes-smoking-mortality-cells-2026-12-21). The files stay upstream. Their names and URLs are in
+    capture-2026-12-21, and their sizes and SHA-256 are recorded there by the first build. NCHS
+    perturbed follow-up time or cause of death for some records of the public-use mortality files,
+    but not vital status.
+consumers:
+- medium-research-lab/survival-analysis-for-data-scientists

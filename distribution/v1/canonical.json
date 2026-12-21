@@ -1899,6 +1899,28 @@
       "path": "datasets/new-york-dance-clubs-1977-2018-2026-12-03"
     },
     {
+      "id": "nhanes-smoking-mortality-cells-2026-12-21",
+      "title": "US NHANES 1999-2018 adults linked to deaths through 2019: person-year cells by smoking status (never, former, current), age, sex, race and Hispanic origin, education, income and prior disease, aggregate counts only",
+      "description": "Aggregate person-year cells from the ten continuous NHANES cycles 1999-2000 to 2017-2018 and the NCHS 2019 public-use linked mortality files. 54,874 participants aged 20 and over at the interview, eligible for mortality follow-up and with a known smoking status (29,892 never, 13,567 former and 11,415 current smokers), are classified at the interview by smoking status, five-year age band, sex, race and Hispanic origin, education, the ratio of family income to poverty and prior heart disease, stroke, emphysema or cancer, and followed from the interview to death or 31 December 2019 (9,166 deaths, 6,329,948 person-months). For each cell and year of follow-up the table counts persons, deaths (all causes, heart disease, cancer and chronic lower respiratory disease) and person-months, unweighted and weighted by the pooled 1999-2018 interview weight. They are the sufficient statistics of piecewise-exponential survival models, life tables, standardised survival curves and inverse probability weighting with these covariates. No row per person is stored.",
+      "domain": [
+        "health",
+        "united-states",
+        "survival-analysis",
+        "causal-inference"
+      ],
+      "snapshot": "The 40 files DEMO, SMQ and MCQ (suffixes none and _B to _J) under https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/ and NHANES_1999_2000_MORT_2019_PUBLIC.dat to NHANES_2017_2018_MORT_2019_PUBLIC.dat under https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/, pinned by size and SHA-256 in external/nchs-nhanes-linked-mortality/capture-2026-12-21/inventory.json.",
+      "source": {
+        "publisher": "National Center for Health Statistics, Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/nchs/data-linkage/mortality-public.htm"
+      },
+      "license": {
+        "name": "US public domain (work of the US federal government, 17 U.S.C. 105), under the NCHS data use agreement",
+        "url": "https://www.cdc.gov/nchs/policy/data-user-agreement.html",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/nhanes-smoking-mortality-cells-2026-12-21"
+    },
+    {
       "id": "nhtsa-recalls-flat-file-2026-12-14",
       "title": "NHTSA Office of Defects Investigation: safety recall campaigns, flat file (snapshot 2026-12-14)",
       "description": "Exact upstream files behind the external reference nhtsa-recalls-flat-file, downloaded on 2026-12-14 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 3 files.",

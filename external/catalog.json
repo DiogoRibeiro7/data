@@ -1951,6 +1951,22 @@
       }
     },
     {
+      "id": "nchs-nhanes-linked-mortality",
+      "title": "NHANES 1999-2000 to 2017-2018 demographics, smoking and medical conditions public-use files (SAS transport) and the NCHS 2019 public-use linked mortality files for the same cycles",
+      "publisher": "National Center for Health Statistics, Centers for Disease Control and Prevention",
+      "source_url": "https://www.cdc.gov/nchs/data-linkage/mortality-public.htm",
+      "license": {
+        "name": "US public domain (work of the US federal government, 17 U.S.C. 105), under the NCHS data use agreement",
+        "url": "https://www.cdc.gov/nchs/policy/data-user-agreement.html"
+      },
+      "redistribution": "public-domain-federal-work",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab/survival-analysis-for-data-scientists"
+      ],
+      "path": "external/nchs-nhanes-linked-mortality"
+    },
+    {
       "id": "neso-tec-register",
       "title": "Transmission Entry Capacity (TEC) register, Great Britain",
       "publisher": "National Energy System Operator (NESO)",

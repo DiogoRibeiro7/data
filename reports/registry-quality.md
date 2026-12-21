@@ -5,21 +5,21 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **136**
-- Canonical files: **1074**
-- Files with verified SHA-256: **1074**
-- Canonical datasets with complete licence metadata: **136**
+- Canonical datasets: **137**
+- Canonical files: **1076**
+- Files with verified SHA-256: **1076**
+- Canonical datasets with complete licence metadata: **137**
 
 ## External sources
 
-- External source records: **219**
-- Redistribution resolved / unresolved: **126 / 93**
+- External source records: **220**
+- Redistribution resolved / unresolved: **127 / 93**
 - Sources pinned to an immutable Git commit: **55**
 
 External source usage annotations:
 
 - Referenced consumer repositories: **86**
-- Source usage references: **211**
+- Source usage references: **212**
 
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
@@ -116,7 +116,7 @@ External source usage annotations:
 - Pinned contracts: **113 / 113**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **97**
-- Canonical datasets with zero active consumers: **39**
+- Canonical datasets with zero active consumers: **40**
 - Canonical dataset adoption coverage: **71%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
@@ -133,10 +133,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **136**
-- Added since baseline: **134**
+- Current canonical datasets: **137**
+- Added since baseline: **135**
 - Added with active consumers: **95**
-- Added with exemptions: **44**
+- Added with exemptions: **45**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -228,6 +228,7 @@ Datasets added since baseline:
 - `mastr-solar-units-extract-2026-10-01`
 - `neso-tec-register-2026-12-04`
 - `new-york-dance-clubs-1977-2018-2026-12-03`
+- `nhanes-smoking-mortality-cells-2026-12-21`
 - `nhtsa-recalls-flat-file-2026-12-14`
 - `nypd-murders-1939-2017-2026-12-03`
 - `oecd-corporate-tax-employer-ssc-2026-12-09`
@@ -306,6 +307,7 @@ Adoption exemptions:
 - `maddison-project-database-2023`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/28bd6dcb2b9d424b300d9d9520d696aeb683a9fc/acquisitions/contracts/maddison-project-database-2023.json. portugal-living-standards-reassessment, medium-blog/growth-finite-world, medium-blog/estado-novo-legacy switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `mastr-solar-units-extract-2026-10-01`: Extracted on 2026-12-08 from the Marktstammdatenregister export of 1 October 2026 and listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/bb9e82fcf499cf8c1458522fdb5e7f31b28fbe43/data_sources/rooftop-solar-diffusion.json. medium-blog/rooftop-solar-diffusion reads these files. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `neso-tec-register-2026-12-04`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/47dbadc0a0c9952d4cf6093b387238ccd2e7c851/data_sources/neso-tec-register.json. medium-blog/queue-competing-risks switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `nhanes-smoking-mortality-cells-2026-12-21`: Built on 2026-12-21 by build-nhanes-smoking-mortality.yml from the 40 NHANES and linked mortality files pinned in external/nchs-nhanes-linked-mortality/capture-2026-12-21/inventory.json. medium-research-lab/survival-analysis-for-data-scientists Part 11 reads these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `oecd-msti-european-paradox-innovation-2026-12-14`: Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation.
 - `oecd-msti-innovation-convergence-2026-12-07`: Verified OECD MSTI innovation snapshot (proposal #366, run 47836558991, artifact 16065863357) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values.
 - `open-meteo-era5-city-cells-2016-2025-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/wind-solar-elcc, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
