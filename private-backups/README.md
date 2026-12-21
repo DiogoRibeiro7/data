@@ -63,13 +63,34 @@ Use the validation receipt and conditional interpretation documented in
 the external source README. The historical workbooks are byte-pinned,
 not validated as a single harmonised series. Do not silently splice them.
 
-No public redistribution, public API serving, canonical promotion or
-new downstream consumer contract is authorised. Do not commit the restored
-files or any derived private tables. The current storage scope is complete;
-historical chart replication, population semantics, licensing and actual
-consumer integration are separate outstanding questions.
+### US wealth file review
 
-Format of a request:
+On 17 December 2026 the [annual comparison](https://github.com/DiogoRibeiro7/medium-research-lab/blob/fa9038e02d4ed91cdbdf24f3e06430d01e328475/studies/economics/comparative-gilded-age/parts/us-wealth-concentration/historical-benchmark-review.md#annual-comparison-results)
+verified all five files against the [pinned contracts](https://github.com/DiogoRibeiro7/data/tree/0c031cc2187ab8fabf7a99f80481d8bef3949d63/acquisitions/contracts)
+and reproduced the private report byte for byte. This records a research
+use of the backups. It creates no canonical consumer contract.
+
+The 18 December review distinguishes the files used for estimates from
+those checked to identify the release. Redistribution remains unresolved
+for each file.
+
+| Archived file | Role in the comparison | Evidence still needed for redistribution |
+| --- | --- | --- |
+| [SaezZucman2015MainData.xlsx](../external/saez-zucman-us-wealth-2016/README.md) | Historical shares for family tax units | Terms that explicitly include the main workbook. |
+| [PSZ2022AppendixTablesII(Distrib).xlsx](../external/piketty-saez-zucman-us-dina-2022/README.md) | Wealth-ranked shares for equal-split adults | Terms covering the February 2022 distributional workbook. |
+| [online-database.json](../external/realtime-inequality-us-wealth/README.md#website-export-review) | Monthly group and national wealth totals | Terms that cover the November 2026 JSON export with 16 groups. |
+| [online-database-popul-deflator.json](../external/realtime-inequality-us-wealth/README.md#website-export-review) | Verified with the release. No population multiplier or deflation applied. | Coverage of this companion file in the release terms. |
+| [metadata.json](../external/realtime-inequality-us-wealth/README.md#website-export-review) | Release identification only | A notice covering this metadata file or the full release. |
+
+Keep the files and derived private tables out of Git, the canonical mirror
+and the public API. This review authorises no redistribution or new
+downstream consumer contract. For a proposed figure or numerical summary,
+the [study's publication policy](https://github.com/DiogoRibeiro7/medium-research-lab/blob/fa9038e02d4ed91cdbdf24f3e06430d01e328475/studies/economics/comparative-gilded-age/parts/us-wealth-concentration/README.md#exit-criteria-and-publication-boundary)
+calls for separate review of the inputs and intended use, followed by
+owner approval. Assess citations to published findings, original charts
+and copies of the source files separately.
+
+## Backup request format
 
 ```json
 {

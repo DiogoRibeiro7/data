@@ -34,5 +34,12 @@ Inequality releases are separate sources. See [issue #427](https://github.com/Di
 [Backup run 48950223571](https://github.com/DiogoRibeiro7/data/actions/runs/48950223571)
 completed successfully on 12 December 2026 and stored this pinned workbook.
 See the [private wealth snapshot restoration guide](../../private-backups/README.md#us-wealth-research-snapshots).
-The byte-preservation step is complete; historical observation-level validation
-and file-specific public redistribution permission remain unresolved.
+The [December 2026 review](../../private-backups/README.md#us-wealth-file-review)
+confirmed 107 annual observations for 1913–2019 in the wealth-ranked
+equal-split adult series. The 2020 row has no stored share.
+
+The [authors' release page](https://gabriel-zucman.eu/usdina/) identifies
+the February 2022 Tables II file. The Realtime Inequality replication
+package mentions aggregate DINA inputs, but its [macro import](https://github.com/thomasblanchet/real-time-inequality/blob/afb59b6310edd3a4086691db4039f48ac9c53b65/programs/01-import-dina-macro.do#L19)
+reads `DINA(Aggreg).xlsx`. That reference does not establish licence
+coverage for the separate `PSZ2022AppendixTablesII(Distrib).xlsx` file.
