@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **137**
-- Canonical files: **1076**
-- Files with verified SHA-256: **1076**
-- Canonical datasets with complete licence metadata: **137**
+- Canonical datasets: **139**
+- Canonical files: **1081**
+- Files with verified SHA-256: **1081**
+- Canonical datasets with complete licence metadata: **139**
 
 ## External sources
 
@@ -116,8 +116,8 @@ External source usage annotations:
 - Pinned contracts: **114 / 114**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **98**
-- Canonical datasets with zero active consumers: **39**
-- Canonical dataset adoption coverage: **72%**
+- Canonical datasets with zero active consumers: **41**
+- Canonical dataset adoption coverage: **71%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -133,10 +133,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **137**
-- Added since baseline: **135**
+- Current canonical datasets: **139**
+- Added since baseline: **137**
 - Added with active consumers: **96**
-- Added with exemptions: **44**
+- Added with exemptions: **46**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -237,6 +237,7 @@ Datasets added since baseline:
 - `oecd-migration-employment-portugal-2026-12-05`
 - `oecd-minimum-to-mean-median-wages-2026-12-07`
 - `oecd-msti-european-paradox-innovation-2026-12-14`
+- `oecd-msti-european-paradox-triadic-patents-2026-12-21`
 - `oecd-msti-innovation-convergence-2026-12-07`
 - `oecd-share-prices-bond-yields-cpi`
 - `oecd-trade-union-density-eu12-2026-12-02`
@@ -272,6 +273,7 @@ Datasets added since baseline:
 - `world-bank-wdi-deflators-cpi-productivity-2026-12-07`
 - `world-bank-wdi-european-paradox-2026-12-09`
 - `world-bank-wdi-european-paradox-innovation-2026-12-14`
+- `world-bank-wdi-european-paradox-publications-2026-12-21`
 - `world-bank-wdi-gdp-resilience-2026-11-26`
 - `world-bank-wdi-innovation-convergence-2026-12-07`
 - `world-bank-wdi-wealth-ranking-conversions-2026-12-11`
@@ -308,6 +310,7 @@ Adoption exemptions:
 - `mastr-solar-units-extract-2026-10-01`: Extracted on 2026-12-08 from the Marktstammdatenregister export of 1 October 2026 and listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/bb9e82fcf499cf8c1458522fdb5e7f31b28fbe43/data_sources/rooftop-solar-diffusion.json. medium-blog/rooftop-solar-diffusion reads these files. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `neso-tec-register-2026-12-04`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/47dbadc0a0c9952d4cf6093b387238ccd2e7c851/data_sources/neso-tec-register.json. medium-blog/queue-competing-risks switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `oecd-msti-european-paradox-innovation-2026-12-14`: Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation.
+- `oecd-msti-european-paradox-triadic-patents-2026-12-21`: Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation.
 - `oecd-msti-innovation-convergence-2026-12-07`: Verified OECD MSTI innovation snapshot (proposal #366, run 47836558991, artifact 16065863357) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values.
 - `open-meteo-era5-city-cells-2016-2025-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/wind-solar-elcc, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `parlgov-2024-v1`: Reviewed source registration precedes the source-specific Medium-Blog/electoral-fatigue-analysis adapter (merged panel contract PR #856). Remove this exemption when the implemented consumer registers exact canonical paths, SHA-256 values and the merged registry/consumer commits.
@@ -322,6 +325,7 @@ Adoption exemptions:
 - `us-housing-debt-wealth-public-assets-series-2026-12-14`: Acquired on 2026-12-14 for pre-registered cointegration tests of long published series. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `world-bank-wdi-european-paradox-2026-12-09`: Reviewed source promotion precedes the European Paradox curated input contract. Remove when the implemented consumer registers pinned source lineage and evidence.
 - `world-bank-wdi-european-paradox-innovation-2026-12-14`: Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation.
+- `world-bank-wdi-european-paradox-publications-2026-12-21`: Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation.
 - `world-bank-wdi-innovation-convergence-2026-12-07`: Verified WDI innovation snapshot (proposal #366, run 47799793355, artifact 16051126469) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values.
 
 ## Legacy quarantine
