@@ -1,8 +1,8 @@
 name: Acquire innovation candidates
 
-# R&D, researcher and domestic patent snapshots are already canonical.
-# Main pushes now request only the new publication and triadic family
-# indicators. Historical scopes remain available by explicit dispatch.
+# R&D, patent and publication snapshots are already canonical.
+# Main pushes now request only missing WDI market-outcome indicators.
+# Historical scopes remain available by explicit dispatch.
 on:
   push:
     branches: [main]
@@ -12,16 +12,16 @@ on:
   workflow_dispatch:
     inputs:
       provider:
-        description: Explicit provider for a deliberate candidate acquisition
+        description: Explicit provider (market outcomes require WDI)
         type: choice
-        options: [oecd, wdi]
-        default: oecd
+        options: [wdi, oecd]
+        default: wdi
         required: true
       scope:
         description: Research acquisition scope
         type: choice
-        options: [european-paradox-output, european-paradox, convergence]
-        default: european-paradox-output
+        options: [european-paradox-market, european-paradox-output, european-paradox, convergence]
+        default: european-paradox-market
         required: true
 
 permissions:
@@ -38,10 +38,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        provider: ${{ fromJSON(github.event_name == 'push' && '["wdi","oecd"]' || format('["{0}"]', inputs.provider)) }}
+        provider: ${{ fromJSON(github.event_name == 'push' && '["wdi"]' || format('["{0}"]', inputs.provider)) }}
     env:
       PROVIDER: ${{ matrix.provider }}
-      SCOPE: ${{ inputs.scope || 'european-paradox-output' }}
+      SCOPE: ${{ inputs.scope || 'european-paradox-market' }}
     steps:
       - uses: actions/checkout@v7
         with:

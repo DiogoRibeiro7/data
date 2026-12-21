@@ -207,6 +207,84 @@ class InnovationTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 acq.validate_triadic(bad)
 
+    def test_market_scope_requests_new_indicators_only(self) -> None:
+        self.assertEqual(len(acq.WDI_MARKET_COUNTRIES), 33)
+        self.assertLessEqual(len(acq.WDI_MARKET_COUNTRIES) * len(acq.YEARS), 1000)
+        self.assertEqual(set(acq.WDI_MARKET_COUNTRIES), set(acq.WDI_OUTPUT_COUNTRIES) | {"WLD"})
+        self.assertEqual(set(acq.WDI_MARKET), {
+            "NV.IND.MANF.KD", "NV.IND.MANF.CD", "BX.GSR.ROYL.CD",
+            "BM.GSR.ROYL.CD", "TX.VAL.TECH.MF.ZS",
+        })
+        already_registered = set(acq.WDI) | set(acq.WDI_PUBLICATIONS) | {
+            "NV.IND.MANF.ZS", "NY.GDP.MKTP.CD", "SP.POP.TOTL",
+        }
+        self.assertFalse(set(acq.WDI_MARKET) & already_registered)
+        with tempfile.TemporaryDirectory() as tmp:
+            output = Path(tmp) / "snapshot"
+
+            def fixture(folder: Path, **kwargs: object) -> list[dict]:
+                self.assertEqual(kwargs["countries"], acq.WDI_MARKET_COUNTRIES)
+                self.assertEqual(kwargs["required"], ("CHN", "USA", "PRT"))
+                self.assertEqual(kwargs["indicators"], acq.WDI_MARKET)
+                return [acq.save(folder, "test.json", b"{}", {}, source_updated="2026-12-16")]
+
+            with patch.object(acq, "acquire_wdi", side_effect=fixture):
+                acq.acquire("wdi", output, scope="european-paradox-market")
+            manifest = json.loads((output / "manifest.json").read_text())
+            self.assertTrue(manifest["vintage_review_required"])
+            self.assertEqual(manifest["status"], "candidate-not-canonical")
+            self.assertEqual(manifest["countries"], list(acq.WDI_MARKET_COUNTRIES))
+            self.assertIn("world-bank-wdi-gdp-resilience-2026-11-26", manifest["reuse_existing"])
+            with patch.object(acq, "fetch") as fetch:
+                with self.assertRaisesRegex(ValueError, "only WDI"):
+                    acq.acquire("oecd", Path(tmp) / "invalid", scope="european-paradox-market")
+                fetch.assert_not_called()
+
+    def test_signed_balance_of_payments_and_missingness(self) -> None:
+        # A reported negative IP correction is valid data, not a missing value.
+        for indicator in ("BX.GSR.ROYL.CD", "BM.GSR.ROYL.CD", "NV.IND.MANF.CD"):
+            raw = wdi([("CHN", 2020, -3.25), ("CHN", 2021, None)]).replace(
+                b"GB.XPD.RSDV.GD.ZS", indicator.encode(),
+            )
+            if indicator in acq.WDI_SIGNED:
+                _, counts = acq.validate_wdi(
+                    raw, indicator, countries=acq.WDI_MARKET_COUNTRIES, required=("CHN",)
+                )
+                self.assertEqual(counts["CHN"]["observed"], 1)
+                self.assertEqual(counts["CHN"]["explicit_nulls"], 1)
+            else:
+                with self.assertRaises(ValueError):
+                    acq.validate_wdi(
+                        raw, indicator, countries=acq.WDI_MARKET_COUNTRIES, required=("CHN",)
+                    )
+        for value in (True, float("inf"), float("nan")):
+            with self.assertRaises(ValueError):
+                acq.finite_number(value)
+
+    def test_market_nominal_manufacturing_requires_world_denominator(self) -> None:
+        indicator = "NV.IND.MANF.CD"
+        metadata = json.dumps([
+            {}, [{
+                "id": indicator, "name": "Manufacturing, value added (current US$)",
+                "source": {"id": "2"}, "sourceNote": "National accounts",
+                "sourceOrganization": "World Bank",
+            }],
+        ]).encode()
+
+        def run(folder: Path, rows: list[tuple[str, int, float | None]]) -> list[dict]:
+            raw = wdi(rows).replace(b"GB.XPD.RSDV.GD.ZS", indicator.encode())
+            with patch.object(acq, "fetch", side_effect=[(metadata, {}), (raw, {})]):
+                return acq.acquire_wdi(
+                    folder, countries=acq.WDI_MARKET_COUNTRIES, required=("CHN",),
+                    indicators={indicator: acq.WDI_MARKET[indicator]},
+                )
+
+        with tempfile.TemporaryDirectory() as tmp:
+            with self.assertRaisesRegex(ValueError, "No required country coverage"):
+                run(Path(tmp), [("CHN", 2020, 100.0)])
+            records = run(Path(tmp), [("CHN", 2020, 100.0), ("WLD", 2020, 1000.0)])
+            self.assertEqual(records[1]["coverage"]["WLD"]["observed"], 1)
+
     def test_atomic_candidate_and_no_overwrite(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             output = Path(tmp) / "snapshot"
