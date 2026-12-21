@@ -1,0 +1,18 @@
+schema_version: 1
+status: active
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+dataset_id: nhanes-smoking-mortality-cells-2026-12-21
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: e1fe7c0a8c9bacbc91436f1af95774f6c0f163fc
+path: datasets/nhanes-smoking-mortality-cells-2026-12-21/derived/person_years.csv.gz
+sha256: 043e9e7ddd0a11e77765bea25110c46b4a62c46ee2028a9e4f52e7f65bdf2189
+consumer_commit: c399d65adb922b1bd530ff9812dc14ae030d30b8
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/blob/c399d65adb922b1bd530ff9812dc14ae030d30b8/studies/statistics/survival-analysis-for-data-scientists/parts/hazard-ratio-causal-nhanes/inputs.json
+notes: Direct consumption of registry files. Study statistics/survival-analysis-for-data-scientists,
+  part hazard-ratio-causal-nhanes, merged in lab pull request 114 and repinned on branch
+  research/hazard-ratio-causal-nhanes-repin, reads this file and nhanes_smoking_mortality_profile.json
+  (SHA-256 424499bc499908cde3f431aaf24034918e4f2e1a581f0d3c3cbfd2ce4f31f80d) and checks the SHA-256
+  pinned in the linked inputs.json before reading. The study rerun on data main e1fe7c0a8c9bacbc91436f1af95774f6c0f163fc reproduced
+  its results byte for byte, apart from the recorded registry commit.
