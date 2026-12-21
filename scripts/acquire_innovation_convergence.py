@@ -37,7 +37,11 @@ OECD_SUPPLEMENT = tuple(sorted(
     (set(EU27) | {"CHN", "GBR", "EU27_2020"}) - set(COUNTRIES) - {"CYP", "MLT"}
 ))
 LEGACY_REQUIRED = ("PRT", "POL")
-SCOPES = ("convergence", "european-paradox")
+SCOPES = ("convergence", "european-paradox", "european-paradox-output")
+WDI_OUTPUT_COUNTRIES = tuple(sorted(set(COUNTRIES) | set(WDI_SUPPLEMENT)))
+OECD_OUTPUT_COUNTRIES = tuple(sorted(set(COUNTRIES) | set(OECD_SUPPLEMENT)))
+WDI_PUBLICATIONS = {"IP.JRN.ARTC.SC": "Scientific and technical journal articles"}
+TRIADIC_MEASURE = "P_TRIAD"
 PREVIOUS_WDI_RELEASE = "2026-11-11"
 START, END = 1995, 2024
 YEARS = tuple(range(START, END + 1))
@@ -252,12 +256,13 @@ def acquire_wdi(
     folder: Path, *,
     countries: tuple[str, ...] = COUNTRIES,
     required: tuple[str, ...] = LEGACY_REQUIRED,
+    indicators: dict[str, str] | None = None,
 ) -> list[dict[str, Any]]:
     """Acquire each missing WDI indicator once, with its source metadata."""
     records: list[dict[str, Any]] = []
     country_key = ";".join(countries)
     stamps: set[str] = set()
-    for indicator, measure in WDI.items():
+    for indicator, measure in (WDI if indicators is None else indicators).items():
         meta_url = f"{WB_BASE}/indicator/{indicator}?format=json&source=2"
         meta, meta_info = fetch(meta_url)
         provider = validate_wdi_metadata(meta, indicator)
@@ -296,6 +301,76 @@ def acquire_oecd(
                  dataset="DSD_MSTI@DF_MSTI", **checked)]
 
 
+def validate_triadic(raw: bytes) -> dict[str, Any]:
+    """Audit the OECD MSTI inventor-origin triadic patent family selection.
+
+    Fractional values are retained; the provider's EU aggregate remains
+    separate from member observations. Reject ambiguous transformation
+    dimensions rather than choosing an arbitrary series.
+    """
+    reader = csv.DictReader(io.StringIO(raw.decode("utf-8-sig"), newline=""))
+    required = {
+        "STRUCTURE_ID", "REF_AREA", "FREQ", "MEASURE", "UNIT_MEASURE",
+        "PRICE_BASE", "TRANSFORMATION", "TIME_PERIOD", "OBS_VALUE", "UNIT_MULT",
+    }
+    if not required.issubset(reader.fieldnames or []):
+        raise ValueError(f"Unexpected triadic CSV dimensions: {reader.fieldnames}")
+    values: dict[tuple[str, int], float | None] = {}
+    transformations: set[str] = set()
+    flags: dict[str, int] = {}
+    structures: set[str] = set()
+    for row in reader:
+        country, year = row["REF_AREA"], int(row["TIME_PERIOD"])
+        key = (country, year)
+        if (
+            country not in OECD_OUTPUT_COUNTRIES or year not in YEARS
+            or row["FREQ"] != "A" or row["MEASURE"] != TRIADIC_MEASURE
+            or row["UNIT_MEASURE"] != "PATN" or row["PRICE_BASE"] != "_Z"
+            or row["UNIT_MULT"] != "0"
+            or row["STRUCTURE_ID"] != "OECD.STI.STP:DSD_MSTI@DF_MSTI(1.3)"
+        ):
+            raise ValueError(f"Unexpected triadic observation: {key}")
+        if key in values:
+            raise ValueError(f"Duplicate triadic observation: {key}")
+        label = row.get("Measure", "")
+        if label and "triadic patent famil" not in label.lower():
+            raise ValueError(f"Unexpected triadic measure label: {label}")
+        transformations.add(row["TRANSFORMATION"])
+        structures.add(row["STRUCTURE_ID"])
+        value = row["OBS_VALUE"].strip()
+        values[key] = None if not value else nonnegative(float(value))
+        flag = row.get("OBS_STATUS", "") or "(blank)"
+        flags[flag] = flags.get(flag, 0) + 1
+    if len(structures) != 1 or transformations != {"_Z"}:
+        raise ValueError("Empty or incompatible triadic series")
+    counts = coverage(values, OECD_OUTPUT_COUNTRIES)
+    # EU aggregate availability is audited, not assumed. If absent, later
+    # analysis must verify the counting rule and complete member coverage.
+    if any(counts[c]["observed"] == 0 for c in ("CHN", "USA", "PRT")):
+        raise ValueError("Missing core triadic patent coverage")
+    return {
+        "structure_id": next(iter(structures)),
+        "measure": TRIADIC_MEASURE,
+        "unit": "PATN",
+        "transformation": "_Z",
+        "coverage": counts,
+        "observation_status_counts": flags,
+    }
+
+
+def acquire_triadic(folder: Path) -> list[dict[str, Any]]:
+    """Retrieve the published MSTI triadic patent family indicator only."""
+    key = "+".join(OECD_OUTPUT_COUNTRIES) + ".A.P_TRIAD.PATN._Z._Z"
+    query = urlencode({
+        "startPeriod": START, "endPeriod": END, "format": "csvfilewithlabels",
+        "dimensionAtObservation": "AllDimensions",
+    })
+    url = f"{OECD_BASE}/data/{OECD_FLOW}/{key}?{query}"
+    raw, info = fetch(url)
+    return [save(folder, "msti_triadic_patent_families.csv", raw, info,
+                 dataset="DSD_MSTI@DF_MSTI", **validate_triadic(raw))]
+
+
 def acquire(provider: str, output: Path, *, scope: str = "convergence") -> None:
     """Publish a complete local candidate folder only after all checks pass."""
     if output.exists():
@@ -307,12 +382,22 @@ def acquire(provider: str, output: Path, *, scope: str = "convergence") -> None:
     countries = COUNTRIES
     if scope == "european-paradox":
         countries = WDI_SUPPLEMENT if provider == "wdi" else OECD_SUPPLEMENT
+    if scope == "european-paradox-output":
+        countries = WDI_OUTPUT_COUNTRIES if provider == "wdi" else OECD_OUTPUT_COUNTRIES
     output.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(prefix=".innovation-candidate-", dir=output.parent) as tmp:
         stage = Path(tmp) / "snapshot"
         stage.mkdir()
         if scope == "convergence":
             files = acquire_wdi(stage) if provider == "wdi" else acquire_oecd(stage)
+        elif scope == "european-paradox-output":
+            if provider == "wdi":
+                files = acquire_wdi(
+                    stage, countries=countries, required=("CHN", "USA", "PRT"),
+                    indicators=WDI_PUBLICATIONS,
+                )
+            else:
+                files = acquire_triadic(stage)
         elif provider == "wdi":
             # The published EU aggregate may be absent for some WDI indicators.
             # Require China; audit every other requested country's coverage.
@@ -350,6 +435,21 @@ def acquire(provider: str, output: Path, *, scope: str = "convergence") -> None:
             else:
                 manifest["omitted_msti_members"] = ["CYP", "MLT"]
                 manifest["vintage_review_required"] = True
+        if scope == "european-paradox-output":
+            manifest["measurement"] = (
+                "Fractional science and engineering publication counts from WDI/NSF"
+                if provider == "wdi"
+                else "Triadic patent families by inventor residence; international filing selection"
+            )
+            manifest["interpretation_limits"] = (
+                ["Publication quantity is not citation impact or discovery quality.",
+                 "Review the NSF field selection, attribution and EU aggregation."]
+                if provider == "wdi"
+                else ["Triadic families select inventions protected in EPO, JPO and USPTO.",
+                      "This is not all patents or a complete PCT series.",
+                      "Review counting convention, recent-year lag and source-specific rights."]
+            )
+            manifest["vintage_review_required"] = True
         (stage / "manifest.json").write_text(
             json.dumps(manifest, indent=2, sort_keys=True) + "\n", encoding="utf-8"
         )
