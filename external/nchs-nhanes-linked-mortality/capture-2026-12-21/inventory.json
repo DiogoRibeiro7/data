@@ -1,0 +1,246 @@
+{
+  "capture": "2026-12-21",
+  "directory": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/ and https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/",
+  "files": [
+    {
+      "bytes": null,
+      "name": "DEMO.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/DEMO.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "DEMO_B.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/DEMO_B.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "DEMO_C.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/DEMO_C.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "DEMO_D.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/DEMO_D.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "DEMO_E.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DEMO_E.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "DEMO_F.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DEMO_F.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "DEMO_G.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DEMO_G.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "DEMO_H.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "DEMO_I.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DEMO_I.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "DEMO_J.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "MCQ.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/MCQ.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "MCQ_B.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/MCQ_B.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "MCQ_C.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/MCQ_C.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "MCQ_D.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/MCQ_D.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "MCQ_E.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/MCQ_E.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "MCQ_F.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/MCQ_F.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "MCQ_G.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/MCQ_G.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "MCQ_H.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/MCQ_H.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "MCQ_I.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "MCQ_J.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "NHANES_1999_2000_MORT_2019_PUBLIC.dat",
+      "sha256": null,
+      "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_1999_2000_MORT_2019_PUBLIC.dat"
+    },
+    {
+      "bytes": null,
+      "name": "NHANES_2001_2002_MORT_2019_PUBLIC.dat",
+      "sha256": null,
+      "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2001_2002_MORT_2019_PUBLIC.dat"
+    },
+    {
+      "bytes": null,
+      "name": "NHANES_2003_2004_MORT_2019_PUBLIC.dat",
+      "sha256": null,
+      "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2003_2004_MORT_2019_PUBLIC.dat"
+    },
+    {
+      "bytes": null,
+      "name": "NHANES_2005_2006_MORT_2019_PUBLIC.dat",
+      "sha256": null,
+      "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2005_2006_MORT_2019_PUBLIC.dat"
+    },
+    {
+      "bytes": null,
+      "name": "NHANES_2007_2008_MORT_2019_PUBLIC.dat",
+      "sha256": null,
+      "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2007_2008_MORT_2019_PUBLIC.dat"
+    },
+    {
+      "bytes": null,
+      "name": "NHANES_2009_2010_MORT_2019_PUBLIC.dat",
+      "sha256": null,
+      "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2009_2010_MORT_2019_PUBLIC.dat"
+    },
+    {
+      "bytes": null,
+      "name": "NHANES_2011_2012_MORT_2019_PUBLIC.dat",
+      "sha256": null,
+      "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2011_2012_MORT_2019_PUBLIC.dat"
+    },
+    {
+      "bytes": null,
+      "name": "NHANES_2013_2014_MORT_2019_PUBLIC.dat",
+      "sha256": null,
+      "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2013_2014_MORT_2019_PUBLIC.dat"
+    },
+    {
+      "bytes": null,
+      "name": "NHANES_2015_2016_MORT_2019_PUBLIC.dat",
+      "sha256": null,
+      "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2015_2016_MORT_2019_PUBLIC.dat"
+    },
+    {
+      "bytes": null,
+      "name": "NHANES_2017_2018_MORT_2019_PUBLIC.dat",
+      "sha256": null,
+      "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2017_2018_MORT_2019_PUBLIC.dat"
+    },
+    {
+      "bytes": null,
+      "name": "SMQ.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/SMQ.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "SMQ_B.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/SMQ_B.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "SMQ_C.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/SMQ_C.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "SMQ_D.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/SMQ_D.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "SMQ_E.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/SMQ_E.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "SMQ_F.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/SMQ_F.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "SMQ_G.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/SMQ_G.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "SMQ_H.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/SMQ_H.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "SMQ_I.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/SMQ_I.xpt"
+    },
+    {
+      "bytes": null,
+      "name": "SMQ_J.xpt",
+      "sha256": null,
+      "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.xpt"
+    }
+  ]
+}

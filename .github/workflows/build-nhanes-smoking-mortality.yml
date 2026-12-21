@@ -1,0 +1,113 @@
+name: Build and verify the NHANES smoking and mortality person-year cells
+
+# Downloads the NHANES 1999-2000 to 2017-2018 demographics, smoking and medical conditions files
+# (SAS transport) and NCHS's 2019 public-use linked mortality files for the same cycles (US federal
+# works). Each file is checked against the size and SHA-256 pinned in
+# external/nchs-nhanes-linked-mortality/capture-2026-12-21 (the first run records them). The files
+# stay in the runner's temporary directory. The run classifies adults aged 20 and over by smoking
+# status and covariates at the interview and writes person-year cells of deaths and person-time,
+# compared with datasets/nhanes-smoking-mortality-cells-2026-12-21/derived. No row per person is
+# written. Before the derived files exist, a push to the acquisition branch commits the first build
+# and the observed sizes and SHA-256 to the branch for review, as acquire-snapshot.yml does. Every
+# later run must reproduce the committed content. A pull request from the acquisition branch does not
+# run it a second time. No secret is used.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ['acquire/nhanes-smoking-mortality']
+    paths: &paths
+      - 'scripts/aggregate_nhanes_smoking_mortality.py'
+      - 'tests/test_aggregate_nhanes_smoking_mortality.py'
+      - 'datasets/nhanes-smoking-mortality-cells-2026-12-21/**'
+      - 'external/nchs-nhanes-linked-mortality/**'
+      - '.github/workflows/build-nhanes-smoking-mortality.yml'
+  pull_request:
+    paths: *paths
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-nhanes-smoking-mortality-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  DATASET: datasets/nhanes-smoking-mortality-cells-2026-12-21
+  INVENTORY: external/nchs-nhanes-linked-mortality/capture-2026-12-21/inventory.json
+
+jobs:
+  build:
+    if: github.event_name != 'pull_request' || github.head_ref != 'acquire/nhanes-smoking-mortality'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Test the aggregation offline
+        run: python -m unittest discover -s tests -p test_aggregate_nhanes_smoking_mortality.py -v
+      - name: Download the public-use files
+        timeout-minutes: 40
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/nhanes"
+          python -I scripts/aggregate_nhanes_smoking_mortality.py --print-urls | while read -r name url; do
+            curl --fail --silent --show-error --location --retry 5 --retry-delay 20 --retry-all-errors \
+              --speed-limit 20000 --speed-time 60 \
+              --user-agent "DiogoRibeiro7-data-registry (dfr@esmad.ipp.pt)" \
+              --output "$RUNNER_TEMP/nhanes/$name" "$url"
+            echo "$name $(stat -c %s "$RUNNER_TEMP/nhanes/$name")"
+          done
+      - name: Check the files against their pins
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -I scripts/aggregate_nhanes_smoking_mortality.py --check-files "$RUNNER_TEMP/nhanes" \
+            --inventory "$INVENTORY" --observed "$RUNNER_TEMP/observed.json"
+      - name: Build the cells and compare with the stored files
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -I scripts/aggregate_nhanes_smoking_mortality.py --input-dir "$RUNNER_TEMP/nhanes" \
+            --output-dir "$RUNNER_TEMP/built" --compare "$DATASET/derived"
+          rm -rf "$RUNNER_TEMP/nhanes"
+          sha256sum "$RUNNER_TEMP"/built/*
+      - name: Commit the first build to the acquisition branch
+        if: github.event_name == 'push' && github.ref_name == 'acquire/nhanes-smoking-mortality'
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -e "$DATASET/derived" ]; then
+            echo "Stored files exist; the run above compared them."
+            exit 0
+          fi
+          mkdir -p "$DATASET/derived"
+          cp "$RUNNER_TEMP"/built/* "$DATASET/derived/"
+          python -I - "$INVENTORY" "$RUNNER_TEMP/observed.json" <<'PY'
+          import json, sys
+          path, observed = sys.argv[1], json.load(open(sys.argv[2]))
+          inventory = json.load(open(path))
+          seen = {entry["name"]: entry for entry in observed["files"]}
+          for entry in inventory["files"]:
+              for key in ("bytes", "sha256"):
+                  assert entry[key] in (None, seen[entry["name"]][key]), (entry["name"], key)
+                  entry[key] = seen[entry["name"]][key]
+          open(path, "w").write(json.dumps(inventory, indent=2, sort_keys=True) + "\n")
+          PY
+          git config user.name "Diogo Ribeiro"
+          git config user.email "diogo_dj@hotmail.com"
+          git add "$DATASET/derived" "$INVENTORY"
+          git commit -m "Store the first NHANES smoking and mortality build and the files' sizes and SHA-256"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: nhanes-smoking-mortality
+          path: ${{ runner.temp }}/built/
+          if-no-files-found: warn
+          retention-days: 30
