@@ -339,7 +339,7 @@ Adoption exemptions:
 - External actionable / terminal: **64 / 41**
 - Legacy actionable / terminal: **0 / 2**
 - Oldest review date: **2026-10-05**
-- Oldest deterministic debt age (days): **74**
+- Oldest deterministic debt age (days): **77**
 
 Debt by blocker category:
 
