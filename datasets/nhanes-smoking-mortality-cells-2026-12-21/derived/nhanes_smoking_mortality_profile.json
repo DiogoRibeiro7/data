@@ -1,0 +1,611 @@
+{
+  "cycles": {
+    "1999-2000": {
+      "counts": {
+        "aged_20_and_over": 4880,
+        "conditions_records": 9493,
+        "deaths": 1653,
+        "deaths_cancer": 347,
+        "deaths_heart": 462,
+        "deaths_respiratory": 93,
+        "demographics_records": 9965,
+        "kept": 4862,
+        "kept_current": 999,
+        "kept_former": 1298,
+        "kept_never": 2565,
+        "left_out_not_eligible_for_follow_up": 3,
+        "left_out_smoking_unknown": 15,
+        "left_out_under_20": 5085,
+        "mortality_records": 9965,
+        "person_months": 964466,
+        "smoking_records": 4880
+      },
+      "files": {
+        "conditions": "MCQ.xpt",
+        "demographics": "DEMO.xpt",
+        "mortality": "NHANES_1999_2000_MORT_2019_PUBLIC.dat",
+        "smoking": "SMQ.xpt"
+      },
+      "variables_found": {
+        "conditions": [
+          "SEQN",
+          "MCQ160B",
+          "MCQ160C",
+          "MCQ160E",
+          "MCQ160F",
+          "MCQ160G",
+          "MCQ220"
+        ],
+        "demographics": [
+          "SEQN",
+          "RIDAGEYR",
+          "RIAGENDR",
+          "RIDRETH1",
+          "DMDEDUC2",
+          "INDFMPIR",
+          "WTINT2YR",
+          "WTINT4YR"
+        ],
+        "smoking": [
+          "SEQN",
+          "SMQ020",
+          "SMQ040"
+        ]
+      },
+      "weight": "WTINT4YR x 2/10"
+    },
+    "2001-2002": {
+      "counts": {
+        "aged_20_and_over": 5411,
+        "conditions_records": 10470,
+        "deaths": 1600,
+        "deaths_cancer": 329,
+        "deaths_heart": 395,
+        "deaths_respiratory": 83,
+        "demographics_records": 11039,
+        "kept": 5390,
+        "kept_current": 1170,
+        "kept_former": 1421,
+        "kept_never": 2799,
+        "left_out_not_eligible_for_follow_up": 6,
+        "left_out_smoking_unknown": 15,
+        "left_out_under_20": 5628,
+        "mortality_records": 11039,
+        "person_months": 988738,
+        "smoking_records": 5411
+      },
+      "files": {
+        "conditions": "MCQ_B.xpt",
+        "demographics": "DEMO_B.xpt",
+        "mortality": "NHANES_2001_2002_MORT_2019_PUBLIC.dat",
+        "smoking": "SMQ_B.xpt"
+      },
+      "variables_found": {
+        "conditions": [
+          "SEQN",
+          "MCQ160B",
+          "MCQ160C",
+          "MCQ160E",
+          "MCQ160F",
+          "MCQ160G",
+          "MCQ220"
+        ],
+        "demographics": [
+          "SEQN",
+          "RIDAGEYR",
+          "RIAGENDR",
+          "RIDRETH1",
+          "DMDEDUC2",
+          "INDFMPIR",
+          "WTINT2YR",
+          "WTINT4YR"
+        ],
+        "smoking": [
+          "SEQN",
+          "SMQ020",
+          "SMQ040"
+        ]
+      },
+      "weight": "WTINT4YR x 2/10"
+    },
+    "2003-2004": {
+      "counts": {
+        "aged_20_and_over": 5041,
+        "conditions_records": 9645,
+        "deaths": 1405,
+        "deaths_cancer": 300,
+        "deaths_heart": 412,
+        "deaths_respiratory": 79,
+        "demographics_records": 10122,
+        "kept": 5024,
+        "kept_current": 1130,
+        "kept_former": 1361,
+        "kept_never": 2533,
+        "left_out_not_eligible_for_follow_up": 10,
+        "left_out_smoking_unknown": 7,
+        "left_out_under_20": 5081,
+        "mortality_records": 10122,
+        "person_months": 830760,
+        "smoking_records": 5041
+      },
+      "files": {
+        "conditions": "MCQ_C.xpt",
+        "demographics": "DEMO_C.xpt",
+        "mortality": "NHANES_2003_2004_MORT_2019_PUBLIC.dat",
+        "smoking": "SMQ_C.xpt"
+      },
+      "variables_found": {
+        "conditions": [
+          "SEQN",
+          "MCQ160B",
+          "MCQ160C",
+          "MCQ160E",
+          "MCQ160F",
+          "MCQ160G",
+          "MCQ220"
+        ],
+        "demographics": [
+          "SEQN",
+          "RIDAGEYR",
+          "RIAGENDR",
+          "RIDRETH1",
+          "DMDEDUC2",
+          "INDFMPIR",
+          "WTINT2YR"
+        ],
+        "smoking": [
+          "SEQN",
+          "SMQ020",
+          "SMQ040"
+        ]
+      },
+      "weight": "WTINT2YR x 1/10"
+    },
+    "2005-2006": {
+      "counts": {
+        "aged_20_and_over": 4979,
+        "conditions_records": 9822,
+        "deaths": 1019,
+        "deaths_cancer": 211,
+        "deaths_heart": 264,
+        "deaths_respiratory": 61,
+        "demographics_records": 10348,
+        "kept": 4971,
+        "kept_current": 1089,
+        "kept_former": 1259,
+        "kept_never": 2623,
+        "left_out_not_eligible_for_follow_up": 2,
+        "left_out_smoking_unknown": 6,
+        "left_out_under_20": 5369,
+        "mortality_records": 10348,
+        "person_months": 754097,
+        "smoking_records": 7186
+      },
+      "files": {
+        "conditions": "MCQ_D.xpt",
+        "demographics": "DEMO_D.xpt",
+        "mortality": "NHANES_2005_2006_MORT_2019_PUBLIC.dat",
+        "smoking": "SMQ_D.xpt"
+      },
+      "variables_found": {
+        "conditions": [
+          "SEQN",
+          "MCQ160B",
+          "MCQ160C",
+          "MCQ160E",
+          "MCQ160F",
+          "MCQ160G",
+          "MCQ220"
+        ],
+        "demographics": [
+          "SEQN",
+          "RIDAGEYR",
+          "RIAGENDR",
+          "RIDRETH1",
+          "DMDEDUC2",
+          "INDFMPIR",
+          "WTINT2YR"
+        ],
+        "smoking": [
+          "SEQN",
+          "SMQ020",
+          "SMQ040"
+        ]
+      },
+      "weight": "WTINT2YR x 1/10"
+    },
+    "2007-2008": {
+      "counts": {
+        "aged_20_and_over": 5935,
+        "conditions_records": 9666,
+        "deaths": 1121,
+        "deaths_cancer": 255,
+        "deaths_heart": 267,
+        "deaths_respiratory": 67,
+        "demographics_records": 10149,
+        "kept": 5919,
+        "kept_current": 1317,
+        "kept_former": 1479,
+        "kept_never": 3123,
+        "left_out_not_eligible_for_follow_up": 9,
+        "left_out_smoking_unknown": 7,
+        "left_out_under_20": 4214,
+        "mortality_records": 10149,
+        "person_months": 776066,
+        "smoking_records": 7145
+      },
+      "files": {
+        "conditions": "MCQ_E.xpt",
+        "demographics": "DEMO_E.xpt",
+        "mortality": "NHANES_2007_2008_MORT_2019_PUBLIC.dat",
+        "smoking": "SMQ_E.xpt"
+      },
+      "variables_found": {
+        "conditions": [
+          "SEQN",
+          "MCQ160B",
+          "MCQ160C",
+          "MCQ160E",
+          "MCQ160F",
+          "MCQ160G",
+          "MCQ220"
+        ],
+        "demographics": [
+          "SEQN",
+          "RIDAGEYR",
+          "RIAGENDR",
+          "RIDRETH1",
+          "DMDEDUC2",
+          "INDFMPIR",
+          "WTINT2YR"
+        ],
+        "smoking": [
+          "SEQN",
+          "SMQ020",
+          "SMQ040"
+        ]
+      },
+      "weight": "WTINT2YR x 1/10"
+    },
+    "2009-2010": {
+      "counts": {
+        "aged_20_and_over": 6218,
+        "conditions_records": 10109,
+        "deaths": 859,
+        "deaths_cancer": 209,
+        "deaths_heart": 207,
+        "deaths_respiratory": 45,
+        "demographics_records": 10537,
+        "kept": 6201,
+        "kept_current": 1345,
+        "kept_former": 1517,
+        "kept_never": 3339,
+        "left_out_not_eligible_for_follow_up": 17,
+        "left_out_under_20": 4319,
+        "mortality_records": 10537,
+        "person_months": 699767,
+        "smoking_records": 7528
+      },
+      "files": {
+        "conditions": "MCQ_F.xpt",
+        "demographics": "DEMO_F.xpt",
+        "mortality": "NHANES_2009_2010_MORT_2019_PUBLIC.dat",
+        "smoking": "SMQ_F.xpt"
+      },
+      "variables_found": {
+        "conditions": [
+          "SEQN",
+          "MCQ160B",
+          "MCQ160C",
+          "MCQ160E",
+          "MCQ160F",
+          "MCQ160G",
+          "MCQ220"
+        ],
+        "demographics": [
+          "SEQN",
+          "RIDAGEYR",
+          "RIAGENDR",
+          "RIDRETH1",
+          "DMDEDUC2",
+          "INDFMPIR",
+          "WTINT2YR"
+        ],
+        "smoking": [
+          "SEQN",
+          "SMQ020",
+          "SMQ040"
+        ]
+      },
+      "weight": "WTINT2YR x 1/10"
+    },
+    "2011-2012": {
+      "counts": {
+        "aged_20_and_over": 5560,
+        "conditions_records": 9364,
+        "deaths": 626,
+        "deaths_cancer": 154,
+        "deaths_heart": 151,
+        "deaths_respiratory": 31,
+        "demographics_records": 9756,
+        "kept": 5538,
+        "kept_current": 1106,
+        "kept_former": 1257,
+        "kept_never": 3175,
+        "left_out_not_eligible_for_follow_up": 14,
+        "left_out_smoking_unknown": 8,
+        "left_out_under_20": 4196,
+        "mortality_records": 9756,
+        "person_months": 508257,
+        "smoking_records": 6790
+      },
+      "files": {
+        "conditions": "MCQ_G.xpt",
+        "demographics": "DEMO_G.xpt",
+        "mortality": "NHANES_2011_2012_MORT_2019_PUBLIC.dat",
+        "smoking": "SMQ_G.xpt"
+      },
+      "variables_found": {
+        "conditions": [
+          "SEQN",
+          "MCQ160B",
+          "MCQ160C",
+          "MCQ160E",
+          "MCQ160F",
+          "MCQ160G",
+          "MCQ220"
+        ],
+        "demographics": [
+          "SEQN",
+          "RIDAGEYR",
+          "RIAGENDR",
+          "RIDRETH1",
+          "DMDEDUC2",
+          "INDFMPIR",
+          "WTINT2YR"
+        ],
+        "smoking": [
+          "SEQN",
+          "SMQ020",
+          "SMQ040"
+        ]
+      },
+      "weight": "WTINT2YR x 1/10"
+    },
+    "2013-2014": {
+      "counts": {
+        "aged_20_and_over": 5769,
+        "conditions_records": 9770,
+        "deaths": 466,
+        "deaths_cancer": 99,
+        "deaths_heart": 136,
+        "deaths_respiratory": 24,
+        "demographics_records": 10175,
+        "kept": 5755,
+        "kept_current": 1193,
+        "kept_former": 1333,
+        "kept_never": 3229,
+        "left_out_not_eligible_for_follow_up": 12,
+        "left_out_smoking_unknown": 2,
+        "left_out_under_20": 4406,
+        "mortality_records": 10175,
+        "person_months": 403832,
+        "smoking_records": 7168
+      },
+      "files": {
+        "conditions": "MCQ_H.xpt",
+        "demographics": "DEMO_H.xpt",
+        "mortality": "NHANES_2013_2014_MORT_2019_PUBLIC.dat",
+        "smoking": "SMQ_H.xpt"
+      },
+      "variables_found": {
+        "conditions": [
+          "SEQN",
+          "MCQ160B",
+          "MCQ160C",
+          "MCQ160E",
+          "MCQ160F",
+          "MCQ160G",
+          "MCQ220"
+        ],
+        "demographics": [
+          "SEQN",
+          "RIDAGEYR",
+          "RIAGENDR",
+          "RIDRETH1",
+          "DMDEDUC2",
+          "INDFMPIR",
+          "WTINT2YR"
+        ],
+        "smoking": [
+          "SEQN",
+          "SMQ020",
+          "SMQ040"
+        ]
+      },
+      "weight": "WTINT2YR x 1/10"
+    },
+    "2015-2016": {
+      "counts": {
+        "aged_20_and_over": 5719,
+        "conditions_records": 9575,
+        "deaths": 273,
+        "deaths_cancer": 67,
+        "deaths_heart": 63,
+        "deaths_respiratory": 0,
+        "demographics_records": 9971,
+        "kept": 5690,
+        "kept_current": 1065,
+        "kept_former": 1316,
+        "kept_never": 3309,
+        "left_out_not_eligible_for_follow_up": 18,
+        "left_out_smoking_unknown": 11,
+        "left_out_under_20": 4252,
+        "mortality_records": 9971,
+        "person_months": 269761,
+        "smoking_records": 7001
+      },
+      "files": {
+        "conditions": "MCQ_I.xpt",
+        "demographics": "DEMO_I.xpt",
+        "mortality": "NHANES_2015_2016_MORT_2019_PUBLIC.dat",
+        "smoking": "SMQ_I.xpt"
+      },
+      "variables_found": {
+        "conditions": [
+          "SEQN",
+          "MCQ160B",
+          "MCQ160C",
+          "MCQ160E",
+          "MCQ160F",
+          "MCQ160G",
+          "MCQ220"
+        ],
+        "demographics": [
+          "SEQN",
+          "RIDAGEYR",
+          "RIAGENDR",
+          "RIDRETH1",
+          "DMDEDUC2",
+          "INDFMPIR",
+          "WTINT2YR"
+        ],
+        "smoking": [
+          "SEQN",
+          "SMQ020",
+          "SMQ040"
+        ]
+      },
+      "weight": "WTINT2YR x 1/10"
+    },
+    "2017-2018": {
+      "counts": {
+        "aged_20_and_over": 5569,
+        "conditions_records": 8897,
+        "deaths": 144,
+        "deaths_cancer": 34,
+        "deaths_heart": 37,
+        "deaths_respiratory": 0,
+        "demographics_records": 9254,
+        "kept": 5524,
+        "kept_current": 1001,
+        "kept_former": 1326,
+        "kept_never": 3197,
+        "left_out_not_eligible_for_follow_up": 45,
+        "left_out_under_20": 3685,
+        "mortality_records": 9254,
+        "person_months": 134204,
+        "smoking_records": 6724
+      },
+      "files": {
+        "conditions": "MCQ_J.xpt",
+        "demographics": "DEMO_J.xpt",
+        "mortality": "NHANES_2017_2018_MORT_2019_PUBLIC.dat",
+        "smoking": "SMQ_J.xpt"
+      },
+      "variables_found": {
+        "conditions": [
+          "SEQN",
+          "MCQ160B",
+          "MCQ160C",
+          "MCQ160E",
+          "MCQ160F",
+          "MCQ160G",
+          "MCQ220"
+        ],
+        "demographics": [
+          "SEQN",
+          "RIDAGEYR",
+          "RIAGENDR",
+          "RIDRETH1",
+          "DMDEDUC2",
+          "INDFMPIR",
+          "WTINT2YR"
+        ],
+        "smoking": [
+          "SEQN",
+          "SMQ020",
+          "SMQ040"
+        ]
+      },
+      "weight": "WTINT2YR x 1/10"
+    }
+  },
+  "outputs": {
+    "person_years.csv.gz": {
+      "baseline_cells": 6981,
+      "columns": [
+        "smoking",
+        "age_band",
+        "sex",
+        "race_ethnicity",
+        "education",
+        "income_poverty",
+        "prior_disease",
+        "year",
+        "persons",
+        "deaths",
+        "deaths_heart",
+        "deaths_cancer",
+        "deaths_respiratory",
+        "person_months",
+        "weighted_persons",
+        "weighted_deaths",
+        "weighted_person_months"
+      ],
+      "rows": 96050
+    }
+  },
+  "parameters": {
+    "age_band": "five-year bands from 20-24 to 75-79, then 80+ (RIDAGEYR)",
+    "causes": {
+      "deaths_cancer": "UCOD_LEADING 002",
+      "deaths_heart": "UCOD_LEADING 001",
+      "deaths_respiratory": "UCOD_LEADING 003"
+    },
+    "cycles": [
+      "1999-2000",
+      "2001-2002",
+      "2003-2004",
+      "2005-2006",
+      "2007-2008",
+      "2009-2010",
+      "2011-2012",
+      "2013-2014",
+      "2015-2016",
+      "2017-2018"
+    ],
+    "education": "DMDEDUC2: 1-2 less-than-high-school, 3 high-school, 4 some-college, 5 college-graduate, other unknown",
+    "follow_up": "PERMTH_INT, months from the interview to death or 31 December 2019; year k covers months 12k to 12(k+1)",
+    "income_poverty": "INDFMPIR rounded to 0.01: below 1.3, 1.3 to below 3.5, 3.5 and over, missing unknown",
+    "minimum_age": 20,
+    "prior_disease": "yes if any of MCQ160B, MCQ160C, MCQ160E, MCQ160F, MCQ160G, MCQ220 is 1, no if all asked are 2, otherwise unknown",
+    "race_ethnicity": "RIDRETH1: 1-2 hispanic, 3 non-hispanic-white, 4 non-hispanic-black, 5 other",
+    "smoking": {
+      "current": "SMQ020 = 1 and SMQ040 in (1, 2)",
+      "former": "SMQ020 = 1 and SMQ040 = 3",
+      "never": "SMQ020 = 2"
+    },
+    "weight": "pooled 1999-2018 interview weight: WTINT4YR x 2/10 for 1999-2002, WTINT2YR x 1/10 for 2003-2018, rounded to 0.0001 before scaling"
+  },
+  "totals": {
+    "aged_20_and_over": 55081,
+    "conditions_records": 96811,
+    "deaths": 9166,
+    "deaths_cancer": 2005,
+    "deaths_heart": 2394,
+    "deaths_respiratory": 483,
+    "demographics_records": 101316,
+    "kept": 54874,
+    "kept_current": 11415,
+    "kept_former": 13567,
+    "kept_never": 29892,
+    "left_out_not_eligible_for_follow_up": 136,
+    "left_out_smoking_unknown": 71,
+    "left_out_under_20": 46235,
+    "mortality_records": 101316,
+    "person_months": 6329948,
+    "smoking_records": 64874
+  },
+  "version": "1.0 (2026-12-21)"
+}
