@@ -2212,6 +2212,21 @@
       "title": "New York dance clubs, 1977-2018: venues and parties, policing and real estate events, and reported figures"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "nhanes-smoking-mortality-cells-2026-12-21",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "nhanes-smoking-mortality-cells-2026-12-21",
+      "replacement_chain": [
+        "nhanes-smoking-mortality-cells-2026-12-21"
+      ],
+      "status": "active",
+      "title": "US NHANES 1999-2018 adults linked to deaths through 2019: person-year cells by smoking status (never, former, current), age, sex, race and Hispanic origin, education, income and prior disease, aggregate counts only"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -2951,8 +2966,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 113,
-    "active_count": 136,
-    "canonical_dataset_count": 136,
+    "active_count": 137,
+    "canonical_dataset_count": 137,
     "current_consumer_relationship_count": 113,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

@@ -1,0 +1,141 @@
+schema_version: 1
+id: nhanes-smoking-mortality-cells-2026-12-21
+title: 'US NHANES 1999-2018 adults linked to deaths through 2019: person-year cells by smoking status (never, former,
+  current), age, sex, race and Hispanic origin, education, income and prior disease, aggregate counts only'
+description: "Aggregate person-year cells from the ten continuous NHANES cycles 1999-2000 to 2017-2018 and the NCHS 2019 public-use linked mortality files. 54,874 participants aged 20 and over at the interview, eligible for mortality follow-up and with a known smoking status (29,892 never, 13,567 former and 11,415 current smokers), are classified at the interview by smoking status, five-year age band, sex, race and Hispanic origin, education, the ratio of family income to poverty and prior heart disease, stroke, emphysema or cancer, and followed from the interview to death or 31 December 2019 (9,166 deaths, 6,329,948 person-months). For each cell and year of follow-up the table counts persons, deaths (all causes, heart disease, cancer and chronic lower respiratory disease) and person-months, unweighted and weighted by the pooled 1999-2018 interview weight. They are the sufficient statistics of piecewise-exponential survival models, life tables, standardised survival curves and inverse probability weighting with these covariates. No row per person is stored."
+domain:
+- health
+- united-states
+- survival-analysis
+- causal-inference
+source:
+  publisher: National Center for Health Statistics, Centers for Disease Control and Prevention
+  url: https://www.cdc.gov/nchs/data-linkage/mortality-public.htm
+  retrieved_at: '2026-12-21'
+  snapshot: 'The 40 files DEMO, SMQ and MCQ (suffixes none and _B to _J) under https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/
+    and NHANES_1999_2000_MORT_2019_PUBLIC.dat to NHANES_2017_2018_MORT_2019_PUBLIC.dat under
+    https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/, pinned by size and SHA-256 in
+    external/nchs-nhanes-linked-mortality/capture-2026-12-21/inventory.json.'
+license:
+  name: US public domain (work of the US federal government, 17 U.S.C. 105), under the NCHS data use agreement
+  url: https://www.cdc.gov/nchs/policy/data-user-agreement.html
+  redistribution: allowed
+citation:
+  text: National Center for Health Statistics, National Health and Nutrition Examination Survey 1999-2018 and 2019
+    Public-Use Linked Mortality Files; person-year cells by D. Ribeiro, DiogoRibeiro7/data dataset
+    nhanes-smoking-mortality-cells-2026-12-21.
+  url: https://www.cdc.gov/nchs/data-linkage/mortality-public.htm
+files:
+- path: derived/person_years.csv.gz
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: gzip
+  sha256: 043e9e7ddd0a11e77765bea25110c46b4a62c46ee2028a9e4f52e7f65bdf2189
+  row_count: 96050
+  column_count: 17
+  notes: "One row per cell (smoking, age_band, sex, race_ethnicity, education, income_poverty, prior_disease) and year of
+    follow-up (0 to 20): persons followed into the year, deaths in it (all causes, deaths_heart, deaths_cancer,
+    deaths_respiratory), person_months, and weighted_persons, weighted_deaths and weighted_person_months with the pooled
+    1999-2018 interview weight (five decimals). Year 0 holds the 6,981 occupied baseline cells. The uncompressed CSV has
+    SHA-256 4cea37cd39ce38edc5dce9605fa4bca955c649f7fc405e1be8a3ecf710f50a73."
+- path: derived/nhanes_smoking_mortality_profile.json
+  role: derived
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 424499bc499908cde3f431aaf24034918e4f2e1a581f0d3c3cbfd2ce4f31f80d
+  notes: "Parameters (cycles, definitions of every category, weight), for each cycle the files, the variables found and
+    the records read and kept with the reasons for leaving persons out, totals and the row count, written by the same
+    run."
+lineage:
+- output: derived/person_years.csv.gz
+  inputs:
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/DEMO.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/SMQ.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/MCQ.xpt
+  - https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_1999_2000_MORT_2019_PUBLIC.dat
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/DEMO_B.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/SMQ_B.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/MCQ_B.xpt
+  - https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2001_2002_MORT_2019_PUBLIC.dat
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/DEMO_C.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/SMQ_C.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/MCQ_C.xpt
+  - https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2003_2004_MORT_2019_PUBLIC.dat
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/DEMO_D.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/SMQ_D.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/MCQ_D.xpt
+  - https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2005_2006_MORT_2019_PUBLIC.dat
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DEMO_E.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/SMQ_E.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/MCQ_E.xpt
+  - https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2007_2008_MORT_2019_PUBLIC.dat
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DEMO_F.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/SMQ_F.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/MCQ_F.xpt
+  - https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2009_2010_MORT_2019_PUBLIC.dat
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DEMO_G.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/SMQ_G.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/MCQ_G.xpt
+  - https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2011_2012_MORT_2019_PUBLIC.dat
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/SMQ_H.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/MCQ_H.xpt
+  - https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2013_2014_MORT_2019_PUBLIC.dat
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DEMO_I.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/SMQ_I.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.xpt
+  - https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2015_2016_MORT_2019_PUBLIC.dat
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.xpt
+  - https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2017_2018_MORT_2019_PUBLIC.dat
+  transformation: "Check each file against its pinned size and SHA-256, read the SAS transport files with the script's own reader, keep participants aged 20 and over at the interview who are eligible for mortality follow-up and whose smoking status is known, classify them at the interview, and add persons, deaths, person-months and pooled-weight sums to each cell and year of follow-up, with LF line endings, sorted rows and gzip without a timestamp. No person-level row is written."
+  code: scripts/aggregate_nhanes_smoking_mortality.py
+  version: 1.0 (2026-12-21)
+- output: derived/nhanes_smoking_mortality_profile.json
+  inputs:
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/DEMO.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/SMQ.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/MCQ.xpt
+  - https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_1999_2000_MORT_2019_PUBLIC.dat
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/DEMO_B.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/SMQ_B.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/MCQ_B.xpt
+  - https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2001_2002_MORT_2019_PUBLIC.dat
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/DEMO_C.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/SMQ_C.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/MCQ_C.xpt
+  - https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2003_2004_MORT_2019_PUBLIC.dat
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/DEMO_D.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/SMQ_D.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/MCQ_D.xpt
+  - https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2005_2006_MORT_2019_PUBLIC.dat
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DEMO_E.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/SMQ_E.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/MCQ_E.xpt
+  - https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2007_2008_MORT_2019_PUBLIC.dat
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DEMO_F.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/SMQ_F.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/MCQ_F.xpt
+  - https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2009_2010_MORT_2019_PUBLIC.dat
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DEMO_G.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/SMQ_G.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/MCQ_G.xpt
+  - https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2011_2012_MORT_2019_PUBLIC.dat
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/SMQ_H.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/MCQ_H.xpt
+  - https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2013_2014_MORT_2019_PUBLIC.dat
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DEMO_I.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/SMQ_I.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.xpt
+  - https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2015_2016_MORT_2019_PUBLIC.dat
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.xpt
+  - https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.xpt
+  - https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/linked_mortality/NHANES_2017_2018_MORT_2019_PUBLIC.dat
+  transformation: "Check each file against its pinned size and SHA-256, read the SAS transport files with the script's own reader, keep participants aged 20 and over at the interview who are eligible for mortality follow-up and whose smoking status is known, classify them at the interview, and add persons, deaths, person-months and pooled-weight sums to each cell and year of follow-up, with LF line endings, sorted rows and gzip without a timestamp. No person-level row is written."
+  code: scripts/aggregate_nhanes_smoking_mortality.py
+  version: 1.0 (2026-12-21)

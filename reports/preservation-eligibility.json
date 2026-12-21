@@ -816,6 +816,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "nhanes-smoking-mortality-cells-2026-12-21",
+      "license_name": "US public domain (work of the US federal government, 17 U.S.C. 105), under the NCHS data use agreement",
+      "metadata_path": "datasets/nhanes-smoking-mortality-cells-2026-12-21/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "US NHANES 1999-2018 adults linked to deaths through 2019: person-year cells by smoking status (never, former, current), age, sex, race and Hispanic origin, education, income and prior disease, aggregate counts only"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "nhtsa-recalls-flat-file-2026-12-14",
       "license_name": "US public domain (work of the US federal government, 17 U.S.C. 105)",
       "metadata_path": "datasets/nhtsa-recalls-flat-file-2026-12-14/metadata.yaml",
@@ -2601,8 +2610,8 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 136,
-    "canonical_dataset_count": 136,
+    "canonical_byte_archive_eligible_count": 137,
+    "canonical_dataset_count": 137,
     "canonical_metadata_only_count": 0,
     "external_metadata_only_count": 220,
     "external_source_count": 220,
