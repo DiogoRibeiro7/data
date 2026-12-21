@@ -1273,6 +1273,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "c399d65adb922b1bd530ff9812dc14ae030d30b8",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "nhanes-smoking-mortality-cells-2026-12-21",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/c399d65adb922b1bd530ff9812dc14ae030d30b8/studies/statistics/survival-analysis-for-data-scientists/parts/hazard-ratio-causal-nhanes/inputs.json",
+      "path": "datasets/nhanes-smoking-mortality-cells-2026-12-21/derived/person_years.csv.gz",
+      "registry_commit": "e1fe7c0a8c9bacbc91436f1af95774f6c0f163fc",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "043e9e7ddd0a11e77765bea25110c46b4a62c46ee2028a9e4f52e7f65bdf2189",
+      "status": "active"
+    },
+    {
       "consumer_commit": "e7ccdd6b48a251a2636e3cb2e4fb1e9438b09066",
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",

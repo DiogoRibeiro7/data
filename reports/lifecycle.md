@@ -8,8 +8,8 @@ and the committed consumer catalog. Do not edit it by hand.
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **113**
-- Current consumer relationships: **113**
+- Active consumer relationships: **114**
+- Current consumer relationships: **114**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -108,7 +108,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `mastr-solar-units-extract-2026-10-01` | active | -- | mastr-solar-units-extract-2026-10-01 | 0 | 0 |
 | `neso-tec-register-2026-12-04` | active | -- | neso-tec-register-2026-12-04 | 0 | 0 |
 | `new-york-dance-clubs-1977-2018-2026-12-03` | active | -- | new-york-dance-clubs-1977-2018-2026-12-03 | 1 | 0 |
-| `nhanes-smoking-mortality-cells-2026-12-21` | active | -- | nhanes-smoking-mortality-cells-2026-12-21 | 0 | 0 |
+| `nhanes-smoking-mortality-cells-2026-12-21` | active | -- | nhanes-smoking-mortality-cells-2026-12-21 | 1 | 0 |
 | `nhtsa-recalls-flat-file-2026-12-14` | active | -- | nhtsa-recalls-flat-file-2026-12-14 | 1 | 0 |
 | `nypd-murders-1939-2017-2026-12-03` | active | -- | nypd-murders-1939-2017-2026-12-03 | 1 | 0 |
 | `oecd-corporate-tax-employer-ssc-2026-12-09` | active | -- | oecd-corporate-tax-employer-ssc-2026-12-09 | 1 | 0 |
@@ -273,6 +273,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-research-lab` | `fdic-bankfind-institutions-failures-2026-12-11` | current | `fdic-bankfind-institutions-failures-2026-12-11` | -- |
 | `medium-research-lab` | `gcat-satcat-2026-12-14` | current | `gcat-satcat-2026-12-14` | -- |
 | `medium-research-lab` | `maddison-project-database-2023` | current | `maddison-project-database-2023` | -- |
+| `medium-research-lab` | `nhanes-smoking-mortality-cells-2026-12-21` | current | `nhanes-smoking-mortality-cells-2026-12-21` | -- |
 | `medium-research-lab` | `nhtsa-recalls-flat-file-2026-12-14` | current | `nhtsa-recalls-flat-file-2026-12-14` | -- |
 | `medium-research-lab` | `oecd-corporate-tax-employer-ssc-2026-12-09` | current | `oecd-corporate-tax-employer-ssc-2026-12-09` | -- |
 | `medium-research-lab` | `oecd-household-distribution-sector-debt-2026-12-01` | current | `oecd-household-distribution-sector-debt-2026-12-01` | -- |
