@@ -1,0 +1,373 @@
+{
+  "countries": [
+    "AUT",
+    "BEL",
+    "BGR",
+    "CHN",
+    "CYP",
+    "CZE",
+    "DEU",
+    "DNK",
+    "ESP",
+    "EST",
+    "EUU",
+    "FIN",
+    "FRA",
+    "GBR",
+    "GRC",
+    "HRV",
+    "HUN",
+    "IRL",
+    "ITA",
+    "JPN",
+    "LTU",
+    "LUX",
+    "LVA",
+    "MLT",
+    "NLD",
+    "POL",
+    "PRT",
+    "ROU",
+    "SVK",
+    "SVN",
+    "SWE",
+    "USA"
+  ],
+  "end": 2024,
+  "files": [
+    {
+      "bytes": 650,
+      "content_type": "application/json;charset=utf-8",
+      "http_etag": null,
+      "http_last_modified": "Mon, 21 Dec 2026 09:34:03 GMT",
+      "indicator": "IP.JRN.ARTC.SC",
+      "name": "Scientific and technical journal articles",
+      "path": "IP.JRN.ARTC.SC.metadata.json",
+      "response_url": "https://api.worldbank.org/v2/indicator/IP.JRN.ARTC.SC?format=json&source=2",
+      "retrieved_utc": "2026-12-21T09:34:03.801972+00:00",
+      "sha256": "7fc25e97b9857f8b30ba0bfe3c4f6b066021c338c340b967953edbf4101c6618",
+      "source_organization": "Science and Engineering Indicators, National Science Foundation (NSF), uri: https://ncses.nsf.gov/indicators",
+      "url": "https://api.worldbank.org/v2/indicator/IP.JRN.ARTC.SC?format=json&source=2"
+    },
+    {
+      "bytes": 214069,
+      "content_type": "application/json;charset=utf-8",
+      "coverage": {
+        "AUT": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "BEL": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "BGR": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "CHN": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "CYP": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "CZE": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "DEU": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "DNK": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "ESP": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "EST": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "EUU": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "FIN": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "FRA": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "GBR": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "GRC": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "HRV": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "HUN": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "IRL": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "ITA": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "JPN": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "LTU": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "LUX": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "LVA": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "MLT": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "NLD": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "POL": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "PRT": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "ROU": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "SVK": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "SVN": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "SWE": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "USA": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1996,
+          "last_observed": 2023,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        }
+      },
+      "http_etag": null,
+      "http_last_modified": "Mon, 21 Dec 2026 09:34:04 GMT",
+      "indicator": "IP.JRN.ARTC.SC",
+      "measure": "Scientific and technical journal articles",
+      "name": "Scientific and technical journal articles",
+      "path": "IP.JRN.ARTC.SC.json",
+      "response_url": "https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;CZE;DEU;DNK;ESP;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;JPN;LTU;LUX;LVA;MLT;NLD;POL;PRT;ROU;SVK;SVN;SWE;USA/indicator/IP.JRN.ARTC.SC?format=json&source=2&date=1995%3A2024&per_page=1000&page=1",
+      "retrieved_utc": "2026-12-21T09:34:05.056662+00:00",
+      "sha256": "88025b6fa63ab2ce8c149876d9dd0a0d3aa77c1ca194ce28c7016f9b4e1cf523",
+      "source_organization": "Science and Engineering Indicators, National Science Foundation (NSF), uri: https://ncses.nsf.gov/indicators",
+      "source_updated": "2026-12-16",
+      "url": "https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;CZE;DEU;DNK;ESP;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;JPN;LTU;LUX;LVA;MLT;NLD;POL;PRT;ROU;SVK;SVN;SWE;USA/indicator/IP.JRN.ARTC.SC?format=json&source=2&date=1995%3A2024&per_page=1000&page=1"
+    }
+  ],
+  "interpretation_limits": [
+    "Publication quantity is not citation impact or discovery quality.",
+    "Review the NSF field selection, attribution and EU aggregation."
+  ],
+  "measurement": "Fractional science and engineering publication counts from WDI/NSF",
+  "proposal": "https://github.com/DiogoRibeiro7/medium-research-lab/pull/79",
+  "publisher": "World Bank",
+  "reuse_policy": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets",
+  "review_required": true,
+  "schema_version": 1,
+  "scope": "european-paradox-output",
+  "start": 1995,
+  "status": "candidate-not-canonical",
+  "vintage_review_required": true
+}
