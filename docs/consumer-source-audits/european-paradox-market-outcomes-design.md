@@ -23,8 +23,8 @@ the global-share calculation. The provider pages list CC BY 4.0; preserve
 original source metadata, attribution and provider-specific exceptions before
 canonical registration.
 
-Reuse [GDP-resilience](../../datasets/world-bank-wdi-gdp-resilience-2026-11-26/metadata.yaml)
-for GDP, population and manufacturing share; reuse the [Part 1 WDI snapshot](../../datasets/world-bank-wdi-european-paradox-2026-12-09/metadata.yaml) for
+Reuse [GDP-resilience](https://github.com/DiogoRibeiro7/data/blob/c97c4e44ba4f42734de167497ea619c5db3de56e/datasets/world-bank-wdi-gdp-resilience-2026-11-26/metadata.yaml)
+for GDP, population and manufacturing share; reuse the [Part 1 WDI snapshot](https://github.com/DiogoRibeiro7/data/blob/c97c4e44ba4f42734de167497ea619c5db3de56e/datasets/world-bank-wdi-european-paradox-2026-12-09/metadata.yaml) for
 real output context. Check vintage and denominator compatibility instead of
 refreshing all earlier inputs. Preserve provider aggregates, exact raw
 bytes, explicit nulls, observation flags and signed IP corrections.
@@ -43,8 +43,8 @@ include innovation outcomes and turnover indicators; the 2026 edition covers
 2020–2022, rather than a harmonised 1995–2024 time series. Verify comparable
 geography, firm populations, industry coverage, reference periods, aggregation,
 and reuse rights before incorporating a survey measure. The registry already
-has external-only records for [OECD venture capital](../../external/oecd-venture-capital-investments/metadata.yaml)
-and [high-growth enterprises](../../external/oecd-sdbs-high-growth-enterprises/metadata.yaml);
+has external-only records for [OECD venture capital](https://github.com/DiogoRibeiro7/data/blob/c97c4e44ba4f42734de167497ea619c5db3de56e/external/oecd-venture-capital-investments/metadata.yaml)
+and [high-growth enterprises](https://github.com/DiogoRibeiro7/data/blob/c97c4e44ba4f42734de167497ea619c5db3de56e/external/oecd-sdbs-high-growth-enterprises/metadata.yaml);
 redistribution remains unresolved, so do not mirror those bytes by default.
 
 No direct harmonised measure of realised innovation sales or adoption across
