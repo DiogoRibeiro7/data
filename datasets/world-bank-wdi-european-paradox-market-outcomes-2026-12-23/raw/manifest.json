@@ -1,0 +1,1713 @@
+{
+  "countries": [
+    "AUT",
+    "BEL",
+    "BGR",
+    "CHN",
+    "CYP",
+    "CZE",
+    "DEU",
+    "DNK",
+    "ESP",
+    "EST",
+    "EUU",
+    "FIN",
+    "FRA",
+    "GBR",
+    "GRC",
+    "HRV",
+    "HUN",
+    "IRL",
+    "ITA",
+    "JPN",
+    "LTU",
+    "LUX",
+    "LVA",
+    "MLT",
+    "NLD",
+    "POL",
+    "PRT",
+    "ROU",
+    "SVK",
+    "SVN",
+    "SWE",
+    "USA",
+    "WLD"
+  ],
+  "end": 2024,
+  "files": [
+    {
+      "bytes": 1120,
+      "content_type": "application/json;charset=utf-8",
+      "http_etag": null,
+      "http_last_modified": "Wed, 23 Dec 2026 17:21:53 GMT",
+      "indicator": "NV.IND.MANF.KD",
+      "name": "Manufacturing, value added (constant 2015 US$)",
+      "path": "NV.IND.MANF.KD.metadata.json",
+      "response_url": "https://api.worldbank.org/v2/indicator/NV.IND.MANF.KD?format=json&source=2",
+      "retrieved_utc": "2026-12-23T17:35:01.371241+00:00",
+      "sha256": "c15aad801333fa63ddc1a085f130f37054e406f267022cd6f5703a501d932236",
+      "source_organization": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)",
+      "url": "https://api.worldbank.org/v2/indicator/NV.IND.MANF.KD?format=json&source=2"
+    },
+    {
+      "bytes": 233459,
+      "content_type": "application/json;charset=utf-8",
+      "coverage": {
+        "AUT": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "BEL": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "BGR": {
+          "absent": 0,
+          "explicit_nulls": 30,
+          "first_observed": null,
+          "last_observed": null,
+          "observed": 0,
+          "records": 30,
+          "requested": 30
+        },
+        "CHN": {
+          "absent": 0,
+          "explicit_nulls": 29,
+          "first_observed": 2015,
+          "last_observed": 2015,
+          "observed": 1,
+          "records": 30,
+          "requested": 30
+        },
+        "CYP": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "CZE": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "DEU": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "DNK": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "ESP": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "EST": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "EUU": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "FIN": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "FRA": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "GBR": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "GRC": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "HRV": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "HUN": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "IRL": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "ITA": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "JPN": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "LTU": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "LUX": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "LVA": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "MLT": {
+          "absent": 0,
+          "explicit_nulls": 5,
+          "first_observed": 2000,
+          "last_observed": 2024,
+          "observed": 25,
+          "records": 30,
+          "requested": 30
+        },
+        "NLD": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "POL": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "PRT": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "ROU": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "SVK": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "SVN": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "SWE": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "USA": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1997,
+          "last_observed": 2024,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "WLD": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1997,
+          "last_observed": 2024,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        }
+      },
+      "http_etag": null,
+      "http_last_modified": "Wed, 23 Dec 2026 17:35:01 GMT",
+      "indicator": "NV.IND.MANF.KD",
+      "measure": "Manufacturing value added (constant 2015 US dollars)",
+      "name": "Manufacturing, value added (constant 2015 US$)",
+      "path": "NV.IND.MANF.KD.json",
+      "response_url": "https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;CZE;DEU;DNK;ESP;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;JPN;LTU;LUX;LVA;MLT;NLD;POL;PRT;ROU;SVK;SVN;SWE;USA;WLD/indicator/NV.IND.MANF.KD?format=json&source=2&date=1995%3A2024&per_page=1000&page=1",
+      "retrieved_utc": "2026-12-23T17:35:02.170356+00:00",
+      "sha256": "22c424ee7354bc34b0ec58191eddea3a39a1aabef73ba612fcfed3e3502b3907",
+      "source_organization": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)",
+      "source_updated": "2026-12-16",
+      "url": "https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;CZE;DEU;DNK;ESP;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;JPN;LTU;LUX;LVA;MLT;NLD;POL;PRT;ROU;SVK;SVN;SWE;USA;WLD/indicator/NV.IND.MANF.KD?format=json&source=2&date=1995%3A2024&per_page=1000&page=1"
+    },
+    {
+      "bytes": 1064,
+      "content_type": "application/json;charset=utf-8",
+      "http_etag": null,
+      "http_last_modified": "Wed, 23 Dec 2026 17:35:02 GMT",
+      "indicator": "NV.IND.MANF.CD",
+      "name": "Manufacturing, value added (current US$)",
+      "path": "NV.IND.MANF.CD.metadata.json",
+      "response_url": "https://api.worldbank.org/v2/indicator/NV.IND.MANF.CD?format=json&source=2",
+      "retrieved_utc": "2026-12-23T17:35:02.476181+00:00",
+      "sha256": "7aab2b1f65dac871685a9013d2717ef1802b25de9410c239b5befe4b2845a825",
+      "source_organization": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)",
+      "url": "https://api.worldbank.org/v2/indicator/NV.IND.MANF.CD?format=json&source=2"
+    },
+    {
+      "bytes": 227745,
+      "content_type": "application/json;charset=utf-8",
+      "coverage": {
+        "AUT": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "BEL": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "BGR": {
+          "absent": 0,
+          "explicit_nulls": 30,
+          "first_observed": null,
+          "last_observed": null,
+          "observed": 0,
+          "records": 30,
+          "requested": 30
+        },
+        "CHN": {
+          "absent": 0,
+          "explicit_nulls": 9,
+          "first_observed": 2004,
+          "last_observed": 2024,
+          "observed": 21,
+          "records": 30,
+          "requested": 30
+        },
+        "CYP": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "CZE": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "DEU": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "DNK": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "ESP": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "EST": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "EUU": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "FIN": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "FRA": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "GBR": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "GRC": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "HRV": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "HUN": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "IRL": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "ITA": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "JPN": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "LTU": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "LUX": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "LVA": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "MLT": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "NLD": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "POL": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "PRT": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "ROU": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "SVK": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "SVN": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "SWE": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "USA": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1997,
+          "last_observed": 2024,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "WLD": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1997,
+          "last_observed": 2024,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        }
+      },
+      "http_etag": null,
+      "http_last_modified": "Wed, 23 Dec 2026 17:35:02 GMT",
+      "indicator": "NV.IND.MANF.CD",
+      "measure": "Manufacturing value added (current US dollars)",
+      "name": "Manufacturing, value added (current US$)",
+      "path": "NV.IND.MANF.CD.json",
+      "response_url": "https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;CZE;DEU;DNK;ESP;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;JPN;LTU;LUX;LVA;MLT;NLD;POL;PRT;ROU;SVK;SVN;SWE;USA;WLD/indicator/NV.IND.MANF.CD?format=json&source=2&date=1995%3A2024&per_page=1000&page=1",
+      "retrieved_utc": "2026-12-23T17:35:02.959757+00:00",
+      "sha256": "ca127a62578f0f69602c1df733c91b227e8bc08fb9fd8967c13ff8a2302e93bd",
+      "source_organization": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)",
+      "source_updated": "2026-12-16",
+      "url": "https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;CZE;DEU;DNK;ESP;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;JPN;LTU;LUX;LVA;MLT;NLD;POL;PRT;ROU;SVK;SVN;SWE;USA;WLD/indicator/NV.IND.MANF.CD?format=json&source=2&date=1995%3A2024&per_page=1000&page=1"
+    },
+    {
+      "bytes": 1116,
+      "content_type": "application/json;charset=utf-8",
+      "http_etag": null,
+      "http_last_modified": "Wed, 23 Dec 2026 17:21:29 GMT",
+      "indicator": "BX.GSR.ROYL.CD",
+      "name": "Charges for the use of intellectual property, receipts (BoP, current US$)",
+      "path": "BX.GSR.ROYL.CD.metadata.json",
+      "response_url": "https://api.worldbank.org/v2/indicator/BX.GSR.ROYL.CD?format=json&source=2",
+      "retrieved_utc": "2026-12-23T17:35:03.302333+00:00",
+      "sha256": "dffaf33d26c31d7d046809471507aa04cde211d4ccb994b36e06002b1271583d",
+      "source_organization": "Balance of Payments Statistics Yearbook and data files, International Monetary Fund (IMF)",
+      "url": "https://api.worldbank.org/v2/indicator/BX.GSR.ROYL.CD?format=json&source=2"
+    },
+    {
+      "bytes": 259000,
+      "content_type": "application/json;charset=utf-8",
+      "coverage": {
+        "AUT": {
+          "absent": 0,
+          "explicit_nulls": 10,
+          "first_observed": 2005,
+          "last_observed": 2024,
+          "observed": 20,
+          "records": 30,
+          "requested": 30
+        },
+        "BEL": {
+          "absent": 0,
+          "explicit_nulls": 7,
+          "first_observed": 2002,
+          "last_observed": 2024,
+          "observed": 23,
+          "records": 30,
+          "requested": 30
+        },
+        "BGR": {
+          "absent": 0,
+          "explicit_nulls": 5,
+          "first_observed": 2000,
+          "last_observed": 2024,
+          "observed": 25,
+          "records": 30,
+          "requested": 30
+        },
+        "CHN": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1997,
+          "last_observed": 2024,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "CYP": {
+          "absent": 0,
+          "explicit_nulls": 7,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 23,
+          "records": 30,
+          "requested": 30
+        },
+        "CZE": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "DEU": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "DNK": {
+          "absent": 0,
+          "explicit_nulls": 10,
+          "first_observed": 2005,
+          "last_observed": 2024,
+          "observed": 20,
+          "records": 30,
+          "requested": 30
+        },
+        "ESP": {
+          "absent": 0,
+          "explicit_nulls": 14,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 16,
+          "records": 30,
+          "requested": 30
+        },
+        "EST": {
+          "absent": 0,
+          "explicit_nulls": 5,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 25,
+          "records": 30,
+          "requested": 30
+        },
+        "EUU": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "FIN": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "FRA": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "GBR": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "GRC": {
+          "absent": 0,
+          "explicit_nulls": 4,
+          "first_observed": 1999,
+          "last_observed": 2024,
+          "observed": 26,
+          "records": 30,
+          "requested": 30
+        },
+        "HRV": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "HUN": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "IRL": {
+          "absent": 0,
+          "explicit_nulls": 10,
+          "first_observed": 2005,
+          "last_observed": 2024,
+          "observed": 20,
+          "records": 30,
+          "requested": 30
+        },
+        "ITA": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "JPN": {
+          "absent": 0,
+          "explicit_nulls": 1,
+          "first_observed": 1996,
+          "last_observed": 2024,
+          "observed": 29,
+          "records": 30,
+          "requested": 30
+        },
+        "LTU": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1997,
+          "last_observed": 2024,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "LUX": {
+          "absent": 0,
+          "explicit_nulls": 4,
+          "first_observed": 1999,
+          "last_observed": 2024,
+          "observed": 26,
+          "records": 30,
+          "requested": 30
+        },
+        "LVA": {
+          "absent": 0,
+          "explicit_nulls": 9,
+          "first_observed": 1996,
+          "last_observed": 2024,
+          "observed": 21,
+          "records": 30,
+          "requested": 30
+        },
+        "MLT": {
+          "absent": 0,
+          "explicit_nulls": 1,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 29,
+          "records": 30,
+          "requested": 30
+        },
+        "NLD": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "POL": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "PRT": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "ROU": {
+          "absent": 0,
+          "explicit_nulls": 1,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 29,
+          "records": 30,
+          "requested": 30
+        },
+        "SVK": {
+          "absent": 0,
+          "explicit_nulls": 4,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 26,
+          "records": 30,
+          "requested": 30
+        },
+        "SVN": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "SWE": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "USA": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "WLD": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        }
+      },
+      "http_etag": null,
+      "http_last_modified": "Wed, 23 Dec 2026 17:35:03 GMT",
+      "indicator": "BX.GSR.ROYL.CD",
+      "measure": "Charges for the use of intellectual property, receipts (BoP, current US dollars)",
+      "name": "Charges for the use of intellectual property, receipts (BoP, current US$)",
+      "negative_observations": 0,
+      "path": "BX.GSR.ROYL.CD.json",
+      "response_url": "https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;CZE;DEU;DNK;ESP;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;JPN;LTU;LUX;LVA;MLT;NLD;POL;PRT;ROU;SVK;SVN;SWE;USA;WLD/indicator/BX.GSR.ROYL.CD?format=json&source=2&date=1995%3A2024&per_page=1000&page=1",
+      "retrieved_utc": "2026-12-23T17:35:03.764357+00:00",
+      "sha256": "3c58d07a62904a1f82ea6cfb5f1a4f68a333a6318af76bc608e5d61b92862d28",
+      "source_organization": "Balance of Payments Statistics Yearbook and data files, International Monetary Fund (IMF)",
+      "source_updated": "2026-12-16",
+      "url": "https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;CZE;DEU;DNK;ESP;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;JPN;LTU;LUX;LVA;MLT;NLD;POL;PRT;ROU;SVK;SVN;SWE;USA;WLD/indicator/BX.GSR.ROYL.CD?format=json&source=2&date=1995%3A2024&per_page=1000&page=1"
+    },
+    {
+      "bytes": 1116,
+      "content_type": "application/json;charset=utf-8",
+      "http_etag": null,
+      "http_last_modified": "Wed, 23 Dec 2026 17:21:29 GMT",
+      "indicator": "BM.GSR.ROYL.CD",
+      "name": "Charges for the use of intellectual property, payments (BoP, current US$)",
+      "path": "BM.GSR.ROYL.CD.metadata.json",
+      "response_url": "https://api.worldbank.org/v2/indicator/BM.GSR.ROYL.CD?format=json&source=2",
+      "retrieved_utc": "2026-12-23T17:35:04.092868+00:00",
+      "sha256": "535a52d91eb6e62587079b1646cde8e206384975d3c2bdcb3352e2e04dd902a9",
+      "source_organization": "Balance of Payments Statistics Yearbook and data files, International Monetary Fund (IMF)",
+      "url": "https://api.worldbank.org/v2/indicator/BM.GSR.ROYL.CD?format=json&source=2"
+    },
+    {
+      "bytes": 259179,
+      "content_type": "application/json;charset=utf-8",
+      "coverage": {
+        "AUT": {
+          "absent": 0,
+          "explicit_nulls": 10,
+          "first_observed": 2005,
+          "last_observed": 2024,
+          "observed": 20,
+          "records": 30,
+          "requested": 30
+        },
+        "BEL": {
+          "absent": 0,
+          "explicit_nulls": 7,
+          "first_observed": 2002,
+          "last_observed": 2024,
+          "observed": 23,
+          "records": 30,
+          "requested": 30
+        },
+        "BGR": {
+          "absent": 0,
+          "explicit_nulls": 5,
+          "first_observed": 2000,
+          "last_observed": 2024,
+          "observed": 25,
+          "records": 30,
+          "requested": 30
+        },
+        "CHN": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1997,
+          "last_observed": 2024,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "CYP": {
+          "absent": 0,
+          "explicit_nulls": 2,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 28,
+          "records": 30,
+          "requested": 30
+        },
+        "CZE": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "DEU": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "DNK": {
+          "absent": 0,
+          "explicit_nulls": 10,
+          "first_observed": 2005,
+          "last_observed": 2024,
+          "observed": 20,
+          "records": 30,
+          "requested": 30
+        },
+        "ESP": {
+          "absent": 0,
+          "explicit_nulls": 14,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 16,
+          "records": 30,
+          "requested": 30
+        },
+        "EST": {
+          "absent": 0,
+          "explicit_nulls": 5,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 25,
+          "records": 30,
+          "requested": 30
+        },
+        "EUU": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "FIN": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "FRA": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "GBR": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "GRC": {
+          "absent": 0,
+          "explicit_nulls": 1,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 29,
+          "records": 30,
+          "requested": 30
+        },
+        "HRV": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "HUN": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "IRL": {
+          "absent": 0,
+          "explicit_nulls": 10,
+          "first_observed": 2005,
+          "last_observed": 2024,
+          "observed": 20,
+          "records": 30,
+          "requested": 30
+        },
+        "ITA": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "JPN": {
+          "absent": 0,
+          "explicit_nulls": 1,
+          "first_observed": 1996,
+          "last_observed": 2024,
+          "observed": 29,
+          "records": 30,
+          "requested": 30
+        },
+        "LTU": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "LUX": {
+          "absent": 0,
+          "explicit_nulls": 4,
+          "first_observed": 1999,
+          "last_observed": 2024,
+          "observed": 26,
+          "records": 30,
+          "requested": 30
+        },
+        "LVA": {
+          "absent": 0,
+          "explicit_nulls": 9,
+          "first_observed": 1996,
+          "last_observed": 2024,
+          "observed": 21,
+          "records": 30,
+          "requested": 30
+        },
+        "MLT": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "NLD": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "POL": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "PRT": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "ROU": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "SVK": {
+          "absent": 0,
+          "explicit_nulls": 4,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 26,
+          "records": 30,
+          "requested": 30
+        },
+        "SVN": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "SWE": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "USA": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        },
+        "WLD": {
+          "absent": 0,
+          "explicit_nulls": 0,
+          "first_observed": 1995,
+          "last_observed": 2024,
+          "observed": 30,
+          "records": 30,
+          "requested": 30
+        }
+      },
+      "http_etag": null,
+      "http_last_modified": "Wed, 23 Dec 2026 17:35:04 GMT",
+      "indicator": "BM.GSR.ROYL.CD",
+      "measure": "Charges for the use of intellectual property, payments (BoP, current US dollars)",
+      "name": "Charges for the use of intellectual property, payments (BoP, current US$)",
+      "negative_observations": 0,
+      "path": "BM.GSR.ROYL.CD.json",
+      "response_url": "https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;CZE;DEU;DNK;ESP;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;JPN;LTU;LUX;LVA;MLT;NLD;POL;PRT;ROU;SVK;SVN;SWE;USA;WLD/indicator/BM.GSR.ROYL.CD?format=json&source=2&date=1995%3A2024&per_page=1000&page=1",
+      "retrieved_utc": "2026-12-23T17:35:04.677343+00:00",
+      "sha256": "100e11381616b165900451e4bf0ca2d3f5e2ab37359807ec9693fd1e6a2d7e50",
+      "source_organization": "Balance of Payments Statistics Yearbook and data files, International Monetary Fund (IMF)",
+      "source_updated": "2026-12-16",
+      "url": "https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;CZE;DEU;DNK;ESP;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;JPN;LTU;LUX;LVA;MLT;NLD;POL;PRT;ROU;SVK;SVN;SWE;USA;WLD/indicator/BM.GSR.ROYL.CD?format=json&source=2&date=1995%3A2024&per_page=1000&page=1"
+    },
+    {
+      "bytes": 729,
+      "content_type": "application/json;charset=utf-8",
+      "http_etag": null,
+      "http_last_modified": "Wed, 23 Dec 2026 08:04:34 GMT",
+      "indicator": "TX.VAL.TECH.MF.ZS",
+      "name": "High-technology exports (% of manufactured exports)",
+      "path": "TX.VAL.TECH.MF.ZS.metadata.json",
+      "response_url": "https://api.worldbank.org/v2/indicator/TX.VAL.TECH.MF.ZS?format=json&source=2",
+      "retrieved_utc": "2026-12-23T17:35:04.991156+00:00",
+      "sha256": "5974d6757f6cedc65b8dc70b6a6045b3f61f964fe77a97defe479d25d6fab15b",
+      "source_organization": "Comtrade database, United Nations (UN), uri: comtrade.un.org, publisher: UN Statistics Division;\nWorld Integrated Trade Solution system (WITS), World Bank (WB), uri: https://wits.worldbank.org/",
+      "url": "https://api.worldbank.org/v2/indicator/TX.VAL.TECH.MF.ZS?format=json&source=2"
+    },
+    {
+      "bytes": 237496,
+      "content_type": "application/json;charset=utf-8",
+      "coverage": {
+        "AUT": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "BEL": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "BGR": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "CHN": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "CYP": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "CZE": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "DEU": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "DNK": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "ESP": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "EST": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "EUU": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "FIN": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "FRA": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "GBR": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "GRC": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "HRV": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "HUN": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "IRL": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "ITA": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "JPN": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "LTU": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "LUX": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "LVA": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "MLT": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "NLD": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "POL": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "PRT": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "ROU": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "SVK": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "SVN": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "SWE": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "USA": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        },
+        "WLD": {
+          "absent": 0,
+          "explicit_nulls": 12,
+          "first_observed": 2007,
+          "last_observed": 2024,
+          "observed": 18,
+          "records": 30,
+          "requested": 30
+        }
+      },
+      "http_etag": null,
+      "http_last_modified": "Wed, 23 Dec 2026 17:35:05 GMT",
+      "indicator": "TX.VAL.TECH.MF.ZS",
+      "measure": "High-technology exports (% of manufactured exports)",
+      "name": "High-technology exports (% of manufactured exports)",
+      "path": "TX.VAL.TECH.MF.ZS.json",
+      "response_url": "https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;CZE;DEU;DNK;ESP;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;JPN;LTU;LUX;LVA;MLT;NLD;POL;PRT;ROU;SVK;SVN;SWE;USA;WLD/indicator/TX.VAL.TECH.MF.ZS?format=json&source=2&date=1995%3A2024&per_page=1000&page=1",
+      "retrieved_utc": "2026-12-23T17:35:05.385163+00:00",
+      "sha256": "cc8abdc93050a086627aa1f370a88b7148159ec94ac9ca1b2616ddc55bb81c5d",
+      "source_organization": "Comtrade database, United Nations (UN), uri: comtrade.un.org, publisher: UN Statistics Division;\nWorld Integrated Trade Solution system (WITS), World Bank (WB), uri: https://wits.worldbank.org/",
+      "source_updated": "2026-12-16",
+      "url": "https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;CZE;DEU;DNK;ESP;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;JPN;LTU;LUX;LVA;MLT;NLD;POL;PRT;ROU;SVK;SVN;SWE;USA;WLD/indicator/TX.VAL.TECH.MF.ZS?format=json&source=2&date=1995%3A2024&per_page=1000&page=1"
+    }
+  ],
+  "interpretation_limits": [
+    "Constant-dollar manufacturing measures real growth, not PPP levels.",
+    "Nominal world shares require a common year, valuation and observed world denominator.",
+    "Keep the provider EU aggregate separate from national totals.",
+    "Cross-border IP receipts and payments are licensing proxies, not total innovation sales.",
+    "Multinational ownership, intragroup licensing and tax structures affect IP charges.",
+    "High-tech exports are gross trade, not domestic value added or technological ownership.",
+    "Do not average national export shares or sum intra-EU flows as external EU trade.",
+    "No direct harmonised innovation-sales or adoption series is established by this scope.",
+    "Missing observations and signed BoP corrections are preserved.",
+    "Reuse existing GDP and population denominators only after vintage review."
+  ],
+  "measurement": "Manufacturing output, cross-border IP charges and high-technology export composition",
+  "proposal": "https://github.com/DiogoRibeiro7/medium-research-lab/pull/79",
+  "publisher": "World Bank",
+  "reuse_existing": [
+    "world-bank-wdi-gdp-resilience-2026-11-26",
+    "world-bank-wdi-european-paradox-2026-12-09"
+  ],
+  "reuse_policy": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets",
+  "review_required": true,
+  "schema_version": 1,
+  "scope": "european-paradox-market",
+  "start": 1995,
+  "status": "candidate-not-canonical",
+  "vintage_review_required": true
+}
