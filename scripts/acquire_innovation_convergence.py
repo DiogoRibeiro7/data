@@ -37,10 +37,26 @@ OECD_SUPPLEMENT = tuple(sorted(
     (set(EU27) | {"CHN", "GBR", "EU27_2020"}) - set(COUNTRIES) - {"CYP", "MLT"}
 ))
 LEGACY_REQUIRED = ("PRT", "POL")
-SCOPES = ("convergence", "european-paradox", "european-paradox-output")
+SCOPES = (
+    "convergence", "european-paradox", "european-paradox-output",
+    "european-paradox-market",
+)
 WDI_OUTPUT_COUNTRIES = tuple(sorted(set(COUNTRIES) | set(WDI_SUPPLEMENT)))
 OECD_OUTPUT_COUNTRIES = tuple(sorted(set(COUNTRIES) | set(OECD_SUPPLEMENT)))
 WDI_PUBLICATIONS = {"IP.JRN.ARTC.SC": "Scientific and technical journal articles"}
+# These are new indicators, not re-downloads of the existing R&D, patent,
+# publication, GDP, population or manufacturing-share snapshots.
+WDI_MARKET_COUNTRIES = tuple(sorted(set(WDI_OUTPUT_COUNTRIES) | {"WLD"}))
+WDI_MARKET = {
+    "NV.IND.MANF.KD": "Manufacturing value added (constant 2015 US dollars)",
+    "NV.IND.MANF.CD": "Manufacturing value added (current US dollars)",
+    "BX.GSR.ROYL.CD": "Charges for the use of intellectual property, receipts (BoP, current US dollars)",
+    "BM.GSR.ROYL.CD": "Charges for the use of intellectual property, payments (BoP, current US dollars)",
+    "TX.VAL.TECH.MF.ZS": "High-technology exports (% of manufactured exports)",
+}
+# Preserve signed balance-of-payments corrections rather than clipping
+# or taking absolute values. Other selected measures are nonnegative.
+WDI_SIGNED = frozenset({"BX.GSR.ROYL.CD", "BM.GSR.ROYL.CD"})
 TRIADIC_MEASURE = "P_TRIAD"
 PREVIOUS_WDI_RELEASE = "2026-11-11"
 START, END = 1995, 2024
@@ -92,12 +108,20 @@ def fetch(url: str) -> tuple[bytes, dict[str, Any]]:
     raise RuntimeError("Unreachable retry state")
 
 
-def nonnegative(value: Any) -> float:
-    """Reject bool, malformed, negative and nonfinite observations."""
+def finite_number(value: Any) -> float:
+    """Reject booleans, malformed and nonfinite observations."""
     if type(value) not in (int, float):
         raise ValueError(f"Non-numeric observation: {value!r}")
     result = float(value)
-    if not math.isfinite(result) or result < 0:
+    if not math.isfinite(result):
+        raise ValueError(f"Invalid observation: {value!r}")
+    return result
+
+
+def nonnegative(value: Any) -> float:
+    """Reject negative values for measures that cannot be signed."""
+    result = finite_number(value)
+    if result < 0:
         raise ValueError(f"Invalid observation: {value!r}")
     return result
 
@@ -152,7 +176,8 @@ def validate_wdi(
                 or year not in YEARS or key in values):
             raise ValueError(f"Unexpected or duplicate WDI row: {indicator}/{key}")
         value = row["value"]
-        values[key] = None if value is None else nonnegative(value)
+        validator = finite_number if indicator in WDI_SIGNED else nonnegative
+        values[key] = None if value is None else validator(value)
     result = coverage(values, countries)
     if any(result[c]["observed"] == 0 for c in required):
         raise ValueError(f"No required country coverage: {indicator}/{required}")
@@ -272,10 +297,23 @@ def acquire_wdi(
                            "per_page": 1000, "page": 1})
         url = f"{WB_BASE}/country/{country_key}/indicator/{indicator}?{query}"
         raw, info = fetch(url)
-        stamp, counts = validate_wdi(raw, indicator, countries=countries, required=required)
+        # Nominal world manufacturing output is needed for global shares.
+        required_series = required
+        if indicator == "NV.IND.MANF.CD" and "WLD" in countries:
+            required_series = tuple(dict.fromkeys((*required, "WLD")))
+        stamp, counts = validate_wdi(
+            raw, indicator, countries=countries, required=required_series,
+        )
         stamps.add(stamp)
+        signed_audit = {}
+        if indicator in WDI_SIGNED:
+            signed_audit["negative_observations"] = sum(
+                row["value"] is not None and row["value"] < 0
+                for row in json.loads(raw)[1]
+            )
         records.append(save(folder, f"{indicator}.json", raw, info, indicator=indicator,
-                            measure=measure, source_updated=stamp, coverage=counts, **provider))
+                            measure=measure, source_updated=stamp, coverage=counts,
+                            **provider, **signed_audit))
     if len(stamps) != 1:
         raise ValueError("WDI release changed during acquisition; do not combine vintages")
     return records
@@ -379,17 +417,26 @@ def acquire(provider: str, output: Path, *, scope: str = "convergence") -> None:
         raise ValueError(f"Unknown provider: {provider}")
     if scope not in SCOPES:
         raise ValueError(f"Unknown acquisition scope: {scope}")
+    if scope == "european-paradox-market" and provider != "wdi":
+        raise ValueError("The market-outcomes scope supports only WDI")
     countries = COUNTRIES
     if scope == "european-paradox":
         countries = WDI_SUPPLEMENT if provider == "wdi" else OECD_SUPPLEMENT
     if scope == "european-paradox-output":
         countries = WDI_OUTPUT_COUNTRIES if provider == "wdi" else OECD_OUTPUT_COUNTRIES
+    if scope == "european-paradox-market":
+        countries = WDI_MARKET_COUNTRIES
     output.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(prefix=".innovation-candidate-", dir=output.parent) as tmp:
         stage = Path(tmp) / "snapshot"
         stage.mkdir()
         if scope == "convergence":
             files = acquire_wdi(stage) if provider == "wdi" else acquire_oecd(stage)
+        elif scope == "european-paradox-market":
+            files = acquire_wdi(
+                stage, countries=countries, required=("CHN", "USA", "PRT"),
+                indicators=WDI_MARKET,
+            )
         elif scope == "european-paradox-output":
             if provider == "wdi":
                 files = acquire_wdi(
@@ -449,6 +496,27 @@ def acquire(provider: str, output: Path, *, scope: str = "convergence") -> None:
                       "This is not all patents or a complete PCT series.",
                       "Review counting convention, recent-year lag and source-specific rights."]
             )
+            manifest["vintage_review_required"] = True
+        if scope == "european-paradox-market":
+            manifest["measurement"] = (
+                "Manufacturing output, cross-border IP charges and high-technology export composition"
+            )
+            manifest["reuse_existing"] = [
+                "world-bank-wdi-gdp-resilience-2026-11-26",
+                "world-bank-wdi-european-paradox-2026-12-09",
+            ]
+            manifest["interpretation_limits"] = [
+                "Constant-dollar manufacturing measures real growth, not PPP levels.",
+                "Nominal world shares require a common year, valuation and observed world denominator.",
+                "Keep the provider EU aggregate separate from national totals.",
+                "Cross-border IP receipts and payments are licensing proxies, not total innovation sales.",
+                "Multinational ownership, intragroup licensing and tax structures affect IP charges.",
+                "High-tech exports are gross trade, not domestic value added or technological ownership.",
+                "Do not average national export shares or sum intra-EU flows as external EU trade.",
+                "No direct harmonised innovation-sales or adoption series is established by this scope.",
+                "Missing observations and signed BoP corrections are preserved.",
+                "Reuse existing GDP and population denominators only after vintage review.",
+            ]
             manifest["vintage_review_required"] = True
         (stage / "manifest.json").write_text(
             json.dumps(manifest, indent=2, sort_keys=True) + "\n", encoding="utf-8"
