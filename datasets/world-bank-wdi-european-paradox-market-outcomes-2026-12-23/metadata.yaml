@@ -1,0 +1,113 @@
+schema_version: 1
+id: world-bank-wdi-european-paradox-market-outcomes-2026-12-23
+title: 'World Bank WDI: European Paradox manufacturing and market outcomes, 1995–2024'
+description: Five indicators across 33 geographies, including published EU and world aggregates; 4,950
+  records, 4,263 observed and 687 explicit nulls, no absent keys. Manufacturing value added (constant
+  2015 and current US dollars), charges for the use of intellectual property (receipts and payments),
+  and high-technology exports as a share of manufactured exports. China's real manufacturing series has
+  only the 2015 observation; Bulgaria's two manufacturing series are all null. High-tech export coverage
+  is 2007–2024. All observation files share WDI lastupdated 2026-12-16.
+domain:
+- economics
+- innovation
+- national-accounts
+- international-trade
+source:
+  publisher: World Bank (national statistical offices, central banks, IMF, UN Statistics Division)
+  url: https://databank.worldbank.org/source/world-development-indicators
+  retrieved_at: '2026-12-23'
+  snapshot: WDI source 2, observation lastupdated 2026-12-16; acquisition run 51395848217, artifact 17689536446;
+    manifest SHA-256 eb8928251e807c3a7bd658e67b0e75c15ad950b841379c236ff3becc4dbac752
+license:
+  name: CC BY 4.0 (WDI indicator-specific terms; original-provider attribution required)
+  url: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets
+  redistribution: allowed
+citation:
+  text: 'World Bank, World Development Indicators. World Bank WDI: European Paradox manufacturing and
+    market outcomes, 1995–2024. Retrieved 2026-12-23; retain national statistical office, central bank,
+    IMF and UN Comtrade attribution.'
+  url: https://databank.worldbank.org/source/world-development-indicators
+files:
+- path: raw/BM.GSR.ROYL.CD.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 100e11381616b165900451e4bf0ca2d3f5e2ab37359807ec9693fd1e6a2d7e50
+  notes: 'Exact source bytes; 259179 bytes; retrieved 2026-12-23T17:35:04.677343+00:00; URL: https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;CZE;DEU;DNK;ESP;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;JPN;LTU;LUX;LVA;MLT;NLD;POL;PRT;ROU;SVK;SVN;SWE;USA;WLD/indicator/BM.GSR.ROYL.CD?format=json&source=2&date=1995%3A2024&per_page=1000&page=1'
+  source_updated: '2026-12-16'
+- path: raw/BM.GSR.ROYL.CD.metadata.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 535a52d91eb6e62587079b1646cde8e206384975d3c2bdcb3352e2e04dd902a9
+  notes: 'Exact source bytes; 1116 bytes; retrieved 2026-12-23T17:35:04.092868+00:00; URL: https://api.worldbank.org/v2/indicator/BM.GSR.ROYL.CD?format=json&source=2'
+- path: raw/BX.GSR.ROYL.CD.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 3c58d07a62904a1f82ea6cfb5f1a4f68a333a6318af76bc608e5d61b92862d28
+  notes: 'Exact source bytes; 259000 bytes; retrieved 2026-12-23T17:35:03.764357+00:00; URL: https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;CZE;DEU;DNK;ESP;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;JPN;LTU;LUX;LVA;MLT;NLD;POL;PRT;ROU;SVK;SVN;SWE;USA;WLD/indicator/BX.GSR.ROYL.CD?format=json&source=2&date=1995%3A2024&per_page=1000&page=1'
+  source_updated: '2026-12-16'
+- path: raw/BX.GSR.ROYL.CD.metadata.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: dffaf33d26c31d7d046809471507aa04cde211d4ccb994b36e06002b1271583d
+  notes: 'Exact source bytes; 1116 bytes; retrieved 2026-12-23T17:35:03.302333+00:00; URL: https://api.worldbank.org/v2/indicator/BX.GSR.ROYL.CD?format=json&source=2'
+- path: raw/NV.IND.MANF.CD.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: ca127a62578f0f69602c1df733c91b227e8bc08fb9fd8967c13ff8a2302e93bd
+  notes: 'Exact source bytes; 227745 bytes; retrieved 2026-12-23T17:35:02.959757+00:00; URL: https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;CZE;DEU;DNK;ESP;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;JPN;LTU;LUX;LVA;MLT;NLD;POL;PRT;ROU;SVK;SVN;SWE;USA;WLD/indicator/NV.IND.MANF.CD?format=json&source=2&date=1995%3A2024&per_page=1000&page=1'
+  source_updated: '2026-12-16'
+- path: raw/NV.IND.MANF.CD.metadata.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 7aab2b1f65dac871685a9013d2717ef1802b25de9410c239b5befe4b2845a825
+  notes: 'Exact source bytes; 1064 bytes; retrieved 2026-12-23T17:35:02.476181+00:00; URL: https://api.worldbank.org/v2/indicator/NV.IND.MANF.CD?format=json&source=2'
+- path: raw/NV.IND.MANF.KD.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 22c424ee7354bc34b0ec58191eddea3a39a1aabef73ba612fcfed3e3502b3907
+  notes: 'Exact source bytes; 233459 bytes; retrieved 2026-12-23T17:35:02.170356+00:00; URL: https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;CZE;DEU;DNK;ESP;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;JPN;LTU;LUX;LVA;MLT;NLD;POL;PRT;ROU;SVK;SVN;SWE;USA;WLD/indicator/NV.IND.MANF.KD?format=json&source=2&date=1995%3A2024&per_page=1000&page=1'
+  source_updated: '2026-12-16'
+- path: raw/NV.IND.MANF.KD.metadata.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: c15aad801333fa63ddc1a085f130f37054e406f267022cd6f5703a501d932236
+  notes: 'Exact source bytes; 1120 bytes; retrieved 2026-12-23T17:35:01.371241+00:00; URL: https://api.worldbank.org/v2/indicator/NV.IND.MANF.KD?format=json&source=2'
+- path: raw/TX.VAL.TECH.MF.ZS.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: cc8abdc93050a086627aa1f370a88b7148159ec94ac9ca1b2616ddc55bb81c5d
+  notes: 'Exact source bytes; 237496 bytes; retrieved 2026-12-23T17:35:05.385163+00:00; URL: https://api.worldbank.org/v2/country/AUT;BEL;BGR;CHN;CYP;CZE;DEU;DNK;ESP;EST;EUU;FIN;FRA;GBR;GRC;HRV;HUN;IRL;ITA;JPN;LTU;LUX;LVA;MLT;NLD;POL;PRT;ROU;SVK;SVN;SWE;USA;WLD/indicator/TX.VAL.TECH.MF.ZS?format=json&source=2&date=1995%3A2024&per_page=1000&page=1'
+  source_updated: '2026-12-16'
+- path: raw/TX.VAL.TECH.MF.ZS.metadata.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 5974d6757f6cedc65b8dc70b6a6045b3f61f964fe77a97defe479d25d6fab15b
+  notes: 'Exact source bytes; 729 bytes; retrieved 2026-12-23T17:35:04.991156+00:00; URL: https://api.worldbank.org/v2/indicator/TX.VAL.TECH.MF.ZS?format=json&source=2'
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: eb8928251e807c3a7bd658e67b0e75c15ad950b841379c236ff3becc4dbac752
+  notes: Original acquisition manifest; candidate status is historical provenance.
+lineage: []
