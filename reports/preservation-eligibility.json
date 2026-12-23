@@ -1239,6 +1239,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "world-bank-wdi-european-paradox-market-outcomes-2026-12-23",
+      "license_name": "CC BY 4.0 (WDI indicator-specific terms; original-provider attribution required)",
+      "metadata_path": "datasets/world-bank-wdi-european-paradox-market-outcomes-2026-12-23/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "World Bank WDI: European Paradox manufacturing and market outcomes, 1995–2024"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "world-bank-wdi-european-paradox-publications-2026-12-21",
       "license_name": "CC BY 4.0 (WDI indicator-specific terms; NSF attribution required)",
       "metadata_path": "datasets/world-bank-wdi-european-paradox-publications-2026-12-21/metadata.yaml",
@@ -2628,8 +2637,8 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 139,
-    "canonical_dataset_count": 139,
+    "canonical_byte_archive_eligible_count": 140,
+    "canonical_dataset_count": 140,
     "canonical_metadata_only_count": 0,
     "external_metadata_only_count": 220,
     "external_source_count": 220,

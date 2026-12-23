@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **139**
-- Active: **139**
+- Canonical datasets: **140**
+- Active: **140**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -155,6 +155,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `world-bank-wdi-deflators-cpi-productivity-2026-12-07` | active | -- | world-bank-wdi-deflators-cpi-productivity-2026-12-07 | 1 | 0 |
 | `world-bank-wdi-european-paradox-2026-12-09` | active | -- | world-bank-wdi-european-paradox-2026-12-09 | 0 | 0 |
 | `world-bank-wdi-european-paradox-innovation-2026-12-14` | active | -- | world-bank-wdi-european-paradox-innovation-2026-12-14 | 0 | 0 |
+| `world-bank-wdi-european-paradox-market-outcomes-2026-12-23` | active | -- | world-bank-wdi-european-paradox-market-outcomes-2026-12-23 | 0 | 0 |
 | `world-bank-wdi-european-paradox-publications-2026-12-21` | active | -- | world-bank-wdi-european-paradox-publications-2026-12-21 | 0 | 0 |
 | `world-bank-wdi-gdp-resilience-2026-11-26` | active | -- | world-bank-wdi-gdp-resilience-2026-11-26 | 2 | 0 |
 | `world-bank-wdi-innovation-convergence-2026-12-07` | active | -- | world-bank-wdi-innovation-convergence-2026-12-07 | 1 | 0 |

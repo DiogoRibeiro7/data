@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **139**
-- Canonical files: **1081**
-- Files with verified SHA-256: **1081**
-- Canonical datasets with complete licence metadata: **139**
+- Canonical datasets: **140**
+- Canonical files: **1092**
+- Files with verified SHA-256: **1092**
+- Canonical datasets with complete licence metadata: **140**
 
 ## External sources
 
@@ -116,8 +116,8 @@ External source usage annotations:
 - Pinned contracts: **114 / 114**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **98**
-- Canonical datasets with zero active consumers: **41**
-- Canonical dataset adoption coverage: **71%**
+- Canonical datasets with zero active consumers: **42**
+- Canonical dataset adoption coverage: **70%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -133,10 +133,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **139**
-- Added since baseline: **137**
+- Current canonical datasets: **140**
+- Added since baseline: **138**
 - Added with active consumers: **96**
-- Added with exemptions: **46**
+- Added with exemptions: **47**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -273,6 +273,7 @@ Datasets added since baseline:
 - `world-bank-wdi-deflators-cpi-productivity-2026-12-07`
 - `world-bank-wdi-european-paradox-2026-12-09`
 - `world-bank-wdi-european-paradox-innovation-2026-12-14`
+- `world-bank-wdi-european-paradox-market-outcomes-2026-12-23`
 - `world-bank-wdi-european-paradox-publications-2026-12-21`
 - `world-bank-wdi-gdp-resilience-2026-11-26`
 - `world-bank-wdi-innovation-convergence-2026-12-07`
@@ -325,6 +326,7 @@ Adoption exemptions:
 - `us-housing-debt-wealth-public-assets-series-2026-12-14`: Acquired on 2026-12-14 for pre-registered cointegration tests of long published series. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `world-bank-wdi-european-paradox-2026-12-09`: Reviewed source promotion precedes the European Paradox curated input contract. Remove when the implemented consumer registers pinned source lineage and evidence.
 - `world-bank-wdi-european-paradox-innovation-2026-12-14`: Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation.
+- `world-bank-wdi-european-paradox-market-outcomes-2026-12-23`: Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation.
 - `world-bank-wdi-european-paradox-publications-2026-12-21`: Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation.
 - `world-bank-wdi-innovation-convergence-2026-12-07`: Verified WDI innovation snapshot (proposal #366, run 47799793355, artifact 16051126469) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values.
 

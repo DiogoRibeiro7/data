@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 139,
-    "dataset_count": 139,
-    "file_count": 1081,
-    "verified_checksum_files": 1081
+    "complete_license_datasets": 140,
+    "dataset_count": 140,
+    "file_count": 1092,
+    "verified_checksum_files": 1092
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -51,6 +51,7 @@
       "us-housing-debt-wealth-public-assets-series-2026-12-14",
       "world-bank-wdi-european-paradox-2026-12-09",
       "world-bank-wdi-european-paradox-innovation-2026-12-14",
+      "world-bank-wdi-european-paradox-market-outcomes-2026-12-23",
       "world-bank-wdi-european-paradox-publications-2026-12-21",
       "world-bank-wdi-innovation-convergence-2026-12-07"
     ],
@@ -154,7 +155,7 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 139,
+    "current_dataset_count": 140,
     "datasets_added_since_baseline": [
       "alfani-schifano-wealth-top10",
       "backblaze-drive-stats-lifetimes-2026-12-14",
@@ -288,6 +289,7 @@
       "world-bank-wdi-deflators-cpi-productivity-2026-12-07",
       "world-bank-wdi-european-paradox-2026-12-09",
       "world-bank-wdi-european-paradox-innovation-2026-12-14",
+      "world-bank-wdi-european-paradox-market-outcomes-2026-12-23",
       "world-bank-wdi-european-paradox-publications-2026-12-21",
       "world-bank-wdi-gdp-resilience-2026-11-26",
       "world-bank-wdi-innovation-convergence-2026-12-07",
@@ -340,6 +342,7 @@
       "us-housing-debt-wealth-public-assets-series-2026-12-14": "Acquired on 2026-12-14 for pre-registered cointegration tests of long published series. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "world-bank-wdi-european-paradox-2026-12-09": "Reviewed source promotion precedes the European Paradox curated input contract. Remove when the implemented consumer registers pinned source lineage and evidence.",
       "world-bank-wdi-european-paradox-innovation-2026-12-14": "Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation.",
+      "world-bank-wdi-european-paradox-market-outcomes-2026-12-23": "Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation.",
       "world-bank-wdi-european-paradox-publications-2026-12-21": "Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation.",
       "world-bank-wdi-innovation-convergence-2026-12-07": "Verified WDI innovation snapshot (proposal #366, run 47799793355, artifact 16051126469) precedes its planned Medium-Blog/portugal-low-wage-trap companion integration. Remove once a verified consumer records the merged registry commit, exact file paths and SHA-256 values."
     },
@@ -367,9 +370,9 @@
       "medium-research-lab"
     ],
     "active_relationship_count": 114,
-    "canonical_dataset_adoption_coverage": 0.7050359712230215,
+    "canonical_dataset_adoption_coverage": 0.7,
     "canonical_datasets_with_consumers": 98,
-    "canonical_datasets_without_consumers": 41,
+    "canonical_datasets_without_consumers": 42,
     "datasets_with_consumers": [
       "backblaze-drive-stats-lifetimes-2026-12-14",
       "backblaze-smart-landmarks-2026-12-17",
@@ -511,6 +514,7 @@
       "us-housing-debt-wealth-public-assets-series-2026-12-14",
       "world-bank-wdi-european-paradox-2026-12-09",
       "world-bank-wdi-european-paradox-innovation-2026-12-14",
+      "world-bank-wdi-european-paradox-market-outcomes-2026-12-23",
       "world-bank-wdi-european-paradox-publications-2026-12-21"
     ],
     "deprecated_relationship_count": 0,
@@ -555,6 +559,7 @@
       "us-housing-debt-wealth-public-assets-series-2026-12-14",
       "world-bank-wdi-european-paradox-2026-12-09",
       "world-bank-wdi-european-paradox-innovation-2026-12-14",
+      "world-bank-wdi-european-paradox-market-outcomes-2026-12-23",
       "world-bank-wdi-european-paradox-publications-2026-12-21"
     ],
     "migration_applicable_relationship_count": 0,

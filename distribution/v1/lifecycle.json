@@ -2929,6 +2929,21 @@
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
+      "id": "world-bank-wdi-european-paradox-market-outcomes-2026-12-23",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "world-bank-wdi-european-paradox-market-outcomes-2026-12-23",
+      "replacement_chain": [
+        "world-bank-wdi-european-paradox-market-outcomes-2026-12-23"
+      ],
+      "status": "active",
+      "title": "World Bank WDI: European Paradox manufacturing and market outcomes, 1995–2024"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
       "id": "world-bank-wdi-european-paradox-publications-2026-12-21",
       "migration_needed_consumer_count": 0,
       "migration_note": null,
@@ -3004,8 +3019,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 114,
-    "active_count": 139,
-    "canonical_dataset_count": 139,
+    "active_count": 140,
+    "canonical_dataset_count": 140,
     "current_consumer_relationship_count": 114,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

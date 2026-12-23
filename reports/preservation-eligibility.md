@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **139**
-- Canonical byte-archive eligible: **139**
+- Canonical datasets: **140**
+- Canonical byte-archive eligible: **140**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **220**
 - Legacy packages (metadata-only): **2**
@@ -151,6 +151,7 @@ the recorded upstream licence/terms.
 | `world-bank-wdi-deflators-cpi-productivity-2026-12-07` | eligible | allowed | CC BY 4.0 (WDI indicator-specific terms, original provider attribution required) |
 | `world-bank-wdi-european-paradox-2026-12-09` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, including attribution and provider exceptions) |
 | `world-bank-wdi-european-paradox-innovation-2026-12-14` | eligible | allowed | CC BY 4.0 (WDI indicator-specific terms; original provider attribution required) |
+| `world-bank-wdi-european-paradox-market-outcomes-2026-12-23` | eligible | allowed | CC BY 4.0 (WDI indicator-specific terms; original-provider attribution required) |
 | `world-bank-wdi-european-paradox-publications-2026-12-21` | eligible | allowed | CC BY 4.0 (WDI indicator-specific terms; NSF attribution required) |
 | `world-bank-wdi-gdp-resilience-2026-11-26` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, including attribution and provider exceptions) |
 | `world-bank-wdi-innovation-convergence-2026-12-07` | eligible | allowed | CC BY 4.0 (WDI indicator-specific terms, original provider attribution required) |
