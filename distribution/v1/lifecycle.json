@@ -1561,6 +1561,21 @@
       "title": "Eurostat: structural business statistics by employment size class (2008-2020 and from 2021), LFS self-employment and employment by NACE section, and population aged 15-64, EU-27, retrieved 9 December 2026"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eurostat-comext-wine-footwear-exports-2026-12-24",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-comext-wine-footwear-exports-2026-12-24",
+      "replacement_chain": [
+        "eurostat-comext-wine-footwear-exports-2026-12-24"
+      ],
+      "status": "active",
+      "title": "Eurostat Comext: export values and net masses of bottled wine and leather footwear, Portugal, Italy, Spain and France, retrieved 24 December 2026"
+    },
+    {
       "active_consumer_count": 3,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -3050,8 +3065,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 116,
-    "active_count": 141,
-    "canonical_dataset_count": 141,
+    "active_count": 142,
+    "canonical_dataset_count": 142,
     "current_consumer_relationship_count": 116,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

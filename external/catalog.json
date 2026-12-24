@@ -2869,6 +2869,20 @@
       "path": "external/r-base-example-datasets"
     },
     {
+      "id": "rcaeval-microservice-telemetry",
+      "title": "RCAEval microservice root-cause analysis benchmark (author's Parquet distribution)",
+      "publisher": "Luan Pham, Hongyu Zhang, Huong Ha, Flora Salim and Xiuzhen Zhang (RCAEval)",
+      "source_url": "https://huggingface.co/datasets/phamquiluan/RCAEval",
+      "license": {
+        "name": "MIT (explicitly declared on the author's dataset card)",
+        "url": "https://huggingface.co/datasets/phamquiluan/RCAEval#license"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/rcaeval-microservice-telemetry"
+    },
+    {
       "id": "rdatasets-faithful",
       "title": "Old Faithful geyser: 272 eruptions, duration and waiting time, from the R datasets package via a pinned Rdatasets CSV",
       "publisher": "Data from Azzalini and Bowman (1990) and Härdle (1991), as shipped in the R datasets package (R Core Team); CSV conversion by Rdatasets (Vincent Arel-Bundock)",

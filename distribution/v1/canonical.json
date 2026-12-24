@@ -913,6 +913,29 @@
       "path": "datasets/eurostat-business-size-self-employment-2026-12-09"
     },
     {
+      "id": "eurostat-comext-wine-footwear-exports-2026-12-24",
+      "title": "Eurostat Comext: export values and net masses of bottled wine and leather footwear, Portugal, Italy, Spain and France, retrieved 24 December 2026",
+      "description": "One Eurostat Comext API response kept byte for byte: dataset DS-045409, annual exports of Portugal, Italy, Spain and France to all countries and to non-EU countries, for HS 220421 (wine of fresh grapes in containers of 2 litres or less, excluding sparkling wine) and HS 6403 (footwear with uppers of leather), value in euro and quantity in 100 kg, 2000 onward. Unit values (euro per kg) compare the prices that each country's exports fetch. Inputs of the chapter on productivity and prices in the book A Balanced Economy for Portugal. Snapshotted because the API serves only the current vintage.",
+      "domain": [
+        "international-trade",
+        "prices",
+        "agriculture-food",
+        "manufacturing",
+        "portugal"
+      ],
+      "snapshot": "API response retrieved 2026-12-24 with scripts/acquire_eurostat_comext_wine_footwear.py; manifest SHA-256 de24948dc668a6b62468a2fd0b22da194eae4d3fb74d838d97e3321061107f0e",
+      "source": {
+        "publisher": "Eurostat (European Commission), Comext",
+        "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-comext-wine-footwear-exports-2026-12-24"
+    },
+    {
       "id": "eurostat-debt-adjustment-incidence-2026-12-01",
       "title": "Eurostat: who bore the adjustment after 2008 - income by decile, anchored poverty, deprivation, unemployment by age, education and duration, emigration, HICP",
       "description": "Nine exact JSON-stat responses from Eurostat - EU-SILC income by quantile, mean and median income, Gini coefficient, poverty rate anchored at 2008 and severe material deprivation (ilc_di01, ilc_di03, ilc_di12, ilc_li22b, ilc_mddd11), EU-LFS unemployment rates by age and educational attainment and unemployed persons by duration (lfsa_urgaed, lfsa_ugad), emigration by citizenship (migr_emi1ctz) and the all-items HICP annual index (prc_hicp_aind), every reporting country and the EU and euro area aggregates, from 1996-2003 to the latest year. Only dimensions were narrowed in the queries, never countries. No transformation.",
