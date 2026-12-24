@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "status": "external-reference",
+  "id": "portuguese-football-domestic-transactions",
+  "title": "Portuguese football domestic player and coaching transactions",
+  "publisher": "Portuguese sports companies (SADs); issuer financial disclosures",
+  "source_url": "https://scbraga.pt/wp-content/uploads/2025/10/RC-SAD-24-25.pdf",
+  "storage": "authoritative-upstream",
+  "redistribution": "unresolved",
+  "usage": {
+    "storage": "project-local",
+    "redistribution": "unresolved",
+    "attribution_required": true,
+    "note": "Selected factual observations from public financial disclosures; no source files mirrored. Not a complete transfer dataset, cash-flow series or market-value estimate."
+  },
+  "resolution": {
+    "review_status": "actionable",
+    "last_reviewed": "2026-12-24",
+    "blocker_category": "redistribution-rights",
+    "blocker_summary": "Source document reuse rights, source-byte fingerprints, visual validation of remaining disclosures and full transaction coverage unresolved.",
+    "evidence": [
+      "https://scbraga.pt/wp-content/uploads/2025/10/RC-SAD-24-25.pdf",
+      "https://files.app.fcporto.pt/docs/5dbabe913ecc4a86fb2dd02cf8750069.pdf",
+      "https://media.slbenfica.pt/-/media/BenficaDP/Images/Instituicao/SAD/prestacao-de-contas/anuais/20251001-relatorio-contas-24-25",
+      "https://vitoriasc.pt/wp-content/uploads/2025/10/ReC_SAD.pdf",
+      "https://backoffice.sporting.pt/pt/node/31266",
+      "https://docs.publicnow.com/viewDoc?filename=12078%5CEXT%5C3D2250AC78146EFB02139AA8EEFFD42EF30C2132_68E3BF5A97388D897CB3F7EDCF11FAABF7FB9994.PDF"
+    ],
+    "next_action": "Retrieve issuer originals, verify exact pages and source bytes, reconcile buyer/seller observations, expand coverage symmetrically across clubs and seasons, and establish reuse terms before canonical storage.",
+    "reviewer_note": "Pilot records ten observations covering six domestic transactions in 2024/25. Seven observations were visually checked on issuer pages. Three remain provisional (two Benfica issuer text, one Sporting issuer filing via mirror). No net receiver amounts or cash schedules inferred.",
+    "terminal": false
+  }
+}
