@@ -1,0 +1,25 @@
+schema_version: 1
+status: active
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+dataset_id: eurostat-balanced-economy-measures-2026-12-24
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 4c78ae5be7b0b9049e7746ce8f2e630d8a580134
+path: datasets/eurostat-balanced-economy-measures-2026-12-24/raw/nama_10_gdp_pt_ie_eu27.json
+sha256: 2cf29d5f0b7da4ebe99a36320686c8963fd60722f1a8efe46841345fb37a6579
+consumer_commit: bdae4a396e950a266a9b478dfc161e72ddcd0ee3
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/blob/bdae4a396e950a266a9b478dfc161e72ddcd0ee3/studies/economics/balanced-economy-portugal/parts/production-income-consumption/README.md
+notes: Indirect consumption through the platform. Study economics/balanced-economy-portugal,
+  part production-income-consumption, reads all five files of this dataset as the tables
+  balanced-economy.nama_10_gdp, nama_10_pe, prc_ppp_ind_1, nasa_10_nf_tr and ilc_di03,
+  curated by data-platform-lab job balanced-economy from registry commit 4c78ae5. The
+  part's article-data.json pins each table by catalogue SHA-256
+  958e653174af539f71086dd92acc490080542571ec0d8da6177f5e99b662b594 and Parquet SHA-256.
+  The runner run and its byte-identical replay are at source commit
+  85a95f9f876744f13ae97356d94a8fc08b443bdc, with publication/run-manifest.json and
+  publication.json as evidence, merged in lab pull request 125. The part also reads the
+  revised 2025 population of Portugal from demo_gind in
+  eurostat-portugal-population-revision-2026-12-05 as a recorded constant, not as a pinned
+  table. The path in this record is representative, and the linked README lists every
+  source table. Hosted R2 publication of the tables is not attested by this record.

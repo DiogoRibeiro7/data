@@ -1,0 +1,21 @@
+schema_version: 1
+status: active
+consumer_id: data-platform-lab
+consumer_repository: DiogoRibeiro7/data-platform-lab
+dataset_id: eurostat-balanced-economy-measures-2026-12-24
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: 4c78ae5be7b0b9049e7746ce8f2e630d8a580134
+path: datasets/eurostat-balanced-economy-measures-2026-12-24/raw/nama_10_gdp_pt_ie_eu27.json
+sha256: 2cf29d5f0b7da4ebe99a36320686c8963fd60722f1a8efe46841345fb37a6579
+consumer_commit: b804da98ea5e0b6b729a18cd1810be1841c2b478
+evidence_url: https://github.com/DiogoRibeiro7/data-platform-lab/blob/b804da98ea5e0b6b729a18cd1810be1841c2b478/configs/research-ingest/balanced-economy.recipe.json
+notes: The research-ingest job balanced-economy pins this registry commit and curates
+  the five Eurostat responses of this dataset (nama_10_gdp, nama_10_pe, prc_ppp_ind_1,
+  nasa_10_nf_tr and ilc_di03), as published, into the Silver tables
+  balanced-economy.<dataset> with the reviewed jsonstat adapter. The linked recipe holds
+  every source path; the path in this record is representative. A local run of the
+  platform's curation and archive preview with its locked dependencies gave curation
+  manifest d7ad1bd373681390a4c24f650d22558330b48b4549658629dd643d76a849c8dc and archive
+  catalogue 958e653174af539f71086dd92acc490080542571ec0d8da6177f5e99b662b594, merged in
+  platform pull request 230. Hosted R2 publication is not attested by this record.
