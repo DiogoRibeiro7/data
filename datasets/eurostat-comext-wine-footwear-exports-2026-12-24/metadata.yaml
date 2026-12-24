@@ -1,0 +1,49 @@
+schema_version: 1
+id: eurostat-comext-wine-footwear-exports-2026-12-24
+title: 'Eurostat Comext: export values and net masses of bottled wine and leather footwear, Portugal, Italy,
+  Spain and France, retrieved 24 December 2026'
+description: 'One Eurostat Comext API response kept byte for byte: dataset DS-045409, annual exports of Portugal,
+  Italy, Spain and France to all countries and to non-EU countries, for HS 220421 (wine of fresh grapes in containers
+  of 2 litres or less, excluding sparkling wine) and HS 6403 (footwear with uppers of leather), value in euro and
+  quantity in 100 kg, 2000 onward. Unit values (euro per kg) compare the prices that each country''s exports fetch.
+  Inputs of the chapter on productivity and prices in the book A Balanced Economy for Portugal. Snapshotted because
+  the API serves only the current vintage.'
+domain:
+- international-trade
+- prices
+- agriculture-food
+- manufacturing
+- portugal
+source:
+  publisher: Eurostat (European Commission), Comext
+  url: https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data
+  retrieved_at: '2026-12-24'
+  snapshot: API response retrieved 2026-12-24 with scripts/acquire_eurostat_comext_wine_footwear.py; manifest SHA-256
+    de24948dc668a6b62468a2fd0b22da194eae4d3fb74d838d97e3321061107f0e
+license:
+  name: Eurostat free re-use policy (Commission Decision 2011/833/EU)
+  url: https://ec.europa.eu/eurostat/help/copyright-notice
+  redistribution: allowed
+citation:
+  text: Eurostat, Comext dataset DS-045409 (EU trade since 1988 by HS2-4-6 and CN8), retrieved 24 December 2026.
+  url: https://ec.europa.eu/eurostat/comext/newxtweb/
+files:
+- path: raw/ds045409_wine_footwear_exports.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 8f0d469dbebf838500c8495c600f1f3d8ca9fd2c5a94ca7ae825b93080de18b7
+  source_updated: '2026-12-16T11:00:00+0100'
+  notes: 'Exact API response (JSON-stat 2.0), 16737 bytes, 832 observations. Exports
+    (flow 2), reporters PT, IT, ES and FR, partners WORLD and EXT_EU27_2020, products 220421 and 6403, VALUE_IN_EUROS
+    and QUANTITY_IN_100KG, annual from 2000. URL: https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&lang=EN&freq=A&reporter=PT&reporter=IT&reporter=ES&reporter=FR&partner=WORLD&partner=EXT_EU27_2020&product=220421&product=6403&flow=2&indicators=VALUE_IN_EUROS&indicators=QUANTITY_IN_100KG&sinceTimePeriod=2000. Upstream update timestamp 2026-12-16T11:00:00+0100.'
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: de24948dc668a6b62468a2fd0b22da194eae4d3fb74d838d97e3321061107f0e
+  notes: 'Acquisition manifest written by scripts/acquire_eurostat_comext_wine_footwear.py: URL, size, SHA-256,
+    upstream update and retrieval time.'
+lineage: []
