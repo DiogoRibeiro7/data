@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **140**
-- Active: **140**
+- Canonical datasets: **141**
+- Active: **141**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -59,6 +59,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `england-dwelling-stock-tenure-2026-12-14` | active | -- | england-dwelling-stock-tenure-2026-12-14 | 0 | 0 |
 | `ens-stamdataregister-vindkraftanlaeg-2026-12-08` | active | -- | ens-stamdataregister-vindkraftanlaeg-2026-12-08 | 0 | 0 |
 | `european-football-club-control-2026-27` | active | -- | european-football-club-control-2026-27 | 1 | 0 |
+| `eurostat-balanced-economy-measures-2026-12-24` | active | -- | eurostat-balanced-economy-measures-2026-12-24 | 0 | 0 |
 | `eurostat-bd-9bd-sz-cl-r2-2026-12-17` | active | -- | eurostat-bd-9bd-sz-cl-r2-2026-12-17 | 1 | 0 |
 | `eurostat-bd-9fh-sz-cl-r2-2026-12-17` | active | -- | eurostat-bd-9fh-sz-cl-r2-2026-12-17 | 1 | 0 |
 | `eurostat-business-size-self-employment-2026-12-09` | active | -- | eurostat-business-size-self-employment-2026-12-09 | 2 | 0 |

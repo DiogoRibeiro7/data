@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 140,
-    "dataset_count": 140,
-    "file_count": 1092,
-    "verified_checksum_files": 1092
+    "complete_license_datasets": 141,
+    "dataset_count": 141,
+    "file_count": 1098,
+    "verified_checksum_files": 1098
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -25,6 +25,7 @@
       "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07",
       "england-dwelling-stock-tenure-2026-12-14",
       "ens-stamdataregister-vindkraftanlaeg-2026-12-08",
+      "eurostat-balanced-economy-measures-2026-12-24",
       "eurostat-farmland-tenure-prices-accounts-2026-12-11",
       "eurostat-power-sector-co2-crf1a1a-2026-12-08",
       "fhfa-state-all-transactions-hpi-2026-12-09",
@@ -155,7 +156,7 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 140,
+    "current_dataset_count": 141,
     "datasets_added_since_baseline": [
       "alfani-schifano-wealth-top10",
       "backblaze-drive-stats-lifetimes-2026-12-14",
@@ -195,6 +196,7 @@
       "england-dwelling-stock-tenure-2026-12-14",
       "ens-stamdataregister-vindkraftanlaeg-2026-12-08",
       "european-football-club-control-2026-27",
+      "eurostat-balanced-economy-measures-2026-12-24",
       "eurostat-bd-9bd-sz-cl-r2-2026-12-17",
       "eurostat-bd-9fh-sz-cl-r2-2026-12-17",
       "eurostat-business-size-self-employment-2026-12-09",
@@ -316,6 +318,7 @@
       "energy-charts-public-power-fr-es-it-de-2016-2025-2026-12-07": "Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/model-swap-tails, medium-blog/post-cutoff-forecasting, medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "england-dwelling-stock-tenure-2026-12-14": "Acquired on 2026-12-14 for pre-registered cointegration tests of long published series. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "ens-stamdataregister-vindkraftanlaeg-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/12e82b56cc0b195da6d3d5049d02353fb8bf0121/data_sources/wind-farm-ageing.json. medium-blog/wind-farm-ageing switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
+      "eurostat-balanced-economy-measures-2026-12-24": "Acquired on 2026-12-24 for the companion study of the book A Balanced Economy for Portugal (research-articles-medium, books/a-balanced-economy-for-portugal), which starts in medium-research-lab after this registration and the platform curation merge. Remove this exemption when consumers/ records the merged registry commit, the consumer commit and the SHA-256 of the files it reads.",
       "eurostat-farmland-tenure-prices-accounts-2026-12-11": "Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "eurostat-power-sector-co2-crf1a1a-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eurostat-power-sector-co2-crf1a1a-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "fhfa-state-all-transactions-hpi-2026-12-09": "Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.",
@@ -370,9 +373,9 @@
       "medium-research-lab"
     ],
     "active_relationship_count": 114,
-    "canonical_dataset_adoption_coverage": 0.7,
+    "canonical_dataset_adoption_coverage": 0.6950354609929078,
     "canonical_datasets_with_consumers": 98,
-    "canonical_datasets_without_consumers": 42,
+    "canonical_datasets_without_consumers": 43,
     "datasets_with_consumers": [
       "backblaze-drive-stats-lifetimes-2026-12-14",
       "backblaze-smart-landmarks-2026-12-17",
@@ -491,6 +494,7 @@
       "ember-yearly-electricity-data-2026-12-08",
       "england-dwelling-stock-tenure-2026-12-14",
       "ens-stamdataregister-vindkraftanlaeg-2026-12-08",
+      "eurostat-balanced-economy-measures-2026-12-24",
       "eurostat-farmland-tenure-prices-accounts-2026-12-11",
       "eurostat-power-sector-co2-crf1a1a-2026-12-08",
       "fhfa-state-all-transactions-hpi-2026-12-09",
@@ -536,6 +540,7 @@
       "ember-yearly-electricity-data-2026-12-08",
       "england-dwelling-stock-tenure-2026-12-14",
       "ens-stamdataregister-vindkraftanlaeg-2026-12-08",
+      "eurostat-balanced-economy-measures-2026-12-24",
       "eurostat-farmland-tenure-prices-accounts-2026-12-11",
       "eurostat-power-sector-co2-crf1a1a-2026-12-08",
       "fhfa-state-all-transactions-hpi-2026-12-09",
@@ -576,13 +581,13 @@
   "external": {
     "pinned_immutable_identity_sources": 55,
     "redistribution": {
-      "resolved": 127,
+      "resolved": 128,
       "unresolved": 93
     },
-    "source_count": 220,
+    "source_count": 221,
     "source_usage": {
-      "consumer_count": 86,
-      "consumer_references": 212,
+      "consumer_count": 87,
+      "consumer_references": 213,
       "consumers": [
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
@@ -656,6 +661,7 @@
         "medium-blog/wind-farm-ageing",
         "medium-blog/wind-solar-droughts",
         "medium-blog/wind-solar-elcc",
+        "medium-research-lab",
         "medium-research-lab/eu-tax-incidence",
         "medium-research-lab/food-intolerance-risk-perception",
         "medium-research-lab/population-forecast-backtest",

@@ -394,6 +394,22 @@
       "path": "external/criteo-uplift-prediction-benchmark"
     },
     {
+      "id": "cso-ireland-annual-national-accounts",
+      "title": "Central Statistics Office (Ireland): Annual National Accounts, GNI* and de-globalised results",
+      "publisher": "Central Statistics Office (Ireland)",
+      "source_url": "https://www.cso.ie/en/releasesandpublications/ep/p-ana/annualnationalaccounts2025/gniandde-globalisedresults/",
+      "license": {
+        "name": "CSO rights and permissions, Creative Commons Attribution 4.0 (CC BY 4.0)",
+        "url": "https://www.cso.ie/en/aboutus/whoweare/copyrightpolicy/"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "medium-research-lab"
+      ],
+      "path": "external/cso-ireland-annual-national-accounts"
+    },
+    {
       "id": "damodaran-historical-returns",
       "title": "Aswath Damodaran, historical returns on stocks, bonds and bills, 1928-2025 (January 2026 update), Wayback Machine capture",
       "publisher": "Aswath Damodaran, NYU Stern; capture by the Internet Archive",

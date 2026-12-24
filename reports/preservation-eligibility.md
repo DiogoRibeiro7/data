@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **140**
-- Canonical byte-archive eligible: **140**
+- Canonical datasets: **141**
+- Canonical byte-archive eligible: **141**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **220**
+- External sources (metadata-only): **221**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -55,6 +55,7 @@ the recorded upstream licence/terms.
 | `england-dwelling-stock-tenure-2026-12-14` | eligible | allowed | Open Government Licence v3.0 |
 | `ens-stamdataregister-vindkraftanlaeg-2026-12-08` | eligible | allowed | Terms of ens.dk: material other than images may be copied free of charge, with Energistyrelsen named as the source and without altering its content |
 | `european-football-club-control-2026-27` | eligible | allowed | CC BY 4.0 |
+| `eurostat-balanced-economy-measures-2026-12-24` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-bd-9bd-sz-cl-r2-2026-12-17` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-bd-9fh-sz-cl-r2-2026-12-17` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-business-size-self-employment-2026-12-09` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |

@@ -1485,6 +1485,21 @@
       "title": "Who controls Europe's first-division football clubs, 2026/27: big five leagues and Liga Portugal"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eurostat-balanced-economy-measures-2026-12-24",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-balanced-economy-measures-2026-12-24",
+      "replacement_chain": [
+        "eurostat-balanced-economy-measures-2026-12-24"
+      ],
+      "status": "active",
+      "title": "Eurostat: production, national income, consumption and household income for Portugal, Ireland and the EU27, retrieved 24 December 2026"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -3019,8 +3034,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 114,
-    "active_count": 140,
-    "canonical_dataset_count": 140,
+    "active_count": 141,
+    "canonical_dataset_count": 141,
     "current_consumer_relationship_count": 114,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

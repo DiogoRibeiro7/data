@@ -828,6 +828,29 @@
       "path": "datasets/european-football-club-control-2026-27"
     },
     {
+      "id": "eurostat-balanced-economy-measures-2026-12-24",
+      "title": "Eurostat: production, national income, consumption and household income for Portugal, Ireland and the EU27, retrieved 24 December 2026",
+      "description": "Five Eurostat API responses kept byte for byte, for Portugal, Ireland and the EU27 from 1995: GDP and actual individual consumption (nama_10_gdp), the national-accounts population (nama_10_pe), purchasing power parities and volume indices per head for GDP and actual individual consumption on the COICOP 2018 basis (prc_ppp_ind_1, the release of 17 December 2026 that first carries 2025), the primary and secondary income accounts of the total economy and of households (nasa_10_nf_tr) and EU-SILC mean and median equivalised income (ilc_di03). Inputs of the chapter on GDP, national income and household consumption in the book A Balanced Economy for Portugal. Snapshotted because the API serves only the current vintage.",
+      "domain": [
+        "national-accounts",
+        "purchasing-power-parities",
+        "income-distribution",
+        "portugal",
+        "ireland"
+      ],
+      "snapshot": "API responses retrieved 2026-12-24 with scripts/acquire_eurostat_balanced_economy_measures.py; manifest SHA-256 bbbb5d34447fca7700d01f78c777083ac09d080f49f0a92d57e4d84a4d4fc650",
+      "source": {
+        "publisher": "Eurostat (European Commission)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-balanced-economy-measures-2026-12-24"
+    },
+    {
       "id": "eurostat-bd-9bd-sz-cl-r2-2026-12-17",
       "title": "Eurostat business demography by size class and NACE Rev. 2 activity (bd_9bd_sz_cl_r2, 2004-2020): enterprise births and the number of each birth cohort still active one to five years later (snapshot 2026-12-17)",
       "description": "Exact upstream files behind the external reference eurostat-business-demography, downloaded on 2026-12-17 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
