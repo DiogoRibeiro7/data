@@ -1,0 +1,25 @@
+schema_version: 1
+status: external-reference
+id: cso-ireland-annual-national-accounts
+title: "Central Statistics Office (Ireland): Annual National Accounts, GNI* and de-globalised results"
+publisher: "Central Statistics Office (Ireland)"
+source_url: "https://www.cso.ie/en/releasesandpublications/ep/p-ana/annualnationalaccounts2025/gniandde-globalisedresults/"
+license:
+  name: "CSO rights and permissions, Creative Commons Attribution 4.0 (CC BY 4.0)"
+  url: "https://www.cso.ie/en/aboutus/whoweare/copyrightpolicy/"
+redistribution: allowed
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: allowed
+  attribution_required: true
+  note: >-
+    Annual National Accounts 2025, published 2 July 2026. Table 2.1 gives
+    gross national income and modified gross national income (GNI*) at
+    current prices: GNI* EUR 333,971 million in 2025 (EUR 321,636 million in
+    2024), 55.4 per cent of GDP. The PxStat API (ws.cso.ie, table NA001) was
+    not reachable from the acquisition environment, so no response is
+    mirrored. A consumer that uses the 2025 value records it as a constant
+    with this citation; the release page remains the byte source.
+consumers:
+  - medium-research-lab
