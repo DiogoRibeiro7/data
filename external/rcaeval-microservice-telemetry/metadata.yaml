@@ -1,0 +1,29 @@
+schema_version: 1
+status: external-reference
+id: rcaeval-microservice-telemetry
+title: "RCAEval microservice root-cause analysis benchmark (author's Parquet distribution)"
+publisher: "Luan Pham, Hongyu Zhang, Huong Ha, Flora Salim and Xiuzhen Zhang (RCAEval)"
+source_url: "https://huggingface.co/datasets/phamquiluan/RCAEval"
+doi: "10.5281/zenodo.14590730"
+source_commit: "8b6c06a7a15bcecdbf70b611a13b789c5925dc17"
+source_path: "cases.parquet"
+license:
+  name: "MIT (explicitly declared on the author's dataset card)"
+  url: "https://huggingface.co/datasets/phamquiluan/RCAEval#license"
+redistribution: allowed
+storage: authoritative-upstream
+usage:
+  storage: authoritative-upstream
+  redistribution: allowed
+  attribution_required: true
+  note: >-
+    Author-distributed Parquet representation of controlled fault-injection telemetry from
+    microservice testbeds. The case index identifies the benchmark suite, system, repetition,
+    injection time, availability of each telemetry modality and labelled faulty service.
+    For the first planned analysis select RE2-OB only, obtain its case index and required
+    telemetry files from the exact Hugging Face revision, verify their bytes and record
+    per-file SHA-256 digests and schema/coverage before any analytical use. No telemetry
+    bytes are mirrored here. Preserve the MIT terms and cite Pham et al. (WWW 2025) and
+    the original dataset DOI. Do not treat case directory names, root_cause_service,
+    fault or root_cause.txt as observable prediction features.
+consumers: []
