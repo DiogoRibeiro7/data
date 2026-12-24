@@ -25,6 +25,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "b804da98ea5e0b6b729a18cd1810be1841c2b478",
+      "consumer_id": "data-platform-lab",
+      "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+      "dataset_id": "eurostat-balanced-economy-measures-2026-12-24",
+      "evidence_url": "https://github.com/DiogoRibeiro7/data-platform-lab/blob/b804da98ea5e0b6b729a18cd1810be1841c2b478/configs/research-ingest/balanced-economy.recipe.json",
+      "path": "datasets/eurostat-balanced-economy-measures-2026-12-24/raw/nama_10_gdp_pt_ie_eu27.json",
+      "registry_commit": "4c78ae5be7b0b9049e7746ce8f2e630d8a580134",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "2cf29d5f0b7da4ebe99a36320686c8963fd60722f1a8efe46841345fb37a6579",
+      "status": "active"
+    },
+    {
       "consumer_commit": "eacbbd719a18b03d4899e21af42794b11562486c",
       "consumer_id": "data-platform-lab",
       "consumer_repository": "DiogoRibeiro7/data-platform-lab",
@@ -1102,6 +1114,18 @@
       "registry_commit": "d88265c8dd15011d4bba234732017719a1bf9737",
       "registry_repository": "DiogoRibeiro7/data",
       "sha256": "568329ce538bce561efaa519d9463fdc8ff84f9604bbcc7d831554045d84d974",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "bdae4a396e950a266a9b478dfc161e72ddcd0ee3",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-balanced-economy-measures-2026-12-24",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/bdae4a396e950a266a9b478dfc161e72ddcd0ee3/studies/economics/balanced-economy-portugal/parts/production-income-consumption/README.md",
+      "path": "datasets/eurostat-balanced-economy-measures-2026-12-24/raw/nama_10_gdp_pt_ie_eu27.json",
+      "registry_commit": "4c78ae5be7b0b9049e7746ce8f2e630d8a580134",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "2cf29d5f0b7da4ebe99a36320686c8963fd60722f1a8efe46841345fb37a6579",
       "status": "active"
     },
     {

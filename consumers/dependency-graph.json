@@ -22,6 +22,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "eurostat-balanced-economy-measures-2026-12-24",
+          "path": "datasets/eurostat-balanced-economy-measures-2026-12-24/raw/nama_10_gdp_pt_ie_eu27.json",
+          "registry_commit": "4c78ae5be7b0b9049e7746ce8f2e630d8a580134",
+          "sha256": "2cf29d5f0b7da4ebe99a36320686c8963fd60722f1a8efe46841345fb37a6579",
+          "status": "active"
+        },
+        {
           "dataset_id": "eurostat-business-size-self-employment-2026-12-09",
           "path": "datasets/eurostat-business-size-self-employment-2026-12-09/raw/sbs_sc_ind_r2.json",
           "registry_commit": "ce3b7ef13c641df0fcdd5c2447df0e64c6801325",
@@ -667,6 +674,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "eurostat-balanced-economy-measures-2026-12-24",
+          "path": "datasets/eurostat-balanced-economy-measures-2026-12-24/raw/nama_10_gdp_pt_ie_eu27.json",
+          "registry_commit": "4c78ae5be7b0b9049e7746ce8f2e630d8a580134",
+          "sha256": "2cf29d5f0b7da4ebe99a36320686c8963fd60722f1a8efe46841345fb37a6579",
+          "status": "active"
+        },
+        {
           "dataset_id": "eurostat-bd-9bd-sz-cl-r2-2026-12-17",
           "path": "datasets/eurostat-bd-9bd-sz-cl-r2-2026-12-17/raw/bd_9bd_sz_cl_r2_cohorts.json",
           "registry_commit": "fa4cf9ad4ffcef7e46110edcf91e147ee10aa9be",
@@ -1089,6 +1103,26 @@
           "path": "datasets/european-football-club-control-2026-27/raw/clubs.csv",
           "registry_commit": "34be2dd6c3b4417707b4738b4d4195bc4955ca79",
           "sha256": "16bb039d4d02f3f4c6902d50427f8661600020cb5d5cdd91cfb07869ba0f50d8",
+          "status": "active"
+        }
+      ]
+    },
+    "eurostat-balanced-economy-measures-2026-12-24": {
+      "consumers": [
+        {
+          "consumer_id": "data-platform-lab",
+          "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+          "path": "datasets/eurostat-balanced-economy-measures-2026-12-24/raw/nama_10_gdp_pt_ie_eu27.json",
+          "registry_commit": "4c78ae5be7b0b9049e7746ce8f2e630d8a580134",
+          "sha256": "2cf29d5f0b7da4ebe99a36320686c8963fd60722f1a8efe46841345fb37a6579",
+          "status": "active"
+        },
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/eurostat-balanced-economy-measures-2026-12-24/raw/nama_10_gdp_pt_ie_eu27.json",
+          "registry_commit": "4c78ae5be7b0b9049e7746ce8f2e630d8a580134",
+          "sha256": "2cf29d5f0b7da4ebe99a36320686c8963fd60722f1a8efe46841345fb37a6579",
           "status": "active"
         }
       ]

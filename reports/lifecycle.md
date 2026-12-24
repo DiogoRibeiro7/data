@@ -8,8 +8,8 @@ and the committed consumer catalog. Do not edit it by hand.
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **114**
-- Current consumer relationships: **114**
+- Active consumer relationships: **116**
+- Current consumer relationships: **116**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -59,7 +59,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `england-dwelling-stock-tenure-2026-12-14` | active | -- | england-dwelling-stock-tenure-2026-12-14 | 0 | 0 |
 | `ens-stamdataregister-vindkraftanlaeg-2026-12-08` | active | -- | ens-stamdataregister-vindkraftanlaeg-2026-12-08 | 0 | 0 |
 | `european-football-club-control-2026-27` | active | -- | european-football-club-control-2026-27 | 1 | 0 |
-| `eurostat-balanced-economy-measures-2026-12-24` | active | -- | eurostat-balanced-economy-measures-2026-12-24 | 0 | 0 |
+| `eurostat-balanced-economy-measures-2026-12-24` | active | -- | eurostat-balanced-economy-measures-2026-12-24 | 2 | 0 |
 | `eurostat-bd-9bd-sz-cl-r2-2026-12-17` | active | -- | eurostat-bd-9bd-sz-cl-r2-2026-12-17 | 1 | 0 |
 | `eurostat-bd-9fh-sz-cl-r2-2026-12-17` | active | -- | eurostat-bd-9fh-sz-cl-r2-2026-12-17 | 1 | 0 |
 | `eurostat-business-size-self-employment-2026-12-09` | active | -- | eurostat-business-size-self-employment-2026-12-09 | 2 | 0 |
@@ -173,6 +173,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | --- | --- | --- | --- | --- |
 | `city-wage-cost-global` | `ons-gross-median-weekly-pay` | current | `ons-gross-median-weekly-pay` | -- |
 | `data-platform-lab` | `ecb-banking-concentration-2026-12-09` | current | `ecb-banking-concentration-2026-12-09` | -- |
+| `data-platform-lab` | `eurostat-balanced-economy-measures-2026-12-24` | current | `eurostat-balanced-economy-measures-2026-12-24` | -- |
 | `data-platform-lab` | `eurostat-business-size-self-employment-2026-12-09` | current | `eurostat-business-size-self-employment-2026-12-09` | -- |
 | `data-platform-lab` | `eurostat-debt-adjustment-incidence-2026-12-01` | current | `eurostat-debt-adjustment-incidence-2026-12-01` | -- |
 | `data-platform-lab` | `eurostat-government-spending-gdp-2026-11-28` | current | `eurostat-government-spending-gdp-2026-11-28` | -- |
@@ -263,6 +264,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-research-lab` | `ec-weekly-oil-bulletin-2026-12-08` | current | `ec-weekly-oil-bulletin-2026-12-08` | -- |
 | `medium-research-lab` | `ecb-banking-concentration-2026-12-09` | current | `ecb-banking-concentration-2026-12-09` | -- |
 | `medium-research-lab` | `ecb-euro-reference-rates-2025-year-end-2026-12-11` | current | `ecb-euro-reference-rates-2025-year-end-2026-12-11` | -- |
+| `medium-research-lab` | `eurostat-balanced-economy-measures-2026-12-24` | current | `eurostat-balanced-economy-measures-2026-12-24` | -- |
 | `medium-research-lab` | `eurostat-bd-9bd-sz-cl-r2-2026-12-17` | current | `eurostat-bd-9bd-sz-cl-r2-2026-12-17` | -- |
 | `medium-research-lab` | `eurostat-bd-9fh-sz-cl-r2-2026-12-17` | current | `eurostat-bd-9fh-sz-cl-r2-2026-12-17` | -- |
 | `medium-research-lab` | `eurostat-business-size-self-employment-2026-12-09` | current | `eurostat-business-size-self-employment-2026-12-09` | -- |
