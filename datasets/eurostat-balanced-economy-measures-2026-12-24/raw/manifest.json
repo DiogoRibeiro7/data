@@ -1,0 +1,57 @@
+{
+  "files": [
+    {
+      "bytes": 6561,
+      "dataset": "nama_10_gdp",
+      "non_null_observations": 186,
+      "path": "nama_10_gdp_pt_ie_eu27.json",
+      "retrieved_utc": "2026-12-24T12:13:20.190942+00:00",
+      "sha256": "2cf29d5f0b7da4ebe99a36320686c8963fd60722f1a8efe46841345fb37a6579",
+      "source_updated": "2026-12-23T11:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&geo=PT&geo=IE&geo=EU27_2020&unit=CP_MEUR&na_item=B1GQ&na_item=P41&sinceTimePeriod=1995"
+    },
+    {
+      "bytes": 5012,
+      "dataset": "nama_10_pe",
+      "non_null_observations": 93,
+      "path": "nama_10_pe_pt_ie_eu27.json",
+      "retrieved_utc": "2026-12-24T12:13:20.558275+00:00",
+      "sha256": "589fc0710a3bc717f060f0d55560edc6668abb347599ac05d696d7a7697813ea",
+      "source_updated": "2026-12-18T11:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pe?format=JSON&lang=EN&geo=PT&geo=IE&geo=EU27_2020&unit=THS_PER&na_item=POP_NC&sinceTimePeriod=1995"
+    },
+    {
+      "bytes": 8208,
+      "dataset": "prc_ppp_ind_1",
+      "non_null_observations": 372,
+      "path": "prc_ppp_ind_1_pt_ie_eu27.json",
+      "retrieved_utc": "2026-12-24T12:13:21.231737+00:00",
+      "sha256": "5ce55a36be1646ad735b267baab8e1d4fb650dfe20996cd19ecb3aac62143ce3",
+      "source_updated": "2026-12-17T11:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_ppp_ind_1?format=JSON&lang=EN&geo=PT&geo=IE&geo=EU27_2020&indic_ppp=PPP_EU27_2020&indic_ppp=VI_PPS_EU27_2020_HAB&ppp_cat18=GDP&ppp_cat18=A01&sinceTimePeriod=1995"
+    },
+    {
+      "bytes": 26806,
+      "dataset": "nasa_10_nf_tr",
+      "non_null_observations": 1661,
+      "path": "nasa_10_nf_tr_pt_ie_eu27.json",
+      "retrieved_utc": "2026-12-24T12:13:21.730021+00:00",
+      "sha256": "2767e842b11c015bda91da67185213c5dee2fc098288327fba0696e6a8ef24d7",
+      "source_updated": "2026-11-16T23:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nasa_10_nf_tr?format=JSON&lang=EN&geo=PT&geo=IE&geo=EU27_2020&unit=CP_MEUR&sector=S1&sector=S14_S15&na_item=B5G&na_item=B6G&na_item=D1&na_item=D4&na_item=D42&sinceTimePeriod=1995"
+    },
+    {
+      "bytes": 8104,
+      "dataset": "ilc_di03",
+      "non_null_observations": 308,
+      "path": "ilc_di03_pt_ie_eu27.json",
+      "retrieved_utc": "2026-12-24T12:13:22.448456+00:00",
+      "sha256": "8ba3ddbbbb61c8e3e907214c3a3cc8a405b1e787ad75efb1421d1f917bbb6aa0",
+      "source_updated": "2026-12-08T23:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_di03?format=JSON&lang=EN&geo=PT&geo=IE&geo=EU27_2020&age=TOTAL&sex=T&statinfo=MED_EI&statinfo=MEAN_EI&unit=PPS&unit=EUR&sinceTimePeriod=1995"
+    }
+  ],
+  "reuse_policy": "https://ec.europa.eu/eurostat/help/copyright-notice",
+  "source": "Eurostat",
+  "status": "candidate-not-canonical"
+}

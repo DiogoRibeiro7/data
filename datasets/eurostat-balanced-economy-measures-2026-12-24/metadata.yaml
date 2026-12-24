@@ -1,0 +1,86 @@
+schema_version: 1
+id: eurostat-balanced-economy-measures-2026-12-24
+title: 'Eurostat: production, national income, consumption and household income for Portugal, Ireland and the EU27,
+  retrieved 24 December 2026'
+description: 'Five Eurostat API responses kept byte for byte, for Portugal, Ireland and the EU27 from 1995: GDP and
+  actual individual consumption (nama_10_gdp), the national-accounts population (nama_10_pe), purchasing power parities
+  and volume indices per head for GDP and actual individual consumption on the COICOP 2018 basis (prc_ppp_ind_1, the
+  release of 17 December 2026 that first carries 2025), the primary and secondary income accounts of the total
+  economy and of households (nasa_10_nf_tr) and EU-SILC mean and median equivalised income (ilc_di03). Inputs of the
+  chapter on GDP, national income and household consumption in the book A Balanced Economy for Portugal.
+  Snapshotted because the API serves only the current vintage.'
+domain:
+- national-accounts
+- purchasing-power-parities
+- income-distribution
+- portugal
+- ireland
+source:
+  publisher: Eurostat (European Commission)
+  url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data
+  retrieved_at: '2026-12-24'
+  snapshot: API responses retrieved 2026-12-24 with scripts/acquire_eurostat_balanced_economy_measures.py; manifest
+    SHA-256 bbbb5d34447fca7700d01f78c777083ac09d080f49f0a92d57e4d84a4d4fc650
+license:
+  name: Eurostat free re-use policy (Commission Decision 2011/833/EU)
+  url: https://ec.europa.eu/eurostat/help/copyright-notice
+  redistribution: allowed
+citation:
+  text: Eurostat, datasets nama_10_gdp, nama_10_pe, prc_ppp_ind_1, nasa_10_nf_tr and ilc_di03, retrieved 24 December
+    2026.
+  url: https://ec.europa.eu/eurostat/data/database
+files:
+- path: raw/nama_10_gdp_pt_ie_eu27.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 2cf29d5f0b7da4ebe99a36320686c8963fd60722f1a8efe46841345fb37a6579
+  source_updated: '2026-12-23T11:00:00+0100'
+  notes: 'GDP (B1GQ) and actual individual consumption (P41), current prices, million euro. Exact API response, 6561 bytes, 186 observations.
+    URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&geo=PT&geo=IE&geo=EU27_2020&unit=CP_MEUR&na_item=B1GQ&na_item=P41&sinceTimePeriod=1995. Upstream update timestamp 2026-12-23T11:00:00+0100.'
+- path: raw/nama_10_pe_pt_ie_eu27.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 589fc0710a3bc717f060f0d55560edc6668abb347599ac05d696d7a7697813ea
+  source_updated: '2026-12-18T11:00:00+0100'
+  notes: 'Total population, national concept (POP_NC), thousands. Exact API response, 5012 bytes, 93 observations.
+    URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pe?format=JSON&lang=EN&geo=PT&geo=IE&geo=EU27_2020&unit=THS_PER&na_item=POP_NC&sinceTimePeriod=1995. Upstream update timestamp 2026-12-18T11:00:00+0100.'
+- path: raw/prc_ppp_ind_1_pt_ie_eu27.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 5ce55a36be1646ad735b267baab8e1d4fb650dfe20996cd19ecb3aac62143ce3
+  source_updated: '2026-12-17T11:00:00+0100'
+  notes: 'Purchasing power parities (PPP_EU27_2020) and volume indices per head (VI_PPS_EU27_2020_HAB) for GDP and actual individual consumption (A01), COICOP 2018 basis. Exact API response, 8208 bytes, 372 observations.
+    URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_ppp_ind_1?format=JSON&lang=EN&geo=PT&geo=IE&geo=EU27_2020&indic_ppp=PPP_EU27_2020&indic_ppp=VI_PPS_EU27_2020_HAB&ppp_cat18=GDP&ppp_cat18=A01&sinceTimePeriod=1995. Upstream update timestamp 2026-12-17T11:00:00+0100.'
+- path: raw/nasa_10_nf_tr_pt_ie_eu27.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 2767e842b11c015bda91da67185213c5dee2fc098288327fba0696e6a8ef24d7
+  source_updated: '2026-11-16T23:00:00+0100'
+  notes: 'Sector accounts, total economy (S1) and households (S14_S15): B5G, B6G, D1, D4 and D42, paid and received, current prices, million euro. Exact API response, 26806 bytes, 1661 observations.
+    URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nasa_10_nf_tr?format=JSON&lang=EN&geo=PT&geo=IE&geo=EU27_2020&unit=CP_MEUR&sector=S1&sector=S14_S15&na_item=B5G&na_item=B6G&na_item=D1&na_item=D4&na_item=D42&sinceTimePeriod=1995. Upstream update timestamp 2026-11-16T23:00:00+0100.'
+- path: raw/ilc_di03_pt_ie_eu27.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 8ba3ddbbbb61c8e3e907214c3a3cc8a405b1e787ad75efb1421d1f917bbb6aa0
+  source_updated: '2026-12-08T23:00:00+0100'
+  notes: 'EU-SILC mean (MEAN_EI) and median (MED_EI) equivalised net income, total population, in PPS and euro. Exact API response, 8104 bytes, 308 observations.
+    URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_di03?format=JSON&lang=EN&geo=PT&geo=IE&geo=EU27_2020&age=TOTAL&sex=T&statinfo=MED_EI&statinfo=MEAN_EI&unit=PPS&unit=EUR&sinceTimePeriod=1995. Upstream update timestamp 2026-12-08T23:00:00+0100.'
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: bbbb5d34447fca7700d01f78c777083ac09d080f49f0a92d57e4d84a4d4fc650
+  notes: 'Acquisition manifest written by scripts/acquire_eurostat_balanced_economy_measures.py: URL, size, SHA-256,
+    upstream update and retrieval time of every file.'
+lineage: []
