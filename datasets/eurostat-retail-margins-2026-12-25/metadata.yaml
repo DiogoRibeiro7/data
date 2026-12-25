@@ -1,0 +1,66 @@
+schema_version: 1
+id: eurostat-retail-margins-2026-12-25
+title: 'Eurostat structural business statistics: turnover, purchases, value added, operating surplus and pay in
+  retail, wholesale and food manufacturing, Portugal, Spain, France, Italy, Germany, Poland and the EU27, retrieved
+  25 December 2026'
+description: 'Two Eurostat API responses kept byte for byte. sbs_ovw_act (from 2021, European business statistics
+  regulation) for retail (G47, G471, G4711), wholesale (G46, G463), food and beverage manufacturing (C10, C11) and
+  the total business economy (B-S_X_O_S94), and sbs_na_dt_r2 (2008-2020) for the same trade activities, with net
+  turnover, purchases for resale, gross margin on goods for resale, value added, gross operating surplus, gross
+  operating rate, share of operating surplus in value added, personnel costs, wages, employment, enterprises and
+  gross investment. Inputs of the chapter on profit margins and returns on capital in the book A Balanced Economy
+  for Portugal. Snapshotted because the existing size-class snapshot holds no operating surplus or purchases and
+  the API serves only the current vintage.'
+domain:
+- economics
+- business-structure
+- retail
+- agriculture-food
+- portugal
+- eu
+source:
+  publisher: Eurostat (European Commission)
+  url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data
+  retrieved_at: '2026-12-25'
+  snapshot: API responses retrieved 2026-12-25 with scripts/acquire_eurostat_retail_margins.py; manifest SHA-256
+    438a97006339b341d2bf7a5430d39644345cee4e4e33927c0d52f405b4c37b15
+license:
+  name: Eurostat free re-use policy (Commission Decision 2011/833/EU)
+  url: https://ec.europa.eu/eurostat/help/copyright-notice
+  redistribution: allowed
+citation:
+  text: Eurostat, datasets sbs_ovw_act and sbs_na_dt_r2, retrieved 25 December 2026.
+  url: https://ec.europa.eu/eurostat/data/database
+files:
+- path: raw/sbs_ovw_act_trade_food.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 5830065561c710ed94df1cca3676bb6f5b86afde14c194d85a60cf8b831d0f10
+  source_updated: '2026-09-30T11:00:00+0200'
+  notes: 'Exact API response (JSON-stat 2.0), 53984 bytes, 3082 observations, 2021-2024. Activities G47, G471,
+    G4711, G46, G463, C10, C11 and B-S_X_O_S94; indicators NETTUR_MEUR, PUR_RS_MEUR, GM_GD_RS_MEUR, AV_MEUR,
+    GOS_MEUR, GOR_PC, GOS_AV_PC, EXPN_SAL_BEN_MEUR, WAGE_MEUR, EMP_NR, SAL_NR, SAL_FTE_NR, ENT_NR, GRSINV_TNCA_MEUR;
+    geo PT, ES, FR, IT, DE, PL, EU27_2020. Breaks with the 2008-2020 table. URL in raw/manifest.json. Upstream update
+    timestamp 2026-09-30T11:00:00+0200.'
+- path: raw/sbs_na_dt_r2_trade.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: d0df745db30308d5c274d1841349997b7d6e2688ee29bd781e4475a305febf51
+  source_updated: '2024-03-01T23:00:00+0100'
+  notes: 'Exact API response (JSON-stat 2.0), 93967 bytes, 5849 observations, 2008-2020 (EU27_2020 from 2011).
+    Activities G47, G471, G4711, G46, G463; indicators V11110, V12110, V12130, V12150, V12170, V13120, V13310,
+    V13320, V15110, V16110, V16130, V16140, V92110, V92113; same seven areas. URL in raw/manifest.json. Upstream
+    update timestamp 2024-03-01T23:00:00+0100.'
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 438a97006339b341d2bf7a5430d39644345cee4e4e33927c0d52f405b4c37b15
+  notes: 'Acquisition manifest written by scripts/acquire_eurostat_retail_margins.py: URL, size, SHA-256,
+    upstream update and retrieval time.'
+lineage: []

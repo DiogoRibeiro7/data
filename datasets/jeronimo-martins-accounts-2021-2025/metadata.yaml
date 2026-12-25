@@ -1,0 +1,47 @@
+schema_version: 1
+id: jeronimo-martins-accounts-2021-2025
+title: 'Jeronimo Martins SGPS: consolidated five-year accounts 2021-2025 and segment accounts 2022-2025,
+  including Pingo Doce and Recheio in Portugal, transcribed from the 2025 and 2023 annual reports'
+description: 'One long table compiled by hand on 25 December 2026, every row with its source page and table. The
+  group''s five-year management balance sheet, income statement and market ratios (2021-2025), selected lines of
+  the 2025 consolidated balance sheet, operating result and cash flow (2025 and 2024), and the audited segment
+  note (net sales, inter-segment and external sales, EBITDA, depreciation, EBIT, total assets, total liabilities
+  and capital expenditure) for 2022-2025, with Portugal Retail (Pingo Doce), Portugal Cash and Carry (Recheio),
+  Poland Retail (Biedronka) and the other segments. Inputs of the chapter on profit margins and returns on capital
+  in the book A Balanced Economy for Portugal.'
+domain:
+- corporate-accounts
+- retail
+- agriculture-food
+- portugal
+source:
+  publisher: Jeronimo Martins SGPS, S.A. (annual reports 2025 and 2023), compiled by Diogo Ribeiro
+  url: https://reports.jeronimomartins.com/annual-report/2025/
+  retrieved_at: '2026-12-25'
+  snapshot: Values as printed in the HTML editions of the annual reports, read on 25 December 2026; every row names
+    the page and table
+license:
+  name: Facts from the cited annual reports with attribution; compilation under CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+  redistribution: allowed
+citation:
+  text: 'Ribeiro, D. (2026). Jeronimo Martins SGPS: consolidated and segment accounts 2021-2025, transcribed from the
+    2025 and 2023 annual reports. DiogoRibeiro7/data, dataset jeronimo-martins-accounts-2021-2025. CC BY 4.0.'
+  url: https://github.com/DiogoRibeiro7/data/tree/main/datasets/jeronimo-martins-accounts-2021-2025
+files:
+- path: raw/accounts.csv
+  role: raw
+  format: csv
+  encoding: utf-8
+  sha256: 59fe3dc99019486dfe02c358f4ecd6b9989cc895d85c98d796ddd55c3aa1cd8f
+  row_count: 396
+  column_count: 9
+  notes: 'Long format, one value per row: entity, segment (Group for consolidated figures, otherwise the segment
+    name of the note), year, item, value, unit (EUR million unless EUR, shares), source_url, source_table and note.
+    Negative values follow the reports (costs, cash in the net debt build-up, negative working capital). Each year
+    is taken from the latest report that prints it, so 2022 and 2023 segment rows come from the 2023 report and are
+    not restated. Transcription checked by internal sums: invested capital, net debt, EBIT, EBT and net income
+    reconcile with their components, segment columns sum to the totals within 2 (published rounding: segment sales
+    in 2025 sum to 35,993 against 35,991, and the 2023 net debt build-up to 2,095 against 2,097), and segment assets
+    minus liabilities equal total equity.'
+lineage: []
