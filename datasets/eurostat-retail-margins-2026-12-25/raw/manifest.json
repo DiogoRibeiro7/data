@@ -1,0 +1,27 @@
+{
+  "files": [
+    {
+      "bytes": 53984,
+      "dataset": "sbs_ovw_act",
+      "non_null_observations": 3082,
+      "path": "sbs_ovw_act_trade_food.json",
+      "retrieved_utc": "2026-12-25T09:46:03.759735+00:00",
+      "sha256": "5830065561c710ed94df1cca3676bb6f5b86afde14c194d85a60cf8b831d0f10",
+      "source_updated": "2026-09-30T11:00:00+0200",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_ovw_act?format=JSON&lang=EN&geo=PT&geo=ES&geo=FR&geo=IT&geo=DE&geo=PL&geo=EU27_2020&nace_r2=G47&nace_r2=G471&nace_r2=G4711&nace_r2=G46&nace_r2=G463&nace_r2=C10&nace_r2=C11&nace_r2=B-S_X_O_S94&indic_sbs=NETTUR_MEUR&indic_sbs=PUR_RS_MEUR&indic_sbs=GM_GD_RS_MEUR&indic_sbs=AV_MEUR&indic_sbs=GOS_MEUR&indic_sbs=GOR_PC&indic_sbs=GOS_AV_PC&indic_sbs=EXPN_SAL_BEN_MEUR&indic_sbs=WAGE_MEUR&indic_sbs=EMP_NR&indic_sbs=SAL_NR&indic_sbs=SAL_FTE_NR&indic_sbs=ENT_NR&indic_sbs=GRSINV_TNCA_MEUR&sinceTimePeriod=2021"
+    },
+    {
+      "bytes": 93967,
+      "dataset": "sbs_na_dt_r2",
+      "non_null_observations": 5849,
+      "path": "sbs_na_dt_r2_trade.json",
+      "retrieved_utc": "2026-12-25T09:46:05.542395+00:00",
+      "sha256": "d0df745db30308d5c274d1841349997b7d6e2688ee29bd781e4475a305febf51",
+      "source_updated": "2024-03-01T23:00:00+0100",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_na_dt_r2?format=JSON&lang=EN&geo=PT&geo=ES&geo=FR&geo=IT&geo=DE&geo=PL&geo=EU27_2020&nace_r2=G47&nace_r2=G471&nace_r2=G4711&nace_r2=G46&nace_r2=G463&indic_sb=V11110&indic_sb=V12110&indic_sb=V12130&indic_sb=V12150&indic_sb=V12170&indic_sb=V13120&indic_sb=V13310&indic_sb=V13320&indic_sb=V15110&indic_sb=V16110&indic_sb=V16130&indic_sb=V16140&indic_sb=V92110&indic_sb=V92113&sinceTimePeriod=2008"
+    }
+  ],
+  "reuse_policy": "https://ec.europa.eu/eurostat/help/copyright-notice",
+  "source": "Eurostat",
+  "status": "candidate-not-canonical"
+}
