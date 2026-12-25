@@ -8,8 +8,8 @@ and the committed consumer catalog. Do not edit it by hand.
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **116**
-- Current consumer relationships: **116**
+- Active consumer relationships: **119**
+- Current consumer relationships: **119**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -63,7 +63,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-bd-9bd-sz-cl-r2-2026-12-17` | active | -- | eurostat-bd-9bd-sz-cl-r2-2026-12-17 | 1 | 0 |
 | `eurostat-bd-9fh-sz-cl-r2-2026-12-17` | active | -- | eurostat-bd-9fh-sz-cl-r2-2026-12-17 | 1 | 0 |
 | `eurostat-business-size-self-employment-2026-12-09` | active | -- | eurostat-business-size-self-employment-2026-12-09 | 2 | 0 |
-| `eurostat-comext-wine-footwear-exports-2026-12-24` | active | -- | eurostat-comext-wine-footwear-exports-2026-12-24 | 0 | 0 |
+| `eurostat-comext-wine-footwear-exports-2026-12-24` | active | -- | eurostat-comext-wine-footwear-exports-2026-12-24 | 2 | 0 |
 | `eurostat-debt-adjustment-incidence-2026-12-01` | active | -- | eurostat-debt-adjustment-incidence-2026-12-01 | 3 | 0 |
 | `eurostat-engel-basic-needs-2026-12-06` | active | -- | eurostat-engel-basic-needs-2026-12-06 | 1 | 0 |
 | `eurostat-eu-convergence-education` | active | -- | eurostat-eu-convergence-education | 1 | 0 |
@@ -87,7 +87,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-regional-employment-pt-2026-12-01` | active | -- | eurostat-regional-employment-pt-2026-12-01 | 1 | 0 |
 | `eurostat-rrf-government-flows-2026-12-01` | active | -- | eurostat-rrf-government-flows-2026-12-01 | 1 | 0 |
 | `eurostat-services-energy-time` | active | -- | eurostat-services-energy-time | 2 | 0 |
-| `eurostat-services-relative-prices` | active | -- | eurostat-services-relative-prices | 2 | 0 |
+| `eurostat-services-relative-prices` | active | -- | eurostat-services-relative-prices | 3 | 0 |
 | `eurostat-unemployment-gross-debt-2026-12-08` | active | -- | eurostat-unemployment-gross-debt-2026-12-08 | 2 | 0 |
 | `eurostat-urban-audit-cities-fuas-2026-12-01` | active | -- | eurostat-urban-audit-cities-fuas-2026-12-01 | 1 | 0 |
 | `eurostat-wages-house-prices-2026-12-07` | active | -- | eurostat-wages-house-prices-2026-12-07 | 2 | 0 |
@@ -176,6 +176,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `data-platform-lab` | `ecb-banking-concentration-2026-12-09` | current | `ecb-banking-concentration-2026-12-09` | -- |
 | `data-platform-lab` | `eurostat-balanced-economy-measures-2026-12-24` | current | `eurostat-balanced-economy-measures-2026-12-24` | -- |
 | `data-platform-lab` | `eurostat-business-size-self-employment-2026-12-09` | current | `eurostat-business-size-self-employment-2026-12-09` | -- |
+| `data-platform-lab` | `eurostat-comext-wine-footwear-exports-2026-12-24` | current | `eurostat-comext-wine-footwear-exports-2026-12-24` | -- |
 | `data-platform-lab` | `eurostat-debt-adjustment-incidence-2026-12-01` | current | `eurostat-debt-adjustment-incidence-2026-12-01` | -- |
 | `data-platform-lab` | `eurostat-government-spending-gdp-2026-11-28` | current | `eurostat-government-spending-gdp-2026-11-28` | -- |
 | `data-platform-lab` | `eurostat-services-energy-time` | current | `eurostat-services-energy-time` | -- |
@@ -269,12 +270,14 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-research-lab` | `eurostat-bd-9bd-sz-cl-r2-2026-12-17` | current | `eurostat-bd-9bd-sz-cl-r2-2026-12-17` | -- |
 | `medium-research-lab` | `eurostat-bd-9fh-sz-cl-r2-2026-12-17` | current | `eurostat-bd-9fh-sz-cl-r2-2026-12-17` | -- |
 | `medium-research-lab` | `eurostat-business-size-self-employment-2026-12-09` | current | `eurostat-business-size-self-employment-2026-12-09` | -- |
+| `medium-research-lab` | `eurostat-comext-wine-footwear-exports-2026-12-24` | current | `eurostat-comext-wine-footwear-exports-2026-12-24` | -- |
 | `medium-research-lab` | `eurostat-debt-adjustment-incidence-2026-12-01` | current | `eurostat-debt-adjustment-incidence-2026-12-01` | -- |
 | `medium-research-lab` | `eurostat-government-spending-gdp-2026-11-28` | current | `eurostat-government-spending-gdp-2026-11-28` | -- |
 | `medium-research-lab` | `eurostat-hicp-constant-tax-2026-12-08` | current | `eurostat-hicp-constant-tax-2026-12-08` | -- |
 | `medium-research-lab` | `eurostat-lfsi-long-q-2026-12-16` | current | `eurostat-lfsi-long-q-2026-12-16` | -- |
 | `medium-research-lab` | `eurostat-payroll-contribution-shift-2026-12-08` | current | `eurostat-payroll-contribution-shift-2026-12-08` | -- |
 | `medium-research-lab` | `eurostat-portugal-population-revision-2026-12-05` | current | `eurostat-portugal-population-revision-2026-12-05` | -- |
+| `medium-research-lab` | `eurostat-services-relative-prices` | current | `eurostat-services-relative-prices` | -- |
 | `medium-research-lab` | `eurostat-unemployment-gross-debt-2026-12-08` | current | `eurostat-unemployment-gross-debt-2026-12-08` | -- |
 | `medium-research-lab` | `eurostat-wages-house-prices-2026-12-07` | current | `eurostat-wages-house-prices-2026-12-07` | -- |
 | `medium-research-lab` | `fdic-bankfind-institutions-failures-2026-12-11` | current | `fdic-bankfind-institutions-failures-2026-12-11` | -- |

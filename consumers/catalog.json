@@ -49,6 +49,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "4dbd557281325d99027004742cad740518e2d11e",
+      "consumer_id": "data-platform-lab",
+      "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+      "dataset_id": "eurostat-comext-wine-footwear-exports-2026-12-24",
+      "evidence_url": "https://github.com/DiogoRibeiro7/data-platform-lab/blob/4dbd557281325d99027004742cad740518e2d11e/configs/research-ingest/balanced-economy-prices.recipe.json",
+      "path": "datasets/eurostat-comext-wine-footwear-exports-2026-12-24/raw/ds045409_wine_footwear_exports.json",
+      "registry_commit": "c65f37fcb806748c5f86d43cdb072bef38d29f80",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "8f0d469dbebf838500c8495c600f1f3d8ca9fd2c5a94ca7ae825b93080de18b7",
+      "status": "active"
+    },
+    {
       "consumer_commit": "2c2858e45c62808c7f95599e41562185b75a0f7f",
       "consumer_id": "data-platform-lab",
       "consumer_repository": "DiogoRibeiro7/data-platform-lab",
@@ -1165,6 +1177,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "9bf9c61f4b74bbdfb86549b9f4dd6968ceca56ce",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-comext-wine-footwear-exports-2026-12-24",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/9bf9c61f4b74bbdfb86549b9f4dd6968ceca56ce/studies/economics/balanced-economy-portugal/parts/productivity-prices/README.md",
+      "path": "datasets/eurostat-comext-wine-footwear-exports-2026-12-24/raw/ds045409_wine_footwear_exports.json",
+      "registry_commit": "c65f37fcb806748c5f86d43cdb072bef38d29f80",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "8f0d469dbebf838500c8495c600f1f3d8ca9fd2c5a94ca7ae825b93080de18b7",
+      "status": "active"
+    },
+    {
       "consumer_commit": "5b365c589c24efdc6715feaa4055fba38e41ad21",
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
@@ -1234,6 +1258,18 @@
       "registry_commit": "2a486a24f5c19fc8ed3ef7499c3624c0fd8a42fd",
       "registry_repository": "DiogoRibeiro7/data",
       "sha256": "a4742ba511fcbc141d1d907bcda1ee0b276496eb5745f32b57e7ed87ed6ecbde",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "9bf9c61f4b74bbdfb86549b9f4dd6968ceca56ce",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-services-relative-prices",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/9bf9c61f4b74bbdfb86549b9f4dd6968ceca56ce/studies/economics/balanced-economy-portugal/parts/productivity-prices/README.md",
+      "path": "datasets/eurostat-services-relative-prices/raw/nama_10_a64.json",
+      "registry_commit": "c65f37fcb806748c5f86d43cdb072bef38d29f80",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "11ee27e6a719fc8a255c7b48ddae42c3301e0632578191e5e7545c0b2602a8c4",
       "status": "active"
     },
     {

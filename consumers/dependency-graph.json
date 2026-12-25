@@ -36,6 +36,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "eurostat-comext-wine-footwear-exports-2026-12-24",
+          "path": "datasets/eurostat-comext-wine-footwear-exports-2026-12-24/raw/ds045409_wine_footwear_exports.json",
+          "registry_commit": "c65f37fcb806748c5f86d43cdb072bef38d29f80",
+          "sha256": "8f0d469dbebf838500c8495c600f1f3d8ca9fd2c5a94ca7ae825b93080de18b7",
+          "status": "active"
+        },
+        {
           "dataset_id": "eurostat-debt-adjustment-incidence-2026-12-01",
           "path": "datasets/eurostat-debt-adjustment-incidence-2026-12-01/raw/prc_hicp_aind.json",
           "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
@@ -702,6 +709,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "eurostat-comext-wine-footwear-exports-2026-12-24",
+          "path": "datasets/eurostat-comext-wine-footwear-exports-2026-12-24/raw/ds045409_wine_footwear_exports.json",
+          "registry_commit": "c65f37fcb806748c5f86d43cdb072bef38d29f80",
+          "sha256": "8f0d469dbebf838500c8495c600f1f3d8ca9fd2c5a94ca7ae825b93080de18b7",
+          "status": "active"
+        },
+        {
           "dataset_id": "eurostat-debt-adjustment-incidence-2026-12-01",
           "path": "datasets/eurostat-debt-adjustment-incidence-2026-12-01/raw/prc_hicp_aind.json",
           "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
@@ -741,6 +755,13 @@
           "path": "datasets/eurostat-portugal-population-revision-2026-12-05/raw/demo_gind_pt.json",
           "registry_commit": "2a486a24f5c19fc8ed3ef7499c3624c0fd8a42fd",
           "sha256": "a4742ba511fcbc141d1d907bcda1ee0b276496eb5745f32b57e7ed87ed6ecbde",
+          "status": "active"
+        },
+        {
+          "dataset_id": "eurostat-services-relative-prices",
+          "path": "datasets/eurostat-services-relative-prices/raw/nama_10_a64.json",
+          "registry_commit": "c65f37fcb806748c5f86d43cdb072bef38d29f80",
+          "sha256": "11ee27e6a719fc8a255c7b48ddae42c3301e0632578191e5e7545c0b2602a8c4",
           "status": "active"
         },
         {
@@ -1171,6 +1192,26 @@
         }
       ]
     },
+    "eurostat-comext-wine-footwear-exports-2026-12-24": {
+      "consumers": [
+        {
+          "consumer_id": "data-platform-lab",
+          "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+          "path": "datasets/eurostat-comext-wine-footwear-exports-2026-12-24/raw/ds045409_wine_footwear_exports.json",
+          "registry_commit": "c65f37fcb806748c5f86d43cdb072bef38d29f80",
+          "sha256": "8f0d469dbebf838500c8495c600f1f3d8ca9fd2c5a94ca7ae825b93080de18b7",
+          "status": "active"
+        },
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/eurostat-comext-wine-footwear-exports-2026-12-24/raw/ds045409_wine_footwear_exports.json",
+          "registry_commit": "c65f37fcb806748c5f86d43cdb072bef38d29f80",
+          "sha256": "8f0d469dbebf838500c8495c600f1f3d8ca9fd2c5a94ca7ae825b93080de18b7",
+          "status": "active"
+        }
+      ]
+    },
     "eurostat-debt-adjustment-incidence-2026-12-01": {
       "consumers": [
         {
@@ -1486,6 +1527,14 @@
           "consumer_repository": "DiogoRibeiro7/Medium-Blog",
           "path": "datasets/eurostat-services-relative-prices/raw/nama_10_a64.json",
           "registry_commit": "61f630990532bd6bcf6793621d6646d50be23d5c",
+          "sha256": "11ee27e6a719fc8a255c7b48ddae42c3301e0632578191e5e7545c0b2602a8c4",
+          "status": "active"
+        },
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/eurostat-services-relative-prices/raw/nama_10_a64.json",
+          "registry_commit": "c65f37fcb806748c5f86d43cdb072bef38d29f80",
           "sha256": "11ee27e6a719fc8a255c7b48ddae42c3301e0632578191e5e7545c0b2602a8c4",
           "status": "active"
         }
