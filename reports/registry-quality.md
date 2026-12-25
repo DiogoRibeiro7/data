@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **142**
-- Canonical files: **1100**
-- Files with verified SHA-256: **1100**
-- Canonical datasets with complete licence metadata: **142**
+- Canonical datasets: **144**
+- Canonical files: **1104**
+- Files with verified SHA-256: **1104**
+- Canonical datasets with complete licence metadata: **144**
 
 ## External sources
 
@@ -117,8 +117,8 @@ External source usage annotations:
 - Pinned contracts: **119 / 119**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **100**
-- Canonical datasets with zero active consumers: **42**
-- Canonical dataset adoption coverage: **70%**
+- Canonical datasets with zero active consumers: **44**
+- Canonical dataset adoption coverage: **69%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -134,10 +134,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **142**
-- Added since baseline: **140**
+- Current canonical datasets: **144**
+- Added since baseline: **142**
 - Added with active consumers: **98**
-- Added with exemptions: **47**
+- Added with exemptions: **49**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -206,6 +206,7 @@ Datasets added since baseline:
 - `eurostat-portugal-population-revision-2026-12-05`
 - `eurostat-power-sector-co2-crf1a1a-2026-12-08`
 - `eurostat-regional-employment-pt-2026-12-01`
+- `eurostat-retail-margins-2026-12-25`
 - `eurostat-rrf-government-flows-2026-12-01`
 - `eurostat-services-energy-time`
 - `eurostat-services-relative-prices`
@@ -226,6 +227,7 @@ Datasets added since baseline:
 - `ine-portugal-municipal-population-2023`
 - `ine-portugal-new-lease-rents`
 - `irs-soi-state-migration-2015-2024`
+- `jeronimo-martins-accounts-2021-2025`
 - `low-carbon-london-dtou-price-schedule-2013-2026-12-07`
 - `maddison-project-database-2023`
 - `mastr-solar-units-extract-2026-10-01`
@@ -305,10 +307,12 @@ Adoption exemptions:
 - `ens-stamdataregister-vindkraftanlaeg-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/12e82b56cc0b195da6d3d5049d02353fb8bf0121/data_sources/wind-farm-ageing.json. medium-blog/wind-farm-ageing switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-farmland-tenure-prices-accounts-2026-12-11`: Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `eurostat-power-sector-co2-crf1a1a-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/97a9c8949e144e37b4eb1b5515f2a08a5531622f/acquisitions/contracts/eurostat-power-sector-co2-crf1a1a-2026-12-08.json. medium-blog/carbon-pricing-power-emissions switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `eurostat-retail-margins-2026-12-25`: Acquired on 2026-12-25 for the margins-and-returns part of the companion study of the book A Balanced Economy for Portugal (medium-research-lab, studies/economics/balanced-economy-portugal), which follows this registration and the platform curation merge. Remove this exemption when consumers/ records the merged registry commit, the consumer commit and the SHA-256 of the file it reads.
 - `fhfa-state-all-transactions-hpi-2026-12-09`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
 - `geonames-cities15000-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/346d606647741ec3fb46b3c2bd0eb029161a5412/data_sources/geonames-cities15000.json. medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `ine-portugal-new-lease-rents`: Source promotion precedes the planned data-platform-lab INE adapter. The reviewed contract is pinned at cf1bd2f9de0ecdc95e6f1390c185f00b08df84db (https://github.com/DiogoRibeiro7/data-platform-lab/pull/106); it is not an implemented consumer. Remove this exemption when the platform registers its actual implementation commit, merged registry commit, canonical paths and all source hashes.
 - `irs-soi-state-migration-2015-2024`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
+- `jeronimo-martins-accounts-2021-2025`: Compiled on 2026-12-25 for the margins-and-returns part of the companion study of the book A Balanced Economy for Portugal (medium-research-lab, studies/economics/balanced-economy-portugal), which follows this registration and the platform curation merge. Remove this exemption when consumers/ records the merged registry commit, the consumer commit and the SHA-256 of the file it reads.
 - `low-carbon-london-dtou-price-schedule-2013-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/ef0cf54706fda0798ba75d3e076b1127156a05dd/data_sources/dynamic-pricing-london.json. medium-blog/dynamic-pricing-london switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `maddison-project-database-2023`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/28bd6dcb2b9d424b300d9d9520d696aeb683a9fc/acquisitions/contracts/maddison-project-database-2023.json. portugal-living-standards-reassessment, medium-blog/growth-finite-world, medium-blog/estado-novo-legacy switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `mastr-solar-units-extract-2026-10-01`: Extracted on 2026-12-08 from the Marktstammdatenregister export of 1 October 2026 and listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/bb9e82fcf499cf8c1458522fdb5e7f31b28fbe43/data_sources/rooftop-solar-diffusion.json. medium-blog/rooftop-solar-diffusion reads these files. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.

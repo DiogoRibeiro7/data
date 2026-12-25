@@ -1403,6 +1403,30 @@
       "path": "datasets/eurostat-regional-employment-pt-2026-12-01"
     },
     {
+      "id": "eurostat-retail-margins-2026-12-25",
+      "title": "Eurostat structural business statistics: turnover, purchases, value added, operating surplus and pay in retail, wholesale and food manufacturing, Portugal, Spain, France, Italy, Germany, Poland and the EU27, retrieved 25 December 2026",
+      "description": "Two Eurostat API responses kept byte for byte. sbs_ovw_act (from 2021, European business statistics regulation) for retail (G47, G471, G4711), wholesale (G46, G463), food and beverage manufacturing (C10, C11) and the total business economy (B-S_X_O_S94), and sbs_na_dt_r2 (2008-2020) for the same trade activities, with net turnover, purchases for resale, gross margin on goods for resale, value added, gross operating surplus, gross operating rate, share of operating surplus in value added, personnel costs, wages, employment, enterprises and gross investment. Inputs of the chapter on profit margins and returns on capital in the book A Balanced Economy for Portugal. Snapshotted because the existing size-class snapshot holds no operating surplus or purchases and the API serves only the current vintage.",
+      "domain": [
+        "economics",
+        "business-structure",
+        "retail",
+        "agriculture-food",
+        "portugal",
+        "eu"
+      ],
+      "snapshot": "API responses retrieved 2026-12-25 with scripts/acquire_eurostat_retail_margins.py; manifest SHA-256 438a97006339b341d2bf7a5430d39644345cee4e4e33927c0d52f405b4c37b15",
+      "source": {
+        "publisher": "Eurostat (European Commission)",
+        "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
+      },
+      "license": {
+        "name": "Eurostat free re-use policy (Commission Decision 2011/833/EU)",
+        "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/eurostat-retail-margins-2026-12-25"
+    },
+    {
       "id": "eurostat-rrf-government-flows-2026-12-01",
       "title": "Eurostat: Recovery and Resilience Facility in government accounts - funds received and expenditure financed (gov_rrf_fa, gov_rrf_use)",
       "description": "Two exact JSON-stat responses from Eurostat on the Recovery and Resilience Facility as recorded in government finance statistics, every member state and the EU, 2020-2025. gov_rrf_fa gives funds received and the resulting financial positions, gov_rrf_use the government expenditure the funds financed, both split into grants and loans and expressed in million euro, % of GDP and % of each country's allocation. No transformation.",
@@ -1834,6 +1858,28 @@
         "redistribution": "allowed"
       },
       "path": "datasets/irs-soi-state-migration-2015-2024"
+    },
+    {
+      "id": "jeronimo-martins-accounts-2021-2025",
+      "title": "Jeronimo Martins SGPS: consolidated five-year accounts 2021-2025 and segment accounts 2022-2025, including Pingo Doce and Recheio in Portugal, transcribed from the 2025 and 2023 annual reports",
+      "description": "One long table compiled by hand on 25 December 2026, every row with its source page and table. The group's five-year management balance sheet, income statement and market ratios (2021-2025), selected lines of the 2025 consolidated balance sheet, operating result and cash flow (2025 and 2024), and the audited segment note (net sales, inter-segment and external sales, EBITDA, depreciation, EBIT, total assets, total liabilities and capital expenditure) for 2022-2025, with Portugal Retail (Pingo Doce), Portugal Cash and Carry (Recheio), Poland Retail (Biedronka) and the other segments. Inputs of the chapter on profit margins and returns on capital in the book A Balanced Economy for Portugal.",
+      "domain": [
+        "corporate-accounts",
+        "retail",
+        "agriculture-food",
+        "portugal"
+      ],
+      "snapshot": "Values as printed in the HTML editions of the annual reports, read on 25 December 2026; every row names the page and table",
+      "source": {
+        "publisher": "Jeronimo Martins SGPS, S.A. (annual reports 2025 and 2023), compiled by Diogo Ribeiro",
+        "url": "https://reports.jeronimomartins.com/annual-report/2025/"
+      },
+      "license": {
+        "name": "Facts from the cited annual reports with attribution; compilation under CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/jeronimo-martins-accounts-2021-2025"
     },
     {
       "id": "low-carbon-london-dtou-price-schedule-2013-2026-12-07",

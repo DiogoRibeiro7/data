@@ -1915,6 +1915,21 @@
       "title": "Eurostat employed persons aged 15-74 by NUTS 2 region, Portugal, Grande Lisboa and Península de Setúbal (snapshot 2026-12-01)"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "eurostat-retail-margins-2026-12-25",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "eurostat-retail-margins-2026-12-25",
+      "replacement_chain": [
+        "eurostat-retail-margins-2026-12-25"
+      ],
+      "status": "active",
+      "title": "Eurostat structural business statistics: turnover, purchases, value added, operating surplus and pay in retail, wholesale and food manufacturing, Portugal, Spain, France, Italy, Germany, Poland and the EU27, retrieved 25 December 2026"
+    },
+    {
       "active_consumer_count": 1,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -2213,6 +2228,21 @@
       ],
       "status": "active",
       "title": "IRS SOI state migration, filing-year pairs 2015–2016 to 2023–2024"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "jeronimo-martins-accounts-2021-2025",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "jeronimo-martins-accounts-2021-2025",
+      "replacement_chain": [
+        "jeronimo-martins-accounts-2021-2025"
+      ],
+      "status": "active",
+      "title": "Jeronimo Martins SGPS: consolidated five-year accounts 2021-2025 and segment accounts 2022-2025, including Pingo Doce and Recheio in Portugal, transcribed from the 2025 and 2023 annual reports"
     },
     {
       "active_consumer_count": 0,
@@ -3089,8 +3119,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 119,
-    "active_count": 142,
-    "canonical_dataset_count": 142,
+    "active_count": 144,
+    "canonical_dataset_count": 144,
     "current_consumer_relationship_count": 119,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

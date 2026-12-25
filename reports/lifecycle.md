@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **142**
-- Active: **142**
+- Canonical datasets: **144**
+- Active: **144**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -85,6 +85,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-portugal-population-revision-2026-12-05` | active | -- | eurostat-portugal-population-revision-2026-12-05 | 2 | 0 |
 | `eurostat-power-sector-co2-crf1a1a-2026-12-08` | active | -- | eurostat-power-sector-co2-crf1a1a-2026-12-08 | 0 | 0 |
 | `eurostat-regional-employment-pt-2026-12-01` | active | -- | eurostat-regional-employment-pt-2026-12-01 | 1 | 0 |
+| `eurostat-retail-margins-2026-12-25` | active | -- | eurostat-retail-margins-2026-12-25 | 0 | 0 |
 | `eurostat-rrf-government-flows-2026-12-01` | active | -- | eurostat-rrf-government-flows-2026-12-01 | 1 | 0 |
 | `eurostat-services-energy-time` | active | -- | eurostat-services-energy-time | 2 | 0 |
 | `eurostat-services-relative-prices` | active | -- | eurostat-services-relative-prices | 3 | 0 |
@@ -105,6 +106,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `ine-portugal-municipal-population-2023` | active | -- | ine-portugal-municipal-population-2023 | 1 | 0 |
 | `ine-portugal-new-lease-rents` | active | -- | ine-portugal-new-lease-rents | 0 | 0 |
 | `irs-soi-state-migration-2015-2024` | active | -- | irs-soi-state-migration-2015-2024 | 0 | 0 |
+| `jeronimo-martins-accounts-2021-2025` | active | -- | jeronimo-martins-accounts-2021-2025 | 0 | 0 |
 | `low-carbon-london-dtou-price-schedule-2013-2026-12-07` | active | -- | low-carbon-london-dtou-price-schedule-2013-2026-12-07 | 0 | 0 |
 | `maddison-project-database-2023` | active | -- | maddison-project-database-2023 | 1 | 0 |
 | `mastr-solar-units-extract-2026-10-01` | active | -- | mastr-solar-units-extract-2026-10-01 | 0 | 0 |

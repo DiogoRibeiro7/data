@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **142**
-- Canonical byte-archive eligible: **142**
+- Canonical datasets: **144**
+- Canonical byte-archive eligible: **144**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **222**
 - Legacy packages (metadata-only): **2**
@@ -81,6 +81,7 @@ the recorded upstream licence/terms.
 | `eurostat-portugal-population-revision-2026-12-05` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-power-sector-co2-crf1a1a-2026-12-08` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-regional-employment-pt-2026-12-01` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
+| `eurostat-retail-margins-2026-12-25` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-rrf-government-flows-2026-12-01` | eligible | allowed | Eurostat statistical data reuse policy (attribution required) |
 | `eurostat-services-energy-time` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
 | `eurostat-services-relative-prices` | eligible | allowed | Eurostat free re-use policy (Commission Decision 2011/833/EU) |
@@ -101,6 +102,7 @@ the recorded upstream licence/terms.
 | `ine-portugal-municipal-population-2023` | eligible | allowed | CC BY 4.0 (INE statistical information) |
 | `ine-portugal-new-lease-rents` | eligible | allowed | CC BY 4.0 (INE statistical information) |
 | `irs-soi-state-migration-2015-2024` | eligible | allowed | U.S. federal government work (public domain) |
+| `jeronimo-martins-accounts-2021-2025` | eligible | allowed | Facts from the cited annual reports with attribution; compilation under CC BY 4.0 |
 | `low-carbon-london-dtou-price-schedule-2013-2026-12-07` | eligible | allowed | CC BY 4.0 |
 | `maddison-project-database-2023` | eligible | allowed | CC BY 4.0 (Maddison Project Database 2023) |
 | `mastr-solar-units-extract-2026-10-01` | eligible | allowed | Datenlizenz Deutschland - Namensnennung - Version 2.0 (dl-de/by-2-0) |
