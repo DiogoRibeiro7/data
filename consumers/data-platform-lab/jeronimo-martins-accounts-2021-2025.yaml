@@ -1,0 +1,19 @@
+schema_version: 1
+status: active
+consumer_id: data-platform-lab
+consumer_repository: DiogoRibeiro7/data-platform-lab
+dataset_id: jeronimo-martins-accounts-2021-2025
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: ea354a56eb81c61332d82c9ef5a34c57098166a9
+path: datasets/jeronimo-martins-accounts-2021-2025/raw/accounts.csv
+sha256: 59fe3dc99019486dfe02c358f4ecd6b9989cc895d85c98d796ddd55c3aa1cd8f
+consumer_commit: afaee21cfdb771731272284d27b6e0a5a1c80fad
+evidence_url: https://github.com/DiogoRibeiro7/data-platform-lab/blob/afaee21cfdb771731272284d27b6e0a5a1c80fad/configs/research-ingest/balanced-economy-margins.recipe.json
+notes: The research-ingest job balanced-economy-margins pins this registry commit and curates
+  the transcribed accounts, every row and note, with the csv adapter into the Silver table
+  balanced-economy-margins.jm_accounts (396 rows). A local run of the platform's curation and
+  archive preview with its locked dependencies gave curation manifest
+  9f61d49ed6d2db061330000c71cba85cde22819d5ae0f117e07722af54ce768e and archive catalogue
+  a3849417fbc27bf1a47c9c3de67732802df043c624046139834b107844b6e941, merged in platform pull request 234. Hosted R2 publication is not attested by this
+  record.

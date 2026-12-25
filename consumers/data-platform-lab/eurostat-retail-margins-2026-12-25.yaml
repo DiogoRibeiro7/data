@@ -1,0 +1,23 @@
+schema_version: 1
+status: active
+consumer_id: data-platform-lab
+consumer_repository: DiogoRibeiro7/data-platform-lab
+dataset_id: eurostat-retail-margins-2026-12-25
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: ea354a56eb81c61332d82c9ef5a34c57098166a9
+path: datasets/eurostat-retail-margins-2026-12-25/raw/sbs_ovw_act_trade_food.json
+sha256: 5830065561c710ed94df1cca3676bb6f5b86afde14c194d85a60cf8b831d0f10
+consumer_commit: afaee21cfdb771731272284d27b6e0a5a1c80fad
+evidence_url: https://github.com/DiogoRibeiro7/data-platform-lab/blob/afaee21cfdb771731272284d27b6e0a5a1c80fad/configs/research-ingest/balanced-economy-margins.recipe.json
+notes: The research-ingest job balanced-economy-margins pins this registry commit and curates
+  both Eurostat responses of this dataset, as published, with the reviewed jsonstat adapter
+  into the Silver tables balanced-economy-margins.sbs_ovw_act (3,108 cells) and
+  balanced-economy-margins.sbs_na_dt_r2 (5,895 cells, from
+  sbs_na_dt_r2_trade.json, SHA-256
+  d0df745db30308d5c274d1841349997b7d6e2688ee29bd781e4475a305febf51). The path in this record
+  is representative. A local run of the platform's curation and archive preview with its
+  locked dependencies gave curation manifest
+  9f61d49ed6d2db061330000c71cba85cde22819d5ae0f117e07722af54ce768e and archive catalogue
+  a3849417fbc27bf1a47c9c3de67732802df043c624046139834b107844b6e941, merged in platform pull request 234. Hosted R2 publication is not attested by this
+  record.

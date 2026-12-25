@@ -1,0 +1,20 @@
+schema_version: 1
+status: active
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+dataset_id: jeronimo-martins-accounts-2021-2025
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: ea354a56eb81c61332d82c9ef5a34c57098166a9
+path: datasets/jeronimo-martins-accounts-2021-2025/raw/accounts.csv
+sha256: 59fe3dc99019486dfe02c358f4ecd6b9989cc895d85c98d796ddd55c3aa1cd8f
+consumer_commit: 707aaed879c75b8a766a4bfcdfc262817c327341
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/blob/707aaed879c75b8a766a4bfcdfc262817c327341/studies/economics/balanced-economy-portugal/parts/margins-returns/README.md
+notes: Indirect consumption through the platform. Study economics/balanced-economy-portugal,
+  part margins-returns, reads the file of this dataset as the table
+  balanced-economy-margins.jm_accounts, curated by data-platform-lab job
+  balanced-economy-margins from registry commit ea354a5. The part's article-data.json pins the
+  table by catalogue SHA-256 a3849417fbc27bf1a47c9c3de67732802df043c624046139834b107844b6e941 and Parquet SHA-256
+  b08b9ede66da3ceb16cec64c25a8073884de9c82fefaf91940d2630757d75fd8. The runner run and its
+  byte-identical replay are at source commit 33b5c01, merged in lab pull request 129. Hosted R2
+  publication of the table is not attested by this record.
