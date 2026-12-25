@@ -1,0 +1,22 @@
+schema_version: 1
+status: active
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+dataset_id: eurostat-comext-wine-footwear-exports-2026-12-24
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: c65f37fcb806748c5f86d43cdb072bef38d29f80
+path: datasets/eurostat-comext-wine-footwear-exports-2026-12-24/raw/ds045409_wine_footwear_exports.json
+sha256: 8f0d469dbebf838500c8495c600f1f3d8ca9fd2c5a94ca7ae825b93080de18b7
+consumer_commit: 9bf9c61f4b74bbdfb86549b9f4dd6968ceca56ce
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/blob/9bf9c61f4b74bbdfb86549b9f4dd6968ceca56ce/studies/economics/balanced-economy-portugal/parts/productivity-prices/README.md
+notes: Indirect consumption through the platform. Study economics/balanced-economy-portugal,
+  part productivity-prices, reads the file of this dataset as the table
+  balanced-economy-prices.comext_exports, curated by data-platform-lab job
+  balanced-economy-prices from registry commit c65f37f. The part's article-data.json pins
+  the table by catalogue SHA-256
+  80a56376497281eaba5645a8e57ede5c1d7b6df81a3914e7113ff32dd2f22fac and Parquet SHA-256
+  b12852071d517e075a35c1897b8fccac8467adf3d0f2ebd94dd96383cfd24656. The runner run and its
+  byte-identical replay are at source commit 9ea86ce, with publication/run-manifest.json and
+  publication.json as evidence, merged in lab pull request 126. Hosted R2 publication of the
+  table is not attested by this record.
