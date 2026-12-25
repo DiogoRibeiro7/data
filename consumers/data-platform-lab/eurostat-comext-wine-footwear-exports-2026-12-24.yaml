@@ -1,0 +1,20 @@
+schema_version: 1
+status: active
+consumer_id: data-platform-lab
+consumer_repository: DiogoRibeiro7/data-platform-lab
+dataset_id: eurostat-comext-wine-footwear-exports-2026-12-24
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: c65f37fcb806748c5f86d43cdb072bef38d29f80
+path: datasets/eurostat-comext-wine-footwear-exports-2026-12-24/raw/ds045409_wine_footwear_exports.json
+sha256: 8f0d469dbebf838500c8495c600f1f3d8ca9fd2c5a94ca7ae825b93080de18b7
+consumer_commit: 4dbd557281325d99027004742cad740518e2d11e
+evidence_url: https://github.com/DiogoRibeiro7/data-platform-lab/blob/4dbd557281325d99027004742cad740518e2d11e/configs/research-ingest/balanced-economy-prices.recipe.json
+notes: The research-ingest job balanced-economy-prices pins this registry commit and curates
+  the Comext DS-045409 response of this dataset, as published, into the Silver table
+  balanced-economy-prices.comext_exports (832 rows) with the reviewed jsonstat adapter. The
+  same job curates nama_10_a64 and nama_10_a64_e from eurostat-services-relative-prices. A
+  local run of the platform's curation and archive preview with its locked dependencies
+  gave curation manifest 3346bafb7fd434ddd2f369414f195600d473b0780c17af535850a4358a1bd7d2
+  and archive catalogue 80a56376497281eaba5645a8e57ede5c1d7b6df81a3914e7113ff32dd2f22fac,
+  merged in platform pull request 232. Hosted R2 publication is not attested by this record.

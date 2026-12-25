@@ -194,10 +194,6 @@
     {
       "dataset_id": "world-bank-wdi-european-paradox-market-outcomes-2026-12-23",
       "rationale": "Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation."
-    },
-    {
-      "dataset_id": "eurostat-comext-wine-footwear-exports-2026-12-24",
-      "rationale": "Acquired on 2026-12-24 for the productivity-and-prices part of the companion study of the book A Balanced Economy for Portugal (medium-research-lab, studies/economics/balanced-economy-portugal), which follows this registration and the platform curation merge. Remove this exemption when consumers/ records the merged registry commit, the consumer commit and the SHA-256 of the file it reads."
     }
   ]
 }
