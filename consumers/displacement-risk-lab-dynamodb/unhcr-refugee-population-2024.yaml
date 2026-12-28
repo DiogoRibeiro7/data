@@ -1,5 +1,5 @@
 schema_version: 1
-status: active
+status: deprecated
 
 consumer_id: displacement-risk-lab-dynamodb
 consumer_repository: DiogoRibeiro7/displacement-risk-lab-dynamodb
@@ -20,3 +20,8 @@ notes: >
   The downstream project provides a checksum-verified immutable UNHCR Global
   Trends 2024 snapshot fetcher alongside its live API helper. Synthetic sample
   fixtures remain local and are not canonical copies.
+
+  Deprecated on 2026-12-28 by the owner. The consumer repository is no longer
+  public, so its commit and evidence can no longer be checked, and the
+  relationship is no longer maintained. The record is kept as history; the pins
+  above describe the relationship as it was.

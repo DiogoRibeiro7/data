@@ -1,5 +1,5 @@
 schema_version: 1
-status: active
+status: deprecated
 
 consumer_id: displacement-risk-lab-dynamodb
 consumer_repository: DiogoRibeiro7/displacement-risk-lab-dynamodb
@@ -20,3 +20,8 @@ notes: >
   Production UCDP ingestion pins the canonical registry commit and verifies the
   archive SHA-256 before writing. Synthetic UCDP-shaped sample files in the
   downstream repository are intentionally not canonical consumers.
+
+  Deprecated on 2026-12-28 by the owner. The consumer repository is no longer
+  public, so its commit and evidence can no longer be checked, and the
+  relationship is no longer maintained. The record is kept as history; the pins
+  above describe the relationship as it was.

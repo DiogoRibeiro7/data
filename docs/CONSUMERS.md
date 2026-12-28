@@ -31,12 +31,16 @@ Each record pins the exact registry commit, canonical path, and SHA-256, and ide
 downstream repository plus evidence of the migration. The central record is validated offline
 against canonical metadata.
 
-The registry currently records four active canonical relationships:
+The first canonical relationships recorded were:
 
 - `DiogoRibeiro7/Medium-Blog` → `online-retail-ii`;
 - `DiogoRibeiro7/city-wage-cost-global` → `ons-gross-median-weekly-pay`;
 - `DiogoRibeiro7/displacement-risk-lab-dynamodb` → `ucdp-ged-25-1`;
 - `DiogoRibeiro7/displacement-risk-lab-dynamodb` → `unhcr-refugee-population-2024`.
+
+The two `displacement-risk-lab-dynamodb` relationships were deprecated on 2026-12-28:
+that repository is no longer public. They are kept as history. The generated catalog
+below lists every relationship with its current status.
 
 Browse the generated [canonical consumer catalog](generated/consumer-catalog.md) or use
 the registry CLI's `consumers`, `consumer`, `used-by`, and `uses` commands.

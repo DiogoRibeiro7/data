@@ -202,6 +202,14 @@
     {
       "dataset_id": "jeronimo-martins-accounts-2021-2025",
       "rationale": "Compiled on 2026-12-25 for the margins-and-returns part of the companion study of the book A Balanced Economy for Portugal (medium-research-lab, studies/economics/balanced-economy-portugal), which follows this registration and the platform curation merge. Remove this exemption when consumers/ records the merged registry commit, the consumer commit and the SHA-256 of the file it reads."
+    },
+    {
+      "dataset_id": "ucdp-ged-25-1",
+      "rationale": "Its only consumer, displacement-risk-lab-dynamodb, was deprecated on 2026-12-28: that repository is no longer public, so the relationship can no longer be checked. The snapshot stays canonical and immutable for reuse. Remove this exemption when a new consumer records the merged registry commit, its own commit and the SHA-256 of the file it reads."
+    },
+    {
+      "dataset_id": "unhcr-refugee-population-2024",
+      "rationale": "Its only consumer, displacement-risk-lab-dynamodb, was deprecated on 2026-12-28: that repository is no longer public, so the relationship can no longer be checked. The snapshot stays canonical and immutable for reuse. Remove this exemption when a new consumer records the merged registry commit, its own commit and the SHA-256 of the file it reads."
     }
   ]
 }
