@@ -1,0 +1,41 @@
+name: Acquire UNSD real manufacturing candidate
+
+# One independent series only; no WDI reacquisition or publication.
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/acquire_unsd_real_manufacturing.py
+      - .github/workflows/acquire-unsd-real-manufacturing.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: unsd-real-manufacturing-candidate
+  cancel-in-progress: false
+
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Validate acquisition logic offline
+        run: python -m unittest discover -s tests -p test_acquire_unsd_real_manufacturing.py -v
+      - name: Retrieve and audit the published manufacturing series
+        run: |
+          python scripts/acquire_unsd_real_manufacturing.py --output "$RUNNER_TEMP/unsd-manufacturing"
+          cat "$RUNNER_TEMP/unsd-manufacturing/manifest.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unsd-real-manufacturing-candidate
+          path: ${{ runner.temp }}/unsd-manufacturing/
+          if-no-files-found: error
+          retention-days: 7
