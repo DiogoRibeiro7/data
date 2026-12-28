@@ -6,7 +6,7 @@ Those records can become stale even when the repository itself does not change. 
 
 - a source URL disappearing;
 - a licence or terms page moving;
-- a pinned GitHub commit no longer resolving;
+- a pinned commit no longer resolving;
 - a DOI failing to resolve;
 - a generated external catalog drifting away from metadata IDs.
 
@@ -47,13 +47,39 @@ A condition indicates that the stored registry claim needs human review.
 Examples:
 
 - HTTP 404 or 410 for a declared source/licence/DOI endpoint;
-- a pinned GitHub commit no longer resolves;
+- a pinned commit no longer resolves;
 - a metadata ID is missing from the external catalog;
 - a catalog ID has no matching metadata directory;
 - a metadata ID does not match its directory;
-- a pinned commit is declared for a source that cannot be mapped to a GitHub repository.
+- a pinned commit is declared but the record names no repository that holds it.
 
 The checker **never edits metadata**. A drift finding is a signal to investigate and open a normal reviewed change.
+
+### Pinned commits
+
+`source_commit` is looked up in the repository that holds it:
+
+- when `source_url` is a GitHub repository, on GitHub (`/commit/<sha>`);
+- when `source_url` is a Hugging Face dataset, through the Hugging Face API
+  (`/api/datasets/<owner>/<name>/revision/<sha>`);
+- otherwise the bytes come from a mirror, such as an R package or a copy of
+  the files in a GitHub project, and `source_url` names the publisher. The
+  record must then contain a GitHub or Hugging Face URL with the exact commit:
+  a raw file URL, a `tree` or `blob` link in its evidence, or a revision link.
+  The first such URL names the repository that is checked.
+
+A commit that no such URL ties to a repository is drift.
+
+### Reviewed transient outage
+
+When a source returns 404 or 410 and review finds no evidence of a move or a
+withdrawal, the record may declare `availability.state: transient-outage` with
+`last_reviewed` and a note. For 90 days after that review a 404 or 410 on the
+source URL is a warning, not drift; the report names the date by which to review
+it again. After 90 days it is drift again, so a lasting outage ends in a recorded
+`moved`, `permanently-unavailable` or `legal-withdrawal` state, or in a new
+review. A missing, invalid or future `last_reviewed` date leaves the 404 as
+drift.
 
 ### Moved source
 
@@ -87,7 +113,7 @@ For each external record, when applicable:
 - `source_url`;
 - licence / terms URL;
 - DOI resolution through `doi.org`;
-- pinned GitHub `source_commit`;
+- pinned `source_commit`, on GitHub or Hugging Face;
 - metadata/catalog ID and path consistency.
 
 The regular repository validator remains responsible for schema validity and generated catalog freshness.

@@ -47,6 +47,19 @@ class PackageMetadataTests(unittest.TestCase):
             expected,
         )
 
+    def test_packaged_schemas_match_their_published_copies(self) -> None:
+        # The validator reads the packaged copy; schemas/ is what records and docs cite.
+        # A field added to only one copy is rejected by the validator or undocumented.
+        for packaged in sorted((ROOT / "src" / "data_registry" / "schemas").glob("*.json")):
+            published = ROOT / "schemas" / packaged.name
+            if not published.is_file():
+                continue
+            with self.subTest(schema=packaged.name):
+                self.assertEqual(
+                    packaged.read_text(encoding="utf-8"),
+                    published.read_text(encoding="utf-8"),
+                )
+
 
 if __name__ == "__main__":
     unittest.main()

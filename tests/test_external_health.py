@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import datetime as dt
 import json
 import sys
 import tempfile
@@ -152,6 +153,182 @@ class ExternalHealthTests(unittest.TestCase):
         )
         pinned = next(item for item in results if item.check == "pinned-commit")
         self.assertEqual(pinned.status, "drift")
+
+    def write_metadata(self, root: Path, **changes: object) -> None:
+        metadata_path = root / "external" / "example" / "metadata.yaml"
+        metadata = yaml.safe_load(metadata_path.read_text(encoding="utf-8"))
+        metadata.update(changes)
+        metadata_path.write_text(
+            yaml.safe_dump(metadata, sort_keys=False),
+            encoding="utf-8",
+        )
+
+    def pinned_result(self, root: Path) -> tuple[HEALTH.CheckResult, list[str]]:
+        seen: list[str] = []
+
+        def opener(request, _timeout):
+            seen.append(request.full_url)
+            return 200
+
+        results = HEALTH.check_external_sources(root, opener=opener)
+        return next(item for item in results if item.check == "pinned-commit"), seen
+
+    def test_mirror_commit_is_checked_in_the_repository_whose_url_names_it(self) -> None:
+        temp, root = self.make_root()
+        self.addCleanup(temp.cleanup)
+        commit = "c" * 40
+        self.write_metadata(
+            root,
+            source_commit=commit,
+            medium_blog={
+                "files": [
+                    {
+                        "path": "external/data.rda",
+                        "url": f"https://raw.githubusercontent.com/mirror/pkg/{commit}/data/data.rda",
+                    }
+                ]
+            },
+        )
+
+        pinned, seen = self.pinned_result(root)
+
+        expected = f"https://github.com/mirror/pkg/commit/{commit}"
+        self.assertEqual((pinned.status, pinned.target), ("healthy", expected))
+        self.assertIn(expected, seen)
+
+    def test_mirror_named_by_an_evidence_tree_link_is_used(self) -> None:
+        temp, root = self.make_root()
+        self.addCleanup(temp.cleanup)
+        commit = "d" * 40
+        self.write_metadata(
+            root,
+            source_commit=commit,
+            resolution={"evidence": [f"https://github.com/mirror/pkg.git/tree/{commit}"]},
+        )
+
+        pinned, _ = self.pinned_result(root)
+
+        self.assertEqual(pinned.target, f"https://github.com/mirror/pkg/commit/{commit}")
+
+    def test_hugging_face_dataset_revision_is_checked(self) -> None:
+        temp, root = self.make_root()
+        self.addCleanup(temp.cleanup)
+        commit = "e" * 40
+        self.write_metadata(
+            root,
+            source_url="https://huggingface.co/datasets/owner/corpus",
+            source_commit=commit,
+        )
+
+        pinned, seen = self.pinned_result(root)
+
+        expected = f"https://huggingface.co/api/datasets/owner/corpus/revision/{commit}"
+        self.assertEqual((pinned.status, pinned.target), ("healthy", expected))
+        self.assertIn(expected, seen)
+
+    def test_hugging_face_mirror_named_by_a_blob_link_is_used(self) -> None:
+        temp, root = self.make_root()
+        self.addCleanup(temp.cleanup)
+        commit = "f" * 40
+        self.write_metadata(
+            root,
+            source_commit=commit,
+            license={
+                "name": "Example licence",
+                "url": f"https://huggingface.co/datasets/owner/corpus/blob/{commit}/README.md",
+            },
+        )
+
+        pinned, _ = self.pinned_result(root)
+
+        self.assertEqual(
+            pinned.target,
+            f"https://huggingface.co/api/datasets/owner/corpus/revision/{commit}",
+        )
+
+    def test_a_url_with_another_commit_does_not_name_the_mirror(self) -> None:
+        temp, root = self.make_root()
+        self.addCleanup(temp.cleanup)
+        commit = "1" * 40
+        self.write_metadata(
+            root,
+            source_commit=commit,
+            resolution={
+                "evidence": [
+                    f"https://github.com/mirror/pkg/tree/{'2' * 40}",
+                    f"https://github.com/mirror/pkg/tree/{commit}0",
+                    f"https://example.test/{commit}",
+                ]
+            },
+        )
+
+        pinned, seen = self.pinned_result(root)
+
+        self.assertEqual((pinned.status, pinned.target), ("drift", commit))
+        self.assertFalse(any("/commit/" in url or "/revision/" in url for url in seen))
+
+    def outage_source_result(
+        self, root: Path, today: dt.date, code: int = 404
+    ) -> HEALTH.CheckResult:
+        def opener(request, _timeout):
+            return code if request.full_url.endswith("/data") else 200
+
+        results = HEALTH.check_external_sources(root, opener=opener, today=today)
+        return next(item for item in results if item.check == "source-url")
+
+    def test_404_during_a_reviewed_transient_outage_is_a_warning(self) -> None:
+        temp, root = self.make_root()
+        self.addCleanup(temp.cleanup)
+        self.write_metadata(
+            root,
+            availability={"state": "transient-outage", "last_reviewed": "2026-12-28"},
+        )
+
+        for code in (404, 410):
+            with self.subTest(code=code):
+                source = self.outage_source_result(root, dt.date(2027, 3, 28), code)
+                self.assertEqual(source.status, "warning")
+                self.assertIn(f"HTTP {code}", source.detail)
+                self.assertIn("review again by 2027-03-28", source.detail)
+
+    def test_404_after_the_outage_review_window_is_drift_again(self) -> None:
+        temp, root = self.make_root()
+        self.addCleanup(temp.cleanup)
+        self.write_metadata(
+            root,
+            availability={"state": "transient-outage", "last_reviewed": dt.date(2026, 12, 28)},
+        )
+
+        source = self.outage_source_result(root, dt.date(2027, 3, 29))
+
+        self.assertEqual(source.status, "drift")
+        self.assertIn("91 days old", source.detail)
+
+    def test_outage_review_date_must_be_valid_and_not_in_the_future(self) -> None:
+        for last_reviewed in ("not-a-date", "2027-01-02", None):
+            with self.subTest(last_reviewed=last_reviewed):
+                temp, root = self.make_root()
+                self.addCleanup(temp.cleanup)
+                availability: dict[str, object] = {"state": "transient-outage"}
+                if last_reviewed is not None:
+                    availability["last_reviewed"] = last_reviewed
+                self.write_metadata(root, availability=availability)
+
+                source = self.outage_source_result(root, dt.date(2027, 1, 1))
+
+                self.assertEqual(source.status, "drift")
+
+    def test_transient_outage_leaves_a_live_source_healthy(self) -> None:
+        temp, root = self.make_root()
+        self.addCleanup(temp.cleanup)
+        self.write_metadata(
+            root,
+            availability={"state": "transient-outage", "last_reviewed": "2026-12-28"},
+        )
+
+        source = self.outage_source_result(root, dt.date(2027, 1, 1), code=200)
+
+        self.assertEqual(source.status, "healthy")
 
     def test_moved_source_checks_replacement_not_old_url(self) -> None:
         temp, root = self.make_root()

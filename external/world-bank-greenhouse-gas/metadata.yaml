@@ -9,6 +9,20 @@ license:
   url: "https://creativecommons.org/licenses/by-nc/4.0/"
 redistribution: noncommercial-with-attribution
 storage: authoritative-upstream-via-world-bank-wdi
+availability:
+  state: transient-outage
+  last_reviewed: 2026-12-28
+  evidence:
+    - "https://github.com/DiogoRibeiro7/data/actions/runs/46810305673"
+    - "https://www.climatewatchdata.org/about/permissions"
+    - "https://www.wri.org/data/climate-watch-historical-emissions-data-countries-us-states-unfccc"
+  note: >-
+    Every Climate Watch page below the home page has returned HTTP 404 since at least
+    2026-12-02, when the monthly source check first reported it. That includes the
+    permissions page that WRI's own dataset page links to. On 2026-12-28 the home page
+    still loaded and the site's application still defined the /ghg-emissions route, and WRI
+    had announced no move or retirement, so the source URL is kept. If the page is still
+    missing at the next review, record the source as moved or permanently unavailable.
 medium_blog:
   world_bank_indicator: "EN.ATM.GHGT.KT.CE"
   world_bank_metadata_url: "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/EN.ATM.GHGT.KT.CE"

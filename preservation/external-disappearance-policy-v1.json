@@ -36,6 +36,8 @@
   "health_mapping": {
     "network_errors_429_5xx": "transient-outage",
     "single_404_or_410_without_committed_disappearance_state": "actionable-drift",
+    "404_or_410_within_90_days_of_a_committed_transient_outage_review": "transient-outage",
+    "404_or_410_more_than_90_days_after_a_committed_transient_outage_review": "actionable-drift",
     "committed_moved_state": "moved",
     "committed_permanently_unavailable_state": "permanently-unavailable",
     "committed_legal_withdrawal_state": "legal-withdrawal"
