@@ -1,8 +1,8 @@
 """Acquire the UNSD manufacturing-only constant-price series for review.
 
-The UNdata record explicitly identifies manufacturing (ISIC D in the source
-classification) and constant 2020 US dollars. Retrieve one published series,
-not the entire national-accounts database. No promotion or cloud writes.
+Use the documented UNSD AMA API for constant 2020 US dollar value added.
+The API returns all activities; retain the exact response and select only
+manufacturing (item 12). No promotion or cloud writes.
 """
 from __future__ import annotations
 
@@ -11,30 +11,45 @@ import csv
 import io
 import json
 import re
-import zipfile
-from datetime import datetime
+import time
+from datetime import UTC, datetime
 from decimal import Decimal, InvalidOperation
-from html.parser import HTMLParser
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from typing import Any
-from urllib.parse import urlencode
+from urllib.error import HTTPError, URLError
+from urllib.request import Request, urlopen
 
-from acquire_innovation_convergence import EU27, fetch, save
+from acquire_innovation_convergence import AGENT, EU27, MAX_BYTES, fetch, save
 
-BASE = "https://data.un.org"
-FILTER = "grID:202;currID:USD;pcFlag:0;itID:12"
-SOURCE = f"{BASE}/Data.aspx?" + urlencode({"d": "SNAAMA", "f": FILTER})
-DOWNLOAD = f"{BASE}/Handlers/DownloadHandler.ashx?" + urlencode(
-    {"DataFilter": FILTER, "DataMartId": "SNAAMA", "Format": "csv", "c": "2,3,5,6"}
-)
-TERMS = f"{BASE}/Host.aspx?Content=UNdataUse"
-FOOTNOTES = f"{BASE}/_Docs/UNdata_footnotes.xlsx"
+BASE = "https://unstats.un.org/unsd/amaapi/api"
+SOURCE = "https://unstats.un.org/unsd/snaama/"
+API_DOCS = "https://unstats.un.org/unsd/amaapi/swagger/index.html"
+SERIES = f"{BASE}/Series/24"
+DOWNLOAD = f"{BASE}/Data/basic/24"
+RELEASE = f"{BASE}/Data/lastupdated"
+FOOTNOTES = f"{BASE}/Data/footnotes"
+TERMS = "https://data.un.org/Host.aspx?Content=UNdataUse"
 START, END = 1995, 2024
 YEARS = set(range(START, END + 1))
-MAX_CSV_BYTES = 16 * 1024 * 1024
+ITEM_ID = 12
+SERIES_ID = 24
+GROUP_ID = 202
 ITEM = "Manufacturing (ISIC D)"
-TITLE = "Gross Value Added by Kind of Economic Activity at constant (2020) prices - US dollars"
+TITLE = "Value Added by Economic Activity, at constant 2020 prices - US Dollars"
+UNIT = "US$"
+# UN M49 codes disambiguate country/area names and fixed membership.
+M49 = {
+    "AUT": 40, "BEL": 56, "BGR": 100, "HRV": 191, "CYP": 196,
+    "CZE": 203, "DNK": 208, "EST": 233, "FIN": 246, "FRA": 250,
+    "DEU": 276, "GRC": 300, "HUN": 348, "IRL": 372, "ITA": 380,
+    "LVA": 428, "LTU": 440, "LUX": 442, "MLT": 470, "NLD": 528,
+    "POL": 616, "PRT": 620, "ROU": 642, "SVK": 703, "SVN": 705,
+    "ESP": 724, "SWE": 752, "CHN": 156, "USA": 840, "GBR": 826,
+    "JPN": 392,
+}
+ISO_BY_M49 = {value: key for key, value in M49.items()}
+COUNTRY_CODES = sorted(ISO_BY_M49)
 # Use publisher labels, not substring matching. In particular, mainland China
 # must not be combined with Hong Kong or Macao, and Europe is not the EU-27.
 COUNTRY_NAMES = {
@@ -53,54 +68,146 @@ COUNTRY_NAMES = {
 TARGETS = tuple(sorted(set(EU27) | {"CHN", "USA", "GBR", "JPN"}))
 
 
-class PageText(HTMLParser):
-    """Extract visible page text for the price-base and release checks."""
-
-    def __init__(self) -> None:
-        super().__init__(convert_charrefs=True)
-        self.parts: list[str] = []
-        self.hidden = 0
-
-    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
-        if tag in {"script", "style"}:
-            self.hidden += 1
-
-    def handle_endtag(self, tag: str) -> None:
-        if tag in {"script", "style"} and self.hidden:
-            self.hidden -= 1
-
-    def handle_data(self, data: str) -> None:
-        if not self.hidden:
-            self.parts.append(data)
+def json_bytes(value: Any) -> bytes:
+    """Encode the precise request body recorded in the candidate."""
+    return json.dumps(value, separators=(",", ":"), allow_nan=False).encode("utf-8")
 
 
-def verify_source_page(raw: bytes) -> str:
-    """Refuse an unexpected indicator, price base or missing release stamp."""
-    parser = PageText()
-    parser.feed(raw.decode("utf-8-sig"))
-    text = " ".join(" ".join(parser.parts).split())
-    if TITLE.casefold() not in text.casefold() or ITEM not in text:
-        raise ValueError("UNdata source page no longer identifies constant 2020 USD manufacturing")
-    dates = set(re.findall(r"Last update in UNdata:\s*(\d{4}/\d{2}/\d{2})", text))
-    if len(dates) != 1:
-        raise ValueError("UNdata release stamp missing or ambiguous")
-    return datetime.strptime(dates.pop(), "%Y/%m/%d").date().isoformat()
+def decode_json(raw: bytes) -> Any:
+    """Decode provider numbers without rounding their decimal representation."""
+    return json.loads(raw, parse_float=Decimal)
 
 
-def extract_csv(raw: bytes) -> tuple[str, bytes]:
-    """Read exactly one bounded CSV member without extracting archive paths."""
-    with zipfile.ZipFile(io.BytesIO(raw)) as archive:
-        members = [entry for entry in archive.infolist() if not entry.is_dir()]
-        if len(members) != 1 or not members[0].filename.lower().endswith(".csv"):
-            raise ValueError("Expected one CSV in UNdata download archive")
-        member = members[0]
-        if not 0 < member.file_size <= MAX_CSV_BYTES:
-            raise ValueError("Unexpected uncompressed CSV size")
-        with archive.open(member) as stream:
-            csv_bytes = stream.read(MAX_CSV_BYTES + 1)
-        if len(csv_bytes) != member.file_size:
-            raise ValueError("CSV size differs from archive declaration")
-        return member.filename, csv_bytes
+def verify_release(raw: bytes) -> str:
+    """Require the documented API release timestamp."""
+    value = decode_json(raw)
+    if not isinstance(value, str) or not re.fullmatch(
+        r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}", value,
+    ):
+        raise ValueError(f"Unexpected UNSD release timestamp: {value!r}")
+    return datetime.fromisoformat(value).isoformat()
+
+
+def verify_series(raw: bytes) -> None:
+    """Reject metadata for a different group, price base or currency."""
+    data = decode_json(raw)
+    expected = {
+        "serieCode": SERIES_ID, "groupId": GROUP_ID, "serieName": TITLE,
+        "unitMeasureType": UNIT,
+    }
+    if not isinstance(data, dict) or any(data.get(k) != v for k, v in expected.items()):
+        raise ValueError("Unexpected UNSD series metadata")
+
+
+def post(url: str, body: bytes) -> tuple[bytes, dict[str, Any]]:
+    """Read the documented query-only POST endpoint with bounded retries."""
+    for attempt in range(3):
+        try:
+            request = Request(url, data=body, headers={
+                "User-Agent": AGENT, "Accept-Encoding": "identity",
+                "Accept": "application/json", "Content-Type": "application/json",
+            })
+            with urlopen(request, timeout=120) as response:
+                raw = response.read(MAX_BYTES + 1)
+                if not 0 < len(raw) <= MAX_BYTES:
+                    raise ValueError(f"Unexpected response size: {url}")
+                if response.headers.get("Content-Encoding", "identity") != "identity":
+                    raise ValueError("Unexpected content encoding")
+                if response.headers.get_content_type() != "application/json":
+                    raise ValueError("Expected UNSD JSON response")
+                return raw, {
+                    "url": url, "response_url": response.geturl(),
+                    "method": "POST", "retrieved_utc": datetime.now(UTC).isoformat(),
+                    "http_last_modified": response.headers.get("Last-Modified"),
+                    "http_etag": response.headers.get("ETag"),
+                    "content_type": response.headers.get("Content-Type"),
+                }
+        except HTTPError as exc:
+            if (exc.code != 429 and not 500 <= exc.code < 600) or attempt == 2:
+                raise
+        except (URLError, TimeoutError, ConnectionError):
+            if attempt == 2:
+                raise
+        time.sleep(2**attempt)
+    raise RuntimeError("Unreachable retry state")
+
+
+def check_country_year(row: dict[str, Any]) -> tuple[int, int]:
+    """Require an explicitly requested country and year, with matching label."""
+    code, year = row.get("countryCode"), row.get("fiscalYear")
+    if type(code) is not int or code not in ISO_BY_M49:
+        raise ValueError(f"Unexpected UNSD M49 code: {code!r}")
+    if type(year) is not int or year not in YEARS:
+        raise ValueError(f"Unexpected UNSD year: {year!r}")
+    if COUNTRY_NAMES.get(row.get("countryName")) != ISO_BY_M49[code]:
+        raise ValueError(f"Unexpected UNSD country label: {row.get('countryName')!r}")
+    return code, year
+
+
+def manufacturing_csv(raw: bytes) -> tuple[bytes, int]:
+    """Select item 12 from the exact published constant-price API response."""
+    rows = decode_json(raw)
+    if not isinstance(rows, list) or not rows:
+        raise ValueError("Expected a nonempty UNSD data array")
+    stream = io.StringIO(newline="")
+    writer = csv.writer(stream, lineterminator="\n")
+    writer.writerow(["Country or Area", "Year", "Item", "Value", "M49 code", "Observation note"])
+    seen: set[tuple[int, int, int]] = set()
+    for row in rows:
+        if not isinstance(row, dict):
+            raise ValueError("Expected UNSD observation object")
+        code, year = check_country_year(row)
+        if (row.get("serieCode"), row.get("serieName"), row.get("unit")) != (
+            SERIES_ID, TITLE, UNIT,
+        ):
+            raise ValueError("Unexpected UNSD observation series or unit")
+        item = row.get("itemId")
+        if type(item) is not int:
+            raise ValueError("Missing or invalid UNSD item ID")
+        key = (code, year, item)
+        if key in seen:
+            raise ValueError(f"Duplicate UNSD API key: {key}")
+        seen.add(key)
+        if item != ITEM_ID:
+            if row.get("itemName") == ITEM:
+                raise ValueError("Manufacturing label attached to another item ID")
+            continue
+        if row.get("itemName") != ITEM:
+            raise ValueError("Unexpected manufacturing label")
+        if "observationValue" not in row:
+            raise ValueError("Manufacturing observation value field missing")
+        value = row["observationValue"]
+        if value is not None and type(value) not in (int, Decimal):
+            raise ValueError("Unexpected manufacturing observation value type")
+        if value is not None:
+            parse_value(str(value))
+        note = row.get("observationNote")
+        if note is not None and not isinstance(note, str):
+            raise ValueError("Unexpected observation note")
+        writer.writerow([row["countryName"], year, ITEM, value, code, note])
+    return stream.getvalue().encode("utf-8"), len(rows)
+
+
+def manufacturing_footnotes(raw: bytes) -> tuple[bytes, int]:
+    """Keep the original footnotes plus a filtered constant-price item slice."""
+    rows = decode_json(raw)
+    if not isinstance(rows, list):
+        raise ValueError("Expected UNSD footnote array")
+    stream = io.StringIO(newline="")
+    writer = csv.writer(stream, lineterminator="\n")
+    writer.writerow(["M49 code", "Country or Area", "Year", "Item", "Footnote"])
+    count = 0
+    for row in rows:
+        if not isinstance(row, dict):
+            raise ValueError("Expected UNSD footnote object")
+        code, year = check_country_year(row)
+        if row.get("groupID") != GROUP_ID or row.get("itemId") != ITEM_ID:
+            continue
+        if row.get("itemName") != ITEM or not isinstance(row.get("footnoteText"), str):
+            raise ValueError("Unexpected UNSD manufacturing footnote")
+        writer.writerow([code, row["countryName"], year, ITEM, row["footnoteText"]])
+        count += 1
+    return stream.getvalue().encode("utf-8"), count
 
 
 def parse_value(raw: str) -> Decimal | None:
@@ -203,41 +310,56 @@ def acquire(output: Path) -> None:
     with TemporaryDirectory(prefix=".unsd-manufacturing-", dir=output.parent) as tmp:
         stage = Path(tmp) / "snapshot"
         stage.mkdir()
-        page, page_info = fetch(SOURCE)
-        release = verify_source_page(page)
-        raw, info = fetch(DOWNLOAD)
-        member, csv_bytes = extract_csv(raw)
+        release_raw, release_info = fetch(RELEASE)
+        release = verify_release(release_raw)
+        metadata, metadata_info = fetch(SERIES)
+        verify_series(metadata)
+        body = json_bytes({"paramCodes": COUNTRY_CODES, "years": sorted(YEARS)})
+        raw, info = post(DOWNLOAD, body)
+        csv_bytes, api_rows = manufacturing_csv(raw)
         audit = audit_csv(csv_bytes)
-        # Recheck the release after the download; a changing release cannot
-        # be treated as one snapshot. This does not prove atomic server reads.
-        page_after, after_info = fetch(SOURCE)
-        if verify_source_page(page_after) != release:
-            raise ValueError("UNdata release changed during acquisition")
+        footnote_body = json_bytes([COUNTRY_CODES, [SERIES_ID], sorted(YEARS)])
+        footnote_raw, footnote_info = post(FOOTNOTES, footnote_body)
+        footnote_csv, footnote_count = manufacturing_footnotes(footnote_raw)
+        release_after, after_info = fetch(RELEASE)
+        if verify_release(release_after) != release:
+            raise ValueError("UNSD release changed during acquisition")
         records = [
-            save(stage, "source-page.html", page, page_info),
-            save(stage, "manufacturing.zip", raw, info, archive_member=member),
+            save(stage, "release.json", release_raw, release_info),
+            save(stage, "series.json", metadata, metadata_info),
+            save(stage, "data-request.json", body, {"request_url": DOWNLOAD}),
+            save(stage, "data-response.json", raw, info, request="data-request.json"),
             save(stage, "manufacturing.csv", csv_bytes, {
-                "derived_from": "manufacturing.zip", "archive_member": member,
-                "transformation": "byte-exact extraction only",
+                "derived_from": "data-response.json", "item_id": ITEM_ID,
+                "transformation": "item filter and CSV projection; decimal text preserved",
             }),
-            save(stage, "source-page-after.html", page_after, after_info),
+            save(stage, "footnotes-request.json", footnote_body, {"request_url": FOOTNOTES}),
+            save(stage, "footnotes-response.json", footnote_raw, footnote_info,
+                 request="footnotes-request.json"),
+            save(stage, "manufacturing-footnotes.csv", footnote_csv, {
+                "derived_from": "footnotes-response.json", "group_id": GROUP_ID,
+                "item_id": ITEM_ID,
+            }),
+            save(stage, "release-after.json", release_after, after_info),
         ]
         manifest = {
-            "schema_version": 1, "status": "candidate-not-canonical",
-            "publisher": "United Nations Statistics Division (UNdata, SNAAMA)",
-            "source": SOURCE, "source_updated": release,
+            "schema_version": 2, "status": "candidate-not-canonical",
+            "publisher": "United Nations Statistics Division (SNAAMA)",
+            "source": SOURCE, "api_documentation": API_DOCS, "source_updated": release,
             "reuse_policy": TERMS, "source_footnotes": FOOTNOTES,
             "scope": "european-paradox-real-manufacturing",
             "indicator": ITEM, "unit": "constant 2020 US dollars",
+            "series_id": SERIES_ID, "item_id": ITEM_ID,
             "start": START, "end": END, "target_countries": list(TARGETS),
             "files": records, "audit": audit, "review_required": True,
+            "api_response_rows": api_rows, "manufacturing_footnote_rows": footnote_count,
             "interpretation_limits": [
                 "Independent UNSD vintage, not an interpolation of the WDI series.",
                 "Do not splice constant 2015 and constant 2020 dollar levels.",
                 "Use same-source real indices and common observed endpoints.",
                 "Fixed EU-27 total requires complete members in consistent units.",
                 "The source includes estimates; review country methods and footnotes.",
-                "The archive includes the single manufacturing series for all countries and years; analysis selects the declared target grid.",
+                "API returns all activities in series 24; select manufacturing item 12 only.",
             ],
         }
         (stage / "manifest.json").write_text(

@@ -2825,6 +2825,28 @@
       "path": "datasets/unhcr-refugee-population-2024"
     },
     {
+      "id": "unsd-snaama-european-paradox-real-manufacturing-2026-12-28",
+      "title": "UNSD SNAAMA: European Paradox real manufacturing, 1995–2024",
+      "description": "Manufacturing (ISIC D, item 12), constant 2020 US dollars, series 24, 31 economies: 921 observed positive country-year values out of 930 requested. China (mainland) covers 2004–2024; nine earlier keys are absent, not null or zero. All other economies, including the fixed EU-27 members, cover 1995–2024. The 991 manufacturing footnotes document classification and valuation differences.",
+      "domain": [
+        "economics",
+        "innovation",
+        "national-accounts",
+        "manufacturing"
+      ],
+      "snapshot": "SNAAMA API release 2026-01-28T00:00:00; acquisition run 52371190702, artifact 18083150076; manifest SHA-256 d1f16874900e7ffc1fe056be2da20b24be3b140b3cd0cba7b29f89ff3cff2dd9",
+      "source": {
+        "publisher": "United Nations Statistics Division, National Accounts Main Aggregates",
+        "url": "https://unstats.un.org/unsd/snaama/"
+      },
+      "license": {
+        "name": "UNdata Terms and Conditions of Use (attribution required)",
+        "url": "https://data.un.org/Host.aspx?Content=UNdataUse",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/unsd-snaama-european-paradox-real-manufacturing-2026-12-28"
+    },
+    {
       "id": "us-farmland-landlords-2026-12-11",
       "title": "US: who owns rented-out farmland, national totals of the 2014 and 2024 landlord surveys, retrieved 11 December 2026",
       "description": "National rows of the USDA NASS Tenure, Ownership, and Transition of Agricultural Land survey (TOTAL) broken down by landlord: acres, value, debt, rent, how the land was acquired, planned transfers, and ownership type. Extracted unchanged from the Quick Stats bulk file. Published totals only.",

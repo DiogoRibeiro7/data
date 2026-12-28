@@ -1,0 +1,118 @@
+schema_version: 1
+id: unsd-snaama-european-paradox-real-manufacturing-2026-12-28
+title: 'UNSD SNAAMA: European Paradox real manufacturing, 1995–2024'
+description: 'Manufacturing (ISIC D, item 12), constant 2020 US dollars, series 24, 31 economies: 921
+  observed positive country-year values out of 930 requested. China (mainland) covers 2004–2024; nine
+  earlier keys are absent, not null or zero. All other economies, including the fixed EU-27 members, cover
+  1995–2024. The 991 manufacturing footnotes document classification and valuation differences.'
+domain:
+- economics
+- innovation
+- national-accounts
+- manufacturing
+source:
+  publisher: United Nations Statistics Division, National Accounts Main Aggregates
+  url: https://unstats.un.org/unsd/snaama/
+  retrieved_at: '2026-12-28'
+  snapshot: SNAAMA API release 2026-01-28T00:00:00; acquisition run 52371190702, artifact 18083150076;
+    manifest SHA-256 d1f16874900e7ffc1fe056be2da20b24be3b140b3cd0cba7b29f89ff3cff2dd9
+license:
+  name: UNdata Terms and Conditions of Use (attribution required)
+  url: https://data.un.org/Host.aspx?Content=UNdataUse
+  redistribution: allowed
+citation:
+  text: 'United Nations Statistics Division, National Accounts Main Aggregates Database (UNdata/SNAAMA).
+    UNSD SNAAMA: European Paradox real manufacturing, 1995–2024. Retrieved 2026-12-28; release 2026-01-28T00:00:00.'
+  url: https://unstats.un.org/unsd/snaama/
+files:
+- path: derived/manufacturing-footnotes.csv
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: d07dd7102138cc4045e93ac999a2bd4a89e4787ac96cc86c34fb9674edec7992
+  notes: Byte-exact reviewed projection from footnotes-response.json; no imputation or unit conversion.
+  row_count: 991
+  column_count: 5
+  source_updated: '2026-01-28T00:00:00'
+- path: derived/manufacturing.csv
+  role: derived
+  format: csv
+  encoding: utf-8
+  compression: null
+  sha256: fa861d16253c277c9537d72acbb9aaa005af2d00bd9298b1e45b1b573ca94c62
+  notes: Byte-exact reviewed projection from data-response.json; no imputation or unit conversion.
+  row_count: 921
+  column_count: 6
+  source_updated: '2026-01-28T00:00:00'
+- path: raw/data-request.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 686fb67c54643e1f0c31b4ea3435b10f5e285d90b997c44bf9b1f0fb67999cc5
+  notes: Reviewed exact acquisition bytes; 298 bytes. Original POST request body for https://unstats.un.org/unsd/amaapi/api/Data/basic/24.
+- path: raw/data-response.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: c87925cbf49f9a435d14d6edf22fb65217f3036df449b6ba6c17fba68462591a
+  notes: 'Reviewed exact acquisition bytes; 2221809 bytes. Retrieved 2026-12-28T19:43:07.766705+00:00;
+    URL: https://unstats.un.org/unsd/amaapi/api/Data/basic/24'
+  source_updated: '2026-01-28T00:00:00'
+- path: raw/footnotes-request.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 47cfd8a3bc3c3bb918efe86a539e5213569022663e0593c048348a3c9dc7a4de
+  notes: Reviewed exact acquisition bytes; 282 bytes. Original POST request body for https://unstats.un.org/unsd/amaapi/api/Data/footnotes.
+- path: raw/footnotes-response.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 3e74bf2781daf9fa1410b7d04564ae9fc694baf4a77417687fa9e168460f2c06
+  notes: 'Reviewed exact acquisition bytes; 3703815 bytes. Retrieved 2026-12-28T19:43:14.846625+00:00;
+    URL: https://unstats.un.org/unsd/amaapi/api/Data/footnotes'
+  source_updated: '2026-01-28T00:00:00'
+- path: raw/manifest.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: d1f16874900e7ffc1fe056be2da20b24be3b140b3cd0cba7b29f89ff3cff2dd9
+  notes: Original acquisition manifest; release-after.json is byte-identical to raw/release.json and is
+    represented by that file, not duplicated.
+- path: raw/release.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: ab6c13e595c092ad9e5418e45793c265e2396723206dedeb378aacc21c42408e
+  notes: 'Reviewed exact acquisition bytes; 21 bytes. Retrieved 2026-12-28T19:43:03.562359+00:00; URL:
+    https://unstats.un.org/unsd/amaapi/api/Data/lastupdated'
+- path: raw/series.json
+  role: raw
+  format: json
+  encoding: utf-8
+  compression: null
+  sha256: 30ec895f2af672d5d71f41d8a4df87ba328ebca0adab02bab6525e3a344316a5
+  notes: 'Reviewed exact acquisition bytes; 158 bytes. Retrieved 2026-12-28T19:43:04.310258+00:00; URL:
+    https://unstats.un.org/unsd/amaapi/api/Series/24'
+lineage:
+- output: derived/manufacturing.csv
+  inputs:
+  - raw/data-response.json
+  transformation: Filter series 24 manufacturing item 12, retain exact decimal values and source country
+    labels, M49 codes and notes, project CSV.
+  code: scripts/acquire_unsd_real_manufacturing.py
+  version: 2.0 (2026-12-28)
+- output: derived/manufacturing-footnotes.csv
+  inputs:
+  - raw/footnotes-response.json
+  transformation: Filter constant-price group 202 and manufacturing item 12; retain source footnote text
+    and country-year keys.
+  code: scripts/acquire_unsd_real_manufacturing.py
+  version: 2.0 (2026-12-28)

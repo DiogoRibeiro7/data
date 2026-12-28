@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **144**
-- Canonical files: **1104**
-- Files with verified SHA-256: **1104**
-- Canonical datasets with complete licence metadata: **144**
+- Canonical datasets: **145**
+- Canonical files: **1113**
+- Files with verified SHA-256: **1113**
+- Canonical datasets with complete licence metadata: **145**
 
 ## External sources
 
@@ -117,7 +117,7 @@ External source usage annotations:
 - Pinned contracts: **119 / 119**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **100**
-- Canonical datasets with zero active consumers: **44**
+- Canonical datasets with zero active consumers: **45**
 - Canonical dataset adoption coverage: **69%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
@@ -134,10 +134,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **144**
-- Added since baseline: **142**
+- Current canonical datasets: **145**
+- Added since baseline: **143**
 - Added with active consumers: **98**
-- Added with exemptions: **49**
+- Added with exemptions: **50**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -269,6 +269,7 @@ Datasets added since baseline:
 - `un-wpp-europe-tidy-2026-12-16`
 - `un-wpp-revisions-2010-2019-r-tables-2026-12-16`
 - `unhcr-refugee-population-2024`
+- `unsd-snaama-european-paradox-real-manufacturing-2026-12-28`
 - `us-farmland-landlords-2026-12-11`
 - `us-farmland-tenure-debt-bankruptcy-2026-12-11`
 - `us-federal-fiscal-macro-baseline-2026-12-12`
@@ -327,6 +328,7 @@ Adoption exemptions:
 - `un-wpp-2024-total-population-indicators-2026-12-16`: Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-2024-total-population-indicators-2026-12-16.json. It is a raw input of un-wpp-europe-tidy-2026-12-16, built by scripts/build_un_wpp_europe_tidy.py, and that derived dataset is the one medium-research-lab/population-forecast-backtest reads. No project reads this snapshot directly. Remove this exemption when consumers/ records a project that does.
 - `un-wpp-archive-revisions-1992-2002-2026-12-16`: Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-archive-revisions-1992-2002-2026-12-16.json. It is a raw input of un-wpp-europe-tidy-2026-12-16, built by scripts/build_un_wpp_europe_tidy.py, and that derived dataset is the one medium-research-lab/population-forecast-backtest reads. No project reads this snapshot directly. Remove this exemption when consumers/ records a project that does.
 - `un-wpp-revisions-2010-2019-r-tables-2026-12-16`: Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-revisions-2010-2019-r-tables-2026-12-16.json. It is a raw input of un-wpp-europe-tidy-2026-12-16, built by scripts/build_un_wpp_europe_tidy.py, and that derived dataset is the one medium-research-lab/population-forecast-backtest reads. No project reads this snapshot directly. Remove this exemption when consumers/ records a project that does.
+- `unsd-snaama-european-paradox-real-manufacturing-2026-12-28`: Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation.
 - `us-farmland-landlords-2026-12-11`: Acquired on 2026-12-11 for a descriptive study of who owns rented farmland. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `us-farmland-tenure-debt-bankruptcy-2026-12-11`: Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `us-federal-fiscal-macro-baseline-2026-12-12`: Acquired on 2026-12-12 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/c5c44faa460c4b7f5b466c3d0c638130beaf401e/acquisitions/contracts/us-federal-fiscal-macro-baseline-2026-12-12.json. medium-research-lab/us-tax-policy-counterfactuals switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
