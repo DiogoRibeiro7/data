@@ -7,8 +7,8 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **144**
-- Canonical byte-archive eligible: **144**
+- Canonical datasets: **145**
+- Canonical byte-archive eligible: **145**
 - Canonical metadata-only: **0**
 - External sources (metadata-only): **222**
 - Legacy packages (metadata-only): **2**
@@ -146,6 +146,7 @@ the recorded upstream licence/terms.
 | `un-wpp-europe-tidy-2026-12-16` | eligible | allowed | CC BY 3.0 IGO |
 | `un-wpp-revisions-2010-2019-r-tables-2026-12-16` | eligible | allowed | Data CC BY 3.0 IGO (UN); packages wpp2010 to wpp2017 GPL (>= 2), wpp2019 CC BY 3.0 IGO |
 | `unhcr-refugee-population-2024` | eligible | allowed | CC BY 4.0 |
+| `unsd-snaama-european-paradox-real-manufacturing-2026-12-28` | eligible | allowed | UNdata Terms and Conditions of Use (attribution required) |
 | `us-farmland-landlords-2026-12-11` | eligible | allowed | US Government work, public domain (17 U.S.C. 105) |
 | `us-farmland-tenure-debt-bankruptcy-2026-12-11` | eligible | allowed | US Government work, public domain (17 U.S.C. 105) |
 | `us-federal-fiscal-macro-baseline-2026-12-12` | eligible | allowed | US government statistical data (17 USC 105); original-agency and FRED attribution |
