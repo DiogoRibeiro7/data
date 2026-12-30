@@ -57,6 +57,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "eurostat-retail-margins-2026-12-25",
+          "path": "datasets/eurostat-retail-margins-2026-12-25/raw/sbs_ovw_act_trade_food.json",
+          "registry_commit": "ea354a56eb81c61332d82c9ef5a34c57098166a9",
+          "sha256": "5830065561c710ed94df1cca3676bb6f5b86afde14c194d85a60cf8b831d0f10",
+          "status": "active"
+        },
+        {
           "dataset_id": "eurostat-services-energy-time",
           "path": "datasets/eurostat-services-energy-time/raw/nama_10_a10.json",
           "registry_commit": "6911646f783bad0475e5942b1e043169e4e5cb02",
@@ -75,6 +82,13 @@
           "path": "datasets/eurostat-unemployment-gross-debt-2026-12-08/raw/lfsa_urgan.json",
           "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
           "sha256": "691b7d5c0482c0e31a90d9a0b0af04d7ccb581067bfe40b623b3f69f5b04b283",
+          "status": "active"
+        },
+        {
+          "dataset_id": "jeronimo-martins-accounts-2021-2025",
+          "path": "datasets/jeronimo-martins-accounts-2021-2025/raw/accounts.csv",
+          "registry_commit": "ea354a56eb81c61332d82c9ef5a34c57098166a9",
+          "sha256": "59fe3dc99019486dfe02c358f4ecd6b9989cc895d85c98d796ddd55c3aa1cd8f",
           "status": "active"
         },
         {
@@ -758,6 +772,13 @@
           "status": "active"
         },
         {
+          "dataset_id": "eurostat-retail-margins-2026-12-25",
+          "path": "datasets/eurostat-retail-margins-2026-12-25/raw/sbs_ovw_act_trade_food.json",
+          "registry_commit": "ea354a56eb81c61332d82c9ef5a34c57098166a9",
+          "sha256": "5830065561c710ed94df1cca3676bb6f5b86afde14c194d85a60cf8b831d0f10",
+          "status": "active"
+        },
+        {
           "dataset_id": "eurostat-services-relative-prices",
           "path": "datasets/eurostat-services-relative-prices/raw/nama_10_a64.json",
           "registry_commit": "c65f37fcb806748c5f86d43cdb072bef38d29f80",
@@ -790,6 +811,13 @@
           "path": "datasets/gcat-satcat-2026-12-14/raw/satcat.tsv",
           "registry_commit": "7198114cc251e576f84040fd13fc3fb556f818cd",
           "sha256": "92a042d02897057a2ba4a1822127086606d7947570129c7167f00cf215da233c",
+          "status": "active"
+        },
+        {
+          "dataset_id": "jeronimo-martins-accounts-2021-2025",
+          "path": "datasets/jeronimo-martins-accounts-2021-2025/raw/accounts.csv",
+          "registry_commit": "ea354a56eb81c61332d82c9ef5a34c57098166a9",
+          "sha256": "59fe3dc99019486dfe02c358f4ecd6b9989cc895d85c98d796ddd55c3aa1cd8f",
           "status": "active"
         },
         {
@@ -1480,6 +1508,26 @@
         }
       ]
     },
+    "eurostat-retail-margins-2026-12-25": {
+      "consumers": [
+        {
+          "consumer_id": "data-platform-lab",
+          "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+          "path": "datasets/eurostat-retail-margins-2026-12-25/raw/sbs_ovw_act_trade_food.json",
+          "registry_commit": "ea354a56eb81c61332d82c9ef5a34c57098166a9",
+          "sha256": "5830065561c710ed94df1cca3676bb6f5b86afde14c194d85a60cf8b831d0f10",
+          "status": "active"
+        },
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/eurostat-retail-margins-2026-12-25/raw/sbs_ovw_act_trade_food.json",
+          "registry_commit": "ea354a56eb81c61332d82c9ef5a34c57098166a9",
+          "sha256": "5830065561c710ed94df1cca3676bb6f5b86afde14c194d85a60cf8b831d0f10",
+          "status": "active"
+        }
+      ]
+    },
     "eurostat-rrf-government-flows-2026-12-01": {
       "consumers": [
         {
@@ -1708,6 +1756,26 @@
           "path": "datasets/ine-portugal-municipal-population-2023/raw/population_2023.json",
           "registry_commit": "76691b864e8eb3caebeace2a93b3de60638c2408",
           "sha256": "fd066a308c7f4e355365e1274a582d8a95121238bd2cd1b5353d2b8cba819f34",
+          "status": "active"
+        }
+      ]
+    },
+    "jeronimo-martins-accounts-2021-2025": {
+      "consumers": [
+        {
+          "consumer_id": "data-platform-lab",
+          "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+          "path": "datasets/jeronimo-martins-accounts-2021-2025/raw/accounts.csv",
+          "registry_commit": "ea354a56eb81c61332d82c9ef5a34c57098166a9",
+          "sha256": "59fe3dc99019486dfe02c358f4ecd6b9989cc895d85c98d796ddd55c3aa1cd8f",
+          "status": "active"
+        },
+        {
+          "consumer_id": "medium-research-lab",
+          "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+          "path": "datasets/jeronimo-martins-accounts-2021-2025/raw/accounts.csv",
+          "registry_commit": "ea354a56eb81c61332d82c9ef5a34c57098166a9",
+          "sha256": "59fe3dc99019486dfe02c358f4ecd6b9989cc895d85c98d796ddd55c3aa1cd8f",
           "status": "active"
         }
       ]
