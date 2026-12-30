@@ -1,0 +1,116 @@
+name: Build and verify the CPS MORG state-year wage tables
+
+# Downloads the NBER annual extracts of the CPS merged outgoing rotation groups, morg79.dta to
+# morg25.dta (US public domain; NBER states no copyright restrictions). Each file is checked against
+# the size and SHA-256 pinned in external/nber-cps-morg/capture-2026-12-30 (the first run records
+# them), reduced to state-year wage percentiles and union rates, and deleted before the next one is
+# read. No row per person is written. Before the derived files exist, a push to the acquisition
+# branch commits the first build and the observed sizes and SHA-256 to the branch for review, as
+# build-cps-labour-flows.yml does. Every later run must reproduce the committed bytes. A pull request
+# from the acquisition branch does not run it a second time. No secret is used.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ['acquire/cps-morg-state-wages']
+    paths: &paths
+      - 'scripts/aggregate_cps_morg_state_wages.py'
+      - 'tests/test_aggregate_cps_morg_state_wages.py'
+      - 'datasets/cps-morg-state-wages-2026-12-30/**'
+      - 'external/nber-cps-morg/**'
+      - '.github/workflows/build-cps-morg-state-wages.yml'
+  pull_request:
+    paths: *paths
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-cps-morg-state-wages-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  DATASET: datasets/cps-morg-state-wages-2026-12-30
+  INVENTORY: external/nber-cps-morg/capture-2026-12-30/inventory.json
+
+jobs:
+  build:
+    if: github.event_name != 'pull_request' || github.head_ref != 'acquire/cps-morg-state-wages'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Install pinned dependencies
+        run: python -m pip install pandas==3.0.5 numpy==2.5.3
+      - name: Test the aggregation offline
+        run: python -m unittest discover -s tests -p test_aggregate_cps_morg_state_wages.py -v
+      - name: Download the annual extracts
+        timeout-minutes: 180
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/morg"
+          python -I scripts/aggregate_cps_morg_state_wages.py --print-urls | while read -r name url; do
+            if ! curl --fail --silent --show-error --location --retry 5 --retry-delay 20 --retry-all-errors \
+              --speed-limit 100000 --speed-time 120 \
+              --user-agent "DiogoRibeiro7-data-registry (dfr@esmad.ipp.pt)" \
+              --output "$RUNNER_TEMP/morg/$name" "$url"; then
+              echo "::error::download failed: $url"
+              exit 1
+            fi
+            echo "$name $(stat -c %s "$RUNNER_TEMP/morg/$name")"
+          done
+          df -h "$RUNNER_TEMP"
+      - name: Check the files against their pins
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -I scripts/aggregate_cps_morg_state_wages.py --check-files "$RUNNER_TEMP/morg" \
+            --inventory "$INVENTORY" --observed "$RUNNER_TEMP/observed.json"
+      - name: Aggregate and compare with the stored files
+        shell: bash
+        run: |
+          set -euo pipefail
+          python scripts/aggregate_cps_morg_state_wages.py --input-dir "$RUNNER_TEMP/morg" \
+            --output-dir "$RUNNER_TEMP/built" --compare "$DATASET/derived"
+          rm -rf "$RUNNER_TEMP/morg"
+          sha256sum "$RUNNER_TEMP"/built/*
+      - name: Commit the first build to the acquisition branch
+        if: github.event_name == 'push' && github.ref_name == 'acquire/cps-morg-state-wages'
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -e "$DATASET/derived" ]; then
+            echo "Stored files exist; the run above compared them."
+            exit 0
+          fi
+          mkdir -p "$DATASET/derived"
+          cp "$RUNNER_TEMP"/built/* "$DATASET/derived/"
+          python -I - "$INVENTORY" "$RUNNER_TEMP/observed.json" <<'PY'
+          import json, sys
+          path, observed = sys.argv[1], json.load(open(sys.argv[2]))
+          inventory = json.load(open(path))
+          seen = {entry["name"]: entry for entry in observed["files"]}
+          for entry in inventory["files"]:
+              for key in ("bytes", "sha256"):
+                  assert entry[key] in (None, seen[entry["name"]][key]), (entry["name"], key)
+                  entry[key] = seen[entry["name"]][key]
+          open(path, "w").write(json.dumps(inventory, indent=2, sort_keys=True) + "\n")
+          PY
+          git config user.name "Diogo Ribeiro"
+          git config user.email "diogo_dj@hotmail.com"
+          git add "$DATASET/derived" "$INVENTORY"
+          git commit -m "Store the first CPS MORG state-year build and the files' sizes and SHA-256"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: cps-morg-state-wages
+          path: ${{ runner.temp }}/built/
+          if-no-files-found: warn
+          retention-days: 30

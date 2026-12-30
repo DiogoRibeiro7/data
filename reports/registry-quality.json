@@ -593,14 +593,15 @@
   "external": {
     "pinned_immutable_identity_sources": 56,
     "redistribution": {
-      "resolved": 129,
+      "resolved": 130,
       "unresolved": 93
     },
-    "source_count": 222,
+    "source_count": 223,
     "source_usage": {
-      "consumer_count": 87,
-      "consumer_references": 213,
+      "consumer_count": 88,
+      "consumer_references": 214,
       "consumers": [
+        "Medium-Blog/wage-floors-labour-share",
         "causal-uplift-marketing-campaign",
         "cpd-stress-test",
         "crop-protection-predictive-science",

@@ -12,15 +12,16 @@ It makes no live network requests.
 
 ## External sources
 
-- External source records: **222**
-- Redistribution resolved / unresolved: **129 / 93**
+- External source records: **223**
+- Redistribution resolved / unresolved: **130 / 93**
 - Sources pinned to an immutable Git commit: **56**
 
 External source usage annotations:
 
-- Referenced consumer repositories: **87**
-- Source usage references: **213**
+- Referenced consumer repositories: **88**
+- Source usage references: **214**
 
+- `Medium-Blog/wage-floors-labour-share`
 - `causal-uplift-marketing-campaign`
 - `cpd-stress-test`
 - `crop-protection-predictive-science`

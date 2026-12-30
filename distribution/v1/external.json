@@ -1967,6 +1967,22 @@
       }
     },
     {
+      "id": "nber-cps-morg",
+      "title": "NBER extracts of the US Current Population Survey merged outgoing rotation groups (MORG), annual Stata files, 1979 to 2025",
+      "publisher": "National Bureau of Economic Research, from the Census Bureau's Current Population Survey for the Bureau of Labor Statistics",
+      "source_url": "https://www.nber.org/research/data/current-population-survey-cps-merged-outgoing-rotation-group-earnings-data",
+      "license": {
+        "name": "US public domain (CPS, work of the US federal government, 17 U.S.C. 105); NBER states no copyright restrictions on the extracts",
+        "url": "https://www.usa.gov/publicdomain/label/1.0/"
+      },
+      "redistribution": "public-domain-federal-work",
+      "storage": "authoritative-upstream",
+      "consumers": [
+        "Medium-Blog/wage-floors-labour-share"
+      ],
+      "path": "external/nber-cps-morg"
+    },
+    {
       "id": "nchs-nhanes-linked-mortality",
       "title": "NHANES 1999-2000 to 2017-2018 demographics, smoking and medical conditions public-use files (SAS transport) and the NCHS 2019 public-use linked mortality files for the same cycles",
       "publisher": "National Center for Health Statistics, Centers for Disease Control and Prevention",

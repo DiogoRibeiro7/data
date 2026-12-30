@@ -1,0 +1,28 @@
+schema_version: 1
+status: external-reference
+id: nber-cps-morg
+title: 'NBER extracts of the US Current Population Survey merged outgoing rotation groups (MORG), annual Stata files,
+  1979 to 2025'
+publisher: National Bureau of Economic Research, from the Census Bureau's Current Population Survey for the Bureau of Labor Statistics
+source_url: https://www.nber.org/research/data/current-population-survey-cps-merged-outgoing-rotation-group-earnings-data
+license:
+  name: US public domain (CPS, work of the US federal government, 17 U.S.C. 105); NBER states no copyright restrictions on the extracts
+  url: https://www.usa.gov/publicdomain/label/1.0/
+redistribution: public-domain-federal-work
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: aggregates-only
+  attribution_required: false
+  note: >-
+    One Stata file per year, morg79.dta to morg25.dta, with the persons in their fourth and eighth
+    month in sample, the only months in which usual weekly earnings, usual hours, hourly pay and,
+    from 1983, union membership and coverage are asked. The NBER page states that there are no
+    copyright restrictions on the extracts. Each row describes one person, so the registry keeps
+    only aggregate state-year tables derived from them (dataset cps-morg-state-wages-2026-12-30).
+    The files stay upstream. Their names and URLs are in capture-2026-12-30, and their sizes and
+    SHA-256 are recorded there by the first build. The variable list is typical but varies across
+    years (for example state FIPS against Census state codes, and hourly pay in cents in some
+    years); the build records, year by year, which variables it used.
+consumers:
+- Medium-Blog/wage-floors-labour-share

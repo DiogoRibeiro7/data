@@ -1,0 +1,288 @@
+{
+  "capture": "2026-12-30",
+  "directory": "https://data.nber.org/morg/annual/",
+  "files": [
+    {
+      "bytes": null,
+      "name": "morg79.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg79.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg80.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg80.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg81.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg81.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg82.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg82.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg83.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg83.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg84.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg84.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg85.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg85.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg86.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg86.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg87.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg87.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg88.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg88.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg89.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg89.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg90.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg90.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg91.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg91.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg92.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg92.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg93.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg93.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg94.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg94.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg95.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg95.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg96.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg96.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg97.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg97.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg98.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg98.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg99.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg99.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg00.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg00.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg01.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg01.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg02.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg02.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg03.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg03.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg04.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg04.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg05.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg05.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg06.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg06.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg07.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg07.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg08.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg08.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg09.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg09.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg10.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg10.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg11.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg11.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg12.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg12.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg13.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg13.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg14.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg14.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg15.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg15.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg16.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg16.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg17.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg17.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg18.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg18.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg19.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg19.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg20.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg20.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg21.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg21.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg22.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg22.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg23.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg23.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg24.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg24.dta"
+    },
+    {
+      "bytes": null,
+      "name": "morg25.dta",
+      "sha256": null,
+      "url": "https://data.nber.org/morg/annual/morg25.dta"
+    }
+  ]
+}
