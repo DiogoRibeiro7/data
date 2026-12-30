@@ -1,0 +1,30 @@
+schema_version: 1
+status: external-reference
+id: vaghul-zipperer-historical-minimum-wage
+title: "Vaghul and Zipperer: historical U.S. federal, state and sub-state minimum wages (change lists, 1974-2022)"
+publisher: "Kavya Vaghul and Ben Zipperer; GitHub repository benzipperer/historicalminwage"
+source_url: "https://github.com/benzipperer/historicalminwage"
+license:
+  name: "CC0 1.0 Universal (data files); MIT (Stata code, not stored)"
+  url: "https://creativecommons.org/publicdomain/zero/1.0/"
+redistribution: allowed
+storage: authoritative-upstream
+usage:
+  storage: project-local
+  redistribution: allowed
+  attribution_required: false
+  note: >-
+    The repository's LICENSE dedicates the data files in rawdata/, exports/
+    and release/ to the public domain under CC0 1.0 and asks, without legal
+    obligation, that Vaghul and Zipperer (2016) be cited. The PDF source
+    documents are excluded from both licences and are not stored. The four
+    change-list workbooks in rawdata/ and the two licence files were pinned
+    at commit bef7f58d941d2bec024c69ca0ac5f92edbe75e75 (17 November 2026) by
+    size and SHA-256 in acquisitions/contracts/vaghul-zipperer-state-minimum-wages.json.
+    Coverage ends on 31 December 2022: the last row of each state is dated
+    2022-12-31 and marked CURRENT. Later state changes need another source
+    (for example the U.S. Department of Labor's state minimum wage history).
+    The workbooks list changes (state, date, rate, with sub-minimum rates
+    for youth, small business and health insurance where they exist) and
+    their source notes; daily, monthly or annual panels are derived, not
+    stored upstream in rawdata/.
