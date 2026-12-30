@@ -1,0 +1,7 @@
+{
+  "dataset_id": "vaghul-zipperer-state-minimum-wages-2026-12-30",
+  "external_record": "vaghul-zipperer-historical-minimum-wage",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/data/482d2f787b89f46057e4989a1789cc24a9f78dc7/acquisitions/contracts/vaghul-zipperer-state-minimum-wages.json",
+  "domain": ["labour-market", "united-states", "minimum-wage"],
+  "allow_revised": false
+}
