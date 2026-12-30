@@ -1,0 +1,24 @@
+schema_version: 1
+status: active
+consumer_id: medium-research-lab
+consumer_repository: DiogoRibeiro7/medium-research-lab
+dataset_id: eurostat-retail-margins-2026-12-25
+registry_layer: canonical
+registry_repository: DiogoRibeiro7/data
+registry_commit: ea354a56eb81c61332d82c9ef5a34c57098166a9
+path: datasets/eurostat-retail-margins-2026-12-25/raw/sbs_ovw_act_trade_food.json
+sha256: 5830065561c710ed94df1cca3676bb6f5b86afde14c194d85a60cf8b831d0f10
+consumer_commit: 707aaed879c75b8a766a4bfcdfc262817c327341
+evidence_url: https://github.com/DiogoRibeiro7/medium-research-lab/blob/707aaed879c75b8a766a4bfcdfc262817c327341/studies/economics/balanced-economy-portugal/parts/margins-returns/README.md
+notes: Indirect consumption through the platform. Study economics/balanced-economy-portugal,
+  part margins-returns, reads both Eurostat responses of this dataset as the tables
+  balanced-economy-margins.sbs_ovw_act and balanced-economy-margins.sbs_na_dt_r2 (from
+  sbs_na_dt_r2_trade.json, SHA-256
+  d0df745db30308d5c274d1841349997b7d6e2688ee29bd781e4475a305febf51), curated by
+  data-platform-lab job balanced-economy-margins from registry commit ea354a5. The part's
+  article-data.json pins them by catalogue SHA-256 a3849417fbc27bf1a47c9c3de67732802df043c624046139834b107844b6e941 and Parquet SHA-256
+  3663f7fe06a110287c26874730e450e5b3bc89ee1fea7f3dcc499268be5a9efd and
+  750afd7908d917d19169224db959d8bf0b4e401304d7209f72bb4139573add33. The path in this record is
+  representative. The runner run and its byte-identical replay are at source commit 33b5c01,
+  with publication/run-manifest.json and publication.json as evidence, merged in lab pull
+  request 129. Hosted R2 publication of the tables is not attested by this record.
