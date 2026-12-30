@@ -1,0 +1,58 @@
+schema_version: 1
+id: vaghul-zipperer-state-minimum-wages-2026-12-30
+title: 'Vaghul and Zipperer: historical U.S. federal, state and sub-state minimum wages (change lists,
+  1974-2022) (snapshot 2026-12-30)'
+description: Exact upstream files behind the external reference vaghul-zipperer-historical-minimum-wage,
+  downloaded on 2026-12-30 in GitHub Actions and checked against the consumer contract, so consumers read
+  immutable bytes instead of the live host. 6 files.
+domain:
+- labour-market
+- united-states
+- minimum-wage
+source:
+  publisher: Kavya Vaghul and Ben Zipperer; GitHub repository benzipperer/historicalminwage
+  url: https://github.com/benzipperer/historicalminwage
+  retrieved_at: '2026-12-30'
+  snapshot: 6 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/482d2f787b89f46057e4989a1789cc24a9f78dc7/acquisitions/contracts/vaghul-zipperer-state-minimum-wages.json
+license:
+  name: CC0 1.0 Universal (data files); MIT (Stata code, not stored)
+  url: https://creativecommons.org/publicdomain/zero/1.0/
+  redistribution: allowed
+files:
+- path: raw/StateMinimumWage_Changes.xlsx
+  role: raw
+  format: xlsx
+  compression: null
+  sha256: e69d5965f8062520f7e1944ba9fbb2c573c8d82bcf646df8ef3021328a807b93
+  notes: 'Exact upstream file, 87,316 bytes. URL: https://raw.githubusercontent.com/benzipperer/historicalminwage/bef7f58d941d2bec024c69ca0ac5f92edbe75e75/rawdata/StateMinimumWage_Changes.xlsx'
+- path: raw/FederalMinimumWage_Changes.xlsx
+  role: raw
+  format: xlsx
+  compression: null
+  sha256: a8d078aac95d2ff8401666a84e1d5277328823ff553073b654103c1e9bdb9f18
+  notes: 'Exact upstream file, 5,656 bytes. URL: https://raw.githubusercontent.com/benzipperer/historicalminwage/bef7f58d941d2bec024c69ca0ac5f92edbe75e75/rawdata/FederalMinimumWage_Changes.xlsx'
+- path: raw/SubstateMinimumWage_Changes.xlsx
+  role: raw
+  format: xlsx
+  compression: null
+  sha256: fe0d664097fabca9489291b731298f55838070fc46f5694be8274982fdcbf61e
+  notes: 'Exact upstream file, 723,944 bytes. URL: https://raw.githubusercontent.com/benzipperer/historicalminwage/bef7f58d941d2bec024c69ca0ac5f92edbe75e75/rawdata/SubstateMinimumWage_Changes.xlsx'
+- path: raw/FIPS_crosswalk.xlsx
+  role: raw
+  format: xlsx
+  compression: null
+  sha256: f86636e0cfaa67a1f650263c63e68c6dc2bbb0cc713244c958d4b06b26c337c3
+  notes: 'Exact upstream file, 6,790 bytes. URL: https://raw.githubusercontent.com/benzipperer/historicalminwage/bef7f58d941d2bec024c69ca0ac5f92edbe75e75/rawdata/FIPS_crosswalk.xlsx'
+- path: raw/LICENSE
+  role: raw
+  format: bin
+  compression: null
+  sha256: 051444f3891b6f57602994e39fb8d1b260bfd82c2217453cee11088b7368cef9
+  notes: 'Exact upstream file, 499 bytes. URL: https://raw.githubusercontent.com/benzipperer/historicalminwage/bef7f58d941d2bec024c69ca0ac5f92edbe75e75/LICENSE'
+- path: raw/LICENSE-CC0
+  role: raw
+  format: bin
+  compression: null
+  sha256: a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499
+  notes: 'Exact upstream file, 7,048 bytes. URL: https://raw.githubusercontent.com/benzipperer/historicalminwage/bef7f58d941d2bec024c69ca0ac5f92edbe75e75/LICENSE-CC0'
+lineage: []

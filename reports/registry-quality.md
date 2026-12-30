@@ -5,15 +5,15 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **145**
-- Canonical files: **1113**
-- Files with verified SHA-256: **1113**
-- Canonical datasets with complete licence metadata: **145**
+- Canonical datasets: **146**
+- Canonical files: **1119**
+- Files with verified SHA-256: **1119**
+- Canonical datasets with complete licence metadata: **146**
 
 ## External sources
 
-- External source records: **222**
-- Redistribution resolved / unresolved: **129 / 93**
+- External source records: **223**
+- Redistribution resolved / unresolved: **130 / 93**
 - Sources pinned to an immutable Git commit: **56**
 
 External source usage annotations:
@@ -117,7 +117,7 @@ External source usage annotations:
 - Pinned contracts: **123 / 123**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **102**
-- Canonical datasets with zero active consumers: **43**
+- Canonical datasets with zero active consumers: **44**
 - Canonical dataset adoption coverage: **70%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
@@ -134,10 +134,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **145**
-- Added since baseline: **143**
+- Current canonical datasets: **146**
+- Added since baseline: **144**
 - Added with active consumers: **100**
-- Added with exemptions: **48**
+- Added with exemptions: **49**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -274,6 +274,7 @@ Datasets added since baseline:
 - `us-farmland-tenure-debt-bankruptcy-2026-12-11`
 - `us-federal-fiscal-macro-baseline-2026-12-12`
 - `us-housing-debt-wealth-public-assets-series-2026-12-14`
+- `vaghul-zipperer-state-minimum-wages-2026-12-30`
 - `world-bank-cwon-2024-gdp-resilience-2026-11-26`
 - `world-bank-portugal-gdp-history-2026-12-05`
 - `world-bank-wdi-deflators-cpi-productivity-2026-12-07`
@@ -331,6 +332,7 @@ Adoption exemptions:
 - `us-farmland-tenure-debt-bankruptcy-2026-12-11`: Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `us-federal-fiscal-macro-baseline-2026-12-12`: Acquired on 2026-12-12 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/c5c44faa460c4b7f5b466c3d0c638130beaf401e/acquisitions/contracts/us-federal-fiscal-macro-baseline-2026-12-12.json. medium-research-lab/us-tax-policy-counterfactuals switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `us-housing-debt-wealth-public-assets-series-2026-12-14`: Acquired on 2026-12-14 for pre-registered cointegration tests of long published series. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `vaghul-zipperer-state-minimum-wages-2026-12-30`: Acquired on 2026-12-30 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/482d2f787b89f46057e4989a1789cc24a9f78dc7/acquisitions/contracts/vaghul-zipperer-state-minimum-wages.json. its consumer switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `world-bank-wdi-european-paradox-2026-12-09`: Reviewed source promotion precedes the European Paradox curated input contract. Remove when the implemented consumer registers pinned source lineage and evidence.
 - `world-bank-wdi-european-paradox-innovation-2026-12-14`: Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation.
 - `world-bank-wdi-european-paradox-market-outcomes-2026-12-23`: Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation.

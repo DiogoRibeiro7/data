@@ -3669,6 +3669,20 @@
       "path": "external/us-federal-fiscal-macro-baseline"
     },
     {
+      "id": "vaghul-zipperer-historical-minimum-wage",
+      "title": "Vaghul and Zipperer: historical U.S. federal, state and sub-state minimum wages (change lists, 1974-2022)",
+      "publisher": "Kavya Vaghul and Ben Zipperer; GitHub repository benzipperer/historicalminwage",
+      "source_url": "https://github.com/benzipperer/historicalminwage",
+      "license": {
+        "name": "CC0 1.0 Universal (data files); MIT (Stata code, not stored)",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "redistribution": "allowed",
+      "storage": "authoritative-upstream",
+      "consumers": [],
+      "path": "external/vaghul-zipperer-historical-minimum-wage"
+    },
+    {
       "id": "who-2015-free-sugars-guideline",
       "title": "WHO (2015): sugars intake for adults and children",
       "publisher": "World Health Organization",

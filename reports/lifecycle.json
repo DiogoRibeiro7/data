@@ -2997,6 +2997,21 @@
       "title": "US: homeownership, mortgage debt and arrears, wealth shares and public fixed assets, long series retrieved 14 December 2026"
     },
     {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "vaghul-zipperer-state-minimum-wages-2026-12-30",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "vaghul-zipperer-state-minimum-wages-2026-12-30",
+      "replacement_chain": [
+        "vaghul-zipperer-state-minimum-wages-2026-12-30"
+      ],
+      "status": "active",
+      "title": "Vaghul and Zipperer: historical U.S. federal, state and sub-state minimum wages (change lists, 1974-2022) (snapshot 2026-12-30)"
+    },
+    {
       "active_consumer_count": 2,
       "deprecated_at": null,
       "direct_predecessors": [],
@@ -3166,8 +3181,8 @@
   "schema_version": 1,
   "summary": {
     "active_consumer_relationship_count": 123,
-    "active_count": 145,
-    "canonical_dataset_count": 145,
+    "active_count": 146,
+    "canonical_dataset_count": 146,
     "current_consumer_relationship_count": 123,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,

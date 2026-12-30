@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **145**
-- Active: **145**
+- Canonical datasets: **146**
+- Active: **146**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -155,6 +155,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `us-farmland-tenure-debt-bankruptcy-2026-12-11` | active | -- | us-farmland-tenure-debt-bankruptcy-2026-12-11 | 0 | 0 |
 | `us-federal-fiscal-macro-baseline-2026-12-12` | active | -- | us-federal-fiscal-macro-baseline-2026-12-12 | 0 | 0 |
 | `us-housing-debt-wealth-public-assets-series-2026-12-14` | active | -- | us-housing-debt-wealth-public-assets-series-2026-12-14 | 0 | 0 |
+| `vaghul-zipperer-state-minimum-wages-2026-12-30` | active | -- | vaghul-zipperer-state-minimum-wages-2026-12-30 | 0 | 0 |
 | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | active | -- | world-bank-cwon-2024-gdp-resilience-2026-11-26 | 2 | 0 |
 | `world-bank-portugal-gdp-history-2026-12-05` | active | -- | world-bank-portugal-gdp-history-2026-12-05 | 1 | 0 |
 | `world-bank-wdi-deflators-cpi-productivity-2026-12-07` | active | -- | world-bank-wdi-deflators-cpi-productivity-2026-12-07 | 1 | 0 |

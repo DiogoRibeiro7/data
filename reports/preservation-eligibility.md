@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **145**
-- Canonical byte-archive eligible: **145**
+- Canonical datasets: **146**
+- Canonical byte-archive eligible: **146**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **222**
+- External sources (metadata-only): **223**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -151,6 +151,7 @@ the recorded upstream licence/terms.
 | `us-farmland-tenure-debt-bankruptcy-2026-12-11` | eligible | allowed | US Government work, public domain (17 U.S.C. 105) |
 | `us-federal-fiscal-macro-baseline-2026-12-12` | eligible | allowed | US government statistical data (17 USC 105); original-agency and FRED attribution |
 | `us-housing-debt-wealth-public-assets-series-2026-12-14` | eligible | allowed | US Government work, public domain (17 U.S.C. 105) |
+| `vaghul-zipperer-state-minimum-wages-2026-12-30` | eligible | allowed | CC0 1.0 Universal (data files); MIT (Stata code, not stored) |
 | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, including attribution and provider exceptions) |
 | `world-bank-portugal-gdp-history-2026-12-05` | eligible | allowed | CC BY 4.0 (World Bank dataset terms, attribution required) |
 | `world-bank-wdi-deflators-cpi-productivity-2026-12-07` | eligible | allowed | CC BY 4.0 (WDI indicator-specific terms, original provider attribution required) |

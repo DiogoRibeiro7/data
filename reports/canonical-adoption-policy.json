@@ -198,6 +198,10 @@
     {
       "dataset_id": "unsd-snaama-european-paradox-real-manufacturing-2026-12-28",
       "rationale": "Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation."
+    },
+    {
+      "dataset_id": "vaghul-zipperer-state-minimum-wages-2026-12-30",
+      "rationale": "Acquired on 2026-12-30 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/482d2f787b89f46057e4989a1789cc24a9f78dc7/acquisitions/contracts/vaghul-zipperer-state-minimum-wages.json. its consumer switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
     }
   ]
 }

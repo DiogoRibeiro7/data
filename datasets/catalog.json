@@ -2936,6 +2936,27 @@
       "path": "datasets/us-housing-debt-wealth-public-assets-series-2026-12-14"
     },
     {
+      "id": "vaghul-zipperer-state-minimum-wages-2026-12-30",
+      "title": "Vaghul and Zipperer: historical U.S. federal, state and sub-state minimum wages (change lists, 1974-2022) (snapshot 2026-12-30)",
+      "description": "Exact upstream files behind the external reference vaghul-zipperer-historical-minimum-wage, downloaded on 2026-12-30 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 6 files.",
+      "domain": [
+        "labour-market",
+        "united-states",
+        "minimum-wage"
+      ],
+      "snapshot": "6 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/482d2f787b89f46057e4989a1789cc24a9f78dc7/acquisitions/contracts/vaghul-zipperer-state-minimum-wages.json",
+      "source": {
+        "publisher": "Kavya Vaghul and Ben Zipperer; GitHub repository benzipperer/historicalminwage",
+        "url": "https://github.com/benzipperer/historicalminwage"
+      },
+      "license": {
+        "name": "CC0 1.0 Universal (data files); MIT (Stata code, not stored)",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/vaghul-zipperer-state-minimum-wages-2026-12-30"
+    },
+    {
       "id": "world-bank-cwon-2024-gdp-resilience-2026-11-26",
       "title": "World Bank CWON 2024: real wealth per capita and components, 33 requested countries, 1995–2020",
       "description": "5,821 non-null of 6,006 requested cells; 182 absent, three explicit nulls. Cyprus absent; Bulgaria 1995 total wealth, foreign assets and liabilities null. Bulgaria's 1996 total (192.0511 chained 2019 USD per capita) is an extreme baseline; report sensitivity without Bulgaria and with later starting years, never silently correct it. Original API responses and manifest.",
