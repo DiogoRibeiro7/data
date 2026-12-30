@@ -1194,6 +1194,15 @@
     },
     {
       "byte_archive_eligibility": "eligible",
+      "id": "unsd-snaama-european-paradox-real-manufacturing-2026-12-28",
+      "license_name": "UNdata Terms and Conditions of Use (attribution required)",
+      "metadata_path": "datasets/unsd-snaama-european-paradox-real-manufacturing-2026-12-28/metadata.yaml",
+      "reason": "canonical metadata explicitly permits redistribution",
+      "redistribution": "allowed",
+      "title": "UNSD SNAAMA: European Paradox real manufacturing, 1995–2024"
+    },
+    {
+      "byte_archive_eligibility": "eligible",
       "id": "us-farmland-landlords-2026-12-11",
       "license_name": "US Government work, public domain (17 U.S.C. 105)",
       "metadata_path": "datasets/us-farmland-landlords-2026-12-11/metadata.yaml",
@@ -2685,8 +2694,8 @@
   "schema_version": 1,
   "static_distribution_eligibility": "eligible",
   "summary": {
-    "canonical_byte_archive_eligible_count": 144,
-    "canonical_dataset_count": 144,
+    "canonical_byte_archive_eligible_count": 145,
+    "canonical_dataset_count": 145,
     "canonical_metadata_only_count": 0,
     "external_metadata_only_count": 222,
     "external_source_count": 222,

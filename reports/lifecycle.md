@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **144**
-- Active: **144**
+- Canonical datasets: **145**
+- Active: **145**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -150,6 +150,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `un-wpp-europe-tidy-2026-12-16` | active | -- | un-wpp-europe-tidy-2026-12-16 | 1 | 0 |
 | `un-wpp-revisions-2010-2019-r-tables-2026-12-16` | active | -- | un-wpp-revisions-2010-2019-r-tables-2026-12-16 | 0 | 0 |
 | `unhcr-refugee-population-2024` | active | -- | unhcr-refugee-population-2024 | 1 | 0 |
+| `unsd-snaama-european-paradox-real-manufacturing-2026-12-28` | active | -- | unsd-snaama-european-paradox-real-manufacturing-2026-12-28 | 0 | 0 |
 | `us-farmland-landlords-2026-12-11` | active | -- | us-farmland-landlords-2026-12-11 | 0 | 0 |
 | `us-farmland-tenure-debt-bankruptcy-2026-12-11` | active | -- | us-farmland-tenure-debt-bankruptcy-2026-12-11 | 0 | 0 |
 | `us-federal-fiscal-macro-baseline-2026-12-12` | active | -- | us-federal-fiscal-macro-baseline-2026-12-12 | 0 | 0 |
