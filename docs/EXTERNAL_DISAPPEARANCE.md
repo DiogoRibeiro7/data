@@ -29,6 +29,9 @@ separate.
 - timeouts, DNS failures, HTTP 429, and HTTP 5xx are transient warnings;
 - a single HTTP 404/410 on a record with no committed disappearance state is
   actionable drift and requires review;
+- a committed `transient-outage` state records that review: a 404/410 on the
+  source URL is a transient warning for 90 days after `last_reviewed`, then
+  actionable drift again until the record is reviewed anew;
 - a committed `moved` state is reported as moved, and the replacement endpoint
   is checked;
 - committed `permanently-unavailable` and `legal-withdrawal` states are

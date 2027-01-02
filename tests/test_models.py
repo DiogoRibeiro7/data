@@ -55,7 +55,7 @@ class RegistryModelTests(unittest.TestCase):
 
         model = ConsumerRelationship.from_mapping(raw)
 
-        self.assertEqual(model.status, "active")
+        self.assertEqual(model.status, "deprecated")
         self.assertEqual(model.dataset_id, "unhcr-refugee-population-2024")
         self.assertIsNone(model.migration_status)
         self.assertEqual(model.to_mapping(), raw)

@@ -196,6 +196,14 @@
       "rationale": "Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation."
     },
     {
+      "dataset_id": "ucdp-ged-25-1",
+      "rationale": "Its only consumer, displacement-risk-lab-dynamodb, was deprecated on 2026-12-28: that repository is no longer public, so the relationship can no longer be checked. The snapshot stays canonical and immutable for reuse. Remove this exemption when a new consumer records the merged registry commit, its own commit and the SHA-256 of the file it reads."
+    },
+    {
+      "dataset_id": "unhcr-refugee-population-2024",
+      "rationale": "Its only consumer, displacement-risk-lab-dynamodb, was deprecated on 2026-12-28: that repository is no longer public, so the relationship can no longer be checked. The snapshot stays canonical and immutable for reuse. Remove this exemption when a new consumer records the merged registry commit, its own commit and the SHA-256 of the file it reads."
+    },
+    {
       "dataset_id": "unsd-snaama-european-paradox-real-manufacturing-2026-12-28",
       "rationale": "Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation."
     },

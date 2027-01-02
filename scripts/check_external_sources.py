@@ -4,7 +4,9 @@
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import json
+import re
 import socket
 import sys
 import urllib.error
@@ -12,13 +14,45 @@ import urllib.parse
 import urllib.request
 from dataclasses import asdict, dataclass
 from pathlib import Path
-from typing import Any, Callable
+from typing import Any, Callable, Iterator, Mapping
 
 import yaml
 
 USER_AGENT = "DiogoRibeiro7-data-registry-health/1.0"
 TRANSIENT_HTTP = {408, 425, 429}
 DRIFT_HTTP = {404, 410}
+
+# A committed transient-outage state turns a 404 or 410 on the source URL into a
+# warning for this many days after its last review. After that it is drift again,
+# so an outage that lasts is reviewed and recorded as moved or unavailable.
+OUTAGE_REVIEW_DAYS = 90
+
+# URLs that name a repository and contain one exact 40-character commit. A record
+# whose bytes come from a mirror names the mirror in such a URL: a raw file URL, a
+# tree or blob link in its evidence, or a Hugging Face revision.
+COMMIT_URL_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
+    (
+        "github",
+        re.compile(
+            r"https?://(?:www\.)?github\.com/([^/\s]+)/([^/\s?#]+)/"
+            r"(?:tree|blob|commit|raw)/([0-9a-f]{40})(?![0-9a-f])"
+        ),
+    ),
+    (
+        "github",
+        re.compile(
+            r"https?://raw\.githubusercontent\.com/([^/\s]+)/([^/\s]+)/"
+            r"([0-9a-f]{40})(?![0-9a-f])"
+        ),
+    ),
+    (
+        "huggingface",
+        re.compile(
+            r"https?://huggingface\.co/(?:api/)?datasets/([^/\s]+)/([^/\s?#]+)/"
+            r"(?:tree|blob|resolve|revision)/([0-9a-f]{40})(?![0-9a-f])"
+        ),
+    ),
+)
 
 
 @dataclass(frozen=True)
@@ -107,13 +141,104 @@ def github_commit_url(source_url: str, commit: str) -> str | None:
     return f"https://github.com/{owner}/{repository}/commit/{commit}"
 
 
+def huggingface_revision_url(source_url: str, commit: str) -> str | None:
+    parsed = urllib.parse.urlparse(source_url)
+    if parsed.netloc.lower() not in {"huggingface.co", "www.huggingface.co"}:
+        return None
+    parts = [part for part in parsed.path.split("/") if part]
+    if len(parts) < 3 or parts[0] != "datasets":
+        return None
+    return f"https://huggingface.co/api/datasets/{parts[1]}/{parts[2]}/revision/{commit}"
+
+
+def _strings(value: Any) -> Iterator[str]:
+    if isinstance(value, str):
+        yield value
+    elif isinstance(value, dict):
+        for item in value.values():
+            yield from _strings(item)
+    elif isinstance(value, list):
+        for item in value:
+            yield from _strings(item)
+
+
+def pinned_commit_url(metadata: Mapping[str, Any], commit: str) -> str | None:
+    """Return a URL that resolves only while the pinned commit exists.
+
+    When ``source_url`` is a GitHub repository or a Hugging Face dataset, the
+    commit is looked up there. Otherwise the commit belongs to a mirror, and the
+    record must name the mirror in a URL that contains the exact commit. Without
+    one the pin cannot be verified and the caller reports drift.
+    """
+
+    source_url = str(metadata.get("source_url") or "")
+    direct = github_commit_url(source_url, commit) or huggingface_revision_url(
+        source_url, commit
+    )
+    if direct is not None:
+        return direct
+    for text in _strings(metadata):
+        for host, pattern in COMMIT_URL_PATTERNS:
+            for match in pattern.finditer(text):
+                owner, repository, found = match.groups()
+                if found != commit:
+                    continue
+                repository = repository.removesuffix(".git")
+                if host == "github":
+                    return f"https://github.com/{owner}/{repository}/commit/{commit}"
+                return (
+                    f"https://huggingface.co/api/datasets/{owner}/{repository}"
+                    f"/revision/{commit}"
+                )
+    return None
+
+
+def review_date(value: object) -> dt.date | None:
+    if isinstance(value, dt.datetime):
+        return value.date()
+    if isinstance(value, dt.date):
+        return value
+    if isinstance(value, str):
+        try:
+            return dt.date.fromisoformat(value)
+        except ValueError:
+            return None
+    return None
+
+
+def outage_status(detail: str, last_reviewed: object, today: dt.date) -> tuple[str, str]:
+    """Classify a 404 or 410 on a source with a committed transient outage."""
+
+    reviewed = review_date(last_reviewed)
+    if reviewed is None:
+        return "drift", f"{detail}; the transient-outage state has no valid last_reviewed date"
+    if reviewed > today:
+        return "drift", f"{detail}; the transient-outage review date {reviewed} is in the future"
+    age = (today - reviewed).days
+    if age > OUTAGE_REVIEW_DAYS:
+        return (
+            "drift",
+            f"{detail}; the transient-outage review of {reviewed} is {age} days old "
+            f"(limit {OUTAGE_REVIEW_DAYS})",
+        )
+    recheck = reviewed + dt.timedelta(days=OUTAGE_REVIEW_DAYS)
+    return (
+        "warning",
+        f"{detail} during the transient outage reviewed on {reviewed}; review again by {recheck}",
+    )
+
+
 def check_external_sources(
     root: Path,
     *,
     opener: Callable[[urllib.request.Request, float], int] | None = None,
     timeout: float = 20.0,
+    today: dt.date | None = None,
 ) -> list[CheckResult]:
     """Run deterministic structural checks plus live URL checks."""
+
+    if today is None:
+        today = dt.datetime.now(dt.timezone.utc).date()
 
     external_root = root / "external"
     catalog = load_catalog(external_root / "catalog.json")
@@ -257,6 +382,14 @@ def check_external_sources(
                 )
         elif isinstance(source_url, str) and source_url:
             status, detail = request_url(source_url, opener=opener, timeout=timeout)
+            if availability_state == "transient-outage" and status == "drift":
+                status, detail = outage_status(
+                    detail,
+                    availability.get("last_reviewed")
+                    if isinstance(availability, dict)
+                    else None,
+                    today,
+                )
             results.append(
                 CheckResult(source_id, "source-url", source_url, status, detail)
             )
@@ -285,7 +418,7 @@ def check_external_sources(
 
         commit = metadata.get("source_commit")
         if isinstance(commit, str) and commit and not moved_state:
-            commit_url = github_commit_url(str(source_url), commit)
+            commit_url = pinned_commit_url(metadata, commit)
             if commit_url is None:
                 results.append(
                     CheckResult(
@@ -293,7 +426,9 @@ def check_external_sources(
                         "pinned-commit",
                         commit,
                         "drift",
-                        "source_commit is present but source_url is not a GitHub repository URL",
+                        "source_commit names no repository: source_url is not a GitHub "
+                        "or Hugging Face dataset repository, and no GitHub or Hugging "
+                        "Face URL in the record contains the commit",
                     )
                 )
             else:
@@ -367,6 +502,9 @@ def render_markdown(payload: dict[str, Any]) -> str:
     )
     lines.append(
         "Moved and tombstone states come only from reviewed committed metadata and are not inferred from one network observation."
+    )
+    lines.append(
+        f"A 404 or 410 on a source with a committed transient-outage state is a warning for {OUTAGE_REVIEW_DAYS} days after its last review, then drift again."
     )
     lines.append("")
     return "\n".join(lines)
