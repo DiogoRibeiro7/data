@@ -1,6 +1,9 @@
 # UN World Population Prospects: archived 1992 to 2002 Revisions
 
-Source: United Nations, Department of Economic and Social Affairs, Population Division, <https://population.un.org/wpp/downloads?folder=Archive&group=Standard%20Projections>.
+Source: United Nations, Department of Economic and Social Affairs, Population Division,
+World Population Prospects, <https://population.un.org/wpp/>. The files are on its Downloads page,
+<https://population.un.org/wpp/downloads?folder=Archive&group=Standard%20Projections>, which answers a direct request with HTTP 404
+although it is a page of the site's application (see `metadata.yaml`).
 
 Licence: [CC BY 3.0 IGO](https://creativecommons.org/licenses/by/3.0/igo/).
 

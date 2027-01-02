@@ -87,10 +87,13 @@ drift.
 
 Some sites are web applications that answer a direct request for one of their
 pages with HTTP 404 and the same application shell that the home page serves
-with 200; the page itself is a route of the application. Check the response
-body before recording an outage. If it is the application shell, the source has
-not gone: point `source_url` at a URL that answers 200, such as the home page or
-a file, and keep the page's address in the usage note, as `un-wpp-2024` does.
+with 200. The shell alone proves nothing, because such a site returns it for
+any path, including pages that do not exist. Treat the page as present only
+when both hold: the application's code still defines the route, and the files
+the page lists still answer 200. Then point `source_url` at a URL that answers
+200, such as the home page or one of those files, and keep the page's address
+and what was checked in the usage note, as `un-wpp-2024` does. Otherwise the
+404 is drift.
 
 ### Moved source
 

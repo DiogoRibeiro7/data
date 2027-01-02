@@ -1,6 +1,9 @@
 # UN World Population Prospects 2024: total population by variant and demographic indicators
 
-Source: United Nations, Department of Economic and Social Affairs, Population Division, <https://population.un.org/wpp/downloads?folder=Standard%20Projections&group=CSV%20format>.
+Source: United Nations, Department of Economic and Social Affairs, Population Division,
+World Population Prospects, <https://population.un.org/wpp/>. The files are on its Downloads page,
+<https://population.un.org/wpp/downloads?folder=Standard%20Projections&group=CSV%20format>, which answers a direct request with HTTP 404
+although it is a page of the site's application (see `metadata.yaml`).
 
 Licence: [CC BY 3.0 IGO](https://creativecommons.org/licenses/by/3.0/igo/).
 

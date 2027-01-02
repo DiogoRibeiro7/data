@@ -7,9 +7,8 @@ source_url: "https://sisscontent.seg-social.pt/documents/10152/47469819/Conta+da
 redistribution: unresolved
 storage: authoritative-upstream
 availability:
-  state: moved
+  state: transient-outage
   last_reviewed: 2027-01-02
-  replacement_url: "https://www.seg-social.pt/documents/10152/47469819/Conta+da+Seguran%C3%A7a+Social+de+2023+-+Parte+I/e9c9e8ad-8060-4361-a575-828fe78f1a74"
   evidence:
     - "https://github.com/DiogoRibeiro7/data/actions/runs/53161383642"
     - "https://github.com/DiogoRibeiro7/data/actions/runs/53279810789"
@@ -17,11 +16,12 @@ availability:
     The sisscontent.seg-social.pt host no longer serves documents: on 2027-01-02 it answered
     HTTP 404 for this report and for the 2022 accounts, while its home page answered 200. The
     monthly check first saw the 404 on 2027-01-01. A web search lists the same document path
-    and ID under www.seg-social.pt, which serves the Social Security documents. That host shows
-    automated clients a bot check instead of the file, so the replacement was not downloaded
-    and its bytes were not compared with the downstream hash. The monthly check sees only the
-    bot check, so a passing result does not show that the document is there. Compare the hash
-    from a browser before relying on the replacement.
+    and ID under www.seg-social.pt, the probable new address:
+    https://www.seg-social.pt/documents/10152/47469819/Conta+da+Seguran%C3%A7a+Social+de+2023+-+Parte+I/e9c9e8ad-8060-4361-a575-828fe78f1a74 .
+    That host shows automated clients a bot check instead of the file, so the file there was
+    not downloaded or compared with the downstream hash, and no archived copy exists. The source
+    is therefore a reviewed outage, not a recorded move. If the file at the new address matches
+    the downstream SHA-256, record the source as moved to it.
 usage:
   storage: project-local
   redistribution: unresolved
