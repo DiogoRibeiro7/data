@@ -198,6 +198,10 @@
     {
       "dataset_id": "unsd-snaama-european-paradox-real-manufacturing-2026-12-28",
       "rationale": "Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation."
+    },
+    {
+      "dataset_id": "census-state-lottery-finances-2027-01-02",
+      "rationale": "Acquired on 2027-01-02 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/5223fd6ad538e87a2446363d1cdadf45e3948f61/acquisitions/contracts/census-state-lottery-finances-2027-01-02.json. its consumer switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads."
     }
   ]
 }

@@ -5,10 +5,10 @@ It makes no live network requests.
 
 ## Canonical registry
 
-- Canonical datasets: **145**
-- Canonical files: **1113**
-- Files with verified SHA-256: **1113**
-- Canonical datasets with complete licence metadata: **145**
+- Canonical datasets: **146**
+- Canonical files: **1114**
+- Files with verified SHA-256: **1114**
+- Canonical datasets with complete licence metadata: **146**
 
 ## External sources
 
@@ -117,7 +117,7 @@ External source usage annotations:
 - Pinned contracts: **123 / 123**
 - Pinned contract coverage: **100%**
 - Canonical datasets with >=1 active consumer: **102**
-- Canonical datasets with zero active consumers: **43**
+- Canonical datasets with zero active consumers: **44**
 - Canonical dataset adoption coverage: **70%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
@@ -134,10 +134,10 @@ Active consumers:
 
 - Baseline snapshot: **snapshot-2026.10.05**
 - Baseline canonical datasets: **2**
-- Current canonical datasets: **145**
-- Added since baseline: **143**
+- Current canonical datasets: **146**
+- Added since baseline: **144**
 - Added with active consumers: **100**
-- Added with exemptions: **48**
+- Added with exemptions: **49**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -153,6 +153,7 @@ Datasets added since baseline:
 - `boem-offshore-wind-lease-sales-2026-12-06`
 - `census-acs-housing-costs-msa`
 - `census-bds-2023-firm-age-2026-12-17`
+- `census-state-lottery-finances-2027-01-02`
 - `census-state-population-vintage-2020`
 - `census-state-population-vintage-2025`
 - `census-state-tax-collections-2025`
@@ -293,6 +294,7 @@ Adoption exemptions:
 - `bnetza-kraftwerksliste-2026-12-08`: Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/d170b186c1c83e9c8d1292fa46e5d2c48a7a5c40/data_sources/fossil-plant-closures.json. medium-blog/fossil-plant-closures switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `bnetza-onshore-wind-tenders-2026-12-06`: Stored on 2026-12-08 from the verified copies, downloaded on 2026-12-06, of the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/9691e527378f3a84c50d959ec41a027aafbd997a/data_sources/wind-auctions-winners-curse.json. medium-blog/wind-auctions-winners-curse switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `boem-offshore-wind-lease-sales-2026-12-06`: Stored on 2026-12-08 from the verified copies, downloaded on 2026-12-06, of the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/9691e527378f3a84c50d959ec41a027aafbd997a/data_sources/wind-auctions-winners-curse.json. medium-blog/wind-auctions-winners-curse switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
+- `census-state-lottery-finances-2027-01-02`: Acquired on 2027-01-02 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/5223fd6ad538e87a2446363d1cdadf45e3948f61/acquisitions/contracts/census-state-lottery-finances-2027-01-02.json. its consumer switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `census-state-population-vintage-2020`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
 - `census-state-population-vintage-2025`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
 - `census-state-tax-collections-2025`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
@@ -344,8 +346,8 @@ Adoption exemptions:
 
 ## Provenance and licensing debt
 
-- Total debt items: **120**
-- External actionable / terminal: **66 / 42**
+- Total debt items: **119**
+- External actionable / terminal: **65 / 42**
 - Legacy actionable / terminal: **0 / 2**
 - Oldest review date: **2026-10-05**
 - Oldest deterministic debt age (days): **89**
@@ -353,9 +355,9 @@ Adoption exemptions:
 Debt by blocker category:
 
 - `authoritative-source-identity`: **19**
-- `dataset-vs-repository-licence-scope`: **5**
+- `dataset-vs-repository-licence-scope`: **6**
 - `derived-lineage`: **7**
-- `exact-snapshot-identity`: **8**
+- `exact-snapshot-identity`: **6**
 - `historical-export-route`: **1**
 - `redistribution-rights`: **70**
 

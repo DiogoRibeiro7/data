@@ -318,12 +318,7 @@
       "redistribution": "public-domain-federal-work",
       "storage": "authoritative-upstream",
       "consumers": [],
-      "path": "external/census-state-lottery-finances",
-      "resolution": {
-        "review_status": "actionable",
-        "terminal": false,
-        "blocker_category": "exact-snapshot-identity"
-      }
+      "path": "external/census-state-lottery-finances"
     },
     {
       "id": "ces-portugal-scratchcard-survey-2023",
@@ -1790,7 +1785,7 @@
       "publisher": "Benjamin B. Lockwood, Hunt Allcott, Dmitry Taubinsky and Afras Y. Sial; Review of Economic Studies replication archive on Zenodo",
       "source_url": "https://zenodo.org/records/10850867",
       "license": {
-        "name": "CC BY 4.0 (reported by the NLM Dataset Catalog; primary deposit metadata to be checked by capture)",
+        "name": "CC BY 4.0 (primary Zenodo deposit metadata verified; individual files require separate review)",
         "url": "https://creativecommons.org/licenses/by/4.0/"
       },
       "redistribution": "allowed-with-attribution",
@@ -1800,7 +1795,7 @@
       "resolution": {
         "review_status": "actionable",
         "terminal": false,
-        "blocker_category": "exact-snapshot-identity"
+        "blocker_category": "dataset-vs-repository-licence-scope"
       }
     },
     {

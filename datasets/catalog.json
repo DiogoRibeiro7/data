@@ -241,6 +241,28 @@
       "path": "datasets/census-bds-2023-firm-age-2026-12-17"
     },
     {
+      "id": "census-state-lottery-finances-2027-01-02",
+      "title": "US Census Bureau: Income and Apportionment of State-Administered Lottery Funds, US and states, FY 2012–2024 (snapshot 2027-01-02)",
+      "description": "Exact upstream files behind the external reference census-state-lottery-finances, downloaded on 2027-01-02 in GitHub Actions and checked against the consumer contract, so consumers read immutable bytes instead of the live host. 1 files.",
+      "domain": [
+        "economics",
+        "public-finance",
+        "lottery",
+        "united-states"
+      ],
+      "snapshot": "1 files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/5223fd6ad538e87a2446363d1cdadf45e3948f61/acquisitions/contracts/census-state-lottery-finances-2027-01-02.json",
+      "source": {
+        "publisher": "US Census Bureau, Annual Survey of State Government Finances",
+        "url": "https://data.census.gov/table/GOVSSTATEFINTIMESERIES.GS00STATEFIN02"
+      },
+      "license": {
+        "name": "US federal government work (public domain)",
+        "url": "https://www.census.gov/about/policies/citation.html",
+        "redistribution": "allowed"
+      },
+      "path": "datasets/census-state-lottery-finances-2027-01-02"
+    },
+    {
       "id": "census-state-population-vintage-2020",
       "title": "US Census state population evaluation estimates, Vintage 2020",
       "description": "Historical population and demographic components; retain the complete source CSV. For this study use 2015–2019 and do not splice incompatible Census bases into a change rate.",
