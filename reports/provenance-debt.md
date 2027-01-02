@@ -3,13 +3,13 @@
 This file is generated deterministically from committed external and legacy metadata.
 Do not edit it by hand.
 
-- Total debt items: **119**
-- External records: **117**
+- Total debt items: **120**
+- External records: **118**
 - Legacy packages: **2**
-- Structured evidence: **109**
+- Structured evidence: **110**
 - Unstructured debt: **10**
 - Actionable: **65**
-- Terminal: **44**
+- Terminal: **45**
 - Age reference date: **2027-01-02**
 
 ## Blocker categories
@@ -17,7 +17,7 @@ Do not edit it by hand.
 - `authoritative-source-identity`: **19**
 - `dataset-vs-repository-licence-scope`: **6**
 - `derived-lineage`: **7**
-- `exact-snapshot-identity`: **6**
+- `exact-snapshot-identity`: **7**
 - `historical-export-route`: **1**
 - `redistribution-rights`: **70**
 - `unstructured`: **10**
@@ -31,6 +31,7 @@ Do not edit it by hand.
 | external | `anes-time-series-cumulative-1948-2016` | terminal | The bytes come from a third-party R package rather than from ANES, whose download needs a registration; the package's copy matches the 2016 release in size and variables but was not compared byte for byte with an ANES download. | 2026-11-28 | 35 | 2 | unresolved | Keep the pinned mirror for the consumer; compare it with a registered ANES download before any canonical promotion or a move to a newer release. |
 | external | `barro-lee-educational-attainment` | actionable | The repository's MIT licence file and the site's "All rights reserved" footer disagree, so it is not clear that the data files may be mirrored. | 2026-11-25 | 38 | 2 | unresolved | Keep the consumer pinned to the repository commit with checksums; ask the authors whether the MIT licence covers the data before mirroring bytes. |
 | external | `beir-benchmark-subsets` | actionable | BEIR disclaims any licence to the datasets it packages, NFCorpus is restricted to academic use, and ArguAna and FiQA-2018 state no licence, so the zips are not mirrored. | 2026-12-07 | 26 | 5 | unresolved | Keep consumers pinned to the UKP zips with MD5 and SHA-256 checks; mirror nothing unless the original publishers of ArguAna and FiQA-2018 state terms that allow it. |
+| external | `bls-consumer-expenditure-interview-2024` | actionable | The official 2024 Interview CSV archive and instrument are listed, but the download, exact bytes and current UCC coverage remain unverified. | 2027-01-02 | 0 | 4 | public-domain-federal-work | Inspect the exact 2024 public release and documentation, confirm UCC 620926 and FMLI/MTBI linkage, and record byte fingerprints. Do not retain raw microdata in the registry. |
 | external | `california-housing-handson-ml2` | actionable | Géron's copy changes the StatLib file (missing bedroom counts, an added column); the shared columns were not compared with the StatLib or scikit-learn versions. | 2026-12-14 | 19 | 1 | allowed | Compare the shared columns with the StatLib cal_housing file before any canonical promotion. |
 | external | `ceer-benchmarking-quality-of-supply` | — | Structured resolution evidence not yet recorded. | — | — | 0 | unresolved | Backfill structured resolution evidence. |
 | external | `ces-portugal-scratchcard-survey-2023` | terminal | No redistribution licence for the report or respondent-level data has been established. | 2027-01-02 | 0 | 1 | unresolved | Preserve the report as a citation-only external reference; no file mirror or microdata acquisition is needed for the planned article. |
@@ -70,7 +71,7 @@ Do not edit it by hand.
 | external | `liga-portugal-professional-football-financial-reports` | actionable | Document-level reuse rights, exact source inventory and a harmonised club-season panel have not been established. | 2026-12-10 | 23 | 5 | unresolved | Inventory yearbook and official SAD annual-report versions, resolve access and reuse terms, review exact source pages, then extract only verified figures with accounting definitions and immutable file fingerprints. |
 | external | `lme4-cbpp` | actionable | The bytes are a CSV conversion of the lme4 data object made by Rdatasets, not the data/cbpp.rda file shipped in the lme4 source package; the two were not compared. A Laplace fit to the CSV reproduces lme4's published estimates to the fourth decimal. | 2026-12-05 | 28 | 2 | allowed | Compare the CSV with data(cbpp) from a pinned lme4 release before any canonical promotion. |
 | external | `lme4-toenail` | actionable | The bytes are a CSV conversion of the lme4 data object made by Rdatasets, not the data/toenail.rda file shipped in the lme4 source package; the two were not compared. | 2026-12-05 | 28 | 2 | allowed | Compare the CSV with data(toenail) from a pinned lme4 release, then decide whether to pin the CRAN mirror of lme4 instead. |
-| external | `lockwood-allcott-taubinsky-sial-lotteries` | actionable | Archive identity and deposit licence confirmed. Internal file terms and availability of usable survey observations remain unreviewed. | 2027-01-02 | 0 | 4 | allowed-with-attribution | Audit authors' README, restricted-data codebook and candidate Stata schema without reading or publishing respondent records; establish which observations and variables may be used. |
+| external | `lockwood-allcott-taubinsky-sial-lotteries` | terminal | The internal README specifies noncommercial survey terms; no commercial-use permission has been established. | 2027-01-02 | 0 | 2 | noncommercial-only | Use published findings as citations, not survey-file inputs for a potentially monetized article. Assess the public-domain BLS Consumer Expenditure Survey instead; no permission request or purchase is required. |
 | external | `m5-forecasting-accuracy` | terminal | The official Kaggle data page says "Subject to Competition Rules" and requires users to accept those rules before viewing or downloading files. This is not documented permission for the registry to redistribute the original retail observations. Canonical byte preservation therefore remains out of scope. | 2026-10-31 | 63 | 4 | unresolved | Keep acquisition user-initiated and local to the benchmark project. Revisit central redistribution only with an explicit rights grant for these competition files and a verified file-version and checksum record. |
 | external | `maize-bipolaris-disease-progress` | terminal | The pinned repository has a root MIT licence and explicitly includes maize_bipolaris.csv as data, but the licence text covers software and associated documentation and no authoritative statement was recovered that explicitly applies MIT redistribution rights to the dataset bytes. | 2026-10-05 | 89 | 3 | unresolved | Reopen only if the author or another authoritative source explicitly states that the MIT licence covers maize_bipolaris.csv, or publishes separate dataset reuse terms. |
 | external | `medium-crawlfeeds-corpus` | terminal | The Hugging Face card declares CC BY-SA 3.0, but the corpus contains scraped third-party Medium article bodies and no authoritative evidence establishes Crawlfeeds' right to relicense all embedded article text. Under the registry's conservative policy, redistribution remains unresolved and the record is terminal external-only. | 2026-10-14 | 80 | 5 | unresolved | Reopen only with authoritative rights evidence covering the pinned bytes. Retain external-only status; independently establish permitted local research use before acquisition. |

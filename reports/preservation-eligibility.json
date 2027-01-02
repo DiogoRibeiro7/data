@@ -1409,6 +1409,12 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "bls-consumer-expenditure-interview-2024",
+      "metadata_path": "external/bls-consumer-expenditure-interview-2024/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "bnetza-kraftwerksliste",
       "metadata_path": "external/bnetza-kraftwerksliste/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -2724,8 +2730,8 @@
     "canonical_byte_archive_eligible_count": 146,
     "canonical_dataset_count": 146,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 225,
-    "external_source_count": 225,
+    "external_metadata_only_count": 226,
+    "external_source_count": 226,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }

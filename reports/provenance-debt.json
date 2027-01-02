@@ -82,6 +82,22 @@
       "title": "BEIR benchmark zips for SciFact, NFCorpus, ArguAna, SCIDOCS and FiQA-2018"
     },
     {
+      "age_days": 0,
+      "blocker_category": "exact-snapshot-identity",
+      "blocker_summary": "The official 2024 Interview CSV archive and instrument are listed, but the download, exact bytes and current UCC coverage remain unverified.",
+      "evidence_count": 4,
+      "id": "bls-consumer-expenditure-interview-2024",
+      "last_reviewed": "2027-01-02",
+      "layer": "external",
+      "next_action": "Inspect the exact 2024 public release and documentation, confirm UCC 620926 and FMLI/MTBI linkage, and record byte fingerprints. Do not retain raw microdata in the registry.",
+      "path": "external/bls-consumer-expenditure-interview-2024/metadata.yaml",
+      "redistribution": "public-domain-federal-work",
+      "review_status": "actionable",
+      "structured_evidence": true,
+      "terminal": false,
+      "title": "US BLS Consumer Expenditure Interview Survey, 2024 public-use microdata (CSV)"
+    },
+    {
       "age_days": 19,
       "blocker_category": "derived-lineage",
       "blocker_summary": "Géron's copy changes the StatLib file (missing bedroom counts, an added column); the shared columns were not compared with the StatLib or scikit-learn versions.",
@@ -708,17 +724,17 @@
     {
       "age_days": 0,
       "blocker_category": "dataset-vs-repository-licence-scope",
-      "blocker_summary": "Archive identity and deposit licence confirmed. Internal file terms and availability of usable survey observations remain unreviewed.",
-      "evidence_count": 4,
+      "blocker_summary": "The internal README specifies noncommercial survey terms; no commercial-use permission has been established.",
+      "evidence_count": 2,
       "id": "lockwood-allcott-taubinsky-sial-lotteries",
       "last_reviewed": "2027-01-02",
       "layer": "external",
-      "next_action": "Audit authors' README, restricted-data codebook and candidate Stata schema without reading or publishing respondent records; establish which observations and variables may be used.",
+      "next_action": "Use published findings as citations, not survey-file inputs for a potentially monetized article. Assess the public-domain BLS Consumer Expenditure Survey instead; no permission request or purchase is required.",
       "path": "external/lockwood-allcott-taubinsky-sial-lotteries/metadata.yaml",
-      "redistribution": "allowed-with-attribution",
-      "review_status": "actionable",
+      "redistribution": "noncommercial-only",
+      "review_status": "terminal",
       "structured_evidence": true,
-      "terminal": false,
+      "terminal": true,
       "title": "Lockwood et al.: What Drives Demand for State-Run Lotteries? Replication package, version v1"
     },
     {
@@ -1913,16 +1929,16 @@
       "authoritative-source-identity": 19,
       "dataset-vs-repository-licence-scope": 6,
       "derived-lineage": 7,
-      "exact-snapshot-identity": 6,
+      "exact-snapshot-identity": 7,
       "historical-export-route": 1,
       "redistribution-rights": 70,
       "unstructured": 10
     },
-    "external_count": 117,
+    "external_count": 118,
     "legacy_count": 2,
-    "structured_count": 109,
-    "terminal_count": 44,
-    "total_debt": 119,
+    "structured_count": 110,
+    "terminal_count": 45,
+    "total_debt": 120,
     "unstructured_count": 10
   }
 }
