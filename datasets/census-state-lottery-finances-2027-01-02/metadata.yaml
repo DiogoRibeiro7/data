@@ -26,4 +26,19 @@ files:
   compression: zip
   sha256: 1dd233bd59614241e86e663046e1f89492547dd7e1f5e5ac49f8a45e3a4ce218
   notes: 'Exact upstream file, 21,443 bytes. URL: https://www2.census.gov/programs-surveys/state/data/GS00STATEFIN02.zip'
-lineage: []
+- path: derived/state_year_accounts.csv
+  role: derived
+  format: csv
+  encoding: utf-8
+  sha256: 480150a35002974c1c839fffcd1372eefa6fd2fdf102dffaa3fab6cd1ede719d
+  row_count: 663
+  column_count: 9
+  notes: FY 2012–2024, 50 states and US total; nominal USD thousands. US totals reconcile to the states. No DC row.
+lineage:
+- output: derived/state_year_accounts.csv
+  inputs:
+  - raw/GS00STATEFIN02.zip
+  transformation: Pivot four published item codes Z51–Z54 by fiscal year and FIPS; validate source hash, flags, complete panel and national totals; preserve published proceeds, calculate sales less prizes and separately retain the accounting residual.
+  code: scripts/derive_state_lottery_finances.py
+  version: 1.0 (2027-01-02)
+
