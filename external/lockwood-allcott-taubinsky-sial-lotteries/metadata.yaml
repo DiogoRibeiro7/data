@@ -7,29 +7,30 @@ publisher: Benjamin B. Lockwood, Hunt Allcott, Dmitry Taubinsky and Afras Y. Sia
 source_url: https://zenodo.org/records/10850867
 doi: 10.5281/zenodo.10850867
 license:
-  name: CC BY 4.0 (primary Zenodo deposit metadata verified; individual files require separate review)
-  url: https://creativecommons.org/licenses/by/4.0/
-redistribution: allowed-with-attribution
+  name: Survey-specific CC BY-NC (authors' README; see Licenses/DATA_LICENSE.txt); Zenodo deposit metadata
+    CC BY 4.0
+  url: https://zenodo.org/records/10850867
+redistribution: noncommercial-only
 storage: authoritative-upstream
 usage:
-  storage: consumer-downloads-and-verifies
-  redistribution: aggregates-only
+  storage: authoritative-upstream
+  redistribution: citation-only-for-potentially-commercial-article
   attribution_required: true
-  note: The DOI archive and publisher MD5 were verified in GitHub Actions run 53223086531. Its exact SHA-256
-    and sizes are in capture-2027-01-02/identity.json. Do not mirror respondent-level records or third-party
-    source files. Review internal data-use terms and the availability of real, rather than synthetic or
-    restricted, records before computing and publishing any disclosure-safe aggregates.
+  note: The archive was pinned and its authors' README explicitly gives the three survey datasets a CC
+    BY-NC licence, despite the deposit-level CC BY 4.0 metadata. No survey observations were read by the
+    audit. For the potentially monetized Medium article, cite the published findings only; do not compute
+    or redistribute results from the survey files on the assumption that the deposit-level licence overrides
+    the file-specific terms. Restricted commercial La Fleur's sales data are omitted from the archive.
 resolution:
-  review_status: actionable
+  review_status: terminal
   last_reviewed: '2027-01-02'
   blocker_category: dataset-vs-repository-licence-scope
-  blocker_summary: Archive identity and deposit licence confirmed. Internal file terms and availability
-    of usable survey observations remain unreviewed.
+  blocker_summary: The internal README specifies noncommercial survey terms; no commercial-use permission
+    has been established.
   evidence:
   - https://zenodo.org/records/10850867
-  - https://datasetcatalog.nlm.nih.gov/dataset?q=0002001605
-  - https://benlockwood.com/papers/Lockwood_Allcott_Taubinsky_Sial_2024_RES_Lotteries.pdf
-  - https://github.com/DiogoRibeiro7/data/actions/runs/53223086531
-  next_action: Audit authors' README, restricted-data codebook and candidate Stata schema without reading
-    or publishing respondent records; establish which observations and variables may be used.
-  terminal: false
+  - https://github.com/DiogoRibeiro7/data/actions/runs/53271287307
+  next_action: Use published findings as citations, not survey-file inputs for a potentially monetized
+    article. Assess the public-domain BLS Consumer Expenditure Survey instead; no permission request or
+    purchase is required.
+  terminal: true
