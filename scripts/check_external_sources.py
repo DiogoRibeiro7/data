@@ -165,18 +165,26 @@ def _strings(value: Any) -> Iterator[str]:
 def pinned_commit_url(metadata: Mapping[str, Any], commit: str) -> str | None:
     """Return a URL that resolves only while the pinned commit exists.
 
-    When ``source_url`` is a GitHub repository or a Hugging Face dataset, the
-    commit is looked up there. Otherwise the commit belongs to a mirror, and the
-    record must name the mirror in a URL that contains the exact commit. Without
-    one the pin cannot be verified and the caller reports drift.
+    A GitHub or Hugging Face URL in the record that contains the exact commit
+    names the repository that holds it, so the commit is looked up there first.
+    This covers a mirror whose upstream is ``source_url``. Otherwise, when
+    ``source_url`` is a GitHub repository or a Hugging Face dataset, the commit
+    is looked up there. Without either the pin cannot be verified and the
+    caller reports drift.
     """
 
+    named = _repository_naming_commit(metadata, commit)
+    if named is not None:
+        return named
     source_url = str(metadata.get("source_url") or "")
-    direct = github_commit_url(source_url, commit) or huggingface_revision_url(
+    return github_commit_url(source_url, commit) or huggingface_revision_url(
         source_url, commit
     )
-    if direct is not None:
-        return direct
+
+
+def _repository_naming_commit(metadata: Mapping[str, Any], commit: str) -> str | None:
+    """Return the commit URL of the first repository a record URL names with ``commit``."""
+
     for text in _strings(metadata):
         for host, pattern in COMMIT_URL_PATTERNS:
             for match in pattern.finditer(text):

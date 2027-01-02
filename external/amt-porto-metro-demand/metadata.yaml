@@ -6,6 +6,20 @@ publisher: "Autoridade da Mobilidade e dos Transportes (AMT)"
 source_url: "https://observatorio.amt-autoridade.pt/publicacao/metros-evolucao-da-procura-e-da-oferta"
 redistribution: unresolved
 storage: authoritative-upstream
+availability:
+  state: transient-outage
+  last_reviewed: 2027-01-02
+  evidence:
+    - "https://github.com/DiogoRibeiro7/data/actions/runs/46810305673"
+    - "https://github.com/DiogoRibeiro7/data/actions/runs/53161383642"
+    - "https://github.com/DiogoRibeiro7/data/actions/runs/53279810789"
+  note: >-
+    On 2027-01-02 observatorio.amt-autoridade.pt answered every path tried, its home page
+    included, with the web server's bare "HTTP Error 404. The requested resource is not found."
+    page. That points to the observatory site being down, not to this page being removed. The
+    monthly check saw 404 on 2026-12-02, 2027-01-01 and 2027-01-02; the page answered 200 when
+    checked on 2026-12-28. If the site is still down at the next review, look for a new address
+    of the observatory, or record the source as moved or permanently unavailable.
 usage:
   storage: project-local
   redistribution: unresolved

@@ -3,7 +3,7 @@ status: external-reference
 id: un-wpp-2024
 title: "UN World Population Prospects 2024: total population by variant and demographic indicators"
 publisher: "United Nations, Department of Economic and Social Affairs, Population Division"
-source_url: "https://population.un.org/wpp/downloads?folder=Standard%20Projections&group=CSV%20format"
+source_url: "https://population.un.org/wpp/"
 license:
   name: "CC BY 3.0 IGO"
   url: "https://creativecommons.org/licenses/by/3.0/igo/"
@@ -18,5 +18,12 @@ usage:
     for every variant, with the 80 and 95 per cent prediction intervals, and the demographic
     indicators (births, deaths, net migration, fertility, life expectancy) of the medium
     variant. The interim update of 19 January 2026 changes Togo only and is not included.
+    The files are listed on the Downloads page (Standard Projections, CSV format),
+    https://population.un.org/wpp/downloads?folder=Standard%20Projections&group=CSV%20format ,
+    a route of the site's web application. The site answers a direct request for it with HTTP
+    404 and the same application shell that the home page serves with 200: the monthly check
+    saw 404 on 2027-01-01 and 2027-01-02. On 2027-01-02 the FAQ page did the same, the
+    application's code still defined the downloads route, and the files answered 200. The
+    source URL is therefore the home page.
 consumers:
   - medium-research-lab/population-forecast-backtest

@@ -5,6 +5,9 @@ annual **Conta da Segurança Social**, distinct from the Ministry of Finance's
 *Conta Geral do Estado* (CGE).
 
 - Primary report: [Conta da Segurança Social de 2023 — Parte I](https://sisscontent.seg-social.pt/documents/10152/47469819/Conta+da+Seguran%C3%A7a+Social+de+2023+-+Parte+I/e9c9e8ad-8060-4361-a575-828fe78f1a74).
+  `sisscontent.seg-social.pt` stopped serving documents by 2027-01-01. The same document is
+  probably at [www.seg-social.pt](https://www.seg-social.pt/documents/10152/47469819/Conta+da+Seguran%C3%A7a+Social+de+2023+-+Parte+I/e9c9e8ad-8060-4361-a575-828fe78f1a74),
+  not yet compared with the SHA-256 below (see `metadata.yaml`).
 - Source file: `Conta_da_Seguranca_Social_de_2023_Parte_I.pdf`, 2,699,678 bytes.
 - SHA-256 in downstream `data/sources/igfss_css_reports.json`:
   `2213f28a2378888884e0dbc23db6b55e96ba6f6ab44a0781630787394d297362`.

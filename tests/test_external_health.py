@@ -267,6 +267,45 @@ class ExternalHealthTests(unittest.TestCase):
         self.assertEqual((pinned.status, pinned.target), ("drift", commit))
         self.assertFalse(any("/commit/" in url or "/revision/" in url for url in seen))
 
+    def test_mirror_is_used_when_source_url_is_the_upstream_repository(self) -> None:
+        temp, root = self.make_root()
+        self.addCleanup(temp.cleanup)
+        commit = "3" * 40
+        self.write_metadata(
+            root,
+            source_url="https://github.com/upstream/pkg/",
+            source_commit=commit,
+            medium_blog={
+                "files": [
+                    {
+                        "path": "external/table.csv",
+                        "url": f"https://raw.githubusercontent.com/mirror/datasets/{commit}/csv/pkg/table.csv",
+                    }
+                ]
+            },
+        )
+
+        pinned, seen = self.pinned_result(root)
+
+        expected = f"https://github.com/mirror/datasets/commit/{commit}"
+        self.assertEqual((pinned.status, pinned.target), ("healthy", expected))
+        self.assertNotIn(f"https://github.com/upstream/pkg/commit/{commit}", seen)
+
+    def test_source_url_repository_is_used_when_no_url_names_the_commit(self) -> None:
+        temp, root = self.make_root()
+        self.addCleanup(temp.cleanup)
+        commit = "4" * 40
+        self.write_metadata(
+            root,
+            source_url="https://github.com/upstream/pkg",
+            source_commit=commit,
+            resolution={"evidence": [f"https://github.com/mirror/datasets/tree/{'5' * 40}"]},
+        )
+
+        pinned, _ = self.pinned_result(root)
+
+        self.assertEqual(pinned.target, f"https://github.com/upstream/pkg/commit/{commit}")
+
     def outage_source_result(
         self, root: Path, today: dt.date, code: int = 404
     ) -> HEALTH.CheckResult:
