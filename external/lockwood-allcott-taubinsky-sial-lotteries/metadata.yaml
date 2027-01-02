@@ -1,0 +1,33 @@
+schema_version: 1
+status: external-reference
+id: lockwood-allcott-taubinsky-sial-lotteries
+title: 'Lockwood et al.: What Drives Demand for State-Run Lotteries? Replication package, version v1'
+publisher: Benjamin B. Lockwood, Hunt Allcott, Dmitry Taubinsky and Afras Y. Sial; Review of Economic Studies replication archive on Zenodo
+source_url: https://zenodo.org/records/10850867
+doi: 10.5281/zenodo.10850867
+license:
+  name: CC BY 4.0 (reported by the NLM Dataset Catalog; primary deposit metadata to be checked by capture)
+  url: https://creativecommons.org/licenses/by/4.0/
+redistribution: allowed-with-attribution
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: aggregates-only
+  attribution_required: true
+  note: >-
+    Non-confidential public replication package. The 2020 survey asks adults about lottery ticket
+    spending in a typical month of 2019; a follow-up was fielded in 2021. Retain the archive upstream;
+    verify its deposit-level licence, exact checksum and internal documentation before selecting
+    research inputs. Do not mirror respondent-level records or any third-party source files.
+    Publish only reviewed, disclosure-safe aggregates with attribution.
+resolution:
+  review_status: actionable
+  last_reviewed: '2027-01-02'
+  blocker_category: exact-snapshot-identity
+  blocker_summary: Repository record and upstream MD5 are identified; archive bytes and SHA-256 have not yet been verified.
+  evidence:
+    - https://zenodo.org/records/10850867
+    - https://datasetcatalog.nlm.nih.gov/dataset?q=0002001605
+    - https://benlockwood.com/papers/Lockwood_Allcott_Taubinsky_Sial_2024_RES_Lotteries.pdf
+  next_action: Run the bounded capture and inspect the archive inventory, primary metadata and internal data-use terms before pinning the selected inputs.
+  terminal: false

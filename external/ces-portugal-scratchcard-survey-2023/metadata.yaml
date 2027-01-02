@@ -1,0 +1,25 @@
+schema_version: 1
+status: external-reference
+id: ces-portugal-scratchcard-survey-2023
+title: 'Quem paga a raspadinha? (2023): Portuguese adult scratch-card survey report'
+publisher: Conselho Económico e Social (CES), Portugal
+source_url: https://ces.pt/wp-content/uploads/2023/10/Relatorio_Raspadinha_19.09.2023.pdf
+redistribution: unresolved
+storage: authoritative-upstream
+usage:
+  storage: authoritative-upstream
+  redistribution: published-aggregate-citation-only
+  attribution_required: true
+  note: >-
+    Published report of a telephone survey in Portugal, March–June 2023, 2554 interviews of adults.
+    Use cited aggregate findings and reported uncertainty for a comparator, not unpublished respondent
+    records. Income item nonresponse and odds-ratio versus probability interpretation matter.
+resolution:
+  review_status: terminal
+  last_reviewed: '2027-01-02'
+  blocker_category: redistribution-rights
+  blocker_summary: No redistribution licence for the report or respondent-level data has been established.
+  evidence:
+    - https://ces.pt/wp-content/uploads/2023/10/Relatorio_Raspadinha_19.09.2023.pdf
+  next_action: Preserve the report as a citation-only external reference; no file mirror or microdata acquisition is needed for the planned article.
+  terminal: true
