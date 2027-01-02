@@ -59,16 +59,18 @@ The checker **never edits metadata**. A drift finding is a signal to investigate
 
 `source_commit` is looked up in the repository that holds it:
 
-- when `source_url` is a GitHub repository, on GitHub (`/commit/<sha>`);
-- when `source_url` is a Hugging Face dataset, through the Hugging Face API
-  (`/api/datasets/<owner>/<name>/revision/<sha>`);
-- otherwise the bytes come from a mirror, such as an R package or a copy of
-  the files in a GitHub project, and `source_url` names the publisher. The
-  record must then contain a GitHub or Hugging Face URL with the exact commit:
-  a raw file URL, a `tree` or `blob` link in its evidence, or a revision link.
-  The first such URL names the repository that is checked.
+- when the record contains a GitHub or Hugging Face URL with the exact commit
+  (a raw file URL, a `tree` or `blob` link in its evidence, or a revision
+  link), in the repository that the first such URL names. This is how a
+  mirror is checked: the bytes come from a copy, such as an R package or the
+  files in a GitHub project, while `source_url` names the publisher or the
+  upstream repository, which may not contain the commit;
+- otherwise, when `source_url` is a GitHub repository, on GitHub
+  (`/commit/<sha>`);
+- otherwise, when `source_url` is a Hugging Face dataset, through the Hugging
+  Face API (`/api/datasets/<owner>/<name>/revision/<sha>`).
 
-A commit that no such URL ties to a repository is drift.
+A commit that neither a URL nor `source_url` ties to a repository is drift.
 
 ### Reviewed transient outage
 
