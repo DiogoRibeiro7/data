@@ -7,10 +7,10 @@ the recorded upstream licence/terms.
 - Preservation policy: `preservation/policy-v1.json` (v1)
 - Release metadata: **eligible**
 - Static distribution: **eligible**
-- Canonical datasets: **145**
-- Canonical byte-archive eligible: **145**
+- Canonical datasets: **146**
+- Canonical byte-archive eligible: **146**
 - Canonical metadata-only: **0**
-- External sources (metadata-only): **222**
+- External sources (metadata-only): **226**
 - Legacy packages (metadata-only): **2**
 
 ## Canonical dataset bytes
@@ -28,6 +28,7 @@ the recorded upstream licence/terms.
 | `boem-offshore-wind-lease-sales-2026-12-06` | eligible | allowed | U.S. federal government work (generally public domain) |
 | `census-acs-housing-costs-msa` | eligible | allowed | U.S. Government work, public domain (17 U.S.C. 105) |
 | `census-bds-2023-firm-age-2026-12-17` | eligible | allowed | US public domain (work of the US federal government, 17 U.S.C. 105) |
+| `census-state-lottery-finances-2027-01-02` | eligible | allowed | US federal government work (public domain) |
 | `census-state-population-vintage-2020` | eligible | allowed | U.S. federal government work (public domain) |
 | `census-state-population-vintage-2025` | eligible | allowed | U.S. federal government work (public domain) |
 | `census-state-tax-collections-2025` | eligible | allowed | U.S. federal government work (public domain) |

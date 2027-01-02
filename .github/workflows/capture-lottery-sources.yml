@@ -1,0 +1,48 @@
+name: Inspect pinned lottery research sources
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/capture_lottery_sources.py'
+      - 'tests/test_capture_lottery_sources.py'
+      - 'scripts/inspect_lottery_inputs.py'
+      - 'tests/test_inspect_lottery_inputs.py'
+      - 'external/lockwood-allcott-taubinsky-sial-lotteries/**'
+      - 'external/census-state-lottery-finances/**'
+      - '.github/workflows/capture-lottery-sources.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: capture-lottery-sources-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Install pinned metadata readers
+        run: python -m pip install pandas==2.2.3 numpy==2.2.6 openpyxl==3.1.5
+      - name: Test capture and metadata-only inspection offline
+        run: |
+          python -m unittest discover -s tests -p test_capture_lottery_sources.py -v
+          python -m unittest discover -s tests -p test_inspect_lottery_inputs.py -v
+      - name: Inspect exact pinned archives without reading survey records
+        run: python scripts/inspect_lottery_inputs.py --output "$RUNNER_TEMP/lottery-source-evidence"
+      - name: Retain audit receipts (no archive bytes or respondent records)
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: lottery-input-audit
+          path: ${{ runner.temp }}/lottery-source-evidence/*-audit.json
+          if-no-files-found: warn
+          retention-days: 30

@@ -1,0 +1,23 @@
+{
+  "audit_run": "https://github.com/DiogoRibeiro7/data/actions/runs/53271287307",
+  "archive_sha256": "1dd233bd59614241e86e663046e1f89492547dd7e1f5e5ac49f8a45e3a4ce218",
+  "members": [
+    {
+      "path": "GS00STATEFIN02.dat",
+      "bytes": 432768,
+      "sha256": "cc7ad12b44fc74c85f5838ed5fff7de1ea4be4234a54ba6a9a2a39cfef856020"
+    },
+    {
+      "path": "GS00STATEFIN02_FIELDS.txt",
+      "bytes": 878,
+      "sha256": "8ff2f8dea89ad0d2d5f9787b7bd80b2164b42913bf21d530f6499dae1bd5e411"
+    },
+    {
+      "path": "GS00STATEFIN02_README.txt",
+      "bytes": 304,
+      "sha256": "5f7be60b68b9a85dcae89d96fd5e43286e4a740815159b61469d9232621c346d"
+    }
+  ],
+  "data_layout": "DAT file plus field definition and table notes; 18 documented fields including YEAR, GEO_ID, AGG_DESC, CATEGORY, ITEM_CODE, AMOUNT, AMOUNT_F and AMOUNT_CV.",
+  "schema_audit": "Field definitions inspected, AMOUNT is in thousands of nominal US dollars; actual data rows and full period coverage not parsed by this audit. Next: verify delimiter, fiscal categories, geography and unique grain from canonical bytes."
+}

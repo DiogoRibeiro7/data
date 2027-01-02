@@ -1,0 +1,21 @@
+schema_version: 1
+status: external-reference
+id: census-state-lottery-finances
+title: 'US Census Bureau: Income and Apportionment of State-Administered Lottery Funds, US and states,
+  FY 2012–2024'
+publisher: US Census Bureau, Annual Survey of State Government Finances
+source_url: https://data.census.gov/table/GOVSSTATEFINTIMESERIES.GS00STATEFIN02
+license:
+  name: US federal government work (public domain)
+  url: https://www.census.gov/about/policies/citation.html
+redistribution: public-domain-federal-work
+storage: authoritative-upstream
+usage:
+  storage: authoritative-upstream
+  redistribution: public-domain-federal-work
+  attribution_required: true
+  note: State-government fiscal-year totals, reported in thousands of nominal US dollars. Includes ticket
+    sales, prizes, administrative expenses, and proceeds available for government purposes. Not a survey
+    of ticket buyers or their household income. Preserve missing/not-applicable symbols rather than converting
+    non-lottery states to observed zero sales. The exact archive identity was verified in GitHub Actions
+    run 53223086531 and is pinned in capture-2027-01-02/identity.json.

@@ -59,6 +59,14 @@
     {
       "consumer_id": "data-platform-lab",
       "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+      "dataset_id": "eurostat-retail-margins-2026-12-25",
+      "preferred_dataset_id": "eurostat-retail-margins-2026-12-25",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "data-platform-lab",
+      "consumer_repository": "DiogoRibeiro7/data-platform-lab",
       "dataset_id": "eurostat-services-energy-time",
       "preferred_dataset_id": "eurostat-services-energy-time",
       "rationale": null,
@@ -77,6 +85,14 @@
       "consumer_repository": "DiogoRibeiro7/data-platform-lab",
       "dataset_id": "eurostat-unemployment-gross-debt-2026-12-08",
       "preferred_dataset_id": "eurostat-unemployment-gross-debt-2026-12-08",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "data-platform-lab",
+      "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+      "dataset_id": "jeronimo-martins-accounts-2021-2025",
+      "preferred_dataset_id": "jeronimo-martins-accounts-2021-2025",
       "rationale": null,
       "status": "current"
     },
@@ -843,6 +859,14 @@
     {
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-retail-margins-2026-12-25",
+      "preferred_dataset_id": "eurostat-retail-margins-2026-12-25",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
       "dataset_id": "eurostat-services-relative-prices",
       "preferred_dataset_id": "eurostat-services-relative-prices",
       "rationale": null,
@@ -877,6 +901,14 @@
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
       "dataset_id": "gcat-satcat-2026-12-14",
       "preferred_dataset_id": "gcat-satcat-2026-12-14",
+      "rationale": null,
+      "status": "current"
+    },
+    {
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "jeronimo-martins-accounts-2021-2025",
+      "preferred_dataset_id": "jeronimo-martins-accounts-2021-2025",
       "rationale": null,
       "status": "current"
     },
@@ -1118,6 +1150,21 @@
       ],
       "status": "active",
       "title": "US Census Bureau, Business Dynamics Statistics (BDS), 2023 release: firms, employment and firm deaths by firm age, 1978 to 2023, national, by sector and by state (snapshot 2026-12-17)"
+    },
+    {
+      "active_consumer_count": 0,
+      "deprecated_at": null,
+      "direct_predecessors": [],
+      "direct_replacement": null,
+      "id": "census-state-lottery-finances-2027-01-02",
+      "migration_needed_consumer_count": 0,
+      "migration_note": null,
+      "preferred_dataset_id": "census-state-lottery-finances-2027-01-02",
+      "replacement_chain": [
+        "census-state-lottery-finances-2027-01-02"
+      ],
+      "status": "active",
+      "title": "US Census Bureau: Income and Apportionment of State-Administered Lottery Funds, US and states, FY 2012–2024 (snapshot 2027-01-02)"
     },
     {
       "active_consumer_count": 0,
@@ -1915,7 +1962,7 @@
       "title": "Eurostat employed persons aged 15-74 by NUTS 2 region, Portugal, Grande Lisboa and Península de Setúbal (snapshot 2026-12-01)"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 2,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -2230,7 +2277,7 @@
       "title": "IRS SOI state migration, filing-year pairs 2015–2016 to 2023–2024"
     },
     {
-      "active_consumer_count": 0,
+      "active_consumer_count": 2,
       "deprecated_at": null,
       "direct_predecessors": [],
       "direct_replacement": null,
@@ -3133,10 +3180,10 @@
   "preferred_replacements": {},
   "schema_version": 1,
   "summary": {
-    "active_consumer_relationship_count": 119,
-    "active_count": 145,
-    "canonical_dataset_count": 145,
-    "current_consumer_relationship_count": 119,
+    "active_consumer_relationship_count": 123,
+    "active_count": 146,
+    "canonical_dataset_count": 146,
+    "current_consumer_relationship_count": 123,
     "deprecated_count": 0,
     "migrated_relationship_count": 0,
     "migration_needed_count": 0,

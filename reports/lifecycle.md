@@ -3,13 +3,13 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **145**
-- Active: **145**
+- Canonical datasets: **146**
+- Active: **146**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **119**
-- Current consumer relationships: **119**
+- Active consumer relationships: **123**
+- Current consumer relationships: **123**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -32,6 +32,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `boem-offshore-wind-lease-sales-2026-12-06` | active | -- | boem-offshore-wind-lease-sales-2026-12-06 | 0 | 0 |
 | `census-acs-housing-costs-msa` | active | -- | census-acs-housing-costs-msa | 1 | 0 |
 | `census-bds-2023-firm-age-2026-12-17` | active | -- | census-bds-2023-firm-age-2026-12-17 | 1 | 0 |
+| `census-state-lottery-finances-2027-01-02` | active | -- | census-state-lottery-finances-2027-01-02 | 0 | 0 |
 | `census-state-population-vintage-2020` | active | -- | census-state-population-vintage-2020 | 0 | 0 |
 | `census-state-population-vintage-2025` | active | -- | census-state-population-vintage-2025 | 0 | 0 |
 | `census-state-tax-collections-2025` | active | -- | census-state-tax-collections-2025 | 0 | 0 |
@@ -85,7 +86,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `eurostat-portugal-population-revision-2026-12-05` | active | -- | eurostat-portugal-population-revision-2026-12-05 | 2 | 0 |
 | `eurostat-power-sector-co2-crf1a1a-2026-12-08` | active | -- | eurostat-power-sector-co2-crf1a1a-2026-12-08 | 0 | 0 |
 | `eurostat-regional-employment-pt-2026-12-01` | active | -- | eurostat-regional-employment-pt-2026-12-01 | 1 | 0 |
-| `eurostat-retail-margins-2026-12-25` | active | -- | eurostat-retail-margins-2026-12-25 | 0 | 0 |
+| `eurostat-retail-margins-2026-12-25` | active | -- | eurostat-retail-margins-2026-12-25 | 2 | 0 |
 | `eurostat-rrf-government-flows-2026-12-01` | active | -- | eurostat-rrf-government-flows-2026-12-01 | 1 | 0 |
 | `eurostat-services-energy-time` | active | -- | eurostat-services-energy-time | 2 | 0 |
 | `eurostat-services-relative-prices` | active | -- | eurostat-services-relative-prices | 3 | 0 |
@@ -106,7 +107,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `ine-portugal-municipal-population-2023` | active | -- | ine-portugal-municipal-population-2023 | 1 | 0 |
 | `ine-portugal-new-lease-rents` | active | -- | ine-portugal-new-lease-rents | 0 | 0 |
 | `irs-soi-state-migration-2015-2024` | active | -- | irs-soi-state-migration-2015-2024 | 0 | 0 |
-| `jeronimo-martins-accounts-2021-2025` | active | -- | jeronimo-martins-accounts-2021-2025 | 0 | 0 |
+| `jeronimo-martins-accounts-2021-2025` | active | -- | jeronimo-martins-accounts-2021-2025 | 2 | 0 |
 | `low-carbon-london-dtou-price-schedule-2013-2026-12-07` | active | -- | low-carbon-london-dtou-price-schedule-2013-2026-12-07 | 0 | 0 |
 | `maddison-project-database-2023` | active | -- | maddison-project-database-2023 | 1 | 0 |
 | `mastr-solar-units-extract-2026-10-01` | active | -- | mastr-solar-units-extract-2026-10-01 | 0 | 0 |
@@ -182,9 +183,11 @@ and the committed consumer catalog. Do not edit it by hand.
 | `data-platform-lab` | `eurostat-comext-wine-footwear-exports-2026-12-24` | current | `eurostat-comext-wine-footwear-exports-2026-12-24` | -- |
 | `data-platform-lab` | `eurostat-debt-adjustment-incidence-2026-12-01` | current | `eurostat-debt-adjustment-incidence-2026-12-01` | -- |
 | `data-platform-lab` | `eurostat-government-spending-gdp-2026-11-28` | current | `eurostat-government-spending-gdp-2026-11-28` | -- |
+| `data-platform-lab` | `eurostat-retail-margins-2026-12-25` | current | `eurostat-retail-margins-2026-12-25` | -- |
 | `data-platform-lab` | `eurostat-services-energy-time` | current | `eurostat-services-energy-time` | -- |
 | `data-platform-lab` | `eurostat-services-relative-prices` | current | `eurostat-services-relative-prices` | -- |
 | `data-platform-lab` | `eurostat-unemployment-gross-debt-2026-12-08` | current | `eurostat-unemployment-gross-debt-2026-12-08` | -- |
+| `data-platform-lab` | `jeronimo-martins-accounts-2021-2025` | current | `jeronimo-martins-accounts-2021-2025` | -- |
 | `data-platform-lab` | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | current | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | -- |
 | `data-platform-lab` | `world-bank-wdi-gdp-resilience-2026-11-26` | current | `world-bank-wdi-gdp-resilience-2026-11-26` | -- |
 | `displacement-risk-lab-dynamodb` | `ucdp-ged-25-1` | current | `ucdp-ged-25-1` | -- |
@@ -280,11 +283,13 @@ and the committed consumer catalog. Do not edit it by hand.
 | `medium-research-lab` | `eurostat-lfsi-long-q-2026-12-16` | current | `eurostat-lfsi-long-q-2026-12-16` | -- |
 | `medium-research-lab` | `eurostat-payroll-contribution-shift-2026-12-08` | current | `eurostat-payroll-contribution-shift-2026-12-08` | -- |
 | `medium-research-lab` | `eurostat-portugal-population-revision-2026-12-05` | current | `eurostat-portugal-population-revision-2026-12-05` | -- |
+| `medium-research-lab` | `eurostat-retail-margins-2026-12-25` | current | `eurostat-retail-margins-2026-12-25` | -- |
 | `medium-research-lab` | `eurostat-services-relative-prices` | current | `eurostat-services-relative-prices` | -- |
 | `medium-research-lab` | `eurostat-unemployment-gross-debt-2026-12-08` | current | `eurostat-unemployment-gross-debt-2026-12-08` | -- |
 | `medium-research-lab` | `eurostat-wages-house-prices-2026-12-07` | current | `eurostat-wages-house-prices-2026-12-07` | -- |
 | `medium-research-lab` | `fdic-bankfind-institutions-failures-2026-12-11` | current | `fdic-bankfind-institutions-failures-2026-12-11` | -- |
 | `medium-research-lab` | `gcat-satcat-2026-12-14` | current | `gcat-satcat-2026-12-14` | -- |
+| `medium-research-lab` | `jeronimo-martins-accounts-2021-2025` | current | `jeronimo-martins-accounts-2021-2025` | -- |
 | `medium-research-lab` | `maddison-project-database-2023` | current | `maddison-project-database-2023` | -- |
 | `medium-research-lab` | `nhanes-smoking-mortality-cells-2026-12-21` | current | `nhanes-smoking-mortality-cells-2026-12-21` | -- |
 | `medium-research-lab` | `nhtsa-recalls-flat-file-2026-12-14` | current | `nhtsa-recalls-flat-file-2026-12-14` | -- |

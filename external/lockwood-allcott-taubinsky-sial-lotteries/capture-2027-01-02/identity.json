@@ -1,0 +1,19 @@
+{
+  "source": "lockwood-allcott-taubinsky-sial-lotteries",
+  "source_release": "Zenodo version v1, DOI 10.5281/zenodo.10850867",
+  "capture_run": "https://github.com/DiogoRibeiro7/data/actions/runs/53223086531",
+  "archive": {
+    "url": "https://zenodo.org/records/10850867/files/Lotteries_Replication.zip?download=1",
+    "bytes": 36099024,
+    "sha256": "497eb55f4df5ffa2538cf32ef47d6591698c4142d5dcebd0d9cd66e835b49a01",
+    "publisher_md5": "437ba3fa4c393d1805cfe3f3f0b120e1",
+    "deposit_license": "cc-by-4.0",
+    "file_count": 5172
+  },
+  "review_members": {
+    "readme": "Lotteries_Replication/README.docx",
+    "survey": "Lotteries_Replication/DataBase/cleaned/TESS/combined_survey_data.dta",
+    "codebook": "Lotteries_Replication/DataBase/cleaned/Restricted Data Codebook.xlsx"
+  },
+  "data_use": "Archive pinned, candidate file paths discovered; no individual-level data approved for redistribution. Review documentation and survey availability before analysis."
+}

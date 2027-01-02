@@ -1,0 +1,36 @@
+schema_version: 1
+status: external-reference
+id: lockwood-allcott-taubinsky-sial-lotteries
+title: 'Lockwood et al.: What Drives Demand for State-Run Lotteries? Replication package, version v1'
+publisher: Benjamin B. Lockwood, Hunt Allcott, Dmitry Taubinsky and Afras Y. Sial; Review of Economic
+  Studies replication archive on Zenodo
+source_url: https://zenodo.org/records/10850867
+doi: 10.5281/zenodo.10850867
+license:
+  name: Survey-specific CC BY-NC (authors' README; see Licenses/DATA_LICENSE.txt); Zenodo deposit metadata
+    CC BY 4.0
+  url: https://zenodo.org/records/10850867
+redistribution: noncommercial-only
+storage: authoritative-upstream
+usage:
+  storage: authoritative-upstream
+  redistribution: citation-only-for-potentially-commercial-article
+  attribution_required: true
+  note: The archive was pinned and its authors' README explicitly gives the three survey datasets a CC
+    BY-NC licence, despite the deposit-level CC BY 4.0 metadata. No survey observations were read by the
+    audit. For the potentially monetized Medium article, cite the published findings only; do not compute
+    or redistribute results from the survey files on the assumption that the deposit-level licence overrides
+    the file-specific terms. Restricted commercial La Fleur's sales data are omitted from the archive.
+resolution:
+  review_status: terminal
+  last_reviewed: '2027-01-02'
+  blocker_category: dataset-vs-repository-licence-scope
+  blocker_summary: The internal README specifies noncommercial survey terms; no commercial-use permission
+    has been established.
+  evidence:
+  - https://zenodo.org/records/10850867
+  - https://github.com/DiogoRibeiro7/data/actions/runs/53271287307
+  next_action: Use published findings as citations, not survey-file inputs for a potentially monetized
+    article. Assess the public-domain BLS Consumer Expenditure Survey instead; no permission request or
+    purchase is required.
+  terminal: true

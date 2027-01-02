@@ -85,6 +85,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "afaee21cfdb771731272284d27b6e0a5a1c80fad",
+      "consumer_id": "data-platform-lab",
+      "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+      "dataset_id": "eurostat-retail-margins-2026-12-25",
+      "evidence_url": "https://github.com/DiogoRibeiro7/data-platform-lab/blob/afaee21cfdb771731272284d27b6e0a5a1c80fad/configs/research-ingest/balanced-economy-margins.recipe.json",
+      "path": "datasets/eurostat-retail-margins-2026-12-25/raw/sbs_ovw_act_trade_food.json",
+      "registry_commit": "ea354a56eb81c61332d82c9ef5a34c57098166a9",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "5830065561c710ed94df1cca3676bb6f5b86afde14c194d85a60cf8b831d0f10",
+      "status": "active"
+    },
+    {
       "consumer_commit": "c534f10b55d88ea42ce1f318d35c21f3de6d2950",
       "consumer_id": "data-platform-lab",
       "consumer_repository": "DiogoRibeiro7/data-platform-lab",
@@ -118,6 +130,18 @@
       "registry_commit": "0feb04e816f65dcb19d7b861a451e0d0ef6242a9",
       "registry_repository": "DiogoRibeiro7/data",
       "sha256": "691b7d5c0482c0e31a90d9a0b0af04d7ccb581067bfe40b623b3f69f5b04b283",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "afaee21cfdb771731272284d27b6e0a5a1c80fad",
+      "consumer_id": "data-platform-lab",
+      "consumer_repository": "DiogoRibeiro7/data-platform-lab",
+      "dataset_id": "jeronimo-martins-accounts-2021-2025",
+      "evidence_url": "https://github.com/DiogoRibeiro7/data-platform-lab/blob/afaee21cfdb771731272284d27b6e0a5a1c80fad/configs/research-ingest/balanced-economy-margins.recipe.json",
+      "path": "datasets/jeronimo-martins-accounts-2021-2025/raw/accounts.csv",
+      "registry_commit": "ea354a56eb81c61332d82c9ef5a34c57098166a9",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "59fe3dc99019486dfe02c358f4ecd6b9989cc895d85c98d796ddd55c3aa1cd8f",
       "status": "active"
     },
     {
@@ -1261,6 +1285,18 @@
       "status": "active"
     },
     {
+      "consumer_commit": "707aaed879c75b8a766a4bfcdfc262817c327341",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "eurostat-retail-margins-2026-12-25",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/707aaed879c75b8a766a4bfcdfc262817c327341/studies/economics/balanced-economy-portugal/parts/margins-returns/README.md",
+      "path": "datasets/eurostat-retail-margins-2026-12-25/raw/sbs_ovw_act_trade_food.json",
+      "registry_commit": "ea354a56eb81c61332d82c9ef5a34c57098166a9",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "5830065561c710ed94df1cca3676bb6f5b86afde14c194d85a60cf8b831d0f10",
+      "status": "active"
+    },
+    {
       "consumer_commit": "9bf9c61f4b74bbdfb86549b9f4dd6968ceca56ce",
       "consumer_id": "medium-research-lab",
       "consumer_repository": "DiogoRibeiro7/medium-research-lab",
@@ -1318,6 +1354,18 @@
       "registry_commit": "7198114cc251e576f84040fd13fc3fb556f818cd",
       "registry_repository": "DiogoRibeiro7/data",
       "sha256": "92a042d02897057a2ba4a1822127086606d7947570129c7167f00cf215da233c",
+      "status": "active"
+    },
+    {
+      "consumer_commit": "707aaed879c75b8a766a4bfcdfc262817c327341",
+      "consumer_id": "medium-research-lab",
+      "consumer_repository": "DiogoRibeiro7/medium-research-lab",
+      "dataset_id": "jeronimo-martins-accounts-2021-2025",
+      "evidence_url": "https://github.com/DiogoRibeiro7/medium-research-lab/blob/707aaed879c75b8a766a4bfcdfc262817c327341/studies/economics/balanced-economy-portugal/parts/margins-returns/README.md",
+      "path": "datasets/jeronimo-martins-accounts-2021-2025/raw/accounts.csv",
+      "registry_commit": "ea354a56eb81c61332d82c9ef5a34c57098166a9",
+      "registry_repository": "DiogoRibeiro7/data",
+      "sha256": "59fe3dc99019486dfe02c358f4ecd6b9989cc895d85c98d796ddd55c3aa1cd8f",
       "status": "active"
     },
     {

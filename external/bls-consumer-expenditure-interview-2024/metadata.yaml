@@ -1,0 +1,36 @@
+schema_version: 1
+status: external-reference
+id: bls-consumer-expenditure-interview-2024
+title: 'US BLS Consumer Expenditure Interview Survey, 2024 public-use microdata (CSV)'
+publisher: US Bureau of Labor Statistics, Consumer Expenditure Surveys
+source_url: https://www.bls.gov/cex/pumd_data.htm
+license:
+  name: US federal government work (public domain)
+  url: https://www.bls.gov/opub/copyright-information.htm
+redistribution: public-domain-federal-work
+storage: authoritative-upstream
+usage:
+  storage: consumer-downloads-and-verifies
+  redistribution: aggregates-only
+  attribution_required: true
+  note: >-
+    Candidate replacement for the noncommercially licensed survey package. The 2023–2024
+    Interview Survey booklet includes lotteries or games of chance; historical BLS
+    documentation identifies UCC 620926 (lotteries and pari-mutuel losses). Confirm the
+    exact 2024 UCC, source selection, period, denominator, survey weights and available
+    records against the actual 2024 release before any analysis. The category is broader
+    than state lottery ticket sales, and individual respondents must not be reidentified.
+    Keep raw public-use records upstream and retain only reviewed aggregates.
+resolution:
+  review_status: actionable
+  last_reviewed: '2027-01-02'
+  blocker_category: exact-snapshot-identity
+  blocker_summary: The official archive is listed, but the hosted GitHub Actions acquisition run returned HTTP 403 before either archive was obtained. Exact bytes and current UCC coverage remain unverified.
+  evidence:
+    - https://github.com/DiogoRibeiro7/data/actions/runs/53273321112
+    - https://www.bls.gov/cex/pumd_data.htm
+    - https://www.bls.gov/cex/pumd_doc.htm
+    - https://www.bls.gov/cex/research_papers/pdf/interview-survey-information-booklet-23-24-english-version.pdf
+    - https://www.bls.gov/cex/ce-gemini-oplc-2022.pdf
+  next_action: Use an authorized public distribution of the 2023/2024 archives, then run scripts/aggregate_ce_lottery_losses.py against the actual bytes and validate UCC coverage and linkage; otherwise retain published empirical evidence only. Do not retain raw microdata in the registry.
+  terminal: false
