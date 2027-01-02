@@ -6,8 +6,8 @@ It makes no live network requests.
 ## Canonical registry
 
 - Canonical datasets: **146**
-- Canonical files: **1114**
-- Files with verified SHA-256: **1114**
+- Canonical files: **1115**
+- Files with verified SHA-256: **1115**
 - Canonical datasets with complete licence metadata: **146**
 
 ## External sources
