@@ -1448,6 +1448,18 @@
     },
     {
       "byte_archive_eligibility": "metadata-only",
+      "id": "census-state-lottery-finances",
+      "metadata_path": "external/census-state-lottery-finances/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "ces-portugal-scratchcard-survey-2023",
+      "metadata_path": "external/ces-portugal-scratchcard-survey-2023/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
       "id": "cfp-social-security-execution-2023-2025",
       "metadata_path": "external/cfp-social-security-execution-2023-2025/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
@@ -1960,6 +1972,12 @@
       "byte_archive_eligibility": "metadata-only",
       "id": "lnec-controlled-housing-cost-study-2024",
       "metadata_path": "external/lnec-controlled-housing-cost-study-2024/metadata.yaml",
+      "reason": "external-layer source bytes are never archived by default"
+    },
+    {
+      "byte_archive_eligibility": "metadata-only",
+      "id": "lockwood-allcott-taubinsky-sial-lotteries",
+      "metadata_path": "external/lockwood-allcott-taubinsky-sial-lotteries/metadata.yaml",
       "reason": "external-layer source bytes are never archived by default"
     },
     {
@@ -2697,8 +2715,8 @@
     "canonical_byte_archive_eligible_count": 145,
     "canonical_dataset_count": 145,
     "canonical_metadata_only_count": 0,
-    "external_metadata_only_count": 222,
-    "external_source_count": 222,
+    "external_metadata_only_count": 225,
+    "external_source_count": 225,
     "legacy_metadata_only_count": 2,
     "legacy_package_count": 2
   }
