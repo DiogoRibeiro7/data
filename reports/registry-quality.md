@@ -111,14 +111,14 @@ External source usage annotations:
 
 ## Canonical consumer adoption
 
-- Active consumer repositories: **5**
-- Active canonical relationships: **123**
-- Deprecated relationships: **0**
-- Pinned contracts: **123 / 123**
+- Active consumer repositories: **4**
+- Active canonical relationships: **121**
+- Deprecated relationships: **2**
+- Pinned contracts: **121 / 121**
 - Pinned contract coverage: **100%**
-- Canonical datasets with >=1 active consumer: **102**
-- Canonical datasets with zero active consumers: **44**
-- Canonical dataset adoption coverage: **70%**
+- Canonical datasets with >=1 active consumer: **100**
+- Canonical datasets with zero active consumers: **46**
+- Canonical dataset adoption coverage: **68%**
 - Lifecycle migration coverage: **100%** (0 / 0)
 - Migration required / planned / retained / migrated: **0 / 0 / 0 / 0**
 
@@ -126,7 +126,6 @@ Active consumers:
 
 - `city-wage-cost-global`
 - `data-platform-lab`
-- `displacement-risk-lab-dynamodb`
 - `medium-blog`
 - `medium-research-lab`
 
@@ -136,8 +135,8 @@ Active consumers:
 - Baseline canonical datasets: **2**
 - Current canonical datasets: **146**
 - Added since baseline: **144**
-- Added with active consumers: **100**
-- Added with exemptions: **49**
+- Added with active consumers: **99**
+- Added with exemptions: **50**
 - Uncovered canonical datasets: **0**
 
 Datasets added since baseline:
@@ -324,10 +323,12 @@ Adoption exemptions:
 - `open-meteo-era5-city-cells-2016-2025-2026-12-07`: Acquired on 2026-12-07 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/6332dd620cbca906947307a693409a5c122ad575/data_sources/peak-demand-temperature.json. medium-blog/merit-order-effect, medium-blog/battery-predict-then-optimise, medium-blog/wind-solar-elcc, medium-blog/peak-demand-temperature switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `parlgov-2024-v1`: Reviewed source registration precedes the source-specific Medium-Blog/electoral-fatigue-analysis adapter (merged panel contract PR #856). Remove this exemption when the implemented consumer registers exact canonical paths, SHA-256 values and the merged registry/consumer commits.
 - `taxmath-income-tax-v9`: Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.
+- `ucdp-ged-25-1`: Its only consumer, displacement-risk-lab-dynamodb, was deprecated on 2026-12-28: that repository is no longer public, so the relationship can no longer be checked. The snapshot stays canonical and immutable for reuse. Remove this exemption when a new consumer records the merged registry commit, its own commit and the SHA-256 of the file it reads.
 - `uk-farmland-tenure-finance-insolvency-2026-12-11`: Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `un-wpp-2024-total-population-indicators-2026-12-16`: Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-2024-total-population-indicators-2026-12-16.json. It is a raw input of un-wpp-europe-tidy-2026-12-16, built by scripts/build_un_wpp_europe_tidy.py, and that derived dataset is the one medium-research-lab/population-forecast-backtest reads. No project reads this snapshot directly. Remove this exemption when consumers/ records a project that does.
 - `un-wpp-archive-revisions-1992-2002-2026-12-16`: Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-archive-revisions-1992-2002-2026-12-16.json. It is a raw input of un-wpp-europe-tidy-2026-12-16, built by scripts/build_un_wpp_europe_tidy.py, and that derived dataset is the one medium-research-lab/population-forecast-backtest reads. No project reads this snapshot directly. Remove this exemption when consumers/ records a project that does.
 - `un-wpp-revisions-2010-2019-r-tables-2026-12-16`: Acquired on 2026-12-16 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/e02627d2df574c7fc37d38167777975b2d087115/acquisitions/contracts/un-wpp-revisions-2010-2019-r-tables-2026-12-16.json. It is a raw input of un-wpp-europe-tidy-2026-12-16, built by scripts/build_un_wpp_europe_tidy.py, and that derived dataset is the one medium-research-lab/population-forecast-backtest reads. No project reads this snapshot directly. Remove this exemption when consumers/ records a project that does.
+- `unhcr-refugee-population-2024`: Its only consumer, displacement-risk-lab-dynamodb, was deprecated on 2026-12-28: that repository is no longer public, so the relationship can no longer be checked. The snapshot stays canonical and immutable for reuse. Remove this exemption when a new consumer records the merged registry commit, its own commit and the SHA-256 of the file it reads.
 - `unsd-snaama-european-paradox-real-manufacturing-2026-12-28`: Reviewed source registration precedes European Paradox Part 2 curation and consumer acceptance. Remove when the consumer records the merged registry revision, exact paths, hashes and implementation.
 - `us-farmland-landlords-2026-12-11`: Acquired on 2026-12-11 for a descriptive study of who owns rented farmland. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.
 - `us-farmland-tenure-debt-bankruptcy-2026-12-11`: Acquired on 2026-12-11 for a descriptive comparison of farmland tenure, farm finance and farm insolvency. The consuming project has not read it yet. Remove this exemption when consumers/ records the consumer commit, the merged registry commit and the SHA-256 of the files it reads.

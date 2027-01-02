@@ -8,8 +8,8 @@ and the committed consumer catalog. Do not edit it by hand.
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
-- Active consumer relationships: **123**
-- Current consumer relationships: **123**
+- Active consumer relationships: **121**
+- Current consumer relationships: **121**
 - Migration required: **0**
 - Migration planned: **0**
 - Intentionally retained: **0**
@@ -144,13 +144,13 @@ and the committed consumer catalog. Do not edit it by hand.
 | `structural-break-ar1-benchmark-2026` | active | -- | structural-break-ar1-benchmark-2026 | 1 | 0 |
 | `taxmath-income-tax-v9` | active | -- | taxmath-income-tax-v9 | 0 | 0 |
 | `tennessee-project-star` | active | -- | tennessee-project-star | 1 | 0 |
-| `ucdp-ged-25-1` | active | -- | ucdp-ged-25-1 | 1 | 0 |
+| `ucdp-ged-25-1` | active | -- | ucdp-ged-25-1 | 0 | 0 |
 | `uk-farmland-tenure-finance-insolvency-2026-12-11` | active | -- | uk-farmland-tenure-finance-insolvency-2026-12-11 | 0 | 0 |
 | `un-wpp-2024-total-population-indicators-2026-12-16` | active | -- | un-wpp-2024-total-population-indicators-2026-12-16 | 0 | 0 |
 | `un-wpp-archive-revisions-1992-2002-2026-12-16` | active | -- | un-wpp-archive-revisions-1992-2002-2026-12-16 | 0 | 0 |
 | `un-wpp-europe-tidy-2026-12-16` | active | -- | un-wpp-europe-tidy-2026-12-16 | 1 | 0 |
 | `un-wpp-revisions-2010-2019-r-tables-2026-12-16` | active | -- | un-wpp-revisions-2010-2019-r-tables-2026-12-16 | 0 | 0 |
-| `unhcr-refugee-population-2024` | active | -- | unhcr-refugee-population-2024 | 1 | 0 |
+| `unhcr-refugee-population-2024` | active | -- | unhcr-refugee-population-2024 | 0 | 0 |
 | `unsd-snaama-european-paradox-real-manufacturing-2026-12-28` | active | -- | unsd-snaama-european-paradox-real-manufacturing-2026-12-28 | 0 | 0 |
 | `us-farmland-landlords-2026-12-11` | active | -- | us-farmland-landlords-2026-12-11 | 0 | 0 |
 | `us-farmland-tenure-debt-bankruptcy-2026-12-11` | active | -- | us-farmland-tenure-debt-bankruptcy-2026-12-11 | 0 | 0 |
@@ -190,8 +190,6 @@ and the committed consumer catalog. Do not edit it by hand.
 | `data-platform-lab` | `jeronimo-martins-accounts-2021-2025` | current | `jeronimo-martins-accounts-2021-2025` | -- |
 | `data-platform-lab` | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | current | `world-bank-cwon-2024-gdp-resilience-2026-11-26` | -- |
 | `data-platform-lab` | `world-bank-wdi-gdp-resilience-2026-11-26` | current | `world-bank-wdi-gdp-resilience-2026-11-26` | -- |
-| `displacement-risk-lab-dynamodb` | `ucdp-ged-25-1` | current | `ucdp-ged-25-1` | -- |
-| `displacement-risk-lab-dynamodb` | `unhcr-refugee-population-2024` | current | `unhcr-refugee-population-2024` | -- |
 | `medium-blog` | `bls-cpi-rent-us-metros` | current | `bls-cpi-rent-us-metros` | -- |
 | `medium-blog` | `boem-gulf-of-mexico-lease-sale-bids-2026-12-02` | current | `boem-gulf-of-mexico-lease-sale-bids-2026-12-02` | -- |
 | `medium-blog` | `census-acs-housing-costs-msa` | current | `census-acs-housing-costs-msa` | -- |

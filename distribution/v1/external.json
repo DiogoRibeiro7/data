@@ -3818,7 +3818,12 @@
       "redistribution": "noncommercial-with-attribution",
       "storage": "authoritative-upstream-via-world-bank-wdi",
       "consumers": [],
-      "path": "external/world-bank-greenhouse-gas"
+      "path": "external/world-bank-greenhouse-gas",
+      "availability": {
+        "state": "transient-outage",
+        "replacement_url": null,
+        "last_reviewed": "2026-12-28"
+      }
     },
     {
       "id": "world-bank-wdi-infant-mortality",
