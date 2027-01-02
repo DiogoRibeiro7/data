@@ -49,6 +49,11 @@
         "review_status": "actionable",
         "terminal": false,
         "blocker_category": "redistribution-rights"
+      },
+      "availability": {
+        "state": "transient-outage",
+        "replacement_url": null,
+        "last_reviewed": "2027-01-02"
       }
     },
     {
@@ -1443,6 +1448,11 @@
         "review_status": "terminal",
         "terminal": true,
         "blocker_category": "redistribution-rights"
+      },
+      "availability": {
+        "state": "transient-outage",
+        "replacement_url": null,
+        "last_reviewed": "2027-01-02"
       }
     },
     {
@@ -3628,7 +3638,7 @@
       "id": "un-wpp-2024",
       "title": "UN World Population Prospects 2024: total population by variant and demographic indicators",
       "publisher": "United Nations, Department of Economic and Social Affairs, Population Division",
-      "source_url": "https://population.un.org/wpp/downloads?folder=Standard%20Projections&group=CSV%20format",
+      "source_url": "https://population.un.org/wpp/",
       "license": {
         "name": "CC BY 3.0 IGO",
         "url": "https://creativecommons.org/licenses/by/3.0/igo/"
@@ -3644,7 +3654,7 @@
       "id": "un-wpp-archive-revisions",
       "title": "UN World Population Prospects: archived 1992 to 2002 Revisions",
       "publisher": "United Nations, Department of Economic and Social Affairs, Population Division",
-      "source_url": "https://population.un.org/wpp/downloads?folder=Archive&group=Standard%20Projections",
+      "source_url": "https://population.un.org/wpp/",
       "license": {
         "name": "CC BY 3.0 IGO",
         "url": "https://creativecommons.org/licenses/by/3.0/igo/"
