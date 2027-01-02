@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "dataset": "census-state-lottery-finances-2027-01-02",
+  "layer": "external",
+  "source_release": "GS00STATEFIN02, Income and Apportionment of State-Administered Lottery Funds, U.S. and States, FY 2012–2024; exact ZIP fingerprint from capture run 53223086531",
+  "source_url": "https://data.census.gov/table/GOVSSTATEFINTIMESERIES.GS00STATEFIN02",
+  "files": [
+    {
+      "path": "raw/GS00STATEFIN02.zip",
+      "url": "https://www2.census.gov/programs-surveys/state/data/GS00STATEFIN02.zip",
+      "bytes": 21443,
+      "sha256": "1dd233bd59614241e86e663046e1f89492547dd7e1f5e5ac49f8a45e3a4ce218"
+    }
+  ]
+}

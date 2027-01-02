@@ -3,8 +3,8 @@
 This report is generated deterministically from committed canonical metadata
 and the committed consumer catalog. Do not edit it by hand.
 
-- Canonical datasets: **145**
-- Active: **145**
+- Canonical datasets: **146**
+- Active: **146**
 - Deprecated: **0**
 - Superseded: **0**
 - Replacement edges: **0**
@@ -32,6 +32,7 @@ and the committed consumer catalog. Do not edit it by hand.
 | `boem-offshore-wind-lease-sales-2026-12-06` | active | -- | boem-offshore-wind-lease-sales-2026-12-06 | 0 | 0 |
 | `census-acs-housing-costs-msa` | active | -- | census-acs-housing-costs-msa | 1 | 0 |
 | `census-bds-2023-firm-age-2026-12-17` | active | -- | census-bds-2023-firm-age-2026-12-17 | 1 | 0 |
+| `census-state-lottery-finances-2027-01-02` | active | -- | census-state-lottery-finances-2027-01-02 | 0 | 0 |
 | `census-state-population-vintage-2020` | active | -- | census-state-population-vintage-2020 | 0 | 0 |
 | `census-state-population-vintage-2025` | active | -- | census-state-population-vintage-2025 | 0 | 0 |
 | `census-state-tax-collections-2025` | active | -- | census-state-tax-collections-2025 | 0 | 0 |

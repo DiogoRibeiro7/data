@@ -7,16 +7,25 @@ Implications", *Review of Economic Studies* 92(4), 2025, pp. 2578–2623.
 The [author-hosted paper](https://benlockwood.com/papers/Lockwood_Allcott_Taubinsky_Sial_2024_RES_Lotteries.pdf)
 describes the survey instrument, weights, response-quality exclusions and
 the authors' models. The [NLM dataset record](https://datasetcatalog.nlm.nih.gov/dataset?q=0002001605)
-identifies CC BY 4.0. Confirm the deposit's own metadata and file-specific
-terms before use.
+identifies CC BY 4.0. The deposit's own metadata confirmed this licence in the
+[successful capture run](https://github.com/DiogoRibeiro7/data/actions/runs/53223086531).
+The [metadata-only audit](https://github.com/DiogoRibeiro7/data/actions/runs/53271287307)
+found that the authors specify CC BY-NC for their three survey datasets.
+We therefore treat survey-file use as noncommercial for this project.
+The commercial La Fleur's data are omitted.
 
 ## Source and research gap
 
 The version-specific deposit identifies `Lotteries_Replication.zip` (about
 36.1 MB; publisher MD5 `437ba3fa4c393d1805cfe3f3f0b120e1`).
-It reports non-confidential data and replication scripts. The package has not
-yet been opened by this project and no member path, variable name, SHA-256 or
-data coverage is asserted.
+It reports non-confidential data and replication scripts. The successful capture verified the archive's publisher checksum and ZIP
+CRCs. Its exact identity and candidate member paths are now pinned in
+[identity.json](capture-2027-01-02/identity.json). The presence of a Stata file
+does not establish whether its data are real, complete, or available for
+independent analysis. The audit confirmed 3,013 header observations and 228 variable definitions,
+including `weight` (adult post-stratification weight) and `expend_total`
+(monthly lottery spending). No respondent observations were read. These
+metadata do not by themselves validate the analytical sample or values.
 
 The 2020 survey elicits respondent-level typical monthly spending on
 state lottery products in 2019; the paper reports a follow-up in April 2021.
@@ -31,7 +40,14 @@ The hosted analytical catalogue was not accessible in the current environment
 and no verified local catalogue was present. Check it again before any
 subsequent canonical promotion or shared-platform curation.
 
-## Proposed research design (before acquisition)
+## Original research design (superseded for this article)
+
+Given the survey-specific noncommercial licence, the planned potentially
+monetized Medium article will cite the published Lockwood et al. findings
+without using the microdata for original estimates. The candidate replacement
+is the [BLS Consumer Expenditure Interview Survey](../bls-consumer-expenditure-interview-2024/README.md).
+Its expense category is broader than state-run lotteries. The original
+pre-acquisition question and design below are preserved for provenance.
 
 New programme: `medium-research-lab/studies/economics/lottery-regressivity`.
 Editorial destination: private `research-articles-medium`, following verified
@@ -79,13 +95,14 @@ validated geographic study and is outside this first article.
 
 ## Capture and data boundary
 
-Run `scripts/capture_lottery_sources.py` via the scoped review workflow or
-locally with network access. The capture checks the fixed Zenodo record,
-deposit-level licence, advertised size and MD5, archive structure, and records
-SHA-256 and member inventory. It also checks the small public Census archive.
-Only the JSON receipt is retained. It does not publish archive contents,
-respondent data or a canonical dataset. Review internal documentation,
-selected survey member(s) and redistribution terms before recording exact
-inputs; preserve original attribution and use the shared data platform's
-approved offline resolution path. No unverified data contract or implemented
-consumer is registered by this PR.
+The original capture checked the fixed Zenodo record, deposit-level licence,
+advertised size and MD5, archive structure and SHA-256. The completed scoped
+workflow ran `scripts/inspect_lottery_inputs.py` against the pinned archive
+bytes to audit the authors' README, codebook and Stata variable metadata.
+It reads no survey observations. Only review metadata and documentary
+excerpts are retained. It does not publish archive contents,
+respondent data or a canonical dataset. The completed audit and
+file-specific licence decision are recorded in
+[review.json](capture-2027-01-02/review.json). The survey stays upstream and
+is not selected for original estimates in the potentially monetized
+article. No unverified data contract or implemented consumer is registered.

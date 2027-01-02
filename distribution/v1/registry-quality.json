@@ -1,9 +1,9 @@
 {
   "canonical": {
-    "complete_license_datasets": 145,
-    "dataset_count": 145,
-    "file_count": 1113,
-    "verified_checksum_files": 1113
+    "complete_license_datasets": 146,
+    "dataset_count": 146,
+    "file_count": 1114,
+    "verified_checksum_files": 1114
   },
   "canonical_expansion": {
     "added_datasets_exempted": [
@@ -12,6 +12,7 @@
       "bnetza-kraftwerksliste-2026-12-08",
       "bnetza-onshore-wind-tenders-2026-12-06",
       "boem-offshore-wind-lease-sales-2026-12-06",
+      "census-state-lottery-finances-2027-01-02",
       "census-state-population-vintage-2020",
       "census-state-population-vintage-2025",
       "census-state-tax-collections-2025",
@@ -160,7 +161,7 @@
     ],
     "baseline_dataset_count": 2,
     "baseline_snapshot": "snapshot-2026.10.05",
-    "current_dataset_count": 145,
+    "current_dataset_count": 146,
     "datasets_added_since_baseline": [
       "alfani-schifano-wealth-top10",
       "backblaze-drive-stats-lifetimes-2026-12-14",
@@ -173,6 +174,7 @@
       "boem-offshore-wind-lease-sales-2026-12-06",
       "census-acs-housing-costs-msa",
       "census-bds-2023-firm-age-2026-12-17",
+      "census-state-lottery-finances-2027-01-02",
       "census-state-population-vintage-2020",
       "census-state-population-vintage-2025",
       "census-state-tax-collections-2025",
@@ -313,6 +315,7 @@
       "bnetza-kraftwerksliste-2026-12-08": "Acquired on 2026-12-08 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/d170b186c1c83e9c8d1292fa46e5d2c48a7a5c40/data_sources/fossil-plant-closures.json. medium-blog/fossil-plant-closures switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "bnetza-onshore-wind-tenders-2026-12-06": "Stored on 2026-12-08 from the verified copies, downloaded on 2026-12-06, of the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/9691e527378f3a84c50d959ec41a027aafbd997a/data_sources/wind-auctions-winners-curse.json. medium-blog/wind-auctions-winners-curse switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "boem-offshore-wind-lease-sales-2026-12-06": "Stored on 2026-12-08 from the verified copies, downloaded on 2026-12-06, of the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/Medium-Blog/9691e527378f3a84c50d959ec41a027aafbd997a/data_sources/wind-auctions-winners-curse.json. medium-blog/wind-auctions-winners-curse switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
+      "census-state-lottery-finances-2027-01-02": "Acquired on 2027-01-02 from the files listed in https://raw.githubusercontent.com/DiogoRibeiro7/data/5223fd6ad538e87a2446363d1cdadf45e3948f61/acquisitions/contracts/census-state-lottery-finances-2027-01-02.json. its consumer switches to these files in a following commit. Remove this exemption when consumers/ records that consumer commit, the merged registry commit and the SHA-256 of the files it reads.",
       "census-state-population-vintage-2020": "Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.",
       "census-state-population-vintage-2025": "Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.",
       "census-state-tax-collections-2025": "Reviewed US interstate migration source registration precedes the planned data-platform-lab curation and medium-research-lab study. Acquisition and checksum verification are complete; no implemented consumer is asserted. Remove this exemption when the actual consumer registers its implementation commit, merged registry commit, exact file paths and SHA-256 values.",
@@ -381,9 +384,9 @@
       "medium-research-lab"
     ],
     "active_relationship_count": 123,
-    "canonical_dataset_adoption_coverage": 0.7034482758620689,
+    "canonical_dataset_adoption_coverage": 0.6986301369863014,
     "canonical_datasets_with_consumers": 102,
-    "canonical_datasets_without_consumers": 43,
+    "canonical_datasets_without_consumers": 44,
     "datasets_with_consumers": [
       "backblaze-drive-stats-lifetimes-2026-12-14",
       "backblaze-smart-landmarks-2026-12-17",
@@ -494,6 +497,7 @@
       "bnetza-kraftwerksliste-2026-12-08",
       "bnetza-onshore-wind-tenders-2026-12-06",
       "boem-offshore-wind-lease-sales-2026-12-06",
+      "census-state-lottery-finances-2027-01-02",
       "census-state-population-vintage-2020",
       "census-state-population-vintage-2025",
       "census-state-tax-collections-2025",
@@ -540,6 +544,7 @@
       "bnetza-kraftwerksliste-2026-12-08",
       "bnetza-onshore-wind-tenders-2026-12-06",
       "boem-offshore-wind-lease-sales-2026-12-06",
+      "census-state-lottery-finances-2027-01-02",
       "census-state-population-vintage-2020",
       "census-state-population-vintage-2025",
       "census-state-tax-collections-2025",
@@ -702,14 +707,14 @@
   "provenance_debt": {
     "by_blocker_category": {
       "authoritative-source-identity": 19,
-      "dataset-vs-repository-licence-scope": 5,
+      "dataset-vs-repository-licence-scope": 6,
       "derived-lineage": 7,
-      "exact-snapshot-identity": 8,
+      "exact-snapshot-identity": 6,
       "historical-export-route": 1,
       "redistribution-rights": 70
     },
     "external": {
-      "actionable": 66,
+      "actionable": 65,
       "terminal": 42
     },
     "legacy": {
@@ -718,7 +723,7 @@
     },
     "oldest_age_days": 89,
     "oldest_review_date": "2026-10-05",
-    "total_count": 120
+    "total_count": 119
   },
   "schema_version": 1,
   "snapshots": {

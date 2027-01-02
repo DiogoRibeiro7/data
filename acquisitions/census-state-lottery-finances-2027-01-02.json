@@ -1,0 +1,12 @@
+{
+  "dataset_id": "census-state-lottery-finances-2027-01-02",
+  "external_record": "census-state-lottery-finances",
+  "contract_url": "https://raw.githubusercontent.com/DiogoRibeiro7/data/5223fd6ad538e87a2446363d1cdadf45e3948f61/acquisitions/contracts/census-state-lottery-finances-2027-01-02.json",
+  "domain": [
+    "economics",
+    "public-finance",
+    "lottery",
+    "united-states"
+  ],
+  "allow_revised": false
+}

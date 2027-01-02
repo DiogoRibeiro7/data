@@ -2,32 +2,35 @@ schema_version: 1
 status: external-reference
 id: lockwood-allcott-taubinsky-sial-lotteries
 title: 'Lockwood et al.: What Drives Demand for State-Run Lotteries? Replication package, version v1'
-publisher: Benjamin B. Lockwood, Hunt Allcott, Dmitry Taubinsky and Afras Y. Sial; Review of Economic Studies replication archive on Zenodo
+publisher: Benjamin B. Lockwood, Hunt Allcott, Dmitry Taubinsky and Afras Y. Sial; Review of Economic
+  Studies replication archive on Zenodo
 source_url: https://zenodo.org/records/10850867
 doi: 10.5281/zenodo.10850867
 license:
-  name: CC BY 4.0 (reported by the NLM Dataset Catalog; primary deposit metadata to be checked by capture)
-  url: https://creativecommons.org/licenses/by/4.0/
-redistribution: allowed-with-attribution
+  name: Survey-specific CC BY-NC (authors' README; see Licenses/DATA_LICENSE.txt); Zenodo deposit metadata
+    CC BY 4.0
+  url: https://zenodo.org/records/10850867
+redistribution: noncommercial-only
 storage: authoritative-upstream
 usage:
-  storage: consumer-downloads-and-verifies
-  redistribution: aggregates-only
+  storage: authoritative-upstream
+  redistribution: citation-only-for-potentially-commercial-article
   attribution_required: true
-  note: >-
-    Non-confidential public replication package. The 2020 survey asks adults about lottery ticket
-    spending in a typical month of 2019; a follow-up was fielded in 2021. Retain the archive upstream;
-    verify its deposit-level licence, exact checksum and internal documentation before selecting
-    research inputs. Do not mirror respondent-level records or any third-party source files.
-    Publish only reviewed, disclosure-safe aggregates with attribution.
+  note: The archive was pinned and its authors' README explicitly gives the three survey datasets a CC
+    BY-NC licence, despite the deposit-level CC BY 4.0 metadata. No survey observations were read by the
+    audit. For the potentially monetized Medium article, cite the published findings only; do not compute
+    or redistribute results from the survey files on the assumption that the deposit-level licence overrides
+    the file-specific terms. Restricted commercial La Fleur's sales data are omitted from the archive.
 resolution:
-  review_status: actionable
+  review_status: terminal
   last_reviewed: '2027-01-02'
-  blocker_category: exact-snapshot-identity
-  blocker_summary: Repository record and upstream MD5 are identified; archive bytes and SHA-256 have not yet been verified.
+  blocker_category: dataset-vs-repository-licence-scope
+  blocker_summary: The internal README specifies noncommercial survey terms; no commercial-use permission
+    has been established.
   evidence:
-    - https://zenodo.org/records/10850867
-    - https://datasetcatalog.nlm.nih.gov/dataset?q=0002001605
-    - https://benlockwood.com/papers/Lockwood_Allcott_Taubinsky_Sial_2024_RES_Lotteries.pdf
-  next_action: Run the bounded capture and inspect the archive inventory, primary metadata and internal data-use terms before pinning the selected inputs.
-  terminal: false
+  - https://zenodo.org/records/10850867
+  - https://github.com/DiogoRibeiro7/data/actions/runs/53271287307
+  next_action: Use published findings as citations, not survey-file inputs for a potentially monetized
+    article. Assess the public-domain BLS Consumer Expenditure Survey instead; no permission request or
+    purchase is required.
+  terminal: true

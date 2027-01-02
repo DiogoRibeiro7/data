@@ -1,0 +1,34 @@
+{
+  "audit_run": "https://github.com/DiogoRibeiro7/data/actions/runs/53271287307",
+  "artifact": "https://github.com/DiogoRibeiro7/data/actions/runs/53271287307/artifacts/18455061598",
+  "archive_sha256": "497eb55f4df5ffa2538cf32ef47d6591698c4142d5dcebd0d9cd66e835b49a01",
+  "members": {
+    "readme": {
+      "path": "Lotteries_Replication/README.docx",
+      "sha256": "fae25ec8b09790f743ec2269a132157a5277b3a9f8d3476ff3492a79d146ffe8",
+      "bytes": 49971
+    },
+    "survey": {
+      "path": "Lotteries_Replication/DataBase/cleaned/TESS/combined_survey_data.dta",
+      "sha256": "bfe06aaa2685c2ec882763cb1d71ef48d5b8c10a6e81a6a2c69dc8e9ca9e29aa",
+      "bytes": 5234337
+    },
+    "codebook": {
+      "path": "Lotteries_Replication/DataBase/cleaned/Restricted Data Codebook.xlsx",
+      "sha256": "744aec56dfbcc92c29bf73b29dab2b22179b271a04f34f1f960fb5a61d560ab4",
+      "bytes": 12166
+    }
+  },
+  "stata_header": {
+    "observations": 3013,
+    "variables": 228,
+    "records_read": 0,
+    "encoding_warning": "Some labels were decoded with Latin-1 fallback; verify labels against documentation before any permitted use."
+  },
+  "licence_decision": {
+    "deposit": "CC BY 4.0",
+    "survey_specific": "CC BY-NC per authors' README; specific version not yet established",
+    "commercial_sales": "La Fleur's data omitted",
+    "article_use": "citation-only for potentially monetized article; BLS replacement proposed"
+  }
+}
