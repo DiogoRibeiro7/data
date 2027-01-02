@@ -31,3 +31,5 @@ python scripts/derive_state_lottery_finances.py \
   datasets/census-state-lottery-finances-2027-01-02/derived/state_year_accounts.csv
 python -m unittest discover -s tests -p test_derive_state_lottery_finances.py -v
 ```
+
+The original live-host history and source capture are in [external/census-state-lottery-finances](../../external/census-state-lottery-finances/). The original archive URL, size, exact SHA-256, and consumer contract remain in `metadata.yaml`.
