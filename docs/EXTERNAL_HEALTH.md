@@ -83,6 +83,15 @@ it again. After 90 days it is drift again, so a lasting outage ends in a recorde
 review. A missing, invalid or future `last_reviewed` date leaves the 404 as
 drift.
 
+### A page that answers 404 but exists
+
+Some sites are web applications that answer a direct request for one of their
+pages with HTTP 404 and the same application shell that the home page serves
+with 200; the page itself is a route of the application. Check the response
+body before recording an outage. If it is the application shell, the source has
+not gone: point `source_url` at a URL that answers 200, such as the home page or
+a file, and keep the page's address in the usage note, as `un-wpp-2024` does.
+
 ### Moved source
 
 When reviewed metadata declares `availability.state: moved`, the historical source URL is preserved but is no longer probed as if it were live. The checker reports the record as moved and checks the committed `replacement_url` instead.

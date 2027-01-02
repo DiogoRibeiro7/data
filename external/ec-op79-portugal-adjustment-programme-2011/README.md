@@ -12,7 +12,7 @@ Memorandum of Understanding on Specific Economic Policy Conditionality (MoU).
 | --- | --- |
 | File | `ocp79_en.pdf`, 1,150,379 bytes |
 | SHA-256 | `c2b159bf99b55a788c87eca33646f0cf91187b7b3aa95bd1ef4d52413e69eed4` |
-| Identifiers | KC-AH-11-079-EN-N; ISBN 978-92-79-19332-3; DOI 10.2765/16343 (did not resolve on 2026-12-10) |
+| Identifiers | KC-AH-11-079-EN-N; ISBN 978-92-79-19332-3; DOI 10.2765/16343 as printed, not registered (doi.org returned 404 on 2026-12-10 and 2027-01-02) |
 | Retrieved | 2026-12-10, two downloads, identical bytes |
 
 ## Locating content
