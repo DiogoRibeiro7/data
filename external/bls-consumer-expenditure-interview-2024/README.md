@@ -43,3 +43,16 @@ analysis. Preserve public-domain provenance and do not mirror individual
 respondent records. The Census canonical archive is a *separate* fiscal
 accounting source; do not combine it with CE expenditure as if either
 dataset identifies the same transactions.
+
+## Acquisition attempt, 2027-01-02
+
+[Hosted workflow run 53273321112](https://github.com/DiogoRibeiro7/data/actions/runs/53273321112)
+passed the synthetic aggregation tests but the official CSV archive download
+returned HTTP 403. No archives were saved and no survey estimates were produced.
+The offline builder expects authorized local copies of both release archives;
+run it with `python scripts/aggregate_ce_lottery_losses.py --input-dir /path/to/archives --output-dir /path/to/aggregates`.
+The aggregate includes UCC 620926 only, using the Interview Survey (not
+an integrated Interview/Diary table), December-to-March carryover accounted
+for by the reference-year filter and interview-month denominator. Review actual
+coverage, source selection, income summary definitions and replicate variance
+method before publication. No exact upstream hash is asserted before capture.
